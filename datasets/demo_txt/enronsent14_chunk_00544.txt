@@ -1,0 +1,79 @@
+Tana -- Here's the DMBB contract with the name and address info. you needed.  
+We do not have an executed copy from them yet.  However, I think we can get 
+them to sign this contract by next week.   Mark Holsworth helped develop this 
+agreement.  
+
+Kal
+
+ 
+
+On the 4/25/00 list, Imperial Oil Resources Limited (cpy id 5193) was on the 
+original approval list, but I had them as a U.S. counterparty instead of 
+Canadian.  Credit now tells me they are Canadian, so I am a little concerned 
+that I might have opened them for Credit Derivatives.  So if they are, shut 
+them down since Canadian cpys can't do Credit Derivatives.  Of course, all 
+counterparties should be shut down for Credit Derivatives now unless Credit 
+tells us they are a Credit Derivatives cpy, and then I'll make a 
+determination...but you know that...!
+
+I am preparing an assignment of two physical gas trades that were incorrectly 
+done online with Canadian Imperial Bank of Commerce and ENA and assigning 
+them to CIBC World Markets plc and ECC (ECC has a physical master with this 
+counterparty, ENA doesn't).  I am adding a statement to the effect that these 
+Transactions shall constitute "Transactions" under the ECC Master Agreement 
+and want to confirm that "Transactions" is defined as such under your Master 
+Agreement.  Can you confirm that for me.  Much thanks!
+
+Too bad you won't be here for the party.  It's always a good one.  Also, 
+Sunday is Astroworld day for Enron employees, but you probably won't get here 
+early enough to do that either...
+
+Hey, if you run into any problems, my home # is (713) 529-1038.  Don't be shy 
+about calling me if you need any help with anything!  I mean it!
+
+All's I have to say is I was here this morning before 7:00 am, and I was the 
+only person here until 8:00 am (if you catch my drift)...
+
+Why is an attorney doing secretarial work, much less paralegal work?  Also, 
+she is primarily a litigator, and we have found that litigators don't know 
+anything about contracts, securing collateral, corporate law, etc.
+
+If we want a litigator, I understand that one of the old time 20 year 
+Liddell, Sapp litigation paralegals has finally gotten to a place where she's 
+ready to leave...
+
+Yes to both questions...
+
+I hope we are confirming trades under the new TXU ISDA Master...?!
+
+	
+	                           
+	
+
+Are we confirming trades under the new ISDA yet?  Should CRM put you back on 
+our distribution now that Marie is gone?
+
+Can you email over to me the form of UK Industrial we worked out while I was 
+over there.  Thanks!
+
+I have forwarded the Statoil/J.Aron trades down to Bob Klein and Jeff 
+Sorenson to sign off on the actual deals listed.  I'll keep you posted...
+
+Would you like to sign off on this form of assignment since I am going to 
+have to send it up to Canada for signature.  Much thanks!
+
+Leonardo Pacheco@ENRON
+04/27/2000 01:38 PM
+FYI
+Leonardo Pacheco
+04/27/2000 01:07 PM
+Please note that we have added another product type (bringing the total 
+number to three)!.
+We have built three new Products Types called US Bandwidth DS3 Physical 
+Forward, US Bandwidth OC3 Physical Forward, and US Bandwidth OC3c Physical 
+Forward. Please go into DataManager and approve these Product Types (look at 
+attached Document for long descriptions).  We are going life on the 1st of 
+May.  If you need help with the approval process contact Dale Neuner (ext. 
+39746) or myself (ext. 39938). Please Do Not Reject the Product Type. If you 
+have questions or changes to the Product Type please contact me at your 
+convenience.

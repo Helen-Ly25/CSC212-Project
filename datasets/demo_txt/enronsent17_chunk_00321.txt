@@ -1,0 +1,86 @@
+The file
+
+Bill,
+
+We spent about an hour  with Rick explaining the rationale behind different=
+=20
+solutions
+and I think he has a better understanding of the models at this point.
+
+I think he was asked by Jeremy to look into it.
+
+Vince
+
+Rick/Vince,
+
+Should this not be a Credit/Research initiative while the business unit=20
+focuses on originating good economic transactions?  Not to be complaining,=
+=20
+but shouldn't EES be focusing on infrastructure issues rather than waste=20
+resources on a project we are already moving forward on?  You can't run a=
+=20
+portfolio model, unless you have deals in a risk system!  How complex do we=
+=20
+want these MODELS to be?  Behavioral implications on credit default?  They=
+=20
+still don't seem to understand.
+
+Regards,
+Bill
+
+Mark - please attend.  You may want to include Martin to help EES understan=
+d=20
+the complexity of their deals.
+
+Comments from Rick Jones on the credit reserve model. Anita Dupont is setti=
+ng=20
+up a meet with Rick Jones to discuss  these. Vince & Bill -  if you want to=
+=20
+join the meeting, please let me or Anita know.
+
+Regards,
+Krishna.
+
+Richard B Jones@EES
+04/10/2001 04:16 PM
+
+Richard B Jones
+03/23/2001 05:53 PM
+Hi everyone,
+
+I have run the model and, along with the contract briefs I have some=20
+questions & ideas. I was hoping to talk to each of you so I could avoid=20
+writing this detailed, one-sided e-mail, but with our schedules being so=20
+exclusive, this will have to do for now.
+
+Every deal has its own model because of the commodity deal structure=20
+complexity. So no aggregate results can be obtained without having the mode=
+ls=20
+for each contract. However, the JC Penny=01,s version can serve as a testin=
+g=20
+platform for some of the items I am mentioning below. I have not talked to=
+=20
+the people in research who are the most knowledgeable about the model, so=
+=20
+some of these comments may be mute points. I plan to do that went I get bac=
+k.=20
+
+1) Since the credit risk is developed for a time period, it makes sense to=
+=20
+regularly update the commodity data (and credit rating if its chaged) and=
+=20
+re-run the model for the time remaining.  I would expect this is done alrea=
+dy.
+
+2) The default probabilities seem not to change. That is, if the input cred=
+it=20
+rating is E1, then the E1 default probability curve is used for the contrac=
+t=20
+period. For annual accounting that seems OK, but in MTM, it seems to me tha=
+t=20
+the credit analysis needs to take into consideration the credit rating=20
+transition probabilities.  That is, the credit implications of companies=20
+changing their credit rating during the contract period. with some=20
+constraints imposed by actually slow credits appear to change would give a=
+=20
+more realistic view of our credit risk in the MTM world.

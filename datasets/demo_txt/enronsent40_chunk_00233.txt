@@ -1,0 +1,74 @@
+There are four deals on the no report that look like they sould be 
+confirmed.  Can you take a look at them and check to see why they are coded 
+not to be confirmed?
+
+#533919
+#533931
+#533932
+#533934
+
+I guess you have seen the email that shows what your computer looks like when 
+you work in (or apparently near) California?  You open it and the screen 
+starts moving around.
+
+Stay well!
+
+This has been changed. 
+
+Evelyn Metoyer@ENRON
+03/01/2001 07:09 AM
+Can you change the time zone to PPT so that the strips accurately splits the 
+zime change for April.
+
+The first strip should be   4/1 - 4/1    M-S    PDT   07-22
+The next strip should be  4/2 - 4/30  M-S   PDT   07-22
+
+Thanks!
+
+I've put a call in to Mike Driscoll to see which deal is correct. He "fixed" 
+them yesterday, but frankly I have no idea what he really did, as they still 
+look completely different. As soon as I confirm with him, I'll change the 
+deals and let you know.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+11/16/2000 08:22 AM
+deal number 458405 and 458406 still do not match total mw quantity.  pls let 
+me know which one is correct, and if they should both be the same.
+
+   Kate Symes @ ECT                11/15/2000 06:09 PM
+
+Mike Driscoll went in and changed this deal to match 458405. It should be 
+correct now.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+11/15/2000 03:07 PM
+458406 
+
+i don't think this deal is entered correctly, the hours are not matching the 
+other deals.  can you pls check on this deal
+
+thanks
+
+do you mean you changed it to PPT - it looks like that's what's in there 
+already...
+
+Kerri Thompson@ENRON
+03/01/2001 09:04 AM
+ch deal 534053 to ppt
+
+It looks like your Deal Blotter settings may be defaulting to PST time zone. 
+But these April deals need to flow during the PDT time zone. Could you check 
+your settings and make sure the time zone defaults to PPT (that way the 
+strips will choose PST or PDT accordingly)?
+
+Two additional deals were changed to the correct time zone:
+534074
+534072
+534071
+534053

@@ -1,0 +1,85 @@
+No problem.
+
+Vince
+
+Vince:
+
+I have several repairs that need to be done at home.  May I please
+take a 1/2 day personal tomorrow afternoon and next Monday, the
+30th in the morning?
+
+Thanks!
+
+Shirley
+
+Vince:
+Sorry about the delay. Here is the presentation and the spreadsheet for the quanto swap valuation. 
+
+1) The presentation shows the pricing for a particular day of the season. The valuation for the whole season is simply the sum of the prices for individual days.  
+2) Notice that as we blend the correlations the covariance term is simply dependent on the time that there is a forecast for HDDs.
+3) The spreadsheet shows the hedging for both gas and weather. We need to start long on gas and hold this position up to the point where weather volatility kicks in. Notice that weather variance starts high and declines to maturity reflecting the presence of autocorrelation among past HDDs.
+4) It is easy to produce an option model that pays out MAX(P*(D-K),0).
+
+At this moment I and Claudio from the weather desk are talking to gas traders to resolve how to operate the hedging on gas (no problems so far). We are both believrs that this is a great product. If Enron does not lunch it someone else will do it. You may see it as a syntetic storage. 
+
+I will be polishing the documentation and geting into the development of the option model as soon as I finish other assignments. 
+
+  
+
+Thanks.
+Paulo Issler   
+
+Rakesh,
+
+I don't think I have to be involved.
+
+Vince
+
+Hi Vince,
+
+I just received a call from Scot Gallagher at Arthur Anderson. They are seeking some clarifcations about how we formed the portfolios of puts and what volatility was used.  They would like to do a conference call.  Apparently, this is not a senior level issue.  Please advise if you would like to attend. Thanks.
+
+Rakesh
+
+Three approaches are proposed:
+1. Maximizing profit.
+2. Minimizing variance.
+3. Minimizing value at risk (in progress, but not very promising).
+
+ 
+
+I find the proposal OK.  I think it's premature to get into the support of
+conferences and would therefore propose not to include them in the value
+proposition at this time.
+
+Although I liked the idea of the levels being tied to energy, I don't like
+the titles.  I would like to see some additional options.  I will also put
+some thinking into alternatives.
+
+Bob
+
+Included is a draft of a proposed fee structure arrangement for the
+"partnership membership" in GEMI.  Rather than focusing on discounts and
+credits for the certificate fees, we thought the simpler concept would be to
+
+have a certain number of slots provided at no charge for the different
+membership levels. We have tried to allow maximum participation in the
+seminars and forums but providing a pro-rationing mechanism if needed.   On
+conferences, we have suggested discounts which grow in size depending on the
+
+membership level. It would be helpful if you could respond by Dec. 15th if
+you like the proposal or have any suggestions.Thanks for taking the time to
+review.
+Lane
+
+Dilbert Newsletter 36.0
+Highlights
+Buried Cities
+Recently I saw a TV show in which archaeologists were uncovering a
+buried city. What's up with that? I mean, even if you were the
+dumbest of all ancient peoples, wouldn't you notice that your city
+was slowly getting covered up with dirt and maybe crank up your
+housekeeping efforts a notch? And don't tell me that brooms hadn't
+been invented yet. They had plenty of sticks and plenty of
+chickens, so you'd think that by pure coincidence one day a chicken
+would back into a stick and invent the broom.

@@ -1,0 +1,74 @@
+These books to be added to AGG-GASIV, AGG-GASIII and Canada
+FT-US/CAND-ERMS-GDL (Under J_McKay - Robin please confirm)
+
+Please let me know if you have any other suggestions/comments to help solve 
+this problem as soon as possible.
+
+Bilal
+
+They belong to Jason Williams.
+
+Susan D Trevino
+11/21/2000 03:11 PM
+Which trader does this book belong to?
+
+ST
+
+Bilal Bajwa
+11/21/2000 03:02 PM
+The following books are being counted under both J_Williams and P_Keavey and 
+need to be removed from one of the traders...
+
+FT-PEOPLES-BAS
+FT-PEOPLES-PRC
+
+Bilal
+
+They should be removed from Keavey's portfolio.
+
+Bilal Bajwa
+11/21/2000 03:02 PM
+The following books are being counted under both J_Williams and P_Keavey and 
+need to be removed from one of the traders...
+
+FT-PEOPLES-BAS
+FT-PEOPLES-PRC
+
+Bilal
+
+EFF_DT PORTFOLIO_ID DOWN95
+11/20/00 MANAGEMENT-CRD 0
+11/20/00 MANAGEMENT-GAS 2,010,184
+11/20/00 MANAGEMENT-PWR 196,977.
+11/20/00 AGG-MANAGEMENT 2,036,711
+
+July Firm  -7,306
+July Intramonth  2,634
+
+Kathy Reeves
+11/20/2000 07:21 PM
+Robin,
+There is a significant difference (640K) in July.  Can you further break it 
+out by intramonth and term.
+Kathy
+
+Robin Rodrigue
+11/20/2000 06:10 PM
+Here is what we reported for consolidated Canada as of Nov. 17.   Listed 
+amounts are in thousands.
+
+Jun July Aug Sept Oct Nov  YTD
+274 -4,672 5,115 990 -2,517 -6,708  27,552
+
+I'm still working on the first half of the year.
+
+Thanks,
+Robin
+
+Vern,
+
+I spoke with Annemieke and she said that you would be the person to contact 
+about adding a report to the executive viewer.  We need to add a gas report.  
+The title of the Report will be Natural Gas Basis by Trader.  I am attaching 
+a copy of the report that will be published.  Please let me know if you need 
+any additional information.

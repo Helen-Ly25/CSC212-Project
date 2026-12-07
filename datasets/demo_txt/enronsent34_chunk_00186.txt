@@ -1,0 +1,76 @@
+Remember the Titans 
+                     In "Remember the Titans," Denzel Washington stars as a 
+high school football
+                     coach tackling racism in the 1970s. 
+                     Nov 14-Nov 16
+                                Tue-Thu
+                                        1:30pm , 2:00pm , 4:15pm , 4:45pm , 
+7:00pm ,
+                                        7:30pm , 9:35pm , 10:00pm 
+
+Pay It Forward 
+                     In "Pay It Forward," a boy tries to set his teacher up 
+with his alcoholic
+                     mother. Not your usual happy hour. 
+                     Nov 14-Nov 16
+                                Tue-Thu
+                                        2:00pm , 2:45pm , 4:30pm , 5:30pm , 
+7:15pm ,
+                                        8:15pm , 9:50pm , 10:40pm 
+
+River Oaks
+
+Billy Elliot 
+                     Boxing and ballet don't make for boyhood bliss in "Billy 
+Elliot." Try saying
+                     that three times fast. 
+                     Nov 14-Nov 16
+                                        Tue-Thu
+                                               4:45pm , 7:10pm , 9:30pm 
+
+Any interest in doing something tonight?
+
+Brian and Glen,
+
+Based upon a review of the 1/21/00 draft of Motion for Extension of 
+Procedural Schedule, Transwestern Pipeline Company does not wish to join as a 
+party to the motion, and does not plan to oppose the motion.
+
+Sincerely,
+
+Susan Scott
+
+Still need to add a few things, but most of it's already there.  The only 
+things missing are the GD files we created and the GD FOM valuation problem 
+that I've been working on with Shouan and Jeremy (there was a bug in the 
+code).
+
+                        	
+	Enron Information Technology
+	
+
+FYI. In general everything went ok today Nov 10.
+
+Susan Scott had some problems with some of the excel spreadsheets she's been 
+running on her machine. The issue here is that the CopyFromRecordset method 
+of a range object is failing. The simple
+fix is to use a user defined function named rsOutput instead of the method. 
+She also mentioned that a process that outputs a text file to the E: drive 
+seems to be failing on her machine but is working fine on Dutch Quigley's 
+machine. She'll provide more detail to support on Monday.
+
+Cheers.
+
+--EdII
+
+Agustin,
+
+I am trying to confirm the counterparty on one of your deals so that it can 
+be properly assigned in TAGG.  The ticket for the deal in question reads 
+Barcel Mexico.  However, I spoke recently with Beatrice Reyna who informed me 
+that you believed the counterparty to be one of the Bimbo companies.  If you 
+wouldn't mind looking into this and getting back to me with the correct 
+counterparty name it would be much appreciated.
+
+Thanks,
+Susan

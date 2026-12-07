@@ -1,0 +1,76 @@
+Shari and Elizabeth,
+
+     We revised our CAISO language to address the 10 minute pricing
+implemented recently.  See attached.  Do you plan to change your language
+also?  As you can see, I took the easy way out and did not reference either
+the 10 minute price or the Hourly Ex Post Price -- I just said the price
+paid to CAISO by the Buyer.  Do you think this works?
+
+-Dede
+
+(See attached file: CAISO LANGUAGE 092500.doc)
+ - CAISO LANGUAGE 092500.doc
+
+	drusso@reliantenergy.com
+	Sent by: Nina_Tillett@reliantenergy.com
+	10/11/2000 04:33 PM
+		 
+Attached is a clean and red-lined version of the CAISO language.
+
+-Dede
+(713) 207-5240
+
+(See attached file: CAISO LANGUAGE 101100.doc)               (See attached
+file: CAISO LANGUAGE 101100 RED.DOC)
+ - CAISO LANGUAGE 101100.doc
+ - CAISO LANGUAGE 101100 RED.DOC
+
+can you arrange this for after 200 or on friday
+thanks
+	Felix Buitron
+	10/12/2000 09:03 AM
+		 
+Elizabeth, I have a monitor to install for you, please let me know when the 
+best time is to install.  Also, I'm I bring back your current monitor.
+
+Thanks,
+
+Felix
+Hardware Request Line Item	Master Request: 
+	Line Item Status:Scheduled
+
+				Hardware information:
+Item:	15IN TFT 5010 OPAL			
+Request Type:	Upgrade Existing		Request Date:	10/11/2000
+Requested By:	Janette Elbertson		RC #:	105657
+CO #:	0413		WO #:	
+Requested For:	Elizabeth Sager		Location:	EB3805
+Due Date:	10/18/2000		System # In Use:
+			PO # In Use:	0008373
+				20100138
+			System # On Shelf:
+			PO # On Shelf:	
+				
+
+	Comments and special requirements:
+Master Request Ops Comments:	
+Master Request IS Comments:	SM
+Line Item Ops Comments:	
+Line Item IS Comments:	
+	
+
+				PO information:
+PO #:	20100428		Vendor:	COMPAQ DIRECT
+Order Date:	10/11/2000		Ordered By:	Shauncy Mathews
+				
+				
+
+				Installation information:
+Team Assigned:	BaseSupport Team		Installed By:	
+Follow-up Due:	
+Follow-up Comments:	
+
+				Customer order:
+				Received All Requested Equipment:  
+Explain:				
+	Technician Signature:

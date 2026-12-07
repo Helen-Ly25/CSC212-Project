@@ -1,0 +1,75 @@
+a.	the maximum peak day design capacity;
+b 	the daily maximum flowing capacity;
+c 	the daily scheduled system volume;
+d.	the daily delivered system volume, and,
+e.	the daily scheduled volume at each California delivery point.
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+For Sellers of Natural Gas to the California Market:
+
+1.	State whether the seller is affiliated with an interstate or intrastate natural gas pipeline company or local distribution company, and, if so, give the name and address the affiliated company.
+
+2.	 On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each contract in which you sold natural gas and the gas is physically delivered at points on the California border or in California: 
+a.	the sales contract's identification number;
+b.	the term of the sales contract (beginning and ending dates);
+c.	the name of the buyer identifying whether the buyer is an energy marketer, local distribution company, or end user; 
+d.	the volumes sold (on a MMBtu basis); 
+e.	the price paid by buyer, and
+f.	whether the price is fixed or indexed (identify the index).
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+3.	For each sales contract, identify separately the transportation component and the gas commodity component of the price.  If the sales contract specifies the transportation component of the price, the seller shall report that amount.  If the sales contract only includes an overall price, then the seller shall report the transportation cost it incurred in moving the gas from the point where it purchased the gas to the point where it sold the gas and how it determined that amount.  If the sale was made at the same point where the gas was purchased, and there is no transportation element in the sale, the seller shall respond "n.a."
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+4.	For the period August 1, 2001 to January 31, 2002, please provide the following information on a daily basis for each of your gas purchase contracts associated with the sales contracts you identified in response to Question 2:
+
+a.	the purchase contract's identification number;
+b.	the pipeline upstream of the point of delivery; and the pipeline downstream of the point of delivery;
+c.	the term of the purchase contract (beginning and ending dates); 
+d.	the daily volumes (on a MMBtu basis) purchased;
+e.	the price paid; 
+           f.         whether the price is fixed or indexed (identify the index),
+g .	identify the entity from whom the responder purchased the gas; and,
+h.	identify the point where responder took title to the gas. 
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+For Local Distribution Companies In California:	
+
+1.	Provide your system's gas sales and transportation requirements, (i.e, contract demands and daily demands) by core, non-core, electric generation, and non-utility loads.  Provide a break down of these demands by type of service (e.g., sales and transportation) and quality of service(firm/interruptible). 
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+2.	On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each contract the local distribution company has with a transportation customer:
+
+a.	contract demand by shipper;
+b.	the daily scheduled volume by shipper;
+c.	the daily delivered volume by shipper;
+d.	whether the service is firm or interruptible; 
+e.	the rate charged; and,
+f.	receipt and delivery points associated with the contract.
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+3.	On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each contract the local distribution company has with a sales customer: 
+
+a.	the contract demand by purchaser;
+b.	the term of the sales contract (beginning and ending dates); 
+c.	the volumes (on a MMBtu basis) sold; and,
+d.	the price paid by purchaser.
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+4.	On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each gas purchase contract: 
+
+a.	the purchase contract's identification number;
+b.	the term of the purchase contract (beginning and ending dates); 
+c.	the volumes (on a MMBtu basis) bought;
+d.	the price paid; 
+e.	whether the price is fixed or indexed (identify the index); and,
+f.	identify the point where (name of local distribution company) took title to the gas. 
+
+Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.

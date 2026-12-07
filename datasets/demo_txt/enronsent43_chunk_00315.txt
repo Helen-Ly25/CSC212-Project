@@ -1,0 +1,75 @@
+I have all of Heather's information and will be glad to communicate her offer to her, if it has not already been communicated.  Also, please let me know the message you are sending to 'estate' employees in Portland.  I would like to communicate the same message to Samantha.
+ 
+If you want to talk to me you can reach me at 281-894-0468 or send me an e-mail.
+ 
+Stacey
+
+The people on the list for VM should be: 
+
+Scotty Gilbert 
+Eugene Lee 
+Donna Sheidun 
+Heather Dunton 
+
+Heather is currently in Risk but they may have to reduce from 3 to 2 in that group.  Scotty agreed to take Heather in VM.  In the event that Heather can remain in the Risk Group, then Kit Blair should be added to the VM team.  Call me if you have any questions.  Stacey will let me know by Sunday where Heather sits relative to Risk.
+
+Tim 
+
+I have re-confirmed with Power Operations and there are no more spots available to make room for one more risk person.
+ 
+I have all of Heather's information and will be glad to communicate her offer to her, if it has not already been communicated.  Also, please let me know the message you are sending to 'estate' employees in Portland.  I would like to communicate the same message to Samantha.
+ 
+If you want to talk to me you can reach me at 281-894-0468 or send me an e-mail.
+ 
+Stacey
+
+The people on the list for VM should be: 
+
+Scotty Gilbert 
+Eugene Lee 
+Donna Sheidun 
+Heather Dunton 
+
+Heather is currently in Risk but they may have to reduce from 3 to 2 in that group.  Scotty agreed to take Heather in VM.  In the event that Heather can remain in the Risk Group, then Kit Blair should be added to the VM team.  Call me if you have any questions.  Stacey will let me know by Sunday where Heather sits relative to Risk.
+
+Tim 
+
+Who do we ask to set up the m:\common?  This makes the most sense to me.
+
+Stacey
+
+Dear All,
+
+In Enron system, M:\common\power is one of our major folder. In UBS system, it is changed to M:\power. I wonder whether we need to create a new folder:
+M:\common, then move M:\power under M:\common\ and become M:\common\power just as Enron system. Otherwise, we at least need to spent a lot of time to find out and change all path pointers and fixed links of Excel application under power folder. Also, if too many files dynamic links are  messed up, we may be able to ask system team to rebuild power folder for us.
+
+Thanks!
+
+Min Zheng
+
+Thank you so much for this query.  At this time, I am not sure what happened to the numbers in our spreadsheet.  The data was pulled from AdHoc by calculating East, West, Eastbank, & Westbank.  However, the total we retrieved from AdHoc did not match the total Portcalc value.  I do not want you to spend time trying to figure out what happened to our spreadsheet because it could have been anything from using the wrong code to calc the books to simple user error.  There are too many variables that are unknown.
+
+The good thing is, it works now.
+
+Thanks,
+Stacey
+
+Hi Stacey:
+
+  We were able to pull out the P&L vs Counter Party for the four Post IDs, and the total matched the $986,414,195 you gave, it seems that there are more counterparties than what you included in the spreadsheet.  Please see the attached spreadsheet for details.
+
+ << File: PL_11_30_2001recalc.xls >> 
+
+  Could you let us know how the number in your spreadsheet was generated?  Was it from DPR or some other spreadsheet?  Maybe we can take a look at the query to see if something is missed.
+
+  Thanks,
+
+- Zhiyun
+
+The following post-id's represent the re-calcs for 11-30:
+15785 - total P&L $48,108,223
+15786 - total P&L $(128,887,942)
+15788 - total P&L $1,168,735,362
+15789 - total P&L $(101,541,449)
+
+The total forward P&L for these post-id's should be $986,414,195

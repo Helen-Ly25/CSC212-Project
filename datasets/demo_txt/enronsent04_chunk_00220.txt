@@ -1,0 +1,82 @@
+Staff finds that while electricity is a commodity with market characteristics 
+similar to many other commodities, it is still viewed as "different," with a 
+reaction of price caps.  Staff encourages that basic decisions about the 
+regulatory model be made in order to complete the transition from a 
+traditional cost-of-service model to a model that uses markets to price the 
+commodity and services.  
+
+DETAILS  (Also, the reports contain good summaries of the generation, 
+transmission, state retail, federal reg. and other issues for the region):
+
+Midwest:  The Midwest is dominated by vertically integrated Transmission 
+Providers ("TPs") that control transmission, generation and load.  "As such, 
+they have weak economic incentives to provide access to transmission service 
+to third-parties and strong incentives to favor their own services."  Staff 
+received numerous complaints; however, due to the lack of information 
+available from TPs, Staff cannot conclude whether these are isolated 
+incidents or wide-spread.  At the very least, the complaints indicate a lack 
+of confidence in the bulk power market and the ability of market participants 
+to rely on transmission access, thus harming the liquidity of the market.  
+
+TLRs are the most important transmission issue in the Midwest, with an 
+"enormous" increase in 2000.  The region showed a decline in peak load from 
+1999 to 2000 and a growth in new generation since the 1998 price spikes.  
+Even though there was an increase in generation and mild weather with 
+virtually no price spikes, TLRs climbed to record numbers.  The TLRs were 
+highly concentrated:  only 5 flowgates account for 41% of ECAR TLRs and 
+another 5 flowgates in MAIN account for 42% in that region.  Notably, even 
+though the NERC procedures for Level 3 TLRs mandate transaction curtailment, 
+78 of the 191 TLRs in the Midwest do not show any curtailment amount.  The 
+total amount of relief that these curtailments are intended to produce are 
+not posted.  Staff notes that TLR rules are established by NERC, whose 
+procedures are voluntary and not enforced by penalties.  While the Commission 
+has required certain NERC standards and procedures to be placed in Open 
+Access Transmission Tariffs ("OATT") where the Commission has the power to 
+enforce provisions under the Federal Power Act, in practice the Commission 
+has generally deferred to NERC on transmission reliability questions, 
+including the propriety of TLRs.
+
+TLRs inhibit optimal functioning of the transmission system and market 
+because load is not served by the least cost supplier.  TLR procedure is an 
+inefficient instrument in mitigating constraints -- curtailment by fiat.  In 
+addition, the NERC IDC can result in inappropriate curtailments or increased 
+loading on the affected flowgate.  The impact could be mitigated by one 
+control area per RTO.
+
+Staff notes that the Midwest state commissions did not petition FERC for 
+price caps following the 1998 price spikes.  Some market participants believe 
+that the absence of price spikes is the single reason that NUG construction 
+increased in the Midwest.  
+
+Market participants must keep track of, and follow, a plethora of information 
+in order to make energy deals, submit reservations and provide schedules for 
+service.  Staff received many complaints about barriers to transmission 
+access, including TLR curtailments and a lack of standardized information and 
+protocols, particularly for ATC and interconnection requests, and 
+discriminatory conduct.  Unbelievably, key data was unavailable to Staff, 
+such coincident peak load data, system-wide snap shots for days when TLRs 
+were called, and import/export data.  This lack of data creates a market 
+inefficiency, because neither market participants nor regulators can fully 
+analyze market conditions in real time.  As such, the market is risk adverse, 
+eschewing long-term deals for short-term transactions.  Staff also noted that 
+because the Security Coordinators often work for the IOU, there is a mixed 
+incentive to enforce reliability on the grid and maximize profit for the 
+IOU.  (Staff cites Richard Tabors' paper, "Transmission Markets, Stretching 
+the Rules for Fun and Profit.")
+
+Staff cites the lack of information on OASIS or on the NERC web site, 
+particularly about real time TLRs and curtailments.  Examples were provided 
+to Staff of transmission refusals when there were no TLRs posted and improper 
+implementation of TLRs causing substantial financial loss.
+
+The currently proposed Midwest RTOs may mitigate some problems; however, all 
+three retain existing control areas with the favortism for generation and 
+native load.  These incentives will continue to remain until the RTO 
+exercises complete autonomy over transmission control and security 
+coordinator functions.  Staff notes that the Midwest is a balkanized region 
+of 61 control areas with no uniform method for calculating ATC and CBM.  The 
+result is that ATCs can be different on 2 different sides of an interface.  
+Staff notes examples in inaccurate ATCs and states that Staff's own ATC audit 
+this summer was consistent with market participant complaints.  Staff is 
+weighing follow-up options.  The result of these problems is a lack of 
+liquidity.

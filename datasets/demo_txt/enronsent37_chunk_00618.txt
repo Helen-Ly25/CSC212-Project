@@ -1,0 +1,75 @@
+thanks,
+
+ryan
+
+Susan, the Real Time desk is trying to save a import schedule and we got this error. Any ideas?
+The deal was created in FSP, all appropriate fields are population.  Thanks, Serena
+
+General SQL error.
+ORA-20101: Error found in trbriu_deal_peers - trader_id:  Exception -- TRADER_ID
+User-Defined Exception
+ORA-06512: at
+"PWR.PKG_ERRORLOG", line 47
+ORA-06512: at "PWR.TRBRIU_DEAL_PEERS", line 99
+ORA-04088: error during execution of trigger
+'PWR.TRBRIU_DEAL_PEERS'
+(PeerID: 860373) - General SQL error.
+ORA-20101: Error found in trbriu_deal_peers - trader_id:  Exception -- TRADER_ID
+User-Defined Exception
+ORA-06512: at
+"PWR.PKG_ERRORLOG", line 47
+ORA-06512: at "PWR.TRBRIU_DEAL_PEERS", line 99
+ORA-04088: error during execution of trigger
+'PWR.TRBRIU_DEAL_PEERS'
+
+We sold 8mw around the clock to Gas Recovery systems at 34 dollars.   The deal is built in Caps but not in enpower.
+
+Thanks,
+
+Ryan
+
+Via services we bought 8mw HE 1-24 from the APX.  Deal for services purchase from generator is #854798, book to book is deal #854810.  The price we bought at is $28.
+
+http://oasis.caiso.com/
+
+http://dotect.ect.enron.com/genstat/epe/status/
+
+https://iso_si/iso/
+
+http://www.ets.oatiinc.com/
+
+file:///W|/ISO_SI/ISOLOCATION.HTML
+
+http://www.tsin.com/nodes/wscc.html
+
+http://oasis.caiso.com/
+
+http://dotect.ect.enron.com/genstat/epe/status/
+
+https://iso_si/iso/
+
+http://www.ets.oatiinc.com/
+
+file:///W|/ISO_SI/ISOLOCATION.HTML
+
+http://www.tsin.com/nodes/wscc.html
+
+http://oasis.caiso.com/
+
+http://dotect.ect.enron.com/genstat/epe/status/
+
+https://iso_si/iso/
+
+http://www.ets.oatiinc.com/
+
+file:///W|/ISO_SI/ISOLOCATION.HTML
+
+http://www.tsin.com/nodes/wscc.html
+
+http://oasis.caiso.com/
+
+file:///W|/ISO_SI/ISOLOCATION.HTML
+
+http://www.ets.oatiinc.com/cgi-bin/webplus.exe?Script=/ets5/ets-login.wml
+
+I assume that since you didn't respond to my first two emails, none of you require access to stack manager.  If this is incorrect, please respond to my previous emails.

@@ -1,0 +1,111 @@
+Montana	 S	 LUZENACA	 	45.11	 406028	 	
+Montana Total	 	-8	 -8	 	
+NW DEL	 B	 CLATSKAN	 4	 4	 	445159	 	
+NW DEL Total	 	4	 4	 	
+Grand Total	 		18	 63	 	
+	
+Total MC	 	6	 6	 	
+Total NW	 	2	 2	 	
+																
+
+I agreed with the numbers on the spreadsheet.  We delivered 40 MW flat for Dec 1-4; Dec 5 25 MW flat; then 0 for remainder of month.
+
+ << File: 1201 Smurfit MTD.xls >> 
+
+These are the numbers Smurfit has.  
+
+Please look over and approve.
+
+Thanks
+
+Mike P. Purcell
+Settlements Coordinator
+Volume Management-Portland
+503-464-8297
+
+That's fine.  Just give me a call when you get in town to remind me.  Everything is fine at the townhome; it's quite comfortable.
+ 
+Sean
+
+Sean, thank you for your rent deposit yesterday.  I really appreciate your timeliness.  I will be in Portland Sat Jan 26 to Wed Jan 30 for business reasons.  
+ 
+I need to have an electrician install smoke detectors per the new code effective the first of January + I want to get the phone jack fixed in the guest bedroom.  I also need to meet with the landscaper about pruning the back hedge.  I'll be up to my ears in business meetings all day Monday and Tuesday morning.  I was thinking about making appointments for the electrician and the landscaper for Tuesday afternoon.  I will be there to let them know what I need to have done so I can give them access.  Is that ok with you?    Is there anything else that needs attention?
+ 
+Hope life isn't too crazy for you with all the press Enron is getting these days.  Deborah
+
+No
+
+Are there any other Chelan deals?
+
+Yesterday I talked with Chelan's trader and she informed me they regard the 7 MW we are delivering to them as a "good" contract.  So long as we are able to deliver, they will accept deliveries.  I'm not sure what this means in light of their termination status, but since the price is $34, I'm going to deliver until I hear otherwise.
+
+Sean
+
+Alan asked me to email this to you.
+
+www.transmission.bpa.gov/oasis/bpat
+
+All:
+
+For those people wanting to learn more about Var calculation and application, I've put a copy of JP Morgan's RiskMetrics documentation on the P: drive under \MidMarketing\RiskMetrics. Of the five documents, Part 2 probably gets most directly at the questions that were being asked in Matt's seminar.
+
+Tim H
+
+I have done the following trades to wrap up the Enron Northwest position for the balance of February.
+
+1.  Bought 200 MW Onpeak at the Mid-C from AEP for $20 (Expense of $1,024,000).
+2.  Bought 118 MW Onpeak at the Mid-C from Avista for $20 (Expense of $604,160)
+3.  Bought 132 MW Offpeak at the Mid-C from Avista for $18.75 (Expense of $495,000)
+4.  Bought 200 MW Offpeak of the MC/COB spread from AEP for $0.50 (Expense of $20,000)
+5.  Sold 125 MW Onpeak of the COB/MC spread to AEP for $1.0 (Revenue of $32,000)
+
+So we need to send $1,012,000 to AEP and $1,099,160 to Avista (total of $2,111,160).
+
+Yesterday I talked with Chelan's trader and she informed me they regard the 7 MW we are delivering to them as a "good" contract.  So long as we are able to deliver, they will accept deliveries.  I'm not sure what this means in light of their termination status, but since the price is $34, I'm going to deliver until I hear otherwise.
+
+Sean
+
+													
+Point	 Buy/Sale	 Counterparty	 On	 Off	 Price	 Deal #	 Annuity	 	
+COB N/S	 B	 BPA	 25	 25	 24.75	 153325	 	
+COB N/S	 B	 BPA	 25	 25	 25.35	 153327	 	
+COB N/S	 B	 BPA	 50	 50	 27.25	 305699	 	
+COB N/S	 B	 BPA	 50	 50	 27.64	 305700	 	
+COB N?S	 B	 CRC	 	50	 76	 	
+COB N/S	 S	 MIDESTO	 -7	 -7	 19.3	 3689.4	 	
+COB N/S	 S	 SPP	 -25	 	180	 556514	 	
+COB N/S	 S	 Avista	 	-144	 16	 		Prepay deal 895826.1 and .2 with annuity 895808.	 
+COB N/S	 S	 Avista	 -100	 	18	 		Prepay deal 895826.1 and .2 with annuity 895808.	 
+COB N/S Total	 	18	 49	 	
+BUSBAR	 B	 BPA	 100	 100	 10.48	 85098	 	
+BUSBAR	 S	 BPA	 -50	 -50	 30.75	 246561	 	
+BUSBAR	 S	 MCMINN	 -5	 -5	 23.7	 199599	 	
+BUSBAR Total	 	45	 45	 	
+MC	 B	 Avista	 	144	 20	 		Prepay deal 895826.1 and .2 with annuity 895808.	 
+MC	 B	 Avista	 100	 	22	 		Prepay deal 895826.1 and .2 with annuity 895808.	 
+MC	 B	 Avista	 105	 	25.5	 		Prepay deal 895826.1 and .2 with annuity 895808.	 
+MC	 B	 BPA	 102	 102	 21.6	 51353	 	
+MC	 B	 BPA	 	25	 25.5	 798079	 	
+MC	 B	 BPA	 25	 	46.75	 845313	 	
+MC	 S	 BPA	 -50	 -50	 30.65	 281938	 	
+MC	 S	 BPA	 -50	 -50	 42.75	 447576	 	
+MC	 S	 BPA	 -50	 -50	 42.9	 448835	 	
+MC	 S	 BPA	 -50	 -50	 72	 600521	 	
+MC	 S	 BPA	 -50	 -50	 73	 600522	 	
+MC	 S	 Air Products	 -6	 -6	 41.19	 737863	 	
+MC	 S	 BPA	 -25	 	75	 658386	 	
+MC	 S	 BPA	 -14	 	47.5	 664061	 	
+MC	 S	 BPA	 	-13	 47.5	 664061	 	
+MC	 S	 BPA	 -25	 	31.85	 871641	 	
+MC	 S	 CHELAN	 -7	 -7	 34	 757497	 	
+MC	 S	 CRC	 	-25	 150	 508906	 	
+MC	 S	 DOUGLAS	 -25	 	37.15	 831359	 	
+MC	 S	 GRAYS	 -10	 	64	 715879	 	
+MC	 S	 INTEL	 -4	 -4	 34.6	 802102	 	
+MC Total	 		-34	 -34	 	
+Montana	 S	 HOLNAM	 	80	 668190	 	
+Montana	 S	 LOUISIANA PAC	 -7	 -7	 48	 421598	 	
+Montana	 S	 LOUISIANA PAC	 -1	 -1	 34.75	 770040	 	
+Montana	 S	 LUZENACA	 	45.11	 406028	 	
+Montana Total	 	-8	 -8	 	
+NW DEL	 B	 CLATSKAN	 4	 4	 	445159

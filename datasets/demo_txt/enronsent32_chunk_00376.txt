@@ -1,0 +1,74 @@
+Tim, would you or anyone on your floor have any interest in this?
+ 
+Michael
+ 
+ 
+
+day	hours	volume available	enpower#	oasis#	
+13-Nov	HE23-24	44mw	867359	26874	
+					
+14-Nov	HE1-2	89mw	868888	26962	
+	HE3	60mw	868888	26962	
+	HE4	89mw	868888	26962	
+	HE5	60mw	868888	26962	
+	HE6	65mw	868888	26962	
+	HE7-18	6mw	868888	26961	
+	HE19-22	81mw	868888	26961	
+
+ 
+
+Here is a basic summary of what we would require from Idaho.
+Please let me know if this looks good or if you would like to see anything else.
+
+Thank You,
+Holden
+
+These all look good.
+
+Thank You,
+Holden
+
+Let us know if these dates are what you want for all of west power:
+
+	Wed	Thurs	Fri	
+Day Ahead Pk	8-9	10	12-13	
+Day Ahead +1 Pk	10	12-13	14	
+BOM Pk	10-EOM	12-EOM	14-EOM	
+				
+Day Ahead Offpk	8-9	10-11	12-13	
+Day Ahead +1 Offpk	10-11	12-13	14	
+BOM Offpk	10-EOM	12-EOM	14-EOM	
+
+Chris
+713-853-7533
+
+Please activate the following products from the draft folder:
+
+65225
+65227
+65229
+65231
+65233
+65235
+65249
+65251
+65253
+65255
+65257
+65261
+65263
+
+Thank You,
+Holden
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.

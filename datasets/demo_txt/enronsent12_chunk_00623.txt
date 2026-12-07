@@ -1,0 +1,75 @@
+We will be implementing an additional confirm process going forward.  All broker deals will be booked by Risk and placed in TAGG to generate a confirmation.  Before the confirmation is sent to the counterparty, the Enron trader will sign off on the confirm.  All broker deals will be handled this way.
+
+Please generate a new daily summary report of all broker deals by trader in the west region.  This will allow me to verify if the new process is being handled properly.
+
+Anne, please communicate this to your group.
+
+Thanks,
+Mike
+
+Feel free to call Randy Gay and Frank Ermis for Gas Dailies.  I do not have a broker box.  I simply make the markets for CA online. 
+
+Thanks,
+Mike
+
+hi mike   my name  is carmine giammarino . i have been trying to get the gas
+daily desk going again at prebon .  we have been doing it  for about 2
+months now and i feel we are getting some good markets and doing some good
+trades .i am concintrating on the west , doing alot of the pge, malin ,
+socal,sj   .i  was wondering if i could call you or im you  with  some of
+the markets you have intrest in .  i was told if we are going to do gas
+daily s  we have to talk to you. i know you have talked to donny and trevor
+in the past  and i hope u will give me a chance  . thankyou for your time  .
+ 
+ 
+                                                 carmine giammarino 
+                                                 vice president  natural gas
+
+Casually let Kim know that Phillip Allen no longer is in charge of the west.  No big deal, I just heard her tell the SMUD guys that Phillip runs the desk, etc.
+
+Grigs
+
+Is everyone getting this report daily?  Please review the file and let Anne know if you would like to modify the query.
+
+Mike
+
+ 
+
+Thank you.
+
+done
+
+Thank you for helping on the other two.  Please activate the following long list of products:
+
+63230
+63232
+63234
+63236
+63238
+63240
+63242
+63244
+63246
+63248
+63250
+63252
+63254
+63256
+63258
+63260
+
+Thanks,
+Mike
+
+Please have some one sleep in the office until this spreadsheet is completed.
+
+Thanks,
+Mike
+
+No problem.  I need to talk to Keith, but it looks like the Price desk may have a process that would work for us.
+
+thank you
+
+Mike and Jeff:  I would like to review our existing new deal procedures, and outline the additions I have made to our process in light of the error we found last week.
+
+I have attached a spreadsheet that contains the existing procedures used by Risk to check our new deal entry every night.  I agree that the process must be enhanced because it leaves some room for errors because each Risk person is responsible for checking his or her own inputs.  The existing procedures do not have a backstop in place for catching volumetric errors. We will have an additional "check" in place if the traders and the Risk group arrive at the same net new deals positions from independent sources.

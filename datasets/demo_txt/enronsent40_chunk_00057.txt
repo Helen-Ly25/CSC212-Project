@@ -1,0 +1,74 @@
+Evelyn Metoyer@ENRON
+11/28/2000 02:11 PM
+Matt Motley
+deal 468359
+error:  Amerex shows Enron as seller not buyer
+
+Bob Badeer
+deal 468404
+error:  Amerex shows price as $134.50 not $134.45
+
+Bob Badeer
+deal 468405
+error:  Amerex shows price as $134.55 not $135.00
+
+Mike Swerzbin
+deal 468302
+error:   Prebon shows December only
+
+Jeff Richter
+deal 468427
+Prebon shows price as $177 not $197
+
+Jeff Richter
+I am missing the following deals per Prebon:
+Enron sells to Tractebal Q3 PV at $175
+Enron buys from Tractebal Q3 SP-15 at $145
+
+Thanks!!
+
+Steve Thome can be contacted in Houston at (713) 853-5786. His office is 
+located in EB 3115.
+
+I'm sorry if I confused you with my e-mail last night, but I think I might 
+finally have the futures figured out. Now, instead of one deal number with no 
+counterparty name, we now have two deal numbers, two counterparties, and the 
+correct number of MW in each. Imagine that! Here is the updated information:
+
+467455
+10 MW
+175.00
+Palo Verde
+Southern Company Energy Marketing
+Mark Watson
+
+469098
+50 MW
+175.00
+Palo Verde
+Sempra Energy Trading
+Chris Bennett
+
+I hope this makes more sense; please let me know if there's anything else I 
+can do.
+
+Thanks,
+Kate
+
+I've got Mike Swerzbin checking on this deal. He says Holli Krebs actually 
+did the deal, so he's trying to get a hold of her right now to verify the 
+term. I'll let you know as soon as I find out.
+
+Thanks,
+Kate
+
+   
+	
+	
+
+When I tried to verbally confirm this deal, the counterparty has this deal 
+running for three months, December through February.  Could you check with 
+the trader and either change it or have him talk to the counterparty about 
+it.  Let me know.
+
+Thanks!

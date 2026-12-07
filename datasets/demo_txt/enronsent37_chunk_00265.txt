@@ -1,0 +1,76 @@
+In order to manage the enrollment of users onto this system, all users must 
+enroll via eRequest.  The approval process will mimic that of EnronOnline.  
+The requester will go to our internal security application (eRequest) and 
+search on ICE.  They must select the products they want to trade - ICE offers 
+gas, power, oil and metals.  This will then generate a message to the 
+applicable desk head for approval, and generate the appropriate message to 
+security to install the application needed to run the ICE.  Once this is 
+approved, Stephanie Sever (x33465) will coordinate getting user ids from the 
+ICE.  This normally takes a couple of days.  As soon as we get user ids and 
+passwords, we will notify the applicable individual.  
+
+To date, the entities that have signed Participant Agreements are ENA, EPMI 
+and ECC.  The cost is $500 per month per user on the ICE.
+
+Please call me if you have any questions.
+
+Sheri Thomas
+x36557
+
+fyi
+I still don't understand.  But we are net short crude, and Crude, company=
+=20
+wide got longer 1000 contracts yesterday.  This is counter to what you are=
+=20
+saying below... Jeff
+
+You are correct, JBLOCK got longer 495K barrels.  However, crude is a huge=
+=20
+hedge component on this deal and net crude position for Liquids is short.
+As you can see on the Component VaR graph, with the short position in crude=
+,=20
+it is eating up most of Agg-Liquids VaR.  Therefore, putting on any long=20
+position in products (this includes LPG's) would act as a hedge. =20
+
+Jeffrey A Shankman@ECT
+11/07/2000 12:41 PM
+how did it reduce var if we added to the underlying positions?
+
+JBlock does take up some of the VaR for Agg-Liquids; however, it is not a=
+=20
+contributor of VaR violation for effective date Nov. 6.  As matter of fact,=
+=20
+the VaR for JBlock went down.  The component VaR graph below shows that=20
+heating oil was a hedge but no longer as of yesterday.  Gasoil is still a=
+=20
+hedge for Agg-Liquids but the hedge is reduced.   =20
+
+Jeffrey A Shankman@ECT
+11/07/2000 12:07 PM
+Where is the mention of J Block hedges.=20
+
+  =20
+=09
+=09
+Liquids desk has a VaR violation for effective date Nov. 6 of  $8.2MM, over=
+=20
+its limit by 3 percent.=20
+
+The violation was due to heating and gasoil going shorter by 939K barrels. =
+=20
+Essential, shorten the heat/gasoil position reduced the overall net long=20
+products=01, portfolio causing the crack spreads to widen when crude oil is=
+ net=20
+short 5MM barrels.
+
+Furthermore, volatility on crude was up 3 percent with 15 cents upward move=
+=20
+in price.=20
+
+Christian        =20
+
+I still don't understand.  But we are net short crude, and Crude, company=
+=20
+wide got longer 1000 contracts yesterday.  This is counter to what you are=
+=20
+saying below... Jeff

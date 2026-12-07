@@ -1,0 +1,74 @@
+Steve,
+
+I will plan to attend this meeting.
+
+Kim.
+
+It has been confirmed that this meeting will now take place on Friday, March 22, from 2-2:30pm in Stan's office.  Rod will be out of the office that day and will call in to 713/345-7437.
+
+Thanks for your cooperation in rescheduling this meeting.
+
+Cindy Stark
+Executive Assistant to Stan Horton
+Tel:   713/853-6197
+Fax:  713/345-7047
+Cindy.Stark@enron.com
+
+FYI, Kim.
+
+  
+
+It may be a good idea for everyone to attend this meeting to get brought up to speed on the 637 filing.
+
+See you there.
+
+Kim.
+
+Please plan to attend a meeting regarding TW's Order 637 filing immediately following Steve's staff meeting on Monday, March 24.  We will remain in 39C1 following Steve's meeting to discuss the strategy for resolving TW's Order 637 issues.  FERC Chairman Pat Wood has pledged to get all 637 orders issued by this August so we need to consider what we need to do to eliminate those proposals we no longer want and, hopefully, trade them for deferring segmenting until the next rate case.  Please invite anyone else who could benifit from or contribute to this meeting.
+
+Martha,
+ 
+I'm sorry you had to miss lunch today.  Frank also brought Mark Pickering (they worked together at EBS).  Frank and Mark are working on business development for Plains.  He very much wants to catch up with you, I told him you would give him a call.
+ 
+His office number is 713 739-6715  (if 739 doesn't work, try 729, the voice mail was fuzzy).  His cell phone is 713 503-9027 (I know this number is correct).
+ 
+Please give him a call.  He is very happy in his new role.  My lunch with him today did remind me of the "good ole days" you and I had with him.  
+ 
+Give me a shout when you get back into the office.  
+ 
+ 
+Thanks, Kim
+ 
+ 
+P.S.  We moved up to 39 last weekend.  I finally went through all my boxes from the office you and I shared on 41.  Some of the stuff was yours, so I packed you one box and put it on your desk.  (Sorry.......)  Call me.
+
+Kim - I cannot make lunch today with you and Frank.   My husband scheduled a meeting with our financial guy over the noon hour, unaware that I had this planned.    I am OK for you two to go to lunch but I would like to call Frank.  Do you have his number?  Where does he work now?
+ 
+My apologies for the late notice .....  your friend, Martha
+
+L---
+Can you help with this?  Per my conversation with you earlier today.  
+
+Thanks, Kim.
+
+In preparation of the new reporting requirements mandated by FERC, there are a couple of items under Question 1 that we need to decide on regarding the method of data retrieval.  These are:
+
+	b.  the terms and effective date of the contract
+	h.  the rate charged in $$/MMbtu
+
+Rick - Currently, the effective or execution date is not captured anywhere.  I will need someone (on of the Alma's or Josh) to extract all TW contracts and populate this info onto a spreadsheed.  Prospectively, this info will also need to be captured with each new contract.  
+
+Kim - With regard to the rate charged, I am concerned with how the information will be captured and stored.  It's virtually impossible to use the current CBS rate system because at the end of the month, there is a great possibility that these FT rates to the Cal border will be buried into a calculated, blended rate (due to capturing incremental fees for alternate point usage).  Also as I mentioned in a previous e-mail to TK, we need to ensure that the IT rates are updated in the rate system promptly.
+
+Don - After your initial review of the data request, did you have any other concerns regarding data retrieval and automation of the process?  I will need to do some investigation regarding what it might take to add some additional fields/identifiers.
+
+Please let me know what your thoughts are.
+
+Thanks,
+Elizabeth
+
+Per the Commission's order yesterday, Transwestern will be required to submit daily transportation activity (nominated, scheduled & delivered), capacity release activity and capacity beginning August 1, 2001.  The information will be submitted 30 days after the close of a month -- meaning that our first report will be due September 30.  The order does not specify when the historical capacity information for May 1999 and May 2000 needs to be submitted -- so at this point I'm assuming that it will submitted with the first report.
+
+I would like to have a brief get-together tomorrow at 10:30 AM (Ricki will follow with details) just to make certain that we head into the month collecting all the information we need to be compliant.  In particular, now that we will have to report nominated vs. scheduled to the Cal. border each day -- I have an even heightened concern that we head into the month making sure that we capture the SoCal Window number each day.
+
+Attached is the Commission's "Order Imposing Reporting Requirement on Natural Gas Sales to California Market," which was issued late yesterday.

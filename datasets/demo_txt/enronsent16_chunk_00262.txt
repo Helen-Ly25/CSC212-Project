@@ -1,0 +1,74 @@
+Here are a few more names for UCC Lien Searches:
+
+Incorporated in Virginia:     Dominion Resources, Inc., 100 Tredegar
+St., Richmond, VA  23219
+               Virginia Power Energy Marketing, Inc., 5000
+Dominion Blvd., Glen Allen, VA  23060
+
+Incorporated in Delaware:
+               Dominion Exploration & Production, Inc., CNG
+Tower, 1450 Poydras St., New Orleans, LA  70112
+               Dominion Field Services, Inc., 445 West Main
+Street, Clarksburg, WV  23601
+               Dominion Transmission, Inc., 445 West Main
+Street, Clarksburg, WV  23601
+
+Thanks for your assistance.
+
+Deb Korkmas
+==============================================================================
+NOTE:  The information in this email is confidential and may be legally privileged.  If you are not the intended recipient, you must not read, use or disseminate the information.  Although this email and any attachments are believed to be free of any virus or other defect
+that might affect any computer system into which it is received and opened, it is the responsibility of the recipient to ensure that it is virus free and no responsibility is accepted by Cadwalader, Wickersham
+& Taft for any loss or damage arising in any way from its use.
+
+==============================================================================
+
+Various discussions took place Friday afternoon as to advisability of inserting a provision designed to bind (or at least make an attempt to bind ) current Counterparty Guarantors to obligations under the Adoption Agreement/ERMT Master Agreements.  
+
+A quick fix that "hopefully" does not significantly disrupt the work you may have already done on your Adoption Agreements is to insert the language contained in the attached document just below the signature lines of all Adoption Agreements, only in those cases where the Master being adopted is currently supported by a guaranty issued by Counterparty's parent or other credit support provider/guarantor.  The required revisions to the form language should be fairly self-explanatory, but please call me with any questions.
+
+If you see problems with the specific language (not the idea) of the Addendum, please call me ASAP. 
+
+Thanks for your understanding and assistance,
+
+Steve
+
+ 
+
+For the Financial Masters I will draft and email shortly another paragraph that will need to be added to the Adoption Agreement to cover the situation where the counterparty has provided a parent guaranty under the ENA Master Agreement.  The paragraph will provide for the adoption of the terms of that guaranty for purposes of the ERMT Master and necessitate the signature of the guarantor on the Adoption Agreement.
+
+I have reviewed the attached draft with Anne, Travis and Marcus.  For purposes of maintaining consistency between the 3 disciplines, I would appreciate your using the attached for any further ISDA Adoption Agreements you may have.  Anne's suggested Item 7 to Scheule B should cut down your due diligence workload appreciably regaring the various places that Affiliate is used in the Master. 
+
+The main change from the draft Anne sent out yesterday evening is that it "reinserts" the Schedule C with Credit information.
+
+Please call with any question.
+
+Steve
+ << File: MARKEDAdoption AgreementISDA(SVH 11-02-01).doc >>  << File: Adoption AgreementISDA(SVH 11-02-01).doc >> 
+
+Steve Van Hooser
+
+My pleasure.  Reading all that should keep you busy for awhile!
+I have just arrived back from holiday to your lovely package of ISDA goodies.
+
+Thank you very much.
+
+Kind regards,
+
+Anna Fox
+x.36403
+
+I don't know the answer to this.  Do you?
+Tana,
+
+You're the best person I know to answer the questions Cindy has regarding financial trading. Let me know if I can add anything.
+
+Thanks,
+
+Debbie
+
+Hi Debbie, hate to bother you but I know that for physicals we built the interface to Global Contracts from RA to do this so EOL customers would only have to sign their GTC's once.  How did this work for financials, was it from a Tagg feed?  Do you have any info on this I can send to Ron as I do not want to have to recreate the wheel on this one?  Thanks Cindy
+
+Workflow in DCAF II for Global Products will require a number of changes to the Way DCAF II currently works.
+
+When a deal is received by DCAF II from MoneyPenney, DCAF II will have to determine if the deal is to be confirmed and who the confirming party is on the deal.

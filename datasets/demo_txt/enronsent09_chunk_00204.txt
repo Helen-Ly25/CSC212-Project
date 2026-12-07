@@ -1,0 +1,76 @@
+For Company 12 could you please put in a buy-back for Reliant Energy HL&P on 
+Contract # 96022113 for the volume of 1,286 Mmbtu's on 12/27/2000.  The 
+pipeline and point are HPL/UTTC-HARDY STREET MIDCON (BI-DIRECTIONAL) and the 
+scheduler is Mary Poorman @ X-35251.  
+
+The pricing should be as follows;
+The lower of KATY MID day of flow or day after.
+
+The pricing of KATY MID for 10/27 was $ 10.26
+                10/28 was $ 9.63.
+
+The sale counter-part to this purchase should go to deal # 529159.
+
+To forecast Entex:
+
+We have a database that contains the citygate volumes by day, with the low 
+and high temps for each day.  When we get a weather report for the new day, 
+we enter the projected low temp and the spread into the file.  The database 
+is sorted by that information with a +/- 2 degrees on the temps, and provides 
+an average volume for that criteria.  (For example:  With temps of 40-60, the 
+sort would produce a list of the volumes pulled for each day with a low of 38 
+to 42 degrees and a temperature spread of 20 to 22 degrees.  An average is 
+then calculated from that volumetric data.  In this case, the average is 
+calculated to 259,000 Mmbtu.)  Upon calculating the average, we then apply 
+information we obtain through daily business and adjust that estimate.  
+Things to consider:  if weather is cloudy or sunny, wet or dry;  wind chill;  
+Entex's obligation on Midcon;  Entex's recent operating procedures;  Entex 
+takes versus our prior estimates (have we been under or overestimating 
+volumes each day), etc.
+
+Additionally, since we only see about 30% of the meters, we apply a factor to 
+estimate the remaining 70%.  If we have an unaccounted volume for a few days 
+that is fairly consistent (and we have determined that the ua4 has not been 
+caused by something else), we may adjust the factor to bring the estimates 
+more in line.
+
+Let me know if you have any questions.
+
+Daren
+
+Liz,  
+
+Please look into this.
+
+D
+Rebecca Griffin@ENRON
+11/01/2000 02:44 PM
+Could you add meter PGE-LS 491-754 to TXU Fuel deal #108672 for May 12, 2000 
+in Sitara?  TXU received 2,000 mmbtu on that day as part of the Gas Daily 
+contract, however, the volume is pathed under the Wagner Brown contract due 
+to the meter.
+
+Please let me know if you have any questions.
+
+Thanks,
+Rebecca
+
+I created deal 602030 under Cleco.
+
+D
+
+Mary Poorman@ENRON
+02/01/2001 07:20 AM
+I don't know if they paid Torch, I would assume so, as this is October.  
+According to Charlene, Cleco is invoicing us for this deal.  Intially, there 
+was no deal in the system at all.  
+
+We will need to wait until Janet gets back.  This is a spot deal that was 
+done by Gary Lamphier.  Did Janet negotiate something with them after the 
+fact?
+
+D
+
+Paul Couvillon@ENRON
+02/01/2001 12:58 PM
+Janet Wallis told me so.

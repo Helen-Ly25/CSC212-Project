@@ -1,0 +1,74 @@
+Per our conversation....
+
+Bev
+
+Richard,
+
+I trust you're on top of this.....let me know if you'd like my help!
+
+Thanks!
+
+dg
+
+DG & RP,
+
+National Fuel says they are 100% using the GISB pathed model type.  Our Unify 
+noms are non-pathed.
+
+1) Can you look at the National Fuel invoice and verify that the accounting 
+area will still work effortlessly if we change Unify to pathed.
+2) If we elect to change Unify's model type to pathed, let's do it just like 
+we did Southern Natural.  And, I would like this done for May 1 noms in 
+production and have the Scheduler (Beverly?) path in this new model type 
+manner.  We are suppose to be getting scheduled quantities in production 
+starting tomorrow, unless ECOM prevents it, so you'll be able to see what the 
+pipe expects in the pathed model type.
+3) If we elect to NOT change Unify's model type to pathed, I guess we can't 
+ever edi this pipe unless I can figure out some clever way to join up the 
+noms.
+
+Beverly, Do you think it would be a problem to start entering the upstream 
+k's and downstream k's when you path in Unify.  The pipe told me this is 
+mandatory data unless the nom is involved in the Appalachian area.  If it is 
+a problem, don't do, I don't want to slow you down since you have to enter 
+the data twice today.  If and when we do edi, we'll need the up/down k's 
+entered at that time.
+
+Thanks, Diane
+x3-9931
+
+==============================================================================
+=======================
+Email excerpt between Diane (in magenta) and Chris Zachary in IT Dptmt at 
+National Fuel Gas Supply Corp (in blue) ===>
+
+>> 3) Please confirm that your model type is always "P" pathed from noms all 
+the
+>> way down to invoices.
+
+    Our model type is always "P" for pathed.
+
+I took the volumes to 0 on the following deals
+
+Deal 257285 CES Exchange Buy and deal 257287 CES sale - term 4/1/2000 - 
+10/31/2000
+
+Deal 257288  CES buy and deal 257289 CES Exchange sale - term 11/1/2000 - 
+3/31/2001.
+
+Thanks
+
+	
+	
+
+ATTENTION
+Virus-Worm Alert: I -Love -You Virus
+May4,2000
+
+If you receive an email message which specifies the subject as "I Love You" 
+or "ILOVEYOU" 
+
+OR 
+
+Contains a file attachment titled loveletter.vbs or LOVE-LETTER-FOR-YOU.TXT 
+(or any similar file name.)

@@ -1,0 +1,75 @@
+It is my understanding that we would need to add the $48 ($1/hr) of shift pay 
+to the regular rate of pay ($24.43/hr) to obtain his regular rate of pay 
+($25.53).  His USO would then be paid at $457.74 (12 x 25.43 x 1.5).
+
+The UO1 would be calculated at $64.80 (5.40x12).
+
+Second example for this scenario:
+
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+SH2   $1/hr
+UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
+UPG $350  $   2.19/hour (I am assuming a 88 hour period)
+
+  W F S S
+
+REG   12 12 12
+SH2  N N N N 
+UPG  12 12 
+USO  12    2
+UO1  12       
+
+It is my understanding that we would need to add the $48 ($1/hr) of shift pay 
+to the regular rate of pay ($24.43/hr) to obtain his regular rate of pay 
+($25.53).  His USO would then be paid at $457.74 (12 x 25.43 x 1.5).
+
+The UO1 would be calculated at $64.80 (5.40x12).
+
+The USO would be calculated at $76.59 (25.53x1.5x2 hours)
+
+2)  Employee works night shift
+      Same employee works overtime
+
+     Does the overtime rate take shift differential into account?
+
+     We've got timesheets that show an employee who worked on a night shift 
+for 12 hours.  This was the employee's off day.
+
+     The code was 12 SH2 (for night shift)
+                                   12 USO (for overtime)
+
+      Are these time entries correct? Yes.  What would be the rate 
+computation for the above employee?
+
+The overtime would need to account for the shift differential.  For the week 
+in question Jan 17-23 he has the following hours:
+
+  W F S S
+
+REG   12 12 12 
+SH2  N N N N 
+USO  12 
+                                     
+This ees salary is as follows:
+
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+
+It is my understanding that we would need to add the $48 ($1/hr) of shift pay 
+to the regular rate of pay ($24.43/hr) to obtain his regular rate of pay 
+($25.53).  His USO would then be paid at $457.74 (12 x 25.43 x 1.5).
+
+Jarrod
+
+Kim, Have you asked Brian to review it as well?  I think his input would be 
+valuable.  Michelle
+
+	Kimberly Rizzi
+	06/09/2000 02:37 PM
+		 
+Bob/Michelle,
+
+This is a memo that has been proposed to be given to the employees who are 
+needs improvement to clarify their status and probabtionary situation.  Let 
+me know if wording changes need to be made.

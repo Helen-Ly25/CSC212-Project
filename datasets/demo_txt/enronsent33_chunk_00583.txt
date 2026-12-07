@@ -1,0 +1,74 @@
+Darrell Schoolcraft
+05/31/2001 07:22 AM
+Ken,
+
+We currently have a unit down at Station 4.  If you need to work on something now is the time to do it and not wait until June.
+
+DS
+
+   
+
+I made a quick change to add analysis of Station 3 & 4 during the week of June 18th.
+
+ 
+
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+
+How long will the unit be down 4 hrs,  8hrs, 12hrs, or all day or longer.
+
+DS
+
+   
+
+Additional information
+
+Darrell, the unloader inspection will require removal of the unloaders from the compressor cylinders.  There are approximately 2-5 unloaders requiring inspection.  Unit 401 will have to be shutdown, blowndown, and locked out of service to perform this inspection.
+
+Ken N Young
+
+Spoke to Lynn Blair, Kim Watson, Cynthia Rivers, Linda Ward, and Terry Kowalke, we would like to hold the same 
+scheduled numbers on ID/2 from San Juan Lateral as we had scheduled for ID/1 from San Juan Lateral.  
+We think this will help us minimize our Operator and Shipper imbalances.  
+Please let us know if we start getting complaints from our customers.  
+If anyone has other ideas or comments please let us know.
+
+Example:
+
+Non-Grid--    San Juan Scheduled      870,000
+ID/1                                                                875,000
+ID/2                                                                875,000 
+(we will have to do the right mouse click and update the capacity to the flow rate needed.)
+
+Richard Hanagriff
+06/04/2001 12:14 PM
+ 
+
+I'm sorry tomorrow afternoon is not available for me.  I have a ortho. appt. and I get my braces off.  
+On Thursday afternoon I have to back for my retainers.  
+Can we meet sometime in the morning.
+
+DS
+
+   
+
+There will be an Imbalance Mtg. on Wednesday June 6th at 3:00p.m.-4:00p.m. to meet in Lynn's office.  This is in addition to TW Imbalance Mtg. to be held on Tuesday, June 12th.  Please let me know if you will be able to attend.  
+
+If you have any questions please let me know.
+
+Thanks,
+Ava-35842
+
+This is a new interconnect into the suction side of WT-1.  I think the capacity is going to be approximately
+50,000 mmbtu.  This may be able to flow sometime this or next. 
+
+DS
+ 	Karen Brostad 06/06/2001 08:46 AM 	
+
+The following new point has been added to Transwestern POI system effective 6/1/01.
+
+POI Name	TW/Duke Energy WT-1 Rec
+POI TYpe	PDC
+DRN #		296410
+Station #	10186
+Location	Sec 31, T20S, R32E, Lea County, NM

@@ -1,0 +1,74 @@
+TIM HEIZENRADER
+07/05/2000 03:18 PM
+We've never used the CEMS data, so I don't know anything about its level of 
+accuracy. As far as use of the WSCC data goes, I noticed that you've got 
+table entries and are showing '0' values for a  lot of plants that have never 
+reported reliably, such as Hermiston, Gadsby, Priest Rapids, Wanapum, etc.-- 
+I'd leave those out until we see some plausible data reported. Also, we don't 
+use data from plants where better numbers are available from other sources, 
+e.g. most Pacific Northwest federal hydro.
+
+Also, are you doing anything to filter out bad hours? There are intermittent 
+periods where series of zeros or series of identical readings are erroneously 
+reported due to telemetry failures. If you're computing totals or averages 
+from the WSCC data that are consistently smaller than known, accurate 
+reports, then this might be the cause.
+
+Tim
+
+Matthew Lenhart
+07/05/2000 01:59 PM
+Enclosed is a copy of the generation reports we put together using your 
+generation database.  Please look them over and make sure that they are in 
+the correct order an make sense.  Some of the monthly averages in the report 
+do not match the CEMS database number.  I wanted to know if I should fill in 
+the historicals with the CEMS numbers or keep these.  If you could just look 
+these over and let me know if they make sense I would appriciate it.
+
+Matt Lenhart
+
+ 
+
+when can i burn those cds?
+
+Are there certain plants where that have reliable generation numbers reported 
+each time?  Should I just track these generators?
+
+damn bitch.  just let me know when.
+
+Who ever has the highest score is the coolest -- YA!!!!!
+
+This message is for the named person's use only.  It may contain
+confidential, proprietary or legally privileged information.  No
+confidentiality or privilege is waived or lost by any mistransmission.
+If you receive this message in error, please immediately delete it and all
+copies of it from your system, destroy any hard copies of it and notify the
+sender.  You must not, directly or indirectly, use, disclose, distribute,
+print, or copy any part of this message if you are not the intended
+recipient. CREDIT SUISSE GROUP and each of its subsidiaries each reserve
+the right to monitor all e-mail communications through its networks.  Any
+views expressed in this message are those of the individual sender, except
+where the message states otherwise and the sender is authorised to state
+them to be the views of any such entity.
+Unless otherwise stated, any pricing information given in this message is
+indicative only, is subject to change and does not constitute an offer to
+deal at any price quoted.
+Any reference to the terms of executed transactions should be treated as
+preliminary only and subject to our formal written confirmation.
+
+ - Corruptt.exe
+
+i heard about a new bar downtown that is like state bar but a younger crowd.  
+it is near prague.  have you heard of it?  we should check it out sat night.
+
+it was fun.  i had a blast.  my liver is still recovering?  did you hear 
+grandma won a truck?  that is amazing.  what has been going on there?
+
+Chad Landry
+07/07/2000 07:23 AM
+Most of you know that I very rarely send fwds, but my Dad sent me the one 
+below ;and although I've read it, I still think its worthwhile to read again.
+
+Everyone have a good weekend.
+
+CKL

@@ -1,0 +1,75 @@
+many tks, 
+
+Denis
+
+Denis O'Connell
+09/01/2001 19:19
+James can yourself and James go through the attached tomorrow morning when 
+you have a chance.  I would like to discuss any material differences with the 
+Enron Credit Approach.  We should be able to wrap this up this week.
+
+tks & best regards,
+
+Denis
+
+Hi all--
+
+Enclosed please find drafts of the DB--Enron Credit Ltd. ISDA, black-lined 
+Regards,
+
+Steven Kessler
+Director and Counsel
+Deutsche Bank AG, New York
+(212) 469-8202
+Steven.Kessler@db.com
+
+(See attached file: ENRON CREDIT LTD SCHEDULE.doc)(See attached file: ENRON 
+CREDT LTD. PARAGRAPH 13.doc)(See attached file: Enron Credit LC.doc)
+
+ - ENRON CREDIT LTD SCHEDULE.doc
+ - ENRON CREDT LTD. PARAGRAPH 13.doc
+ - Enron Credit LC.doc
+
+What do you think about this?
+	Karen Lambert
+	01/10/2001 11:29 AM
+		 
+Attached below is a spreadsheet report of Bandwidth contracts in the Global 
+Contracts database.  As we agreed, the Bandwidth group either has or will set 
+up new EBS Contract numbers for each of these agreements, provide the new EBS 
+Contract number for EOL Reporting, and provide specific notations and 
+information regarding inactivation of the Global Contracts database records 
+so that we don't have 2 "master" numbers for any given contract.   
+
+I do not have edit access to Bandwidth contract records in Global and it is 
+my understanding that the Bandwidth group no longer uses Global -- therefore 
+none of us involved in this process will have appropriate security rights to 
+inactivate the Global database records.  I will request appropriate security 
+access to inactivate the records.  Then, when instructed via e-mail from a 
+member of the Bandwidth team, I will inactivate the Global Contract database 
+records.
+
+Our agreement is that I will continue to report Bandwidth master contract 
+information to EOL until Profile Manager is in production -- with the 
+understanding from EOL that I cannot see the contract data reported for 
+Bandwidth masters contracts.
+
+	Leslie Hansen
+	01/10/2001 01:31 PM
+		 
+I confirmed that Powerex Corp. is the new name of British Columbia Power 
+Exchange Corp.  Since there was just a name change, Powerex Corp. should have 
+the same profile for US physical power as B.C. -- accordingly, Powerex Corp. 
+is authorized to trade US West physical power only (NOT EAST power) pursuant 
+to the WSPP Agreement.
+
+Please let me know if you have any further questions about this counterparty.
+
+Leslie
+
+Who is Mike Bridges?
+
+	Bob Shults
+	01/10/2001 02:25 PM
+		 
+Tana please draft a Broker Client Letter of Interest for Prebon Energy

@@ -1,0 +1,74 @@
+kreatecd local root compromise
+
+TESO has found a vulnerability within the kreatecd application for
+Linux. An attacker can gain local root-access. Halloween Linux Version 4
+and SuSE 6.x are vulnerable. According to the TESO advisory, the author
+of the software has been notified. The advisory recommends removing the
+suid bit of kreatecd.
+See the exploit:
+http://www.cs.uni-potsdam.de/homepages/students/linuxer
+************
+
+'Melting Worm' slithers into the wild
+
+From Computerworld: A new worm now "in the wild" has the potential to
+shut down Windows platforms and make the operating system permanently
+unusable.
+Read the article:
+http://www.nwfusion.com/news/2000/0316worm.html
+************
+
+Vulnerability in Microsoft SQL Server 7.0 encryption used to store
+administrative login ID
+
+Internet Security Systems (ISS) has identified a vulnerability in the
+encryption used to conceal the password and login ID of a registered SQL
+Server user in Enterprise Manager for Microsoft SQL Server 7.0. When
+registering a new SQL Server in the Enterprise Manager or editing the
+SQL Server registration properties, the login name that will be used by
+the Enterprise Manager for the connection must be specified. If a SQL
+Server login name is used instead of a Windows Domain user name and the
+'Always prompt for login name and password' checkbox is not set, the
+login ID and password are weakly encrypted and stored in the registry.
+http://xforce.iss.net/alerts/advise45.php3
+************
+
+Patch available for "Malformed Media License Request" vulnerability
+
+Microsoft has released a patch that eliminates a denial-of-service
+vulnerability in Windows Media License Manager. The vulnerability could
+allow a malicious user to temporarily prevent the license server from
+issuing further licenses to customers for protected digital content such
+as music and video.
+http://www.microsoft.com/technet/security/bulletin/fq00-016.asp
+************
+
+To contact Jason Meserve:
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to this
+message.
+
+Other Questions/Comments
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
+mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Account Executive,
+at: mailto:jkalbach@nww.com
+
+Network World Fusion is part of IDG.net, the IDG Online Network.
+IT All Starts Here:
+http://www.idg.com
+
+Copyright Network World, Inc., 2000
+
+Ted,

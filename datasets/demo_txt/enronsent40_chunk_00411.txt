@@ -1,0 +1,80 @@
+-Monthly ROI represents the return on a monthly basis.
+ Example: a 10% return in 20 days equals 15.2% ROI for a month).
+-Profit/Loss Column: Asterisk indicates stock price above strike
+ price and put option should expire - not be exercised.  Stock
+ to be exercised assumed sold at current price.(for tracking)
+
+*********
+NEW PICKS
+*********
+Definitions:
+OI  - Open Interest
+CB  - Cost Basis (break-even point if put exercised)
+ROI - Return On Investment
+********************
+Sequenced by Company
+********************
+Stock  Price  Mon Strike Option  Opt   Open  Cost   ROI Opt
+Sym               Price  Symbol  Bid   Intr  Basis  Expired
+
+PTVL   22.50  Feb 15.00  QUT NC  0.81  48    14.19  15.25%
+SCUR   26.00  Feb 20.00  UQU ND  0.56  123   19.44   9.72%
+SDTI   27.63  Feb 17.50  QSD NW  0.56  25    16.94   9.20%
+SMOD   25.38  Feb 22.50  UYQ NX  1.63  91    20.87  18.31%
+SPLN   31.13  Feb 22.50  QSP NX  1.00  40    21.50  13.84%
+SRCM   19.75  Feb 15.00   SQ NC  1.06  2     13.94  21.16%
+VIRS   14.13  Feb 10.00  VQP NB  0.38  58     9.62  11.85%
+WAVO    9.44  Feb  7.50  WKQ NU  0.63  247    6.87  25.02%
+*********************************
+Sequenced by Return on Investment
+*********************************
+Stock  Price  Mon Strike Option  Opt   Open  Cost   ROI Opt
+Sym               Price  Symbol  Bid   Intr  Basis  Expired
+
+WAVO    9.44  Feb  7.50  WKQ NU  0.63  247    6.87  25.02%
+SRCM   19.75  Feb 15.00   SQ NC  1.06  2     13.94  21.16%
+SMOD   25.38  Feb 22.50  UYQ NX  1.63  91    20.87  18.31%
+PTVL   22.50  Feb 15.00  QUT NC  0.81  48    14.19  15.25%
+SPLN   31.13  Feb 22.50  QSP NX  1.00  40    21.50  13.84%
+VIRS   14.13  Feb 10.00  VQP NB  0.38  58     9.62  11.85%
+SCUR   26.00  Feb 20.00  UQU ND  0.56  123   19.44   9.72%
+SDTI   27.63  Feb 17.50  QSD NW  0.56  25    16.94   9.20%
+********************
+Company Descriptions
+********************
+PTVL - Preview Travel  $22.50
+
+PTVL is a provider of branded online travel services for leisure
+and small business travelers. Preview Travel has been in a stage
+I base since October. Recently corrected after a quick doubling
+in price due to the Internet craze. Gaining notice with coverage
+initiated by Friedman Billings and now Warburg Dillon Reid. Good
+bullish potential with stock above 150 dma and support near $15.
+
+FEB  15.00  QUT-NC  BID=3D0.81  OI=3D48  CB=3D14.19  ROI=3D15.25%
+
+Chart =3D http://quote.yahoo.com/q?s=3DPTVL&d=3D3m
+********************************************
+SCUR - Secure Computing  $26.00
+
+Secure Computing Corporation designs, develops, markets and sells
+complete network security solutions, including firewalls, filters,
+authentication and network services. Earnings are due shortly and
+the whisper number is moving higher. SCUR is expected to maintain
+a 30-50% growth rate and now option interest is increasing with
+rumors of a stock split. Paine Webber reiterated "BUY" rating with
+a conservative target of $30.
+
+FEB  20.00  UQU-ND  BID=3D0.56  OI=3D123  CB=3D19.44  ROI=3D9.72%
+
+Chart =3D http://quote.yahoo.com/q?s=3DSCUR&d=3D3m
+********************************************
+SDTI - Security Dynamics  $27.63
+
+SDTI provides enterprise network and data security solutions.
+The recent lawsuits have been forgotten and analyst upgrades
+have had a positive effect. The company started a market trial
+program of higher levels of security for customers like IBM and
+introduced SecurWorld for delivering two-factor authentication.
+A good technical play with Internet bias. Stock price is trading
+above all recent resistance and the current trend is bullish.

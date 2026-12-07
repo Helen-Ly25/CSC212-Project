@@ -1,0 +1,76 @@
+Kam
+ 
+
+Hi Kam,
+ 
+As per our discussions last week, I have attached a trader/book association table for U.S. Gas. If you could get the desks to fill in the appropriate information for the new books, Tara and I will get the data set up in EOL for product selection and testing.
+ 
+Thanks!
+
+Torrey Moorer 
+EnronOnline Product Control Group 
+(713) 853-6218 
+
+ 
+
+The sitara mapping table is saved in the Netco file named CurveMappings.xls
+
+Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.  Once the new database is set up we will get with Russ to have those changed over.
+
+Thanks
+
+KK
+
+Darron,
+
+The curve lists are saved in O:\erms\erms_adm\netco\central\current central/ontario curves.xls
+
+I can help you sort through those if you want help.
+
+KK
+
+No Denver region.  The book was named after the office.  We can change the name and it will be a part of the west.
+
+Mike
+
+Mike,
+
+Will there be a Denver region for Netco?  I have assumed that everything will be considered West but want to make sure before we set up the books.
+
+Thanks
+Kam
+
+Mike,
+
+Will there be a Denver region for Netco?  I have assumed that everything will be considered West but want to make sure before we set up the books.
+
+Thanks
+Kam
+
+Scott,
+
+Yes, my group will be the ones to book the demand charges in sitara.  Can you please contact that regional controller for the charges.  
+
+West-Kam Keiser
+Central-Scott Palmer
+East-Phillip Love
+Texas-O'neal Winfree
+
+Thanks
+Kam
+
+Suzanne,
+
+I was wondering if you had a chance to research the below note.  Furthermore, please note the updated file attached.  There are no changes volumetrically from the last file, but there are some price differences.  Basically, Coral has taken these deficiency charges in their final settlement with Nov-01 prod.  So, the need is to verify the correctness of their claim to these charges.  Please advise on what you might know about this from a scheduling point of view when possible.
+
+Kam,
+
+We talked briefly about this before the holidays.  The price problem we discusses has been cleared up by Coral.  However, I assume that you need to be in the loop to also verify the overall deficiency charges and ultimately approve the creation of demand charges on the appropriate deals.  Please let me know where you stand on this or what might be my next steps in cleaning this up.
+
+Thanks,
+Scott Dozier
+Client Services - Settlements
+Enron Net Works LLC
+office: 713.345.7213
+fax: 713.646.8420
+email: scott.dozier@enron.com

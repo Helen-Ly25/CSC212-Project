@@ -1,0 +1,77 @@
+Following are the deals I changed to the correct time zones, per Will Smith's 
+list:
+
+520330 - forward
+373613 - forward
+359846 - EOL
+353314 - EOL
+352613 - EOL
+349391 - EOL
+349389 - EOL
+349242 - EOL
+330282 - EOL
+300686 - forward
+272524.2 - forward
+220845 - forward
+
+Most of these were just April deals, and it looks like they all suffered from 
+the same incorrect default we ran into before. On the longer term deals I 
+made sure to choose "no" when it asked if I would like to clear all routes 
+for the deal; but let me know if you find anything out of the ordinary.
+
+Thanks,
+Kate
+
+Cara Semperger
+03/26/2001 10:47 AM
+Do you want to look into these, the first one made me nearly wet my pants!  I 
+think I want a deal control professional on this one.............   :)
+
+I'm checking with Chris Foster and Chris Mallory, who are apparently the ones 
+initiating these trades. Both are out of the office right now, so it might be 
+tomorrow before I can get back to you on this. But my guess is that if APX 
+does not want to receive confirms on daily deals, then we don't need to send 
+them. I'll let you know for sure as soon as I talk to the traders.
+
+Thanks,
+Kate
+
+Hey Kate! I received a phone call from a Jim Cross from Automated Power 
+Exchange. Now that we are confirming daily's he mentioned that he did not 
+want to receive dailys per the APX Master Agreement. He told me that all 
+trades are anonimus under the APX agreement and we should not be confirming 
+theses. Examples: #563948 and #563381. Some of the trader doing these trades 
+are Chris Mallory and Les Rawson. Could you ask them is we should continue to 
+confirm these daily's or not?
+
+Thanks
+
+Kimberly
+
+Enron Power Marketing, Inc.
+Kimberly Indelicato Office:713-853-3031
+Trading Support Fax:713-646-2443
+kallen3@enron.com
+
+Done.
+
+Lester Rawson
+03/29/2001 01:28 PM
+Kate,
+
+Heres the Nov. Will batch. Please appove and auto schedule.
+
+11/1 565083, 11/2 565085, 11/3 565088, 11/4 565089,  11/5 565095, 11/6 
+565104, 11/7 565113, 11/10 565114, 11/11 565121, 11/13 565130,  11/14 565143.
+
+Thanks,
+
+Les
+
+564894 - changed to Bloomberg - but it's a buy, not a sale - is this the same 
+deal prebon is missing?
+
+Evelyn Metoyer@ENRON
+03/29/2001 02:25 PM
+AMEREX
+All deals o.k.

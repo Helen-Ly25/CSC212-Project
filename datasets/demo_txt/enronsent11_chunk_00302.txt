@@ -1,0 +1,71 @@
+Tier I and Tier II (only Sta. 90 through
+Sta. 180 affected)      100 MDt/day
+
+South Virginia Lateral Compressor Station 167   144 MDt/day
+
+Tier III (Station 180 through East)     0 MDt/day
+
+Leidy - at Centerville Regulator Station
+(Only deliveries downstream of Centerville
+regulator affected)     OPEN
+
+Linden Regulator Station
+(Located in Union County, New Jersey)   50 MDt/day
+
+Mobile Bay Lateral      162 MDt/day
+
+The above available interruptible transportation service
+refers to deliveries into the affected area that have
+receipts upstream of the bottleneck or affected area.
+
+If you have any questions, please call John McGrath at (713)
+215-2514 or Keith Chernicky at (713) 215-2655.
+
+J. E. McGrath
+Manager
+Operations Planning
+
+ - C.DTF
+
+I just fixed contract B00693026471 again.  This contract ended 10/31/2000.
+
+I moved deal 601925 (sale to South Jersey at Broad Run) from CGAS to Tenn.
+
+Take a look at deal 168996.  I took the expected volumes to 0.  This goes 
+with deal 643761.
+
+	
+	
+
+Effective March 1st, I moved the volumes on deal 377268 (Non NY sale to New 
+Power) to deal 643754 (sale to New Power at WGL on CGAS).  Please correct the 
+hedge information.
+
+I also created deal 643761 (sale to New Power at WGL on CGAS).  I believe 
+this deal is in the index book but does not show up in Sitara.  I believe it 
+was originally a Z6 Non Ny sale to New Power also.
+
+Let me know if you have any questions.
+
+thanks
+
+Effective March 1st, I moved the volumes on deal 377268 (Non NY sale to New 
+Power) to deal 643754 (sale to New Power at WGL on CGAS).  Please correct the 
+hedge information.
+
+I also created deal 643761 (sale to New Power at WGL on CGAS).  I believe 
+this deal is in the index book but does not show up in Sitara.  I believe it 
+was originally a Z6 Non Ny sale to New Power also.
+
+Let me know if you have any questions.
+
+thanks
+
+Have I told you how wonderful you are?  I actually the Gas Daily prices for 
+every day.  If you could just enter them in Column S I would be so gratefull.
+
+I would like to be able to run "Facilitation By Location" with the following 
+criteria
+1.  I want to pick the counterparty or leave it blank.
+2.  I want to enter a date range ==> 02/01/2001 to 02/11/2001
+3.  I want to be able to select one or more pipelines without choosing a desk.

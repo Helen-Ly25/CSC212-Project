@@ -1,0 +1,78 @@
+Please take both of these amounts and add them to the synthetic storage 
+variance section in Economics.  I have added them to my spreadsheet that I am 
+compiling.  Thanks.
+PL
+
+This deal is booked correctly.  The external fee, labeled exchange fee is the 
+.145 cents per mm that we owe them for the exchange.  The confirmation letter 
+is wrong.  The fee per Geoff Storey the trader is .145.  This is also known 
+as a spread fee.  If you have any questions, please feel free to call 3-7376.
+PL
+
+Elizabeth L Hernandez
+12/05/2000 03:09 PM
+You entered these deals in Sitara.  Could you please get with Chuck Jacobs to 
+resolve this issue.  Please see his e mail.
+	
+	
+
+Elizabeth,
+
+Can you check out Deal #'s 411921 (Sale) and 411937 (Purchase)?  Looks like a 
+buy/sell where we sold to Consumers Energy in October (1,000,000 total at 
+5.20) and bought it back from them in November.  Both deals have 0 rates so 
+that's not a problem.  The problem is - there's an exchange fee on both deals 
+of $0.0725.  But it's a negative fee on the sales side and a positive fee on 
+the purchase side.  That means I would owe them a netted amount of $145,000.  
+Is that right??  Should the sale side maybe be positive so the two sides net 
+to 0 - or do we owe them this money??
+Also, the confirmation letter for the sales side mentions a "spread fee" to 
+be paid by Seller (ENA) of $155,000.  Could that $145,000 netted amount be a 
+part of that?  And if so, where's the other $10,000?
+
+So many questions!!  I have copies of the confirms if you need to see them.  
+Let me know...
+
+...Chuck
+
+Elizabeth L Hernandez
+07/21/2000 04:34 PM
+I was able to change the first deal in Sitara, but the other pricing request 
+I did not feel comfortable making any changes.  Would you please look at this 
+pricing issue for Client Services since they need to get it paid on Monday.
+
+Jane S Saladino
+07/21/2000 04:10 PM
+Please correct the following deals:
+
+Enron Canada purchase deal # 121397  Was 4.18427 should be 4.10185  This is 
+due to a Buy/back at Chippawa which reduces our Sithe transport by 
+$70,191.70   I normally book this manually (with Journal entry) but with SAP, 
+it needs to be in Unify and this is the only deal I can book it to.  The 
+Sithe transport is in Canadian dollars and this reduction is in US $.
+
+Also I have the following deals which are scheduled different on our side 
+that Enron Canada and causes me about a $500 out of balance each month.  We 
+have netted this with other out of balances in previous months but with SAP, 
+I can no longer do this. Here is what happens:
+
+ENA Books:  Purchase Deal 290657  for 30,390  MMBTU per day at 
+Michcon.Citygate.GD.M.I.-.005 = $4,125,442.50
+            Sale Deal 290652 for     ( 5,000) MMBTU per day at 
+Michcon.Citygate.GD.M.I.-.0075=    678,375.00
+                                                                              
+  Total          $3,447,067.50
+                                                                        
+Enron Canada Books:
+
+            Sale                  for 20,000 MMBTU per day at 
+Michcon.Citygate.GD.M.I.-.005=   $2,715,000.00
+  Sale                  for  5,390 MMBTU per day at 
+Michcon.Citygate.GD.M.I.     =      732,501.00
+                                                                              
+  Total          $3,447,501.00
+
+I don't know why we book a purchase and sale but it messes up the deal in 
+SAP.  Can we change the ENA sale deal 290652 to posting -.005 and the ENA 
+purchase deal # 290657 tier it for 25,000 at Posting -.005 and balance at 
+posting.  Let me know as soon as possible.  I need to pay this AM on Monday.

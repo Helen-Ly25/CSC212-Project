@@ -1,0 +1,75 @@
+FYI  - we will be running a live simulation on Thursday.  I will give you more details when I know something.
+
+John,
+When you get a chance will you ask Tim if he is aware of this?
+
+Stacey
+
+FYI - Meeting is at 0900 (CST) in ECS06716 - Phone number: 713.584.1109
+
+Everyone,
+
+As we prepare to re-launch the website, we're planning a simulation session for our traders and originators for next week (tentatively Monday).  This session will be similar to the ones we had before the initial launch of EnronOnline.  In brief, the goals are:
+
+Test the integrity/functionality of the system and related processes,
+Get everyone re-acclimated with the system and processes (traders, originators, credit, operations, help desk, et al), and
+Show how the trading system and our processes work to the UBS staff visiting next week.
+
+In order for the simulation to be successful, we will need to ensure that the simulation environment is exactly like the "live" trading environment.  We will need to coordinate with each one of you about what needs to get done to make this possible.  I will be sending out an invite for a meeting tomorrow morning.  Please make sure you attend to discuss what needs to get done on your end (setting up trader/counterparty profiles, credit headroom, etc.), as this simulation has been requested for early next week.  If you have prior commitments, please appoint someone from your group to fill in for you.
+
+Feel free to call me with any questions.
+
+Regards,
+Rahil
+3-3206
+
+Yes - I travel to Portland on a regular basis and access the network from the hotel.  I also I am a member of the 'Emergency Weather Plan' team meaning that I have to simulate my computer at work from home in case my group (Power Risk Management) cannot get to the building.
+
+Stacey White
+
+TD{FONT-SIZE: 10pt; COLOR: black; BACKGROUND-COLOR: white}
+[IMAGE]	 	
+
+Now that you have access to the following applications without requiring VPN access...  Outlook Web Access (email and calendar) PEP XMS (Expense Reporting application)  And, COMING SOON... eHROnline (year-end) Benefits Election (Oct. 29, 2001) Electronic Pay Stubs (year-end), and Much More,  through the ClickAtHome Portal and the Internet, do you still believe you need remote access through VPN from home to Enron networks (must have a valid business reason with supervisor approval and a monthly cost)?   YES NO NOT SURE Please answer this survey from your computer at work, not via Outlook Web Access.  	
+
+I am sorry to be difficult and you can definitely have a meeting without me and fill me in later, but the all-employee meeting is today and I have been asked to be there by Bob.  In addition, I have a work lunch headed by Sally to discuss the all-employee meeting.
+
+Sorry again,
+
+Stacey
+
+good luck
+
+I will be out Wed morning for my citizenship exam.
+
+John
+
+John Postlethwaite
+EPMI-West Power Risk Management
+503-464-7756
+
+Thanks!
+
+Go ahead and decline. She is in San Fran but another guy I talked to said she wanted to pull prices from a database source. That is nothing to do with the M drive.
+
+John
+
+Can you or someone else ask her why she requested m:\common\power Read/Write?
+
+Stacey
+
+I know she is the fundamentals group here, but none of the folders in the path below would be used by her.
+
+John
+
+Why would this person need Read/Write to m:\common\power  I typically only grant access for Write capabilities to Risk.
+
+Stacey
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000069680&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000069680
+Request Create Date : 10/19/01 3:30:04 PM
+Requested For       : maria.van.houten@enron.com
+Resource Name       : \\nahoutrd\houston\pwr\common\common\Power - [Read/Write]
+Resource Type       : Directory

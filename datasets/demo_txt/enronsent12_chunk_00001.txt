@@ -1,0 +1,75 @@
+JRB
+
+I did a buy/sale with EES where EES will give me TCO pool gas and I will give EES TCO pool or CGLF Leach gas.  The volume is 14,288 per day.
+
+The purchase deal is 1068442, at CGAS IF.  This deal will not change.
+
+The sale deal is #1068455, at CGAS IF - .05.  I have 2 meters on this deal, Kimat, let me know if that will be a problem booking the deal in tagg.
+
+Robert, please chat with Rhonda on which contract to use.  We need to use the same Gulf contract all month long.  It would probably be easier for Rhonda if we use the same contract we used this month.
+
+Would you change the desk on deal 1064348 from Gulf2 to East TP1 please?
+
+These are the mid values for the following deals.
+
+Deal		Book			Mid Value
+1065846	TP3 selling to TP1	NX1 + .13
+
+1065497	TCO selling to TP3	NX1 + .08
+
+241639		TCO purch from AEc	NX1 + .08
+219618		TCO sell to AEC	NX1 + .08
+
+Kimat, would you enter deal 1065846 and 1065497 in Tagg please?
+
+Here are the pic's of my little angle.  She's for sale on Ebay for $15,000.00.
+
+ 
+
+http://hometown.aol.com/trogg522/myhomepage/index.html
+
+http://www.growingfamily.com/webnursery/babypage_view.asp?URLID=0U0X1E7K6M
+
+I've been using Scott Goodell's password and ID because mine doesn't work.  Who could I call to get it fixed?
+
+Thanks
+
+TP1 sold 323 day at CGLF IF + .0175 for Oct, deal 1064505, to EES.
+
+Thanks.
+
+Chris --  As we discussed,   I have changed the transport usage tickets for all the  FT  and  IT  contracts  to now have  TP1  as the primary desk effective  October 1st.
+
+Jeanne Wukasch
+ext.  58495
+
+I moved the sale to NYPA at Mamou from TP3 to TP1 effective 10/1/2001.  The old deal number is 815952.  The new deal number is 1063956.
+
+Kimat, I just took the volumes to 0 effective 10/1/2001 on deal 815952.  Should we just delete the lines on the deal ticket for dates after 10/1/2001?
+
+Effective 10/1/2001, the primary desk for transport on TGT will be TP1.
+
+When I look at my position manager for TP3 on 1st-4th, its short by 9189.  TCO is long by 9189 for the same time frame.
+
+Part of the problem is deal 1016655.  I can see that the volumes on the deal for the 1st thru the 4th, but they don't show up in Unify.  These volumes also do not show up on my P&L.  My unaccounted volume on TP3 for September is (36,846  roughly 9189 x 4 days).
+
+TRCO Team,  would you changed the pathed volume in Unify on this deal for the 1st thru the 4th by 1dt please?  I would like to see if that has an impact.
+
+I sold 4,035 dt to the Ontario Desk on NFUL for Sep at +.12 (deal 1016673).
+
+The following deals should be transferred from Brads book to the CNG and East TP3 books at a mid value of NX1 + .1675 for Sep.
+
+Deal		Volume	Book	Comment
+241639		15189	CNG	Purchase from AEC
+219618		6000	CNG	Sale to AEC
+1016655	4037	CNG	CNG sale to TP3
+943082		5152	CNG	Cng sale to TP3
+1016673	4035	TP3	Sale to Ontario
+
+Let me know if you have questions.
+
+thanks
+
+FYI
+
+I moved the sale to NYPA at Mamou from TP3 to TP1 effective 10/1/2001.  The old deal number is 815952.  The new deal number is 1063956.

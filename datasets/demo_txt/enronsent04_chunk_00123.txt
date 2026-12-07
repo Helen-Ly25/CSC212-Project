@@ -1,0 +1,75 @@
+Total MC	 	-253	 -126	 	
+Total NW	 	-263	 -136	 	
+NW-COB	 	
+									
+
+1.  Friday, August 17, and Saturday, August 18 we are 25 MW SHORT at PGE's System for HE 15 thru HE 20.  Note:  This is not the same as being short at the Mid-C.  Purchases to fill this short should be put in the short-term Northwest book.  Buy from whomever and notify PGE Real-Time Merchant of the supply.
+
+2.  Friday, August 17, and Saturday, August 18 we are 45 MW short for HE 1-6 and HE 23-24, and 27 MW short for HE 7-22 to Portland General at the MID-C.  Supplier should be at the Mid-C.  Purchases to fill this short should be put in the short-term Northwest book.  Buy from whomever and notify PGE Real-Time Merchant of the supply.
+
+3.  For Friday, August 17 we have 100 MW for HE 07-23 delivered to Portland General at their system (Puget->BPA->PGE).  This is supply for a schedule we will have going to NCPA at COB (PGE->Enron->PGE Trans->NCPA).  The tags have been built already (30070 for Friday and 30071 for Saturday) and are pending.  You will have to implement them at the appropriate time.  You do not need to notify Puget or BPA.  Just coordinate the schedule between PGE and NCPA.
+
+4.   For Friday, August 18 we have 100 MW for HE 07-22.  Same set up as in (3), only 7-22 instead of 7-23. 
+
+Just a clarification.  The new leg 3 is just for onpeak (correct?), and the premium is $2 total, not in addition to premium of first deal.  Is this correct?
+
+Stewart,
+
+Per our discussion I have changed Modesto basis option deal #520328 to reflect the restructured terms:
+
+* original peak deal (leg 1) deal end date was changed from 9/30/01 to 8/5/01. 
+* new leg 3 was created for 8/6/01-9/30/01.  All terms stay the same except that strike price was changed to $3 and an extra premium was added for $2/MWh for the new leg.
+
+I have also put a note in the comment field requesting the confirm group to send documents to you before sending to counterparty.
+
+Please let me know if you have any questions.
+
+Thanks,
+Fran
+x7973
+
+Thanks, Amy!!!
+
+Sean -
+
+All of your benefits information has been updated.  As you have continued to receive the flex dollars every paycheck but not the deductions, you may see that you have a very small paycheck on 8/15 to make up for your 6/30, 7/15 and 7/31 deductions. 
+
+Sorry for any inconvenience that this may cause!
+
+Amy
+
+They have all been corrected.
+
+Carmen
+
+Yes, I will forward your message to Synhrgy b/c they never received the reversal information and need to remove the term date also.
+
+Thanks, 
+Ginger
+
+Ginger
+
+The following employee termed then didn't and finally never left the company, however the benefits were not reinstated when we reversed the termination.  Can I go in and end date all the Reoccurring Payments IT0014 to 12/31/9999?
+
+Thank You,
+Carmen Chavira
+HR Service Connection Center
+(713)853-0648
+(713)646-8086 fax
+
+Hey,
+
+What about deal 704370 amiga?
+
+I changed the following deal entry errors for the $15 flat Bloomberg Broker Fee.
+These deals were entered as $15/mw instead of flat.
+
+Desk	REG_CD	DEAL_ID	FEE	TOTAL	RATE	
+EPMI-ST-CA	R10	683207	-6000	400	15	
+EPMI-ST-SW	R7	683421	-12000	800	15	
+EPMI-ST-WHOURLY	R10	692805	-2625	175	15	
+EPMI-ST-WHOURLY	R11	697919	-1800	120	15	
+
+hey
+it changes from day to day.  the number that will get you the closest is 503-464-3917.
+so i got back from europe a couple of weeks ago.  went to italy (tuscany), switzerland, france (paris), and amsterdam.  quite cool.  i think now though i'm ready for a beach vacation (hawaii or mexico).  i'm going to go this fall.

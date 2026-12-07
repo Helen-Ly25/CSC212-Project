@@ -1,0 +1,83 @@
+Applicants contend such restrictions ensure no affiliate
+     abuse occurs since PGE will only be able to transact with EPMI at
+
+          5
+           (...continued)
+          62,539 (1997) (GPU); Detroit Edison Company, 80 FERC   61,348 at
+          62,197-98 (1997) (Detroit Edison).  In GPU, the Commission
+          allowed sales from a power marketer to its affiliated traditional
+          public utility at a rate that was no higher than the lowest rate
+          the public utility paid non-affiliates under certain standard
+          supplier agreements.  Accord, First Energy Trading & Power
+          Marketing, Inc., 84 FERC   61,214 at 62,037-38, reh'g denied, 85
+          FERC   61,311 (1998).  Detroit Edison provided that a traditional
+          public utility may sell power to its affiliated power marketer
+          only at a rate that is no lower than the rate it charges non-
+          affiliates; that the utility simultaneously offer through its
+          electronic bulletin board to sell to non-affiliates at the same
+          rate offered to its affiliate; and that all prices charged to the
+          affiliate be simultaneously posted on its electronic bulletin
+          board.  Accord, Jersey Central Power & Light Co., 82 FERC
+          61,023 at 61,071 (1998); Commonwealth Edison Co., 85 FERC
+          61,288 at 62,176-77 (1998).
+               6
+                EPMI Application at 4; PGE Application at 5.
+               7
+                In the case of a Limit Order on EnronOnline, EPMI would
+          know the identity of the customer requesting a price higher or
+          lower than that currently available.  Applications at 3.  While
+          Applicants do not define "Limit Order," the common understanding
+          is that, unlike a market order, which instructs a broker to
+          transact immediately at whatever price is currently available in
+          the marketplace, a limit order instructs a broker to fill the
+          order only if certain conditions are met.  Generally, a limit
+          order may be either a day order, in which case it expires when
+          the market closes if unfilled, or good-until-canceled, in which
+          case the limit order lasts until executed or canceled.
+
+          Docket Nos. ER01-2097-000 -4-
+          and ER01-2103-000
+
+     the posted price (a price that is offered to all market
+     participants) and there will be no transactions in which EPMI
+     knows that PGE is the counter-party before the transaction is
+     finalized.  Thus, Applicants contend that not only will PGE be
+     unable to negotiate special terms with EPMI through EnronOnline,
+     but EPMI will have no discretion to take actions which favor PGE.
+     Applicants further offer that procedures are performed by
+     computer and are not left to the discretion of any affiliate of
+     PGE.  In addition, because the EnronOnline price is posted
+     electronically and is available to all market participants,
+     Applicants state that PGE's customers have the opportunity to
+     transact with EPMI on EnronOnline on the same terms and
+     conditions that are available to PGE.
+
+          Applicants have failed to demonstrate that their proposed
+     restrictions provide the same protections afforded under the
+     Commission's affiliate abuse requirements and conditions (e.g.,
+     protection against PGE buying too high or selling too low in its
+                                           8
+     transactions with its affiliate EPMI).   The thrust of
+     Applicants' argument is that the Commission's affiliate abuse
+     concerns are satisfied by using EnronOnline, a public medium, for
+     selling power between affiliates.  We disagree.  While perhaps
+     faster and easier to use than phone calls, faxes, or letters, an
+     Internet-based platform is just another medium for trade, and
+     speed and ease of use do not dictate that the Commission's
+     affiliate abuse concerns have been satisfied.  There is, for
+     example, no assurance that the posted prices on EnronOnline
+                                        9
+     represent prevailing market prices.
+
+          Applicants contend that, since PGE can transact with EPMI
+     via EnronOnline only at the posted price, there can be no
+     affiliate abuse.  We are not certain, however, that the posted
+     price necessarily represents the market price.  While, on the
+     surface, Enron Online may bear some resemblance to an index or an
+     auction, the posted prices for any product may not be the result
+     of a competitive market of multiple buyers and sellers; in fact,
+     for sales the posted prices represent what EPMI is willing to
+     sell at, and for purchases the posted prices represent what EPMI
+                          10
+     is willing to buy at.    For other transactions through media
+     other than EnronOnline, including other exchanges, EPMI might be

@@ -1,0 +1,74 @@
+Vivian,
+	Have you heard anything back on the time in which they sink up MV90 and MDMA. Also, were you able to find out the password to get into MV90 just in case we have  to go straight to the source. Thanks again for all of your help on these issues.
+
+							Chris Stokley
+
+Here is the data model and data flow diagram for MDMA.  
+
+ << File: MDMA_FLOW_DIAGRAM.ppt >>  << File: MV 90 data Model.ER1 >> 
+
+I am trying to find out if the data from MV90 get interfaced into MDMA on a daily basis
+or not.  If it is done on a daily basis, then I don't think there is a need to go into MV90.
+MV90 will have raw data and will not have gone through validations which are performed
+in MDMA.
+
+Vivian,
+
+	I just wanted to leave you my contact numbers:
+	
+						Cell:    503-807-8959
+					           Work:   503-464-8219
+ 					          Home:   503-625-3541
+
+	I will be flying out tomorrow, but I should be in around 1:00 Pacific Time. Please send me an e-mail on where we stand with being able to get into the MV90 tables. I have Jeff Richter chomping at the bit on this one so it would be a nice if we can get our hands on that data. Thank you very much for your help on this topic.
+
+									   
+
+This e-mail is being sent to users identified as current or past users of <\\eeshou-fs2\retail$> (known to most users as R:\ ) who are not members of the EES Risk Management Group.
+
+In order to facilitate the integration of EES Risk Management into Enron Wholesale services it may be necessary to migrate the information contained in the R: Drive (<\\eeshou-fs2\retail$>) to another server.  We need your help to avoid unnecessary system overhead and also to make sure that no users are denied access to vital data.
+
+If you would please verify and provide the following information:
+
+1) That you are not a member of EES Risk Management.
+
+2) Do you still Access <\\eeshou-fs2\retail$>  ( R:\ )?
+	2a) For What purpose?
+	2b) What folders in this drive do you access? (specific folder names please)
+	2c) Can this information be saved elsewhere?
+
+If you have any questions, please contact
+
+Mike Hern?ndez
+Technical Lead - Risk Management Integration
+(713)853-7740
+
+Chris Stokley        Cell:   503-807-8959
+Murray O'neil        Cell:   503-702-9846
+
+	Hey Bud,
+
+		Just checking in to see how Austin and Ercot are treating you. Do you like your gig, house, work culture etc. I tried to call you but it won't let me through, do you have a new work number. Flying into Houston every week is getting quite old, but is has to be done. 
+
+							Latter
+							 Chris
+
+Tracy,
+	I will stop by on Monday to pick up these documents, I am in Portland all of this week.
+
+						Thanks
+						  Chris
+
+I have documents at my desk EB1106 with your name on it for you to pick up.  I'll be out on vacation next week and people finder does not have a location for you here.
+
+Chris,
+	Here is the info:
+
+ 
+
+Could one of you please take a look at the below e-mail and see if you can answer her questions.
+
+					Chris
+
+	 
+ - EPMI BLK FWD.doc << File: EPMI BLK FWD.doc >>

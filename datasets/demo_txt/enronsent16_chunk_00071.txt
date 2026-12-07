@@ -1,0 +1,77 @@
+Contract    Additional Ticks
+
+Crude Oil    20 ticks
+Natural Gas    50 ticks
+Unleaded Gasoline   50 ticks
+Heating Oil    50 ticks
+
+(C) During the Session, Floor Members, Floor Brokers and their customers ma=
+y=20
+participate in the same manner as trading occurring during the regular RTH=
+=20
+session, except that any order submitted during the RTH session, including=
+=20
+but not limited to resting orders such as stop orders, limit orders and goo=
+d=20
+until cancelled (GTC) orders, will be deemed to have expired as of the end =
+of=20
+RTH for purposes of this Session.  Accordingly, in the event that a market=
+=20
+participant with such an expired order seeks to participate in the Session,=
+ a=20
+new order must be submitted.
+
+(D) Prices for trades executed during the Session shall be reported on publ=
+ic=20
+ticker services as current market prices and trades executed during the=20
+Session shall not be considered in determining any settlement price; and
+
+(E) Floor Members executing trades during the Session shall mark a line=20
+across their trading cards prior to the entry of a Session trade.
+
+Rule 6.57A.  END OF WEEK TRADING SESSION
+
+On the last trading day of the calendar week, and, in any week when an=20
+Exchange holiday falls on a Tuesday, Wednesday or Thursday on the trading d=
+ay=20
+preceding such midweek Exchange holiday, there shall be no post-close tradi=
+ng=20
+session provided on the trading floor pursuant to Rule 6.57.  Instead, on=
+=20
+such dates, an end of week trading session (the =01&End of Week Session'') =
+shall=20
+commence on the trading floor pursuant to this rule and subsequent to the=
+=20
+close.  Except as otherwise provided by the President or the President=01,s=
+=20
+designee for a particular trade date, such End of Week Session shall commen=
+ce=20
+twenty (20) minutes after the close of trading in all futures contracts and=
+=20
+shall continue for a period of  five (5) minutes in all energy and metals=
+=20
+futures contracts, subject to the following conditions:
+
+(A) Trading during the End of Week Session shall be limited to the first=20
+twelve listed delivery months;
+
+(B) Trades occurring during the End of Week Session for a particular contra=
+ct=20
+month of a futures contract shall be executed openly and competitively at a=
+=20
+price within the daily trading range of the applicable contract month for=
+=20
+that futures contract and as further expanded above the daily high and belo=
+w=20
+the daily low only for the contracts listed below provided however that no=
+=20
+such expanded trading range may exceed the price fluctuation limits in effe=
+ct=20
+for the applicable contract as of the end of the RTH session:
+
+Contract    Additional Ticks
+
+Crude Oil    20 ticks
+Natural Gas    50 ticks
+Unleaded Gasoline   50 ticks
+Heating Oil    50 ticks

@@ -1,0 +1,76 @@
+Swaps (Pulp & Paper, Petrochem, Power)
+
+OTC Swaps
+
+The Central Bank regulates swap transactions involving local financial 
+institutions acting either as dealers for their own account or as 
+intermediaries to the contracting parties. When the financial institutions 
+act as intermediaries, the agreements are in fact private agreements 
+negotiated by two non-financial companies, but become subject to the 
+requirements and regulations normally applicable to swaps involving financial 
+institutions. According to regulations currently in force, such swaps can 
+relate to exchange rates, interest rates, gold and price indices.
+
+All of the swap agreements involving financial institutions must be 
+registered with CETIP or with another custody and clearing system authorized 
+by the Central Bank or the CVM (Brazilian SEC). As a matter of practice, the 
+agreements used by the banks that participate in the swap market do not 
+follow a standard form, since normally each bank has a particular sample form 
+with which it feels more comfortable.
+
+Derivatives
+In addition to exchange-traded derivatives and OTC swaps involving financial 
+institutions, there is no legal impediment, in principle, to derivatives 
+transactions being privately negotiated and entered into between two 
+interested parties. As a general rule in Brazil, as long as no specific 
+prohibition is found in the law, parties are free to negotiate agreements 
+that best suit their interests.
+
+International Hedge 
+Central Bank regulations authorize that Brazilian companies enter into 
+transactions abroad, either in exchanges or having a financial institution as 
+their counterpart, to hedge against the fluctuation of interest rates, 
+exchange rates or commodity prices in the international markets. 
+
+Such hedge transactions must refer to payments in foreign currency scheduled 
+to be made by or to the Brazilian company in respect of commercial or 
+financial rights or obligations, or to payments in local currency arising out 
+of certain financial obligations subject to the variation of exchange rates 
+and payments relating to imports, exports or local transactions involving 
+commodities priced according to their valuation in foreign exchanges. The 
+commercial market exchange rates are applicable to foreign exchange 
+agreements referring to remittances of currency in connection with hedge 
+transactions.
+
+When the underlying obligation/right is registered with the Central Bank, the 
+corresponding hedge transaction must be informed to the Central Bank within 
+10 days of its execution. When there is no registration with the Central 
+Bank, the banks executing the foreign exchange agreements relating to the 
+hedge transaction must verify the existence of the obligation/right being 
+hedged.
+
+Examples
+
+Commodity swap between two Brazilian companies:
+As per what has been said above, there is nothing that precludes Enron Brazil 
+of entering into a swap with another Brazilian company regarding any 
+commodity traded by Enron (Pulp, Paper, Petrochem products, Power, Gas). 
+Enron does not need to be a financial institutions to provide swaps 
+transactions. On the other hand, I am not sure yet on the following points: 
+(1) Does such swap agreement should be registered with CETIP or any other 
+clearing system to be valid under Brazilian regulations? (2) What are the 
+taxes involved in a swap?
+
+Commodity swap between a Brazilian company and an offshore company:
+This kind of deal seems to be also available in the Brazilian market and the 
+only difference from example 1 would be the fact that it must be registered 
+with the Central Bank and it would involved transfer of foreign currency.
+
+Commodity swap between two offshore companies but involving Brazilian exports:
+I am not sure if Brazilian regulations would have anything to do with a 
+transaction like this one. I would assume that a Brazilian exporter would 
+sell to their offshore subsidiary and such subsidiary would sell to their end 
+customer. Enron would step in and offer a swap agreement for the offshore 
+subsidiary of the Brazilian company therefore Enron would not have any 
+involvement with Brazilian regulations because it would not be dealing with 
+Brazil.

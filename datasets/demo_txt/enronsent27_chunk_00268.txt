@@ -1,0 +1,77 @@
+suppose the plant produces 5% less that it is supposed to due to design or 
+tech problems (not a FM issue) at commercial hand over.  What happens under 
+the offtake agreements?  Will the banks accept this revenue short fall?  Will 
+we have to create a reserve?  This may be a big issue with the banks for 
+technology reasons and lack of experience in this industry.
+  Under the off-take agreements the project pays market based damages if it 
+does not meet the contracted volume. We believe that the contracted volume 
+that we included in the term sheets though has enough of a cushion for banks 
+and equity holders to bear the risk. We are contracting for contractually 
+guaranteed production under the EPC which is 3% lower than expected. On top 
+of that we are considering LNG production with the richest inlet gas possible 
+(meaning a lower LNG volume). This volume is 5% lower than the guaranteed 
+production with "Normal" or expected feed composition. Combining these two we 
+have a contracted quantity that is 8% lower than the expected production with 
+expected feed. On top of this it is important to note that every single LNG 
+plant in the world ended up with a production capacity that is at least 10% 
+above what was expected (mostly due to EPC Contractors and tech partners 
+making very safe assumptions on guaranteed volumes to avoid LDs). Also the 
+EPC contract being negotiated provides for pretty severe LD in case of 
+production shortfalls that are enough to pay for debt and make equity-holders 
+whole. They don't provide though, for damages payable under off-take 
+contracts (nobody will take this potentially huge exposure on LDs). However, 
+as we explained, we believe that this is a risk that is typically taken by 
+producers and that we have already taken a very conservative assumption in 
+the volume contracted and that should be beard by the Project Co. Banks will 
+most definitely also take a conservative volume assumption, as we already 
+did. 
+
+What happens if plant starts producing less for a few weeks until problem is 
+resolved? what compensation do the offtakers get? do the banks suffer here as 
+well?
+ The term sheet establishes an annual quantity as the only standard to 
+determine failure to deliver by Seller. It also establishes that deliveries 
+should be at rates and intervals that are reasonably constant. The bottom 
+line is that the termsheets do not go into all the detail about timing of 
+defaults and price differentials. It sets, however, a reasonable standard by 
+which if at the end of the year seller did not deliver the full annual 
+quantity and a particular month can be identified where the deficiency occur 
+based on the "reasonable constant deliveries" provision, damages will be 
+payable based on prices during such month. Yes banks suffer here to the 
+extent that the cause of the short fall is not insurable.  Nevertheless, 
+short periods (weeks) of failures to deliver by seller will really not affect 
+the Project Company ability to pay the Banks.  It will have to be some 
+prolonged period for Banks to be affected.   
+
+Under a plant FM issue you may not get BI cover for the first 60 days.  Will 
+the banks accept this or will they want a reserve established.  Is this in 
+your model?
+ We are not sure off what the banks are going to require in this regard 
+(although, we agree that some sort of reserve or LC is to be expected). Our 
+model assumes the cost of an LC for 6 month debt service (which should be 
+plenty). The issue here is if MTM is going to be able to live with the same 
+or longer grace period for damages to kick in under the termsheet and weather 
+damages (not BI) are insurable and to what extent if FM relief is not 
+permitted for MTM reasons. The question that follows is: if damages exceed 
+the insured limits in a FM event that does not relief the project from its 
+obligation to deliver, have the damages have to be senior to debt payments 
+for AA to allow MTM to be permitted? If this is so, are the banks going to be 
+willing to live with this?, probably not.
+
+insert something on planned maintenance timing and scheduling.
+ It is briefly covered in section 9 second paragraph. This will be expended 
+in later drafts once the PA is signed and we are home free with regard to 
+PDVSA.
+
+insert termination section
+ In light of the fact that we will end up being more of an off-taker than an 
+asset owner in this project our lawyers suggest that we will get better 
+protection if early termination is ruled by what is provided under NY law 
+than if we try to right an early termination clause. They point out also that 
+90% of LNG contracts are done in this way, having NY law rule the game. They 
+point out also that from the project point of view banks are very used to and 
+prefer having early termination be ruled by NY law.
+  
+put something in about the buyer willing to accept entering direct agreements 
+for financing requirements?
+ We will

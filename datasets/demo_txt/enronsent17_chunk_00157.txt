@@ -1,0 +1,80 @@
+The glibc program contains a vulnerability in the ld.so module
+that could allow a local user to obtain root access. For
+patches:
+ftp://ftp.linux.tucows.com/pub/distributions/Mandrake/Mandrake/updates
+**********
+
+Red Hat updates usermode packages
+
+Usermode allows the local user to execute reboot and other
+system commands without root privileges. One of those commands
+was to shut the system down. This patch removes that
+functionality.
+Sources for 6.0 and 6.1:
+ftp://updates.redhat.com/6.2/SRPMS/usermode-1.35-1.src.rpm
+ftp://updates.redhat.com/6.2/SRPMS/SysVinit-2.78-5.src.rpm
+
+Source for 6.2:
+ftp://updates.redhat.com/6.2/SRPMS/usermode-1.35-1.src.rpm
+**********
+
+FreeBSD issues a batch of alerts:
+
+Netscape - The company has fixed the Brown Orifice and JPEG
+vulnerabilities. New packages can be downloaded from:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/www/
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/www/
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/www/
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/www/
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-5-current/www/
+
+Mopd - The mopd module is used for rebooting older DEC
+machines. A vulnerability in the package could allow a user to
+execute arbitrary commands as root. For upgrades:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/net/mopd-1.2b.t
+gz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/net/mopd-1.2b.t
+gz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/net/mopd-1.2b.
+tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/net/mopd-1.2b.
+tgz
+ftp://ftp.FreeBSD.org/pub/FrreeBSD/ports/alpha/packages-5current/net/mopd-1.2b
+.tgz
+
+Linux binary problem - FreeBSD is Linux compatible through a
+set of "shadow" binaries. These binaries contain a
+vulnerability that could allow a local user to gain root access
+under certain specific conditions. To download the patch:
+ftp://ftp.freebsd.org/pub/FreeBSD/CERT/patches/SA-00:42/linux.patch
+
+Brouted - According to FreeBSD, The brouted port is incorrectly
+installed setgid kmem, and contains several exploitable buffer
+overflows in command-line arguments. An attacker exploiting
+these to gain kmem privilege can easily upgrade to full root
+access by manipulating kernel memory. For updates:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/net/brouted-1.2
+b.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/net/brouted-1.2
+b.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/net/brouted-1.
+2b.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/net/brouted-1.
+2b.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-5-current/net/brouted-1
+.2b.tgz
+
+Xlockmore - The system is used to lock access to X terminal. A
+problem could allow an attacker to steal the hashed password
+information from memory. For fixes:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/x11/xlockmore-4
+.17.1.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/x11/xlockmore-4
+.17.1.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/x11/xlockmore-
+4.17.1.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/x11/xlockmore-
+4.17.1.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-5-current/x11/xlockmore
+-4.17.1.tgz
+**********

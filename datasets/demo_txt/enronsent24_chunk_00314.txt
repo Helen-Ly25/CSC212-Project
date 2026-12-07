@@ -1,0 +1,75 @@
+EMERSON-US/IM: Map to NG and to OMICRON_5
+
+GDC-CHI./N/BORD: Map to NGI/CHI.GATE and OMICRON_11
+
+GDP-EMERSON: Map to NG and OMICRON_5
+
+IF-MONCHY: Map to NG and OMICRON_5
+
+IF-NGPL/OK-NW: Map to and OMICRON_11
+
+NGPL-IOWA-ILLIN:  Map to NG and OMICROM_11
+
+Let me know when it is done...............
+
+Thanks
+
+Bharat
+
+can you check with IT.  IT looks like Souad's VaR is still way too high.  Thanks.
+PL
+
+I don't think IT got to it on Friday.....
+I'll talk to them again today and get them to do it.
+Bharat
+
+Bharat,
+Can you send me another component VaR on Souad Mahmassani.  It looks like the fix we put in place did not work, her VaR is still over 400K.  Thanks for your help.
+PL
+
+Hey Phillip,
+I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
+Bharat
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+I am headed out to lunch at 1 and will be back by 2:30.  Is that good?
+PL
+
+Phillip,
+
+Do you think you'll have time after lunch today for a little lesson??
+
+Jim
+
+3264b
+
+Will come up in a bit...where do you sit?
+
+thanks for your help.  Due to my lack of a complete understanding of VaR, can you give me a lesson if you find out exactly why.  All I have ever changed are the correlations.  Thanks.
+PL
+
+Will Look itnto it.  Suspect it's curve mappings
+Bharat
+
+I think that the correlations for the points in the Aruba book must be different.  Her position is 5 contracts long in the book and her VaR is $500K.  Is there any way you can tell me the correlations that are being used for the points that she has positions at in that book?  The pub codes are : IF-NNG/VENT, NGI/CHI. GATE, CHI./N/BORDER, NGPL-IOWA0ILLIN,UF-NGPL/OK-NW, NGI/CHI./PEOPLE,NGI/CHI./NIPSCO,ML7/CG.  Any help you can provide would be much appreciated.  Thanks.
+PL
+
+Hey Phillip,
+I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
+Bharat
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+thanks for your help.  Due to my lack of a complete understanding of VaR, can you give me a lesson if you find out exactly why.  All I have ever changed are the correlations.  Thanks.
+PL
+
+Will Look itnto it.  Suspect it's curve mappings
+Bharat
+
+I think that the correlations for the points in the Aruba book must be different.  Her position is 5 contracts long in the book and her VaR is $500K.  Is there any way you can tell me the correlations that are being used for the points that she has positions at in that book?  The pub codes are : IF-NNG/VENT, NGI/CHI. GATE, CHI./N/BORDER, NGPL-IOWA0ILLIN,UF-NGPL/OK-NW, NGI/CHI./PEOPLE,NGI/CHI./NIPSCO,ML7/CG.  Any help you can provide would be much appreciated.  Thanks.
+PL

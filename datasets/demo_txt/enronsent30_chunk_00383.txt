@@ -1,0 +1,78 @@
+Any interest? 
+
+Billy Braddock
+Manager - Enron Power Marketing Inc.
+713-345-7877 (work)
+713-646-4940 (fax)
+713-503-2166 (cell)
+
+We don't need gas at this point, but we should be planning to add this.
+
+No problem.  I will discuss a few requirements with you on wednesday on the detail.
+
+Did you want me to work with gas as well.
+
+Thanks
+Lloyd Will
+
+I believe he has signed.   Confirm with Dana Davis.
+
+Kevin - 
+
+Just checking on the status of Brian Terp - we are showing that he is still open. 
+
+Has he returned his letter or do we owe you any revisions? 
+
+Thanks! 
+Amy 
+
+We need the hourly option to allow for non-GTC sources, but we will deliver into-GTC border hourly.
+
+TEA will let us go hourly 5 times per month and change the source if we go hourly, as long as the source remains a unit on the Ga-ITS.  However, he doesn't want a full 50MW block in the June-Sept period, just 40MW.  The 40MW is actually already at the high end of his range (needs 30-40MW for June-Sep).
+
+Will he let us go hourly at least 5 times per month and change the source if we go hourly.   This essentially would require they provide parking and lending for up 20 MW in the Cal and 40 MW in the June-Sept.   Can we at least get a 50 MW block in the June-Sept period?
+
+An offer from any Scherer unit(s) would work.  He understands the odd lot will demand a premium, but I can't talk him into a round 50MW.  So, 2 pieces of energy: 
+	1)  June-Sep'02, 20MW, 5x16
+	2) Cal'02, 20MW, 5x16
+
+Ask him if Scherer 1,2,3 and/or 4 would work?   Let him know that an odd lot would command a $2.50-3.00/Mwh premium on top   In addition, even if we used Scherer, it would be from any one of the facilities therefore the transmission would need to be able to use any of the Scherer units as a source.
+
+TEA is looking to buy 20MW, 5x16, June-Sep'02, into MEAG.  Also looking to buy 20MW, 5x16, Cal'02, into MEAG.  I told them we may be more willing to offer into GTC.  His response was he would need to know which facility or interface would be the source (I suspect this is so he can reserve ahead to use his network transmission).  
+
+Any interest? 
+
+Billy Braddock
+Manager - Enron Power Marketing Inc.
+713-345-7877 (work)
+713-646-4940 (fax)
+713-503-2166 (cell)
+
+Good luck.
+
+I'M GOING TO SPEND THURSDAY AFTERNOON WORKING WITH DAVE - HONESTLY - NOT ON THE GOLF COURSE.  SO LET''S CANCEL THE MEETING.\
+
+JOHN
+
+I would like ASAP (by new building) a huge wall map with the logical RTO boundaries that has all of the large generators and substations (nodes in LMP) and LSE's territory color coded.
+
+This will become the tour location with a description of the regional markets and the energy hubs within those super regions.   It will also help our traders get accustomed to electrically significant areas whether than NERC regions.
+
+I did not realize we were going to reserve on spreads which create zero net position and almost zero credit risk.   The new forward correlations are 90+% per the var model and it looks like your credit model is still using the old correlations.
+
+Kevin,
+
+I thought we agreed to take these reserves since EOL lacks the pricing capability for longer dated transactions.  If you want we can restrict trading to 36 months on EOL and approve long-dated transactions on a one-off basis to insure our counterparty positions remain somewhat balanced.
+
+Please advise,
+Bill
+
+You and I had agreed to the structure below for '04 and '05 transactions.  We are not taking credit reserves to the extent the trades are offsetting.  Since '04 is rolling off shortly, we should review the EOL needs for East Power and again come to agreement on the pricing structure.  Let me know when you would like to do so.
+
+Ed
+
+	Peak				$0.10 for '04 & '05	(vs $0.17 for '05)
+	Peak Cal Spreads		$0.06
+	Peak Basis			$0.04 (assumed correlation of 95%)
+	Off Peak			$0.03
+	Off Peak (basis or spreads)	$0

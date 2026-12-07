@@ -1,0 +1,75 @@
+Copyright 2001 Southwest Airlines Co. All Rights Reserved.
+
+---
+You are currently subscribed to special-offers1 as: [sthomas@enron.com]
+To unsubscribe, send email to 
+leave-special-offers1-99521519R@mail.southwest.com
+or unsubscribe anytime at http://www.southwest.com/email 
+
+How was Cabo?  I'm sure it was great.
+
+DG
+
+	
+	                           
+	
+
+I have 3 new employees and they are working on the first unit.  My 3 existing 
+employees are working on their second and third.  So far so good.  I think it 
+is good that we have put the responsibility on them to learn the material.  I 
+have not heard of any negative response.  I'll keep you posted.
+
+DG
+
+Jeffrey C Gossett
+02/20/2001 10:23 AM
+Any feedback??
+
+Jeff,
+I was curious to find out how everyone was doing with the training 
+program.    Frank will be following up at your next meeting.   How are the 
+managers and the new hires coming along with the completion of monthly 
+modules?
+Any feedback from them?
+Thanks, 
+hgm
+
+Dawn C Kenne
+02/16/2001 04:43 PM
+This evening, the new improved bridge monitor will be migrated to the EOL 
+production environment.  Several new enhancements were created to make this 
+application more efficient.  Such as:
+
+1.  The bridge will handle 20 messages/second, instead of processing 1 
+message/second.
+2.  The screens will no longer jump around! (Yeah)  You can select and view a 
+transaction without having the screen update with new deals.
+3.  Historical deal query - ability to select and process historical dates 
+very quickly.
+4.  Sorting capability - you can query any of the eight column headers by 
+selecting the column and typing a risk book, trans. id, deal capture system, 
+etc. and it  will filter to that section.
+
+Please forward this e-mail to your groups.  If you have any questions or 
+concerns with the new bridge monitor please contact me at 3-9353 or Tara at 
+3-4523.  We hope this helps, I know it has made our lives easier while 
+testing.  Also, feedback is much appreciated!
+
+Thanks,
+Dawn
+
+Yes
+
+DG
+
+Darla Saucier@ENRON
+02/16/2001 01:53 PM
+I am working on OA for phase II Dec prod.  It looks like there are 
+liquidations on the buy side that equal the variance on the sales side for 
+the above ref counterparty.  Look at NW9561.2 and NX4842.2.  Is it okay to 
+assume that these liquidations belong on the  purchase side.  This is for the 
+west region.
+
+Call if you have questions.
+
+Thanks!

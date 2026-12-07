@@ -1,0 +1,74 @@
+- hotel form.doc
+ - Pink form.doc
+ - marketing.doc
+
+Zimin Lu
+03/31/2000 01:43 PM
+Anjam Ahmad
+03/28/2000 02:08 PM
+Hi Martina & Trena,
+
+I think this is a reasonable smoothing method between the short and long-term 
+models - let me know if you need me to explain it.  I also included the 
+short-term models so this is now a self-standing spreadsheet, but probably 
+still needs cleaning up a bit.
+
+ZIMIN & STINSON:
+
+We agreed on short-term and long-term models for DZCV and PLLU PPI indices in 
+a meeting with Dale and Trena and a simple smoothing is employed to give the 
+results as follows.  Blue and red curves are the proposed DZCV and PLLU PPI 
+index forward curves whilst RPI is the market-derived black curve.
+
+Regards,
+
+Anjam
+x35383
+
+Jim Dyer <Jim.Dyer@bus.utexas.edu> on 03/31/2000 03:11:37 PM
+Vince,
+
+ I appreciate your response to my request for you to speak to my
+class on real options.  I thought you might enjoy the following exchange of
+emails that occurred yesterday.  Perhaps some of these issues could be
+addressed in your talk.
+
+ Jim
+
+Jim:
+
+Your student has raised some difficult questions.  I would recommend Ehud,
+but I thought that the finance people have the answers in cases with
+complete markets and that we rely on the decision science people for cases
+with incomplete markets.
+
+If it would help, I can come in at 6pm after my class in a couple of weeks.
+
+Sheridan
+
+Sheridan Titman
+Department of Finance
+College of Business Administration
+University of Texas
+Austin, Texas 78712-1179
+
+512-232-2787 (phone)
+512-471-5073 (fax)
+
+titman@mail.utexas.edu
+
+Sheridan,
+
+ Which of your classes do you want to miss?  Just kidding.  Actually
+you probably told me that before.  Can you suggest someone else who would be
+a good choice to discuss the use of option theory in the context of
+incomplete markets, and to address some of the types of questions raised in
+the note from the student?
+
+ Jim
+
+Jim:
+
+I teach at the same time as you do.
+
+Sheridan

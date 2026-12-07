@@ -1,0 +1,84 @@
+http://ebusiness.henwoodenergy.com
+
+Login Name: timmyh
+Password: humptydumpty
+
+(Never let Julie Sarnowski set up passwords for you)
+
+This will get you access to multiple Henwood services. 
+The one that gives the plant performance stats is 
+GenReporter, and you navigate it more or less the same 
+way that you use our plant database: dropdown lists 
+subset the plants by region, owner, type, etc. Once you 
+see a list of plants, click on unit name for more data.
+
+Please call if you have problems,
+Tim
+
+Wow!  A long time.  I was out June 5 and came back on July 2.  I thought it was 3 weeks, but it was more.
+
+Sean -
+
+Can you please confirm that dates that you took vacation so that I can have payroll update the specific days?
+
+I thought you started vacation on 6/4 and returned on 7/2, but I am not positive.
+
+Thanks!
+Amy
+
+Here are my comments
+
+1.  I wouldn't agree the caps have hurt liquidity.  In fact, in the Northwe=
+st at least, they have actually increased liquidity.  Any decrease in liqui=
+dity can be attributed primarily to a couple of things (1) uncertainty abou=
+t the level of the cap and (2) when the day-ahead prices trade above the ca=
+p (removing marketers as sellers).
+
+I would propose the following cap timelines.  First of all, I think it's im=
+portant that FERC realize the "spot" market really is two separate markets,=
+ what we call the "day-ahead" cash markets, and "day-of" real-time markets.=
+  The 24-hour designation doesn't dovetail with the current market timeline=
+s and is a source of confusion that can adversely affect liquidity and disp=
+atch of power plants.  For example, day-ahead cash typically trades from 6:=
+00 am to approximately 7:00 am for next day deliveries.  However, on Thursd=
+ays the WSCC OTC market trades for Friday and Saturday deliveries, and on F=
+ridays, we trade for Sunday and Monday (all of this can be adjusted for var=
+ious reasons, but this is the typical schedule).  If we held to the 24-hour=
+ spot cap literally, then Tuesday thru Friday the cap would apply to the da=
+y-ahead market, but would not apply to Saturday and Monday.  This obviously=
+ cannot be an intended consequence.  I recommend the cap timeline be consis=
+tent with the day-ahead WSCC OTC trading timelines.
+
+In addition, there is some question with respect to what cap applies to the=
+ day-ahead market.  What if the forecast calls for much higher temperatures=
+ and it is assured that real-time markets will be trading above the 85% thr=
+eshold?  Assume that stage I, II or even III is a certainty.  It seems prud=
+ent that a higher day-ahead price cap be established (still consistent with=
+ FERC's guidelines).  Why?  Because you would want units prescheduled to ha=
+ve high reserve margins going into real-time, rather than scrambling to dis=
+patch units real-time.  It seems like it would be prudent for some independ=
+ent board to set the day-ahead price cap equal to either the 85% or Stage I=
+ limit prior to trading time.  This board would have to have regional repre=
+sentatives in order to be truly effective.  Establishing the cap does not h=
+ave to be cumbersome or time consuming, in fact, it should be fairly easy.
+
+The cap governing real-time transactions is clear.  However, what isn't cle=
+ar is what happens when the new Stage I cap is actually lower than the exis=
+ting 85% of stage I cap.  For example, during the first couple of days in J=
+uly the real-time cap was operating under the 85% of Stage 1 criteria, appr=
+oximately $92.  The ISO hit a Stage I and Stage II and the price actually f=
+ell to the $70s.  This created uncertainty exactly when it shouldn't happen=
+.  As a result supply was apparently affected in California and the Southwe=
+st for a few hours across the peak.  It seems odd that prices should fall r=
+eal-time as reserve margins decrease.  One could argue this is a good reaso=
+n why caps should be tied to daily gas prices, but assuming that isn't an o=
+ption, I propose something like this:  The DAY BEFORE (around 2200) the CAI=
+SO, or preferably an independent body, would determine the real-time non-St=
+age cap as well as a Stage minimum.  While in a stage I, II, or III the hou=
+rly price would be the HIGHER of the non-stage price cap OR the recalculate=
+d Stage price.  If the Stage I price turned out lower, then the non-stage p=
+rice would be used for that hour, but the recalculated Stage I cap (and cor=
+responding 85% price) would apply for the NEXT operating day, and for day-a=
+head cash trading for the next trade day.  This provides information before=
+ the trading period (enhancing liquidity) and eliminates strange price move=
+ments during real-time.  It also fits the FERC price cap paradigm.

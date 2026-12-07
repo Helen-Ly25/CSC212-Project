@@ -1,0 +1,74 @@
+Not that I can think of
+
+Would you ever have a need to schedule anything for you on this floor?
+
+Dear Clients,
+ 
+You have been identified as a user of the following conference room and/or shared calendar:
+
+EB16C2
+
+This conference room/shared calendar is scheduled to be migrated to Outlook in one week, on Thursday, Oct 4th. If you are still using this conference room/shared calendar, please follow the instructions below to request access to it, using the eRequest system. You will not receive access to the new conference room/shared calendar unless you request it. If you no longer use this conference room/shared calendar, you can simply ignore this message.
+ 
+Once the above conference room/shared calendar is migrated to Outlook, access to the old Notes conference room/shared calendars will be set to read only for a period of one month. At the end of the one month period, these conference roome/shared Calendare will be deleted from the Notes servers and will only be accessible from Outlook.
+ 
+If you experience problems with the conference room/shared calendar after it is migrated, please contact the Resolution Center at X31411.
+ 
+Thank you for you cooperation,
+ 
+Sincerely,
+ 
+Outlook Migration Team
+ 
+ 
+Instructions for requesting access to New Outlook conference rooms/shared calendars:
+ 
+1.	Open Internet Explorer and connect to 'itcentral.enron.com' 
+2.	Login as yourself using your NT Login ID and Password 
+3.	Click on 'Update Account' 
+4.	Verify your email address is selected, or enter it if it is the first time you send an erequest. 
+5.	Click 'OK' 
+6.	Choose 'Conference Room Administration' 
+7.	Region must be 'Houston' 
+8.	In the Conference Room box, enter the name of the conference room cited above 
+9.	click 'Add' 
+10.	Click Continue 
+11.	Verify the info you entered and click submit.
+
+yes - let it rip
+
+Is this the way you want it to go out?  Thank you
+ 
+ 
+Below is the 2001 schedule for the Houston Aeros.  These tickets will be available on a priority basis for customer entertainment .
+ 
+Customer Entertainment
+If you have specific plans to entertain a customer, you can reserve the tickets for any upcoming game by e-mailing  me with your game selection, company and customer name.
+ 
+Personal Use
+Tickets for personal use will be distributed periodically for games that have not been reserved for business use.  I will  periodically e-mail  a list of  the available games.  These tickets will be distributed on a first come, first serve basis  following the email notice.   Reservations for personal usage will not be accepted in advance of the email notice.  Also, please keep in mind that tickets may be recalled if a business necessity arises. 
+ 
+ Please give me a call if you have any questions.
+ 
+Thank you,
+Ricki Winters 
+Assistant to Shelley Corman 
+ETS Gas Logistics 
+(713) 853-5754 
+ECN4107 
+ 
+
+I agree. Elizabeth is making these changes.
+Mary Kay asked me to relay the following comments.  Elizabeth suggested I put them in an E-mail so that the Houston group could discuss sat 3:30.
+
+1.  Item #1 PDT record (roughly page 109)
+On TI contract #26849 for 8/18/2001-8/20/2001, report shows scheduled & delivered  volume of 1068 with NO nominated volume.
+Elizabeth suspects that this was manually scheduled overrun.  
+If that is the case, Mary Kay recommends that you make the Nominated column match the volume in the Scheduled column.
+
+2.  Item #3 Footnote #3
+Mary Kay suggested the following wording.  Do you agree that this describes what happened?
+She is assuming that this was still related to the Force Majeur with Gallup being down, since Operating Capacity went down
+from 8/19 to 8/20 then back up on 8/21.
+
+"After operating for a day under the Force Majeure, physical mainline capacity was adjusted based on operating conditions."

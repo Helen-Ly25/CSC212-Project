@@ -1,0 +1,83 @@
+Thanks,
+Brenda
+10/18/2000 11:10 AM
+Brenda Flores-Cuellar
+Brenda Flores-Cuellar
+Brenda Flores-Cuellar
+10/18/2000 11:10 AM
+10/18/2000 11:10 AM
+We would like to invite you all to join us at our second CommodityLogic 
+off-site Team Building.  Our objective is to welcome all the new team members 
+to our group.  Please join us October 26th at:
+
+Kenneally's
+ 2111  S. Shepherd Drive
+(713) 630-0486
+
+beginning at 5:30pm
+
+If you have any questions, please feel free to contact Maria x35586 or Brenda 
+x31914.
+
+Trena,
+
+3:00 PM is fine.
+
+Patti
+
+Trena McFarland@ENRON
+10/18/2000 09:22 AM
+could I make this 3.00 if possible?
+
+Thanks
+Trena
+
+In cleaning up e:mails, I ran across this one that I had not yet read.  Has 
+James called and talke with you about Enpower?  Are his concerns in the memo 
+accurate?  Let me know.  --Sally 
+Fernley Dyson
+11/29/2000 02:54 AM
+Just a heads-up - a long-winded email, but please see highlighted paragraphs. 
+I find it hard to believe the scenario portrayed here, but stranger things 
+have happened - will keep you posted.
+James New
+28/11/2000 13:42
+As you know for some time we have been trying to get the Continental Power 
+traders to increase the volatilities they use for valuing their option 
+portfolio and for use in calculating their VAR as it has been obvious that 
+the market  has become more volatile but this was not being reflected in 
+their mark.
+
+In looking at the impacts of this, various other issues came to light. 
+Firstly it raised issues over the correlation matrix used in the VAR model as 
+this was way out of date. We have worked with Jitendra and have now put in a 
+matrix that both the traders, risk and RAC are happy with. Secondly, as you 
+may be aware, in Portcalc swaptions currently use the volatility input on the 
+deal ticket and not off any volatility curve. 
+
+The current portfolio is 90% swaptions and so this represents a serious issue 
+for us in that it is not practical to manually change all the volatilities at 
+the deal ticket level every time the implied voaltilities change. We cannot 
+use the option functionality as this only values hourly or daily exercise 
+options and not fixed expiry swaptions or options. We also have not found any 
+way in Portcalc of valuing Asian options so we are having to 'force' in the 
+few we have. We have had the Houston based Portcalc IT team work on a 'new' 
+piece of swaption valuation code but currently it contains a number of 
+worrying bugs. These are primarily that the proposed code does not take the 
+correct underlying forward price and uses the volatility of (approximating) 
+the last day of the underlying rather than the implied volatility of the  
+underlying. 
+
+They are currently being hampered in that they do not have any IT personnel 
+who have sufficient option knowledge (I understand that the two most 
+experienced coders resigned to go to another Houston based energy company). 
+This is extremely worrying and I find it hard to believe that the whole of 
+Enron's power business is having to use the methodology of inputting the 
+volatility at the deal ticket level. This will almost certainly mean that 
+different volatilities are being used in the VAR as are being used to value 
+the swaption portfolio globally. As well as these issues we have concerns 
+over the use and accuracy of the smile adjustment in Portcalc (worryingly it 
+does not seem that you can 'switch' this off). Briefly it seems that Portcalc 
+calculates the delta used to adjust the volatility by comparing the strike 
+price to the forward price of the last day of the underlying rather than the 
+forward price of the underlying itself.

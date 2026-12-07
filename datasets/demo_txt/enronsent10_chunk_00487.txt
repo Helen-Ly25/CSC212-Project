@@ -1,0 +1,74 @@
+However, they thought I might be talking about the TW compressor monetizati=
+on=20
+project...and even though I denied it...that is what they were thinking whe=
+n=20
+they did the research.   To make a long story short, they indicate that=20
+straight line amortization of the total contract payments is the way it=20
+should be booked unless there are circumstances to the contrary that would=
+=20
+indicate a different allocation over time. =20
+
+I don't believe we'll be able to get any good feedback from them on the=20
+chokepoint issue.  It boils down to how blatantly you want to skew the=20
+payments and whether they or FERC compliance auditors ever stumble across i=
+t=20
+in an audit.  If Accounting is not aware of such a contract with skewed=20
+payments, then we would not be in a position to accrue expense on an=20
+appropriate straight line basis over the life of the contract. =20
+
+As to the issue of whether or not ENA should be a party to the transaction,=
+ I=20
+did not seek AA advice on this issue, but I do believe that use of ENA as t=
+he=20
+counterparty would double the chances for having the issue brought up in an=
+=20
+AA audit, since the issue could also surface in conjunction with AA's audit=
+=20
+of ENA.
+
+Heather Mueck
+01/25/2000 07:23 PM
+Bob -
+
+I left you a brief message on this, so I thought I'd send you a copy of the=
+=20
+guidance I was referring to.  In a nut shell, there is no pain threshold fo=
+r=20
+front end or back end loading the payments under a contract.  Generally, we=
+=20
+believe you would need to straight line the expense but I can't say for=20
+certain without the details.
+
+The below is from AA Interpretations and Examples "Accounting for Leases,=
+=20
+Interpretations of FASB Statements 13, 27, 28, and 98" - I've bolded the=20
+applicable section.  Call me if you have any additional questions.=20
+=20
+
+AA Interpretations and Examples\05. Leases
+       Accounting for Leases, Interpretations of FASB Statements 13, 27, 28=
+=20
+and 98
+
+1-12. Facility Management Arrangements
+In a typical facilities management arrangement, the vendor purchases from a=
+=20
+company ("customer") its existing data processing equipment and hires all o=
+r=20
+some of the customer's data processing personnel. The vendor is then engage=
+d=20
+to provide information technology services to the customer for an extended=
+=20
+period of time (typically 5 to 10 years).
+
+Company's Obligation Under the Service Contract
+Obligations under executory agreements that are contingent upon services to=
+=20
+be rendered in the future are not liabilities and should not be recorded=20
+except to the extent losses are inherent in such commitments. No liability=
+=20
+should be recognized for a customer's future obligation under an informatio=
+n=20
+technology services contract unless it becomes probable that the customer=
+=20
+will incur a penalty or loss from termination of the contract.

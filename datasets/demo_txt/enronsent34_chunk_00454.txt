@@ -1,0 +1,77 @@
+A meeting on this subject would be beneficial to many making decisions today.  Please let me know when and where the meeting will be held if it is in fact organized.
+ 
+Thank you,
+Susan Scott
+ext. 31455
+
+A 10:00 am meeting has be tentatively scheduled for you Tuesday, location to be confirmed, to discuss the Analyst & Associate Program as it relates to UBS.
+ 
+ 
+Kind regards,
+ 
+
+Karen Buckley<?xml:namespace prefix = o ns = "urn:schemas-microsoft-com:office:office" />
+
+Human Resources
+
+Tel: 713 345 4667
+
+ 
+
+ 
+
+Hi Julie,
+
+Sorry to be a pest of late.  I was hoping you might have an opportunity to talk this morning.  There are some deadlines I am facing currently that make it that much more beneficial for me to talk to you sooner rather that later.  If you could let me know if there is a time before 10:00 PST that would be a good time to talk I would really appreciate it.
+
+Thanks,
+Susan Scott
+
+Julie,
+
+I've been given a bit of a reprieve on the deadline.  So, if you could get back to me sometime before this afternoon that would be very helpful.
+
+Thanks,
+Susan
+
+Hi John,
+
+I've been trying to get a hold of Julie this morning, but am not certain if she is in the office today.  My current situation has become somewhat interesting over the last several days and I was hoping to be able to talk over some things with her.  If Julie is in fact out of the office today would you mind if we talked at some point.  I'm under some deadlines around here and would be very grateful to have an opportunity to discuss things with Julie or yourself.
+
+Thank you,
+Susan Scott
+
+Hi John,
+
+I've been trying to get a hold of Julie this morning, but am not certain if
+she is in the office today.  My current situation has become somewhat
+interesting over the last several days and I was hoping to be able to talk
+over some things with her.  If Julie is in fact out of the office today
+would you mind if we talked at some point.  I'm under some deadlines around
+here and would be very grateful to have an opportunity to discuss things
+with Julie or yourself.
+
+Thank you,
+Susan Scott
+
+I believe this was intended for the other Susan Scott...I'm with Nat Gas tr=
+ading.
+
+Thanks
+
+Mike,
+
+I see in your emails below that you are indicating that the allocation proc=
+ess does not comply with the tariff. The allocation process I do not think =
+is the problem. It is the way the rates are used today for PNR. Today, the =
+only rates I think that are loaded in CBS are the posted rates and the tari=
+ff rates. If you want the rate to carry through at the contract level for t=
+he range of dates of the specific deal, then the rates must be loaded that =
+way in CBS for each PNR deal that is granted prior to the timely allocation=
+ process. If the allocation does not find a contract specific rate, then it=
+ looks for the next level which is your posted rates, if no posted rates ar=
+e found, then it looks for tariff rates on PNR. It sounds like to me that T=
+W will need to implement specific deal sheets and calculate the specific ra=
+tes for each deal sheet on a daily basis & load the total specific contract=
+ deal rate in CBS.  Please let me know if there are other problems in the a=
+llocation process itself.

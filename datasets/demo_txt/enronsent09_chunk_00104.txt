@@ -1,0 +1,75 @@
+Some pipelines do not allow us to change counterparties after there is 
+feedback - I assume for the same reasons
+we had this rule - it used to blow up our old scheduling systems 
+(pre-UNIFY).  Some pipelines will require a new 
+deal and we will have to zero out the old deal.
+
+Before you make the change - make sure the logistics person is aware - just 
+in case it causes problems with their
+pipeline.   Sorry - I don't know which pipes these are - you will have to ask 
+the UNIFY team.
+
+There is one rule still in place - you can change from ENA-IM East to ENA-IM 
+Market East - but not from 
+ENA-IM Texas to HPLC-IM HPLC - when changing business units - they must be 
+the same legal entity. 
+"Warning - not the same legal entity"
+
+Also - beware of making contract and counterparty changes to Service deals 
+(Transport Capacity, Storage, Cash Out).
+Once the deal is invalidated - there are no rules.  Don't forget - the items 
+were locked down for a reason.
+ If you invalidate a service deal - and change the previously locked down 
+data that was validated - and someone used these
+deals in UNIFY - it is highly likely that the UNIFY deals and paths created 
+using these deals will get corrupted.  Always check 
+with someone from UNIFY to make sure no one used these deals for anything in 
+UNIFY.
+
+With the release that was put out Tuesday evening, Deal Validation should be 
+able to change the counterparty on deals where the volume is something other 
+than expected (e.g. confirmed, nominated, scheduled, etc.).  
+
+In addition, this release will also capture "near-time" the contract changes 
+that are made in global.  This means that need for server bounces will not be 
+necessary.
+
+ New/Changes to contracts will show up without having to get out of deal 
+manager.
+ New Counterparties, and new/changes to facilities will require getting out 
+of all active Sitara apps (except for launch pad).  
+  Once out of all apps, start a new app - the respective information that you 
+are looking for will appear.
+
+I mention "near-time" because we are constrained by the amount of time it 
+takes for the change in Global data to trigger an alert for Sitara who then 
+updates its information
+
+SRM (x33548)
+
+Cyndie Balfour-Flanagan@ENRON
+04/04/2000 03:41 PM
+The following changes will be made in the Global Contracts database due to 
+receipt of executed Consent to Assignment for the following contracts:
+
+Current Counterparty Name   Contract Type  Contract #   'New' Counterparty 
+Name
+CES - Commonwealth Energy Services  GISB   96029892  Commonwealth Energy 
+Services
+
+CES - Samuel Gary Jr. & Associates, Inc  GISB   96029302  Samuel Gary Jr. & 
+Associates
+
+CES - South Jersey Gas Company  GISB   96029143  South Jersey Gas Company
+
+CP name change and Contract Type correction (Contract Type different than 
+that provided by CES)
+Per CES
+CES - Southwest Gas Corporation  1/1/98 GISB  96029146
+
+Per Contract File
+CES - Southwest Gas Corporation  04/14/93 Master Purchase/Sale Interruptible 
+(will edit Global #96029146)
+&
+CES - Southwest Gas Corporation  12/01/94 Master Sale Firm   (created new 
+Global record to accommodate this K, #96037402)

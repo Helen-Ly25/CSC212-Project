@@ -1,0 +1,84 @@
+AMEREX WEST
+
+Dianna Scholtes
+deal 572245
+Amerex shows term as BOM we have in as 4/6-4/7
+
+Thanks for the clarification (Mike was a little off!) - we've killed 571801 
+and restored 571920.
+
+Kate
+
+Evelyn Metoyer@ENRON
+04/05/2001 02:42 PM
+571801 is the deal that is not good.  It is for Cal'02.  
+571920 for Cal'03 is a good deal and it was verbaled
+
+   Kate Symes @ ECT                04/05/2001 04:29 PM
+
+PREBON
+571801 was a duplicate of another sale to EES - Mike killed the duplicate 
+(#571920) and kept this deal
+
+AMEREX
+572245 - changed to BOM (4/9 - 4/30)
+
+Evelyn Metoyer@ENRON
+04/05/2001 02:25 PM
+BLOOMBERG
+No Errors
+
+PREBON WEST
+
+Mike Swerzbin
+DEAL 571801
+Prebon does not recognize
+
+AMEREX WEST
+
+Dianna Scholtes
+deal 572245
+Amerex shows term as BOM we have in as 4/6-4/7
+
+Mike did a deal with these terms but a price of 380 - deal is #571917. But he 
+said a price like $292.50 doesn't sound right for Sept. - possibly May?
+
+Evelyn Metoyer@ENRON
+04/05/2001 03:03 PM
+Amerex is showing a deal on their checkout I did not verbal
+
+Enron buys from Aquila Sept. 01 PV 25 mw peak hrs at $292.50
+
+Yep - the trade's there all right. I just talked to Mike again and he said 
+he'd love to take the trade, but he's sure it's an error. To avoid any 
+confusion later, and because he's already left the office for today, let's 
+have Mike talk to his Amerex broker tomorrow morning and clear this up. He 
+just might get a sweet deal out of it!
+
+Kate
+
+Evelyn Metoyer@ENRON
+04/05/2001 03:19 PM
+This is what amerex is showing and this is what I have confirmed.
+
+   Kate Symes @ ECT                04/05/2001 04:59 PM
+
+Mike did a deal with these terms but a price of 380 - deal is #571917. But he 
+said a price like $292.50 doesn't sound right for Sept. - possibly May?
+
+Evelyn Metoyer@ENRON
+04/05/2001 03:03 PM
+Amerex is showing a deal on their checkout I did not verbal
+
+Enron buys from Aquila Sept. 01 PV 25 mw peak hrs at $292.50
+
+This morning I was notified by Confirms in Houston that one of the deal 
+changes I made last night didn't come through on their side. If you refer to 
+the Deal Correction Report from yesterday, Mike Swerzbin did a deal with EES 
+for Cal'03 that he mistakenly entered twice, once for Cal'03 (571920) and 
+once for Cal'02 (571801). He killed 571920 and kept 571801, but the trade was 
+actually for Cal'03. (Is everyone still with me?) So I restored 571920 and 
+killed 571801 to reverse what he had done. But in my rush just before your 
+calc last night I neglected to look at the volumes of the deal I was 
+restoring, which incidently had been zeroed out, thus leaving Mike with no 
+value for either of the deals.

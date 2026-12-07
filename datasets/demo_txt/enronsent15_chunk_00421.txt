@@ -1,0 +1,79 @@
+Tana,
+
+I am assembling infomation for an NDA with a company in Japan (Itochu).  Is 
+there anything special that I need to know about when the NDA is more 
+international?  
+
+Thanks
+
+	Walter Guidroz@ENRON
+	01/05/2001 12:53 PM
+		 
+
+We have a Counterparty on the 1/5/01 List, Accenture LLP that we need to 
+approve immediately.  Can you let me know ASAP whether you have any problems 
+with this counterparty.
+
+The above counterparty is approved for all products, except physical power 
+(and the usual!).
+
+At the request of Dave Samuels, I am attaching our proposed form of 
+Non-Disclosure Agreement.  If the agreement meets with your approval, please 
+return a copy to me via fax no. (713) 646-3490.  If you have any comments or 
+questions you would like to discuss, please do not hesitate to call me at 
+(713) 853-3399.
+
+	exchangeinfo@nymex.com
+	01/08/2001 02:09 PM
+		 
+Notice No. 01-10
+January 8, 2001
+
+TO:        ALL NYMEX MEMBERS AND MEMBER FIRMS
+ALL NYMEX CLEARING FIRMS
+ALL NYMEX OPERATIONS MANAGERS
+
+FROM:     Neal Wolkoff
+          Executive Vice President
+
+SUBJECT:     MARGIN RATE CHANGE FOR BACK MONTH CONTRACTS
+
+Effective Date:    Monday, January 8, 2001 (close of business).
+
+Futures Contract:  Henry Hub Natural Gas.
+
+Contract Months: April 2001 and all Subsequent Contract Months.
+
+Rate Change:
+
+NYMEX Division Margins for the April 2001 Contract and all Subsequent
+Henry Hub Natural Gas Futures Contracts
+
+Effective Date:    Monday, January 8, 2001 (close of business)
+
+Clearing Member (Maintenance Margin):            Old:  $7,000  New:  $5,000
+
+Member Customer (Initial Margin):                Old:  $7,700  New:  $5,500
+
+Non-Member Customer (Initial Margin):            Old:  $9,450  New:  $6,750
+
+Current systems calculate the margin requirement for spread positions by 
+first determining the "Scan Risk" and then multiplying the number of spreads 
+by a rate set by the Exchange.  Scan Risk is determined by netting the 
+outright margin required for each leg of a spread.
+
+Because there is a difference between the outright margin required for the 
+February 2001 and March 2001 delivery months and other months, each spread 
+which includes one leg in either the February 2001or March 2001 delivery 
+months will have its requirement (at the clearing member rates) calculated at 
+$11,500 starting on Monday, January 8, 2001.  This figure is determined as 
+follows:
+
+Example at Clearing Member Rates
+
+One Long February 2001 or March 2001 NG    (1 x $14,000)   =        $14,000
+One Short April 2001 - January 2004 NG       (1 x $5,000)    =   -     $  
+5,000
+Net Scan Risk                         ($14,000-$5,000) =        $  9,000
+Spread Rate                          (1x $2,500)     =   +     $  2,500
+Total Requirement                                 =        $11,500

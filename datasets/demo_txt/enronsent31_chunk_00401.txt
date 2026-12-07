@@ -1,0 +1,75 @@
+To use this latest version of the Add-In:
+
+Close all instances of Excel.
+Detach the attached websave2.xla file into the Microsoft Office's Library 
+directory.  Usually this is C:\Program Files\Microsoft Office\Office\Library
+Launch Excel.
+Under the Tools menu selection, select Add-Ins...
+In the "Add-Ins available" list, look for "Websave."  If present, uncheck 
+it.  This is the old version of the add-in.
+There should be a "Websave2" in the list.  This is the current version of the 
+add-in.  Check it and click the OK button.
+
+I've also attached a workbook containing a buttons for the new reports that 
+you can copy and paste into your production workbooks.  
+
+Here are the named range values and the sheet names for the reports:
+
+Named Range	Sheet Name
+nr_NGFixPB  	Natural Gas Net Fixed
+nr_EmSum  	Emissions Summary
+nr_PPPL  	Pulp & Paper P&L
+nr_PPPos  	Pulp & Paper Position
+nr_PPPrice  	Pulp & Paper Price
+
+Robin Rodrigue
+10/13/2000 09:03 AM
+For those tired of the usual "friend" poems, a touch of truth!
+
+When you are sad,.............I will get you drunk and help you plot revenge
+against the scum sucking bastard who made you sad.
+When you are scared,.........I will laugh at you and tease you about it
+every chance I get.
+When you are worried,.........I will tell you how much worse it could be and
+to quit complaining.
+When you are confused,........I will use little words to explain it to your
+dumb butt.
+When you are sick.........I will hold your hair while you pay homage to the
+porcelain god.
+When you fall......I will point and laugh at your clumsy butt.
+This is my oath...............I pledge this till the end.
+Why you may ask?...............Because you're my friend.
+
+Hope it made you laugh - but you know I got your back!!!!!!!!
+
+Chris,
+
+Here is our explanation of the 5 Day loss violation.  Let me know if you need 
+any more information.
+
+Due to a forecast for mild November weather, futures prices have fallen 
+sharply over the last five days.   Nymex futures prices have fallen a total 
+of $0.68 over the last five days.  The Gas desk's loss is primarily driven by 
+a long price position held by the Financial desk, which averaged 7, 295 
+contracts over the same period.
+
+Robin
+
+Done.
+
+Janie Aguayo
+10/19/2000 11:06 AM
+Pleasen rebook to Nicor Enerchange, LLC, per Credit Rpt.
+
+Thank you - Janie
+
+Are we still on for lunch?
+
+Something is definitely wrong with that man!!!   Why do you always get him 
+started?
+
+You probably know the times that will be good for me better than I do.  As 
+for day of the week, I'd rather the first half of the week, nothing after 
+Wed.  
+
+RR

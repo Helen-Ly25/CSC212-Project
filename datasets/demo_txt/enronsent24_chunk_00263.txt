@@ -1,0 +1,86 @@
+The only books that should still have deals in them, other than NG-Price, will be 
+
+Intra-Ont-Cad		all canadian gas daily deals
+NGPR-Can
+Oil-NG-Spec
+Ft-Ont-Central		all consolidated price/basis deals
+
+these books will still have to be calculated after today.
+
+All counterparty deals were moved over the weekend but any remaining desk to desk deals were not touched.  We need to move those ourselves today.
+All others need to be calculated and officialized one more time today then inactivated on the Rac website for tomorrow.
+
+KK
+
+The report named: EMW Positions <http://trv.corp.enron.com/linkFromExcel.asp?report_cd=33&report_name=EMW+Positions&category_cd=9&category_name=EMW&toc_hide=1&sTV1=9&TV1Exp=Y&current_efct_date=10/29/2001>, published as of 10/29/2001 is now available for viewing on the website.
+
+(Revision: 2)
+
+The report named: EMW Positions <http://trv.corp.enron.com/linkFromExcel.asp?report_cd=33&report_name=EMW+Positions&category_cd=9&category_name=EMW&toc_hide=1&sTV1=9&TV1Exp=Y&current_efct_date=10/29/2001>, published as of 10/29/2001 is now available for viewing on the website.
+
+look at slide #20.
+PL
+ 
+
+ 
+
+ 
+
+here are the values:
+04/01 - $110,658
+05/01 - $114,347
+06/01 - $176,846
+07/01 - $114,346
+
+Thanks.
+PL
+
+There are rumors around here that all the employees going to the new company - UBS Energy will be taken off of the Enron servers tomorrow.  If this is true, I do not know what or when my email service at work will be back up.  Please send in the mean time any emails to plove@houston.rr.com.  Thanks.  Hope all of you are doing well.
+PL
+
+please do ASAP.
+PL
+ 
+Hey Phillip,
+ 
+Can you please have someone flip these deals today?
+ 
+FT-CENT
+ 
+Deal No.   	
+Y19194.1  	
+Y21468.1  	
+Y21468.2  	
+Y27138.1  	
+Y27138.2  	
+Y27273.1  	
+Y27725.1  	
+Y47155.1  	
+Y49576.1  	
+Y52758.1  	
+Y52758.2  	
+Y53392.1  	
+Y56668.1  	
+Y58869.1  	
+Y64887.1  	
+Y70216.1  	
+Y72571.1  	
+Y72579.1  	
+Y74345.1  	
+Y75698.1  	
+YD4711.1  	
+YD4711.2  	
+YD4999.1  	
+YD4999.2  	
+YE2067.1  	
+YE2070.1  	
+YE2133.1  	
+YE2134.1  	
+YE4324.1  	
+YE4324.2  	
+YE8508.1  	
+YE8508.2  	
+YE9819.1  	
+YE9819.2  	
+YF0398.1  	
+YF0398.2

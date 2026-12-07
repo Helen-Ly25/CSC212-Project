@@ -1,0 +1,75 @@
+We also remind you of the international convention ongoing in Washington at the same time as our meetings, and the need to make hotel reservations as soon as possible. No rooms remain at the Grand Hyatt.
+ 
+It is still possible to reserve a room in the CAEM block at the nearby Wyndham Hotel (see below). Just inform the Wyndham staff that you are part of the Center for the Advancement of Energy Markets group when requesting a reservation. If you should decide to arrange lodging at a different hotel, please do so quickly as there is limited availability in all surrounding hotels.
+ 
+If you have any questions or require any assistance at all, please contact Hope Duncan at 202.739.0134 or Jeff Mangold at 703.729.2710. We are looking forward to seeing you on September 12.
+ 
+Information on the DISCO of the Future Forum, as well as our recently released report on gas deregulation, can be found on our newly redesigned website, www.caem.org << File: www.caem.org >> 
+ 
+Hotel Information:
+ 
+Grand Hyatt Hotel
+1000 H Street NW
+Washington DC 20001
+Phone: 202.582.1234 or 1.800.233.1234
+Fax: 202.637.4781
+Website: http://washington.hyatt.com/wasgh/index.html << File: http://washington.hyatt.com/wasgh/index.html >> 
+ 
+Wyndham WashingtonDC
+1400 M Street NW
+Washington, DC 20005
+Phone: 202.429.1700 or 1.877.999.3223
+Fax: 202.785.0786
+Website: http://www.wyndham.com/Washington_DC/default.cfm << File: http://www.wyndham.com/Washington_DC/default.cfm >> 
+ 
+ 
+ - image001.gif << File: image001.gif >> 
+ - image002.jpg << File: image002.jpg >> 
+
+Any way to work on (1) moving to 4/1/02?
+
+Jim
+
+The following is a summary of the Direct Access provisions in the bill language released this afternoon reflecting the deal that Davis cut with Assembly.  Things are very fluid and these provisions could change significantly. 
+
+I was just informed by the large business customers that they just met with the Davis' and Hertzberg's staff and the staff have agreed to amend the DA provisions to make them considerably more favorable for customers and suppliers.  They also said that favorable provisions with respect to self-gen would also be added to the bill. They said that these new amendments could come out as early as tonite or tomorrow morning and that the bill may be heard tomorrow.
+
+Note:  In addition to the DA provisions, the bill also includes provisions that 1) explicitly recognize the PX Credit as part of Edison's undercollection, and 2) permit Edison to pay debts associated with the negative PX credit. (The bill does not authorize Edison to pay power suppliers, however, and leaves that portion of Edison's debt for Edison's management and shareholders to address.)
+
+Summary of Direct Access provisions:
+
+The program would begin January 1, 2003.
+It's unclear what would happen to DA between now and January 1, 2003.  Presumably, the decision to suspend, or not, between now and then would stay with the California PUC.
+90 days after the effective date of the bill, and every 6 months thereafter, DWR would provide information to the PUC showing the net short position.
+Every 6 months, the PUC would hold an open season permitting customers to switch to DA.
+20 KW-and-above customers would have 60 days to decide to switch once the PUC has announced the open season; under 20kw customers would have 180 days.
+Customers who switch to DA would be responsible for paying 1) the customer's proportionate share of the utility's undercollection and 2) the customer's proportionate share of DWR's receivables (if any) for power previously delivered by DWR (but not yet fully paid for by customers).
+In addition, if the number of customers who elect to choose to go DA in the open season exceeds the net short, then DA customers will have to pay their proportionate share of any DWR stranded contract costs.
+If the number of DA customers does not exceed the net short position, then no stranded contract cost fees would be assessed.
+
+Best,
+Jeff
+
+Steve --
+ 
+Thanks.  Looks good.  Some thoughts for you to consider:
+ 
+1.    Not sure that Impact #1 makes sense to present.  No real reason to set CTC = 0 c/kwh on Jan 5 (CalPX was still in operation).  I think that Impact #2 better captures the idea.  Also, probably not good to use the term "CTC Eliminated".  Maybe should say "CTC = 0 c/kwh".  Given the CPUC's March 27 Order, the Utilities have a claim for additional generation related stranded costs until March 31, 2002.
+ 
+2.     In calculating Impact #2, what did you use as the Jan 19 - Aug baseline?  Did you calculate the hit of ($104.5) from actual bills or based on our DJ Index model (there is a fundamental difference in likelihood based on the baseline)?  Also, I assume that the Feb - Aug timeframe was relatively low because EES and EEMC had most of their load on bundled service.
+ 
+3.    Probably should discuss in a footnote the different models for PX Credit calculation and most specifically the PG&E Adjustment.  Also, may be interesting to have the $ impact of the PG&E Adjustment (the rate adjustment to re-capture their previous mistake).  I think that this is something we need to go into the CPUC to fight pretty quickly.
+ 
+4.    Should Impact #4 and Impact #5 apply to SCE's loads?  In column 4 it looks like it does.  SCE is not currently hitting our bills with this surcharge.
+ 
+5.    Probably better to model Impact #5 as of Oct 1 not Sept 1.
+ 
+6.    Can you break out the volumes for "vintage" contracts versus "retail gen with passthru" contracts?  You haven't shown anything for (a) Utility Undercollection costs or (b) CDWR bond fees.  These costs may hit our vintage contracts.
+ 
+Jim
+
+The attached file is the latest version, go to SUMMARY page.  I still have some finalizing to do on the format/info to present, would appreciate comments, feedback, etc.  As you will see, we have veered some from our initial task of looking at "SCE" and "PG&E" method, mainly b/c I have come to believe, based on info from Sue Mara and other sources, that SCE does not intend to eliminate the CTC -- they have merely stopped calculating it for now until they can get some guidance from CPUC.  Nevertheless, if the CTC were to be eliminated, the impact is shown in the model summary.
+ 
+I plan to speak some with Belden as soon as he gets in tomorrow AM, and then we can proceed to talking with Whalley, et al.  Thanks....
+
+Pls work into my calendar.

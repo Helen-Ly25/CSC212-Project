@@ -1,0 +1,76 @@
+Security is the second dynamic that tends to retard ASP acceptance.
+Although most ASPs are able to maintain the proper level of security
+necessary for critical information, many IT departments find the idea of
+putting that information in the hands of a third party too daunting.
+There are some businesses with huge IT investments that absolutely
+cannot take chances with information leakage.  Local telephone service
+providers, because of their Federal Communication Commission regulators,
+come to mind.
+
+A simple pitch of cost avoidance or cost reduction is rarely sufficient
+to sway IT mangers in such organizations.  They are thinking about the
+care and feeding of cranky old mainframes that run a million lines of
+COBOL and manage highly proprietary customer information.  Only when
+ASPs are willing to spend the time to understand the needs of such a
+complex IT environment will they truly be able to introduce services
+fully capable of addressing all the security and legacy issues involved.
+
+Until such an enlightened ASP comes along, there are still several ways
+to start moving to outsourcing for IT managers coping with a legacy or
+highly sensitive environment.  First, consider whether a full
+outsourcing solution is the only option.  It may be that there=01,s a
+subset of the IT architecture that is appropriate for an ASP to take on.
+It may also be possible to find an ASP to partner with and gradually
+migrate support of legacy systems as the ASP learns the systems and
+their requirements.
+
+One thing is certain: legacy systems are not going away anytime soon.
+It=01,s also just as certain that application service provision is the way
+of the future.  ASPs let enterprises offload an expensive and time-
+consuming technical function.
+
+As the ASP market matures, this column will examine issues such as these
+from both the user and the vendor perspectives.  To ensure we address
+the topics you are interested in, we invite your comments and questions.
+Please contact us at the e-mail addresses listed below.
+
+To contact Mike Jude and Nancy Meachim:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FOR RELATED LINKS -- Click here for Network World's home page:
+http://www.nwfusion.com
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The ASPs' Impact on the IT Industry, International Data Corporation
+A report offering definitions, identifying trends and issues, and
+highlighting the implications for software and hardware vendors,
+services firms, communications companies, and channels partners.
+http://www.idc.com/Data/Software/content/offer/asp/default.htm
+
+ASP Industry Portal
+Contains ASP providers database, ASP-enabled software database, ASP
+industry news
+http://www.webharbor.com/
+
+ASP News Review
+http://www.aspnews.com/
+
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to this
+message.
+
+Other Questions/Comments
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
+mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Account Executive,
+at: mailto:jkalbach@nww.com

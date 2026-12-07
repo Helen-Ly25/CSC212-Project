@@ -1,0 +1,74 @@
+Chart = http://quote.yahoo.com/q?s=SCIO&d=3m
+******************************************************************
+SPNSF - Sapiens International  $10.44  *** Recent New High ***
+
+SPNSF develops, markets and supports enterprise-wide solutions
+for the rapid development of scaleable mission-critical software
+applications. See last weeks write up. Here it is again, same
+price, same return, consolidating after attaining an all-time new
+high on Tuesday. Does this pause offer another entry? Technical
+health is still strong and actually improved slightly.
+
+FEB 10.00 QHH-BB BID=1.56 OI=546 CB=8.88 RC=12.61% RNC=12.61%
+
+Chart = http://quote.yahoo.com/q?s=SPNSF&d=3m
+******************************************************************
+SUGN - Sugen, Inc.  $15.63  *** Bio-tech ***
+
+SUGN, a biopharmaceutical company, discovers and develops small
+molecule drugs which target specific cellular signal transduction
+pathways. Jan 13, announced that it plans to accelerate the
+development of its lead angiogenesis inhibitor, SU5416, moving
+directly from Phase I and Phase I/II studies into Phase III
+colorectal and lung studies, and a Phase II/III study in
+AIDS-related Kaposi's sarcoma. Some signs of increased buying
+pressure with a strong support area just above our cost basis.
+
+FEB 15.00 UGQ-BC BID=1.81 OI=188 CB=13.82 RC=8.54% RNC=8.54%
+
+Chart = http://quote.yahoo.com/q?s=SUGN&d=3m
+******************************************************************
+XEIKY - Xeikon N.V. $27.50 *** No News = New High? ***
+
+Xeikon N.V. develops, produces and markets digital color printing
+systems and related consumables. A Technical play based on buying
+pressure reversal. BOP indicated max selling two weeks ago and
+has now crossed above zero and is increasing - with no news? Hmmm.
+Closed at a new high on Wednesday with good MS and volume.
+
+FEB 25.00 QIY-BE BID=3.50 OI=158 CB=24.00 RC=4.17% RNC=4.17%
+
+Chart = http://quote.yahoo.com/q?s=XEIKY&d=3m
+******************************************************************
+CALLS STRICTLY PERCENTAGE LIST
+******************************************************************
+
+This section is no longer mailed but is available in full on
+the website - email format.
+
+******************************************************************
+NAKED PUT SECTION FOR JANUARY 24, 1999
+******************************************************************
+Recently, we have had many questions about the margin requirements
+for various option strategies. These new-subscriber requests also
+contain questions about the necessary trading levels, margin, ROI
+and collateral calculations for naked puts. We will try to cover
+those subjects in the next few weeks. We start with definitions:
+
+Writing a naked put...
+
+A put writer assumes the obligation to buy the underlying security
+at a specific price for a premium. There are two reasons for this
+commitment; an investor unwilling to purchase stock at the current
+price might write put options, hoping to take a position, (acquire
+the stock) at a lower price. Another successful outcome is to just
+receive the "premium" income if the stock remains above the sold
+strike price. If the stock price finishes below the sold strike,
+the seller (or writer) of the put option is obligated to purchase
+the underlying stock (100 shares/contract) at the exercise price.
+When this occurs, the cost of the stock (or the break-even) will
+be the exercise price less the premium. When the sold strike price
+goes "in-the-money", an investor must be ready to buy the stock at
+any time because option contracts can be exercised early. The put
+seller may also close the position by simply "buying-back" the
+sold (short) put option.

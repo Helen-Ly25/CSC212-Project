@@ -1,0 +1,75 @@
+Your attendance is requested for this Carr presentation Friday, August 11th 
+in 32C2 at 11:30a.
+
+Jeff Koehler, Senior VP of Global Client Services along with Scott Oblander, 
+Assistant VP, Energy Division  and Hamilton Fonseca, VP, Customer Support 
+will be in our office on Friday.
+These gentlemen will be here to demonstrate Carr's electronic clearing 
+capabilities.
+This presentation is for Enron's mid/back office and IT personnel that are 
+involved in exchange traded futures and options.  The presentation is real 
+time via the internet and takes approximately 1 1/2 to 2 hours depending on 
+the number of questions that are raised.
+Lunch will be served and we look forward to seeing each of you present. If 
+for any reason you are unable to attend please inform me that I might order 
+lunch accordingly.
+
+Thank You.
+
+Pamela Sonnier
+(x3 7531) 
+
+thx
+
+Liz M Taylor
+08/09/2000 08:54 AM
+Hi Johnny,
+
+I was out yesterday and did not receive your message until now.  However, I 
+did not have any tickets.    I'll make it up to you.  Let me know when you 
+would like to attend a game.
+
+Liz
+
+John Arnold
+08/08/2000 01:45 PM
+Hey:
+Do you have any extras for tonight's game?
+John
+
+PS.   How's you bowl
+
+Hello,
+Just checking to see if things are progressing as scheduled.  
+Thanks,
+John
+
+   
+	
+	
+
+Plan of action for implementation of the VaR methodology change related to 
+forward-forward volatilities:
+
+1. Finalize the methodology proposed (Research/Market Risk) - Done
+
+2. Testing of the new methodology for the Natural Gas Desk in Excel (Market 
+Risk)  - Done
+
+3. Get approval for the methodology change from Rick Buy (see draft of the 
+memo attached) - John Lavorato and John Sherriff - by 8/7/00
+ 
+ 
+
+ - John Lavorato, any comments on the memo?
+ - Would you like to run this by John Sherriff or should I do it?
+
+4. Develop and implement the new methodology in a stage environment 
+(Research/IT) - by 8/14/00
+
+5. Test the new methodology (Market Risk, Traders) - by 8/27/00
+
+6. Migrate into production (Research/IT) - 8/28/00
+
+Please let me know if this is reasonable and meets everyone's expectations. 
+Vlady.

@@ -1,0 +1,84 @@
+SKYT - Skytel  $26.38     *** Telecom ***
+
+SkyTel Communications (formerly Mobile Telecom Tech.) is one of
+the leading providers of worldwide wireless messaging services,
+marketing primarily to business users. The company offers a wide
+range of messaging services to its users. Subsidiary SkyTel Corp.
+provides paging and messaging services including pagers, two-way
+alphanumeric text messaging and two-way interactive messaging.
+SkyTel also provides messaging services in in Central and South
+America through its Mtel Latin America subsidiary. SKYT recently
+added more specialized content to its information services with
+the addition of Asian market updates, real-time stock quotes,
+sports scores, company news, ski reports and horoscopes. Coverage
+was initiated early this month by ABN AMRO with an "Outperform"
+rating and we like the long-term outlook for the chart.
+
+PLAY (conservative/long-term play):
+
+BUY  CALL JUN-25 MMQ-FE OI=249  A=$4.75
+SELL CALL FEB-25 MMQ-BE OI=3012 B=$2.38
+NET DEBIT TARGET=$2.25 TARGET ROI=60%
+
+PLAY (very conservative/debit spread):
+
+BUY  CALL FEB-22.50 MMQ-BY OI=50   A=$4.38
+SELL CALL FEB-25.00 MMQ-BE OI=3012 B=$2.38
+NET DEBIT TARGET=$1.87 ROI(max)=33%
+
+Note: In the long-term calendar spread, we are reducing the net
+cost of the long option by the amount of credit from the sale of
+the nearer-term option. If the near-term call expires worthless,
+we will sell the MAR call to further reduce our debit. If your
+short-term position is ITM on the last day of the strike, you
+need to buy it back so that you DON'T have to exercise the long
+term position. In that case, your long position is going up in
+value also and on the last day of the strike period, the short
+call will shrink down to intrinsic value so you should be ahead
+in the play even after you buy it back.
+
+Chart = http://quote.yahoo.com/q?s=SKYT&d=3m
+*****
+
+PLCM - Polycom  $26.75     *** Telecom ***
+
+Polycom makes long-distance teleconferencing products for use on
+regular telephone networks. The ShowStation data-conferencing
+system enables people in different locations to view and edit
+documents on a simultaneous, interactive basis. Its SoundStation
+audio-conferencing system, provides two-way voice communication
+without typical speakerphone distortion. Subsidiary ViaVideo
+Communications offers ViewStation, a Web-based videoconferencing
+system that features a voice-tracking camera. Reported awesome
+earnings last week, net revenues grew 140% for the year to over
+$100 million. Technically, an outstanding chart with some recent
+support around $21 but it may need to consolidate before moving
+higher. That will be just the thing we need to benefit from this
+time spread.
+
+PLAY (conservative/calendar spread):
+
+BUY  CALL MAR-25 QHD-CE OI=0   A=$4.38
+SELL CALL FEB-25 QHD-BE OI=163 B=$3.15
+NET DEBIT TARGET=$1.00 TARGET ROI=40%
+
+Chart = http://quote.yahoo.com/q?s=PLCM&d=3m
+*****
+
+NRC - NAC RE Corp  $48.56     *** Technical Time Spread ***
+
+NAC Re is a holding company whose subsidiaries offer property and
+casualty reinsurance. Subsidiaries NAC Reinsurance, Greenwich
+Insurance Company, Indian Harbor Company, and NAC Re International
+Holdings provide both treaty reinsurance for categories of risk
+and facultative individual risk reinsurance to primary insurers of
+casualty risk. Most U.S. commercial property-casualty insurers,
+battered by an unrelenting price war and increases in catastrophe
+losses, were expected to post flat to lower earnings in the fourth
+quarter. This may also be the case for NRC but we think the stock
+price will hold near the current range for the next few weeks.
+Technically, NRC is making feeble attempts to break-out of it's
+stage III top but with little volume support. Its 150 dma is the
+current resistance (around $49) with support around $45. It will
+take some work to exit the current sideways trend and that's just
+what we need to make this play profitable.

@@ -1,0 +1,76 @@
+need to be modified by the multiplier week coverage factor. 
+
+This is found on table EOL_WEEKDAY_GROUPINGS, and the link is
+
+EOL_MARKET_PRODUCTS.DELIVERY_WEEKDAY_GROUP_ID = 
+EOL_WEEKDAY_GROUPINGS.WEEKDAY_GROUP_ID. 
+
+M
+
+Mark & Michael,
+Remember we had discussed this when you were here.
+The question is ......................in EOL Reports there is a Position 
+Summary Report and in Stack Manager there is the Transaction Summary.
+will these calculate properly on the 24x5 product? The start date & end date 
+will imply every day but the product excludes weekends.
+
+We have finsihed creating and testing a the new 24x5 Nat Gas Product (a month 
+long transaction which only moves gas Mon-Fri). A final question has come up 
+- how will these be calculated. Jennifer is under the impression that 
+something was being built in the EOL Position Summary Report that would be 
+able to calculate these kinds of trades. Is that the case? Has that been done?
+
+Dale
+
+Any news?
+we would like to trade that this bid week
+
+Thanks,
+
+Eric
+
+he forgot  the address
+
+sorry :(
+
+try bankrate.com
+
+Danielle Samson <DanielleS@JonesGranger.com> on 05/03/2000 10:31:15 AM
+Hey Ner,
+Did you get a response from Brian on where to find the Credit Card
+comparisons?  
+
+Here are the numbers
+
+   
+
+Melissa,
+
+As you know, as of Jan 01, 2000 the Wellhead Portfolio has been segregated 
+from the rest of HPLC's Physical Portfolio.  As a result of this segregation, 
+it has become much easier to analyze and manipulate this data so that monthly 
+"accrual value" can be determined.  This analysis has resulted in the 
+realization that the Wellhead Potfolio creates approximately $275,000 of 
+accrual value per month.  The main drivers of this accrual value are deals 
+that have rolled into evergreen status, accrual term deals,  actual volumes 
+greater than booked, half cent bid to mid spread, incorrect markings, and 
+value withheld from MTM because of accrual costs.  Of the above, Greg Sharp 
+will receive value associated with evergreen/accrual deals, actual volumes 
+greater than or less than booked, and deals incorrectly marked.  Tom will 
+keep value associated with his half cent bid to mid and accrual value needed 
+to pay accrual costs (such as gas quality issues).  The breakout of this 
+value has been on average 60% to Greg and 40% to Tom.  The following is a 
+breakdown of 1st quarter accrual value.
+
+January-
+
+Total Accrual Value = $266,504
+
+Greg's Value       Tom's Value
+Evergreen Value =                         $140,750     Bid to Mid =       
+$105,000
+Accrual Value =                               $53,000    Accrual Costs 
+=       $13,000
+Actual Volumes>Booked =         $60,000           $118,000 
+Incorrect Marking =                       ($105,000)
+Total Value =                                   $148,750

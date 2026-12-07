@@ -1,0 +1,90 @@
+Because the forum will work only if everyone actively participates, we=20
+encourage you to accept this invitation only if you=20
+intend to have something to say and if you are willing to allow others to d=
+o=20
+the same. For planning purposes, it is essential that=20
+you RSVP no later than Friday, March 16, 2001 by return e-mail to Debbie=20
+Nowak, or via fax 713.646.8586. =20
+
+Once we have ensured an even distribution of participants throughout these=
+=20
+sessions, we will confirm with you, in writing,
+as to what session you will attend.  We will try to honor requests for firs=
+t=20
+choices as much as possible. =20
+
+Should you have any questions or concerns, please notify Gerry Gibson by=20
+e-mail (gerry.gibson@enron.com).  Gerry can also be reached at 713.345.6806=
+.
+
+Thank you.
+
+maybe.  hydro situation dire in west.  think water levels are at recent 
+historical lows.  problem is from gas standpoint, west is an island right 
+now.  every molecle that can go there is.  so will provide limited support to 
+prices in east.  hydro in east is actually very healthy.  would assume your 
+markets are targeting eastern u.s. so i dont know if hydro problem in west is 
+that relevant.
+
+Sarah Mulholland
+04/04/2001 08:09 AM
+interesting comment from singapore........
+
+hope things are going well up there.
+Hans Wong
+04/04/2001 08:05 AM
+i was reading something interesting last week somewhere on states coping with 
+the coming summer---the report was on the amount of ice -not huge enough from 
+this winter to provide enough water for hydroelectricity during 
+summer.farmers were encouraged to cultivate crops that consume less water-the 
+first thing i can  think of is low sul fueloil as natgas will be well 
+supported-thus european lsfo will be arbg to the states.just my 
+thought-hi/low play worth watching
+
+i talked to fred today.  i think he's in so lets assume it's a go.   when is 
+the last day to cancel and get our money back?
+
+Ina Rangel
+04/04/2001 11:14 AM
+John,
+
+It looks like Fred is not going to do the Miami trip after all.  Do you still 
+want me to book it for the Financial group?  If not, I will cancel the 
+reservations that are on hold.
+
+-Ina
+
+unfortunately, mathematical analysis of skew is extremely hard to do.  the 
+question is why does skew exist and does the market do a proper job of 
+correcting for violations of the black scholes model.  in my mind, there are 
+three big reasons for skew.  one is that the assumption of stochastic 
+volatility as a function of price level gets violated.  commodities tend to 
+have long range trading ranges that exist due to the economics of supply and 
+elasticity of the demand curve.  nat gas tends to be relatively stable when 
+we are in that historical pricing environment.  however, moving to a 
+different pricing regime tends to bring volatility.  an options trader wants 
+to be long vol outside the trading range, believing that a breakout of the 
+range leads to volatility while trying to find new equilibrium.  supports a 
+vol smile theory.  in addition, in some commodities realized vol is a 
+function of price level.  nat gas historically is more volatile at $5 than at 
+$4 and more volatile at $4 than $3.  thus there has been a tendency for all 
+calls to have positive skew and all puts except weenies to have negative 
+skew.  the market certainly trades this way as vol has a tendency to come off 
+in a declining market and increase in a rising market.  to test, regress 15 
+day realized vol versus price level and see if there is any correlation.  
+second reason is heptocurtosis, fatter tails than lognormal distribution 
+predicts.  supports vol smile theory.  easy to test how your market compares 
+by plotting historical one day lognormal returns versus expected 
+distribution.  
+third, is just supply and demand.  in a market where spec players are 
+bearish, put skew tends to get bid as vol players require more insurance 
+premium to add incremetal risk to the book.  if you have a neutral view 
+towards market, or believe that market will come off but in an orderly 
+fashion, enron can take advantage of our risk limits by selling more 
+expensive insurance.  crude market tends to have strong put skew and weak 
+call skew as customer business in options is nearly all one way: producer 
+fences.  if you believe vol is stochastic in the region of prices where the 
+fence strikes are, can be profitable to take other side of trade.  
+if you want to discuss further give me a call 4-6 pm houston time.  hope this 
+helps,
+john

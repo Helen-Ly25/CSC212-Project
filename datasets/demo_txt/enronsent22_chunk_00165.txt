@@ -1,0 +1,75 @@
+Steve has described the problem accurately.  Setting up a dummy book solves the problem for us, but not for Enron as a whole.  If no one monitors the dummy book on the daily basis (which probably won't happen if there is no ownership), then you still have the possibility of positions falling into that book and never showing up in the book that they were intended.  Why can't a process be put in place for the initial set-up of a book in TAGG?
+
+Monica
+
+do you guys agree?
+Tim,  The root problem was related to the default mapping logic in the 'interface' job that moves the ERMS gas calc results to the portcalc results tables.  If mapping logic is not set up for a new book, the job was defaulting the gas deals to the ST-PLT desk.  The default mapping has been changed to a dummy  ZZ_erms book, which will prevent the deals from showing up in the wrong book if the mapping logic is not updated.
+
+In reference to Beth's concerns... turns out this was a limitation in our production code, not an IT change to production data, so we should be OK on that front.  
+
+The long-term solution would be to remove the hard-coded logic, set-up table structures, and maintain the mapping rules through a user screen.  Given our other priorities, and the default logic change, we will not pursue this option.
+
+Let me know if you have any other questions or concerns.
+
+Steve
+
+thanks for the concise description of the problem.  i should have cc'd you on the original message.  your description is much better than mine.  now that beth has a better understanding of the issue, how long will it take to get solved!?
+
+The problem is not that we should enter a reversing trade in the system as this would misrepresent the positions across the board.  The problem is that the position belongs to another book within Enpower.  The users have no access to the screens which define where our gas books are mapped in Enpower; therefore, IT has to manually define the correct mapping for us.  When the manual fix has not been made, we have true positions for one book mapped to another book.
+
+Stacey
+
+Tim,
+
+Sorry about this.  A better question to ask is why are systems people manipulating data?  Why can't the users put on a reversing trade?  I'm having fits about IT resources touching production data and I can't tell you how many times we screw ourselves up because IT does this. 
+
+I'll let you know the end result.  Sorry again, but these practices have to stop!
+
+Beth
+
+words cannot describe how distressing this problem is.  in terms of mis-reporting our risk, we are dropping mmbtu's from some other book into our book as mwhs.  mmbtus go for around $10.  mwhs go for around $400.  why is this problem so hard to fix?
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+Fran Chang
+02/13/2001 06:27 PM
+Tim:
+
+Please note that as of 2/13 there will still be 1,321 MWhs of Nymex Swap position in ST-PLT book (COB) which is yet to be cleared out by IT.   I have sent out an email to Norman Lee in IT and will follow up with him to make sure this problem is removed asap.  (The "unknown" position of the -311,354 MWhs showing up on 2/12 has already been taken cared of.)  
+
+Regards,
+Fran
+x7973
+
+<Embedded Picture (Device Independent Bitmap)>
+
+Sounds fine.
+
+I haven't seen the latest agenda for Ken.
+
+John, your thoughts re the attached? Also, I think its highly likely that we will get a meeting with Lay and Harris.
+Our thought was that it would be useful for Ken Lay and John Lavorato to met with a group of very senior people in the investment community to outline our case for market opening.   A proposed initial list is attached.  It should be expanded to include Ron Munkley  from CIBC World Markets and Bill Homer of Scotia Capital.  The thinking behind this is that these guys are all senior advisors to the Gov't, OPG or Hydro One on decontrol and related issues and several, such as Long, Lindsay and Hudson, are among the Premier's closest advisors.  Let me know what you think so, if we decide to go ahead with this, we can do so soon.   << File: April4Invitees.xls >> 
+
+john
+ 
+have you sold anymore
+
+Attached is a spreadsheet that ties gas hedges to power positions.  Also is a spreadsheet that shows the cumulative probability
+
+distributions of YTD liquidated heat rates.  Finally, there is me back of the envelope assessment of new-build costs.  Please comments.
+
+John
+
+<<HedgeSummary.xls>> 
+
+<<NewBuildEconomics.xls>> 
+
+<<heat rate.xls>> 
+
+Thought you would find this funny.
+
+?	Pay well ? and pay for performance (with bonuses based on merit, not entitlement).
+
+Just a soundbite from a PRC email.  I am getting worried about Mike G. and myself.  Are you open to more discussions?
+
+Phillip
+
+When I submitted my list of feedback providers for (your) approval, I received the following message:
