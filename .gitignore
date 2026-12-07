@@ -3,6 +3,5 @@ build/
 .DS_Store
 results/*.csv
 
-uniquedatasets/
-demo_txt/
+datasets/demo_txt/
 datasets/pdfs/
