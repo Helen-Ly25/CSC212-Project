@@ -1,0 +1,75 @@
+> It will however make cats dizzy and cats throw up twice their body weight
+> when dizzy.
+>
+>
+
+I found $357 not showing up on Texas Gas, K#T016336, AND the OLD total for 
+Texas Gas is showing $18,423 when the actual total is only $1,442.
+
+We are showing the Equitrans contract on both ENA and CES.  For now, I'm 
+taking it out of the ENA sheet - its $7,000
+
+That's all for now.
+
+Chris Germany
+05/17/2000 07:37 AM
+I just found somehting that will probably stick out when you run the new 
+demand charges.  The TETCO demand charges on the ECT Trans worksheet were not 
+subtotaled.  The total demand for these charges was $18,424.
+
+0:/Logistics/Capacity/East/NE/CES/20004strg.xls
+
+I just found somehting that will probably stick out when you run the new 
+demand charges.  The TETCO demand charges on the ECT Trans worksheet were not 
+subtotaled.  The total demand for these charges was $18,424.
+
+Please check on the purchase from AEC Marketing.  The daily volume is 9189, 
+the deal number is 227196.  I'm trying to find out if we get reimbursed for 
+the transport demand charge we pay National Fuel each month.
+
+Thanks
+
+We have a sale to Tractebel on CGAS with a price discrepancy.  This was a 
+deal we took over from CES wholesale.
+Here are the terms per the confirm Tractebel faxed us.
+Term:  11/1/1999 - 10/31/2000
+Type:  EFP
+Differential: $.235
+Point:  Tco Pool
+Trans Date: 5/6/1999
+
+Sitara Deals:  158716/227890   the price in sitara is Tco Index.
+
+Elizabeth faxed the confirm to me.  I will gladly give this to David.
+
+Please take a look and let Elizabeth know which price should be in Sitara.
+Thanks.
+
+There is a demand charge of  $-.22 x 900000 on this deal ticket.  I think the 
+demand charge should be $-.22 x 10,000 x # days on the month.  This equals 
+900,000 over the term of the deal.  I changed the demand charge volume to 
+310,000  for Dec
+310,000 for Jan
+280,000 for Feb
+
+Audrey, the global contract is 96017642 and 12/2000 is the first month of 
+this deal.  We should receive and invoice from COH for the demand charge.  
+There is a very slim chance we will be selling COH any gas on this deal for 
+the month.  Would you forward this email to the person that handles COH?
+
+Thanks
+chris
+
+Chris Germany
+12/04/2000 01:56 PM
+ENA has a put to COH (deal 213360) for up to 10,000 dth/day.  This deal was 
+in the system for December and I just took it to 0 for the whole month.  I 
+estimate we should make about $495,000 on the deal change.
+
+Kimat, this deal also has a demand charge that ENA pays COH for the put.  I 
+believe its in the deal correctly.
+
+Alvin, please show this on the morning sheet as a "Put to COH at IF" or 
+something real intelligent like that.
+
+This deal goes thru 2/28/01.

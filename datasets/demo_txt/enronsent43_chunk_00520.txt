@@ -1,0 +1,75 @@
+Virgina and Bill:
+
+During our month-end processes I have researched deal #549162.1.  The counterparty did change as Bill pointed out, but what makes you suffer a loss in the prior month adjustments was due to the volume being zeroed out for HE 3.  Originally the deal liquidated with HE3 (40MWh*$135), HE4(15MWh *$135), and HE5 (20MWh*$135), but on 4/19/2001 the volume for HE3 was zeroed out in scheduling, which means originally you were given too much $ for the sale and therefore we are now taking that revenue you made in HE3 back.
+
+Thanks,
+Fran
+x7973
+
+Virginia,
+
+I have one question on this month's PMA and some questions from last month.  First, for deal #549162, this deal was originally put in incorrectly as counterparty TacomaSupp.  This counterparty was then changed to Tacomapubuit.  Why does a change in counterparty result in a loss of revenue?  Are we being charged for each counterparty again (like EES and ST-Cali last month), if so, we need to fix this flawed tool. 
+
+Second, for last month, we determined that the WBOM book needs a $108,000 PMA for change in price.  The appropriate price is in Enpower, but the revenue has never appeared (Deal #590753). Remember, this deal was originally input as a buy at $320 and a sell at $30 and liquidated at these prices. The deal is now at $320 and $300.  What do we need to do to get this trued up?
+Please come see me with questions.
+
+Thank you for your help.
+Bill
+
+Thanks for the update.
+
+Bill,
+
+We are trying to get a hold of a FERC staffer today but we may not get clarification for a while.  I am also talking with Yoder about what to do in the interim.
+
+Alan Comnes
+Alan,
+
+According to this site the cap was around $71 for HE 15 and $72 for HE 18.  We had already traded for these hours when the "new cap" had been set.  This is a retroactive cap during mitigation hours.  When trading in the hour ahead market (1 hour before energy flows) we cannot predict the Cap to Market ratio. For example: Expost is $18 right now, and the market is at $91.87.  Any recommendations?
+
+Bill
+
+A fast way to see the MCP is under Energy Prices at http://www.caiso.com/.
+You'll notice that in hours 15, 16, 17 and 18 yesterday the MCP was set by
+the proxy price when we were in a Stage 1 then 2 Emergency.  Other hours
+were set by the previous Stage 1 cap.
+
+Keoni Almeida
+California Independent System Operator
+phone: 916/608-7053
+pager:  916/814-7352
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+
+Troy,
+The difference is subtle, but I believe you wanted this to go to Bill Williams not Bill Williams III.  Please make the appropriate change to your address book.
+Thanks,
+
+Bill Williams III
+Manager Short Term West Hourly Trading
+503-464-3730
+Bill,
+
+Can you give me a quick and dirty update on Longview?  I compile the following for Brian Redmond.  Thanks.
+
+ 
+
+Alan,
+
+According to this site the cap was around $71 for HE 15 and $72 for HE 18.  We had already traded for these hours when the "new cap" had been set.  This is a retroactive cap during mitigation hours.  When trading in the hour ahead market (1 hour before energy flows) we cannot predict the Cap to Market ratio. For example: Expost is $18 right now, and the market is at $91.87.  Any recommendations?
+
+Bill
+
+A fast way to see the MCP is under Energy Prices at http://www.caiso.com/.
+You'll notice that in hours 15, 16, 17 and 18 yesterday the MCP was set by
+the proxy price when we were in a Stage 1 then 2 Emergency.  Other hours
+were set by the previous Stage 1 cap.
+
+Keoni Almeida
+California Independent System Operator
+phone: 916/608-7053
+pager:  916/814-7352
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+
+  Ticker on bottom works, nothing else really does.

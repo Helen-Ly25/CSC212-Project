@@ -1,0 +1,76 @@
+doubt that is necessary now
+
+Cara:
+
+BuildRoute report is ready for testing now.  Please see version 3.2.3.10 in enpower stage environment.  Two optional check boxes are created as requested: "exclude DART" and "include DART only".  Let me know if it works to your expectation.
+
+Fran
+
+Good morning!
+BuildRoute Version 3.2.3.10 is ready for testing.  
+I will try to help if you have any questions, but you will be better off calling Nikolay (713-345-7265) with any questions about this.  Please see Bill's email for all the details I know.
+Thanks so much for your help.  Sorry I am not more so.
+Laura
+713-345-4410
+
+QA's:
+
+	BuildRoute has been modified to allow the exclusion of DART deals.  Since they are waiting on it, it is difficult to test and Nik has done quite a bit of testing anyway, we promoted it to Stage.  Please contact Fran Chang about testing.  If it goes OK and she wants to, we can put it in as a production break fix.
+
+Regards,
+Bill x53492
+
+Here you go, if you ever have a spot open for me.
+
+Cara
+
+ 
+
+I need to hold off for a couple of weeks.  Sorry :(
+
+c
+
+Hi Cara,
+
+I hope things are going well for you today and that you had an enjoyable
+Thanksgiving.
+
+I just wanted to follow up with you regarding your order.  I know you wanted
+the basket with the lightbulb, but I wanted to know if there was anything in
+particular that you wanted added or deleted from the basket.
+
+Also, I am needing to know when you would like me to deliver these.  You can
+email me addresses and the message for the cards.
+
+Thank you for your order.
+I hope you have wonderful Holidays.
+Renee
+
+I can't wait, what goodies can I bring?
+
+We are pretty much wrapped up.
+
+Thanks Matt.
+
+ 
+
+Cara Semperger
+West Power Scheduling Supervisor
+
+Thanks for your help
+
+SOMETHING IS BROKEN WITH THE NEW RELEASE,
+
+NONE OF OUR LIGHT LOAD DEALS PULL IN!  This is priority,  why would heavy load and 24 hour deals pull in, but not light load deals?
+
+Please see the attached sheet!
+
+We should be seeing 
+
+881015
+880991 at Palo
+
+880745
+880741
+880729
+880746 AT pge system

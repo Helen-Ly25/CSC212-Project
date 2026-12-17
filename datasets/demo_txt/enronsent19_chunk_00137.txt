@@ -1,0 +1,76 @@
+This is an effort that should be spread company wide with everyone who works with Transmission or learns a detail that relates to Transmission.
+
+2) Use our "Transmission Round Table" to gather the knowledge and ideas that we need to formulate our strategy.
+
+Share this knowledge through a website to be set up.
+
+Activate all who work with Transmission or have any good ideas on the subject.
+
+3) Develop a team to do the required work under a mandate from Dave Duran; directed by Walter Coffer.
+
+4) Develop strategies for working with each type of competing regional Transmission entities. (ISO, Transco, RTO)
+
+5) List pertinent Enron web pages, what should be on them, and who to talk to about the information contained in each.
+
+6) Go to work now!
+
+Apropos to the questions in today's talk:
+ 
+(1) whether a random variable X, a Multivariate T distribution, = bZ (where b is a univariate r.v =sqrt(v/y), and y is 
+a chi-square distribution with v degrees of freedom), can be correlationless, attached below is a succinct proof.
+
+(2) One might think that since we are multiplying 2 random variables (i.e., Z is 2 dimensional) by the same scalar random variable (i.e., b), then the resultant random variables would tend to rise and fall together, and hence necessarily be linearly correlated.  However, as is shown below, if Z is uncorrelated, then X is uncorrelated.
+
+Please note, our approach is analagous, but not identical to the Glasserman and Co papers (distributed to Research).  Glasserman computes the characteristic function of the Pr(P/L > x), so to compute the entire P&L pdf he would have to repeat the procedure for every value of x.  We circumvent that iterative approach (with the messy characteristic function) and compute the pdf in one shot.
+Please note, we are not comparing full reval vs. delta-gamma at all, that is a completely different story.
+
+Naveen
+
+ 
+
+Please forward all necessary data and models per the netco agreement
+
+Eydie,
+
+I shall be out on Monday, July 9.
+
+What about the following Tuesday?
+
+Vince
+
+Attached is a brief note on liquidity with references to a couple of surveys which provide further information.  My attempt was to write at a reasonable degree of simplicity while providing a general familiarity with the attendant issues.  Please comment.  Thanks.
+
+Also, Profs. Maureen O'Hara, Lawrence Glosten, Haim Mendelson, Joel Hasbrouck, Hans Stoll, Albert Kyle, Lawerence Harris, and Ananth Madhavan are some of the leading academics in the field.
+
+Rakesh
+
+ 
+
+Maureen,
+
+How do you generate this forecast?
+
+Vince
+Hello!
+
+Enclosed is the CPI monthly forecast file.
+
+ 
+
+Mitra
+on behalf of Maureen Raymond
+
+Hello Darrell,
+
+I am in London this week, looking, among other things, at our CreditDesk.com operation.
+I was trying to access your expert report from your web site, but it's password protected.
+
+Can you send me a copy?
+
+Vince
+
+Piotr,
+
+I can pick up my E-mail messages from here.
+You can E-mail me with the place and location for
+tonight.

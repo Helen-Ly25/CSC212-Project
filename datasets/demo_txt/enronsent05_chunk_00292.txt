@@ -1,0 +1,93 @@
+"We now believe it is imperative, given the importance of encouraging the 
+development of and investment in new plant construction, that you NOTextend 
+the Department of Energy orders requiring the sale of electricity and natural 
+gas, and a cap on those prices."
+
+The general tone of the overall letter was that they want Davis to continue 
+fixing his own problem.   The letter was copied to Dick Cheney and Chairman 
+Hebert.  I'll send a copy along via fax later today.  The signing Governors 
+were:  Hull, Owens, Kempthorne, Martz, Guinn, Gary Johnson, Leavitt, 
+Geringer--all republicans.
+
+Thanks very much.
+
+	Robert Neustaedter@ENRON_DEVELOPMENT
+	02/09/2001 09:39 AM
+		 
+Jeff - 
+
+Just to circle back with you with regard to the question whether EES can 
+continue to enroll customers (raised in yesterday's SDGE meeting).  While 
+still somewhat vague, it is the opinion of Legal that EES may continue to 
+enroll new customers until there is commission action making effective that 
+section of ABX1 suspending direct access.  One issue requiring further legal 
+review is whether the commission can retroactively suspend direct access to 
+the effective date of ABX1.  This was communicated to the EES folks in a 
+subsequent meeting yesterday.
+
+Robert  
+
+My techie pals showed me the feature on Enron in the most recent version of 
+eCompany.  What a great feature.  Congratulations.
+
+Best,
+Jeff
+
+	Karen Denne
+	02/09/2001 09:12 AM
+		 
+This is in today's online "Future Boy" column in eCompany Now -- we had a 
+great meeting with them on Wednesday!
+
+Future Boy
+
+Bringing Opto-Electronics Out of the Stone Age
+
+By Erick Schonfeld at http://www.ecompany.com
+
+Optical networks. It sounds so cutting edge. Billions of bits of
+data riding on beams of light. The most important, most urgent,
+information in the world encapsulated within photonic pulses. Yet
+the components that go into optical gear are often still assembled
+by hand. Go into a factory where optical equipment is made and
+you'll find acres of work benches manned by technicians in white
+lab coats. There is not even an assembly line. It's labor-intensive
+and practically preindustrial.
+
+If optical networks, and ultimately optical computing, are ever
+going to rival their electronic predecessors, the companies that
+manufacture the components that make them possible must first
+master the art of mass production. As simple as this may sound, it
+is in fact extremely challenging. Photonic components -- such as
+laser pump diodes, specialty fibers, and optical chips with
+so-called waveguides that direct light through controlled channels
+-- are typically made from materials that are not well understood,
+in contrast to the silicon-based chips used in computers, routers,
+and switches. "Every industry has to go through an evolution of
+materials knowledge and an experience curve that just takes time,"
+explains Rick Tompane, CEO of Gemfire, a startup that is figuring
+out how to make optical-integrated circuits using standard
+semiconductor equipment.
+
+There's a big difference between making components that are
+designed to move electrons, and manufacturing components that move
+pulses of light. An electronic chip, for instance, consists of
+circuits of metal etched onto silicon. In contrast, an optical chip
+is usually made from more exotic materials, such as lithium
+niobate. And instead of metal circuits, it has channels, or
+waveguides, that guide light passing through it to a desired strand
+of optical fiber. Rather than etched grooves, these tiny channels
+are solid veins with a different refractive index than the
+surrounding material. Learning how to adapt electronic chip-making
+techniques to produce waveguides and other components in mass
+quantities has been difficult -- and yet optical-networking
+companies have to figure this out, if only because the current
+system is so arduous and antiquated. Many pieces of optical
+equipment require dozens of laser diodes, which often have to be
+manually connected to other components. For instance, dense wave
+division multiplexing (DWDM) boxes, which allow telecom companies
+to send 32, 40, or even 96 wavelengths of light down a single
+fiber-optic strand, require different laser diodes that each emit
+light at slightly different wavelengths. If each of these diodes is
+inserted by hand, too many opportunities exist for things to go
+wrong.

@@ -1,0 +1,76 @@
+Mark
+
+	Peter Keohane
+	10/23/2000 01:02 PM
+		 
+To be brief, this project is percolating but being held up on the following 
+fronts:  
+
+1.  ENA/EES issues.  I have not been involved so I don't know where it is 
+at.  As request by Dave P., Mark P. has sent a copy of his preliminary issues 
+memo to Vicki S.  
+
+2.  Market Achievement Plan for unsold PPAs.  The Government is expected to 
+announce October 31st.  This will impact the market in many aspects, 
+including the viability of competitive retail market options v. regulated 
+rate options.  
+
+3.  We have proposals from two law firms.  Donahue Ernst & Young and Blakes.  
+My preference would be DEY for diversification reasons, but DEY may have 
+unresolvable conflicts which I would have to discuss with you if we are to 
+proceed.  Blakes proposal may also have significant conflicts, which may be 
+resolvable but which may limit the effectiveness of their representation.  
+Nonetheless, it seems a decision will not need to be made until the end of 
+October.  In the meantime, Mark P. is working on scoping out legal and 
+compliance issues, as well as forms.
+
+Peter.
+
+Please delete me from the list.  Mark
+
+	Jaroslaw Ferenc
+	10/23/2000 04:50 AM
+		 
+	
+
+Dear all,
+
+As we know, some of the persons on the distribution list of Polish weekly 
+updates still receive the updates, although they have changed their positions 
+and/or responsibilties. As we would not like to bother you with our e-mails 
+with the reports that you do not need, please confirm that you wish to 
+continue receiving the reports on Enron's activities in Poland. 
+
+The common address ECT London European Trading will be deleted from the list 
+as a whole. Only the persons who send the confirmation will be added to the 
+list.
+
+Thank you.
+
+With best regards,
+
+Jarek Ferenc
+
+Could you please respond for me.   Mark
+	Mark Scott@ENRON
+	10/16/2000 06:52 PM
+		 
+According to our records all of you have some sort of high speed internet 
+access to your home.  Either Cable Modem or DSL service.  When most of these 
+lines where installed, we did not have a standard on how to connect back to 
+the Enron network.  Most if not all of you are using the Client software on 
+your PC's.  In order to provide more security to both Enron and Your PC.  We 
+need to configure and deploy a Nortel Instant Internet Box.   the way the 
+Nortel box works is what they call splitt tunnelling.  If it sees traffic 
+that needs to go to enron it will go through the tunnel, other wise it goes 
+directly to the internet.
+
+We will need to know the following information to configure and deploy the 
+Router
+1. UserName and Login if required by the ISP.
+2. If you have static IP addresses, We need to know that as well.
+3. Co/RC to charge for the Nortel Box (Approx $500.00)
+
+If you no longer have DSL or Cable service or You do not have either please 
+let us know.  Other wise Please return the above information back to Enron 
+network security.

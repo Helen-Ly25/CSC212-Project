@@ -1,0 +1,75 @@
+using mataylo1
+
+Mark Taylor
+Vice President and General Counsel
+Enron Wholesale Services
+(713)853-7459
+
+Sorry for any confusion. You can use either mark.taylor or mark.e.taylor@enron.com for my e-mails.  mtaylor@enron.com actually belongs to a colleague named Mitch Taylor so I don't know how it got to williard.com -- or where all those messages you've been sending ended up!  All very confusing.
+
+Mark -
+
+Did you receive this?  I sent this the other day to mtaylor@enron.com but it
+was opened by an mtaylor@williard.com??  I called your office to confirm
+your e-mail address and was given mark.e.taylor@enron.com.  Is
+mtaylor@enron.com wrong?  That's the address I've been using for some time
+now.
+
+Cathy
+
+>  -----Original Message-----
+This e-mail is sent by a law firm and contains information
+that may be privileged and confidential. If you are not the
+intended recipient, please delete the e-mail and notify us
+immediately.
+
+ - Commercial Definitions for Option Exemptions.doc << File: Commercial Definitions for Option Exemptions.doc >> 
+
+I hope this isn't too late.  If you need to reach me, I'm in the London office today and tomorrow.
+
+I think the correct approach is to revise the functionality and add a line or two to the description of how limit orders work, an answer in the FAQ section, a line for the 'Failed Transaction' screen and a script for the help desk.  I'm thinking of something to the effect of:
+
+Once a limit order has been placed by a counterparty, that counterparty will not be able to complete a transaction with Enron in that product on the other side of the market at the price specified in the limit order.  For example, if a counterparty enters a limit order to sell to Enron at price x, that counterparty may not buy from Enron at price x while the limit order is active.
+
+Note that this needs to be done on a counterparty basis, not at the sub user level.  That needs to be clear from the language we use so I have avoided the chattier 'you' and used counterparty.
+
+The 'Failed Transaction' screen could show the failure reason as:
+
+'Your company has an active limit order in effect at the price at which you attempted to transact.  The limit order system does not allow you to transact with Enron on both sides of the market at the same price simultaneously.'
+
+If you want to keep it short, the second sentence is optional as long as the necessary descriptive language appears somewhere on the web site.
+
+Mark Taylor
+Vice President and General Counsel
+Enron Wholesale Services
+(713)853-7459
+
+yes
+
+What is Enron Trading Services?  Is this the metals trading company?  Is this why we don't know about this?
+Member Services
+Notice No. 01-53
+July 31, 2001
+
+COMMODITY EXCHANGE, INC.
+
+NOTICE OF INTENTION TO TRANSFER MEMBERSHIPS
+
+Notice of Intention to Transfer Memberships has been posted on the bulletin board of the Exchange by:
+
+Craig Young of
+Enron Trading Services, Inc.
+
+And
+
+Greg Lobel (REDZ-6246)
+
+In connection therewith, notification of any claims against the aforementioned individual arising out of transactions executed on the Exchange up to the close of business on July 31, 2001, must be submitted to the Corporate Secretary's Office within ten (10) days.
+
+Inquiries regarding the above should be directed to the Member Services Department at (212) 299-2370.
+
+__________________________________________________
+Please click on the link below to indicate you have received this
+email.
+
+"http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc=(MS-53)"

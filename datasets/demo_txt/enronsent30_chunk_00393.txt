@@ -1,0 +1,78 @@
+Commodity Risk Mgmt:
+Jeff Merola
+
+DSM Risk Management - Kevin - are you ok with these:
+Greg Woulfe 
+Beth Jenkins
+Ozzie Pagan
+
+Rogers,
+
+Jeff Merola and I would like to get access to East Power Portal.  Who should we talk to?
+
+Marc Ulrich
+
+Please send an e-mail to "Experience Enron" and let them know the tours need to be conducted as far away from the trading floor as possible and limited to no longer than 5 minutes.   I don't want any of our screens visible to the customers, not matter who they are.
+
+Thanks.
+
+Please follow-up with this guy.   Looks like a retail load aggregator looking for wholesale supply.
+
+I received this note from the EES Business Center.  The caller, John Grace, is interested in starting a retail electricity business and is looking for supply.  Can you pass this on to the appropriate person in your organization?  Or would you like me to follow-up.  His number is 713-662-3246.  Thanks.
+
+Eric
+
+Hi Eric,
+
+I apologize for coming to you with this, but I don't know where to go to ask for assistance regarding a particular customer call I'd received in the Business Center.  I've capture the information in the print screen.  
+
+Do you think you could help lead me to the appropriate person who can assist with this matter?
+
+Thank you much,
+
+Margaux
+
+ 
+
+<Embedded Picture (Device Independent Bitmap)>
+
+How many days do I have left?
+
+Just a reminder that we are coming up to the end of the year and that you w=
+ill be able to roll over 40 HOURS or ONE WEEK of vacation time.  Should you=
+ have more that 40 hours please try and use them before the end of the year=
+ so that you don't loose them.  I do have a print out of the vacation time =
+if you need to verify your current balance.
+
+Thank you,
+
+T.Jae Black
+East Power Trading
+Assistant to Kevin Presto
+off. 713-853-5800
+fax 713-646-8272
+cell 713-539-4760
+
+Lloyd - Don't worry about the formatting.   After playing around some more, I have a new way that works fine for me.    The main issue is keeping the database live with all of the historical information.    We can figure out how to format.
+
+thanks.
+
+Rika & Alan I have attached a document that has some additional changes that Kevin would like.
+
+Also Rika please consider gather a couple of your powerusers and we can review this app for other refinements.
+
+Alan can you look at the interchange cube as 2002 is not showing up.
+
+Thanks.
+
+ << File: DATA CUBE MODS.doc >> 
+
+Please ensure that real-time prices for ERCOT, PJM, NY, and NEPOOL are added to the cube database.   I have been analyzing the data today and the real-time clearing prices are not there.
+
+Thanks.
+
+Kevin Presto
+East Power Trading
+Phone:  713-853-5035
+Cell:  713-854-3923
+Fax:  713-646-8272

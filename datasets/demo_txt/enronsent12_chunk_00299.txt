@@ -1,0 +1,76 @@
+DG    3-9573
+Donna Jones
+01/10/2001 11:43 AM
+
+Jeffrey C Gossett
+01/10/2001 11:39 AM
+ I appreciate everyone's help in making sure that all the information for 
+Lagrasta's originated is deals is accurate.  He is now receiving a daily 
+report with all originated deals.  
+
+ He has also asked that we give him the data on the deals that his group has 
+done that do not have origination.  Therefore,  going forward we will need to 
+put all deals for Lagrasta's group into the origination file.  Meaning,  if 
+his group does a deal where no origination is granted,  you will need to put 
+all the relevant information into the origination file and just put a $0 for 
+the Origination granted on the report.  Thanks so much for your help.
+
+Jeffrey C Gossett
+04/26/2001 10:17 AM
+Here is a list by group of suggested improvements for OA.  I will arrange a 
+meeting to discuss how we can implement these quickly.  The groups with few 
+suggestions are not doing everything correctly,  I  just got fewer to no 
+responses out of those groups.  Please thank the people in your groups that 
+responded.  I appreciate your help in improving this process.
+
+Thanks,
+
+Jeff
+
+Andrea,
+
+We would like to bring Sladana Anna Kulic into the Risk Management group.  
+The location may change.
+
+Sladana Anna Kulic
+EB3265B
+Energy Operations
+ENA
+083E
+103845
+David Baumbach
+
+Thanks.
+
+DG    3-9573
+
+What is your price on an MB Quart RKC116? 
+
+DG
+
+What is your price for a MB Quart QM218.61Q?
+
+DG
+
+Jeffrey C Gossett
+01/08/2001 04:04 PM
+Fred Lagrasta (Middle Market NYMEX) will begin getting a daily report 
+begining today with all of his groups daily origination.  As such,  it is 
+essential that all information is accurate on the origination schedule.  
+Meaning :
+
+All entries must have:
+
+Book
+Deal #
+Date originated
+Customer
+Origination Group
+Origination Value
+Originator
+
+New information needed in this order:
+B/S
+Term
+Price
+Pub code

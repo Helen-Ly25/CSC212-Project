@@ -1,0 +1,94 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>32</OMNICalendarEntryID>
+        <OMNICreatedDate>6/7/2000 12:40:42 PM</OMNICreatedDate>
+        <OMNIStartDateTime>06/14/2000 03:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>06/14/2000 04:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>06/14/2000 04:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/14/2000 03:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/07/2000 12:45:00 PM</OMNIReminderTime>
+        <OMNISubject>East Power Fundamentals Mtg. - (EB3125b)</OMNISubject>
+        <OMNIStartDate>06/14/2000 03:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>06/14/2000 03:30:00 PM-06/14/2000 04:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>06/07/2000 12:41:25 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>33</OMNICalendarEntryID>
+        <OMNICreatedDate>6/13/2000 2:44:05 PM</OMNICreatedDate>
+        <OMNIStartDateTime>06/14/2000 06:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>06/14/2000 07:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>06/14/2000 07:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/14/2000 06:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/13/2000 02:45:00 PM</OMNIReminderTime>
+        <OMNISubject>Dr. Sharma (281-338-6509)</OMNISubject>
+        <OMNIStartDate>06/14/2000 06:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>06/14/2000 06:30:00 PM-06/14/2000 07:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>06/13/2000 02:44:37 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>34</OMNICalendarEntryID>
+        <OMNICreatedDate>6/6/2000 9:08:29 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>06/15/2000 12:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>06/15/2000 12:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>06/15/2000 12:00:00 PM</OMNIStartDateTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Mtg with Allison Feller (Bloomberg)</OMNISubject>
+        <OMNIEndDateTime>06/15/2000 01:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>06/15/2000 01:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>06/15/2000 12:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+    </OMNICalendarEntry>

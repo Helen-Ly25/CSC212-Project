@@ -1,0 +1,74 @@
+Mr. Senft also serves on the Bond Market Association=01,s Committee for
+Alternative Trading Systems, as well as its Online Bond Steering Committee
+and he chairs the subcommittee on e-commerce protocols and standards.
+
+Prior to EJV, Mr. Senft spent 17 years at The First Boston Corporation (now
+part of CS First Boston), where he was a Managing Director and head of Fixe=
+d
+Income Research and Product Development. He is a widely published author of
+articles on mortgage securities, fixed income derivatives, and quantitative
+portfolio management, and his work continues to be among the readings for
+CFA applicants. In 1983, Mr. Senft led the product team that created the
+first CMO for Freddie Mac.
+
+This is regarding the e-trading/bond market session
+arranged for April 18.  As part of the 1st year finance elective, you may
+have already been informed by James Weston (Were you?) but I need to get
+the info out to more 2nd years as well.
+
+Do you usually send out your speaker announcements to all faculty,
+students, and staff?
+
+Albert Wang's Fixed Income and Advanced Investments classes are required to
+come and James Weston will be encouraging 1st years that took the finance
+elective to come.
+
+These guys are pretty good - they came a few years back.
+
+Thanks.
+
+bbo
+
+FYI
+
+Vince
+VKaminski@aol.com on 06/28/2000 11:11:37 PM
+ <A HREF="http://www.europarl.eu.int/dg4/stoa/en/publi/166499/execsum.htm">STO
+A: Political control technologies - Summary of Interim Study</A> 
+
+Barry,
+
+Stinson forwarded your message to me. I am meeting Ted Murphy today and I 
+shall bring it up with him.
+We have unit at Research (Tanya Tamarchenko, reporting to Grant Mason) who is 
+responsible for
+ V@R support.
+
+Vince
+
+Stinson Gibner
+06/29/2000 09:55 AM
+FYI
+
+	Barry Pearce @ ENRON COMMUNICATIONS
+	06/29/2000 09:09 AM
+	
+Hey you guys,
+
+We are trying to implement a 'VaR transaction' policy - and would like your 
+opinion.
+
+This is going to be tough - because I'm not sure we have implemented a 
+similiar policy across any of our other 'books' - that is - we looking to 
+bring in all the accrual/operational assets as well as the MTM stuff 
+(lambdas). To have a real-live 'configuration' of the system.
+
+If assets/routes/servers etc...are added - what is the impact on the 'value' 
+of the system and what it's worth. 
+
+John has attached a draft below - for your review and thoughts.
+
+I can see how this works in a trading environment - when you actually know 
+the VaR of your whole trading portfolio. However - I've not seen this done 
+with a mixture of MTM & accrual assets. Add the spice of a 'operational 
+system' valuation  - and this will be tough to quantify and model.

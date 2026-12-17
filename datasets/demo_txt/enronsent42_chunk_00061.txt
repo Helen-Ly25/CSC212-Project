@@ -1,0 +1,75 @@
+As we discussed, the reason for this request is that American Electric
+Power received an Order from the Virginia State Corporation Commission
+(VASCC) to use EnronOnline market prices along with others for the
+determination of competitive transition charges (wires charges) for VA
+retail customers.
+
+By this e-mail, AEP is also seeking approval to disclose the market prices
+provided by EnronOnline to the VASCC, and other parties as necessary, as a
+part of this filing.  This filing is due at the VASCC this coming Monday,
+December 3rd.
+
+Please contact me if you have any questions or require further information.
+Thanks again for your help.
+
+Kelly Pearce
+(614) 223-2813
+American Electric Power
+
+I called the Moorings about a Miami charter over New Year's and they said they are shutting down the entire location as of 11/30!  When I asked about any other locations that might still have boats left, she said they have a one week minimum for all charters at that time.  Sorry.
+
+Mark Taylor
+Vice President and General Counsel
+Enron Wholesale Services
+1400 Smith Street - EB3892
+Houston, Texas 77008
+(713)853-7459
+(713)646-3490 (fax)
+
+I'm fine.  I left you a voice mail this morning on your cell phone to let you know I'm OK and stranded in London.  Not a bad place to get stranded I suppose.  Linda and Amanda are here, too.  I'm working from the office here while they have fun on the town.  Actually, they seem to be spending a lot of time at the hotel watching the news, and I can't say that I totally blame them -- it seems almost disloyal to go out and have fun.  They were going to a play this afternoon and got tickets for us to see Mama Mia (the musical based on ABBA) for tomorrow night.  I was originally scheduled to fly back yesterday (Wednesday) and have been rebooked on a flight Sunday afternoon.  The hotel finally told me this morning that we can keep our rooms until then.  I hope the flights are running by then.
+
+Kitty is being taken care of but I feel really bad having her be alone all this time.  Jim Avant was stranded in Austin for a day -- they had to take a taxi back to Houston the next day -- and Jamie said they would go over that afternoon.  
+
+If you need to reach me, you can try the office number 011-44-207-783-6468, my UK cell phone number 011-44-778-351-2535 or the hotel number 011-44-207-491-7282.  It's kind of hard to get through some times since the lines to the US are often busy.
+
+Hope you are doing ok through all this.  I'm just sort of numb.
+
+Mark
+
+Please e-mail me to let me know that everything is okay.
+
+Ted
+(954) 489-6292
+
+I think there is a real possibility here.  It would be extremely challenging commercially.
+
+How do we convince customers to participate?
+Two distinct areas:  (i) Existing portfolio of business and (ii) New business.
+
+New business is easier in one sense since everything is at the money, who would say no to a AAA credit?  Still requires significant amendment to existing trading documentation and where existing trades are present, separating them out as not netting with new trades.
+
+Existing business is easy for counterparties who are already in the money -- they will want the improved credit.  But how do we convince the out of the money side of the equation to participate?  This seem to me to be the biggest hurdle.
+
+Issues:
+
+Requires consent of customers and significant amendment of existing contracts.
+	Adequate incentive for customers currently out of the money to participate?
+	Might make more sense where no current positions exist.
+	
+Contract hurdles:
+
+	Need to allow for termination by defaulting party so Enron (VMAC) will be able to control termination on default.
+	Need the consent of counterparty to assign contract to VMAC.
+	May require changing permitted credit support from counterparties (letters of credit probably don't work).
+
+If we are attempting to put an existing book of business into the structure, an initial chunk of money will have to be given to VMAC to secure the existing out of the money side of the portfolio - how much is it and do we have that money?
+
+It's not clear how the proposal allows for credit lines to and from counterparties.  That is, if we have given an aggregate $200 million credit line to out of the money counterparties and have only been given an aggregate $100 million credit line to in the money counterparties, will VMAC be satisfied with the mismatch.  Will we continue to control the amount of credit we give to customers?  If we go to 100% collateral requirements for all participating transactions, this is solved since there can't be a mismatch.  (Will customers agree to 100% collateral requirements - i.e. no credit lines?)
+
+Once the supported/participating portfolio is out of the money, Enron will have to post collateral to VMAC.  If we fail, VMAC can default all participating/supported contracts.  
+
+When all of the contracts are terminated with Enron as the defaulting party, the payments to and from counterparties are calculated on their side of the market.  Presumably VMAC will require some cushion to cover this.
+
+Louise and John:
+
+Here is a general description of the transaction we are negotiating with VMAC (Virtual Markets Assurance Corporation)-FSA (Financial Securities Assurance). FSA is an AAA rated insurance company large enough to provide us with a credible deal.

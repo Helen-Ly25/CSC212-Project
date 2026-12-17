@@ -1,0 +1,98 @@
+Thank you very much for your co-operation!
+
+Leonardo Pacheco
+ext. 39938
+
+Thanks for your quick reply.  My apologies for asking so many questions wit=
+h=20
+obvious answers.  I hope I didn't waist too much of your time.  I also had =
+a=20
+chat with Dave Forster yesterday in which he set me straight on many of the=
+se=20
+issues.
+
+Thanks for creating all of this so fast!
+
+Mark
+
+Cynthia Harkness@ENRON COMMUNICATIONS
+04/27/2000 07:20 PM
+See my answers below in red (formulated in close consultation with Jay=20
+Hawthorn and Leonardo Pacheco).
+
+Cynthia
+
+=09Mark Taylor@ECT
+=0904/27/00 04:04 PM
+=09=09
+The hardest part of preparing the Long Descriptions is making sure all of t=
+he=20
+terms used in th GTC's that need to be defined elsewhere are covered.  I'll=
+=20
+have to leave the final determination to the people who drafted the GTC's. =
+ I=20
+also have to point out I don't know much of anything about how bandwidth is=
+=20
+traded, but here are the comments I was able to come up with to the Long=20
+Descriptions:
+
+Bandwidth Units - This concept has been difficult for me - it's not entirel=
+y=20
+clear to me where the definition of this comes from - is it the reference i=
+n=20
+the box at the top of the relevant Annex?  You are correct. If so, maybe we=
+=20
+should add a line something to the effect of 'Bandwidth Units shall mean DS=
+-3=20
+for this Transaction.'  Or better yet you might consider a generic referenc=
+e=20
+to the relevant Annex that should apply which might let you delete the=20
+sentence referring to the quality as well. We have changed the first senten=
+ce=20
+of the long description to read " A US Bandwidth Transaction with Enron=20
+Broadband Services, L.P. ("EBS") pursuant to which the Seller shall sell an=
+d=20
+the Buyer shall buy the quantity of DS3 Bandwidth Units submitted by=20
+Counterparty via the Website.
+
+Does 'DSO' need to be defined somewhere? DS0 is a term generally known in t=
+he=20
+industry and is only used in the calculation of the Contract Price in the=
+=20
+long description, so we chose not to define it - also the definition is=20
+incredibly long, complex and technical.  If you feel strongly about it, we=
+=20
+can include it, but since the long description tells you how many DS0's you=
+=20
+should include for calculation purposes, we didn't think that it was=20
+necessary.
+
+The way the different Price definitions fit together has also eluded me -=
+=20
+there is a formula in the Long Description and a different formula in the=
+=20
+GTC.  The formula in the long description differs from the formula in the G=
+TC=20
+(and in the Master Agreement) in order to accomodate the way that the price=
+=20
+is being quoted on EnronOnline. The quote represents the variable component=
+=20
+of the "Unit Price" in the GTC's and the Master Agreement - In order not to=
+=20
+confuse people, we decided to include the formula in both the long=20
+description and the confirmation so that customers could know that the Unit=
+=20
+Price was calculated using the price quoted.  Unless industry trading=20
+convention is to the contrary, the site makes more intuitive sense when the=
+=20
+volume quoted and the price quoted use the same units.  If the volume is=20
+Bandwidth Units and the price is a per mile number some counterparties (or=
+=20
+perhaps more likely their lawyers) may be confused.  The GTC contains the=
+=20
+defined term 'Unit Price' which is in $/Bandwidth Unit.  It seems to me tha=
+t=20
+if we can quote the price as the Unit Price and the volume as Bandwidth=20
+Units, we can ignore the number of DSO's per Bandwidth Unit and the number =
+of=20
+DSO miles for the transaction. =20

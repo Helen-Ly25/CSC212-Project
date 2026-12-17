@@ -1,0 +1,79 @@
+Frank,
+
+The new procedures for trading basis are working well.  We still need to get 
+the desk comfortable with submitting orders to you guys, but overall I am 
+pleased with the new procedure.    I need to work on staying out of the basis 
+market entirely going forward. Can you also try to work all basis at Socal 
+through Keith.  Let Keith and Mo see all of your Socal/Malin spreads in the 
+future.  I think I gave you an order to work Apr-Oct 02 socal/malin at the 
+same time Keith was trying to sell a-o 02 socal basis.  I will let him know 
+in the future so that we do not cross him in the market.
+
+Thanks,
+Mike
+
+The index products look great.  Can you have the same constraint language 
+included on the PG&E Topock location for creating the phys forward (fixed 
+price) product?  Let me know when that is done.
+
+Thank you.
+
+Mike
+
+Let's talk to Matt about the forecast sheets for Socal and PG&E.  He needs to 
+work on the TW sheet as well.   Also, I would like him to create a sheet on 
+pipeline expansions and their rates and then tie in the daily curves for the 
+desk to use.
+
+Mike
+
+Mark,  
+
+Please describe in detail, the downstream capacity available to transport 
+this gas.  How does the CIG capacity being sold to Coastal impact this 
+point?  If you can make the case for this gas flowing without constraint, 
+then I see no problem in making a fixed price bid for the full volume.
+
+A rough sketch of the gas location and its downstream flow options would be 
+nice. 
+
+Thanks,
+
+Mike 
+
+I sent an email to Phillip as well.  We will find out.
+
+Please check the gd swap cheyenne positions for March.  I am confident that I 
+have cheyenne short positions on this month, but they are not showing up in 
+the intraday tab.  Please check to see if they are booked as kern/opal by 
+mistake.
+
+Thank you.
+
+Mike
+
+Melba,
+
+Thank you for your assistance.  These look good.
+
+Mike
+
+You guys have no chance of building a strong presence here at Enron.  Susan 
+and I will make sure of it.
+
+Stick to the Galant Night and Blancos.
+
+	
+	
+
+	
+	
+
+Melba,
+
+Please set up the Souther border, PG&E and Southern Border, Socal inices in 
+the database.  We have new risk coming in April that needs to find a market 
+soon on EOL.   We can have NGI send you the new index posting if you need 
+it.  Also, please acitvate long term index products of one year.  There is 
+also a PG&E topock phys product in the one month category for april that 
+needs to be activated.

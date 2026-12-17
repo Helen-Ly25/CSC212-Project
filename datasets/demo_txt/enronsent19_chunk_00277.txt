@@ -1,0 +1,75 @@
+//propagate to maturity
+	for(month=1; month<=toEndMonth; month++)
+		for(it=1;it<=month;it++){
+			if(it==1)
+				nperiods=freq1;
+			else
+				nperiods=freq;
+
+			for(j=1;j<=nperiods;j++){//do freq times simulation within a month
+			      temp1=ffVol[month-it+1]*ffVol[month-it+1]*0.5*DT;
+			      for(temp2=0.0,k=1;k<=nfactor;k++)
+			      temp2 +=L[month-it+1][k]*sqrtDT*nrv[it][j][k];
+			      price[month] *= exp(-temp1+temp2);
+			      fwdCv[month][j]=price[month]; //remember only the prompt month contract evolution
+                  if(it==month-1 && month !=1)
+				    fwdCv2[it][j]=price[month];//prompt+1, NOTE: maturity month=1 can never be prompt+1 
+			}
+		
+		}//it, month
+
+// month =0 current spot
+
+        it=0;  // initialization
+
+		for(month=0;month<toEndMonth;month++){ //spot price and 2-state binning
+
+            correlp=sqrt(1.0-correl[month+1]*correl[month+1]); // correlation between prompt and seasonal spread
+                                                               //correl[1] is shifted for correl[0], current spot vs prompt
+		    prompt=fwdCv[month+1][1];
+
+			if(month==toEndMonth-1) //
+			    prompt2=prompt;  // end point
+			else
+                prompt2=fwdCv2[month+1][1];
+
+			//F0_0=2.*prompt-prompt2;
+            F0_0=price[month];  // convergency theory
+
+			spot0 = F0_0 + mean_spread[month+1];  // mean_spread  need to declared !!!
+
+            if(month!=0){
+				var_s=spot0*spot0*(exp(svol[month+1]/12.0)-1.);
+				var_F0=F0_0*F0_0*(exp(ffVol[1]/12.0)-1.);
+			}
+			else{
+				var_s=spot0*spot0*(exp(svol[month+1]*freq1*DT)-1.);
+				var_F0=F0_0*F0_0*(exp(ffVol[1]*freq1*DT)-1.);
+			}
+
+			b=2.*F0_0*correl[month+1]*ffVol[1];
+			if(month!=0)
+			  cc=(var_F0-var_s)*12.0;
+			else
+			  cc=(var_F0-var_s)/(freq1*DT);
+
+			temp1=b*b-4.0*cc;
+			if(temp1>TINY)
+			  delta = (-b+sqrt(temp1))/2.0;
+			else
+			  delta = TINY;
+
+			spot1 = mean_spread[month+1];// shifted here due to input range
+
+			if(month!=0)
+				nperiods=freq;
+			else
+				nperiods=freq1;
+
+			for(j=1;j<=nperiods;j++){
+
+				if((delta-1.1*TINY)>0.0){
+				   x=correl[month+1]*nrv[month][j][1]+correlp*gasdev(&idum); //correl[month] should start from zero, but shifted here
+				   temp2 = delta*sqrtDT*x; 
+				   spot1 += temp2;
+				}

@@ -1,0 +1,74 @@
+Please amend the Oneok file asap.
+
+Regards,
+bd
+
+This counterparty is approved for all products except power and Argentina gas 
+(no credit deriv too).
+
+(g) Additional Event of Default.  The following will constitute an additional 
+Event of Default for purposes of Section 5(a):
+
+(ix) (i) in the case of Party A, if Enron Corp. ceases to own, directly or 
+indirectly, one hundred percent (100%) of the outstanding capital stock or 
+other equity interests of Party A having ordinary voting power; or (ii) in 
+the case of Party B, if Enron Corp. ceases to own directly or indirectly, one 
+hundred percent (100%) or more of the outstanding capital stock or other 
+equity interests of Party B having ordinary voting power.
+
+We only send this to the legal team that follows, not the distribution that 
+Brad sends it to.
+	Tana Jones
+	11/16/2000 04:15 PM
+		 
+RUSH BELOW.
+	Bradley Diebner
+	11/16/2000 03:59 PM
+		 
+Please amend the Oneok file asap.
+
+Regards,
+bd
+
+Attached is Annex A for the Omnibus, revised only to change "ECT" to "ENA".
+
+What do you think?
+	Dune Thorne <dune.thorne@oracle.com>
+	11/16/2000 07:08 PM
+		 
+Tana,
+I sent the CDA to our legal team and they had a few changes to make. Can
+you make these changes and send it back?
+
+Regards,
+Dune
+
+Content-Transfer-Encoding: 7bit
+Return-Path: <Jane.Akdoruk@oracle.com>
+Received: from oracle.com (dhcp-5op6-5op6-east-144-25-179-66.us.oracle.com 
+[144.25.179.66]) by gmgw01.oraclecorp.com (8.8.8+Sun/8.8.8) with ESMTP id 
+NAA02374; Mon, 13 Nov 2000 13:46:28 -0800 (PST)
+
+Dune, I've reviewed the NDA and all of their changes are acceptable, except:
+
+--  The additions to the two sentences in Section 1 don't make sense as
+written, so should be restated as follows:
+Any written Confidential Information will be clearly labeled "Confidential
+Information" or, in the absence thereof, will be deemed Confidential
+Information if it is of such nature as should be known to the receiving Party
+to be confidential.  Any Confidential Information transmitted orally will be
+clearly identified as such by the Party disclosing such information at the
+time it is disclosed or, in the absence thereof, will be deemed Confidential
+Information if it is of such nature as should be known to the receiving Party
+to be confidential.
+
+--  We can't agree to the new language in Section 10.
+
+Feel free to forward my comments to Enron if you would like.  I would have
+revised the CDA accordingly, but they use a different redlining system than we
+do.
+
+Thanks.
+
+--
+Best regards,

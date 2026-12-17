@@ -1,0 +1,77 @@
+I'm heading to Chicogo this week. (St. Charles
+actually) I'm hoping that I will even make it. The
+weather is so bad up there that they are cancelling
+flights now. And what am I supposed to do once I'm
+there? Do you think that this poor little Texas boy
+has ice and snow clothes? What use would I have for a
+wool coat down here. I'm going to freeze my tushy off.
+
+__________________________________________________
+Do You Yahoo!?
+Yahoo! Shopping - Thousands of Stores. Millions of Products.
+http://shopping.yahoo.com/
+
+So is that a yes now or is it still a no?
+
+Gabriel Monroy
+03/05/2001 11:04 AM
+Lupe's sounds good for my craving. You know I love Fajitas from there. What 
+made you think I did not like Lupe's?   The reason I don't want to go is me 
+disrupting your conversations of accounting. 
+
+Gabriel 
+
+Congrats on finally accomplishing something.  Have got some good gossip, but 
+I almost got busted a minute ago so you're gonna have to wait!!
+
+Robin
+
+Brian/Kathy,
+
+I have attached a copy of a report that is given to John Lavorato every 
+morning.  This report shows basis positions by trader for specific points.  
+Please let me know if the positions we are reporting for the Canadian traders 
+are correct.  If you unhide columns C-S you will find the curves that are 
+added in each section.  The curves highlighted in green are used for 
+intramonth positions and the white are the basis curves.   The intra-month 
+position that shows is a combination of  physical and gas daily.  All other 
+time periods are only basis notional.  If you have any questions give me a 
+call.  
+
+Thanks,
+Robin
+
+Robin Rodrigue
+10/23/2000 11:42 AM
+Vern,
+
+I am now responsible for publishing the EES Gas Position Report.   It seems 
+that the websave version that I received in the attached email is not updated 
+to publish the EES report.  Could you please send me an updated version or 
+let me know what I need to do so that I can publish this report?
+
+Thank you,
+Robin
+x57478
+
+Gabriel Monroy
+10/20/2000 07:56 AM
+Attached is the latest version of the Add-In for publishing Executive 
+Reports.  It contains the "Pulp & Paper P&L", "Pulp & Paper Position", "Pulp 
+& Paper Price", "Emissions Summary", and "Natural Gas Net Fixed Price 
+Positions By Book (Ignores Correlation)" subroutines.
+
+John Lavorato is expecting to see these publish reports in the updated viewer 
+tomorrow morning!
+
+To use this latest version of the Add-In:
+
+Close all instances of Excel.
+Detach the attached websave2.xla file into the Microsoft Office's Library 
+directory.  Usually this is C:\Program Files\Microsoft Office\Office\Library
+Launch Excel.
+Under the Tools menu selection, select Add-Ins...
+In the "Add-Ins available" list, look for "Websave."  If present, uncheck 
+it.  This is the old version of the add-in.
+There should be a "Websave2" in the list.  This is the current version of the 
+add-in.  Check it and click the OK button.

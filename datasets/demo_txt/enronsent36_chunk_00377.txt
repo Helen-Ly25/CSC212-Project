@@ -1,0 +1,77 @@
+Enron International
+	     Structuring Group
+	
+
+Yes, BONY is getting back to me today with the cost to create the ADRs.  
+From  tax standpoint, Lynn has determined that if we move the shares via a 
+capital reduction, there will be no Brazil or US tax (other than perhaps a 
+CPMF) since we will move the shares at their original basis.  So the price 
+doesn't matter too much--but I don't want to take any chances with the Brazil 
+tax authorities.  Better to move the shares now when the price is pretty even 
+than to move it later when the price has doubled; it would be a tempting tax 
+target.
+
+Regards,  Bruce
+
+Pedro Henrique Oliveira
+
+12/03/99 07:02 AM
+Bruce is working with Robert and Lynn trying to create "special" ADR that 
+will not be listed.
+
+Alternatively, specially if we are going to prepay Eletrobr?s' debt, we can 
+always trade some portions of the shares, on the stock exchange between Ernon 
+companies.  This method would take us some time to do all our position, but 
+the advantage is we would be creating listed ADRs.
+
+Pedro
+
+Kent Castleman
+12/03/99 08:58 AM
+the sotck continues to run up - what happened to the project to move the 
+shares offshore?
+
+Kent
+
+Roberto Schloesser
+12/02/99 08:13 PM
+
+Bruce:  I'm out of the office tomorrow but will be back Monday.  Let's talk 
+then please.  Sara
+
+Here is the update:
+
+1. BONY is getting a legal opinion on the ADR issuance and is in contact with 
+Millenium's attorneys.
+
+2. DKB has performed investigations on whether these ADRs must be restricted, 
+DKB's view is that they should not restricted.  This is highly arcane US SEC 
+law (so my summary is probably missing a lot of finer points), but my 
+understanding is that DKB views the sale of the local shares as a real sale, 
+with a public notice, a public underwritten auction etc,and there is nothing 
+restricted about the shares.  I don't think BONY would dispute that, but I 
+think their interpretation (and our legal view) is that the shares are 
+restricted because they are shares that were not registered with the SEC 
+under the original ADR issuance and, critically, they were sold by the 
+"Issuer".   That is, BONY's view is that BNDES is the same as Millenium b/c 
+they are both government entities--ie BNDES is the "Issuer".  Therefore, 
+regardless of the public nature of sale of the shares (and the fact that the 
+shares aren't restricted for trading locally in Brazil), the shares issued as 
+ADRs would be restricted per US law.
+
+Now, ultimately we have to go with what BONY says b/c they issue the ADRs.  
+However, before we charge back to BONY and argue DKB's case, I would 
+appreciate a review by Skadden back to me on whether these shares if issued 
+as ADRs would be restricted.  We want unrestricted, NYSE ADRs if possible.
+
+3. When the ADRs are issued, they will be issued to PEP, a Brazil company, 
+but deposited in one of the CayCo parents of PEP custody account.  We will 
+need to check Brazil law and revise our MS custody account accordingly to se 
+eif we can do this.  Sara, again I will try to call tomorrow, I apologize for 
+the delay.
+
+4. The plan to move the ADRs out of Brazil is as follows. There will be no 
+sale and no cash movement.  There may be a CPMF.  PEP will perform an 
+"in-kind" capital reduction of the shares back to its CayCo parent.  This 
+will probably require some Brazil government approvals (or may not).  If so, 
+what are they and how long will they take?

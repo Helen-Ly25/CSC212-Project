@@ -1,0 +1,78 @@
+Here is the January file.  If you have any questions feel free to give me a 
+call.
+
+Robin
+x57478
+
+Now that that lady is irritating you maybe you'll finally miss me.  Well, I 
+might finally be getting somewhere on my move.   I now have an informal offer 
+that is acceptable.  I just need it in writing now.  But it looks like I'll 
+be in Chicago by March 12th.  Yikes...I have a lot to do before then.  We 
+need to all go to lunch before I leave.  
+
+Good luck ignoring your neighbor.  RR
+
+Becky Pitre
+02/21/2001 10:28 AM
+Need something to do?  The lady that sits in your old spot is helping her 
+brother with his divorce.  In fact he may not have to anything but show up in 
+court!  The details I don't care to hear, but I can't help it.  I can hear 
+everything and every day there is some new personal matter that needs to be 
+taken care of.  Maybe if she stuck to just her own business she wouldn't be 
+on the phone so much and I wouldn't have to hear all the junk.  Gag.  B.
+
+As long as he leaves after me I think it's great!!!  
+
+Hahaha.  That was pretty funny.  I have a feeling that's the reaction my 
+grandmothers will actually have.  
+
+I thought you  comments about the "flexibility" of the program were 
+hilarious.  I just talked to Laura.   I'm moving to Chicago.  I'll give you 
+all the details and dates later.  
+
+Susan,
+
+The NG-PRICE-PRC book will now be calculated using two post ids.  Therefore, 
+we need an additional RisktRAC book id for the Price book so that we can 
+capture both post ids.  Please set up an NG-PRICE2-PRC book with the same 
+attributes as the NG-PRICE-PRC book.  The new books needs to be added to the 
+AGG-GAS, AGG-GASIII and AGG-GASIV portfolios.  In AGGIII and IV, please set 
+up a separate portfolio for the new book.  The new portfolio should be named 
+M_Maggi.  
+
+If you have any questions, give me a call.
+Thanks,
+Robin
+
+Yeah right!  Nice try - Geek!
+
+Rebecca:
+I was just talking to Fred Mitro and he says you have put together a couple 
+of different models on coal.  Can you please send me those models, so I can 
+get an idea on how you guys are looking at the analysis.  Thanks!
+Regards,
+Ben
+
+I talked with Don Miller and Mitch Robinson and it seems that they have also 
+covered your other concerns.  They were the ones who I contacted with your 
+concerns regarding your demin water, tax abatement and electricity questions.
+Ben
+
+Gus:
+Are you able to assistance me in answering #2.  I have already received 
+Dave's comments.  Thanks
+Ben
+
+Amy:
+Here are the answers to your questions.
+With regards to the air permit to construct application, Jinsung will send it 
+to you by email today, if he hasn't already;
+The Petition for Alternate testing, has been sent to you;
+3.     This is a one time report to the State's emergency planning committee, 
+the local emergency response department, and the local fire department 
+declaring the presence of sulfuric acid and lead in quantities greater than 
+500 lb and 10,000 lb, respectively.  These notifications are being mailed out 
+today. 
+4.     We are in the process of tracking down the analytical data associated 
+with the Lake Acquisition property and will hopefully have that to you later 
+today.

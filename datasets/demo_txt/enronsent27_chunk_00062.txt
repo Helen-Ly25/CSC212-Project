@@ -1,0 +1,75 @@
+Vols. targeted for storage   200,000/d
+
+Enron sells AEP 200,000/d in storage at June IFGMR HSC index plus storage costs.  Any additional volumes would be sold to AEP at July index.  Enron sells 50,000/d gas daily swap at IFGMR Waha and 50,000/d gas daily swap at IFGMR HSC.
+
+Case 2
+Core term index position     200,000 short (50,000/d Waha, 150,000/d HSC)
+Thirty day index position     400,000 long   (50,000/d Waha, 100,000/d Agua Dulce, 100,000/d Thompsonville, 150,000/d Katy)
+Total Index Position            200,000 long
+
+Vols. targeted for storage    200,000/d
+
+Enron sells AEP 200,000/d in storage at June IFGMR HSC index plus storage costs.
+
+I reviewed Article 4 and the disclosure schedules to the Purchase and Sale Agreement and see no changes necessary related to the areas of my responsibility.
+
+Tom
+
+Attached are the  disclosure schedules to the Purchase and Sale Agreement with AEP.  I have also attached the portion of the PSA that contains the reps and warranties to which the schedules relate. Please review the following schedules against the reps and warranties to which they relate and let me know if any changes or updates need to be made.  This is necessary to comply with responsibilities to update these schedules prior to Closing. I would appreciate your response by Friday morning. If you have any questions please call me at ext. 35465.
+
+ << File: ARTICLE 4.doc >>  << File: distributionschedules to PSA-final.DOC >> 
+
+Thank you,
+Sandi Braband
+Senior Counsel
+
+Fine with me.
+
+it would be easier if you waited till the 18th and changed everything of nothing.
+
+Barbara has said legal would give us the green light on Friday the 18 th the proceed with making
+changes to all the systems that need to occur for bid week.  
+
+Please let me know what you think,
+
+thanks
+
+bob
+
+Bob, 
+Just wanted to pass the information I am getting below on to you. Didn't you think we would not know until the 18th?
+See below, Tom Martin is wanting products changed on the 16th. Do you have any news I don't have yet.
+Thanks for your help.
+Jennifer
+3-5824
+  
+
+Please note "HLP" change below.  Thanks.
+Barbara Gray has informed me that you have been inquiring about modifying the Texas EOL physical products to ENA as the counterparty for June.  The products you have to be concerned about are Waha and Exxon Katy Tailgate.  The other physical products are HPL related and will no longer be used.  There is a slight possibility that the Agua Dulce product may continue but I will contact you if it needs to be changed to ENA.  Our need for these ENA products will be approximately May 16th, when we want to roll out our June products.
+
+Please call me if you have any questions.
+
+Tom
+
+x 33079
+
+Ok.
+
+Tom
+
+I would like to take a day of vacation on Wednesday, May 23rd.  Daniel will be covering for me.  Please let me know if this will be a problem, since I know that it's right before Bid Week.
+
+Thanks,
+Laura
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.

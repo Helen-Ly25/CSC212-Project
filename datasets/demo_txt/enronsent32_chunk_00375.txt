@@ -1,0 +1,75 @@
+Your Fit Factory Dues is due in full December 31st.
+ 
+Thank you,
+Jennifer Ballas
+and
+The Fit Factory Board
+
+Good Evening,
+
+We just completed the Chapter 11 application to zero-out the schedule volume on selected deals.  The new executable is located at  o:\portland\westdesk\california scheduling\chap11.exe.
+
+We did some preliminary testing with Phil Platter and all looks good.  We will migrate the new application to production on Monday using the traditional method so that it will be accessible from the Enpower toolbar.
+
+Phil can show you how to create the short-cut.
+
+Thanks,  David Poston
+
+Thanks Dave
+
+Good Afternoon,
+
+We have just completed the first part of the application requested this afternoon that will zero-out the schedule strip volumes for deals selected through this new program.  The program I am sending you now only selects deals.  The ability to zero-out the schedules will be available in about an hour.  However, we want to get the program out to you guys as soon as possible so that you can find any potential bugs.
+
+Thanks,  David Poston
+W#  713-345-7834
+C# (713) 962-0973
+
+Here are the instructions on how to run the application:  (Please note that the app can run in Terminal Server or the local desktop)
+
+1.  Make sure the Enpower Launchpad (Menu) is already up.
+
+2.  Detach the chap11.exe and copy the file to c:\enpower
+
+3.  Locate chap11.exe using MS Explorer and right click on the file.
+
+4.  Choose create short-cut.
+
+5.  Next select the short-cut, right click and choose properties.
+
+6.  Click on the Short-cut tab and in the field that says target, please modify as indicated below.
+
+c:\enpower\chap11.exe userid password pwrprodn_ded
+
+Example:  c:\enpower\chap11.exe dposton2 password pwrprodn_ded
+
+7.  Lastly, double-click the short-cut and the application should come-up.
+
+ 
+
+ps - Mike Tully will be available to help if you have any problems.
+
+I would like to attend.
+
+Thank You
+
+Please let me know if you would be interested in attending a Derivatives III course in Portland (next year).
+
+(We are working to create a training calendar for 2002 and would like to be sure we have enough interest to offer DIII next year.)
+
+Thanks!
+Julie & Grace
+
+Yes, I would.
+
+Holden, let me know if you want to sign up for this fantastic opportunity.
+ 
+Anybody have candidates for this?
+ 
+Tim
+ 
+A Developmentor manager has an introductory VB class locally that he is trying to fill.  I took a COM+/2000 class from them in December, and they are first class.  How many of us would be interested (no commitment at this point)?
+ 
+I believe this is Developmentor's 12/3 one-week course (see  <http://www.develop.com/dm/course.asp?id=10>)  It ordinarily goes for $1800 per person.
+ 
+Mike N, can you give me some guidance regarding how much cost per person or how much cost total you would be prepared to pay.  Again, he is trying to fill up a class that is about to be cancelled, and I think he would be willing to negotiate.

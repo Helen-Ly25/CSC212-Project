@@ -1,0 +1,83 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>339</OMNICalendarEntryID>
+        <OMNICreatedDate>12/19/2000 8:24:28 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>12/19/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>12/19/2000 11:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>12/19/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Lunch with Don Kelly</OMNISubject>
+        <OMNIEndDateTime>12/19/2000 01:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/19/2000 01:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>12/19/2000 11:30:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>340</OMNICalendarEntryID>
+        <OMNICreatedDate>12/20/2000 8:40:37 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNICalendarDateTime>12/20/2000 04:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>12/20/2000 04:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>12/20/2000 04:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/20/2000 05:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/20/2000 05:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>12/20/2000 04:30:00 PM</OMNIOriginalDateTime>
+        <OMNISubject>Mtg. w/John Lavorato (Org./Promotions)</OMNISubject>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>12/20/2000 08:41:43 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>341</OMNICalendarEntryID>
+        <OMNICreatedDate>12/15/2000 2:04:45 PM</OMNICreatedDate>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>12/15/2000 02:15:00 PM</OMNIReminderTime>
+        <OMNISubject>Dinner w/Lavorato & Desk Heads @ Pappa's Steakhouse</OMNISubject>
+        <OMNITimeRange>12/20/2000 06:00:00 PM-12/20/2000 08:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNICalendarDateTime>12/20/2000 07:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDateTime>12/20/2000 07:00:00 PM</OMNIStartDateTime>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIStartDate>12/20/2000 07:00:00 PM</OMNIStartDate>
+        <OMNIEndDateTime>12/20/2000 10:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/20/2000 10:00:00 PM</OMNI$NoPurge>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>12/15/2000 02:06:36 PM;12/15/2000 02:06:36 PM;12/18/2000 11:22:51 AM;12/18/2000 11:22:51 AM;12/18/2000 11:23:53 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

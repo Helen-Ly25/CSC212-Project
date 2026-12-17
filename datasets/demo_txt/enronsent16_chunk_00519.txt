@@ -1,0 +1,79 @@
+Tarun Mukherjee <tmukherj@uno.edu> on 11/16/2000 10:04:30 AM
+Dear Dr. Kaminski,
+
+I invite you to apply  for the  recently announced endowed chair position in
+our department. The position, James R. Moffett Chair, is named after the CEO
+of Freeport McMoran. You come highly recommended by John martin of Baylor
+whose opinion we value greatly.
+
+The attached file provides more information regarding the required
+qualification and responsibilities of the Chair.  If you have any question,
+please feel free to contact me (I am co-chair of the search committee),
+Professor Gerald Whitney (gwhitney@uno.edu, Co-chair of the search
+committee), or Dr. Walter (Dub) Lane (wlane@uno.edu, the Department Head).
+
+We look forward to receiving your application soon.
+
+Tarun K. Mukherjee
+Professor of Finance and Co-Chair, James R. Moffett Search Committee
+Department of Economics and Finance
+University of New Orleans
+New Orleans, LA 70148
+(504)280-7146-Work
+(504)-280-6397--Fax
+
+ - Ad for Moffett Chair-.doc
+
+Zimin Lu
+11/17/2000 04:37 PM
+Stinson,
+
+I add the total P/L due to contract rollover.  When the number of trades is 
+large
+and the spread is not too small, the model prints a lot of money, dominated by
+those trade earning the half of BO spread. 
+
+I also wrote an explaination about the model on the front page. I think we 
+are 
+ready to deliever the model V.1.
+
+The next step is to incorporate the intra-day market movement by using high 
+and low
+prices into the pricing.  I will call you on Monday.
+
+Happy Thanksgivings !
+
+Zimin
+
+Naveen Andrews@ENRON
+11/17/2000 04:41 PM
+Tanya,
+            The exponentials we tried earlier (a+bexp(-cx), etc, fit well b=
+ut=20
+gave negative numbers in the bootstrapping.
+            I tried a + b(t+c)(-1) , a standard power law, and as the ?acco=
+mpanying graph shows (for the 12 months), the fits are quite good.?        =
+    In this case, the ffvols do not become negative (I believe this ?corres=
+ponds to your 0 beta).  ?  I would have preferred exp(-t) and variants (can=
+ explain owing to ?mean-reverting vols), but the power law might be a pract=
+ical alternative ?(from an implementation standpoint).?Naveen??? ????Tanya =
+
+Robert Johnston
+11/17/2000 04:43 PM
+Everything the Gore campaign was hoping to hear from Judge Lewis this morning 
+they heard from the
+Florida Supreme Court this afternoon. Voting 7-0 on its own motion, this very 
+activist court of all Democrats
+ordered Secretary of State Harris not to certify the vote "until further 
+order of the court." This is a massive
+victory for Gore (and more than even the Gore forces expected) and completely 
+reverses the devastating
+body blow dealt by Lewis this morning. A hearing is scheduled for Monday at 2 
+pm on the issue of the
+manual recounts.
+
+What this means is the counting will go forward on a 24-hour basis in Palm 
+Beach and Broward counties.
+ This also saps the Bush campaign of much of the positive PR momentum they 
+had built up as we
+head into the weekend.

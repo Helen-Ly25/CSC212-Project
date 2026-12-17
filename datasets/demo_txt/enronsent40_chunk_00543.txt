@@ -1,0 +1,76 @@
+PLAY (conservative):
+
+BUY  CALL MAR-50 NRC-CJ OI=160 A=$4.87
+SELL CALL FEB-50 NRC-BJ OI=289 B=$3.62
+NET DEBIT TARGET=$1.00 TARGET ROI=50%
+
+Chart = http://quote.yahoo.com/q?s=NRC&d=3m
+*****
+
+CNTO - Centocor  $39.93     *** Butterfly Spread ***
+
+Centocor makes therapeutic, diagnostic drugs for cardiovascular
+problems, cancer and other diseases. Three of their products are
+approved for sale in the US: ReoPro prevents blood clots during
+angioplasty, Remicade treats the bowel disorder Crohn's disease
+(and is being tested for efficacy against rheumatoid arthritis),
+and Panorex treats cancer. ReoPro is sold in the US and Europe by
+Eli Lilly. Centocor's drug Avakine is in the final US testing
+stages for treatment of Crohn's disease. The company owns the US
+and Canadian marketing rights for Retavase, a cardiovascular drug
+developed by Roche Holding. Centocor is also selling its oncology
+diagnostics business to focus on therapeutics.
+
+Recently, Morgan Stanley Dean Witter cut its rating on the firm
+to "outperform" from "strong buy" and adjusted its 12-month price
+target to $51 per share from $62 per share. We think that's a bit
+optimistic as CNTO has been trading around $35 to $45 for almost
+two years and has a very long term base with no immediate signs of
+a significant character or trend change. The volatility of the
+holiday bull-run seems to have dissipated and the sideways trend
+is now resuming. We are going to start this play as a "butterfly"
+but plan to roll-out of each spread as the stock price moves about
+the $40 range.
+
+PLAY (conservative/long-term):
+
+BUY  CALL  APRIL-35 COQ-DG OI=364  A=$7.50
+SELL CALLS APRIL-40 COQ-DH OI=507  B=$4.38
+BUY  CALL  APRIL-45 COQ-DI OI=1227 A=$2.68
+NET DEBIT TARGET=$1.00 TARGET ROI=50%
+
+The butterfly spread is generally a neutral position that is
+a combination of both a BULL spread and a BEAR spread. This
+spread is designed primarily for the stock that will not
+experience much of a net rise or decline by expiration. It
+generally requires only a small investment and has a limited
+risk but profits are limited as well. It can also be costly
+in terms of commissions so you should consider playing these
+combination strategies with a low cost (discount) broker.
+
+There are three strike prices involved in a butterfly spread.
+With calls, (and it can also be done with puts) the butterfly
+spread consists of buying one call at the lowest strike price,
+selling two calls at the middle strike price and buying one
+call at the highest strike price. Next week, we will run the
+complete strategy narrative again to help the beginning traders
+with the technique.
+
+Chart = http://quote.yahoo.com/q?s=CNTO&d=3m
+
+INDEX OPTION SPREADS
+********************
+As a trader, you may be familiar with options on individual stocks
+where you have the right to buy (call option) or the right to sell
+(put option) a particular stock at some predetermined price within
+some predetermined time. The buyer has the rights and the seller
+the obligations. With index options the basic ideas are the same.
+Index options allow you to make investment decisions on a specific
+market industry or on the market as a whole. Spread strategies can
+be made with index options similar to those made with individual
+stock options. Many professional traders employ index spreads as a
+hedge strategy. We favor debit positions on the SPX for momentum
+and longer-term plays and OTM credit spreads on the OEX when the
+risk/reward is favorable. Low ROI disparity spreads will be listed
+(when available) for the conservative index trader.
+*****

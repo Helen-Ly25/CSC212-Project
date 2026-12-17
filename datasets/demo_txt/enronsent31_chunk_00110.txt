@@ -1,0 +1,84 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>146</OMNICalendarEntryID>
+        <OMNICreatedDate>11/27/2000 8:35:19 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>PRC- Gas Trading 49C4</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>12/05/2000 11:30:00 AM</OMNIOriginalDateTime>
+        <OMNICalendarDateTime>12/05/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>12/05/2000 11:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>12/05/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/05/2000 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/05/2000 05:30:00 PM</OMNI$NoPurge>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>11/27/2000 08:35:38 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>147</OMNICalendarEntryID>
+        <OMNICreatedDate>10/2/2000 8:25:18 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>12/08/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDateTime>12/08/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/08/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNISubject>Financial Books Meeting, EB3270 (Irena x36143)</OMNISu=
+bject>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIOrgEntityNumber>2</OMNIOrgEntityNumber>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIOriginalDateTime>10/20/2000 10:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$NoPurge>10/06/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIStartDate>10/20/2000 10:00:00 AM</OMNIStartDate>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/02/2000 08:25:20 AM;10/02/2000 08:25:20 AM;10/02=
+/2000 08:25:20 AM;10/02/2000 08:25:20 AM;10/02/2000 08:25:20 AM;10/17/2000 =
+12:06:40 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>148</OMNICalendarEntryID>
+        <OMNICreatedDate>11/15/2000 9:05:04 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>12/12/2000 11:30:00 AM</OMNIOriginalDateTime>
+        <OMNICalendarDateTime>12/12/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>12/12/2000 11:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>12/12/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/12/2000 01:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/12/2000 01:30:00 PM</OMNI$NoPurge>
+        <OMNISubject>Holiday Luncheon - Carrabba's</OMNISubject>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>11/15/2000 09:05:13 AM;11/15/2000 09:05:16 AM;11/15=
+/2000 09:05:17 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

@@ -1,0 +1,79 @@
+@ENERGY (Swing)
+SWINGOPT and STRIPSWINGOPT now allow for valuation of swing straddle
+contracts with overall load constraints. 65-70% speed improvement. The
+module is now out of beta.
+
+@ENERGY (Weather)
+30-35% speed improvement.
+
+If you have any questions please feel free to contact us. We appreciate this
+Regards,
+
+Michelle Mendoza
+Support@fea.com
++1-510-548-6200
+Financial Engineering Associates, Inc. (FEA)
+
+NOTE: Using EXPLORER leads to unpredictable results, so we suggest using
+      NETSCAPE or a DOS shell.
+
+USING NETSCAPE:
+
+In the Location box type: ftp://energy@ftp.fea.com
+Password: 2rbzxgv5
+
+energy-2.0-win32.exe is for Windows 95/98/2000/NT. Download and run on
+a local drive.
+
+USING A DOS SHELL:
+
+At a DOS prompt type: ftp ftp.fea.com
+User: energy
+Password:  2rbzxgv5
+
+Type "binary" and hit 'return'.
+Type "ls" for a list of available files.
+Type "get" energy-2.0-win32.exe and and wait for the ftp> prompt.
+Type "quit".
+
+The file will be downloaded into the directory at which you entered the ftp
+site.
+Double click on the exe and follow the instructions on the screen.
+
+Stinson,
+
+We have to let him know that he should get the update.
+
+Vince
+
+Stinson Gibner
+01/31/2001 09:02 AM
+Zimin has been taking the burden of keeping up with it.
+
+--Stinson
+
+FYI
+
+Vince
+Sure.  I'd love to share my experiences.  Have him give me a call.
+
+By the way, the chapter you sent has been VERY helpful to me in coming to
+understand Enron's early history.  "I'm getting it" even if slowly.
+
+John
+
+At 07:57 AM 1/31/01 -0600, you wrote:
+>John.
+>
+>I want to ask you for a favor. Can you help
+>this fellow (who is negotiating a contract with John Wiley
+>by giving him some advice?
+>
+>Vince
+>---------------------- Forwarded by Vince J Kaminski/HOU/ECT on 01/31/2001
+>07:58 AM ---------------------------
+>
+>
+>Steve Bigalow@ENRON
+>01/31/2001 07:37 AM
+>

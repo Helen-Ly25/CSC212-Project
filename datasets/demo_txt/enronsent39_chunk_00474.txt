@@ -1,0 +1,74 @@
+Thanks,
+Geiv
+
+Chris,
+
+Here's something to get you started.  Included is the original work request, #1692, which was our initial request for data from them.  It has been trimmed down somewhat so that we could get something within the timeframe we wanted.  Their latest response is in the ROM file.  The file "Ranger0712.zip" has the latest presentation given to us by CSC regarding this project.
+
+Neal
+
+ - CES1692.ROM.RangerIteration I 071901.doc 
+  
+ - Ranger0712.zip 
+
+ 
+ 
+As part of Project Ranger, it is my goal to have a single repository to house all actual data, allowing users to access data through an ad hoc reporting tool.  Additionally, as areas identify needs, I would hope that we can develop feeds rather than just ad hoc reporting.
+ 
+We are setting up a meeting with CSC for this Wednesday to discuss the needs and start defining Iteration 2 of the project.  Vivian forwarded me this meeting that you have already set-up.  My question:  Without knowing the full scope of your efforts, I'd like to propose a single initiative to obtain actuals.  Additionally, we wanted to set-up this meeting for Wednesday when the CSC business analyst is in town.  Do you think it would be advantageous to combine the meetings, and schedule it for Wednesday?  
+ 
+We will move forward with our efforts and will schedule a meeting for Wednesday.  If you all want to combine efforts, please let me know and we will include you on the meeting.
+ 
+Chris - I had already included both you and Murray on the invitation listing.  Will you forward this E-mail to him?  I'm having problems trying to call up his E-mail address.
+ 
+Please let me know.  
+Brief description:
+Date:
+Time:
+EB1114 / CSC Metering Data
+07/24/2001
+10:00 AM - 11:00 AM
+ 
+Detailed description:
+Kenny Ha, Todd Taylor, John Rutledge, Maurice Winter, Vivian Hart, Chris Stokley, Murray O'Neil
+Invitations have been sent to:  Todd Taylor/HOU/EES, John Rutledge/HOU/EES, Maurice Winter/HOU/EES, Vivian Hart/HOU/EES, Chris Stokley/HOU/ECT, Murray P O'Neil/HOU/ECT
+
+Chris,
+
+I believe Neal Symms is working with Sung-Hang's boss for transition him over to EES.
+
+Kenny H.
+
+Give me your thoughts on the e-mail below.
+
+This is the gentleman we discussed several weeks ago from EBS who understands the "old" EES system set-up very well.  He worked with John Henderson (New Power), Anoush Farhangi (New Power), Vivian Hart (EES- IT), and others in the establishment of several databases (e.g., Pub DB) and systems applications when EES was first getting started.  He might be a great candidate to help transition EES systems into the established EWS systems you prefer as an end solution.
+Michael
+
+FYI:  The word is that HR has a moratorium of some sort on placing former EBS staff with IT.  That's why this guy is now available -- he wants some options.
+Michael,
+
+	Enclosed is a copy of my resume.  Please forword it to the whoever is concerned.  Thanks.  Talk to you later.
+
+  
+SH
+
+Paige,
+
+	I think I have nailed down both the index's we need to use along w/ the load profile for the PJM customers. Let me know when you want to get together and go over these items.
+
+				Ps. Hope your little one is feeling better.
+
+								Chris
+								503-807-8959
+
+Diann,
+
+	Do you have an update on the status of the other two items we discussed.
+
+1)	CSC's ability to send all of our Calf. Customers files out to the FTP server as they do with the Energy Sense customers, along with the  timeline to get this implemented.
+2)	The cost and timeline to put all of our customers into the Energy Sense website.
+
+Chris
+503-807-8959
+
+Vivian has regained access to the MDMA.    However, I need to control who has access so that we don't interfere with CSC's operation.  Let me know who will need access to this data.  Thanks.

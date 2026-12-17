@@ -1,0 +1,77 @@
+Nonetheless, I understand that you are keen to proceed with signing the ITAA
+off line and the ETA on line and accordingly, the attached documents are
+marked up with that structure in mind.  As agreed yesterday, I have only
+made changes to the document produced by Sullivan & Cromwell where I think
+it is necessary for English law purposes or clarification.  I have the
+following brief comments on the changes I have made:
+
+1. Parties:  You will see that both documents are entered into by a
+designated
+ Enron entity for itself and on behalf of all Enron group
+undertakings.  The reason
+ for this is that Transactions will actually be made between the
+counterparty and
+ various different Enron entities.  We therefore need to ensure that
+such Transactions
+ with each of those Enron entities are governed by the terms of these
+documents.
+ I note from your e-mail yesterday that it was suggested that we need
+to list the affiliates
+ or have one entity enter into the Transactions.  I think there may
+be some confusion here.
+ This is not the case.  I assume that the current Enron entities
+which trade certain
+ commodities with certain counterparties will continue to do so on
+the Website.
+ The Website will need to be set up in such a way as to achieve this
+but I assume that this
+ causes no problem as each counterparty will see different pages on
+the Website depending
+ on what password has been inserted.  The documents now contemplate
+this.
+
+2. "Services":  I have removed the references to Services as I am not
+sure what this means.
+ I would have thought that these agreements need to govern the
+counterparty's access and
+ utilization of the Website whether or not they actually carry out
+any Transactions.  Therefore,
+ I believe that where the Agreement had previously referred to
+Services, it can now refer to
+ "access and utilization of" the Website.
+
+3. Contract Formation:  I have inserted a short paragraph in Clause 3
+of the ETA which
+ provides that a Transaction will only be executed once Enron
+generates a message of
+ confirmation of the sale and purchase to a Counterparty and that any
+electronic records
+ of Enron will prevail.  I note that Sullivan & Cromwell envisage a
+document being attached
+ which explains this.  This is also acceptable.
+
+4. Data Protection:  On reflection, it will be more appropriate for
+relevant data protection
+ wording to be on the Website itself rather than in the ITAA or ETA.
+This is because the
+ data protection concerns revolve around data subjects i.e. living
+individuals, rather than
+ corporate entities such as the Counterparty.  Before providing
+appropriate wording for
+ this, could you please let me know what information will be
+collected by you concerning
+ living individuals either intentionally or unintentionally.  For
+example, when a password is
+ entered will you be able to identify a living individual by this or
+can you intentionally or
+ unintentionally obtain that individual's e-mail address or other
+information on them once
+ they have entered the Site.  You will need to check this with your
+technical people.
+
+Once you have had a chance to review this perhaps you could let me have your
+comments.
+
+I have simultaneously sent this e-mail to my financial regulatory colleagues
+for their review.  They may have further comments which we will send onto
+you as a matter of urgency.

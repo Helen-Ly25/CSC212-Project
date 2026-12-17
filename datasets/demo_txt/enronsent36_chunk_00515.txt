@@ -1,0 +1,80 @@
+All:  We sent this ISDA for execution and now the lawyer has come back with MORE CHANGES.
+The primary issue is SETOFF.  AESC originally accepted our standard setoff language and has now rejected affiliate setoff due to "regulatory" issues.  
+Who is currently responsible for this counterparty?
+Please respond.  Thanks for your help.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Mark:
+
+I'll be brief.  We received an objection from Nuevo (wants to use Monday, Sept. 10 price).  David Andrews (Treasurer) sent the letter and I left him a voice mail.  The ENA trader is Bill Berkeland and Bill suggested that Fred handle this customer (since it's Fred's customer).  Nuevo neglected to read our ISDA (all standard language) and we actually fall into the "ENA averages two quotes" scenario.  Fred should try to negotiate this one.  I left Fred a voice mail and Bill will contact Fred in the a.m.  Kim is aware of this situation.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Kim:  Do I need to review the letters?  Sara
+
+See attached pricing spreadsheet.  We received two additional signed letters today.
+
+Kim
+
+ << File: Mkt. Disruption Tracking.xls >> 
+
+Brent:  I assume you reviewed.  Sara
+
+I have received the email below and have only two minor comments concerning
+the Confirmation.
+
+1.  In the "Cash Settlement Amount" paragraph, "Notional Amount" should be
+changed to "Notional Quantity" to be consistent.
+
+2.  For sake of avoiding doubt that the payment date is the fifth business
+day following the date on which the product is priced for the last pricing
+day of the prior month, I would amend the existing language of the Payment
+Date(s) to add the following at the end of the sentence:  "for the
+applicable Determination Period."
+
+	If you have any questions or comments, please let me know.
+
+Keith E. Graham
+Senior Counsel
+United States Filter Corporation
+55 Shuman Boulevard
+Naperville, Illinois 60563
+Telephone No.: (630) 778-4810
+Facsimile Transmission No.: (630) 717-4594
+Email Address: grahamk@usfilter.com
+
+Confidentiality Note:   This e-mail message and any attachments to it are
+intended only for the named recipients and may contain legally privileged
+and/or confidential information.  If you are not one of the intended
+recipients, please do not duplicate or forward this e-mail message and
+immediately delete it from your computer.
+
+Tom,
+
+Attached below is a revised draft contract and an updated Annex A that
+should address your legal department's concerns.  If there are
+additional enquiries, Mr. Graham should speak directly to Sara
+Shackleton at 713-853-5620 or Brent Hendry at 713-853-7124 in our legal
+department.
+
+Thanks,
+
+Scott Griffin
+
+ <<Annex A - ENA(03-02-00).doc>>
+<<USFilterfixedbasisswap(10-01-01)1.doc>>
+Scott F. Griffin
+Enron Global Markets, LLC
+1400 Smith Street
+Houston, TX 77002-7361

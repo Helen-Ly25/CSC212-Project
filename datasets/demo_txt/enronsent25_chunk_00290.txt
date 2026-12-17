@@ -1,0 +1,78 @@
+Kay
+
+                    Confidentiality Notice
+This message is being sent by or on behalf of a lawyer.  It is intended 
+exclusively for the individual or entity to which it is addressed.  This 
+communication may contain information that is proprietary, privileged or 
+confidential or otherwise legally exempt from disclosure.  If you are not the 
+named addressee, you are not authorized to read, print, retain, copy or 
+disseminate this message or any part of it.  If you have received this 
+message in error, please notify the sender immediately by e-mail and delete 
+all copies of the message.
+
+ - 2R6L18!.DOC
+ - 2RM309!.DOC
+ - 2RLS10!.DOC
+ - 2R6K13!.DOC
+ - 2RSW04!.DOC
+
+Fred,
+
+As we discussed, we need the physical addresses where the equipment in 
+TurboPark is being stored.  As I understand it the equipment is in at least a 
+couple of places, and we haven't advised the banks of that fact.
+
+Thanks,
+
+Kay
+
+Hi Nancy,
+
+There are some comments on the VEPCO ppa from our regulatory side.  I was 
+unclear if you had seen these before.
+
+Kay
+Christi L Nicolay@ECT
+06/15/2000 05:41 PM
+Several thoughts from federal reg./transmission side:
+I haven't worked with a VEPCO interconnection agreement yet, but many times 
+there are requirements that the generator is required to provide emergency 
+power to the interconnected transmission provider, in which case you would 
+want the interconnection agreement to cover all costs you would incur to 
+replace the energy at a different location (usually it is difficult to get 
+this agreement, so you should check and then factor that into the equation).  
+I would be happy to look at the interconnection agreement with you.
+Interconnection of generation is a separate process from requesting 
+transmission.  It appears that VEPCO has to buy the transmission (or use its 
+network transmission) when the Delivery Point is the plant.  Enron will have 
+to purchase transmission on VEPCO if it is selling to third parties off the 
+plant and will have to purchase transmission on other systems if it wants to 
+supply at an alternate delivery point.  Please discuss this with Kevin 
+Presto's tranmission people (Bill Rust on 31).  Enron cannot use VEPCO's 
+network transmission to delivery to third parties.
+Is this plant in the VEPCO queue yet?  Also, FERC has issued some recent 
+rulings that deal with time limits on system impact studies, etc.  While 
+VEPCO is probably incentivized to get this built, you want to make sure that 
+you do not lose optionality in selling to third parties from the plant due to 
+transmission constraints.  A request for transmission on OASIS is the only 
+way to ensure deliverability to third parties.
+3.5 (c) Intra-day scheduling--You may have hourly transmission risk for an 
+increase.  Unless you buy longer term firm, you will deliver from other 
+sources using hourly non-firm, which is the lowest priority of transmission 
+and subject to getting cut.  You may want to consider doing this on 
+best/reasonable efforts basis.  (Also, even if you purchase 
+daily/monthly/yearly firm to serve third parties, if you change the point of 
+receipt or point of delivery temporarily, your request is treated as 
+non-firm.)
+12.4--Currently VEPCO is interested in joining the Alliance ISO (an RTO that 
+has not been approved by FERC yet--competing ISO to Midwest ISO), but since 
+FERC has not approved any RTO for VEPCO yet, there could be significant 
+changes in the transmission charges/methods of obtaining 
+transmission/grandfathering of current transmission, etc during this 
+contract.  Make sure with the ENA attorneys that this out/increase in price 
+covers that circumstance.
+Underlying tranmission rates on VEPCO or any other provider can change at 
+most any time, subject to the provider filing a rate case.  Therefore, any 
+current transmission rates shown on OASIS are not necessarily what you will 
+pay over the term of any transmission that Enron may purchase to serve this 
+contract.  Generally, transmission providers will not agree to fixed rates.

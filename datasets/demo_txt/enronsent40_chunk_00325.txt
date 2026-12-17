@@ -1,0 +1,74 @@
+These deals are entered with SP delivery point and firm energy type.
+
+Thanks!
+
+560021
+560662
+
+These deals were entered today under STWH desk - Geir and Mark show as the 
+traders on them, but I have a feeling that's incorrect as I haven't seem them 
+around this morning. Might let the guys know that when they trade at 
+California delivery points - NP15, SP15, ZP26 - the energy firmness should be 
+specified as CAISO firm. 
+
+Thanks,
+Kate
+	
+	
+
+These deals are entered with SP delivery point and firm energy type.
+
+Thanks!
+
+560021
+560662
+
+517814 - added .0075 fee per Chris Mallory
+
+535228 - I'm waiting for Tom's desk to settle down a bit - they're in the 
+middle of trading. 
+
+Any idea why APB's just checking these deals out now? They're from the 
+beginning of February. Just wondering.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+03/26/2001 01:08 PM
+kate can you check on these 2 deals
+
+517814 broker has fee of .0075
+
+535228 broker has fee of .0075
+
+thanks
+
+Sharen Cason in the Confirms group will be expecting your phone call. Her 
+number is 703-853-3001.
+
+I talked to her about the difference in energy types, to satisfy my own 
+curiosity, and she explained that the CAISO modifier acts as a flag to her 
+group that the deal was done in California and therefore should have an NP15, 
+SP15, or ZP26 delivery point. If the energy type is CAISO, they need to 
+include different language in their confirmation letter to the counterparty. 
+While CAISO is still essentially firm energy, it has different stipulations, 
+she said. 
+
+I didn't go into detail with her, because the bottom line is that none of our 
+real time deals should reach the confirms desk anyway. I'm working with IT in 
+Houston and here to have West Hourly deals default to "no confirm," but until 
+that gets done your best defense from the constant, nagging onslaught of 
+petty deal entry error messages is to have your group check and double-check 
+that they've marked their deals "NO" under the Confirmation heading. More 
+information than you ever wanted on this subject? I thought so.
+
+Kate
+
+535228 - broker fee added per Tom Alonso
+
+Kerri Thompson@ENRON
+03/26/2001 01:08 PM
+kate can you check on these 2 deals
+
+517814 broker has fee of .0075

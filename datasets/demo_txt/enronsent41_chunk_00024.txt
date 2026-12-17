@@ -1,0 +1,76 @@
+2) Is the confirm to sport a HoustonStreet.Com logo and a QuickQuote.com 
+logo? No.  The confirms may reference the platform on which the trade was 
+done but otherwise it should look just like a regular Enron confirmation.
+
+3) Who is to sign the confirmation letters when signatures are required?  
+Same process as exists for EnronOnline transactions.
+
+4) Contract numbers will have to be set up just as they are for trading under 
+EOL.  But who are the contracts between?  If
+ new internal parties are set up for HoustonStreet.Com and QuickQuote.com, 
+then contracts will have to be set up
+ between the new internal parties.  But since a HoustonStreet.Com deal goes 
+through EOL, how will the appropriate
+ contract be assigned?; i.e., if Koch does a deal through HoustonStreet.Com, 
+is  a different contract assigned 
+ in EOL versus if Koch does the deal through EOL itself? Seems to me it 
+should be the same - we only have one agreement with Koch.
+
+ 
+
+The confirm form is one of the many current templates used by the confirm 
+desk depending on the specific transaction type and the counterparty.  For 
+instance, this template is not the used for a swap (e.g. not a cap, floor, 
+collar or swaption) and would not be used even for a plain vanilla swap if 
+the customer had not signed an ISDA Master Agreement.  The index language can 
+be used in a variety of contexts but again depends on exactly which type of 
+trade you are doing.  But I thought you guys had decided to use the first 
+price published in the following month rather than the average of the entire 
+month language attached so this may not be the final version.
+
+	Kim Stanley@ENRON
+	10/25/2000 04:02 PM
+		 
+These are the documents to which I referred.
+thanks,
+kim
+Here is the confirm template (used when an ISDA Master is in place)
+
+This is the index language for EnronOnline.  We would use something similar 
+for the offline confirms.
+
+Unfortunately Euromoney is no longer offering their courses.  They were by 
+far the best around and it's a real shame.  There is a PLI course being 
+offered in NY in mid November (at which I'm speaking on commodity 
+derivatives) and ISDA has a conference in London on collateral arrangements 
+and the ISDA Credit Support Documents.  Neither is anywhere near as good as 
+the old Euromoney courses but both would probably benefit Jane.  
+
+	Alan Aronowitz
+	10/25/2000 04:16 PM
+		 
+Are either of you aware of any master documentation workshops being offered 
+in NYC or London in the next few months that would be worthwhile for Jane 
+McBride to attend?  I remember several years ago going to a program that 
+Euromoney (or Eurocurrency) put on for 2-days focusing on ISDA's. 
+
+Please advise. Thanks.
+
+yep - thanks!
+
+Dale - better check your address book - this one went to the other Mark 
+Taylor.
+	Mark A Taylor@EES
+	10/26/2000 06:48 AM
+		 
+Yours?
+Dale Neuner@ECT
+10/24/2000 12:38 PM
+Please offer your apprval to the following Product Type:
+
+US Pipeline Capacity  NNG (Firm) 
+
+The related Products are capacity products being offered by Nothern Natural 
+Gas Company. As there are regulatory issues concerning the viewing of 
+proprietary information by the market affiliates of NNG, chinese walls are in 
+place through the operation of policy.

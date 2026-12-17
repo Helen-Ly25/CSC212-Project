@@ -1,0 +1,75 @@
+Zone 4A (Mobile Bay) Commodity Rate   7.39
+
+For additional information please contact your Customer Service
+Representative or Rate Department Representative.
+
+Charlotte Hutson
+Manager - Rate Department
+(713)215-4060
+
+I have problems sending things to you and Mike.  
+
+Jeffrey Porter@NEWPOWER
+02/01/2001 07:19 AM
+were you trying to send me something yesterday?
+
+	Laura Rosener
+	01/31/01 05:04 PM
+		 
+It had an incorrect address.
+
+Thanks!
+Laura Rosener
+The New Power Company
+(713) 345-8053 Pager- (877) 792-5092
+Laura.Rosener@newpower.com 
+
+Failure Report:
+Intended Recipient: jeffery.porter@newpower.com
+Failure Reason: User jeffery.porter (jeffery.porter@newpower.com) not listed 
+in public Name & Address Book
+Dead Failure Reason: User Chris.Germany (Chris.Germany@enron.com) not listed 
+in public Name & Address Book
+
+You get our undying love and gratification!  I'll buy the next time we go to 
+Chic Fil A!
+
+Jerry W Germany <germanj@basf-corp.com> on 01/31/2001 04:44:18 PM
+That's all, I don't get a finders fee of 20 %.
+
+Chris.Germany@enron.com on 01/31/2001 04:29:55 PM
+I was going to Mexico with the dough but decided against it.
+
+We received $11,240.63 from medical reimbursements and $5.00 from the
+Electric Company.  I just transferred $3,749.00 to to your checking
+accounts.
+
+I was going to Mexico with the dough but decided against it.
+
+We received $11,240.63 from medical reimbursements and $5.00 from the 
+Electric Company.  I just transferred $3,749.00 to to your checking accounts.
+
+Bookout purchase deal 551027 with sales deals 380492, 376880, and 551007.
+
+I created a sale to New Power (deal 597332) for gas they take out of our pool 
+into their pool.
+
+I created the following purchases from New Power
+Deal Volume  Comment
+597271 3674  EES supply at AO6
+597290 4100  EOG supply at Broad Run
+597293 3674  EES supply at Delmnt
+597316 6160  Dynegy supply at Monclova
+
+We should be hooking all these deals up to our transport.
+
+Let me know if you have question.
+
+	
+	
+
+I set up the following deals in Sitara
+
+Deal # Buy/Sale Counterparty Volume  Price  Comment
+597295 Buy   Dynegy  3578  IF + .02  Paulding - Bookout with deal 597302
+597302 Sale  New Power 3578  IF + .02  Paulding - Bookout with deal 597295

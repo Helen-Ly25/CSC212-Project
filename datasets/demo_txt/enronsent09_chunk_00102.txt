@@ -1,0 +1,81 @@
+According to Gary Hanks, we would like to have the gas on the valley line 
+anyway
+I can not believe you are sending emails form Hawaii!!!!  You are crazy.  I 
+took care of Camden for the month-
+It is now 330 and Hilcorp has not responded.  I spoke with Jerry Bubert 
+several times today- emailed Mike LAnnou and left messages, and had him 
+paged, and copied Hildebrand (the president).  If we don't hear by 4pm, we 
+are supposed to bypass the gas...........
+
+Mtr 1534 - I created deal 238899 for 3/2-31/00 and #238900 for Apr.
+
+Mtr 6725 - This meter is traded daily (spot) so, we can't extend the deal.  
+When Elsa gets back next week, I will check with her to see if she did a deal 
+with Encina on this day.
+
+D
+
+Jackie Young
+04/05/2000 04:04 PM
+98-1534 is on the 215K for 3/2000 but is only good for 3/1 - 3/1 in Sitara, 
+on deal #163005.  Can you see if it is o.k. to extend the deal for the rest 
+of the month?  It has flow every day after the 1st.
+
+98-6725 is also on the 215K for 3/2000.  The Sitara deal # is 214948 and 
+covers every day except for day 16.  Can you also see if it is o.k. to extend 
+the deal to cover this day?
+
+Thanks
+-Jackie-
+3-9497
+
+Imelda, 
+
+Look on the Texas tab.  I've made some comments beside the names.  These 
+adjustments are for HPLC and Texas.  We no longer handel EFSC.
+
+D
+
+Imelda Frayre
+04/05/2000 04:46 PM
+Daren, I'm in the process of updating the Sitara Security Administrator 
+database and I need to confirm that the necessary users have access to EFSC, 
+HPLC and Texas along with the correct roles.  I have attached a file that 
+lists the users that are currently in the database.  Please verify that these 
+users currently have access to the proper desk and have the correct role 
+given their function.  If there are some users that I have not listed, please 
+update that information in your reply.  If you have any questions or think 
+that I need to contact someone else for this request, please call me at 
+x35423.  Thanks for your help.
+
+Imelda
+
+	
+	                           
+	
+
+Changing counterparty names on Sitara deal tickets has absolutely no impact 
+to any downstream processes.  
+
+I hope the following will give more clarification.   
+
+Let me know if you have any questions or need more detail! 
+
+Thanks,
+dg  3-9517
+
+Sitara / Unify - Process
+* Scenario - Counterparty name changes on Sitara deal ticket after deal had 
+been pathed, scheduled & bridged back from Unify.
+* Impact - zero impact to Logistics & Volume Management, absolutely 
+harmless.  Settlements has process in place to eliminate issues.
+* Process - 
+Counterparty A in Sitara changes to Counterparty B.   
+Ctprty A was on original path sent to pipeline.  
+The new name (ctprty B) does bridge over to Unify.
+Ctprty A remains at the path level in Unify (gui display does not change)
+Ctprty B is now displayed at the deal level in Unify.  The field is now 
+highlighted to indicate a change occurred. (gui display changes only at high 
+level, not on path)
+The Scheduler has choice to repath (if necessary), or not re-path
+If re-pathing occurs, the new counterparty name will be displaced on new path

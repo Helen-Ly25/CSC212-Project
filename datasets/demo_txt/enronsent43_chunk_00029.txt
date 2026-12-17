@@ -1,0 +1,81 @@
+In the order, the Commission finds that if does have the authority to request the information as set out in the May 18 order proposing the requirements.   
+
+	The information is to cover August 1, 2001 through Sept. 30, 2002 (the end date coincides with the end of the Commission's mitigation plan re: wholesal prices in California and the West).
+	Specific info gas sellers and LDCs file concernign purchase and sales transactions is exempt from FOIA disclosure
+	Also, respondents may request privileged treatment of "other portions of their responses subject to the.....Commission's regulations"
+	Some of the questions have been modified based on comments received based on comments received on the May 18th proposal
+	Transaction by transaction data is required; FERC will aggregate the information
+	The information request will NOT be expanded beyond California
+	FERC is providing the reporting format as a data template to be available on RIMS.
+
+The order is attached here, and the appendix listing specific questions is below.      <<RM01-9.00A.doc>> 
+
+==========================================================================
+
+APPENDIX
+
+Answers to all questions below that require a statement of volumes should set forth the requested volumes on an MMBtu basis.
+
+For Interstate Natural Gas Pipelines:
+
+1.	On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each contract for transportation to the California border:
+
+		a.	the transaction or contract identification number;
+		b.	the terms and effective date of the contract;
+c.	contract demand by shipper;
+		d.	the daily scheduled volume by shipper;
+		e.	the daily nominated volume by shipper;
+		f.	the daily delivered volume by shipper;
+		g.	whether the service is firm or interruptible; 
+		h.	the rate charged in $$/MMbtu;
+		i.	primary receipt and delivery points associated with the contract; and,
+		j.	whether the shipper is affiliated with the pipeline.
+
+		Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+2.	For the period August 1, 2001 to January 31, 2002, please provide the following information for each capacity release transaction for transportation to the California border:
+
+		a.	the transaction or contract identification number, or offer number; 
+				(This number should tie to contract number reported in Question 1,a., above)
+		b.	the name of the releasing shipper;
+		c.	the name of the acquiring shipper;
+		d.	the contract quantity;
+		e.	the acquiring shipper's contract rate; and,
+		f.	the releasing shipper's contract rate.
+
+		Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+Docket No. RM01-9-000	- 6 -
+
+3.	On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following system information:
+
+		a.	the maximum peak day design capacity;
+		b 	the daily maximum flowing capacity;
+		c 	the daily scheduled system volume;
+		d.	the daily delivered system volume;
+		e.	the daily scheduled volume at each California delivery point;
+		f.	an explanation of each instance that the daily maximum flowing capacity is below the maximum peak day design capacity; and,
+		g.	an explanation of any daily variance in the maximum flowing capacity.
+
+		Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+4.	On a daily basis for May 1999 and May 2000, please provide the following system information:
+
+		a.	the maximum peak day design capacity;
+		b 	the daily maximum flowing capacity;
+		c 	the daily scheduled system volume;
+		d.	the daily delivered system volume, and,
+		e.	the daily scheduled volume at each California delivery point.
+
+		Along with the hard copy response, please provide a CD-ROM containing the response to this question.  Please provide this information in Excel version 97 or 2000 or comma separated value (CSV) format.
+
+For Sellers of Natural Gas to the California Market:
+
+1.	State whether the seller is affiliated with an interstate or intrastate natural gas pipeline company or local distribution company, and, if so, give the name and address the affiliated company.
+
+2.	 On a daily basis for the period August 1, 2001 to January 31, 2002, please provide the following information for each contract in which you sold natural gas and the gas is physically delivered at points on the California border or in California: 
+		a.	the sales contract's identification number;
+		b.	the term of the sales contract (beginning and ending dates);
+		c.	the name of the buyer identifying whether the buyer is an energy marketer, local distribution company, or end user; 
+		d.	the volumes sold (on a MMBtu basis); 
+		e.	the price paid by buyer, and
+		f.	whether the price is fixed or indexed (identify the index).

@@ -1,0 +1,75 @@
+I will contact Carmen about the forms that I need to fill out.  Please let me 
+know if you are not the right person to answer these questions.  I am 
+scheduled to meet with mark haedicke tomorrow afternoon at 2 to go over my 
+plans.  
+
+  
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Pam:
+We have an opening in our group for a legal assistant position.  Do you know 
+of anyone over there that might be interested?  We would prefer someone with 
+transactional experience.  Salary ranges vary depending upon experience, but 
+I think we are pretty competitive.  If you know of anyone please have them 
+call me as we are looking to fill this position ASAP.  Also, would it be 
+possible for you and I to get together 1 more time for lunch before I leave?  
+How does the week of July 10th look?
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Leslie:
+Just 2 comments to this:
+
+1. Should we mention their ability to exercise subrogation rights and the 
+effect it may have on our counterparties?  This is really not a risk as much 
+as it is a relationship issue.
+
+2. With respect to Section 6.1(a), based on last night's conversation, I 
+doubt very much that they will remove the reference to counterparties.  They 
+really feel that this is a risk taht we should bear given our relationship to 
+the counterparties.  Bill is speaking with them about this issue this morning.
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+	Leslie Hansen
+	06/28/2000 02:53 PM
+		 
+Carol:
+
+Gaurav asked me to summarize all relevant risks associated with the Reliable 
+Power Product for the Dash.  Please let me know if you think I should add or 
+revise anything:
+
+1.  Section 8.3 indemnity obligation -- We are required to indemnify the 
+insurer from any third party claims arising out of the insurer's performance 
+under the policy except for a claim by a swap counterparty based upon our 
+refusal to pay out on the swap because the insurer denied coverage.  We hope 
+to have a one-year limitation on this obligation; however, this limitation 
+would be subject to tolling in an insolvency situation.
+
+2.  The insurer is permitted to revoke coverage for up to one year if there 
+is a fraud or material misrepresentation or omission by ENA in obtaining 
+coverage.  (The current version of the policy also provides for revocation if 
+the insurer subsequently discovers fraud on the part of the swap 
+counterparty.  However, we intend to eliminate this from the insurance policy 
+if possible.)  ENA is not limited to the group of employees administering the 
+auction but rather includes the entire organization.  Therefore, we could pay 
+out on a swap to a counterparty after the insurer had approved coverage and 
+face a situation where the insurer changed its mind and decided to deny 
+coverage based on, e.g., a material omission by ENA in failing to provide 
+relevant information relating to coverage at the time the claim was 
+presented.  Absent counterparty fraud, we would not be able to go back to our 
+counterparty and demand reimbursement on the swap.

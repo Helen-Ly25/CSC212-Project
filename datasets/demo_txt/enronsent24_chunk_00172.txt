@@ -1,0 +1,74 @@
+FYI
+Jeffrey C Gossett
+03/14/2001 07:19 AM
+Dawn C Kenne
+03/13/2001 06:20 PM
+In order for EOL to support the Broker Client Application, we are requesting 
+that EOL be removed from the broker field in Tagg on all previous EOL 
+transactions.  We would like this "sweep" to be performed on Thursday 
+evening, if possible.  What this means to end users is that they will no 
+longer be able to query on the broker field to find EOL deals in Tagg.  The 
+only way to search for EOL deals in the future will be to query on the EOL 
+transaction number.
+
+Please communicate this new procedure to your groups.  Also, I don't know if 
+Ron/Joe cover the Canada confirmations, if not, please let me know who the 
+confirmations contact is in Canada. 
+
+Jeremy/Ron, please let me know if Thursday evening works for you to clean out 
+the broker field.
+
+Thank
+
+FYI
+Jeffrey C Gossett
+03/14/2001 07:19 AM
+Dawn C Kenne
+03/13/2001 06:20 PM
+In order for EOL to support the Broker Client Application, we are requesting 
+that EOL be removed from the broker field in Tagg on all previous EOL 
+transactions.  We would like this "sweep" to be performed on Thursday 
+evening, if possible.  What this means to end users is that they will no 
+longer be able to query on the broker field to find EOL deals in Tagg.  The 
+only way to search for EOL deals in the future will be to query on the EOL 
+transaction number.
+
+Please communicate this new procedure to your groups.  Also, I don't know if 
+Ron/Joe cover the Canada confirmations, if not, please let me know who the 
+confirmations contact is in Canada. 
+
+Jeremy/Ron, please let me know if Thursday evening works for you to clean out 
+the broker field.
+
+Thank
+
+IF-NNG TOK is a derived curve.  It is based off of IF WAHA TX.  That appears 
+to have moved considerably in the last month.  Shout with any more 
+questions.  Thanks.
+PL
+
+please send this info to Shirley for Darron since he is out.  Thanks.
+PL
+
+Team -
+Please provide me your list of names for each trader that should have "View 
+Access" for your region on the Trader web-site to be developed.  If you also 
+need "Update Access, in addition to view access" please provide a separate 
+list for those as well. 
+
+Please send me your lists by end of day tomorrow (Wed, 3/14) if possible, or 
+let me know when you can provide the information.  Thank you for your help!!
+Shirley
+
+don't forget kam.
+PL
+
+As Marina and I discussed this morning, accounting requests that we 
+officialize several books weeks after they have been calced in order for them 
+to run reports.  We do not officialize these post ids daily for two reasons: 
+1) The deals in these post ids are related to transport hedges that are 
+captured in our transport model(not in ERMS).  If we were to officialize 
+these post ids and report them on the VAR, we would then be only capturing 
+half of the picture, since the transport model in our P&L is not in ERMS.  2) 
+All of the deals in these books are book to book and do not involve third 
+parties.

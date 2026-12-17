@@ -1,0 +1,76 @@
+Paucek admits that when there's more than one pet in the office, "It gets 
+chaotic." 
+
+ In 1997, the American Animal Hospital Association surveyed 1,225 pet owners. 
+They found that: 
+
+      21% of those surveyed had taken their pets to work 
+      76% feel guilty about leaving their pets at home while they're on the 
+job 
+      33% said they leave a TV or radio on for their animals
+
+ If a company decides to allow pets in the office, they should: 
+
+      poll employees before they let the pets come 
+      provide a written policy about pets and list which pets are not welcome 
+in the office 
+      establish an off-limits-to-pets area 
+      make sure employees bring documents proving pets are vaccinated 
+      bar noisy, destructive, or messy animals from the office 
+      tell employees to keep control of their animals at all times
+
+ If many employees want to bring their pets to the office, the company should 
+make a rotating schedule. 
+
+ When the pets-in-the-office policy does work, it's great. Paucek says when 
+he and Hoss arrive at work, "I get
+ off the elevator. He goes one way and I go the other. He says hello to the 
+employees. He has his own
+ web page."
+
+This looks good to me so I will go ahead and approve it unless you have an 
+objection.
+I have created the following new Product Type in the Data Manager:
+
+US East Power Phy Firm ICAP
+
+Please go into the DataManager and indicate your approval. If you have any 
+questions concerning the Product Type, please DO NOT REJECT it, rather call 
+me instead.
+
+I have attached a full description of the Product that will be built under 
+this Product Type for your review.
+
+Dale
+3-9746
+
+This doesn't seem to allow me to approve.
+Information Risk Management
+03/23/2000 04:27 PM
+Please approve.
+
+Thanks
+Sandra Hart 
+Information Risk Management
+	Security Resource Request System	
+Application Line Item		Pending Access Approval
+
+Application Name:	New Master Swap Agreements		How to process this request...
+For:	Paul Radous/Corp/Enron                                  		
+Request Type:	Grant		
+Role(s):	Read
+Write		
+Comments:	New Analyst working on swap agreements		Click  .
+			If you wish to approve this request, select  "Approve" in the dialog box. 
+Otherwise, select "Reject".
+			Enter comments (if any).
+			
+
+	Access Approval Section
+Approver(s):	Mark - ECT Legal Taylor/HOU/ECT
+Status:	
+Comments:	
+
+	Provider Approval Section             		
+Provider(s):	ECT Notes Admin/HOU/ECT	Status:	
+E-Mail Message:

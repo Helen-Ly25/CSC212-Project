@@ -1,0 +1,75 @@
+Veronica
+
+ << File: ENA & DETM Collateral 09-24-01.doc >> 
+
+Dear ClickAtHome Participant,
+
+ClickAtHome is interested in making sure you have the latest security tools available to you.  As part of the ClickAtHome program, you may download and update Norton Anti-Virus and BlackICE Defender software from the ClickAtHome Portal.  
+
+Norton AntiVirus software repairs computer virus infections automatically.  It scans and cleans your hard drive, diskettes and both incoming and outgoing email.  
+BlackICE Defender is an industrial-strength anti-hacker system that protects your PC by scanning your DSL, cable modem, or dial-up Internet connection looking for hacker activity. When it detects an attempted intrusion, it automatically blocks traffic from that source, keeping intruders from accessing your system. 
+By installing and updating both Norton AntiVirus and BlackICE Defender, your ClickAtHome PC will have the latest security offered by these two products.  
+Instructions for accessing the Portal and downloading the software are provided below.
+If you have any questions or wish to provide feedback, please email clickathome@enron.com.  Thank you for your participation in ClickAtHome.
+The ClickAtHome Team!
+__________________________________
+To download the software:
+1)  Visit the ClickAtHome Portal at www.clickathome.net from your ClickAtHome PC.
+2)  Logon to the Portal with your personally created Portal User ID and Password, or create a new account if you have not created a user ID and password by selecting "Create a NEW Account" at the top left corner.  The Portal User IDs and Passwords are created by you.  The Enron Help Desk is not able to assist with Portal support, but if you need any assistance, please send an email to "clickathome@enron.com".
+3) Once you have logged on, select "Tools" from the top menu bar.
+4) Under the "Secure Download" heading, click on "BlackICE" or "Norton" and log on to the download page using your SAP ID and Date of Birth.
+5) Follow the directions provided on screen.
+
+I am OK with the matrix.  Please also note that any GTC with a term of 9 months or longer should be signed by Enron and Counterparties.  
+
+Nelson,  are you OK with using a GTC Spot for one-day deals?
+
+see below is the template.
+lisa
+
+Lisa,
+
+This is the matrix I got from Judy Thorne on which GTCs to use.  Can you please double-check it and see if anything has changed?
+
+Based on this, one-day deals will fall under a GTC Spot if we don't have a GISB in place with the producer.  In that instance, we don't need special handling in Sitara.
+
+Hope this helps.  Please let me know what you find out from Gerald.
+
+Thanks,
+SBR x30569
+
+Judy
+Gerald,
+
+When you get a second, see if the following accurately captures which confirmation template should be used with which deals.
+
+Confirmation Usage		
+		
+Form	Deal Type	
+GTC Firm Pooled Gas	1 - 12 months Pooled Gas	
+GTC Firm Point Gas	1 - 5 months Wellhead Gas	
+Committed Reserves	Producer trades > 6 months	
+GISB	Day-month trades not with Producers with GISB	
+GTC Spot	Day-month trades not with Producers without GISB	
+
+Thanks,
+Judy
+
+Clement,  Attached is the form of guaranty we discussed.  Let me know if you have any questions.
+
+ 
+
+Ken,  Attached is the form of guaranty from Enron Corp.  This guaranty is currently be routed for approval.  
+
+ 
+
+Ken, Below is the revised language for the restriction on activities paragraph in the Cash Sale Form
+
+The Property is restricted in that no activity using explosives or other high-power detonating devices may be conducted on the Property within 500 feet of the storage well facility of Vendor located near the Property that would fracture or cause subsurface movement to the storage well facility of Vendor.  Additionally, Buyer shall erect and maintain, at its sole cost and expense, a suitable chain-link fence between Vendor's retained adjacent property and the purchased Property.
+
+Keith,  Could you look at this form and scrub it for Louisiana law issues. 
+Gerald,
+
+Attached is a draft of the agreement for the ROWs requested by Bridgeline.  Would you please look it over and make any necessary changes?
+
+Thanks,

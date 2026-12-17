@@ -1,0 +1,75 @@
+Thanks
+TARA
+x34523
+
+The hardest part of preparing the Long Descriptions is making sure all of t=
+he=20
+terms used in th GTC's that need to be defined elsewhere are covered.  I'll=
+=20
+have to leave the final determination to the people who drafted the GTC's. =
+ I=20
+also have to point out I don't know much of anything about how bandwidth is=
+=20
+traded, but here are the comments I was able to come up with to the Long=20
+Descriptions:
+
+Bandwidth Units - This concept has been difficult for me - it's not entirel=
+y=20
+clear to me where the definition of this comes from - is it the reference i=
+n=20
+the box at the top of the relevant Annex?  If so, maybe we should add a lin=
+e=20
+something to the effect of 'Bandwidth Units shall mean DS-3 for this=20
+Transaction.'  Or better yet you might consider a generic reference to the=
+=20
+relevant Annex that should apply which might let you delete the sentence=20
+referring to the quality as well.
+
+Does 'DSO' need to be defined somewhere?
+
+The way the different Price definitions fit together has also eluded me -=
+=20
+there is a formula in the Long Description and a different formula in the=
+=20
+GTC.  Unless industry trading convention is to the contrary, the site makes=
+=20
+more intuitive sense when the volume quoted and the price quoted use the sa=
+me=20
+units.  If the volume is Bandwidth Units and the price is a per mile number=
+=20
+some counterparties (or perhaps more likely their lawyers) may be confused.=
+ =20
+The GTC contains the defined term 'Unit Price' which is in $/Bandwidth Unit=
+. =20
+It seems to me that if we can quote the price as the Unit Price and the=20
+volume as Bandwidth Units, we can ignore the number of DSO's per Bandwidth=
+=20
+Unit and the number of DSO miles for the transaction. =20
+
+Since they won't change from one product to the next, the two sentences=20
+beginning with 'Any party entering into a Transaction...' could be moved to=
+=20
+the GTC.
+
+The term 'Contractual Currency' is not used int he GTC.  Can the=20
+parenthetical reference come out?  (The EnronOnline people may care about=
+=20
+this more than I.)
+
+If the numbers of miles and DSO's need to stay in the Long Descriptions, I=
+=20
+would suggest that you change the references to make it DSO's per Bandwidth=
+=20
+Unit (both where the number is introduced and in the price formula) and tha=
+t=20
+the unt of measure against which the price is quoted be 'per DSO mile per=
+=20
+month'.
+
+Is the volume on the quotes page a monthly or total number?  This needs to =
+be=20
+clear from the Long Description.
+
+So for example, if you follow all of my suggestions, you might end up with=
+=20
+something like this:

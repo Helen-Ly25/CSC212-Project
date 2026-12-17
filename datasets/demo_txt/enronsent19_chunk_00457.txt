@@ -1,0 +1,75 @@
+The good news for Linux users who are not high-level NSA operatives
+is that SELinux will be released to the open-source community once
+finished. This means that commercial Linux vendors could include
+SELinux security enhancements in future releases, resulting in more
+bulletproof Linux Web and database servers in enterprises.
+
+_______________________________________________________________
+To contact Phil Hochmuth:
+
+Phil Hochmuth is a staff writer for Network World, and
+a former systems integrator. You can reach him at
+mailto:phochmut@nww.com.
+_______________________________________________________________
+RELATED LINKS
+
+Get the source code for SELinux
+http://www.nsa.gov/selinux/src-disclaim.html
+
+Check out a site with Linux security tools and tips
+http://www.linuxsecurity.com
+
+PGP working with NSA on Linux security prototype  -  Network World,
+04/16/01
+http://www.nwfusion.com/news/2001/0416apps.html
+
+Breaking Linux news from Network World and around the 'Net,
+updated daily: http://www.nwfusion.com/topics/linux.html
+
+Archive of the Linux newsletter:
+http://www.nwfusion.com/newsletters/linux/index.html
+______________________________________________________________
+FEATURED READER RESOURCE
+
+Buyer's Guides
+
+Researching for a purchase? Check out Network World Fusion's
+Buyer's Guides. Whether you're researching VPN products or SAN
+switches or wireless LAN gear, these guides provide reviews and
+compare vendors head to head. See the list of guides at:
+http://www.nwfusion.com/research/bg.html
+_______________________________________________________________
+CAREER CORNER presented by http://www.ITcareers.com
+
+LINUX TALENT IN DEMAND
+
+Technology business trends are shifting, but job creation is
+still high. Register with LeadersOnline and let our web-based
+recruiting service bring exceptional Linux opportunities your
+way. With positions ranging from $75-200K, we work with the
+best companies on their mission-critical jobs. LeadersOnline is
+just what you'd expect from Heidrick & Struggles, the world's
+leading executive search firm. It takes just 10 minutes to
+register and our service is free and confidential.
+http://ad.doubleclick.net/clk;2712563;5704255;f
+_______________________________________________________________
+SUBSCRIPTION SERVICES
+
+To subscribe or unsubscribe to any Network World e-mail
+newsletters, go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To unsubscribe from promotional e-mail go to:
+http://www.nwwsubscribe.com/ep
+
+To change your e-mail address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to
+this message.
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor,
+at: mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Fusion Sales
+Manager, at: mailto:jkalbach@nww.com

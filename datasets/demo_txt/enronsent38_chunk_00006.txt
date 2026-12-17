@@ -1,0 +1,78 @@
+The Access database I created is located at:  O:\\fundy_ops\west 
+desk\generation database\power_link_database.mdb
+
+The qry_curtailments is the query i'm currently using (although it only has 
+fields for today and yesterday, and i think i need more).  The tables for the 
+query are dbo_LkpOUT_PlantCharacteristics and dbo_LkpOUT_PlantOutage.
+
+In general, I think I need two tables.  One needs to show each plant and the 
+other needs to summarize the outages by region and fuel type (both in the 
+Plant table).  I don't really have a query that prepares the data for the 
+summary table.  the other two queries in the Access database are a start.  
+The attached Excel file has two sheets with what I would ideally like the 
+report to look like.  It might be good to group the first table by region and 
+then fuel type as well.  When you have a chance to look this stuff over, I'd 
+be happy to discuss it further.  Thanks.
+
+Mat
+
+that bitch.  j/k.  thanks.
+
+FYI
+ 
+ No - I don't. 
+
+Do you have a ticket for Matt? 
+
+Hey gang - just a reminder I have you guys down for the concert on Wed., 
+April 11th.  That's the week after next.  If, for any reason, you can't 
+make 
+it, let me know and I will get some other takers for the tickets. 
+Thanks! 
+
+Becky Barclay 
+The Affiliates 
+333 Clay Street 
+Suite 4820 
+Houston, Texas 77002 
+713-658-1177 
+713-658-1771 (fax) 
+www.affiliates.com 
+
+Philip,
+
+I'm sorry this took so long, I thought I sent it ealier, but apparently not.  
+Let me know if you need anything else.
+
+Mat
+
+For later.
+
+Mat
+
+FYI
+http://fundamentals.dev.corp.enron.com/admin/manualentry/
+
+This is strictly for testing...provided it goes well, we will activate 
+security and create a link in the tree for this (as well as move it up to 
+production).
+
+Chris
+
+Angela,
+
+This file contains the historicals for Socal in the specified format.  Can 
+you please dump them into the database.  Thanks.
+
+Mat
+
+Here are the headers:
+
+1.  PIPELINE_ID
+2.  EFFECTIVE_DTM
+3.  DATA_REFERENCE_NUM
+4.  FLOW_TYPE_CD
+5.  MAXIMUM_CAPACITY_QTY
+6.  UTILIZED_CAPACITY_QTY
+7.  AVAILABLE_CAPACITY_QTY
+8.  PIPELINE_CYCLE_ID

@@ -1,0 +1,95 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>333</OMNICalendarEntryID>
+        <OMNICreatedDate>11/28/2000 7:01:25 AM</OMNICreatedDate>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNICalendarDateTime>12/12/2000 03:15:00 PM</OMNICalendarDateTime>
+        <OMNIStartDateTime>12/12/2000 03:15:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/12/2000 03:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/12/2000 03:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>11/28/2000 07:15:00 AM</OMNIReminderTime>
+        <OMNISubject>PRC Mtg. w/Michael Wong by phone (he will call from San Francisco; faxing accomplishments)</OMNISubject>
+        <OMNIStartDate>12/12/2000 03:15:00 PM</OMNIStartDate>
+        <OMNITimeRange>12/12/2000 03:15:00 PM-12/12/2000 03:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>11/28/2000 07:03:08 AM;11/28/2000 07:03:08 AM;11/28/2000 07:03:38 AM;11/28/2000 07:03:38 AM;12/05/2000 11:58:44 AM;12/08/2000 11:53:57 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>334</OMNICalendarEntryID>
+        <OMNICreatedDate>12/11/2000 9:00:10 AM</OMNICreatedDate>
+        <OMNIStartDateTime>12/12/2000 03:45:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/12/2000 04:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>12/12/2000 04:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>12/12/2000 03:45:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>12/11/2000 09:00:00 AM</OMNIReminderTime>
+        <OMNISubject>PRC Mtg. w/Milson Mundim rm 3125</OMNISubject>
+        <OMNIStartDate>12/12/2000 03:45:00 PM</OMNIStartDate>
+        <OMNITimeRange>12/12/2000 03:45:00 PM-12/12/2000 04:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>12/11/2000 09:00:38 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>335</OMNICalendarEntryID>
+        <OMNICreatedDate>12/14/2000 11:52:33 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Trading Mtg. w/Lavorato, Gas Desk Heads, Belden rm 3321</OMNISubject>
+        <OMNICalendarDateTime>12/14/2000 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>12/14/2000 04:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>12/14/2000 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>12/14/2000 05:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>12/14/2000 05:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>12/14/2000 04:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+    </OMNICalendarEntry>

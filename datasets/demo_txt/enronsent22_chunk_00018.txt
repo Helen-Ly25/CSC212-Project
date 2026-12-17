@@ -1,0 +1,88 @@
+Joe
+
+A couple of questions.
+
+1.  Where did the Gas Trading P/L derive from this month.
+
+2.  How are you coming on the position reports we discussed.
+
+Talk to you soon.
+
+John Lavorato
+
+Sorry Vince I have been out of town.  Please give me a call tomorrow.
+
+I've told Presto to relax 17 times.  Just deal with me on this one.
+	
+	
+
+Please give me an update on the overall status of Chris Dorland relocation 
+from Calgary to Houston.  As Lavo has already indicated to you, Chris will be 
+joining the East Power Trading group as the PJM cash trader.  Chris is 
+anxious to get the process rolling so he can make the transition to Houston 
+no later than October 2, 2000.  In particular the following package needs to 
+be put together and overnighted to Chris this week.
+
+ 1) Visa paperwork (Canada to US)
+ 2) Relocation specifics (move coordination & $'s for move)
+ 3) New US salary (Chris expectation is $80k/yr US)
+
+Please give me an update as soon as possible.
+
+Thanks David.
+
+Kathryn
+
+Although we are a qualified bidder, we still have not made the decision to 
+bid.  I would try to avoid discussing but if you need to give me a call.
+
+I have a 1:10 meeting so I can't attend your marketing meeting.  I thought it 
+might be a good idea to grab Lambie at noon and get him to attend your whole 
+meeting.  He might have some insights into Alliance among other things.
+
+Lavo
+
+Beth 
+
+Please respond with a plan to solve these problems.
+
+Thanks John
+	
+	
+
+Guys,
+This Enpower calc issue is a joke.   How can we be the most Innovative 
+Company in the world and cannot fix a risk book calculation problem.  
+Furthermore, how can we effectively grow our volumes and complexity of our 
+power transactions when our back office (risk books, position management, 
+settlements) is so unreliable from an IT standpoint.
+
+In addition, we will start losing all of our key people in this area because 
+they are here until 8:30-9:00 every night and 4:00 pm on "holidays".  This 
+whole issue is a significant business risk for Enron and needs to be dealt 
+with accordingly.
+
+Please advise.  Thank you.
+
+The Power risk group continues to experience severe instability with the 
+power port calc.  The same memory allocation issue which I discussed in the 
+message below is not resolved (we have had this problem for about four months 
+now).  Due to business reasons, we calculated the east power books on Monday 
+(Enron holiday).  We received all of the required data to calc by 9:30 AM and 
+should have been completely done by 11:30.  However, the calc crashed six 
+times and finally completed on the seventh try.  We were able to leave by 
+4:00.  The point I am trying to make is that I feel that we are at such a 
+state that there is risk that we could not provide positions to the traders 
+by the start of the next business day.  This could have a financial impact on 
+our company.  Once again, I am urgently and desperately asking for resolution 
+of this problem.
+Furthermore, it came to my attention on Friday that EES is now using EnPower 
+and the power port calc and they too are using the same server that we are.  
+I question this decision since we cannot seem to support the existing 
+business that is using that server.  Per discussion with Kevin Presto, the 
+agreement made regarding EES's use of EnPower was there would be no expense 
+or degradation to ENA's business process.  I think they need to move to 
+another server.
+Please call to discuss when this will be resolved.  Thank You.
+Kristin Albrecht
+3-4763

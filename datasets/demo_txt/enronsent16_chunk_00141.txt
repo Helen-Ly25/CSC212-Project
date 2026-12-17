@@ -1,0 +1,76 @@
+email:   ed.r.brewer@williams.com
+801-584-6324
+
+Thanks,
+
+Dan
+
+OK by me.
+
+	Lisa Lees/ENRON@enronXgate
+	06/04/2001 03:05 PM
+		 
+The product long descriptions below will fall under the new product type US 
+Gas Phy Fwd Secondary Firm.
+
+Credit (Tom Moran) has approved copying the profiles for the new product type 
+from the following:
+ US Gas Phy Fwd Firm
+
+Please respond to Stephanie Sever no later than 10 a.m. on Wednesday, June 6.
+
+Thank you.
+
+Please approve the following product type in Data Manager after 11 A.M.
+
+US Gas Phy Fwd Secondary Firm
+
+ << File: Secondary Firm ANR ML7rev.doc >> 
+
+ << File: ENA Natgas Firm GTC.htm >> 
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+	Wendi Lebrocq/ENRON@enronXgate
+	06/04/2001 04:36 PM
+		 
+Please see attached
+
+ 
+
+Regards,
+
+Wendi LeBrocq
+3-3835
+
+This looks OK to me.  Can we please change the subject to read:  PLEASE REA=
+D
+
+=09Mark Taylor (Vice President and General Counsel)@ENRON
+=09Sent by: Enron Messaging Administration@ENRON
+=0906/05/2001 09:32 AM
+=09=09=20
+Good morning Ms. Milligan,
+
+Please review and submit approval to Enron Messaging Administration.  The=
+=20
+note will be sent this evening to the NYMEX Hedge Exemption List (this list=
+=20
+includes: All Enron Houston, Everyone_in_ECT Calgary,=20
+Everyone_in_ECT_Portland, Everyone_in_ECT New York and=20
+Everyone_in_ECT_Denver).

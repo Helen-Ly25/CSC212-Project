@@ -1,0 +1,78 @@
+Can you take a look at this for the London office?
+
+Mark, I wonder whether you will be able to help out on this. Attached is a usage agreement with a company called Altrade Energy System Corp. It is subject to Texas law -wh. I imagine is non-negotiable. Wd someone in yr group be able to look over this for Bo (Bo heads up the NGL group here in Europe).
+
+many tks
+
+Robert
+
+As promised.
+
+  
+
+> Hey Bo,
+> 
+> Here are copies of Altra's international contract in Word Doc so your
+> lawyers can make changes.  Either e-mail back or FAX when complete.
+> Thanks
+> Paula
+> 
+> 
+> 
+>  <<Solarc Agreement Letter.doc>> 		 <<NGL-Crude-[5-01].doc>> 
+> 
+> 
+> Thanks, y'all!
+> Paula V. Rodriguez
+> Altra Energy Technologies, Inc.
+> 1221 Lamar, Suite 950
+> Houston, Texas  77010
+> 713-210-8023  
+> e-mail:  paula.rodriguez@altra.com
+> 
+
+I may not be able to get there today - can we do the credit card by phone?  Since I bid on several items - can you tell me how much you need?    
+
+ Congrats!!,  You are a high bidder on the JDRF Cyber Auction. To Claim your prize please 
+come to the 3AC 6th Floor Lunch room between 12:30 to 2:30p.m. on Tuesday October 30th.
+
+If for someone you cannot be there ---- PLEASE SEND SOMEONE IN YOUR PLACE TO PAY FOR THE ITEM!!!
+
+We accept cash, Check made Payable to JDRF, or MC, Visa and American Express.  
+
+Thanks for participating the Cyber Auction.
+
+Thanks
+
+Sophie 
+
+Is it possible to restrict delete ability?  We need to have a lot of people with write access but they don't all need to be able to delete entire records.
+
+All,
+
+For the security model, this is a list of privileges that I've come up with.
+
+1.  Financial Read/Write
+2.  Financial Read only
+3.  Power Read/Write
+4.  Power Read only
+5.  Gas Read/Write
+6.  Gas Read only
+7.  IM Read/Write
+8.  IM Read only
+9.  Credit Comments Read/Write
+10.  Credit Comments Read only
+11.  Legal Comments Read/Write
+12.  Legal Comments Read only
+13.  Confirmation Comments Read/Write
+14.  Confirmation Comments Read only
+15.  CP Read/Write
+16.  Keyword Read/Write
+
+Please let me know if there are other privileges to be included.
+
+Sheri Luong
+Corporate Systems Development
+Enron Net Works
+ECN1831C
+(713) 345-3553

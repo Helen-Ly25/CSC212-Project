@@ -1,0 +1,76 @@
+Subject to my comment below and to the Segregated Accounts notice (for 
+metals), I approve for all products, except for US power, credit and weather.
+
+However, in the case of the Galtere, please check with the US PCG whether 
+trading with Hedge funds gives rise to any particular legal issues.
+
+Justin
+
+Marie Westin
+20/11/2000 10:25
+Hi there, 
+
+Could you please approve the above?  Galtere is a US company, (Hedging fund) 
+and Toyota... is also a US company (Both metals)
+Thanks
+Marie
+	
+	
+
+Sent by: Marie Westin
+Please can you review the above named counterparties in the S Drive Access 
+Database. Please inform me by return email when this has been done.
+
+GCP - Please note customer does not have EOL link in GCP. (GCP id 82544)
+Credit - please note that Galtere International Master Fund is not set up in 
+GCP
+
+Regards
+Marie
+PCG London
+
+London Fax System
+07/11/2000 22:33
+You have received a new fax from 713 646 8511
+
+The image contains 6 page(s).
+
+Here is the first draft.
+
+Yes, I'd like the tickets if they're available.
+
+I don't know if this will be helpful or not....
+	Jordan Mintz
+	11/22/2000 02:44 PM
+		 
+Attached are the EGF-Legal dealflow sheets for Q4--in progress and closed 
+transactions.  Please feel free to contact me or any of the EGF attorneys or 
+assistants with any questions and/or comments you may have.
+
+Jordan
+Darlene C Forsyth
+11/22/2000 02:13 PM
+
+Done - sorry for the delay.
+
+=09Robert B Cass
+=0911/17/2000 05:11 PM
+=09=09=20
+Your review and approval of the following product type in the EOL Datamanag=
+er=20
+is urgently needed (for directions on approval , please see steps for=20
+approval at the bottom of this e-mail). =20
+
+Trader :   Rob Fuller*-
+
+Example:
+
+US WTI Basis  Platts LLS            Jan01      USD/bbl
+
+Physical Description :
+New Product TypeCommodity: =20
+Product Type:   US Crude WTI Fin Basis Swap
+Commodity: Crude Oil
+Currency:     USD
+Default UOM:   Barrels
+Country:   USA

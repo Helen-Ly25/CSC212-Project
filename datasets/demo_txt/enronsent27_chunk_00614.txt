@@ -1,0 +1,74 @@
+Thank you, 
+    Angie 
+
+	
+	
+
+this is for the two Paribas deals that Carmen's been looking for........
+please confirm that they've been fixed so we can sign.  
+Errol McLaughlin
+02/09/2001 01:48 PM
+This deal has been changed to a NYMEX swap at $8.14.
+
+Thanks,
+
+Errol
+
+   
+
+Hi Errol.  Have you had any luck with these two deals?
+
+Thanks, Diane
+
+Hi Errol & Sherry,
+
+We received confirmations for the above referenced
+deals from Paribas (they confirm us) and Paribas' confirm
+differs from what we show in TAGG.  Paribas' trader, Herve,
+says that he spoke with John Arnold after the deal was done 
+and changed the price from 8.15 to 8.14 and the index from
+Gas Daily to NYMEX.     TAGG still reflects the terms that
+EOL has.  
+
+Can one of you please find out if John Arnold agreed to these
+changes, and if so, can you make the necessary changes
+to TAGG?  
+
+Let me know.
+Thanks a lot,
+Diane
+3-0443
+
+Shannon,
+
+I am in the process of cleaning up the February folder.  When finished you 
+will see two DPR's - NG-Price & NG-PR-OPT.  Mike and John have decided to 
+split out the old NG-Price book so that swaps/futures go to John and 
+options/exchange options go to Mike.  I will call you as soon as I have it 
+done.  Tonight is the first night we are using the new book.  I have not 
+heard anything back regarding the January variance since I left you the voice 
+mail.
+
+Thanks,
+
+Errol
+
+   Shannon McPearson @ ECT                02/26/2001 11:11 AM
+
+Errol,
+
+I received a book request for the NG Options Book (Code ZH). Will this be a 
+new roll in the NG Price book, associated with the PG book code? Also, I 
+noticed that the PG book has three DPR's in the February folder. Should I be 
+using the 022001NG DPR or the 022001NGmike and 022001NGjohn? What did you and 
+Todd decide to do with the January variance from the NGP&L? Too many 
+questions!!
+
+Thanks!
+
+Shannon
+
+Dawne,
+
+The options should go to NG-PR-OPT, but the underlying swap should continue 
+be between NG-Price and NG-Exotic.

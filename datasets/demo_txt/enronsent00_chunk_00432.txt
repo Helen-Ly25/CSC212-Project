@@ -1,0 +1,75 @@
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
+
+schedule 30 min to sit down with me either mon or tues after 430.  if you want to get info, sending out an email survey is not the right way.  much easier to respond to a question in voice rather than typing it out.  
+
+<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
+Hello Mr. Arnold,
+
+Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
+none of my teammates are available to meet with you today.  Would you please
+review our questionnaire and reply back to me with your comments about the
+questionnaire and answers to any questions that apply to your work.
+
+We will follow up with you later this week if we have questions.  Thank you
+for your help.
+
+Charles Womack
+2002 Rice MBA Candidate
+281-413-8147
+cwomack@rice.edu
+
+ - Questionnaire.doc 
+
+										probability   *	payout	=
+1 heads									.5		0	= 0
+   tails		2 heads 							.25		1 	= .25
+		    tails		3 heads					.125		2	= .25	
+				   tails		4 heads			.0625		4	= .25	
+						   tails		5 heads	.03125		8	= .25
+
+which game is that?
+
+Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 *
+8+....
+                   = 0        +.25       +.25      +.25      +.25      +...
+                   = infinity
+
+Please respond to <epao@mba2002.hbs.edu>
+
+rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads you get after the first you double your
+money.  So if you flip heads 3 times and then tails, you get $4.  What's
+you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
+what you charge me play against you?)
+
+eat my shorts
+
+3:1 and your on
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
+
+the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    that's all the juice i'll pay.
+
+Most import  - the wager - I will take the over on May NG (4.95). 2:1 is okay--- $5 per penny okay? 
+
+Agree - Products
+Rally is not different for products. 92% of heating oil is made ondemand  (storage is not as important as in nat gas) Heat will get ugly this October and then give it up (unless we have 7 blizzzards in the Northeast very early). 
+SOme things to consider :
+1- in the next 3-4 weeks we will finish the very heavy maintenance season and be in full blown gasoline season.
+- yields will be preferentially shifted for HU
+3- nobody will pay any attention to HO
+2-HO will have incremental demand due to utlity switching and will quietly build slower than last year 
+4- therefore by September everyone will freak out
+5- After the OCtober contract expires (HO) , everyone will realize (similar to NG) that the world will not end.
+
+Where does this get us:
+1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind will have been taken out of HU sails - plus you can do it month avg--therefore less noise)
+2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng puts nov-jan
+
+Ng-Disagree:
+I think prices stay high through June. The big drop off come some where in July 15 to Aug 15 and downhill from there. (Looks like 1998)

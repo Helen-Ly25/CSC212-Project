@@ -1,0 +1,74 @@
+Thanks!
+
+I just want to clarify something, because we were here until about 9 p.m. 
+last night trying to flatten our position, and just figured out this morning 
+that we were off due to the Williams deal that I changed yesterday evening. 
+Apparently Jeff Richter didn't do any deals with Williams for 50 MW through 
+APB, but he did do one for 50 MW with Prebon. So I'm wondering why APB was 
+checking out like this? If possible, I'd like to avoid this in the future. 
+Let me know if you can find anything out from APB.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+01/25/2001 02:48 PM
+the williams deals with apb at 215.00, should total 150 mw.  we are just 
+missing 25 mw.
+
+   Kate Symes @ ECT                01/25/2001 04:40 PM
+
+505118 has been changed to 1/26 -1/27. Still checking on missing deal.
+
+Kerri Thompson@ENRON
+01/25/2001 02:12 PM
+505118
+term should be 26-27
+
+missing deal just like deal 505118
+
+505223 price should be 300.00
+
+misssing 2 deals for bob, will get details.
+
+thanks
+
+You're right - I've changed the deal to APS and e-mailed the Real Time group 
+to let them know of this situation - they were unaware of the difference.
+
+Thanks,
+kate
+
+Rhonda L Denton
+01/26/2001 11:19 AM
+Please check deal no. 500771 under Pinnacle West.  I thought Arizona Public 
+Service kept all transmisson.  Please let me know what you find out.
+
+A Real Time guy mistakenly sold to Coral instead of using their established 
+PGE transmission deal. 505750 has been killed and the transmission has been 
+re-scheduled under deal #146517. 
+
+Kate
+
+Rhonda L Denton
+01/26/2001 09:50 AM
+Please check this deal.  It is booked under Coral for transmission.  We don't 
+have a transmission contract with Coral and we don't usually sell 
+transmission.  Let me know.
+
+Pinnacle West is still working on moving all its operations from Arizona 
+Public Service Co. to Pinnacle. In the meantime, all TRANSMISSION deals 
+should still be made using the counterparty name "Arizona Public Service 
+Company." All other deals are made with "Pinnacle" itself. This should change 
+sometime in the next month, according to the confirmation group in Houston. 
+Let me know if you have any questions.
+
+Kate
+
+Happy Monday - or whenever it is that you are blessed with the receipt of 
+this message. A funny thing happened to me on my way to upload the PX deals 
+on Friday. I went to process the data and was rudely stopped by an error 
+message stating the following:
+
+Error establishing lock on Trader ID and Trader Date: Trader Already Locked 
+(_InboxAC11AC92.913Aoc376A1622250.4)

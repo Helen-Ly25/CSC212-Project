@@ -1,0 +1,74 @@
+Can you spot what's wrong with this picture? Look closely. It may take you a minute.
+http://secure.falcon-networks.com/~culprit/whatswrong.html
+
+I'm asking Ramona a question - it would probably be good if I had her on the address list =)
+
+Also, Terry & Shelley - any comments?  We were discussing this in a meeting Friday afternoon and after I incorporate all of our comments, we're going to run it past SoCal as well.  This change is pursuant to a conversation Steve had with Ladd Lorenz last week.
+
+Here's a simple first draft.  I didn't know how much detail we should get into.
+
+Ramona, am I using the correct terminology?  They are not going to confirm in Cycle 1.  They are just going to let us fill-in where El Paso filled-up all the capacity downstream.
+
+ 
+
+Let me know your comments.
+
+Thanks!
+
+Can you help me with addressing some of these issues?  Let's talk after Staff Mtg.
+
+Thanks!
+
+1. Is the Marketing selling this point as Primary?
+2. Shippers would need to adjust their Primary points around on their contracts. If Allocating West of Thoreau.
+3. It might encourage LFT if West of Thoreau capacity not full.
+4. It might encourage more Back Hauls from various points in the West of Thorea Area.
+5. Could we sell Primary to Primary if Receipted West of Thoreau?
+
+I'm asking Ramona a question - it would probably be good if I had her on the address list =)
+
+Also, Terry & Shelley - any comments?  We were discussing this in a meeting Friday afternoon and after I incorporate all of our comments, we're going to run it past SoCal as well.  This change is pursuant to a conversation Steve had with Ladd Lorenz last week.
+
+Here's a simple first draft.  I didn't know how much detail we should get into.
+
+Ramona, am I using the correct terminology?  They are not going to confirm in Cycle 1.  They are just going to let us fill-in where El Paso filled-up all the capacity downstream.
+
+ << File: SoCal-TopockScheduling.doc >> 
+
+Let me know your comments.
+
+Thanks!
+
+FYI,
+	Looks like we have a few adm things to get in place before we can implement.
+
+Lindy,
+
+Since Socal will not be confirming during the timely cycle, this gas will be incremental and the supplies may not get scheduled. Also,  I know Socal confirms the Needles point via EDI. Will they also confirm this Socal Topock point via EDI? If they do confirm via EDI, it would be good to have them work with Mary Draemer on a test EDI file. Will they give us a window like they do at Socal needles?
+
+Today in TMS, we do have a Non Grid cycle that runs just prior to the gas day starting at 7:30 am. I know Socal does not confirm  this cycle today for Needles. Also, currently in production today Socal Needles point 10487 is set up as a passive point for confirmation. This Topock point would need to be set up with the same point status role for confirmation if they confirm this point via EDI. Socal will need to complete the Operator Choice request form that is posted on the TW web site.
+
+Thanks Ramona
+
+I'm asking Ramona a question - it would probably be good if I had her on the address list =)
+
+Also, Terry & Shelley - any comments?  We were discussing this in a meeting Friday afternoon and after I incorporate all of our comments, we're going to run it past SoCal as well.  This change is pursuant to a conversation Steve had with Ladd Lorenz last week.
+
+Here's a simple first draft.  I didn't know how much detail we should get into.
+
+Ramona, am I using the correct terminology?  They are not going to confirm in Cycle 1.  They are just going to let us fill-in where El Paso filled-up all the capacity downstream.
+
+ << File: SoCal-TopockScheduling.doc >> 
+
+Let me know your comments.
+
+Thanks!
+
+Yes Dad, you did it right!  Hope ya'll are okay.  I'll call you tonight PaPaFlo.
+
+Love You!
+Lindy
+
+  
+
+Thanks again Jan!

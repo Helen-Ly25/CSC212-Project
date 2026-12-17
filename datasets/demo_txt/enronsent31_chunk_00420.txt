@@ -1,0 +1,81 @@
+Ramesh,
+
+Could you please resend me the email with all your groups pager numbers.  
+
+Thanks,
+Robin
+
+Kathy,
+
+I just spoke with Gary Stadler and he said the number doesn't really matter 
+for our purposes but it must be unique for the system.  He suggested you just 
+make it a consecutive numbering down the file.  
+
+Robin
+
+That's just disgusting.  We had PF Chang's.  It was good but it keeps coming 
+back to visit!! Just thought you'd like to know that.
+
+Becky Pitre
+02/26/2001 01:51 PM
+Beenie Weenies for $6.50?  I feel better.  Thanks.
+I had m&c, a banana and gatorade.  Ummmm.
+B.
+
+Robin Rodrigue
+02/26/2001 01:37 PM
+Mac&Cheese huh?  Eating a light lunch?  When I was at Tech I complained about 
+the food one day (well actually I complained a lot, but one day I made an 
+official complaint).  Anyway I was telling the guy over the food service that 
+the food was overpriced and the quality was pathetic.  And he told me they 
+were actually losing money.  All I had to say to that was if you can charge 
+$6.50 for Beanie Weenies (actual price of an actual dish passed off as an 
+entree)  and lose money you must be the worst businessman in the history of 
+the world.  I don't think he appreiciated me sharing my opinion with him.
+
+Kathy,
+
+I spoke with the system administrators today and they gave me several more 
+guidelines for the text files.  
+
+1) The Book ID must be an existing book (Please use the same book id every 
+day).  Also please Sort the Book Id by risk type (ie IMCan-Erms-xl-GDL, then 
+IMCAN-ERMS-XL-PHY, then IMCAN-ERMS-XL-PRC.)
+
+2) The Master Deal Id must be a unique number per line.
+
+3) The reference date must be in the following format D-MMM-YY.
+
+4) MTM Value Amount must be a NUMBER.  If there is no position please use a 
+zero.  
+
+5) The GROSS POSITION and DELTA POSITION must be a value.  No commas, no 
+dashes, no links, and no #REF errors.  Again if there is no position please 
+use a zero.  
+
+The guidelines apply to all text files that must be loaded into GRMS.  If you 
+have any question, please give me a call.
+
+Thanks,
+Robin
+
+Kathy,
+
+Here is the FT Can Position including the Exotics file.  Let me know how it 
+looks.  I'm having trouble getting the IM position to pull in, so if I don't 
+send you a file soon just assume I'll plug the numbers to match the excel 
+file that Brian saved in the directory.
+
+Thanks,
+Robin
+
+Please format the text files to be processed through GRMS in the following 
+manner.  
+
+1) Sort by book id, then by master deal id, then by reference date.  
+2) The dates must be in the following format.  4-Mar-97
+3) The book names must be the same every day.  
+4) If the cell should contain a number please put a zero if there is no 
+value.  GRMS will not recognize a N/A in a field that is supposed to contain 
+a number.
+5) Please name the files in a manner consistent with those below.

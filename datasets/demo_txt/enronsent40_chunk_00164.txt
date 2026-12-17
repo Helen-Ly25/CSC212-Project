@@ -1,0 +1,74 @@
+Kerri Thompson@ENRON
+02/05/2001 02:31 PM
+missing 2 deals
+
+trader?
+
+sell williams
+370.00
+Q4
+mid c
+25 mw
+
+buy williams
+353.00
+Q4
+COB
+25 mw
+
+thanks
+
+514118 was changed to COB.
+
+Kerri Thompson@ENRON
+02/05/2001 02:41 PM
+sorry 514118
+
+   Kate Symes @ ECT                02/05/2001 04:31 PM
+
+513386 has been changed.
+514418 - no such deal.
+
+Kerri Thompson@ENRON
+02/05/2001 02:30 PM
+513386 should be apb
+
+514418  broker has cob
+
+I'm sending a copy of the error message I received when I tried to enter our 
+futures deals today. The application saved one deal, but 
+would not accept the other two. The only difference between the three deals 
+is the delivery month. Is there any way we can get this fixed soon? 
+The clearing broker has had a record of these deals since Jan. 31, and the 
+trader is getting a little antsy to have them recorded in our 
+system. Thanks so much for your help....
+
+ORA-20500: Unable to translate deal QQ0938.0 into ERMS system.
+ORA-06512: at "BIG.SP_XINSTR_INS", line 173
+ORA-06512: at "BIG.TRG_XINSTR_AI", line 22
+ORA-04088: error during execution of trigger 'BIG.TRG_XINSTR_AI'
+
+No changes made to database.
+
+Good luck!
+Kate
+
+Both deals have been changed to offset -1.0. 
+
+Thanks,
+Kate
+
+Stephanie Piwetz   02/06/2001 08:19 AM
+
+Kate,
+Verballing two Badeer trades from 1/30/01
+Deal 508957.01 Enron Sells to Mirant, Index Forward  we show offset of -1.5, 
+Mirant shows -1
+
+and 
+
+Deal 508958.01 Enron Buys Mirant, Index forward,  we show offset of -1.5, 
+Mirant shows -1
+
+Thanks for looking into
+Stephanie

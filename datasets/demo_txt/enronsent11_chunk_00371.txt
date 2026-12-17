@@ -1,0 +1,85 @@
+be nice to include attachment
+
+I think we need to make sure we are doing a "point nom".  Acually since we 
+don't EDI, we probably don't even need to do a point nom in Unify.  
+Brenda H Fletcher
+10/03/2000 09:18 AM
+A Service Verification is a statement created in the Settlements module of 
+Unify.  The Volume Management group uses this statement to approve a payment 
+to a pipeline for a transportation related expense.  The Service Verification 
+shows an amount calculated on quantities for a contract in Path Manager, 
+times a rate from  either the Unify Tables or a rate on the Sitara deal 
+ticket.  I could put a zero rate on the Sitara deal ticket to zero the 
+unnecessary expense out but this doesn't resolve the issue.  Since we are 
+noming agent only, we don't want something coming across the system for 
+calculation of a payment.  Is there a different way to handle these types of 
+contracts when they are being entered in Path Manager?  I've heard of 
+something like a point nom as way to handle.  Are we doing that on this 
+contract? 
+
+   
+
+Brenda, Please explain......What's a service verification and how can we fix 
+this????
+
+Brenda H Fletcher
+09/22/2000 03:45 PM
+We are noming agent only on Contract 37982 but a Service Verification 
+continues to be drafted in Settlements.  How can we stop this from occuring?
+
+Thanks,
+Brenda
+
+Who handles the billing for Ashland Chemical?
+
+Hey Don, I'm still working on this.  I should have an idea by this Wed.
+
+Refunds are always so much fun.  I suppose we would need to give some back to 
+BUG if this happens.
+Just wanted to make sure all of you saw this notice that we posted on the 
+bulletin board last week.? This may mean significant $$$ for some of you.? In 
+brief, we are filing a request to make an early partial refund.? The refund 
+is related to the rate of return settlement in our last rate filing.? 
+According to the rate case proceedings, the refund is not due until a final 
+non-appealable order is issued, but we are requesting permission to do a 
+partial refund sooner (around Oct 31).? As the bulletin states, if your 
+company wishes to wait to receive its full refund after the final, 
+non-appealable order, please notify me or another Transco rep.
+
+Happy Halloween.?? ii 
+
+September 22, 2000 
+
+Re: Transco Files a Motion for Modification of Settlement to 
+??? Permit Interim Partial Refunds 
+??? Docket Nos. RP97-71-000 and RP97-312-000 
+
+In response to certain customers' requests, Transco submits a 
+Motion for Modification of Settlement to Permit Interim Partial 
+Refunds in the above-captioned proceedings. By this motion, 
+Transco requests that the Commission modify Article V of the 
+January 20, 1998 Stipulation and Agreement to permit Transco to 
+make an interim partial refund of amount to Non-Contesting 
+Parties, if any, related to the Capital Structure/Rate of Return 
+Issues on or about October 31, 2000. The refund is being made to 
+parties in advance of the date that such refunds are due as set 
+forth in the Stipulation and Agreement, in part to help mitigate 
+the effects of current high natural gas prices on their 
+customers. For further detailed information of the Motion filed 
+at the Federal Energy Regulatory Commission, please refer to 
+Transco's filing today in the above mentioned dockets. 
+
+Specifically, Transco proposes to make interim partial refunds on 
+or about October 31,2000 to Non-Contesting Parties related to the 
+Capital Structure/Rate of Return Issues. Transco will refund to 
+those customers with interest from the date of payment to the 
+date of refund, the amount, if any, collected from May 1, 1997 
+through February 29,2000 in excess of the amount that would have 
+been collected under the Settlement Rates as adjusted by the 
+Commission's findings in its March 17, 2000 order in Docket No. 
+RP97-71-000 on the Capital Structure/Rate of Return Issues, 
+subject to the "refund floor". These interim partial refunds will 
+be made on a lump sum basis, and will not be accompanied by any 
+supporting documentation. However, supporting documentation for 
+the principal and the interest calculation will be available upon 
+request.

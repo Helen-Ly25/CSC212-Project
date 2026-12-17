@@ -1,0 +1,77 @@
+I need information regarding our monthly cell phone costs. I would like to cap per employee costs at $50 per month on the group calling plan. Effective in October, I would like employees billed for any amount they have over $50 per month on their cell phone. If an employee needs more minutes I would like to structure a plan to allow them to purchase more minutes through us--with them paying the extra per month.
+
+Thanks,
+Bill
+
+The BMW is of course a 1992! Priced at only $9900!!! How could you not buy it.
+ 
+
+Group,
+
+We have developed a process for tiering our bids and should do so going forward.
+
+Please use appropriate dollar and mw values. Below is JUST an example. When tiering, the top numbers (mw values) must be monotonically increasing and the last two numbers on the bottom of your tier ($ values) must be the same.
+
+	 
+IMPORT:	0	25	50	75	100	125	150	200	200.01
+		$49	$49	$74	99	149	174	199	249	249
+
+EXPORT:	0	25	50	75	100	125	150	200	200.01
+		$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1
+
+*NOTE* If a tiered bid is entered incorrectly you will have to flow a large amount of mws for loss or no gain.*NOTE*
+
+Please see me with any questions before implementing tiered bids.
+
+Thanks,
+Bill
+
+Stewart,
+Just a quick heads up.
+SMUD used enron online today and sold ust a total of 125 mws.
+Thanks for the good work! 
+
+Bill
+
+Darin,
+
+I liked the services portion of the night discussion note that you wrote on the 13th, but you need more information on sales on behalf of EPE for both HE 6 and HE 7...you need to explain any sales to marketers or utilities. I also need you to only sell to a marketer as last resort. A marketer is usually just flipping EPE's energy and is taking your spread. 
+
+If you have any questions, just let me know. Otherwise keep up the good work!
+
+Thanks,
+Bill
+
+David,
+I have made some revisions to the budget after spending some time with Amy Fitzpatrick in our HR department. Obviously this is a loose plan (the headcount for the RT group changes frequently)...but it should prove a bit more accurate than nothing. If you have any questions please just let me know. You can call me here at work at 503-464-3730 or on my cell phone at 503-887-3449.
+Thanks,
+
+Bill
+ 
+
+Here is the G&A Expense worksheet to use as a guide for next year's budget.  I've tried to put as many notes into your assumptions as I could find.  For the 2002 plan, I already input salaries adjusted for merit increases (4.25%) and special pays.  Please update the rest of the 2002 plan column and enter all assumptions used to calculate the amounts.  Some examples of assumptions are if you know you are going to attend certain conferences, have a customer outing, plan travel expense per employee, or add additional headcount.  If you could please complete this and send back to me by the end of the week, it would be greatly appreciated.  If you have any questions, please let me know.
+
+ << File: Plan - Real-Time Trading.xls >> 
+
+Thanks,
+David Vandor
+713-853-6306
+
+Group,
+A quick reminder. The night shift will average the sales price and make one strip for the on-peak piece.(so ST-WBOM will sell to ST-Whourly at x$ for HE7-22 then ST-Whourly does whatever it needs to do).
+If you have questions just let me know.
+Thanks,
+Bill
+
+For Friday and Saturday -
+
+We will be long 50 mw on peak @ SP15 - 25 mw under STWBOM, 25 mw under STCA. The day-ahead SP15 price is $27.61. Please sell off this length under the STWHOURLY book and enter appropriate inter-desk swaps.
+
+Let me know if you have any questions.
+
+Thanks,
+Kate
+
+Sophie,
+I think you have the wrong Bill Williams as I do not work in Houston or know Erin Copeland.
+Please remove me from your distribution list.

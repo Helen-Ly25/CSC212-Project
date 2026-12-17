@@ -1,0 +1,74 @@
+Thank you, 
+Jennifer 
+*******************Internet Email Confidentiality Footer******************* 
+
+Privileged/Confidential Information may be contained in this message.  If 
+you are not the addressee indicated in this message (or responsible for 
+delivery of the message to such person), you may not copy or deliver this 
+message to anyone. In such case, you should destroy this message and kindly 
+notify the sender by reply email. Please advise immediately if you or your 
+employer do not consent to Internet email for messages of this kind. 
+Opinions, conclusions and other information in this message that do not 
+relate to the official business of my firm shall be understood as neither 
+given nor endorsed by it. 
+
+Just FYI - Thu Pham Arnold does our Global Counterparty requests now.
+
+Stacey
+
+Sam;
+
+Power Risk Management has determined that the status for the following counterparty codes should be changed to "SUSPENDED".  Can you please make this change in your tables?  Please let me know when the process is complete.
+
+Thanks for your help.
+
+Regards,
+
+Nancy
+
+EPGC-GL-SPR-MTM	
+EPGC-LC-SPR-MTM	
+EPGC-LT-GC-MTM	
+EPGC-LT-LC-MTM	
+EPGC-ML-DMD-MTM	
+EPGC-WH-SPR-MTM	
+EPMI-LT-MAIN	
+EPMI-LT-MAPP	
+EPMI-LT-NEUTIL	
+PWR-NG-MIDWEST	
+PWR-NG-NTHEAST	
+PWR-NG-ST-CENT	
+PWR-NG-STHEAST	
+EPMI-LT-WHALLEY	
+EPMI-ST-WR	
+PWR-SS-R7	
+
+I forwarded this meeting to Casey.  I will be out of the office.
+
+Stacey
+
+	Hopefully you will be able to make it to this.  Sorry for the inconvenience.
+
+East Delivery Points for Facilities
+
+just an fyi....
+
+Kim,
+
+I'm attaching a spreadsheet that details the regions and delivery points we would like to have migrated over to the Global Facilities database for UBS.  There are two separate tabs - one for regions and one for delivery points.  I have left a message with John in Portland to call me in the morning and I will have him compile the same information for you for the west.
+
+Please let me know if you have any questions!
+Thanks!
+Casey
+
+ 
+
+ 
+
+Let me know what other detail you need.
+
+Stacey
+
+Make sure that all curves are downloaded by the end of simulation, 11:00 CST, tomorrow.  Ideally, the 2/7/02 curves should be marked in the morning prior to simulation.  We have been instructed to kick the calculation off as close to 11:00 CST as possible.  This is to ensure that ALL downstream systems are able to run through the simulation.
+
+Please forward to all applicable traders.
