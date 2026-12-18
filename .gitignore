@@ -5,3 +5,5 @@ results/*.csv
 datasets/demo/
 datasets/pdfs/
 .vscode/
+outputs/
+results/

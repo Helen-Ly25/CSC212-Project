@@ -14,7 +14,7 @@
 #include <fstream>
 #include <iostream>
 #include <map>
-#include <new>
+#include <memory>
 #include <random>
 #include <stdexcept>
 #include <string>
@@ -32,26 +32,35 @@
 #include "simhash.h"
 #include "union_find.h"
 
-// ---- Memory: counts the bytes currently allocated with new ----
-// A 16-byte header in front of each block remembers its size. This measures
-// every structure the same way, including std::map. noinline keeps GCC from
-// warning about the header when it looks inside these functions.
+// ---- Memory ----
+// Our structures report their own size (memoryBytes). The standard containers
+// they are compared with get this allocator, which counts what they allocate.
+// (Replacing the global operator new instead crashes on Windows.)
 static std::size_t liveBytes = 0;
 
-[[gnu::noinline]] void* operator new(std::size_t size){
-    void* p = std::malloc(size + 16);
-    if (!p) throw std::bad_alloc();
-    *static_cast<std::size_t*>(p) = size;
-    liveBytes += size;
-    return static_cast<char*>(p) + 16;
+template <typename T>
+struct Counting{
+    using value_type = T;
+    Counting() = default;
+    template <typename U> Counting(const Counting<U>&) {}
+    T* allocate(std::size_t n){
+        liveBytes += n * sizeof(T);
+        return std::allocator<T>().allocate(n);
+    }
+    void deallocate(T* p, std::size_t n){
+        liveBytes -= n * sizeof(T);
+        std::allocator<T>().deallocate(p, n);
+    }
+};
+template <typename T, typename U> bool operator==(const Counting<T>&, const Counting<U>&) {return true;}
+template <typename T, typename U> bool operator!=(const Counting<T>&, const Counting<U>&) {return false;}
+
+// BKTree does not report its size. Each node holds a fingerprint, a vector of
+// ids and 65 child indexes (bk_tree.hpp); every id adds 4 bytes.
+std::size_t bkTreeBytes(const BKTree& tree, std::size_t ids){
+    const std::size_t node = sizeof(std::uint64_t) + sizeof(std::vector<std::uint32_t>) + 65 * sizeof(int);
+    return tree.size() * ((node + 7) / 8 * 8) + ids * sizeof(std::uint32_t);
 }
-[[gnu::noinline]] void operator delete(void* p) noexcept{
-    if (!p) return;
-    void* block = static_cast<char*>(p) - 16;
-    liveBytes -= *static_cast<std::size_t*>(block);
-    std::free(block);
-}
-void operator delete(void* p, std::size_t) noexcept {operator delete(p);}
 
 namespace fs = std::filesystem;
 
@@ -223,10 +232,9 @@ namespace {
     void nearSearch(std::ofstream& out, const Dataset& d){
         Fingerprints fps;
         for (int id : d.ids) fps.push_back(d.fingerprints[id]);
-        std::size_t before = liveBytes;
         BKTree tree;
         for (std::size_t i = 0; i < fps.size(); ++i) tree.insert(fps[i], static_cast<std::uint32_t>(i));
-        const std::size_t treeBytes = liveBytes - before;
+        const std::size_t treeBytes = bkTreeBytes(tree, fps.size());
         VisitCounter counter;
         for (std::uint64_t fp : fps) counter.insert(fp);
         const std::size_t queries = std::min<std::size_t>(fps.size(), 1000);
@@ -313,22 +321,24 @@ namespace {
                 const double perKey = 1e6 / static_cast<double>(n);
                 out << n << ',' << name << ',' << insertMs * perKey << ',' << findMs * perKey << ',' << bytes << '\n';
             };
-            const std::size_t before = liveBytes;
             {
                 const double insertMs = meanMs(runs, [&]{
                     HashMap m; for (std::size_t i = 0; i < n; ++i) m.insert(keys[i], static_cast<int>(i));
                     sink = sink + m.size(); });
                 HashMap m;
                 for (std::size_t i = 0; i < n; ++i) m.insert(keys[i], static_cast<int>(i));
-                const std::size_t bytes = liveBytes - before;
+                const std::size_t bytes = m.memoryBytes();
                 const double findMs = meanMs(runs, [&]{ for (auto k : order) sink = sink + m.find(k)->size(); });
                 row("hash_map", insertMs, findMs, bytes);
             }
             {
-                using Tree = std::map<std::uint64_t, std::vector<int>>;
+                using Ids = std::vector<int, Counting<int>>;
+                using Tree = std::map<std::uint64_t, Ids, std::less<std::uint64_t>,
+                                      Counting<std::pair<const std::uint64_t, Ids>>>;
                 const double insertMs = meanMs(runs, [&]{
                     Tree m; for (std::size_t i = 0; i < n; ++i) m[keys[i]].push_back(static_cast<int>(i));
                     sink = sink + m.size(); });
+                const std::size_t before = liveBytes;
                 Tree m;
                 for (std::size_t i = 0; i < n; ++i) m[keys[i]].push_back(static_cast<int>(i));
                 const std::size_t bytes = liveBytes - before;
@@ -362,7 +372,8 @@ namespace {
             for (auto k : keys) bloom.insert(k);
             row("bloom_filter", [&](std::uint64_t k){ return bloom.contains(k); }, bloom.memoryBytes(), "no");
             const std::size_t before = liveBytes;
-            std::unordered_set<std::uint64_t> set;
+            std::unordered_set<std::uint64_t, std::hash<std::uint64_t>, std::equal_to<std::uint64_t>,
+                               Counting<std::uint64_t>> set;
             for (auto k : keys) set.insert(k);
             row("hash_set", [&](std::uint64_t k){ return set.count(k) > 0; }, liveBytes - before, "yes");
 
