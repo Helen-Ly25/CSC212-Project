@@ -1,0 +1,75 @@
+(B) Once the required initial margin has been deposited for each individua=
+l=20
+transaction, such trade and such margin shall, for the purposes of this rul=
+e,=20
+lose their individual identity and be commingled with all other trades and=
+=20
+margins in the same commodity for the same customer account.
+
+ (C) When the margin (Net Liquidating Value plus Non-Cash Deposits) in a=20
+customer's account declines below the maintenance margin requirement=20
+applicable to the open positions carried in such account, the Member Firm=
+=20
+carrying said account is required to collect (call) from the customer such=
+=20
+funds, which when deposited, will restore it to the then prevailing initial=
+=20
+margin requirement.
+
+ (D) A Member Firm shall not accept orders for new trades on behalf of an=
+=20
+undermargined customer account other than those which reduce its initial=20
+margin requirement unless such Member Firm has been given assurances by sai=
+d=20
+customer that funds sufficient to restore the account to its then prevailin=
+g=20
+initial margin requirement are forthcoming and will be received in a=20
+reasonable amount of time not to exceed one business day for Floor Members=
+=20
+and three business days for all other customers.
+
+(E)(1) A Member Firm may accept deposits from its customers in one or more =
+of=20
+the following forms as margin to cover open NYMEX Division positions:
+
+ (a) United States Currency; or any currency freely convertible to United=
+=20
+States currency; provided that if foreign currency is deposited, its value=
+=20
+shall be calculated so that at the current rate of exchange the U.S. dollar=
+=20
+equivalent of the foreign currency satisfies the customer's margin obligati=
+on.
+
+ (b) securities issued by the Department of the Treasury of the United Stat=
+es=20
+maturing within ten (10) years of the date of the deposit and guaranteed as=
+=20
+to principal and interest by the United States Government. Such securities=
+=20
+shall be valued at ninety five percent (95%) of par value.
+
+*(c) securities which are listed for trading on the New York Stock Exchange=
+,=20
+Inc. or the American Stock Exchange, Inc., or which are traded in the=20
+over-the-counter market approved for margin by the Board of Governors of th=
+e=20
+Federal Reserve Board provided that such securities; (i) are free from lien=
+s=20
+and encumbrances; (ii) represent no more than 5% of the issued and=20
+outstanding shares of any one issuer; and (iii) are valued at 75% of the=20
+market value thereof;
+
+(d) a letter of credit in favor of a clearing member carrying an account, o=
+r=20
+in the case of any letter or credit to be used on a pass-through basis with=
+=20
+the Clearing House a letter of credit in favor of the Exchange.  All letter=
+s=20
+of credit shall be issued in such form as may be prescribed by the Exchange=
+=20
+and by a depository which has been approved by the Exchange for issuance an=
+d=20
+confirmation of letters of credit drawn in favor of the Clearing Members or=
+=20
+in favor of the Exchange, as applicable.

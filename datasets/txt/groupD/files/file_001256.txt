@@ -1,0 +1,75 @@
+click the 	START button 
+select 	PROGRAMS
+select 	TEST APPLICATIONS
+select	ENRONONLINE CLUSTER(PROD)
+	PROCEED WITH USUAL LOGIN/PASSWORD 
+click the	Enron Online Production Cluster "START" button  
+select	EnronOnLine (this is the EOL Datamanager)
+	PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+CW
+3-7533
+
+Just an FYI, my notes in my database reflect that Tri-State Generation is a Colorado Cooperative...
+Ditto credit --
+
+Tri-State Generation and Transmission Association, Inc. is authorized to trade US West physical power products only -- not East -- pursuant to the WSPP agreement.
+
+Leslie
+
+Please see attached.
+
+ << File: EOL 10-17-01.xls >> 
+Regards,
+
+Wendi LeBrocq
+3-3835
+
+Please see attached.
+
+ 
+Regards,
+
+Wendi LeBrocq
+3-3835
+
+OK for me.
+
+The product long description below will fall under the new product types:
+
+=09CAN Gas Phy Fwd East Spd < or =3D 1 Mo
+=09
+Credit (Tom Moran/Wendi Lebrocq) have approved copying the profiles for the=
+ new product type from the following:
+
+=09CAN Gas Phy Index Firm East < or =3D 1 Mo
+
+Please respond no later than 10am, Wednesday, October 23.
+
+Thank you.
+
+I think that it would be reasonable.  Thanks Stephanie.
+
+Tom/Wendi,
+
+What do you think about copying the profiles from Product Type - CAN Gas Ph=
+y Index Firm East < or =3D 1 Mo?
+
+Thanks,
+Stephanie x33465
+
+Please provide a sigma factor for the following new product type:=09(the cu=
+rrent sigma for CAN Gas Phy Basis East Spd is $0.10/MM)
+
+CAN Gas Phy Fwd East Spd < or =3D 1Mo
+
+Can Gas Phy Spd  Dawn vs Niagara   Nov01           USD/MM
+
+A Canadian Gas Spread Transaction which is entered into as two physical Tra=
+ << File: SPOT GTC Nat Gas ENA.doc >>=20

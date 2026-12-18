@@ -1,0 +1,74 @@
+Looks good except for settlement period.  Industry standard and for ease to 
+Enron, a spread trade is treated as two separate trades.  Therefore, there 
+will be two settlement periods for the respective legs of the transaction.  
+The file below states settlement period is 5 days after both legs have been 
+set.  Please change to 2 settlement periods, 5 days after each respective leg 
+has been set.
+John
+
+   
+
+The attached spread product description has been created using a Nymex 
+financial gas spread as the example.  Possible permutations to this product 
+have been listed below the description.  Please review the product 
+description and provide any suggestions, improvements, and/or additional 
+permutations that have not been considered.
+
+Thank you.
+Kevin
+
+We've started breaking out separate P&L's.  It's been a very difficult 
+process so far for a number of reasons.  The last processes will be 
+separating out the P&L on the executive reports and on VAR. That will happen 
+this week.  Meanwhile, the P&L will be retroactive to the start of the year 
+and we are going through all the positions such that the total skew is zero 
+or an adjustment will be made to get it there.   At the end of the year there 
+will be a number next to Maggi's name that he will not dispute.  His 
+contribution to the fixed side when I'm on vacations or in meetings will 
+continue to be a subjective process.
+
+John
+
+I don't see Maggie's line on the P/L
+
+Lavo
+
+Rory McCauley <Rory.Mcauley@GFInet.com> on 02/12/2001 01:47:46 PM
+ - Jerky Boys - Prank Call to Chinese Restaurant.mp3
+
+We will open EOL 4-7 on Monday for everyone's trading pleasure.
+
+both.   i have it on dutch's machine just in case something ever pops up but 
+it rarely does
+
+I will send you the list. Are you having it removed because there is nothing 
+on it, or because you don't want ot support them ?
+
+Andy:
+Can you remove ICE from mine and Mike Maggi's computer.   
+Also, do we have a list of who has it installed.  I hate supporting our 
+competition.
+John
+
+Andy:
+Can you remove ICE from mine and Mike Maggi's computer.   
+Also, do we have a list of who has it installed.  I hate supporting our 
+competition.
+John
+
+I would do that.  I tried calling but got your voicemail.  Try me at 713 853 
+3230
+
+I am long 800 futures short swaps any interest.
+
+Steven Lengkeek
+Conectiv
+302-452-6930
+
+i didn't say you couldnt come down.   just not to expect much
+
+Okay, you get reprieve on this today.  But I do have curly hair and high 
+boots on. 
+
+Have a GREAT (said like Tony Tiger) date, and don't attack her like you did 
+the last one. MSA

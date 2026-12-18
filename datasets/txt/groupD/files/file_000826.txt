@@ -1,0 +1,75 @@
+I'll have to research the contract.  I'll try to get back with you today.
+
+Lindy.
+
+While testing the TMS nomination and scheduling processes that Interface into the new CMS system, I have found a TW Firm contract with Southern Energy Inc. # 26719 that was set up back in May or June of 2000 which has several alt. receipt templates that are outside the primary path. The primay path for this contract is San Juan Bloomfield receipts to Socal Needles as primary delivery. It shows up in production with alt. receipt groups in Central, West Texas, and Panhandle. Is this correct?
+
+Thanks Ramona
+
+I think we can get with Ramona and Mary Draemer to discuss.  They may just be able to work it through their contacts at SoCal.  I do think we will want to run the posting past SoCal before we put it out there.
+
+Lindy - Do you know the answers to Ramona's ?s or should we call SoCal to discuss?
+
+FYI,
+	Looks like we have a few adm things to get in place before we can implement.
+
+Lindy,
+
+Since Socal will not be confirming during the timely cycle, this gas will be incremental and the supplies may not get scheduled. Also,  I know Socal confirms the Needles point via EDI. Will they also confirm this Socal Topock point via EDI? If they do confirm via EDI, it would be good to have them work with Mary Draemer on a test EDI file. Will they give us a window like they do at Socal needles?
+
+Today in TMS, we do have a Non Grid cycle that runs just prior to the gas day starting at 7:30 am. I know Socal does not confirm  this cycle today for Needles. Also, currently in production today Socal Needles point 10487 is set up as a passive point for confirmation. This Topock point would need to be set up with the same point status role for confirmation if they confirm this point via EDI. Socal will need to complete the Operator Choice request form that is posted on the TW web site.
+
+Thanks Ramona
+
+I'm asking Ramona a question - it would probably be good if I had her on the address list =)
+
+Also, Terry & Shelley - any comments?  We were discussing this in a meeting Friday afternoon and after I incorporate all of our comments, we're going to run it past SoCal as well.  This change is pursuant to a conversation Steve had with Ladd Lorenz last week.
+
+Here's a simple first draft.  I didn't know how much detail we should get into.
+
+Ramona, am I using the correct terminology?  They are not going to confirm in Cycle 1.  They are just going to let us fill-in where El Paso filled-up all the capacity downstream.
+
+ << File: SoCal-TopockScheduling.doc >> 
+
+Let me know your comments.
+
+Thanks!
+
+I had been meaning to reply to your message you sent to Tony & me a few weeks ago, after you showed us the houses on Winter Wheat.  I saw this morning that 66 Winter Wheat had an option pending =(   I love that house!  But, we are not in a position yet to make a decision about moving, so I guess it wasn't meant to be.
+
+I just wanted to let you know that we appreciated you coming out to show us some homes the other weekend and following-up so promptly with your e:mail on other houses.  If we do decide that we're coming to the Woodlands, we will be calling you to look for a house.  We really enjoyed meeting you and think that it would be great to work with you to look for a home.
+
+Thank you!
+Lindy
+
+It is my understanding (from Kevin Hyatt) that its like Arizona's PUC.
+
+Pie chart slide for AZ,NM, and NEV shows the source of info to be thr "Arizona Corporation Commission". Who is this?
+
+Good Luck!
+
+Thanks - that's what I was hoping it was. Heading in to see Moodys. Thanks again for your help.
+It is my understanding (from Kevin Hyatt) that its like Arizona's PUC.
+
+Pie chart slide for AZ,NM, and NEV shows the source of info to be thr "Arizona Corporation Commission". Who is this?
+
+I wasn't at this meeting (I was out yesterday).
+
+Ramona,
+The meeting requested today was not about the Topock point but about the Socal Window, even though the conversation did migrate to the Topock issue. 
+I will come by and update you on what Lorraine spoke about so let me know when you will be available, I will also include you on any future meetings.
+
+John Buchanan
+
+Lindy & John,
+I understand that marketing had a meeting on this issue today with the Gas Logistics team. Could you please include me & keep me in the loop on this issue since we could have system issues.
+
+Thanks Ramona
+I think we can get with Ramona and Mary Draemer to discuss.  They may just be able to work it through their contacts at SoCal.  I do think we will want to run the posting past SoCal before we put it out there.
+
+Lindy - Do you know the answers to Ramona's ?s or should we call SoCal to discuss?
+
+FYI,
+	Looks like we have a few adm things to get in place before we can implement.
+
+Lindy,

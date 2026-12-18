@@ -1,0 +1,76 @@
+Yesterday, we decided to look at two options for Pueblo; a 60 MW case and a 
+140 MW case.  In order to match these outputs as closely as possible with 
+available equipment, I made the following selections:
+
+Case 1
+Equipment     3 X GE LM 2500 Gas Turbine Generators with Heat Recovery and 1 
+X 22 MW Steam Turbine Generator
+Output at 95 deg F & 5000 ft   67 MW
+Output at avg. conditions (60 deg F)  73.4 MW
+Heat Rate at avg. conditions  8170 Btu/kWh (HHV)
+
+  
+Case 2
+Equipment     3 X GE LM 6000 Gas Turbine Generators with Heat Recovery and 1 
+X 44 MW Steam Turbine Generator
+Output at 95 deg F & 5000 ft   130 MW
+Output at avg. conditions (60 deg F)  143.7 MW
+Heat Rate at avg. conditions  7900 Btu/kWh (HHV)
+
+There is a wide fluctuation in ambient temperature in Albuquerque and I sized 
+the blocks based on 95 deg F but used the annual average output at 60 deg F 
+for estimating power sales.  I have attached files that show the build-up of 
+the estimated EPC price for the plants. 
+
+The required power prices are projected in a simple-minded economics file 
+attached.  The projections are based on:
+
+70% debt financing at 10% rate.
+10-year project and debt life.
+8500 hours per year at average output (97% capacity factor).
+Gas at $4.40/MMBtu.
+
+The results turn out pretty much as anticipated.  Even with the larger plant, 
+we'd have to sell the power for over 6c/kWh.
+
+It's against my nature, but I'm getting pretty close to giving up.  Attached 
+is a draft letter to Langley punting the project.  I've tried to sugar coat 
+it as much as possible so he doesn't get pissed off and automatically go to 
+El Paso if he does somehow get the project built.  The letter is based on the 
+assumption that we will call them first to explain where we are.   Also, I've 
+assumed that we won't send Dennis any of the data from EE&CC or ENA.  I think 
+we can chat generally on the phone and give them the ballpark results without 
+actually sending the schedules to him.  Please give me a call so we can help 
+Steve with his script for when he calls Langley.  (did you notice how I 
+disappear when things start to go south?)  Talk to you soon.  DF
+
+pls print up on letterhead and format correctly for me to send out.  thanks.  
+df
+
+Great--Steve, what's your phone no. ?  The operator didn't have it and I'd 
+like to talk for a few minutes on this.  Thanks. DF
+
+Stephen Thome@ECT
+06/20/2000 04:20 PM
+Here are some peaker data points:
+
+Two LM6000's in simple cycle configuration can be installed for between $43 m 
+and $50 m, providing a total of 80 MW.  Looking at a 10 year deal, there is 
+no way to recoup this value and ENA would not be willing to take the back 10 
+years on its books without an offtaker.  If EES or DOE were willing to step 
+up for 20 years, there might be an opportunity.   Assuming a 9700 heat rate, 
+$3 per MWh O&M, and NYMEX plus $0.39 for gas, the spread option for a peaker 
+at 4 Corners would be worth between $33 m and $47 m.  The first number 
+represents the intrinsic value, and the second is inclusive of an option 
+premium.  ENA's desk (EPMI) would pay somewhere in between.  Having just 
+inquired with the desk regarding their appetite for taking positions (short 
+65 MW, long 80 MW) in Albuquerque, they were luke warm.  Considering 
+transmission constraints into Albuquerque, their bid offer spread might run 
+the range of the extrinsic value on the 65 MW load.  
+
+Depending on site conditions (available infrastructure), a barebones LM6000 
+plant could make economic sense.  The plant host would likely need to pay 
+some sort of premium for generation reliability.  EES could sell fixed priced 
+energy with a reliability premium to the DOE.  ENA would back-to-back the EES 
+contract, managing market price risk and economically optimizing the 
+peaker.

@@ -1,0 +1,75 @@
+We're going to try for the conference room next to Bob Hall's office, but if 
+that's taken we'll just meet at Frank's desk.  
+
+Where???
+
+Robin Rodrigue
+11/13/2000 08:39 AM
+Frank has asked me to let you know that our VAR meeting will be at  9:30a.m.  
+this morning.  
+
+Thanks,
+Robin
+
+Frank has asked me to let you know that our VAR meeting will be at  9:30a.m.  
+this morning.  
+
+Thanks,
+Robin
+
+Patrick,
+
+I have attached the move request below.  If you have any questions, please 
+give me a call.
+
+Thank you for your help.
+
+Robin
+x57478
+
+Move-Team@ENRON
+11/02/2000 01:16 PM
+Sent by: John Salinardo@ENRON
+Your request has been added to the 11/10 churn.  Thank you.
+
+   
+
+Please process the attached move below.
+
+Thank you,
+
+Irena
+x36143
+
+Virendra,
+
+Thanks for your help.  Can you tell me why the 941776 postid is pulling two 
+books?  What do we need to change to correct that problem?
+
+Robin
+
+Virendra Patel
+11/10/2000 11:19 AM
+Robin,
+      941776   pulls 2 books INTRA-NORTHEAST-BAS  and INTRA-GULF4-BAS.
+      941701  region_cd is CENTRAGULF in ERMS and CENTGULF in RMS. (Region cd 
+should be same)
+      941767 region_cd is CEGULFNGPL in ERMS and CENTGULF2 in RMS. (Region cd 
+should be same)
+
+Thanks
+Virendra Patel
+
+Robin Rodrigue
+11/10/2000 10:52 AM
+Virendra,
+
+Here are the book ids and post ids of the three books that we are having to 
+manually override each night.  These books are all set up in RiskTrac and are 
+officialized in Portcalc.  
+
+BOOK ID   11/09/00 POST ID
+
+INTRA-NORTHEAST-BAS 941776
+
+INTRA-CNT-GULF-PHY 941701

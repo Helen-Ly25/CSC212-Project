@@ -1,0 +1,75 @@
+As far as running goes, I'm trying to get back into shape.  I'm just 
+surviving 3 miles around the park, and this weekend I plan to double my 
+mileage to 6.  It sounds like we're both not in fighting form.  But I do want 
+to start training in July with Houston Fit for the Houston Marathon again.  
+
+We have received the signed faxed copy of the Letter Agreement dated 12/28/99 
+amending the ETA for the referenced counterparty.  Copies will be distributed.
+
+	Walter Guidroz/ENRON@enronXgate
+	03/05/2001 05:32 PM
+		 
+Please see attached.
+
+Just a check, my notes in the database say we had this counterparty open for 
+power, but when I check on profile manager, they have a read only status.  Do 
+we want them open for power or not?
+
+Sorry about that Edmund.  The forms have been moved out of the atty.fms bank 
+into their own subdirectory called "Swap Forms" (look it up just like a 
+person's named directory).   Let me know whether you can access that database 
+from London.  We had London set up to review the atty.fms bank only, I don't 
+know if you can access other subdirectories.
+
+We have made some substantive revisions to the ISDA Schedule and Credit 
+Support Annex, so you might want to take a look.  If you can't do a 
+comparewrite from London, let me know and I'll email you the blacklined 
+forms.  We've also made changes to the forms of guarantees.  They are now 
+located in a document called Guaranty.doc in the Swap Forms/Current Forms 
+directory.
+
+Also, the ISDA definitions have been changed since you've been gone, you may 
+already know that, but just in case...I thought I'd bring it up.
+
+My database is not showing that I've looked at this counterparty before, so I 
+need to know if they are an ESP, or not?
+
+We have a master swap agreement in place with Energy West Incorporated, a 
+CANADA corporation.  Your list shows "Inc." instead of "Incorporated", and 
+that it is a US corporation.  Is this the same counterparty?
+
+Edmund Cooper just called and wanted to know what form changes we have made 
+as a result of the new CFTC Rules.  I told him we just met on that yesterday, 
+and as soon as we revised the form, we would send it to London.  Also, if 
+there will be any changes in our advice to the traders resulting from this, 
+please let him and he will disseminate the information to London Legal.
+
+Do you know who in London is actually updating Legal's comments to Profile 
+Manager?  I can't believe Justin does this everyday?!
+
+I'm with you on Montana.  I checked the files in the big file room, and it is 
+a Montana corporation.
+
+	Walter Guidroz/ENRON@enronXgate
+	03/06/2001 11:19 AM
+		 
+It should read Energy West Incorporated, but our info shows that they are 
+headquartered and incorporated in Montana.  Please let me know if this 
+differs from your perspective; thanks.
+
+WG
+
+We have a master swap agreement in place with Energy West Incorporated, a 
+CANADA corporation.  Your list shows "Inc." instead of "Incorporated", and 
+that it is a US corporation.  Is this the same counterparty?
+
+Can you please change the name of the corporation from "Inc." to 
+"Incorporated".  Thanks.
+	Tana Jones
+	03/06/2001 11:23 AM
+		
+I'm with you on Montana.  I checked the files in the big file room, and it is 
+a Montana corporation.
+
+	Walter Guidroz/ENRON@enronXgate
+	03/06/2001 11:19 AM

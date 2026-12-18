@@ -1,0 +1,80 @@
+I would like to have your guidance when such a situation occurs.  
+
+Zimin
+
+Zimin Lu
+05/02/2001 01:41 PM
+Our convention is whoever finalizes the model should write the 
+documentation.  It does not make sense
+to write one when changes are anticipated.  You have been working on this 
+almost a year, it never 
+strikes you that we need a documentation ? 
+
+I created Exotica.xll, does that also give you an excuse not working on 
+Exotica documentation ?   
+
+Zimin 
+
+Paulo Issler
+05/02/2001 11:52 AM
+I am surprised that we do not have the documentation ready.
+I can make that for you. It is not there because you did not put that 
+together by the time it was created and all the changes I have made did not 
+required changes on the functionality.
+Paulo Issler
+ 
+
+Zimin Lu
+05/02/2001 11:29 AM
+Tai Woo,
+
+Here are the c-codes for the CrudeAPO.  'Sig' is the spot
+volatility meaning the price volatility within the delivery period. 
+You should consult  with Pavel for the definition of this "extra" 
+parameters.   We 
+would like to see the Position Monitor once you get it running.
+We might have some additional suggestions.
+
+Paulo,
+
+Why don't we have a documentation on CrudeAPO you worked on ?
+I can not find it in Exotica help file.   Please supply that to Tai, thanks.
+
+This morning, Zimin told me that Pavel is using a special model in evaluating 
+his Asian option portfolio. 
+He asked me to talk to you in order to access to the code so that I can see 
+the difference made to the model.
+
+As I cannot find the doc. describing this model, please tell me what that new 
+input parameter 'Sig' is.
+
+Thanks,
+
+Kevin Kindall@ENRON
+03/15/2001 10:51 AM
+
+Larry,
+
+The copy of the article I mentioned.
+
+Vince
+
+Mike,
+
+Just got it this morning. An area to focus on.
+
+Vince
+
+webmaster@cera.com on 01/20/2000 04:04:48 PM
+Title: Briefing Note: Demand Overtakes Hydro in 2000
+Author: Moritzburke, Zenker, Snyder
+E-Mail Category: Alert
+Product Line: California Energy ,
+URL: http://www.cera.com/cfm/track/eprofile.cfm?u=5166&m=1054 ,
+
+Western energy markets are starting the new year with precipitation 
+conditions that suggest a repeat of 1999's hydroelectric conditions: 
+near-normal snowpacks in the Pacific Northwest and Canada and low snowpacks 
+in California. More significantly, even if snowpacks remain high in the 
+Pacific Northwest, normal demand growth coupled with normal runoff patterns 
+in the second and third quarters of 2000 would

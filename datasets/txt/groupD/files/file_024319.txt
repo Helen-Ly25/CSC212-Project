@@ -1,0 +1,111 @@
+Bank of America, National Association Q19738.1 EOL459929
+ Hess Energy Trading Company LLc Q27284.1 EOL473290
+
+Please let me know if you need additional information.
+
+Thanks,
+Mechelle
+
+Please see Q71102.2 for the reversal of the original deal done on EOL.
+
+Jean Bell@ECT
+11/02/2000 01:36 PM
+ENA did an EOL deal with Cook on 11/1/00 (Q71102.1, EOL #539925).  Kevin, 
+Cook, has called to verbal the reversal of this deal and I do not find in 
+Tagg where this deal has been reversed.  Please  check and let me know that 
+you find so that I can call Kevin back.  Thanks.
+
+   Reversal: Cook Buys and pays $4.555
+     20,000/day, December, 2000
+     ENA sells and pays last day
+
+Jean
+
+Attached is a forwards detail model in Excel format that will allow you to 
+view and manipulate new deals for a particular date.  You will need to enter 
+the Post I.D. for the date you wish to view (see below) in cell B4 in the 
+worksheet titled "Run Query" and then click the "Fetch Detail" macro button.  
+The deals can then be viewed in the "Results" worksheet.
+
+ Post I.D.   Date
+ 816900    5/17/2000
+ 816962    5/25/2000
+ 816963    5/31/2000
+
+Please call me at X5-8274 with any questions you have.  I will have the 
+options shortly.
+
+Errol McLaughlin
+
+Sent by: Enron Announcements
+BUSINESS HIGHLIGHTS
+
+Oil Products
+The Oil Products Group executed a 1 year physical transaction, whereby Enro=
+n=20
+supplies Delta Airlines 100,000 barrels/month for one year beginning in =20
+November of 2000, for a total of 1.2 million barrels.
+
+Weather
+On December 6 at 7pm, the Weather Channel will run a 15 minute special=20
+interest story on Weather Derivative trading.  Approximately 8 minutes of=
+=20
+this telecast will focus on the Enron Weather Risk Management group, led by=
+=20
+Mark Tawney, director. In September, a film crew spent two days recording t=
+he=20
+group's activities and interviewing Mark Tawney; Steven Vu, head of trading=
+;=20
+Gary Taylor, head of marketing; and Brando Hayden, trader.  Efforts to=20
+publicize Enron's leading position in the Weather Risk marketplace have=20
+included this television show, the Enron Corp commercial focused on weather=
+=20
+risk management, and several articles written by members of the Enron Weath=
+er=20
+Trading group.  What's next?  Enron Weather: the Movie - coming soon to=20
+theatres near you!
+
+Principal Investments
+Tridium Inc., the leading provider of Internet-based automation=20
+infrastructure solutions, announced the closing of a $20 million round of=
+=20
+capital funding. The funds will be used to increase Tridium=01,s sales and=
+=20
+technical support offices in North America, expand its operations into Euro=
+pe=20
+and Asia, and enhance its technology and products. kRoad Ventures, L.P. and=
+=20
+Energy Capital Resources
+Westwin Energy, LLC, a privately held oil and gas exploration and productio=
+n=20
+company based in Midland, has been formed by the former management team of=
+=20
+ARCO Permian.  Along with the company=01,s formation, Westwin announced its=
+=20
+Enron Industrial Markets Fundamentals Analysis
+Following the example of other Enron entities, Enron Industrial Markets has=
+=20
+established a Fundamentals Analysis Group.  Under the direction of Andrea=
+=20
+Reed, the group is similar to the others, with the objective of providing=
+=20
+market, industry, and regulatory information and identifying potential=20
+commercial opportunities for originators and traders.  Doug Moreno and Caro=
+l=20
+Marshall are the information experts.   They are presently working to=20
+aggregate all of Enron=01,s various resources into a library and a website=
+=20
+(coming soon at http://eimfundy.dev.corp.enron.com/).  Jennifer Riley is th=
+e=20
+quantitative analyst, and has already analyzed a number of statistical=20
+relationships for the business entities to identify possible hedging=20
+strategies.  Peggy Determeyer (steel) and Karen Carter (paper/pulp and=20
+lumber) will be providing analytical services to the two primary product=20
+lines. Tammy Davis keeps them all organized with terrific administrative=20
+support.  Doug, Jennifer, Tammy, and Carol have followed Andrea from her=20
+previous Merchant Asset Portfolio Management assignment, while Peggy and=20
+Foreign Exchange (FX) and Sovereign Risk (ENA Research Group)=20
+In last week=01,s Ameriflash newsletter, we introduced you to the Country R=
+isk=20
+and Foreign Exchange (FX) Department within the ENA Research Group, which=
+=20

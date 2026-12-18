@@ -1,0 +1,75 @@
+Thanks,
+
+JMF
+
+we put it on for tomorrow.   i am short the pool at $20.
+i gave them an agressive bid and i think that we will both win.
+
+jmf
+
+Like it
+
+Talk to you later,
+
+Doug
+Doug-Gilbert Smith
+
+Tom,
+Frontera did agree to do the financial swap for tomorrow.   I am really excited about getting this product off.    I guess we need to follow up with the swap papers now.
+
+Here are some things that we proposed to Frontera:
+
+September 20th - I suggested selling October at $24.75.   This was a 10.72 heat rate.       I had to take off for an Austin trip and Clint took over for me in trying to get them to transact.
+Power moved down,  but so did gas,   The heat rate was the same,  but they still didnt want to transact as power moved down to $24.75.    Power reached low of 10 heat rate for October recently - it is currently 10.2.
+
+I suggested early this week in selling balance of the week at a 10.5  heat rate.   The dailies have been now liquidating as low as 8.9 hr.
+
+August (late) - Clint proposed selling 12.7  heat rate in September .   They didnt want to because they wanted to liquidate in the daily market.  This didnt work out.
+
+On a daily basis,  Frontera has a problem making timely decisions.   For example,   I give them gas prices and daily prices.   They say that they would like to stay offline for the next day.   I tell them that I will bookout my option.   
+They call back later and say that they would like to run.     Bids are now $2 less for my option and the prices they receive for their ramp up and onpeak schedule are horrible.
+
+On Tuesday,   I suggested selling a $24 call option for October for  a $1.25 premium.    This would have at least brought in $23,000.   They werent interested in this idea.
+
+I communicate my feelings on the market very early.   If they could react quicker,   I would smack the first bids that showed their faces,  including EOL.
+I could have taken out 200mw's in a simultaneous trades several times over the last two weeks.
+
+Clint has some other instances that he would like to relay.   He will be sending another e-mail.
+
+This relationship,  although not initially profitable,  has allowed us to develop other relationships that would not have otherwise been possible.   I dont really want to lose the job.   We are providing some outstanding support, in my opinion.
+
+The thing that weakens our case is that Ercot is not providing the appropriate settlement details that would help illustrate our case on the OOM payments.
+The settlements extract,  as I learned on my trip,  is key to explainnig this value.     The OOM value itself is well over $200k.
+
+Good luck!
+
+JMF
+
+In this case,    Ercot Asset gets allocated the expense of the imbalance.   The enpower deals listed below are under this desk.
+The financial swap info is going out,  Frontera being the most logical first customer.
+
+Is there anything else from us that you would want?   Im thinking in terms special entries that would notify your group to withold balancing expense from Frontera,  etc.
+
+Let me know what you think.
+
+JMF
+
+There are two considerations that I can think of.
+
+1)	We need the market clearing prices in Enpower pub code table to accurately book and settle these financial deals.  I have already informed IT of this issue.
+2)	If we trade "financial swaps" with customers they MUST have a financial contract with ENA.  This is not necessarily a requirement for Frontera because you can effectuate the trade through ERCOT by buying and selling the physical mw involved.
+
+Question:  When you say you should be allocated the imbalance for HE7-11 as outlined below, do you mean Hourly ERCOT?
+
+Rebecca,
+For September 28th,  we have sold a financial swap to Frontera for hours ending 7- 11.   We bill them $20,  Enpower #794481,  for various hours.
+I will take the floating imbalance price for the following megawatt totals :
+
+he7 - 310 mw's
+he8 - 310 
+he 9- 240
+he10 - 140
+he 11 - 60
+
+Frontera will be running a resource imbalance for these hours.  (see imbal.  # 794516).       I should be allocated the imbalance charges as listed above and Frontera is responsible for any remaining imbalance for this day..
+This is a financial swap that we will be offering our customers and I need your feedback on any requirements that you have in settling this product.

@@ -1,0 +1,75 @@
+KK
+
+	
+
+Mike,
+
+Do you or anyone else in your group get broker quotes on a daily basis to help set the curves?  If so, is there a spreadsheet kept with them that I can get?
+
+Thanks
+
+Kam
+
+Here are the files that use ERMS that the estate will be using.  Some of these directories will have files that are saved with a new name daily, you can pick the latest date to change.
+
+O:\erms\erms_adm\firmtrad\Benchmark\2002\Jan-02
+O:\erms\erms_adm\firmtrad\2002\0102\regions
+O:\erms\Excel Queries\ (Netco will need a copy of these files moved with them)
+O:\Transport\Central Transport\2002\Jan02
+O:\TDS\TDS Curve\Central
+O:\TDS\TDS Curve\East
+O:\TDS\TDS Curve\GD-Central
+O:\TDS\TDS Curve\NY
+O:\TDS\TDS Curve\NYMarket
+O:\TDS\TDS Curve\Southeast
+O:\TDS\TDS Curve\Central\Texas
+O:\TDS\TDS Curve\Central\West
+O:\TDS\TDS Curve\East\Intramonth & Gas Daily files\eastprodnew style & eastmktnewstyle.xls
+O:\TDS\TDS Curve\East\GDI - East.xls
+O:\TDS\TDS Curve\EAST\FTEAST.xls
+O:\erms\1intra\1report\2002\0102phy\regions\EATP0102.xls
+O:\erms\erms_adm\firmtrad\2002\0102\regions\intra-east transport 0102.xls
+O:\Global_trading\Financial|trading\Texas Trading\Curves Bass.....
+		ft_tx0326
+		waha_perm_0326
+		indexCurves
+		texasnewstyle
+		texas gas daily index curves
+O:\Bridgeline\BRMS\Risk\Benchmark
+O:\Bridgeline\BRMS\Risk\P&L
+O:\ECT_trading\Pos_curves\BasisCurves\2002Curves\Jan2002
+O:\ECT_trading\Pos_curves\IntMonCurves\2002Curves\Jan2002
+
+I will send more if I find them.
+
+Thanks
+
+KK
+
+	
+
+Andrew,
+
+I have one question about this form.  Does the book id mean the name exactly as it appears in tagg or is it the risktrac name (attaching the risk type to the end), 
+ex. FB-FINANCIAL-PRC
+
+Thanks
+
+Kam
+x3-5781
+
+Debbie, here's the updated Book Entry template.  Added a few dropdowns and "helpful entry tips".  Thanks.
+
+ << File: bookentrytemplate2.xls >> 
+
+Do you guys know which books each of your people will be doing?  There is a column for that in the trader matrix under the controls folder.  Ramesh will be loading our information into risktrac for us once we have all of the information, book admin id is one of the fields he needs. 
+
+When you have decided can you please input that into the trader matrix and I'll then forward everything to Ramesh.
+
+Thanks
+
+Kam
+
+Susan,
+
+What time can that estate book be ready to go?

@@ -1,0 +1,74 @@
+If you could help me with a couple of pieces we will be moving in the right direction.     I am looking for a history of TW and some basic overview stuff.
+
+I didn't get a response from Tracy yesterday, so I'll ask you.  Is Gina Taylor's group working on a draft of the Business Plan?  I understood from Tracy in our meeting with Steve last Friday that someone in Gina's group would be working on a draft of the text version of the presentation.  Do you know if that's happening?
+
+I did not have the updated model so I could not add assumptions from there, projected revenue growth, financial data, etc.  I need to get Michael or Davis to add.    I realize there is quite a bit of work to be done as far as putting this into a narrative format.  Hopefully this will start the process.  I think Lindy is the best person to help with this while I am out.  Thursday is probably the first day I will feel like looking at this.  I realize the timing is not great for my surgery, however, is there really ever a good time.  I actually planned this over a month ago.  
+
+ << File: BUSINESS PLAN OF TRANSWESTERN PIPELINE COMPANY.doc >> 
+
+Attached is redlined draft.  Plese see changes to the History and Customers & Contracts sections requested.
+
+ 
+
+Here is the summary of the expansions currently included in the 10 year projection.I received from James.
+
+The projects in the lastest copy of the evaluation model are outlined in the attached file.
+
+ 
+
+Please sign me up for the Monday March 18th session at 1:30.  Will you be sending the location?
+
+The new TW Contract/Capacity Release system is due to be implemented the weekend of March 9, 2002.  We will be offering training/demo's of the new system for internal users on the below dates.  Please contact Alma Carrillo with the date and time you would like to attend.  
+
+Thanks
+
+Linda
+
+Monday March 18th:  Two Sessions - 1:30pm and 3:00pm
+
+Thursday March 21st:  One Session - 1:30pm
+
+If you have any questions or will be unable to attend one of the above demo sessions please let me know.
+
+What is the question?
+
+?????
+
+You can change the assumption on the assumptions page. The issue is that lindy didn't build in fuel retention in the average rate. I would think that you should. 
+Hdt
+
+I think Rich has told you that I spoke with him yesterday and would like to discuss what it would take to get a new IOS system up and running for TW.  Please give me a call or e:mail me to schedule a meeting to discuss.  I'm at 36007.
+
+Thanks,
+Lindy
+
+Sorry, I didn't see the questions below.
+
+We were using historical rates (no fuel adjustment because we collect it in fuel sales) through 2006.  After 2006, I calculated an adjustment to add to the historical rates (assuming that we would recapture some of the value of the spread in the rate) and it made the rate greater than the max tariff rate.  Davis and I discussed that we didn't think we should assume anything in the models over max rate, so Davis said he would use the max rate after 2006.  (All of this is just pertaining to the West rates.)
+
+The historical average West rate is $.2565.  The historical West rate with fuel adjustment added is $.3404.  The max rate is $.2868.
+
+It's the same thing someone commented below (in blue) in response to the question - "if we are at average rates we would be able to get it  back (fuel over-retention) up to the max rate number."
+
+see below for question
+
+I thought we were using the average rates for resubscription with an adjustment for fuel because the historical rates assumed a 5% over collection. 
+
+Attached is the model incorporating the changes.
+1)	have implemented 50% undivided interest concept
+2)	Cash flow detail is as follows:
+a.	85mm in operating cash flow
+b.	18mm net from release of ENE receivable/payable
+c.	137.5mm equity infusion
+d.	(137.5mm) debt repayment
+e.	85mm in new debt (to bring debt to target levels)
+f.	185mm equity dividend (to bring equity to target levels)
+3)	I've used the income detail tab to ratio taxes appropriately
+4)	I've made reg amort $6.8mm per Bob.  Regulatory asset remains on books thru 2011.
+5)	?
+6)	Not including interest expense, proforma ROE is in the 12.5% to 13.5% range.  Rod, debt capital was not invested in a project with returns exceeding cost of debt, therefore ROE dropped with leverage.  Agreed, this is backwards from intuitive result.
+Davis
+
+ << File: TW.model.r0.8d.xls >> 
+
+See below

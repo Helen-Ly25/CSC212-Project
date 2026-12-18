@@ -1,0 +1,81 @@
+Derivatives
+In addition to exchange-traded derivatives and OTC swaps involving financial 
+institutions, there is no legal impediment, in principle, to derivatives 
+transactions being privately negotiated and entered into between two 
+interested parties. As a general rule in Brazil, as long as no specific 
+prohibition is found in the law, parties are free to negotiate agreements 
+that best suit their interests.
+
+International Hedge 
+Central Bank regulations authorize that Brazilian companies enter into 
+transactions abroad, either in exchanges or having a financial institution as 
+their counterpart, to hedge against the fluctuation of interest rates, 
+exchange rates or commodity prices in the international markets. 
+
+Such hedge transactions must refer to payments in foreign currency scheduled 
+to be made by or to the Brazilian company in respect of commercial or 
+financial rights or obligations, or to payments in local currency arising out 
+of certain financial obligations subject to the variation of exchange rates 
+and payments relating to imports, exports or local transactions involving 
+commodities priced according to their valuation in foreign exchanges. The 
+commercial market exchange rates are applicable to foreign exchange 
+agreements referring to remittances of currency in connection with hedge 
+transactions.
+
+When the underlying obligation/right is registered with the Central Bank, the 
+corresponding hedge transaction must be informed to the Central Bank within 
+10 days of its execution. When there is no registration with the Central 
+Bank, the banks executing the foreign exchange agreements relating to the 
+hedge transaction must verify the existence of the obligation/right being 
+hedged.
+
+Examples
+
+Commodity swap between two Brazilian companies:
+As per what has been said above, there is nothing that precludes Enron Brazil 
+of entering into a swap with another Brazilian company regarding any 
+commodity traded by Enron (Pulp, Paper, Petrochem products, Power, Gas). 
+Enron does not need to be a financial institutions to provide swaps 
+transactions. On the other hand, I am not sure yet on the following points: 
+(1) Does such swap agreement should be registered with CETIP or any other 
+clearing system to be valid under Brazilian regulations? (2) What are the 
+taxes involved in a swap?
+
+Commodity swap between a Brazilian company and an offshore company:
+This kind of deal seems to be also available in the Brazilian market and the 
+only difference from example 1 would be the fact that it must be registered 
+with the Central Bank and it would involved transfer of foreign currency.
+
+Commodity swap between two offshore companies but involving Brazilian exports:
+I am not sure if Brazilian regulations would have anything to do with a 
+transaction like this one. I would assume that a Brazilian exporter would 
+sell to their offshore subsidiary and such subsidiary would sell to their end 
+customer. Enron would step in and offer a swap agreement for the offshore 
+subsidiary of the Brazilian company therefore Enron would not have any 
+involvement with Brazilian regulations because it would not be dealing with 
+Brazil. 
+
+Prepays (Pulp & Paper, Petrochem, Power)
+
+The regulations currently in force governing export prepayments, especially 
+Central Bank of Brazil's Carta-Circular 2624, of February 14, 1996, establish 
+that all repayments of principal under such transactions must necessarily be 
+made by means of shipments of the relevant exported goods.  Carta-Circular 
+2624 allows cash remittances abroad only in regard to payments of interest 
+under the facility.  Therefore, it is not possible to structure a transaction 
+where the repayment of principal will be made only in cash or where the 
+borrower has the ability to choose between paying cash or exporting the goods.
+
+A transaction that involves structuring a direct loan to the Brazilian 
+company where the value of the principal of which would be tied to the price 
+of the relevant commodity is very difficult to be approved.  Under a direct 
+loan registered with the Central Bank the borrower may remit all due amounts 
+of principal and interest in accordance with the schedule of payments 
+attached to the certificate of registration. The problem with such 
+alternative is that, although there are no express regulations preventing it 
+to do so, the Central Bank will most probably not issue a prior authorization 
+for such type of loan, as it only normally issues authorizations for normal 
+loans where the principal is a fixed amount and the interest rate is either a 
+fixed rate or a floating rate (normally based on LIBOR or US Treasury).  It 
+should also be noted that generally speaking all interest payments under such 
+an agreement are subject to withholding tax at the rate of 15% p.a.

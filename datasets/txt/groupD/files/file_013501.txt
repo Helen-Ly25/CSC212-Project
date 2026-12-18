@@ -1,0 +1,75 @@
+NO FURTHER INFORMATION ABOUT THIS ALLEGED ATTACK IS KNOWN AT THIS TIME.
+THE FBI IS ATTEMPTING TO VERIFY THE VALIDITY OF THIS REPORT.  RECIPIENTS
+WILL BE UPDATED AS EVENTS WARRANT.
+
+RECIPIENTS WHO RECEIVE OR DEVELOP INFORMATION RELATED TO THIS MATTER
+SHOULD IMMEDIATELY CONTACT THEIR LOCAL FBI OFFICE.
+
+We will keep you apprised if we receive any further information.
+
+Thank you.
+
+Guys,
+
+When you see Four Corners #5 come back tonight. Please use the fundies webs=
+ite to send out a message confirming it to Traders and RT. Also, you should=
+ give BPA and CERS a call tonight to see if they are selling off cheap powe=
+r. Also, we are long 50mws flat at PV (see Kate's email)...The prices are $=
+27 and $37. Feel free to sell off up to HE 17 at around 39...if you can get=
+ 43 bal peak--go for it!!! We sold 50's across the peak at PV tonight. This=
+ was a result of the Four Corners 5 derate so prices may fall hard tomorrow=
+. Please try to find some information on the status of SouthPoint and the D=
+esert Basin unit tonight as well (this used to be Reliant's plant --rumor h=
+as it this is now SRP's starting tomorrow). As a bonus, CalPine scheduled o=
+ff of SouthPoint for tomorrow while the plant was still down for maitenence=
+...If you get cut--sell them the off peak at PV for $75...MAKE THEM WEAR IT=
+! As an added bonus don't forget LADWP and CORAL cut us off for "credit rea=
+sons"...please treat them as you would any other non-performing counterpart=
+y...
+
+Finally, Services has a new deal with a cement company in NP-15. We will li=
+quidate the energy for the Services Desk RT at NP-15 +/- $2. We need to mak=
+e a buy/sell from imbalance under Services at $0 price. We then make a buy/=
+sell from Services under St-Whourly at NP-15 +/- $2. Finally we buy/sell fr=
+om/to Counterparty X under the St-Whourly book. Then we need to give Servic=
+es the swap deal # and the price. The mw values should be on Kysa's sheet. =
+If this procedure works...please send out an email detailing the procedure =
+with whatever comments are necessary when this goes physical.
+
+Have fun and good luck.
+Thanks,
+Bill
+
+Chip,
+Could you help me put Enpower on my local computer?
+And my monitor keeps sleeping on the job.
+Thanks,
+Bill
+
+This is at the top right after you turning the volume on your computer down.
+Also...
+Right after the boxes, but parallel to FSP parallel testing.
+Thanks,
+Bill
+
+Bill -
+
+Would you like me to work with Cara on this? I know you initially asked Mark Guzman to test it, but it appears she may be looking for some kind of feedback soon. Like I said, I tried getting into it today to go through the format, but was unable to. So my question is - where is this on our priority list?
+
+Kate
+
+Good Afternoon,
+
+I was able to import all of the Palo Verde Heavy Load schedules into Path Confrimation!  
+
+The sorting and Pathing looks right.  After routing the screen froze completely, but routing was done. I had to end task to get out of the PSW, and we will look at why this error occurred.
+
+With Real time Approval,  If this month goes well for me at PV we will attempt to put everyone on the system starting December 1.  If I do not hear anything from real time, I will assume passive approval has taken place.
+
+There are still some issues with running the build route report, but they are being worked on now.  
+
+I am routing day-ahead to test, but am wanting direction from real time as to whether to route ahead or after the day. Right now the only deals un-routed on PV Heavy are the Parking Deals from PNM and EPE
+
+Thanks,
+
+Cara

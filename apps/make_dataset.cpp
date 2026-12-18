@@ -5,8 +5,11 @@
 // --originals takes the source texts from DIR (for example the Enron chunks).
 // Without it, texts are made up from an invented vocabulary.
 //
-// Of all files, 10% are copies: 80% of those are exact, 20% are near copies.
-// Half of the groups have 2 files, the rest have 3 to 5.
+// For 500, 2500, 10000 and 25000 files, the copies follow the team's table
+// (datasetPlans below): how many originals get 2, 3, 4 or 5 copies, exact or
+// near. Every other file is an original with no copies.
+// For any other count: 8% of files are exact copies and 2% near copies, with
+// 1 to 4 copies per original.
 // A near copy has 1, 2, 5 or 10% of its words (or lines) edited.
 //
 // Output: <out_dir>/files/*.txt and <out_dir>/answer_key.csv
@@ -24,8 +27,8 @@
 #include <string>
 #include <vector>
 
-#include "file_scanner.h"
-#include "simhash.h"    // readFile
+#include "dupfinder/file_scanner.h"
+#include "dupfinder/simhash.h"    // readFile
 
 namespace fs = std::filesystem;
 using Lines = std::vector<std::vector<std::string>>;   // lines of words
@@ -141,6 +144,40 @@ namespace {
         return "insert_delete";
     }
 
+    // How many originals get 2, 3, 4 and 5 copies ("Demo Datasets Organized").
+    // Originals = files - copies.
+    struct Plan{
+        std::size_t files;
+        std::size_t exact[4];
+        std::size_t near[4];
+    };
+    const Plan datasetPlans[] = {
+        // A: 450 originals, 36 exact copies (16 + 6 + 4 + 10), 14 near (2 + 3 + 4 + 5)
+        {500,   {8, 2, 1, 2},       {1, 1, 1, 1}},
+        // B: 2250 originals, 200 exact (100 + 66 + 24 + 10), 50 near (20 + 12 + 8 + 10)
+        {2500,  {50, 22, 6, 2},     {10, 4, 2, 2}},
+        // C: 9000 originals, 800 exact (400 + 198 + 112 + 90), 200 near (100 + 48 + 32 + 20)
+        {10000, {200, 66, 28, 18},  {50, 16, 8, 4}},
+        // D: 22500 originals, 2000 exact (1000 + 498 + 252 + 250), 500 near (250 + 126 + 64 + 60)
+        {25000, {500, 166, 63, 50}, {125, 42, 16, 12}},
+    };
+
+    struct Group{
+        std::size_t copies;     // files besides the original
+        bool near;
+    };
+
+    // Copies for counts that are not in datasetPlans.
+    void addGroups(std::vector<Group>& groups, std::size_t copies, bool near, Rng& rng){
+        bool small = true;      // alternate: 1 copy, then 2 to 4
+        while (copies > 0){
+            const std::size_t n = std::min(copies, small ? std::size_t{1} : rng.range(2, 4));
+            groups.push_back({n, near});
+            copies -= n;
+            small = !small;
+        }
+    }
+
     struct Output{
         std::string text;
         std::size_t group;
@@ -168,61 +205,86 @@ int main(int argc, char** argv){
             throw std::runtime_error(out.string() + " already has files in it");
         }
 
-        const std::size_t copies = count / 10;
-        const std::size_t nearCopies = copies / 5;
-        const std::size_t exactCopies = copies - nearCopies;
-        const std::size_t originals = count - copies;
+        std::vector<Group> groups;
+        const Plan* plan = nullptr;
+        for (const Plan& p : datasetPlans){
+            if (p.files == count) plan = &p;
+        }
+        if (plan){
+            for (int k = 0; k < 4; ++k){
+                for (std::size_t g = 0; g < plan->exact[k]; ++g) groups.push_back({k + 2u, false});   // 2 to 5 copies
+            }
+            for (int k = 0; k < 4; ++k){
+                for (std::size_t g = 0; g < plan->near[k]; ++g) groups.push_back({k + 2u, true});
+            }
+        }
+        else{
+            addGroups(groups, count * 8 / 100, false, rng);
+            addGroups(groups, count * 2 / 100, true, rng);
+        }
+        std::size_t exactCopies = 0, nearCopies = 0, exactGroups = 0, nearGroups = 0;
+        for (const Group& g : groups){
+            (g.near ? nearCopies : exactCopies) += g.copies;
+            ++(g.near ? nearGroups : exactGroups);
+        }
+        if (exactCopies + nearCopies + groups.size() > count){
+            throw std::runtime_error("the copies need more files than the dataset has");
+        }
+        // Every file that is not a copy is an original with its own text.
+        const std::size_t needed = count - exactCopies - nearCopies;
         const std::vector<std::string> vocabulary = makeVocabulary(rng);
 
         std::vector<std::string> texts;
         if (originalsDir.empty()){
-            while (texts.size() < originals) texts.push_back(joinText(makeText(vocabulary, rng)));
+            while (texts.size() < needed) texts.push_back(joinText(makeText(vocabulary, rng)));
         }
         else{
             ScanOptions options;
             options.extensions = {".txt"};
             std::vector<FileRecord> files = scanDirectory(originalsDir, options);
-            if (files.size() < originals){
-                throw std::runtime_error("need " + std::to_string(originals) + " originals, found " +
+            if (files.size() < needed){
+                throw std::runtime_error("need " + std::to_string(needed) + " originals, found " +
                                          std::to_string(files.size()));
             }
             rng.shuffle(files);
-            for (std::size_t i = 0; i < originals; ++i) texts.push_back(readFile(files[i].path.string()));
+            for (std::size_t i = 0; i < needed; ++i) texts.push_back(readFile(files[i].path.string()));
         }
 
-        std::vector<Output> outputs;
-        for (std::size_t g = 0; g < originals; ++g) outputs.push_back({texts[g], g, "original", "none", 0});
+        // Near groups need words to edit: move texts without any to the end,
+        // where they are used for files in no group.
+        std::stable_partition(texts.begin(), texts.end(),
+                              [](const std::string& t){ return !shingles(t).empty(); });
+        std::size_t withWords = 0;
+        while (withWords < texts.size() && !shingles(texts[withWords]).empty()) ++withWords;
+        if (withWords < nearGroups){
+            throw std::runtime_error("not enough originals with words for the near groups");
+        }
 
-        std::size_t next = 0;               // next original without copies
-        auto addCopies = [&](std::size_t remaining, bool near){
-            bool small = true;              // alternate: 2 files, then 3 to 5
-            while (remaining > 0){
-                if (next >= originals) throw std::runtime_error("not enough usable originals");
-                const std::size_t g = next++;
-                if (near && shingles(texts[g]).empty()) continue;   // no words to edit
-                const std::size_t extra = std::min(remaining, small ? 1 : rng.range(2, 4));
-                small = !small;
-                remaining -= extra;
-                for (std::size_t c = 0; c < extra; ++c){
-                    if (!near){
-                        outputs.push_back({texts[g], g, "exact", "none", 0});
-                        continue;
-                    }
-                    const std::size_t percents[] = {1, 2, 5, 10};
-                    const std::size_t percent = percents[rng.below(4)];
-                    const std::string before = joinText(splitText(texts[g]));
-                    std::string after, type;
-                    do{                     // an edit can cancel itself out; try again
-                        Lines text = splitText(texts[g]);
-                        type = edit(text, percent, vocabulary, rng);
-                        after = joinText(text);
-                    } while (after == before);
-                    outputs.push_back({after, g, "near", type, percent});
+        // Near groups take texts first, so they always get one with words.
+        std::stable_partition(groups.begin(), groups.end(), [](const Group& g){ return g.near; });
+        std::vector<Output> outputs;
+        const std::size_t percents[] = {1, 2, 5, 10};
+        for (std::size_t g = 0; g < groups.size(); ++g){
+            outputs.push_back({texts[g], g, "original", "none", 0});
+            for (std::size_t c = 0; c < groups[g].copies; ++c){
+                if (!groups[g].near){
+                    outputs.push_back({texts[g], g, "exact", "none", 0});
+                    continue;
                 }
+                const std::size_t percent = percents[rng.below(4)];
+                const std::string before = joinText(splitText(texts[g]));
+                std::string after, type;
+                do{                     // an edit can cancel itself out; try again
+                    Lines text = splitText(texts[g]);
+                    type = edit(text, percent, vocabulary, rng);
+                    after = joinText(text);
+                } while (after == before);
+                outputs.push_back({after, g, "near", type, percent});
             }
-        };
-        addCopies(exactCopies, false);
-        addCopies(nearCopies, true);
+        }
+        for (std::size_t i = groups.size(); i < needed; ++i){
+            outputs.push_back({texts[i], i, "original", "none", 0});
+        }
         rng.shuffle(outputs);               // file names give nothing away
 
         fs::create_directories(out / "files");
@@ -237,8 +299,11 @@ int main(int argc, char** argv){
             key << name.str() << ',' << outputs[i].group << ',' << outputs[i].kind << ','
                 << outputs[i].editType << ',' << outputs[i].percent << '\n';
         }
-        std::cout << count << " files in " << out.string() << ": " << originals << " originals, "
-                  << exactCopies << " exact copies, " << nearCopies << " near copies\n";
+        std::cout << count << " files in " << out.string() << (plan ? " (team table)" : "") << "\n"
+                  << "  originals:    " << needed << " (" << exactGroups << " with exact copies, "
+                  << nearGroups << " with near copies)\n"
+                  << "  exact copies: " << exactCopies << "\n"
+                  << "  near copies:  " << nearCopies << "\n";
     }
     catch (const std::exception& e){
         std::cerr << "make_dataset: " << e.what() << "\n";

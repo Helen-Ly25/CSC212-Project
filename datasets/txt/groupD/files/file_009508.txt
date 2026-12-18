@@ -1,0 +1,80 @@
+can you send the titleist balls - 1 sleeve to this guy for me.  Thanks.
+PL
+
+> You've got cash!
+>
+> Eric Schroeder just sent you payment for an auction
+> item with PayPal.
+>
+> Buyer:  Eric Schroeder (eks3742@aol.com)
+>
+
+we are not sure yet if we are going to copy these deals or simply move them completely to this new book(remove from old books).  You can move them to a new root portfolio if you want.  I do not know what that means though.
+PL
+
+Phillip - Keith mentioned this morning that deals from existing books would be copied to the new bankruptcy books.  If so, this could cause a duplication problem.  Would it be safer to create a new root portfolio to place them under?  Please advise.
+
+Thanks,
+ST
+ 
+
+they can be placed in East and set to inactive for now.  Thanks.
+PL
+
+Phillip - the bankruptcy books that you requested this morning have been set up in RisktRAC and ERMS.  I have given the East, Central, West, Texas and Financial desks access to these books.  Keep in mind that these books have not been placed in the RisktRAC hierarchy.  Please advise as to where they need to be placed.
+
+Thank you,
+Susan Trevino
+x3-1462
+
+ << File: B-Dec03-1-ST-5.xls >> 
+
+FYI - Dad told me about this article today in the Pro-Bama paper. - Huntsville Times
+PL
+http://www.al.com/auburnfootball/huntsvilletimes/index.ssf?/xml/story.ssf/html_standard.xsl?/base/sports/1007406914372431.xml
+
+we at least temporarily halting the calcing of the trading track books.  Please make sure the following books (all risk types) are inactivated:
+Dummy-Book
+EPMI-Trdtrck-11
+Trade-Track-7
+Trade-Track-8
+Trade-Track-9
+
+Thanks.
+PL
+
+The report named: East P/L Totals <http://trv.corp.enron.com/linkFromExcel.asp?report_cd=1&report_name=East+P/L+Totals&category_cd=1&category_name=EAST&toc_hide=1&sTV1=1&TV1Exp=Y&current_efct_date=12/03/2001>, published as of 12/03/2001 is now available for viewing on the website.
+
+you absolutely amaze me.  You send me an article that describes your fans as some of the most low class fans in the country.  Nice try and getting my dander up.  FYI - Paul Finebaum was fired from the Birmingham News several years ago because of his lopsided reporting(Pro Alabama).  HE now works for the Mobile Register - you know that Pulitzer prize winning paper in Lower Alabama(come on).
+PL
+
+http://www.al.com/sports/mobileregister/pfinebaum.ssf?/xml/story.ssf/html_standard.xsl?/base/sports/1007460903280051.xml
+
+FYI - Dad told me about this article today in the Pro-Bama paper. - Huntsville Times
+PL
+http://www.al.com/auburnfootball/huntsvilletimes/index.ssf?/xml/story.ssf/html_standard.xsl?/base/sports/1007406914372431.xml
+
+hilarious
+PL
+
+>
+> Note: forwarded message attached.
+>
+>
+> __________________________________________________
+> Do You Yahoo!?
+> Buy the perfect holiday gifts at Yahoo! Shopping.
+> http://shopping.yahoo.com
+
+Note: forwarded message attached.
+
+__________________________________________________
+Do You Yahoo!?
+Buy the perfect holiday gifts at Yahoo! Shopping.
+http://shopping.yahoo.com
+Content-Transfer-Encoding: 7Bit
+Received: from smtpin-102-7.bryant.webtv.net (209.240.198.44) by=09storeful=
+l-117.iap.bryant.webtv.net with WTV-SMTP; Fri, 30 Nov 2001=0913:43:55 -0800=
+ (PST)
+Received: by smtpin-102-7.bryant.webtv.net (WebTV_Postfix+sws) id 99D4E14D;=
+=09Fri, 30 Nov 2001 13:44:00 -0800 (PST)

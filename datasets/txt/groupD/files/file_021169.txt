@@ -1,0 +1,78 @@
+David A. Bowers
+Primesouth, Inc.
+www.griffithenergyproject.com
+
+ - Southpoint Gas Model.xls 
+
+Tracy,
+
+	Per our conversation of Friday July 27, 2001, Conoco would like to
+transfer the imbalance quantities and value from the Zia contract #26301 to
+the Maljamar contract #21840.  Please make this netout effective July 31,
+2001.  Any imbalance owed to Transwestern from the Malajmar OBA contract
+#21840 after the netout will be paid back to TW starting August 1, 2001.
+
+	If you have any questions, please call me.
+
+Diane Dluhos
+Transportation Analyst, West Region
+Conoco Gas and Power Marketing
+600 North Dairy Ashford, CH 1080-62
+Houston, Texas  77079
+Office:  281-293-1395
+Fax:  281-293-5329
+Cell:  281-460-2702
+e-mail:  diane.m.dluhos@usa.conoco.com
+
+forgot the attachment, sorry
+ <<Southpoint Gas Model.xls>>
+
+>  -----Original Message-----
+ - Southpoint Gas Model.xls 
+
+We will need to start operating the Griffith plant TW and El Paso points.  Refer to the previous memo that was sent suggesting
+the operations.
+
+DS
+
+I received a call from Sarabeth Smith stating that as of 3:00 PM today (July 31) we have a signed agreement with Citizens.  The plant is not expected to come back on line until Thursday or Friday per Darrell.  Amy is coordinating a conference call with Craig Lipke to transition the transaction management to TW.  Darrell will notify Gas Control that we are taking over the monitoring of alarms and set point (flow/pressure) control.  I will coordinate the labor distribution for both Gas Control and Customer Service. 
+I want to express my thanks to Darrell, Dale, Terry, John and Amy for helping to put this deal together.  ( And of course the field personnel!)
+Donna
+
+When operational capacity changes during any cycle the below comments will need to inserted into the point
+or group comment section in CAS. 
+1.  Socal Window
+2.  Low line pack inventory
+3.  I/C or plant non performance
+4.  High line pack inventory
+5.  Compression status
+6.  Other
+  
+*During normal business hours except for Evening and ID-2, Myself, Gary, Steve, Terry, or John should be 
+ responsible for loading comments into CAS unless the Reps. have been given the directive to update comments.
+*Weekends, and Holidays, Reps. will be loading comments into CAS.
+*When new points or groups show up to be allocated that have not previously been allocated, you will need
+ to page me or in my absence Gary, Steve.  We will let you know what to do with the capacity either update
+ or allocate.  
+If you have any questions please call me or page.
+
+Thanks DS
+When doing allocation process and we allocate points or groups on the Timely, Evening, or Non-Grid. 
+We allocate with the capacities that are loaded from CAS.  When allocating points or groups that have
+not previously been allocated on any of the previous cycles during ID-1 or ID-2 we need to use the flow rate calculation.
+.
+Example :  Allocations are as follows
+
+The only point to be exempt from this method should be Socal Needles because of their window issue
+Timely:        M/L Thoreau West System                1093.000  (capacity)
+                   I/B Link                                             700.000  (capacity)
+                   Laplata/Ignacio                                  500.000  (capacity)
+                   Socal Needles                                   775.000  (Window)
+Evening:      Same sequence 
+Non-Grid:     Same sequence
+
+ID-1or ID-2:  Same sequence shows up to be allocated.  
+                   Since they were previously allocated on the earlier cycles we do not need to right mouse 
+                   click and calculate flow and update capacity based on flow rate.  The only time we should 
+                   have to calculate flow rate is when there is a new point or group shows up that has not been previously
+                   allocated.

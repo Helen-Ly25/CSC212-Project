@@ -1,0 +1,74 @@
+GD-New
+QL7501.1
+QM8047.1
+
+I didnt' come across any deals with Duke Energy Marketing LP and ECC in your 
+books, so I think there may be some being booked still as ENA and DEMLP.  
+These all need to be flipped to settle in the FT-US/CAND-ERMS books like the 
+rest of these deals.  I've spoken to Jennifer Denny with EOL about getting a 
+program set up for Duke deals similar to ones we have with TransCanada Energy 
+and Dynegy Canada so they automatically get booked to settle with ECC, but I 
+don't think this has happened yet.  Please go through your books to make sure 
+that no Duke deals have been missed.
+
+Please let me know if you have any questions on this.
+
+Thanks for all your help
+Stacey
+
+Russ,
+
+Org Region Code                             Tagg Book Code
+WEST                                 GD-NEW
+DENVER   FT-DENVER
+
+DG    3-9573
+
+Russ Severson
+01/25/2001 02:55 PM
+In order for the physical desks to roll out positions into TDS,  a mapping is 
+required between the Org region code used in Portcalc
+for the physical calc and the related Tagg book code that is used for that 
+region.
+
+An example would be similar to:
+
+Org Region Code                             Tagg Book Code
+CENTRAGULF                                  
+FT-INTRA-GULF                        This is just an example and might not be 
+a valid grouping
+
+ TDS knows the Tagg books to pick up, it just does not know which physical 
+region codes that are related to it.
+
+Can you provide for your desk all Org Region Codes used on your desk, and 
+what Tagg Book it would relate to.
+If you could send me the list, I will forward them to the TDS developers.
+
+Any questions or concerns, please call me.
+
+Thanks
+Russ
+x37386
+
+Please read.
+
+DG
+Jeffrey C Gossett
+01/25/2001 01:46 PM
+We have had a few recent instances where deals have been unwound in TAGG and 
+not in Sitara.  This, has,  in all cases resulted in a negative financial 
+impact.  Going forward,  no long-term physical deals will be unwound without 
+my signature,  and that of the physical trader responsible for trading the 
+area for which the deal was done.  Also,  all unwind tickets will require  
+the old TAGG and Sitara deal number to be written on the ticket.
+
+Greg Couch
+01/25/2001 12:09 PM
+Cool sites!
+
+Also, unrelated, but interesting as well!
+
+http://antwrp.gsfc.nasa.gov/apod/image/0011/earthlights_dmsp_big.jpg
+
+http://www.wnd.com/news/article.asp?ARTICLE_ID=21384

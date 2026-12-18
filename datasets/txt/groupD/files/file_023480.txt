@@ -1,0 +1,111 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>173</OMNICalendarEntryID>
+        <OMNICreatedDate>3/22/2001 3:47:28 PM</OMNICreatedDate>
+        <OMNICalendarDateTime>03/31/2001 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIEndDateTime>03/31/2001 02:00:00 PM</OMNIEndDateTime>
+        <OMNISubject>Becky</OMNISubject>
+        <OMNIBody></OMNIBody>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIReminderTime>03/31/2001 01:00:00 PM</OMNIReminderTime>
+        <OMNIStartDate>03/31/2001 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>03/31/2001 01:00:00 PM</OMNIStartDateTime>
+        <OMNITimeRange>03/31/2001 01:00:00 PM-03/31/2001 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNILogo>StdNotesLtr35</OMNILogo>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>174</OMNICalendarEntryID>
+        <OMNICreatedDate>3/30/2001 9:12:26 AM</OMNICreatedDate>
+        <OMNIEndDateTime>04/03/2001 08:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>04/03/2001 08:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>04/03/2001 07:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>call svita</OMNI$AlarmDescription>
+        <OMNIStartDateTime>04/03/2001 07:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/03/2001 07:00:00 AM</OMNIReminderTime>
+        <OMNISubject>call svita</OMNISubject>
+        <OMNIStartDate>04/03/2001 07:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>04/03/2001 07:00:00 AM-04/03/2001 08:00:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>03/30/2001 09:12:35 AM;03/30/2001 09:12:36 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>175</OMNICalendarEntryID>
+        <OMNICreatedDate>4/3/2001 3:30:11 PM</OMNICreatedDate>
+        <OMNIStartDateTime>04/05/2001 05:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>04/05/2001 09:15:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>04/05/2001 09:15:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>04/05/2001 05:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/03/2001 03:30:00 PM</OMNIReminderTime>
+        <OMNISubject>goto mst at chelsy</OMNISubject>
+        <OMNIStartDate>04/05/2001 05:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>04/05/2001 05:00:00 PM-04/05/2001 09:15:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>

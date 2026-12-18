@@ -1,0 +1,75 @@
+Mike, 
+
+I spoke with Andrea and Shelly from the A/A office and they informed me that there are currently positions available within West Gas Trading.  I am interested in the opportunity and would like to speak with you.  Please inform me on the current opportunities available and how you would like to proceed with this process in subsequent discussions.  You can contact me at x-57122.  
+
+I have attached a resume for your reference. 
+
+Thank you and I look forward to speaking with you. 
+
+Zac McCarroll 
+Senior Analyst 
+w:  713-345-7122 
+c:  713-859-8021 
+
+<<Resume 10-15-01.doc>> 
+
+You and Keith should try and get together this afternoon for thirty minutes.  Let me know.
+
+Mike
+
+Mike,
+
+I spoke with Andrea and Shelly from the A/A office and they informed me that there are currently positions available within West Gas Trading.  I am interested in the opportunity and would like to speak with you.  Please inform me on the current opportunities available and how you would like to proceed with this process in subsequent discussions.  You can contact me at x-57122.  
+
+I have attached a resume for your reference.
+
+Thank you and I look forward to speaking with you.
+
+Zac McCarroll
+Senior Analyst
+w:  713-345-7122
+c:  713-859-8021
+
+ << File: Resume 10-15-01.doc >> 
+
+You can go to erequest and selct this directory.
+
+Jess,
+ 
+Could you please ensure I get access to O:\ECT Trading\West?  I do not have permission on this folder yet.
+ 
+Thanks.
+ 
+Phil
+Please begin organizing all files in the west folder on the network.  I would like all files associated with the west to be organized in the event people rotate out of the group.  Set up any folders in the west that you need to organize data.
+ 
+This includes fundamentals, regulatory, risk (basis position summaries, prices, index surveys, etc.), etc.
+ 
+Please forward to anyone that maintains files for the west.  
+ 
+Kam and Barry Tycholiz should have their groups follow through with this task.  Please email me when this is done.
+ 
+Barry, please have Phil move and maintain files from the west directory.
+ 
+Thanks,
+Mike
+ 
+ 
+ 
+ 
+
+Thank you for the update.
+
+Mike Grigsby
+
+Just an update, to keep everyone current on the progress of this initiative:
+
+We (Matt (from Unify), Liz, Dave, and myself) met today and attempted to find ways to directly relate the Passport information (from El Paso) to the corresponding prices etc. in Unify.  Unfortunately, we discovered that there is no direct "fool-proof" way to accomplish this.  However, we have come up with a couple of things to try:
+
+Liz is going to contact El Paso directly, and see if there is any other information they can provide in the Passport file that better uniquely identifies each deal / cut.  Hopefully, this will be something that makes relating the data to Unify much easier.
+Matt is going to take a look at the format / content of the "scheduled quantity" file that comes in currently through the EDI Hub.  It's possible that this file contains cut information itself, which would possibly alleviate the need to use the Passport file altogether.
+
+I believe that succinctly recaps the results of our meeting today.  If I have misrepresented anything, please let me know.  Also, feel free to contact me with any questions or concerns.
+
+Thanks,
+Chris

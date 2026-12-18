@@ -1,0 +1,74 @@
+Short-selling is better than exercising your employee stock options
+
+In general, the sensible time to exercise your employee stock option is when 
+you speculate that ENE is going down or its growth rate is extremely low. In 
+fact, when exercising the options, you are speculating that ENE would never 
+reach this point (plus interest) again during the 10 years maturity date or 
+until you leave the company. If you do not anticipate that, you should hold 
+on to your options because you can gain higher profit by delaying your 
+exercise.
+
+However, if you believe that ENE is reaching its peak. Then, instead of 
+exercising the options, you should short-sell (or sell) the stocks in that 
+amount. After short-selling, when you feel that the stock starts to go up, 
+you can buy them back (to cover), make profit, and still keep the options. On 
+the other hand, if the stock does not go down as expect, you can exercise the 
+options to cover your short position anytime. 
+
+Let us take a look at a simple case where there are no taxes, no dividends, 
+and zero risk-free rate. Suppose that ENE follows a simple sample path as 
+follow
+
+If you exercise 100 ENE options with a grant price of 45 when ENE reaches 70, 
+you would earn  (70-45)*100 = $2,500. But if you short sell 100 ENE at 70, no 
+matter how much ENE is in the future, you can exercise the options to cover 
+the short position and still earn (70-45)*100 = $2,500. The advantage of 
+short-selling comes when ENE at the period 2 is 60. At this point, you can 
+cover your short position, get (70-60)*100 = $1,000, and still keep your 
+options or you can exercise the options and gain $2,500. That is, you still 
+keep the flexibility of your options when you short-sell. In conclusion, the 
+only sensible time to exercise your employee stock options is to cover your 
+short position.
+
+SAP
+
+P00503778
+
+Allen,
+
+Let me try again.
+
+Vince
+
+Angelika.
+
+Yes.
+
+Vince
+
+Angelika Staude <AStaude@iirltd.co.uk> on 04/12/2001 03:01:25 AM
+Vince,
+
+Brilliant, thanks. Same sub points, same bio?
+
+Best regards,
+
+Angelika Staude
+Director Gas & PoweRisk 2001
+
+Tel: 0044 207 915 5675
+Fax: 0044 207 915 5101
+www.icbi-uk.com/powerisk
+
+Angelika,
+
+Thanks for the invitation.
+Yes, I shall be glad to attend and repeat the same presentation.
+
+Vince
+
+Angelika Staude <AStaude@iirltd.co.uk> on 04/09/2001 04:19:08 AM
+
+                               PoweRisk 2001
+
+       The Global Premier ForumforEnergy Trading & Risk  Management

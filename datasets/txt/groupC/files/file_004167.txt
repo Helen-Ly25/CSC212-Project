@@ -1,0 +1,76 @@
+=20
+
+=20
+
+In connection with the proposed transactions, Dynegy and Enron will file a =
+joint proxy statement/prospectus with the Securities and Exchange Commissio=
+n. Investors and security holders are urged to carefully read the joint pro=
+xy statement/prospectus regarding the proposed transactions when it becomes=
+ available, because it will contain important information. Investors and se=
+curity holders may obtain a free copy of the joint proxy statement/prospect=
+us (when it is available) and other documents containing information about =
+Dynegy and Enron, without charge, at the SEC's web site at www.sec.gov. Cop=
+ies of the joint proxy statement/prospectus and the SEC filings that will b=
+e incorporated by reference in the joint proxy statement/prospectus may als=
+o be obtained for free by directing a request to either: Investor Relations=
+, Dynegy Inc., 1000 Louisiana, Suite 5800, Houston, TX 77002, Phone: (713) =
+507-6466, Fax: (713) 767-6652; or Investor Relations, Enron Corp., Enron Bu=
+ilding, 1400 Smith Street, Houston, TX 77002, Phone: (713) 853-3956, Fax: (=
+713) 646-3302.
+
+In addition, the identity of the persons who, under SEC rules, may be consi=
+dered "participants in the solicitation" of Dynegy and Enron shareholders i=
+n connection with the proposed transactions, and any description of their d=
+irect or indirect interests, by security holdings or otherwise, are availab=
+le in an SEC filing under Schedule 14A made by each of Dynegy and Enron.
+
+Keep volume low :)
+
+Another one!  
+
+I think I want to adopt this kid....
+
+R
+
+>Date: Mon, 17 Dec 2001 15:19:40 -0600
+
+hey ken -- looking forward to meeting with randy tonight (he probably told you already) -- i know he's talked to some other people that he hasn't been too impressed with -- do you know if there is anything special that he's looking for -- or i should say -- anything that specifically rubs him the wrong way -- my only bonding experience with him has been making fun of janie at parties!!
+
+I'M IN -- assuming we leave at 3 which i think is the case
+
+Hey there,
+I think mike and sue are in for tomorrow at the FP.  I hope you can come.  
+Later - MO
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+
+hey - thanks for getting back anyway -- i thought it went pretty well - he said -- let's keep talking -- kevin masek was there too - i stayed for a drink with him after randy left and he thought it went really well.  i had a good time -- seemed like he was trying to be pretty formal though.  i was pretty excited with what he had to say about their plans and i know i would get along well with the people that are there so far.  and, i think i can bring alot to the table for him.  we'll see what happens.  i know he'll tell you everything :).
+
+Sorry I didn't get a chance to talk with you prior to your interview.  I was out
+of the office on Wednesday and Thursday.  How did it go?  I would say the main
+thing that Randy is looking for is a person that he personally likes and can get
+along with.  He would pass on the best trader in the industry if he thought the
+guy/girl was a jerk.  Randy is a family man.  He likes people that spend time
+with their families (especially with their kids).  Randy is the most honest
+person I have ever met.  I would love to work for him!  Good Luck!
+
+Let me know what you thought!
+
+Ken
+
+any new progress on this??
+
+Dave -- 
+
+I've access to the MKM data sources and am investigating what resides there and how 
+it can be requested and assembled.  I spoke to Thomas yesterday and it looks like they 
+have all the ERMS curves and can convert the curve amounts into any currency so Frankie's
+rate service might not be required afterall.
+
+My hope is to use MKM to retrieve the data sets as XML, smash them together on time boundaries,
+and use XSLT to peform simple math, translation and presentation functions.
+
+I've updated Tori that I now have access to the datasource and am looking into what's 
+there and how to assemble it.   Fortunately for me she's been very patient -- as I've not been 
+able to provide her with an estimate yet, but will do so as soon as I understand what's all involved.

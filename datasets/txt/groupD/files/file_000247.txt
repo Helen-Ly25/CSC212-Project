@@ -1,0 +1,76 @@
+Chris
+
+Chris, 
+would you forward me the lasted Final Schedule numbers you  have.
+
+Thanks,
+
+Pam
+
+Chad,
+	Sorry I haven't called you back, I flew into Houston yesterday and rt back out that afternoon. Your message last week didn't show up on my phone until Friday morning. My phone seems to get somewhat buggy when I am in Houston. I will be back in Houston next week, but I will give you a call tonight or tomorrow.
+
+								Chris
+
+FYI
+ 
+Did you ever receive my email from a couple of weeks ago?  Does Donna Johnson still work for Enron?  
+Brett Hunsucker 
+Senior Client Representative 
+Electric Reliability Council of Texas 
+Phone: 512.248.6509 
+Cell: 512.917.0056 
+Fax: 512.248.3995 
+email: bhunsucker@ercot.com 
+
+John,
+
+	Could you tell me who I would speak to in order to find out the priorities that are pushing this process back to 11:00am? Also, how much time does it take you to get this file into the database once you receive the file from CSC? This is making the assumption that the database is configured and ready to go. What are you currently seeing in the way of missing data coming in from these files on a daily basis.
+
+								Chris
+								503-807-8959
+
+Have attached the project proposal as returned by CSC. I am also summarizing a discussion I had with Geoff Goodfellow of CSC:
+
+Since CSC is using a third-party, packaged application to produce this file, they are limited in their ability to deliver exactly what we want (in the context of the 51 hour, $4,883.62 estimate).
+
+We requested that missing data (e.g., phone line down) be backfilled in a later day's file, but this is not possible because the process to produce this file only queries on meter data for a specific date, not all data received on a specific date. For example, if they ran it today, for 7 August, we would receive all meter data for that date, but they would have actually received more than that on the 7th, perhaps data dated 6 Aug for meters that failed to dial in on that day. Getting this data will require further development (read: mo' money).
+
+Also, the file is 26MB, of which more that 25% is blank spaces on the end of each line. Again, since this is an external application, I have been told that it is not possible to eliminate this extra space. (Not a killer, since we won't actually be putting it in the database, but it just adds to processing/network overhead.)
+
+I have also been told that file delivery will occur between 11 a.m. and 12 p.m. daily. This is because of current priorities, but even at the earliest, we won't be able to get it before 7:30 a.m. (Data is collected from 12 a.m. to 6 a.m., the report run takes 1 hour 30 minutes, a file is produced at 7:30.)
+
+--John
+
+jthoma56@csc.com on 08/07/2001 04:11:43 PM
+Bob -
+Attached is the Project Proposal and Purchase Order document for the MV-90
+Data Download (CES2423) Work Request.  Please review the documents at your
+earliest convenience.  If the offer is acceptable to EESO, please forward
+your acceptance to my attention via electronic mail attached to this
+submission.
+If you have any questions or require additional information, please contact
+me at 614-737-1345.
+
+Best Regards -
+Jim
+(See attached file: CES2423.MV90 Project Proposa 080701.doc)
+ - CES2423.MV90 Project Proposa 080701.doc << File: CES2423.MV90 Project Proposa 080701.doc >> 
+
+The attachment in the e-mail below contains the EPMI balance with the PX(EPMI 081001.xls). The Win zip files sent by the ISO contain the backup to the 1480 Overview file.
+
+   
+
+							Chris
+						       503-807-8959
+
+ 
+Don Deach
+08/13/2001 09:55 AM
+
+PARTICIPANTS:
+Enclosed is your updated Account Activity Statement summarizing all accounts receivable/payables activities with CalPX occurring during 2001 starting with the issuance of the December Day-Ahead/Day-Of Market invoice back in January through the April Real Time invoices in August.
+The April billing cycles are adjustments being made by CAISO that go back as far as Spring 2000.  CAISO is continuing to make these adjustments, which are basically meter corrections and approved scheduling coordinator disputes, for prior periods.  These will probably continue for a few more months because of the recent FERC ruling regarding refunds.
+Please feel free to call Don Deach (626-685-9876), Rachel Axelrad (626-685-9843) or Clark Cheng (626-685-9846) with any questions.
+Thank You.
+(See attached file: EPMI 081001.xls)

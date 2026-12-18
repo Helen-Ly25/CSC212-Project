@@ -1,0 +1,75 @@
+4.	I deleted the termination right in Section 8.3(k) on the
+assumption that we are going to a concurrent closing.
+
+	5.	I would like to confirm that the definition of the Kiodex
+Application is okay.  I made that up, and no one has ever commented on it.
+
+	There may be some other minor points, but I think that this is most
+of it.
+
+	Travis, I will call you tomorrow afternoon.
+
+	Best regards,
+
+	Ted
+
+ The following files have been attached to this email by DeltaView...
+
+March 14 CoMarketing Agreement.DOC  ( WORD97 )
+Redline.rtf  ( Rich Text Format )
+          ++++++CONFIDENTIALITY NOTICE+++++
+The information in this email may be confidential and/or privileged.  This
+email is intended to be reviewed by only the individual or organization
+named above.  If you are not the intended recipient or an authorized
+representative of the intended recipient, you are hereby notified that any
+review, dissemination or copying of this email and its attachments, if any,
+or the information contained herein is prohibited.  If you have received
+this email in error, please immediately notify the sender by return email
+and delete this email from your system.  Thank You
+ <<March 14 CoMarketing Agreement.DOC>>   <<Redline.rtf>>
+
+ - March 14 CoMarketing Agreement.DOC 
+ - Redline.rtf 
+
+would you like me to fill it out and return it to you ?
+
+sorry for the delay I will have my check tomorrow.
+
+Ladies and gentlemen,
+
+A gentle reminder that the pledges you made to Jeff Skilling for the MS150 are now overdue.  Kindly send your check, made payable to "NMSS," to me at EB5008a no later than Friday, June 1.  Community Relations is handling the matching gift for this event, so there is no need to complete a matching gift form.
+
+If you have any questions regarding your pledge, please don't hesitate to call me at x3-5984.  Thank you again for your support on this event.
+
+Regards,
+Sherri
+
+John,
+
+We are sending our bid and offer prices to Reuters for most US Gas & Power products, as well as European Gas and Power, Crude and Refined products, Bandwidth, Coal, Emissions, Weather and Sea Freight.
+
+We will receive 75% of all revenue Reuters collects from subscriptions to EnronOnline quotes. It is an evergreen 1 yr contract with mutual termination rights upon 90 days prior notice. We are under no obligations to provide levels of service.
+
+Revenue expectations:
+
+Reuters will charge, initially, $150/month/desktop. They have 5,000 Energy desktops worldwide.
+
+thus with 100% penetration we would get 5,000 x 150 x 12 x .75= $6,750,000;
+
+With a more realistic assumption of 50% penetration the yield to Enron would be $3,375,000 p.a.
+
+This revenue does not include the incremental benefits, in our view, of branding and standardization of our product and liquidity in the marketplace. In the future I could see us adding a transactable API to the product through Reuters, which would enhance the ease of transaction by Reuters users.
+
+If you have any more questions give me a call or drop me a line.
+
+AZ
+
+Can I get a Reuters screen as well ?
+
+I met with Jeff Sprecher of the Intercontinental Exchange for almost an hour and a half and thought it would be a good idea to bring you up to speed on where they are heading.
+
+1). We now have the complete API to them, but it is hooked up to their test environment. They will be sending us a contract to sign before they connect it to their production site. He assured me it will be the same contract that all the founders have to sign to get access to it. Esentially, if we trade or provide prices the API will be free; if we are voyeurs then we will have to pay for it.
+
+2). He stated that charging commssion is not a denfensible business model. They will try to make their money through mid and back office services.
+
+3). Their purchase of the IPE is directly related to implementing 2). his vision is to use the IPE infrastrucutre to make all derivative trades cleared and then use the FCM's to fulfill the back office movemment of funds tasks. In a nutshell he beleives the FCM's are all interconnected and used to moving money around for settlements and margins through the clearinghouse, so why not expand their role.

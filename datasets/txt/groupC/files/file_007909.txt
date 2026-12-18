@@ -1,0 +1,107 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>528</OMNICalendarEntryID>
+        <OMNICreatedDate>4/20/2001 10:37:20 AM</OMNICreatedDate>
+        <OMNIStartDateTime>04/23/2001 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>04/23/2001 10:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>04/23/2001 10:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>04/23/2001 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/20/2001 10:45:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Kim Melodick (your office)</OMNISubject>
+        <OMNIStartDate>04/23/2001 10:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>04/23/2001 10:00:00 AM-04/23/2001 10:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>04/20/2001 10:37:39 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>529</OMNICalendarEntryID>
+        <OMNICreatedDate>4/20/2001 9:03:08 AM</OMNICreatedDate>
+        <OMNIStartDateTime>04/23/2001 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>04/23/2001 12:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>04/23/2001 12:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>04/23/2001 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/20/2001 09:15:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Duran & Baughman reg Mkt. (your office)</OMNISubject>
+        <OMNIStartDate>04/23/2001 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>04/23/2001 11:30:00 AM-04/23/2001 12:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>04/20/2001 09:04:47 AM;04/20/2001 09:04:48 AM;04/23/2001 11:12:22 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>530</OMNICalendarEntryID>
+        <OMNICreatedDate>4/23/2001 7:42:25 AM</OMNICreatedDate>
+        <OMNIStartDateTime>04/23/2001 01:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>04/23/2001 01:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>04/23/2001 01:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>04/23/2001 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/23/2001 07:45:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Todd Busby (your office)</OMNISubject>
+        <OMNIStartDate>04/23/2001 01:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>04/23/2001 01:00:00 PM-04/23/2001 01:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>04/23/2001 07:43:00 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

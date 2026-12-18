@@ -1,0 +1,75 @@
+- Expected_CF.doc 
+Content-Transfer-Encoding: quoted-printable
+Date: Tue, 24 Jul 2001 11:31:00 -0700
+Your message did not reach some or all of the intended recipients.
+
+The following recipient(s) could not be reached:
+
+Enron.ENE.Vasant Shanbhogue 7/24/2001 11:31:00
+ Message cancelled because it was looping through the network [MAPI Reason Code: 1, MAPI Diagnostic Code 3]
+ c=US;a= ;p=ENRON;l=54BAA2CD4B80D511885E00508B8FBA1D
+
+Enron.ENE.Vince J Kaminski 7/24/2001 11:31:00
+ Message cancelled because it was looping through the network [MAPI Reason Code: 1, MAPI Diagnostic Code 3]
+ c=US;a= ;p=ENRON;l=54BAA2CD4B80D511885E00508B8FBA1D
+
+Visit,
+
+Please, send me your address and I shall send you a reprint.
+
+Vince
+
+Dear Vincent,
+
+I have to say sorry for disturbing your valuable time but I really need your
+help.
+
+My name is Visit Phunnarungsi. I am now taking Master of Banking & Finance
+at Griffith University, Queensland, Australia.
+
+In this last semester, I am writing the thesis about the electricity
+derivatives and found that you are very expert in this area. I found your
+name in the article: The Challenge of Pricing and Risk Managing Electricity
+Derivatives" The US Power Market, 149-171. Risk Publications (1997)
+
+However, I could not found the Risk Publications (1997) available in the
+library of Australia University.  There is only 1995 publications.
+
+It would be appreciated if you are possible sending it to me electronically
+as I would like to do theoretically review of this article for my thesis. Or
+please advice any source that I can found this article.
+
+Thank you very much.
+
+Kindest Regards,
+Visit
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+
+Rudi,
+
+Makes sense. Let's meet with Gordon. I shall ask Rakesh to set up a meeting. 
+
+Another question: do you know if the collar was hedged by the equity desk?
+
+I would expect a cash event related to the exercise of the put that will affect Enron's
+liquidity at some point.
+
+Vince
+
+Ding --
+
+As ENE stock and the stock market in general has been hammered lately, perhaps it is a good time to call Gordon McKillup and determine how the various Raptor portfolios are postured.
+
+As you may recall from the prior analysis, they placed a option collar around the collateral (ENE stock).  At that time, they felt that it would support the portfolio to around $20 / share.  The main assumption, however, was that the assets in the Raptor structure would not devalue.  Of course, for the public equities such as AVICI this is simply not the case.  At the time of the initial analysis in March, AVCI traded at roughly $17 / share and it now trades at $3.65 / share on approximately 1.1 million shares.  OOPS!
+
+Rudi  
+
+ 
+This is the interview that Kelly gave to the Financial Times.
+ 
+ 
+<http://globalarchive.ft.com/globalarchive/article.html?id=011210000787&query%0D=enron>
+
+Karen,

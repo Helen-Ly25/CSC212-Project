@@ -1,0 +1,75 @@
+John Arnold
+14/09/2000 16:24
+Who's the target audience and how is it being distributed?
+
+Louise Kitchen
+09/14/2000 11:50 AM
+Just wondering what you think of this?
+
+   
+	
+	
+
+John,
+
+I know this gets nit-picky - but we're about to close.
+
+regards,
+Gary
+x31511
+
+Hello:
+I will not be able to attend the meeting but do have interest in being a 
+tutor in any math subjects.  Please advise,
+John
+
+Dear all interested volunteer tutors,
+
+There will be an informational meeting on Tuesday September 19th at
+5:30pm. This will be a brief meeting to discuss the tutor program and to
+match tutors with students in subject areas. The meeting will be here at
+the Houston Ballet Academy in the large conference room.
+
+So far we have students who will need tutors in the subjects of:
+art, sociology, spanish, geometry, english, earth science, history
+(government and world history), women's literature, and algebra II.
+
+Please let me know if you will be able to attend the meeting, as well as
+what subject area that you would like to tutor in. If you will not be
+able to attend the meeting, but are still interested in being a tutor
+please let me know as soon as possible.
+
+The Houston Ballet is located at 1921 W. Bell. The Houston Ballet
+Academy faces W. Grey and is inbetween Waugh and Shepherd (next to
+Kroger). If you need specific directions please call 713.523.6300. You
+may reach me at 713.535.3205 or email me at:
+SCrumbling@houstonballet.org If you have any questions please do not
+hesitate to contact me.
+
+Thank you for your interest and I look forward to meeting you.
+
+Sharon Crumbling
+Student Counselor
+Houston Ballet Academy
+
+David:
+Do you have a simulation set up that will allow me to simulate trades by 
+pushing a buy or sell button and will move the two way so i can try 
+simulating actual market cicumstances?
+
+John,
+
+You might recall we spoke a few weeks ago about a system with more 
+intelligence for out-of-hours trading than just leaving the products on Last 
+Trade is Mid.
+
+Attached is a suggestion for how such a system might work. It builds on 
+Offset to Last Trade functionality.
+
+The simplified description is: It tracks two variables: Intensity(Speed) and 
+Bias (Buy or Sell emphasis).  As Intensity increases, the Spread increases. 
+As Bias increases, the Offset increases.
+
+I'll call later to see what you think of the idea.
+
+Dave

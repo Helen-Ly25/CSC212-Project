@@ -2,5 +2,6 @@ build/
 *.o
 .DS_Store
 results/*.csv
-datasets/
+datasets/demo/
+datasets/pdfs/
 .vscode/

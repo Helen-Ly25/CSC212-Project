@@ -1,0 +1,75 @@
+Thomas is setting up a new NGP&L file and would like us to save a copy of each P&L to Netco\2002\0102\region#0102.  Once you decide how you are going to break them up, one file for each book or combine them together, can you save them out there so he can start linking them.
+
+I think that for the physical regions it may be easier to keep each book separate because people could be moving around a lot. 
+
+KK
+ 
+
+Debbie,
+
+The credit committee needs to get some information from us that I could use your help with.  Can I get a dump of the non-terminated deals into excel and I will format it from there.  The information they need to see are the counterparty name, cash flows (MTM value) and positions.
+As always, they need it by 11:00 this morning so if you could let me know if this is something your group could provide me with I would appreciate it. 
+
+Thanks
+
+Kam
+
+x3-5781
+
+please take me off your mailing list.  
+
+Ed,
+
+This book has been set up and should be ready to go.  Can you let me know what deals you would like moved into that book and we will take care of it.
+
+Thanks
+
+Kam
+x3-5781
+
+Can we also get the books that these used to be mapped to?  That will eliminate about 75% of the work.
+ 
+Thanks
+ 
+KK
+ 
+
+Hi Kam,
+ 
+As per our phone conversation, I have attached a listing of all the products which are being migrated to EOL NetCo. If Risk could fill in the traders which will be managing each product and the Global Book ID, we will use that data as the basis for an update script to automatically assign the new books to each product. 
+ 
+I'll be in the office early tomorrow if you have any questions, or would like to go over any special book assignments that may need to be covered outside of a mass-update.
+ 
+Thanks,
+ 
+Torrey Moorer 
+EnronOnline Product Control Group 
+(713) 853-6218 
+ 
+
+Jan 9th
+
+1460650
+1460651
+1460652
+1460653
+1460654
+1460655
+1460656
+
+It is the Import Gas Daily file under Curve Maint in Runm.  We are working on an excel file with the intra-month and gas daily curves and will send it to you when we are done and we can try to load them once the database is split.
+
+Thanks
+
+kam
+
+Can you specify which gas daily curve mappings.
+
+We can probably load all of them up in excel.
+You do your editing.
+then we load it back into the database.
+
+I think she is referring to the egs_gas_daily_pub_mp table accessed from runm->Import Gas Dly->Edit Mapping screen,
+although I could be wrong - please have someone work with her - thanks.
+
+Question:

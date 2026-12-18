@@ -1,0 +1,76 @@
+Mary Solmonson has made a personal choice to resign from Enron.  It is with 
+regret that I have accepted Mary's letter of recommendation.  Mary has 
+contributed greatly during her tenure at Enron, particularly in the 
+development of global information that has been critical in supporting our 
+effective systems development and information gathering.  I do appreciate 
+Mary's personal decision, however, and I know that you will join me in 
+wishing Mary well.  
+
+Also effective April 16, we have made a realignment within Enron Net Works of 
+the group led by Sheri Thomas.  Sheri will now report directly to Andy 
+Zipper, who leads EnronOnline.  The Operations Product Control Team in its 
+early stages was focused primarily on making our transition to EnronOnline a 
+smooth one for operations.  Much time was spent initially on the bridges 
+necessary between EnronOnline and our legacy systems.  The role of the team 
+has evolved today to one that is intimately involved in the day-to-day  
+operations of EnronOnline.  With this evolution, it makes sense to have 
+Sheri's team as an integral part of the larger EnronOnline team.  Sheri's 
+team will continue to support other e-commerce initiatives, such as 
+Clickpaper, DealBench and CommodityLogic, so that we can leverage the 
+experience of her team and avoid duplication of internal infrastructure.  
+Sheri, Andy and I met with Sheri's team yesterday to announce this 
+organizational realignment.  Sheri has done a great job of leading the 
+Product Control Group over the past 14 months.  Sheri is committed to see 
+that her team continues to work closely with Operations to ensure that any 
+changes in Enron's e-commerce businesses that may impact trading operations 
+are shared with us.  We look forward to continuing to work closely with Sheri 
+and her team.   
+
+Keep me posted on the impact of losing that day.  Thanks. --Sally 
+
+   
+	
+	
+
+FYI - after discussions with appropriate groups I will let you know of any 
+impacts and/or issues.
+
+Thanks,
+Leslie 
+All,
+
+Starting with the April accounting month Corp is cutting a day off of our 
+close process as part of Project Sunrise.  This means that we will have only 
+five days to get all activity booked.  I will be calling a meeting for later 
+this week or early next week to discuss any issues that may arise from this 
+and future implications of Project Sunrise.  Feel free to call if you have 
+any questions.
+
+      Greg x35399
+
+I assume that Kathryn has communicated this to you.  I have only read Kim's 
+e-mail - I will talk with her later today.  --Sally 
+I wanted to give you a quick update on ConfirmLogic....
+
+Testing was done last week on the ConfirmLogic module.  On Thursday, we 
+discussed with Kathryn Cordes and the ConfirmLogic IT team the items that we 
+had found that were "show stoppers" as far as releasing the product for Beta 
+Testing.  Some of the major Items found were the inability to properly handle 
+Basis Swaps for Gas and inability to display meaningful Index References for 
+Power (they were pulling in a code rather than a description of the Index).  
+
+The team worked on the "fixes" and migrated the code last night.  Today 
+during testing, they found that the new code had actually caused problems 
+with the fixed price and volume information, which was working previously.  I 
+talked to Kathryn and she said that the were rebuilding the code.  She said 
+that someone had tested the fix last night and everything worked fine.  We 
+plan more testing in the morning.
+
+They are doing a high-level demo this Thursday for Beta Customers just to 
+introduce the module.  They were planning on having more extensive Beta demos 
+for each client starting next week but realize that those may have to 
+postponed further.
+
+We have told them that we would not sign off for Beta testing until we were 
+comfortable that the items that we identified were working.  We need 
+consistent, stable days of testing before I will feel comfortable.

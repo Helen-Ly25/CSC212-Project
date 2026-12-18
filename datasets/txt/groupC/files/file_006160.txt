@@ -1,0 +1,83 @@
+I came, I saw, I viewed.....and now I will eat. Thanks for the update, Grace!
+
+Kate
+
+GRACE RODRIGUEZ
+02/22/2001 05:18 PM
+Las Vegas Delight Hydroponic tomatoes are available for your eating (or 
+viewing?) pleasure -- right by Teri's old desk!
+
+Come and get 'em!
+
+I would like to request information and application materials for your 
+advanced studies program in Bologna, Italy, as well as for Master's Degree 
+study in international relations at Johns Hopkins University. I am interested 
+in applying for the academic year of 2002-2003, but I'd like to gather all 
+the necessary information as soon as possible.
+
+Thank you,
+
+Kate Symes
+2505 NE 32nd Place
+Portland, OR 97212
+
+We'd like to create a daily and monthly trade volume report, similar to the 
+EOL Report we currently use to track both online and brokered trades done in 
+the Portland office each day. The EOL JF tab seems to track the same data we 
+need for a daily volume report; however, it does not display the data in the 
+form we need. 
+
+Under the "Sort By" heading at the bottom of the report, there are two 
+choices - "Deal #" and "Desk." As I run it now, the report displays megawatt 
+volumes and total deals according to desk. We now need to display the data 
+according to delivery point. 
+
+Please call Cara Semperger or myself when you get a moment, and we can fill 
+you in on all the parameters she's looking for in this report. From there I 
+think it should be a pretty simple modification of the query.
+
+Thanks in advance for your help on this.
+
+Kate
+503-464-7486
+
+Cara 
+503-464-3814
+
+ 
+
+You're right, this was an Altra deal that was entered as Prebon. Only one 
+deal.
+
+Thanks,
+Kate
+
+Stephanie Piwetz   11/15/2000 02:41 PM
+
+Kate-
+I have received a Altra Broker Confirmation Letter, but I have no trade in 
+system
+
+Enron Buys  Idaho
+Np 15
+Dec 2000
+121.50
+25mws
+
+Although we do have deal 459637.01  with prebon as broker that fits the deal.
+Are there two deals alike or should the broker be altra on that deal.
+please let me know
+thanks
+stephanie
+
+Here are details of the problem we're having with the Tagg IQ Reports:
+
+Three Mid-Columbia futures trades were executed by Matt Motley, Long Term 
+Southwest Desk, on 2/5, 2/6, and 2/7.
+Trades pulled into Tagg IQ Reports -
+ All three pull into Future Daily Transaction Report (RSX0245F.IQR) 
+ Only two pull into Future Net Position Summary (RXSNSUMF.IQR)
+ All three pull into Tagg Exchange Capture search - transaction IDs are 
+980362/983837/987050
+ All three pulled into Tagg Metacalc (Meta ID 77771 - Post ID 1035917 - Post 
+ID 77880 - Post ID 1037269) until 2/9 - NOW GONE

@@ -1,0 +1,75 @@
+"They know more than me; they've seen it all," said state trader Bernard Barretto, a Navy electronics technician before he got a job at the Power Exchange in 1998.
+
+In their own defense, the traders also said they had virtually no leverage in their early months because power reserves were so depleted that they had to buy no matter the cost.
+
+"Our job was to buy whatever we could buy," former trader Elaine Griffin said. "California was truly a captive market."
+
+Hart says the relative inexperience of his traders hardly matters because they follow strategies devised by higher-ups.
+
+"Do the [traders] go out and start the deal? Yes," Hart said. "Do they cut the final deal? No."
+
+Far from the trading trenches, the governor sees things differently. The trading arms of companies such as Enron far surpass that of the Department of Water Resources, he said.
+
+"These are very sophisticated operations," Davis said. "They have several meteorologists and banks of media people."
+
+To protect taxpayer money from being devoured by these savvy private traders in the early days of California's power-buying binge, state officials turned to a technique called "sleeving." They used Lee's old Long Beach firm, Mieco Inc., and Allegheny Power to camouflage the state's identity as the buyer.
+
+The technique also allowed California to buy power from companies that had questioned whether the state would pay its bills.
+
+Some traders, however, saw through the guise. The volume of energy being bought on the market by Mieco and Allegheny was the tip-off that California had weighed in.
+
+"I knew it, and I'm pretty sure the rest of the traders out there know about it, too," said one trader, who like others, asked not to be named because he still trades power with the state. "But it worked for a while. It helped keep the short-term prices down."
+
+Controversy Over Stock Holdings
+
+The state traders were powerless, however, to protect themselves.
+
+Just as they were settling into their new jobs, and energy prices were falling, the administration was stung by the disclosures that 11 of its traders and consultants owned energy stocks. The governor ordered them to divest the holdings within hours or be fired.
+
+Five were ousted anyway because they had previously bought power for the state from a firm--San Jose-based Calpine Corp.--in which they had owned stock.
+
+The highest-ranking of them was former Sacramento utility executive Richard Ferreira, who was hired on a $500,000 contract in January to negotiate long-term power contracts.
+
+The four others were the veteran Mead and three younger buyers: Herman Leung, Constantine Louie and Peggy Cheng. Elaine Griffin, who had resigned just days before the firings, also held Calpine stock while trading for the state.
+
+Most of the traders, who had worked together at the Power Exchange in Alhambra, said they bought the stock before they went to work for the state and had never been warned that ownership was a problem. They said no one asked if they even held any energy shares.
+
+Mead said traders on his state team--such as Cheng, Leung and Louie--had no ability to influence Calpine's stock price because their purchases of the company's electricity were infrequent and small.
+
+Mead said he had openly touted Calpine stock to his colleagues because he'd made so much money on it. He said his investments of $20,000 in 1999 and $134,000 last fall brought him about $400,000 when he was ordered to sell last month.
+
+"You want to know how I picked Calpine?" he said. "Investor's Business Daily has a system for selecting stocks, and Calpine showed up on its list of stocks with strong potential."
+
+Leung said he rarely dealt with Calpine and bought his $2,000 worth of shares on Jan. 22, while still at the Power Exchange, which had a conflict-of-interest policy barring ownership of energy stock.
+
+"I didn't know I would have an opportunity like this at the time," Leung said of his briefly held state job. "I bought it just because I'm interested in the market all the time. I follow it."
+
+Today, shipped back home from their rented apartments outside Sacramento, the fired traders see themselves as victims of Davis' effort to fend off further criticisms of his handling of the energy crisis.
+
+They bristle at the fact that Davis has not required some of his most influential private advisors to file the kind of disclosure statements that led to their firings.
+
+"The big boys, the ones hiding behind the right not to disclose, those are the ones that ought to be drawing attention," Mead said. "They're the ones who knew how things worked."
+
+___
+Times staff writer Nancy Vogel in Sacramento contributed to this story. 
+For information about reprinting this article, go to <http://www.lats.com/rights/register.htm> 
+
+Jim and Darren,
+
+We relieved Path 15 congestion for HE 7 on Saturday morning.  We flowed 10 mws from Malin to FC345. This resulted in the 10 mw "variance" in the report. I have added deals to Enpower to flatten the report, these deals are only necessary for the sake of the report. The identical variance in the north and south indicates a wheel or load shift. I prefer to not enter these extra deals. Please see me with questions if you do not understand why the report variance exists.
+
+Thanks,
+Bill
+
+Geir,
+
+Avista put in the 100 mw sale at $70 for HE 1.  BPA and CAISO accepted the schedule.
+I have changed enpower deal #727620 (SCL) to a zero for HE 1, and enpower deal #727622 (Avista) to 250 mws from 150 mws for HE 1.
+
+Good work on getting this schedule taken care of.
+Bill
+
+Alan,
+I think you have identified the most pressing issues. Certainly the ability to go long or short into R/T will be important and hopefully the CISO will follow through on its efforts to "strive for simplicity and transparency." Any idea what the penalties for being long or short in R/T might be?  In the CISO's proposal the first two "goals" for the real time market appear to be at odds with each other. Also, I think we should push to rid ourselves of 10-minute dispatch at tie points. I understand the CAISO keeping the ADS in-state but it has not worked at tie-points. Feel free to let me know if you have any questions.
+
+Thanks for the update.

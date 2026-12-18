@@ -1,0 +1,80 @@
+Now, please forward this message to everyone you know...
+
+Thank you for your cooperation......
+
+Okay, now on with the serious stuff.
+
+A number of the antivirus vendors have issued alerts about the
+Liberty virus that allegedly infects PalmOS machines. The
+Trojan is said to come disguised as an update to a legitimate
+Palm application, Gambit Studios LLC's Liberty GameBoy
+emulation software.
+
+However, when executed, the program attempts to delete all
+applications on the Palm. Computer Associates, Symantec and
+Trend Micro all say they're the first to release protection for
+the virus.
+
+For more information on the Palm Liberty virus, see:
+http://www.nwfusion.com/news/2000/0829palmvirus.html
+
+One last thing on the PGP issue we wrote about last week before
+we get to the alerts. Phil Zimmerman, the man behind PGP, has
+issued a response to the problem. Some are claiming the issue
+is the result of a backdoor. Zimmerman explains that this is
+not the case. Read his response at:
+http://www.nwfusion.com/news/2000/0904pgpzimm.html
+
+Today's alerts and patches:
+
+Allaire issues two security bulletins:
+
+Workaround available for administrative interface security
+issue
+
+The Allaire Spectra 1.01 product comes with a utility for
+configuring the Spectra applications and was accidentally
+included in some commercial releases of the product. The tool
+could be used by a malicious user to view sensitive data files
+used for configuring and administering the Spectra system. For
+a workaround:
+http://www.allaire.com/handlers/index.cfm?ID=17372&Method=Full
+
+Patch available for Spectra Container Editor preview-object
+security issue
+
+The Spectra Contain Editor runs objects with no security under
+preview mode. This means an object can invoke any method
+without proper permissions. For more information and to
+download a patch:
+http://www.allaire.com/handlers/index.cfm?ID=15411&Method=Full
+**********
+
+Caldera warns of /tmp file race in faxrunq
+
+According to a Caldera alert, the mgetty package contains a
+number of tools for sending and receiving facsimiles. One of
+the tools, faxrunq, uses a marker file in a world-writable
+directory in an unsecured fashion. This bug allows malicious
+users to clobber files on the system owned by the user invoking
+faxrunq. For new packages:
+ftp://ftp.calderasystems.com/pub/updates/OpenLinux/2.3/current/RPMS/
+**********
+
+Conectiva warns of symlink attack possibility in mgetty
+
+Conectiva is warning its user of a condition in the mgetty
+utility that could allow any files on the system to be
+overwritten. Versions prior to 1.1.22 are affected. For source
+downloads:
+ftp://atualizacoes.conectiva.com.br/4.0/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/4.0es/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/4.1/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/4.2/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/5.0/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/5.1/SRPMS/mgetty-1.1.22-1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/ferramentas/ecommerce/SRPMS/mgetty-1.1.22-
+1cl.src.rpm
+ftp://atualizacoes.conectiva.com.br/ferramentas/graficas/SRPMS/mgetty-1.1.22-1
+cl.src.rpm
+**********

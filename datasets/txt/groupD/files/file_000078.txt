@@ -1,0 +1,74 @@
+Stacey
+
+If you wouldn't mind, have a quick glance over the spreadsheet and see if there is anything I missed that you think should be mentioned. This is for the training class and I was just trying to hit on all the main areas which is not in any particular order right now. It is a general overview, so not too detailed. 
+
+John << File: Risk Presentation.doc >> 
+
+I know of nothing in stage that I use.  I would like to make sure Casey and John both agree with me.
+
+Stacey
+
+Dear All,
+
+	We are going to forever shutdown ( destroy) the EnPower Stage ( pwrtestp ) database in the near future, and would like to confirm if there is anything that should be saved or copied to another database. Please let us know.
+
+	Thanks,
+
+Norman.
+
+Casey and John can get back to you on your specific question re: Canada.  However, I wanted to let you know that our DPR will more than likely not be final until Friday.  Hopefully we can get you all reports then.  We have had to leave the DPR open due to many terminations that are still funneling our way and we are getting the 12-31 data as clean as possible for the estate.
+ 
+Stacey
+
+Stacey,Casey and John
+ 
+Can you guys let me know which books still have deals with Canada?  If so,  are they still in the original files or have they been moved to another book.   As you can see below, the request for the Estate information is begun.   Please let me know if you have any problem getting the liquidations to me sometime today or early tomorrow morning. 
+ 
+John - Do you have a Dpr for 12-31?  If so could you copy it to the report directory.  
+ 
+Let me know if you have any questions, or problems gather this information.
+ 
+Thanks
+Tracy
+ 
+ 
+Tracy Greene
+There are a few things that we need to compile for the Estate.
+ 
+1) Please load your December liquidations into your "flash" database so that I can get a good number for Gas December liquidations.
+ 
+2) TG - need your liquidation file from power risk.
+ 
+3) We need to find out which books have deals with Canada, gas and power.  For the gas books, these deals had to remain in the original book because  risk could not move these to the Gas Price book because of the pricing structure.  TG - for the power books, can you check with Stacey?
+ 
+4) Also, we need to get a list of books, gas & power, that have a gross book balance as of 12/31/2001.
+ 
+Put your lists together in the attached template and send back to me.  Let's try to have this data "rounded" up by tomorrow morning at 10:00 am.  I'm sure that this will not be all the data that is needed, but I'll let you know as soon as I get the requests.
+ 
+thanks for your help
+ 
+ 
+Tracy Irvin
+
+Please let me know your thoughts on the following correspondence.  We are in the process of putting together our integration plan and the interest rate curve is one of our biggest stumbling blocks since the interest rate group will not be going to NEWCO.  As you can see, your name has been volunteered and I need to know what all you will need access to in order to get this curve to the Risk Management groups on a timely (preferably 2:00 p.m.) basis.
+
+Thanks,
+Stacey
+
+FYI....
+Assume Harry Arora will help us out.
+
+John/Louise -
+
+Given that under the current plan, the bank will be trading our interest rate risk,  I doubt we are taking an interest rate trader to Newco.  In order to get the books run we will need an interest rate curve.  
+
+Should I plan on just getting access to Reuters and setting a curve off of LIBOR on my own?
+
+Jeff
+
+Wonder if he knows this?
+
+Stacey
+
+FYI....
+Assume Harry Arora will help us out.

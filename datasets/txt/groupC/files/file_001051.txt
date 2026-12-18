@@ -1,0 +1,77 @@
+Christie Patrick
+04/09/2001 10:39 AM
+Hi Vince and Ken!
+
+Thanks for the opportunity to meet the Rice ALP students--Great group!!!
+
+Regarding the meeting with Steve Kean,  this week looks tough, but I'm trying 
+for a few minutes this afternoon to at least say "hello"--if it happens at 
+all, it will be at 3:30 or 5p today.  I'll let you know Immediately when I 
+can confirm.  Then, we can schedule something for next week when the students 
+can have a more thorough discussion with Steve.
+
+Thanks!!
+
+--Christie.
+
+Paul,
+
+I am sending you modified bullet points. The modifications are in red.
+Apologies for a delay in responding to your messages.
+
+By the way, Power2001 gets only more and more interesting every day.
+
+Vince
+
+Shirley Crenshaw
+05/03/2001 09:39 AM
+Hi everyone.
+
+Please rsvp to me by tomorrow if you will be attending the party on Saturday.
+
+If you plan on attending, please let me know what dish you will bring.
+
+Thanks!
+
+Shirley
+
+Tanya Tamarchenko
+03/21/2001 09:58 AM
+Naveen,
+the "analytical VAR" approach is working for Equity portfolio. 
+It gives us the tool to examine the tails' behavior for this portfolio and 
+calculate "Expected Tail Loss".
+The same should be done for commodities portfolio as well.
+
+Meanwhile, as we discussed, we can give some rough estimates of the losses 
+corresponding to percentiles other than 5th.
+
+Look at the figure below. You can see VAR numbers for 5%, 1%, 0.5% and 0.1% 
+calculated with 
+1) simulations (100 thousand simulations);
+2) analytical VAR (gamma-delta positions representation)
+
+ 1) and 2) are very close because there are not many options in Equity 
+portfolio.
+
+3) simulations (1000 simulations) to calculate 5% VAR. Then in order to 
+approximately estimate VAR for 1%, 0.5% and 0.1%
+I scaled 5% VAR with factors corresponding to normal distribution (for 
+example: Norminv(0.001,0,1)/Norminv(0.05,0,1) for 0.1%).
+The result of such extrapolation in this case is quite good (just 5% 
+different from the correct number). 
+We probably can use such rough estimates of tail for commodities portfolio 
+until we have proper methods implemented. 
+
+Tanya Tamarchenko
+02/28/2001 01:17 PM
+Debbie,
+I am forwarding to you a 2 page document describing implementation of 
+"analytical" VAR in RisktRAC.
+
+Here is why this effort is very important:
+1. We need to calculate VAR for other percentile but 5 (1% or even 0.2% as 
+mentioned by Rick Buy)
+and our simulation model can not handle required number of simulations;
+2. We need to present additional risk measures (such as Mean Tail Loss) to 
+the Board.

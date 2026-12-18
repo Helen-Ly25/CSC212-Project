@@ -1,0 +1,75 @@
+Hoarding capacity.  Using the recent large block sale of capacity on El Paso 
+as an example, several customers expressed concern that the options program 
+would make it easier for a shipper to hoard capacity.  It was not clear why 
+some of the workshop participants thought that the sale of options would 
+create more opportunity for hoarding capacity than already exists.  Perhaps 
+because the option fee is a lesser cost than the transport rate for the 
+underlying capacity, their perception was that options would simply make 
+hoarding cheaper and easier.  TW acknowledged that the potential for 
+withholding capacity from the market is one reason for FERC's current policy 
+against reserving capacity for shippers.  Although TW did not commit to 
+placing any limits on the either the quantity of capacity or options for 
+capacity that any one shipper may own, it is possible that FERC may require 
+TW to do so in a final order.
+
+Our plan is to meet with PG&E and SoCalGas in California the week of 
+September 11 to go over details of the program, and to finalize the FERC 
+filing by mid-September.
+
+FYI.
+	
+	
+
+Fyi
+	
+	
+
+Robert, in response to your question, I don't know who the El Paso tax 
+contact is, but I'll find out & let you know.  Thanks again.
+
+Christine, the "actual fuel usage" provision is probably a material deviation 
+from the tariff, unless we cap the fuel rate at the maximum percentage stated 
+in our tariff.  I have added language to this effect.
+
+If we're using the "actual fuel" language because we anticipate that the fuel 
+usage will exceed the maximum, and therefore we do not wish to cap the 
+percentage at the maximum, we can certainly leave my additional language out 
+and file a summary of the contract.  I do not think such a filing would 
+generate too much unwanted attention from FERC or our shippers.  Let me know.
+
+Christine Stokes
+09/07/2000 09:36 AM
+Let me know if you have any revisions to the provided discount letter.
+
+Note that this contract will only charge ACTUAL FUEL utilized if the Shipper 
+transports along the primary path (Paragraph 2).  Also, Kevin - is $.09 a 
+sufficient TOTAL RATE for alternate deliveries to the California Border?  I 
+think by fixing the rate like this we are leaving a lot of money behind.  We 
+could put wording in the contact that each month the alternate rate to 
+California will be set by Transwestern.  We have, a long time ago, used this 
+language and it forces the shipper to call TK for the appropriate montly rate 
+quote.  If fact, Richardson Products has this arrangement.   Let me know your 
+thoughts.
+
+Elizabeth, Jeff forwarded me your questions about capacity options.  I've 
+answered them to the extent they involve legal/regulatory issues.  If you 
+need anything further please don't hesitate to call.
+
+?  Can a new shipper who enters into an FTS-1 contract with zero MDQ in order 
+to purchase a shipper call option or sell a transporter put option be 
+allowed, prior to the exercise date, to transfer the underlying option rights 
+by permanently releasing this contract?    YES.
+
+?   Will we be required to report these contracts with zero MDQ on the Index 
+of Customers and/or the Transactional Report?  YES.
+
+? Can the releasing shipper permanently release a portion of his existing MDQ 
+and choose to keep or transfer the option rights?   YES.  The shipper could 
+even release all of its MDQ (reducing it to zero) and keep its option rights.
+
+? How is it determined whether a contract with an option amendment is within 
+the min/max tariff rate or needs to be filed as a negotiated rate?  The 
+option fee is converted to a per-Dth, per day rate and added to the transport 
+rate.  If the total exceeds the maximum tariff rate, it's "negotiated".  
+Otherwise, our position is that it's not negotiated.  We are not 100% 
+positive that FERC will agree with us on this issue.

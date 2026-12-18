@@ -1,0 +1,76 @@
+Anne, 
+
+What was this converation about?  Let me know what they wanted.
+
+Thanks,
+Mike
+
+We need to talk about the contract language for Holly Sugar.  Please see Kim 
+Ward about some of the language we have used for full-req customers on PG&E.
+
+Thanks,
+Mike
+
+Please call me.  I believe I ordered a bloomberg machine only.  Does it some 
+with its own operating system or is it offered through the network?  Please 
+let me know before coming to install.  I already have two computers.
+
+Thanks,
+Mike
+
+We now have a PG&E topock basis product on EOL.  The curve is currenlty 
+mapped to Socal with the differential to Socal being calculated in the 
+physical index curve.  Let's work on setting up this curve on Tuesday so that 
+it shows the accurate value for fin deals.  We can have the curve calc off of 
+a discount to citygate in Keith's spreadsheet.
+
+Mike
+
+Anne,
+
+Can we add PG&E Topock and Mojave Topock index points to the NCD locations?  
+I think we discussed that they can't be added because of their association 
+with Socal curves.  Let me know.
+
+Also, can we add the new rockies index locations to the NCD sheet?  It would 
+be nice to see these locations broken out in detail.
+
+Mike
+
+We need to make certain that the transport  for Pasdena is booked properly in 
+sitara.  I am taking a flash to actual hit on P&L because of our inability to 
+book this deal properly.  I need the transport booked in sitara at index to 
+index, and then book the fixed cost payed to Pasadena in an index minus sale 
+to them at the border.  Please run a minibook of the transaction thru the 
+remaining term and let me review it.  Please let me know when this has been 
+fixed.  
+
+Kim, what is the cost of the transport for the month of May?  Did we roll the 
+cost from April?  Also, did we change the index in the San Juan to Inside 
+Ferc?
+
+Thanks, 
+
+Mike
+
+Jay, what are we doing with questar positions?  Are you managing this index 
+point? I have an April position and Mark Whitt is working on a term deal.
+
+Thanks,
+Mike
+
+Please write up a ticket transferring my CIG and WIC April physical positions 
+to IM denver.  I will be selling CIG index to Jay at CIG index flat and 
+buying the 2000/d at CIG index minus .03.  Also, run a report of all my term 
+index positions at CIG and WIC for the summer, so that we can transfer these 
+to Jay as well.
+
+Thanks,
+Mike
+
+The Rockies index language looks good.  We need to separate the southern 
+border PG&E trades from the southern border socal and Socal trades.  All 
+Socal trades (except KRS, which we have none at this time) go under Socal and 
+southern border - socal wacogs, while the PG&E topock/southern border - PG&E 
+trades go under the Southern border, PG&E wacog.  Please make the change to 
+the sheet and forward a copy to me before emailing.

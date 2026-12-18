@@ -1,0 +1,79 @@
+James,
+
+I hall appreciate a copy of  "A Brief History of the Future."
+
+Vince Kaminski
+Enron
+
+Mr. Vincent J. Kaminski 
+Managing Director 
+Dear Mr. Kaminski: 
+
+In response to client requests we are pleased to provide "A Brief History of 
+the Future," by CERA's Julian West. 
+
+TO REQUEST YOUR COMPLIMENTARY COPY OF THIS REPORT, PLEASE REPLY TO THIS 
+MESSAGE.? We will forward an electronic (PDF) copy to you via email.
+
+The report is based on Julian's remarks at the E-Business workshop at 
+CERAWeek2000 in which your participation was appreciated.? It lays out a 
+framework and identifies the key strategic challenges of e-business and 
+energy, as well as our approach in the "E-Squared: Energy and E-Business" 
+retainer service.? The "E-Squared" service is now up and running, and we hope 
+that you will consider enrolling to receive our on-going research.
+
+Our next major event, the E-Business Summit, a senior level gathering 
+including strategy presentations and discussions, will take place on June 26 
+(evening) through 28th at the Sonesta Hotel in Cambridge, Massachusetts.
+
+This outstanding program includes presentations by Clayton Christensen (of 
+"Innovator's Dilemma" fame); Dan Yergin, Joe Stanislaw and Julian West of 
+CERA; Andy Lippman of MIT's Media Lab; Susan DeSanti of the FTC; and others.? 
+Participation is limited.
+
+For more details or to enroll in the Summit and/or the E-Squared retainer 
+service, please visit http://www.cera.com/offerings/ret/e2/ .
+
+Please feel free to contact me, or my colleague Tim Fitzgerald at 
+617-441-2679; email to tfitzgerald@cera.com if you have any questions or 
+further considerations
+
+Sincerely, 
+
+James Rosenfield 
+Executive Vice President 
+
+***************************************************************** 
+Our relationship with you is very important to us.? If you wish not to 
+receive future e-mail notifications, please send a reply to this message with 
+"DoNotEmail" as the subject of your message. ( 
+mailto:info@cera.com?subject=DoNotEmail ) 
+
+***************************************************************** 
+
+Dear Vince,
+
+Attached please find an updated resume of mine.
+
+I have been continuing my research in the area of pricing, risk management
+and asset management of power industry.  It seems to me that the framework I
+have been working on does allow addressing some fundamental issues and
+allows describing the salient features of power markets.  I feel a brief
+info may inform you what have I been up to.
+
+Conceptually speaking, my approach relies on the understudying that the
+absence of cash and carry implies non-hedgibility of the most fundamental
+building blocks of power market - forward contracts of hourly duration.
+This clearly demands a risk premium embedded in power prices.  I have been
+able to develop a machinery to capture this risk premium, and calculate its
+impact on pricing of other products.  In particular, the method allows
+consistent generation of hourly forward curve (per each geographic region),
+hence generation of forward curves of longer duration.  It provides us not
+only with forward curves, but also their physical (not risk-neutral)
+distribution.  It also allows one to analyze the sensitivity of the forward
+curve with respect to the volumetric risk.  As a fundamental  input ,  I
+consider the ratio of properly compounded generation output (load) and the
+corresponding maximum available generation supply.  The first one is well
+observable and forecastable due to its stationarity.  The second one  is
+defined by the first one and the generation and transmission profile of the
+region.  Much of the required information is in the public domain.

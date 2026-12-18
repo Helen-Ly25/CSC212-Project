@@ -1,0 +1,75 @@
+Tana - I understand that a new product needs to be added to the Meta-Calc 
+Report.  Please advise.
+
+Thank you,
+Susan Trevino
+3-1462
+
+Enron Canada has a Master Agreement [ECT form, non ISDA] in place with Energy 
+West Incorporated (which ENA could trade under per the Services Agreement 
+with ECC covering financial trades only).  Per my conversation a second ago 
+with Credit, Energy West Incorporated and Energy West Resources are not 
+showing up in their records as being one and the same corporation.  Sounds to 
+me you need to call Credit for approval.  If we do not have a master, they 
+would have to get Credit approval to do a trade w/o a master in place.
+
+	John Malowney
+	10/09/2000 04:18 PM
+		 
+Tana, I am attempting to put together a "spark spread" with Energy West 
+Resources (AKA Energy West).  EPMI has a master in place with Energy West 
+Resources Inc. their current and correct business name.   I understand we 
+have an ISDA in place with Energy West Incorporated who is one and the 
+same.   In addition to credit concerns, is there any problem doing a 
+financial transaction with Energy West Resources Inc. under the name on the 
+ISDA of Energy West Incorporated ?
+
+See email below to John.
+	Tana Jones
+	10/09/2000 04:35 PM
+		
+Enron Canada has a Master Agreement [ECT form, non ISDA] in place with Energy 
+West Incorporated (which ENA could trade under per the Services Agreement 
+with ECC covering financial trades only).  Per my conversation a second ago 
+with Credit, Energy West Incorporated and Energy West Resources are not 
+showing up in their records as being one and the same corporation.  Sounds to 
+me you need to call Credit for approval.  If we do not have a master, they 
+would have to get Credit approval to do a trade w/o a master in place.
+
+	John Malowney
+	10/09/2000 04:18 PM
+		 
+Tana, I am attempting to put together a "spark spread" with Energy West 
+Resources (AKA Energy West).  EPMI has a master in place with Energy West 
+Resources Inc. their current and correct business name.   I understand we 
+have an ISDA in place with Energy West Incorporated who is one and the 
+same.   In addition to credit concerns, is there any problem doing a 
+financial transaction with Energy West Resources Inc. under the name on the 
+ISDA of Energy West Incorporated ?
+
+Sounds good to me!
+
+	Lisa Lees
+	10/09/2000 05:39 PM
+		 
+It appears that all we need to do for these new product types is copy 
+customer profiles from US HeatingOil2Fin Swap and US UNL Gas Fin Swap.  
+Unless I hear back from any of you before 10:00 a.m. Tuesday, 10/10, we'll 
+just copy the profiles.  Sorry for the short notice.
+
+	
+	                           
+	
+
+Your review and approval of the following product type in the EOL Datamanager 
+is needed (for directions on approval , please see steps for approval at the 
+bottom of this e-mail).    
+
+These will be for existing spread products that are under the existing 
+product type : US HeatingOil2 Fin Swap and US UNL Gas Fin Swap they need to 
+be split up for sigma factor purposes. 
+
+Product Type #1   US HeatingOil2 FIN Spread
+Product Type #2   US UNL Gas Fin Spread
+==============================================================================
+=====

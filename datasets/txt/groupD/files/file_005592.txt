@@ -1,0 +1,77 @@
+12- Estimating volatility functions for  multi-factor forward curve model from
+market option prices
+
+13- pricing swing option in multi factor model  using tree for exercise 
+strategy
+
+14- comparison of VaR methodoligies applied to the  same energy derivativ
+portfolio.
+
+VKaminski@aol.com on 05/14/2000 08:03:36 PM
+Content-transfer-encoding: quoted-printable
+Return-Path: <Vince.J.Kaminski@enron.com>
+Received: from  rly-za05.mx.aol.com (rly-za05.mail.aol.com [172.31.36.101]) 
+by air-za03.mail.aol.com (v70.20) with ESMTP; Fri, 21 Apr 2000 17:48:23 -0400
+Received: from  postmaster.enron.com (outbound5.enron.com [192.152.140.9]) by 
+rly-za05.mx.aol.com (v71.10) with ESMTP; Fri, 21 Apr 2000 17:48:03 -0400
+Received: from mailman.enron.com (mailman.enron.com [192.168.189.66]) by 
+postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id QAA14355 for 
+<vkaminski@aol.com>; Fri, 21 Apr 2000 16:48:02 -0500 (CDT)
+Received: from dserv1.ect.enron.com (dserv1.ect.enron.com [172.16.1.37]) by 
+mailman.enron.com (8.8.8/8.8.8/corp-1.03) with ESMTP id QAA06854 for 
+<vkaminski@aol.com>; Fri, 21 Apr 2000 16:47:59 -0500 (CDT)
+Received: from notes.ect.enron.com (ecthou_gt2.corp.enron.com [172.16.4.33]) 
+by dserv1.ect.enron.com (8.8.8/8.8.8) with SMTP id QAA19444 for 
+<vkaminski@aol.com>; Fri, 21 Apr 2000 16:48:02 -0500 (CDT)
+Received: by notes.ect.enron.com(Lotus SMTP MTA v4.6.5  (863.2 5-20-1999))  
+id 862568C8.0077C120 ; Fri, 21 Apr 2000 16:48:02 -0500
+X-Lotus-FromDomain: ECT
+
+Please respond to "Chris Strickland" <chris@lacima.co.uk>
+
+Hi Vince,
+
+I was wondering how the chapter of the book is coming along??! Do you want  me
+to make 'noise' tomorrow or to leave you until after Easter?
+
+Until then, I wanted to discuss with you an idea  that Les and I have been
+throwing around concerning writing a series of articles  for Risk's 'Energy 
+and
+Power Risk Management'. We would like to propose to  them?that we would write 
+an
+article a month, covering practical issues  dealing with energy modelling and
+energy derivative pricing and risk management.  The articles would be based 
+upon
+sections of the book so as to promote the book,  and to reduce the effort/time
+involved by using?already produced material.  We would like to cover some very
+practical topics, but we?won't be giving  too much away as the articles are 
+only
+1 or 2 pages long.
+
+Each article would be of?the  form;
+
+- introduce?the concept
+- give an example using real data
+- discuss the problem with a case study
+- provide a discussion
+- sum up
+
+I've included a list of potential articles at the  end of this e-mail. For
+example, for the first one,  "Estimation of mean reversion in spot energy
+prices", we would introduce  the concept of mean reversion,?show a graph of an
+equity index and an  energy price?for illustration of our point, estimate the
+parameter for a  series of energies over a number of seasons, and finally,
+discuss the  results.
+
+We?are wondering if you would like to be  involved in this project? Your
+involvement needn't take much time (although it  is up to you). The kind of
+input we are hoping for (again, this is up to you) is  that you?would?review 
+the
+list of articles and  provide?suggestions of additions or deletions, suggest
+reasonable data sets  or case studies to work with on each article, and then 
+to
+run your eye over  "near finished" articles, which?we would supply to you for
+your?practical experience?input.? Would something like this  interest you? If 
+it
+did, we would try to sell Risk on making it a regular  monthly "feature" of
+EPRM, authored by all three of us.

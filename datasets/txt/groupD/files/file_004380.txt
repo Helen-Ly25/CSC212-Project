@@ -1,0 +1,111 @@
+t=20
+in the good faith opinion of the Non-Defaulting Party certain of such=20
+Transactions may not be closed out and liquidated under applicable law) at=
+=20
+any time and from time to time, and shall calculate, in a commercially=20
+reasonable manner, a Settlement Amount for each Firm Transaction(s) as of t=
+he=20
+time of its termination or as soon thereafter as is reasonably practicable=
+=20
+and shall net such Settlement Amount(s) in the manner provided for in Secti=
+on=20
+10.2.2.  This remedy of liquidation and termination shall not be available=
+=20
+when a party hereto fails to deliver or receive Gas due under a Firm=20
+Transaction, the exclusive remedy for which is set forth in Section 3.
+=20
+10.2.1=01&Settlement Amount(s)=018 shall mean, with respect to a Firm Trans=
+action=20
+and the Non-Defaulting Party, the losses and costs (or gains), expressed in=
+=20
+U.S. Dollars, which the Non-Defaulting Party incurs as a result of the=20
+liquidation, including, but not limited to, losses and costs (or gains) bas=
+ed=20
+upon the then current replacement value of such Firm Transaction together=
+=20
+with, at the Non-Defaulting Party=01,s option, but without duplication, all=
+=20
+losses and costs which the Non-Defaulting Party incurs as a result of=20
+maintaining, terminating, obtaining or re-establishing any hedge or related=
+=20
+trading positions.  The Settlement Amount shall be due to or from the=20
+Non-Defaulting Party as appropriate.
+=20
+10.2.2The Non-Defaulting Party shall set off (i) all such Settlement Amount=
+s=20
+that are due to the Defaulting Party, plus (at the Non-Defaulting Party=01,=
+s=20
+election) any or all other amounts due to the Defaulting Party under the=20
+Contract against (ii) all such Settlement Amounts that are due to the=20
+Non-Defaulting Party, plus (at the Non-Defaulting Party=01,s election) any =
+or=20
+all other amounts due to the Non-Defaulting Party under the Contract, so th=
+at=20
+all such amounts shall be netted to a single liquidated amount payable by o=
+ne=20
+party to the other.  A party with a payment obligation shall pay such amoun=
+t=20
+to the other party within one (1) Business Day of such netting.
+=20
+10.2.3 If an event of Default occurs, notwithstanding any contrary provisio=
+n=20
+of this Section 10.2, where a Default specified in Section 10.1(i) or (ii) =
+is=20
+governed by a system of laws which does not permit the liquidation of=20
+Transactions to take place on or after the occurrence of the relevant Defau=
+lt=20
+in accordance with the terms of this Section 10.2, the liquidation of all=
+=20
+outstanding Transactions shall automatically and without any notification=
+=20
+requirements take place at a time immediately preceding the occurrence of=
+=20
+such Default.
+=20
+10.3       Set Off of Accounts.  If a Default occurs, as an alternative to=
+=20
+its rights under Section 10.2 and without prejudice to exercise of its righ=
+ts=20
+under Section 10.2 at any time, the Non-Defaulting Party may from time to=
+=20
+time set off any or all amounts which the Defaulting Party owes to the=20
+Non-Defaulting Party (whether under this Contract or otherwise and whether =
+or=20
+not then due) against any or all amounts which it owes to the Defaulting=20
+Party (whether under this Contract or under any other agreements between th=
+e=20
+parties and whether or not then due).=20
+=20
+10.4            Collateral Requirement/Termination Payment Threshold.  If a=
+t=20
+any time and from time to time during the term of this Contract (and=20
+notwithstanding whether an Event of Default has occurred) the Settlement=20
+Amount that would be owed to a party in respect of all Transactions then=20
+outstanding should exceed the Posting Party's Termination Payment Threshold=
+,=20
+such party (=01&Beneficiary Party=018), on any Business Day, may request th=
+e other=20
+party (=01&Posting Party=018) to deliver Eligible Collateral in an amount a=
+t least=20
+equal to the Settlement Amount in excess of the Termination Payment Thresho=
+ld=20
+(rounding upwards for any fractional amount in increments equal to the=20
+Rounding Amount).  Eligible Collateral must be delivered within two (2)=20
+Business Days of the date of such notice provided that notice be given befo=
+re=20
+12:00 Noon Central Time.  On any Business Day (but no more frequently than=
+=20
+weekly with respect to Letters of Credit and daily with respect to cash), t=
+he=20
+Posting Party, at its sole cost, may request that such Eligible Collateral =
+be=20
+reduced correspondingly to the amount of such excess Settlement Amount=20
+(rounding downward for any fractional amount in increments equal to the=20
+Rounding Amount).   =20
+=20
+10.5            Security.  In order to secure all payment obligations of=20
+Counterparty to Company hereunder, Counterparty shall cause its Guarantor t=
+o=20
+execute and deliver to Company the Guaranty Agreement substantially in the=
+=20
+form attached as EXHIBIT =01&C=018.  In order to secure all payment obligat=

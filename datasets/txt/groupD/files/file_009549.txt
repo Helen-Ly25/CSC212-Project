@@ -1,0 +1,76 @@
+Judy
+3-9584
+
+Here's a draft of a termination letter.  I'd be happy to see what everyone 
+thinks before we use it.  For instance, what tone are we aiming for?  If we 
+want to be all legal and hard-nosed, I can throw in ETA section references, 
+etc. or if we want to be softer we can emphasize other trading opportunities 
+within Enron and possibly explain our reasons for the termination.
+
+Let me know what you think.
+
+Just a couple of comments and questions:
+
+Is it appropriate to refer to these as "US" transactions since the prices are 
+clearly from outside the US?  I recognize that ENA is the counterparty but I 
+think this may be confusing to our customers.
+
+The term Business Day should be capitalized (it's defined in the GTC) [but 
+it's defined with reference to NY & Houston banks being open - does that work 
+for pulp transactions?].
+
+I'm not thrilled with the language for the last ten days of the contract 
+period on the Pulpex description - is that what we use for current 
+confirmations?
+
+In the definition of the Index for the Finnish product, the word "relevent" 
+should be deleted.
+
+Dale Neuner on 01/25/2000 03:45:55 PM
+Mark
+
+We have created two new Pulp Products, on based on the PIX, one the Pulpex. 
+PLease review and offer comments/approval.
+
+I glanced at the power product description (what I could see of it) - Is it 
+definately a physical transaction?  where does the power get delivered?  If 
+it really is physical, I'll need to get one of the power trading lawyers to 
+look it over.
+
+Dale Neuner on 01/25/2000 02:30:10 PM
+Two new Product Types have been created and require approval. In the 
+DataManager you will find:
+
+US Jet Kero Fin Swap - which you will find in Partialy Approved
+
+and
+
+US West Power Phy Spd - which you will find in Awaiting Approval.
+
+The automated e-mail function associated with the notification of parties 
+when a Product Type is created or approved is not functioning, and we are 
+working to have the problem fixed. In the interim, please approve the Product 
+Types and send me an e-mail when you are done.
+
+As you would expect the respective commercial areas are eager to have these 
+Product Types availabble for trading.
+
+Dale
+3-9746
+
+Here's one.
+Derek Davies
+01/25/2000 12:30 PM
+Mark,
+
+As promised, here is the draft from Talisman.
+
+Derek
+
+ <<EnronOnline 00 1 21 al amended by js1.doc>>  <<BL to Derek 00 1 24.doc>>
+
+Derek - clean re-draft and blackline to your original e-mail document of the
+EnronOnline Agmt.
+
+ - EnronOnline 00 1 21 al amended by js1.doc
+ - BL to Derek 00 1 24.doc

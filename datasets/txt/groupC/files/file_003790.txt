@@ -1,0 +1,85 @@
+Attached below is our memorandum setting forth an analysis of our
+conclusions with respect to the three-way exposure reducing trade we
+discussed with you last week.
+
+(See attached file: Three-Way Trade -- Analysis.doc)
+==============================================================================
+NOTE:  The information in this email is confidential and may be legally 
+privileged.  If you are not the intended recipient, you must not read, use or 
+disseminate the information.  Although this email and any attachments are 
+believed to be free of any virus or other defect
+that might affect any computer system into which it is received and opened, 
+it is the responsibility of the recipient to ensure that it is virus free and 
+no responsibility is accepted by Cadwalader, Wickersham
+& Taft for any loss or damage arising in any way from its use.
+
+==============================================================================
+
+ - Three-Way Trade -- Analysis.doc
+
+David 
+
+Could you work with Joe Wagner on this.  thanks
+
+	Janice R Moore
+	12/20/2000 03:37 PM
+		 
+Further to my voicemail -- this is the deal to cover Laura Podurgiel's short 
+for cal 01.
+Regards,
+Janice
+
+EB3861
+	Joseph Wagner@ENRON
+	12/20/2000 03:10 PM
+		 
+Janice,
+
+Another high priority deal.  The attached proposal is for Western Resources 
+in order to cover a short position we have in SPP.  Noone will sell us FLD so 
+we are agreeing to a system firm deal with one catch.  Western Resources will 
+put in reserve 20-25% of the total deal value in an account.  They will then 
+reimburse us  up to the amount in reserve, if they cut us.  I have tried to 
+lay out as muck detail in the attachment as possible.  This deal would need 
+to be closed by Jan 1.  Let me know if we need to meet on this and I will get 
+someone from the desk to come along.  I will call you to follow up on this.  
+Thanks.
+
+-Joe
+
+  
+
+	Tim Belden
+	07/13/2000 02:32 PM
+		
+Calling brokers to find out what prices would have been is an impossible 
+task.  I agree with your assessment.  Unfortunately, caps are not disruptions 
+but have become a normal course of business.
+
+EPMI is entering into more and more transactions that are settled against a 
+floating, published index price.  Our physical contract does not currently 
+provide for what happens if the published source is not available or is 
+otherwise materially changed. Under ISDA for financial trading,  this is 
+addressed as a Market Disruption Event (MDE).  Under ENA's standard contract 
+for financial trading, there is included as a MDE "the imposition of trading 
+limits on the range within which the price of the commodity may fluctuate".  
+What this may mean is that if a cap is imposed on power prices, then in lieu 
+of using the capped price to determine the floating price, you would be 
+required (under ISDA) to eventually get brokers to determine what the price 
+would have been without the cap.
+
+I want to add language to our physical contracts that addresses material 
+changes/disappearance of the published prices that would mirror the financial 
+trading terms and doubt whether we would want to make the imposition of a cap 
+on power prices a MDE.  If you treat the imposition of a cap (say in CA of 
+prices to $500 or in NEPOOL to $1,000) as a MDE, then we would be required to 
+secure quotes as to what the price would have been without the cap each time 
+that a pricing date trades at the cap level.   This only seems fraught with 
+litigation risk to me.  Alternatively, if caps are not deemed a MDE, then you 
+would always settle against the published prices, even if they are 
+"artificially" determined after the trade was entered into.  While caps are 
+not appealing, I think it would be better to not have the imposition of caps 
+be considered a MDE.  I have spoken with the financial trading group and they 
+will follow our lead on this.  So, depending upon what you both think, we 
+will make sure that financial and physical power are treated the same on this 
+issue.

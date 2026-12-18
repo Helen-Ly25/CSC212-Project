@@ -1,0 +1,77 @@
+I had to order a set of the ISDA Japanese documents for John Viverito, who 
+will be leaving for Japan soon, so if anyone needs a copy I have them.  Also, 
+London sent me a copy of the Amsterdam Power Exchange Rules, which I don't 
+think anyone will need, but if you do, I have those too.
+
+All:  Attached are Bob's comments.  I have not yet reviewed but will do so=
+=20
+shortly.  We're making progress on the masters.  And it will be important t=
+o=20
+track ALL EQUITY CONFIRMATIONS.  I would appreciate your advising me whenev=
+er=20
+Enron Corp. transacts derivatives/forwards, whether in the name of Enron=20
+Corp. or ENA, on a timely basis.  This will obvioiusly eliminate delays in=
+=20
+reviewing the language and will make it easier to speak with both Rex and=
+=20
+Bob.  Thanks.  Sara
+=09@; Bob <RBaird@velaw.com>
+=09Sent by: @; Rebecca <rmatthews@velaw.com>
+=0906/20/2000 09:12 AM
+=09=09=20
+
+Sara:
+
+    As promised, this email discusses the securities laws issues involved
+with equity derivatives, I
+then make a few observations about the relationship between the securities
+and commodities laws, and I
+then makes some comments on the confirmations you sent me (both securities
+laws comments and other
+comments.
+
+The principal securities laws issues relate to the fact that the equity
+derivative itself is a security and to the
+issue of whether and to what extent a counterparty=01,s activities in
+establishing or unwinding a hedge are
+attributable to the issuer.  When Enron enters into a derivative and the
+counterparty goes out into the
+market to make a purchase, is that purchase attributable to Enron?  When it
+unwinds its hedge by making
+a sale, is the counterparty=01,s sale attributable to Enron and therefore
+required to be registered?  Here are
+the principal issues:
+
+1)  Rule 10b-5.  When Enron enters into a derivative, it must be sure it
+does
+not have undisclosed
+material inside information regarding its affairs.  It is my understanding
+that the traders are
+supposed to check with Rex Rogers on the issue of whether Enron possesses
+such information.
+Although it could discharge its obligations under Rule 10b-5 by disclosing
+the information to the
+counterparty, that would probably be unacceptable since the counterparty
+would then be in
+possession of material inside information and could not engage in a market
+transaction to hedge.
+Thus, each time it enters into an equity derivative in its own stock, Enron
+must be confident that
+the public has available to it all material information regarding Enron.
+
+2)  Rule 10b-18.  This rule permits issuers and persons acting in concert
+with issuers to repurchase
+the issuer=01,s  shares under a =01&safe harbor=018 that says in effect tha=
+t if
+purchases are made pursuant
+to the rule they won=01,t be deemed to be manipulative by reason of the tim=
+ing
+and amounts of the
+bids or purchases.  It is typical for an issuer to require its counterparty
+to make purchases
+pursuant to the rule.  Sometimes this is a contractual undertaking in the
+confirmation, and in
+some cases the issuer will simply obtain an oral commitment from the
+counterparty to engage in
+its hedges pursuant to the rule.  Obviously, it is better to have it in
+writing.

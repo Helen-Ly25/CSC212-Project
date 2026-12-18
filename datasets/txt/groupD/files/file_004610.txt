@@ -1,0 +1,74 @@
+How does 2 PM on Thursday, November 15, sound?
+
+Mike-
+	I will need to rechedule as I will be out of town that day.
+What about sometime either 11/15 or 16?
+
+thanks
+Kevin Hyatt
+
+Notice Regarding Privacy and Confidentiality: 
+UBSPaineWebber reserves the right to monitor and 
+review the content of all e-mail communications sent 
+and/or received by its employees.
+
+that's pretty cool stuff.  When I get some money again, I'd like to build a nice layout up in our library or maybe a bigger one in the garage.
+
+ <<Digital Model Trains Help Engineers.htm>>  
+
+Kevin--
+	As we discussed yesterday, Panda Energy International, Inc. and TECO Energy, Inc. (Tampa Electric) have formed a partnership to build, own, and operate a 2300 Mw gas-fired electric generation plant located in Maricopa County, Arizona, southwest of Phoenix.  The partnership may be called "Panda Gila River L.P."
+
+Here are some of the details as we know them:
+	All building/ air permits received, construction has commenced
+	Financing closed 6/04/01 (oversubscribed by 56%)
+	$2.2 bn loan ($1.7bn 5 yr. bullet loan and $500mm equity bridge)
+	Financing led by Citibank and Societe Generale
+	50% of power output sold under long term contracts, 50% on spot market
+
+What we want to know is:
+	How did the banks get comfortable on the financing if only 25% of the gas pipeline transport capacity is under contract? (And right now there is only one pipeline capable of serving the plant's needs)
+How did the banks get comfortable with only 50% of the power output sold under long term contracts?
+
+What happens after the bullet loan comes due-- are the operators taking interest rate risk and hoping to refinance at a lower rate in year 5?
+
+Any information you can provide on the above would be very helpful.  We are scheduled to meet with Panda in Dallas on Tuesday 11/6.
+thanks for the help.
+
+Kevin Hyatt
+713-853-5559
+
+thanks for the update on the Cougar.  I need to try and see him this weekend.
+
+I am trying to get a customer to join us for Friday, he'll be in town Thursday and may stay over.  Let me know if you want robo-duck for tues.
+
+kh
+
+   Estimated annual storage costs are $15mm if my math is correct.  
+
+thanks Buzz, this helps alot.
+kh
+
+To calculate maximum hourly allowable volumes the daily firm volume (Maximum Daily Quantity, or MDQ) in the contract is multiplied by the hourly per cent.  If the per cent is not shown in the contract, then the tariff rate of 6% is used.
+
+Assuming 1000 MDQ, at 6% is:
+
+1000 * .06 = 60 per hour, or a daily rate of 60 * 24 = 1440
+
+So at any time the customer can flow at a rate of 1440 but cannot exceed 1000 for the day.  An individual delivery point cannot usually drastically affect the mainlines, but they can affect smaller laterals.  Consequently, any lateral for this customer would be designed to deliver 1440 per hour.
+
+Shorthand for the daily rate is .06 * 24 = 1.44.     Multiplying any MDQ by 1.44 gets the daily rate, assuming the max hour is at 6%.
+
+Sun Devil: 
+Sonoran Pipeline -  Market intelligence indicated KMI personnel are canvassing the Phoenix market to solicit interest in a new lateral off the proposed Sonoran project.  El Paso Natural Gas is also supposedly contacting their CD customers to verify interest in expanding the Maricopa lateral.
+Marketing -
+	Panda Energy - Meeting scheduled for 11/6 in Dallas to pitch various rate structures.
+	AZ Public Service -  Will schedule next meeting based on Panda response to proposals.
+	
+Preparing detailed supply basin study and Phoenix supply / demand balance for management review.
+El Paso / FERC  - Reviewing comments recently submitted.  Shippers indicate some decision likely from FERC as early as Dec 2001 or as late as March 2002.  
+Copper Eagle Gas Storage - Submitted non-binding bid for 100% of Copper Eagle storage capacity for 10 year term ($15mm/year).
+
+To calculate maximum hourly allowable volumes the daily firm volume (Maximum Daily Quantity, or MDQ) in the contract is multiplied by the hourly per cent.  If the per cent is not shown in the contract, then the tariff rate of 6% is used.
+
+Assuming 1000 MDQ, at 6% is:

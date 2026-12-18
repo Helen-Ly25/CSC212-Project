@@ -1,0 +1,79 @@
+Strong Investments, Inc.
+11624E99
+
+***************************
+If you prefer not to receive e-mail updates from Strong Funds in the
+future, please follow this link:
+http://www.strong-funds.com/strong/Services98/contact/unsub_change.htm?sshackl
+@enron.com
+
+In discussing the Omnibus with outside counsel on a deal, I am not clear that 
+the definition of "Loss" picks up the concept of "Unpaid Amounts."  Arguably 
+it does (although the concept of "Unpaid Amounts" is built into the ECT 
+Master upon which the Omnibus was based for Early Termination for Events of 
+Default but not followed through entirely for Accelerated Termination Date).  
+My guess is that we decided that Omnibus "Loss" pv of economic loss includes 
+both past amounts owed/subsequent valuation.  Can you recall?
+
+Can we schedule a short call on Tuesday to discuss the local Argentine 
+derivatives issue?  I am not free at 10 - 11 am or after 2:30 pm. Houston.  
+Also, have you been able to confirm whether Don is the man in charge in 
+Brazil?  Sara
+
+Great!  I'll call you at 1pm Houston time.  SS
+
+Brent Hendry@ENRON_DEVELOPMENT
+02/01/2000 04:52 AM
+How about 1pm your time?
+
+Sara Shackleton@ECT
+31/01/2000 11:24 PM
+Can we schedule a short call on Tuesday to discuss the local Argentine 
+derivatives issue?  I am not free at 10 - 11 am or after 2:30 pm. Houston.  
+Also, have you been able to confirm whether Don is the man in charge in 
+Brazil?  Sara
+
+Just received this message this very minute.  The draft already went.  Sorry.
+
+You can copy me with a blind copy.  Do not reference this office in any cover 
+letters or emails to the customer.  I will not distribute the copy to the 
+commercial guys here so that I can ensure that all documentation that goes to 
+the customer comes from Houston.  Thanks.
+
+The draft is ready to go but we need one (1) item from credit. Hopefully, 
+this should be resolved within the hour!  Do you want a copy?  SS
+
+Are we any closer to having a draft ready?  The business guys lost an 
+opportunity to trade a couple of weeks ago when power prices shot upward. 
+Prices are now coming back down and they would like to be able to transact 
+soon.
+
+Who is handling the amendment?
+
+Can you give me a little more info on this topic?  Is anyone in Houston 
+involved?  I just want to make certain that we haven't missed anything in the 
+process.  Thanks.  Sara
+
+FYI - I will be out of the office on Feb. 3 and 4.  Let me know if you want 
+to reschedule earlier.  Thanks.  Sara
+
+Per our conversation with Dan F., ENA needs to understand issues related to 
+the distinction between "investor owned utilities" (or "IOUs") and municipal 
+utilities (or "municipals") in connection with derivatives activity.  In the 
+U.S., this distinction enables us to treat IOUs as general corporates.  Thus, 
+we negotiate our standard ISDA Master with an IOU, except that we add an 
+Additional Termination Event to prevent the IOU from taking an adverse stance 
+in its state public utility commission proceedings.  A copy of that 
+Additional Termination Event is attached for your review.  Our approach with 
+respect to municipals is dramatically different.  When negotiating an ISDA 
+Master with municipals, we use a Schedule modeled after the 1992 U.S. 
+Municipal Counterparty Schedule, having additional reps, the added concept of 
+"Incipient Illegality" and an enforceability opinion.  A copy of that 
+Schedule is also attached for your reference.
+
+We would like to understand whether this distinction also exists in Canada, 
+and if so, in all Canadian provinces, and whether there is a distinction when 
+a municipal is an investor in an IOU (as we understand that the government 
+may assist a utility to emerge from bankruptcy).  In that regard, would you 
+recommend that ENA use distinct ISDA Schedules for these types of entities 
+and/or would you recommend specific changes to our format?

@@ -1,0 +1,75 @@
+Thanks,
+Joe
+
+Deutsche Bank has gotten back to me and is vacillating on what they want to 
+do with the Bankers Trust trades.  In particular, they haven't thought 
+through what they want to do with the online trades, don't like on online 
+documentation, and now they think they may want to do a full novation of the 
+trades once they decide how to resolve this.  So, until we hear back from 
+them (they said in about a week), just let the Bankers Trust financial trades 
+and master sit.
+
+Please change these.
+
+   
+
+Errol-
+
+These are still showing Bankers Trust International. Can you please change 
+them back to Bankers Trust.
+
+Thanks.
+
+Errol-
+
+Can you please rebook those two deals back to BT. (QT6916 and QT7116)
+
+Thanks.
+Cheryl Johnson@ENRON
+02/27/2001 04:49 PM
+Done-OK per Credit who gave instructions to suspend.
+
+Jason Moore@ECT
+02/27/2001 11:25 AM
+It looks like Bankers Trust Company (CP# 27) needs to be unsuspended.
+
+Jason Moore
+
+	
+	
+
+Jason,
+
+Per the below notice from Legal.  "Bankers Trust" is still a valid Trading 
+entity, and we should continue to book Trades to this Entity.  Can you please 
+change GCP from "Suspended" to "Active".
+
+Thanks,
+Joe
+
+Deutsche Bank has gotten back to me and is vacillating on what they want to 
+do with the Bankers Trust trades.  In particular, they haven't thought 
+through what they want to do with the online trades, don't like on online 
+documentation, and now they think they may want to do a full novation of the 
+trades once they decide how to resolve this.  So, until we hear back from 
+them (they said in about a week), just let the Bankers Trust financial trades 
+and master sit.
+
+They look good.
+
+Errol
+
+Tara Sweitzer@ECT
+03/01/2001 09:23 AM
+Errol,
+
+I need your assistance again regarding these test future spreads.  Could you 
+take a look the transaction numbers listed below and let me know how they 
+look.  You can find these test deals in Tagg Stage.  The price was .04.  
+Thanks TARA
+
+QS5877
+QS5878
+
+QS5895
+QS5896

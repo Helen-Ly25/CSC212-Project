@@ -1,0 +1,75 @@
+Jay
+
+The meeting with IHS Energy representatives will take place tomorrow from 10:30 to 1:30 in EB3321
+It will probably take a while to set up the equipment, I would think the actual presentation will start about 11:30.
+Please let me know if you will be able to attend.
+
+Catalina Cardenas
+Analyst
+
+That looks pretty good.  It looks like there are a few outliers on the graphs, but overall it looks really good.  Go ahead and do whatever else you think you should do.  This load should be very temperature sensitive and there should be no linepack or anything else in this load information.
+
+Thanks,
+
+Jay
+
+Hi Jay,
+
+I just ran regression on HDD and CDD and it shows me 92% correlation. I just wanted to check with you first before I do any more sophisticated stuff.
+Let me know what you think about the regression.
+
+Thanks
+
+Dipak
+
+ << File: citizens load-jay.xls >> 
+
+That looks good Torrey.  When will it be placed in production?
+
+Thanks,
+
+Jay
+
+fyi...
+Hello Torrey,
+	I examined past CIG deals and made code changes to allow default meter 991764500 when Enron sells physical gas.  Assuming deals continue to be sent as before, I have results of sample deals production which I tested with; see below.  Please test the changes at your earliest convenient.  Thanks.
+
+file://o:/_dropbox/sitara/CIG_buy_sell.doc
+
+Dat Truong x 63015
+
+Hi Dat,
+
+As per Jay's request, is it possible to set the SITARA bridge to attach the following two default meter numbers to CIG Mainline deals, depending on whether they are buys or sales (from Enron's perspective)?
+
+Essentially, any deal in which Enron is the seller and the location is at Pipe "CIG" and trade zone "CENTRAL" should have a default meter number of 991764500, while any deal in which Enron is the buyer at the same location should go to meter number UNA-516938.
+
+Since the EOL mapping tables can only support one meter number per location, it would be necessary to set this logic up in the SITARA bridge itself. Is this doable from your end?
+
+Torrey
+
+I would like to have all sales of CIG Mainline next day physical gas to bridge over to Sitara under the following meter location:
+
+CIG/Mainline/991764500
+
+and all buys to 
+
+CIG/Mainline/UNA-516938
+
+Please let me know what effects (if any) this will have on the bridging process, Sitara, and confirmations.
+
+Thank you,
+
+Jay Reitmeyer
+713-853-3536
+
+great job...i am impressed.
+
+I got everything hooked up , I guess.  You need to straighten out the cords
+this weekend.
+
+I would guess that Paul will lose his job within the next few weeks...but that should not leave the walls of your house.  I think I am ok if I want to stay.  It is really a scary situation and this is what I get for corporate lifestyle I guess.  We probably won't know the full effects for several more months, but I think that a lot of people will get laid off before Christmas.
+
+Gald to hear that Mom and Dad made it ok.  Hope y'all are having fun together.  
+
+How are you feeling?  I have not talked to you since your wonderful phone call.  I heard you were going through some pretty bad morning sickness but that things were better now.  I am praying that from here on out you have a safe and healthy pregnancy.  Really try to enjoy it.  Let me know how you are doing and what you need or need for the baby.  However, I am not available to go pick up ice cream and a pickle at 2am, that is W.R.'s job.  I have already done that.

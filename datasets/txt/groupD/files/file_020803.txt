@@ -1,0 +1,74 @@
+I had to leave early yesterday, but I was able to get in touch with John to
+follow-up with your page.  See response below and feel free to provide a
+specific example for us to research.  Thanks
+
+Keoni Almeida
+California Independent System Operator
+phone: 916/608-7053
+pager:  916/814-7352
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+
+Pamela,
+	Where do you get the numbers for the EEMC tab? Here are the stages of the process that I currently know about:
+	
+		1) EES sends the schedule  file to the EPMI server
+		2) Calf. schedulers pull EES schedules into their portfolio and submit the information to the ISO.
+		3) ISO sends back Day Ahead Finals (Changes could occur with EES original schedule)
+		4) ISO Sends back Hour Ahead Finals (Changes could occur with EES schedule from the Day Ahead Market)
+
+	As you can see, there is quite a few places that changes can occur to an EES schedule in the course of a day. So I am trying to follow the information flow on both the EES side and the EPMI side. If the only schedule you see is the one that is originally sent to the  EPMI server, then I can see where we have the potential to have many unexplained variances. If this is the case, this may be nothing more than providing you with the incremental information that is provided by the ISO during the course of a given day. Just update me on your process flow, and I will keep this issue moving along until completion.
+
+								Thanks
+								  Chris
+
+Chris,  the spreadsheet below contains the HA_Finals that you send to me(EPMI) as well as the scheduled volumes sent from the scheduling group(EES).  The volumes on the EPMI tab is inconsistent with the EEMC tab.  Please review the variance sheet tab which will denote the days, zone and hours where the difference occur.    I am assuming the EPMI numbers are incorrect because of the hour by hour consistency on the EEMC  spreadsheet.  However,  this assumption could be incorrect.   Again, please review and let me know. 
+
+Thanks,
+
+Pam
+ 
+
+<Embedded StdOleLink>
+
+ 
+
+	
+
+ 
+
+Joy Werner@ENRON
+04/10/2001 08:29 AM
+wonderful, thank you Chris!!
+
+   
+
+I will have these numbers to you by close of business today.
+
+			Chris
+
+Joy Werner@ENRON
+04/09/2001 06:51 AM
+Hi Chris,
+I just wanted make sure that we areon track to get the figures tomorrow for the 1st quarter.
+Please let me know if you have any questions. 
+Thank you
+Joy
+Joy Werner
+04/02/2001 01:36 PM
+ HI Chris,
+We need to get the California ISO numbers for the 1st qtr. 2001 in the same format as you have prepared in the past (See example below), by April 10th, 2001.  
+Please give me a call if you have any questions.  
+Thank you
+Joy
+713.345.8674
+
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+
+Pamela,
+	I understand that you are getting your information from the schedulers, my question is at what point in the process. Is this the info that is originally sent to the server with no updates? If so, then we are going to keep having variances until we get you more up to date information. I know that the Calf. schedulers send a new file to EES after the close of the Day Ahead Mrkt, yet I don't see these updated numbers reflected in the schedules that you sent me. Find out from your schedulers if this is the original schedule that is sent to us on the server, and if so, are they updating the file after the changes in the Day-Ahead Mrkt. I want to make sure that you and I are chasing true variances and not timing variances.
+						
+						Thanks
+						  Chris

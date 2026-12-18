@@ -1,0 +1,75 @@
+> race in the world - He had no desire to race, to win. I imagine that his
+>  smile turned to laughter once he was far enough not to embarrass me. The
+> Gringo has class, but he heard the rumors - he probably laughed all the
+way
+>
+> to Paris. He is a great champion and I must train harder. I am not
+content
+> to be a great climber, I want to be the best.
+> I learned much from the Gringo in the mountains. I will never forget the
+> helpless feeling I had yesterday. If I ever become an international
+> champion, I will always remember the lesson the Gringo taught me.
+
+ok
+
+It seems Tuesday next week is also a problem.  I now propose Friday July 27 @ 1:30 Calgary time.  Please advise.
+
+Some people cannot attend the call today at 1:00 pm Calgary time.  In view of this I have rescheduled the call to Tuesday July 24 at 2:00 pm Calgary time.  Could you please advise by reply email whether you are available.
+
+Also, if you have not confirmed your acceptance by email of the terms under which our four companies have agreed to a share the TCA costs please do so in your reply to this email.
+
+Regards,
+
+Rob
+
+Attached is the revised draft paper that reflects our conference call with Bob Fagan earlier this week.  I propose we have a conference call with Bob Fagan on Fri July 20 at 1:00 pm Calgary time to discuss any areas of concern/confusion you may have.
+
+Also, would those of you who have not responded to me via email confirming your acceptance of the terms upon which our four companies have agreed to assume cost responsibility for the TCA work on this.  Attached is the letter I originally sent to you on May 10 in this regard. 
+
+ << File: Tabors Conflict Letter Alberta Export 050901.doc >> 
+
+Regards,
+
+Rob
+
+Rob,
+
+This draft reflects the changes we discussed during our call the other day.
+I've also included a redlined draft showing changes.
+
+Regards,
+Bob
+
+ <<Alberta Transmission Access and Pricing Analysis_0712 .doc>>
+ <<Alberta Transmission Access and Pricing Analysis_0712 redlined .doc>>
+
+ - Alberta Transmission Access and Pricing Analysis_0712 .doc << File: Alberta Transmission Access and Pricing Analysis_0712 .doc >> 
+ - Alberta Transmission Access and Pricing Analysis_0712 redlined .doc << File: Alberta Transmission Access and Pricing Analysis_0712 redlined .doc >> 
+
+Same price as other volume, start date is fine, e-mail me for confirm
+
+Hi John,
+
+We have determined that there was a small portion of power that was underhedged for Co-op. Lori Poffenroth has asked me to purchase this to balance our exposure.
+
+EDC buys from ECC:
+
+Quantity: 0.05823 MW
+Flat block 7x24 financial fixed price
+Start date: July 20, 2001 (or as early as possible), HE 1:00 (MPT)
+End date: December 31, 2005 HE 24:00 (MPT) 
+
+Please advise me of Price and Start Date.
+
+Thanks. Mark. 
+
+Your numbers amount to a adjustment of (1,746,675), were the total 2nd order from Jun 29 was (1,891,851), now I understand that I would receive a some negative 2nd order to explain some of this difference I just thought that (145,176) difference (i.e. (1,891,851-1,746675) which should be the true 2nd order) was a bit high.
+
+I wanted to update you on what we have found regarding the liquidations for the financial options and the 2nd order. The problem began at the end of June when coding in enpower was changed for how the delta was reported for put options only. This change to the delta did not carry through to the liquidation values for and as a result the options were liquidating showing a loss instead of a gain. This resulted in large losses in 2nd order because the p/l that could not be explained due to the incorrect liquidations was placed there. The IT group is working to fix the problem which should be done in the next day or two. Until then, Karim and myself will manually reflect the correct liquidations and p/l in the DPR until Enpower is fixed going forward starting with July 18th p/l.
+
+Karim and I have figured the p/l adjustment that needs to be made for July and the last day of June. The total adjustment is $1,746,675 as follows:
+
+July = $1,529,869 (July 1 - 17)
+June 29th = $216,806  
+
+The July adj was captured on July 17th p/l. The June adjustment needs to be captured as PMA adjustment. As result of the DPR being incorrect for June against the financial liquidations report, the liq rec should be out of balance by at least the adjustment noted above. An FYI for accounting, the financial liquidations report is reporting the correct liquidations numbers for any financial put options!!! The problem lies within the Enpower portcalc not the Financial liq report and that is why the lic rec should be out of balance.

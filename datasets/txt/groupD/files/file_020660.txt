@@ -1,0 +1,77 @@
+Problem with MySQL password authentication
+
+According to the makers of FreeBSD, a vulnerability in the MySQL
+database server (prior to Version 3.22.32) could allow anyone that can
+connect to the database to access it without a password. More
+information at:
+http://www.mysql.com/Manual_chapter/manual_Privilege_system.html
+********
+
+To contact Jason Meserve:
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to this
+message.
+
+Other Questions/Comments
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
+mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Account Executive,
+at: mailto:jkalbach@nww.com
+
+Network World Fusion is part of IDG.net, the IDG Online Network.
+IT All Starts Here:
+http://www.idg.com
+
+Copyright Network World, Inc., 2000
+
+Ravi Thuraisingham@ENRON COMMUNICATIONS on 03/06/2000 04:29:34 PM
+Hi John, as per our discussion and e-mails, I am suggesting the following 
+dates for the subject offsite:  April 14 & 15 th (Friday & Sat).  Place and 
+agenda to follow once this date is nailed up.   The heads of each group will 
+decide who will attend.  We would also invite Kevin Hannon, Scott Yeager, Tom 
+Gros, Ted Seitz and Jean Mrha once the dates and agenda are agreed upon by 
+the Technical folks.
+
+As before, the idea is to introduce the two of the most technical groups 
+within Enron and to exchange ideas and issues.  The Enron research team will 
+provide trading and modeling presentations and the Optical Network 
+Engineering team will present networking and components related topics.
+
+Take away from the two days will be to provide John Griebling's group with 
+better understanding about how the trading markets have developed in general 
+and energy markets in particular via Enron (i.e.,  how the sausage was 
+made!).  Likewise, John's group will provide us with better understanding of 
+optical networking from a technical perspective.  Particularily, how EBS is 
+planning to develop the Puplic Switched Optical Network (PSON) that John has 
+'branded' our pooling point based network!
+
+Please reply ASAP if these two days (April 14 & 15) will work.  Additionally, 
+John, is the original suggestion to hold it in Scott Yeager's cabin somewhere 
+up in Colorado mts. still holds?  If yes, I should probably let Scott know!  
+If not, I'll try to find other places--any suggestions, anyone? 
+
+Regards,
+
+Ravi.
+
+Vince J Kaminski
+03/06/2000 03:32 PM
+Karla,
+
+Thanks. Here are Helyette's coordinates:
+
+Helyette Geman
+Universite de Paris-Dauphine
+Place du Marechal de Lattre-de-Tassigny
+75775 Paris CEDEX 16

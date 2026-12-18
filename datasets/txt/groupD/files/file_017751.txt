@@ -1,0 +1,79 @@
+Gary
+
+Zimin Lu
+11/29/2000 04:41 PM
+Stinson and Vince,
+
+I finished the second version of the model which deals with Open to Close 
+trading.
+The major difference is that there is an additional mark to market at Open 
+price which
+will affect the P/L.
+
+I also added the output features that John wants to see.
+
+The cumulative P/L is path dependent, the Net Open Allowed seemingly has
+a strong influence on the cumulative P/L trajectory.  (the anomaly I 
+discussed 
+with Vince is due to the trajectory shape change which needs further 
+examination).
+
+Could you review what I have done before we talk to John again ?
+
+Zimin
+
+"sales@jasmts.com" <sales@jasmts.com>@jasmts.com" <sales on 11/29/2000 
+04:39:52 PM
+Dear Vincent J Kaminski:
+
+Your request to view the James A. Shepherd Market Timing Service report 
+on-line has been received. Your PIN is included in this email, and a 
+follow-up card will also be delivered to you shortly by regular mail. Thank 
+you for your Interest.
+
+PIN NUMBER: 17526
+WebSite to use PIN: www.jasmts.com/marketreport
+
+Jim Shepherd,
+President, James A. Shepherd Market Timing Service, Inc.
+
+http://multimedia.lycos.com/search.asp?type=all&idx=all&for=all&query=Jay+Leno
+&ff=on
+
+Norma,
+
+I am sending you preliminary rankings for my entire
+group, based on the results of a meeting we held on Tuesday.
+We have ranked Shalesh Ganjoo and Clayton, in case
+it's still our responsibility.
+
+Vince
+
+Permanent goup members, manager and below:
+
+Superior:
+
+1. Martin Lin
+2. Joe Hrgovcic
+3. Tom Haliburton
+4. Jose Marquez
+
+Excellent
+
+1. Paulo Issler
+2. Robert Lee
+3. Chonawee Supatgiat
+4. Amitava Dhar
+5. Alex Huang
+6. Kevin Kindall
+7. Praveen Mellacheruvu
+8. Shanhe Green
+9. Stephen Bennett
+
+Strong
+
+1. Lance Cunningham
+2. Clayton Vernon
+3. Youyi Feng
+4. Yana Kristal
+5. Sevil Yaman

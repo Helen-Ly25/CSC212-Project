@@ -1,0 +1,75 @@
+-----Original Message-----
+   Steve -
+
+   I worked it out so you will be getting the lowest possible rate for my
+   time, $175/hour (normal rate is $350).  I would like to send you an
+   engagement letter this week for up to 3 weeks or 120 hours ($21k).  I
+   think
+   we can get it done in less time but the 120 hours provides some
+   flexibility
+   if we decide to go deeper on something -- we would only charge you for
+   the
+   hours we use.
+
+   I am visualizing the deliverable as an analysis of your restructuring
+   options as well as the NPV, Income, and operational effect for each.  To
+   the extent time allows, I will be able to help negotiate and close
+   whatever
+   option you choose.
+
+   In order for me to offer our preferred rate, it is important to note
+   that I
+   would need to be able to do this project on somewhat of a flexible basis
+   (e.g. Friday meetings, emails, and phone vs. being on-site 3 weeks
+   full-time).  Even with this flexible structure, I feel confident that we
+   can have the deliverable complete by mid December.
+
+   Please let me know if it is ok to draw up an engagement letter with
+   these
+   terms.
+
+   ========================
+
+   As for the new idea ----
+
+   I have been spending much of my time lately helping merchant power
+   generators think about ways to leverage the value of their asset
+   position/market intelligence.  It occurred to me that there is an
+   analogy
+   here that relates to pipelines.
+
+   Pipelines have operational "events" that may have  market effects:
+       Unplanned outage  (major/minor/duration/notice)
+      Planned outages over a certain volume
+      Operation flow order/ SOLs
+      Key Plants backed in
+      Takes over schedule volumes key points
+      Linepack levels
+      Pressure drops at key points
+
+   Since the pipeline is exposed to gas prices through  gas needed for
+   operational purchases - it is rationale that these phenomena would  be
+   studied and acted (read traded) upon in order to minimize TW's market
+   risk
+   (read generate income).  TW can setup a risk management group to execute
+   this idea. It is not unusual for a pipeline to  have a risk management
+   function -  Duke Pipeline for example has a VP of  Risk Management for
+   Pipelines.
+
+   These "events" would be studied in the follow way -
+
+   1. Determine whether there is a correlation between  an  "event" and gas
+   prices/basis differentials. - based on historical  data.
+   2.  For those events that have a strong  correlations, develop a trading
+   strategy around the relationship.
+   3.  Back-test the trading strategy against  historical data - determine
+   profitability.
+   4.  For operational "events" that are  applicable, setup a system to
+   execute program trading that is directly linked to  SCADA.
+
+   Secondary benefits of this risk management (trading) strategy, would be
+   developing the expertise to make decisions related to benefits of
+   selling
+   the capacity physical vs. through basis derivatives. (or some
+   combination
+   of both)

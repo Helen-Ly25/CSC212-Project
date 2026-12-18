@@ -1,0 +1,75 @@
+Could you run the necessary reports and contact me with our current ability
+to trade On-Line?  Also, if we do not presently have the ability to trade
+the above, could you inform me as to the steps which need to be taken in
+order to trade?
+
+I look forward to hearing from you.
+
+Regards,
+
+Dana M. Dellacona
+1185 Avenue of the Americas
+NY, NY 10036
+Ph:212.536.8133
+Fx:917.342.8810
+ddellacona@hess.com
+
+Another Division
+
+Mark,
+
+Global Counterparty wants me to approve this EOL counterparty which is a 
+division.  My deal with the EOL team was that they would kick these 
+counterparties back and try to get the legal incorporated entity as part of 
+the name.  Global Counterparty is satisfied opening counterparties up as 
+divisions and I am getting frustrated constantly fighting this battle.  Do 
+you wish to intercede, or shall I give up and let counterparties be opened as 
+divisions?  Do you want to call a meeting with Sam's boss to discuss 
+divisions?  What to do?
+	Samuel Schott
+	03/28/2001 01:09 PM
+		 
+FYI...
+
+Cargill Ferrous International is setup correctly in the Global Counterparty 
+System as a Division of Cargill, Inc.
+Cargill Ferrous International is the full name of this division and setup as 
+such in GCP with a Sub-to-Legal Link
+to Cargill, Inc. per GCP procedure.
+
+Also, the Global SAP team (Cheryl Johnson) would need Legal Name Change 
+documentation from the Counterparty
+in order to change this name.
+
+Best Rgds.
+
+Samuel x3-9890 (GCP)
+Enron Net Works _ Global Data Management
+
+Any updates on adding the correct legal name to this counterparty name?
+
+	
+	
+
+Hello,
+
+Yes, GCP provides the links to establish the correlation between the parent 
+and child for our downstream systems.
+GCP procedure is to create Counterparty names that reflect either the 
+Tradename / Division name or Parent Name  - - not both simultaneously.
+(Although, we have broken that rule for Legal in the past.) This defeats the 
+purpose of using a Tradename.
+
+Best Rgds.
+
+Samuel
+
+   
+
+	
+	                           
+	
+
+Tana,
+ 
+Please review the process below:

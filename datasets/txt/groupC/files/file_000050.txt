@@ -1,0 +1,74 @@
+PLAY (long-term/debit-spread):
+
+BUY  CALL MAR-15.00 RHD-CC OI=0  A=$3.50
+SELL CALL MAR-17.50 RHD-CW OI=50 B=$2.12
+NET DEBIT TARGET=$1.25 ROI(max)=50%
+
+Chart = http://quote.yahoo.com/q?s=RHD&d=3m
+******************************************************************
+
+FREE TRIAL READERS
+*****************************************************
+If you like the results you have been receiving we
+would welcome you as a permanent subscriber.
+
+The monthly subscription price is 39.95. The quarterly
+price is 99.95 which is $10 off the monthly rate.
+
+We would like to have you as a subscriber. You may
+subscribe at any time but your subscription will not
+start until your free trial is over.
+
+To subscribe you may go to our website at
+
+www.optioninvestor.com
+
+and click on "subscribe" to use our secure credit
+card server or you may simply send an email to
+
+ "subscribe@optioninvestor.com"
+
+with your credit card information,(number, exp date, name)
+or you may call us at 303-797-0200 and give us the
+information over the phone.
+
+You may also fax the information to: 303-797-1333
+
+*************************************************************
+                      DISCLAIMER
+*************************************************************
+This newsletter is a publication dedicated to the education
+of options traders. The newsletter is an information service
+only. The information provided herein is not to be construed
+as an offer to buy or sell securities of any kind. The
+newsletter picks are not to be considered a recommendation
+of any stock or option but an information resource to aid the
+investor in making an informed decision regarding trading in
+options. It is possible at this or some subsequent date, the
+editor and staff of The Option Investor Newsletter may own,
+buy or sell securities presented. All investors should consult
+a qualified professional before trading in any security. The
+information provided has been obtained from sources deemed
+reliable but is not guaranteed as to accuracy or completeness.
+The newsletter staff makes every effort to provide timely
+information to its subscribers but cannot guarantee specific
+delivery times due to factors beyond our control.
+
+Answer: Conde Nast Traveler
+
+Mark E. Taylor
+SC471253
+
+1322 Rutland
+Houston, TX 77008
+
+	Jarrod Cyprow
+	07/11/2000 05:47 PM
+		 
+I have attached a final copy of the Media General Confirmation.
+
+As per John's request.
+	Jarrod Cyprow
+	07/11/2000 05:47 PM
+		 
+I have attached a final copy of the Media General Confirmation.

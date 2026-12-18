@@ -1,0 +1,75 @@
+http://www.pserc.wisc.edu/index_home.html
+
+Deniese,
+
+Thanks for the invitation. I shall join you.
+
+Vince
+
+Vince,
+
+Hope you can join us on the 11th...see attached.
+
+Regards,
+Deniese
+
+ - Capp Coal Launch - Invitation from V. Viola2.doc << File: Capp Coal Launch - Invitation from V. Viola2.doc >> 
+
+Zimin,
+
+FYI. Please, install it.
+
+Vince
+
+July 02, 2001
+
+Dear Vince Kaminski,
+
+This is to inform you of the release of @GLOBAL v5.0. FTP download
+instructions are available immediately. The download instructions are
+included at the end of this email. Your CD's and manuals will be shipped to
+you within 2 weeks. Please see below for more information regarding this new
+release.
+
+Please confirm that you are the correct recipient for this shipment and your
+address above is correct by clicking reply and send. If any changes need to
+be made, please make the changes above and reply.
+
+Here is an overview of the new features from the release notes:
+
+New License Keys Required
+
+FEAs new licensing scheme requires new keys. If you received new @GLOBAL
+license keys recently (within the last 6 months to a year), you need do
+nothing, otherwise contact FEA to receive updated license keys. To get new
+keys, contact FEA by email info@fea.com, fax +1-510-548-0332, or telephone
++1-510-548-6200. *To avoid downtime we strongly recommend you get and
+install the new keys before installing the new software.
+
+New Functions
+
+The following functions have been added:
+
+Function                Module  Description
+
+MCEAPO                    2     Monte Carlo based, European average
+                                (inverse)price option.
+CPAMW                     4     Cash-or-nothing digital barrier option (hit
+                                in time window, pay at maturity.
+EPINM                     4     Kick-in at maturity option.
+REVEADOM                  4     Reverse knock-out at maturity option.
+EURO_BESTOF               5     Best-Worse of (two/three) assets.
+EURO_DBESTOF              5     Best-Worse of (two/three) assests, digital
+                                payment.
+MCEQUITY_ASAIN            5     Monte Carlo European average-returns option
+                                (up to 12 equities).
+MCEQUITY_ASIAN_CLIQUET    5     Monte Carlo European average-returns option
+                                (up to 12 equities) with cliquet features.
+
+New Add-in Manager
+
+@GLOBAL 5.0 comes with a new add-in manager that makes navigating between
+different FEA templates very easy.  Simply open the fea\xlutil\readme.xls
+and follow the instructions specified in the spreadsheet.
+
+New Module

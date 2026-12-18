@@ -1,0 +1,75 @@
+D
+
+I have scheduled the HPL training session for Tues the 15th.  So I can't make 
+this meeting.  Neither will the Tx Logistics group.
+
+D
+	
+	
+
+2/9/00
+
+If you have any questions, please contact me or Rita Wynne x3-7694
+
+Many Thanks
+Pamela Chambers-Thompson
+x3-9680
+
+Ami, 
+
+Let Kim know when you have this done.
+
+D
+	Kimberly Vaughn
+	02/07/2000 10:54 AM
+	
+Daren.  I need a nom at this meter for Feb (entex)
+thanks.  kim
+
+Also, could you switch the meter 6572 noms for the  past few days to the new 
+logical 7346..  thank you.
+
+Tom, 
+
+I changed the meter on deal 156161 from7012 to 7341.  You will need to repath 
+and renom this in MOPS.  Also, you will need to make sure that the welhead 
+meteres are linked to 7341 in POPS.  Let me know if you have any questions.
+
+D
+
+Tom Acton@ENRON
+02/09/2000 08:41 AM
+Daren,   I just talked to Mary and she said that they developed the meter 
+987341 for the meters that you had nominated under the 987012.   Under 
+Aggregate 7012 is 4045;  6026; 6114; 6427; 6848; 9755 ;  these should all be 
+under the 987341.  Do we need to renominate these meters or do I just move 
+them in pops.  Let me know Daren  I aim to please ( I think that's a southern 
+term!!)
+
+We have no way to input a storage deal for Cilco.  The way that the contract 
+is set up, does not fit into the systems as they are.
+
+D
+
+   Aimee Lannou                02/04/2000 09:31 AM
+
+Daren - Can you set up a deal for the Cilco withdrawal for Dec. 99 going 
+forward?  I know a deal has never been set up for this but volume management 
+wants a deal set up so they won't have to set up an accounting arrangement 
+evey month.  Please let me know, I'd appreciate it.
+
+Thanks.
+
+Aimee
+
+Please plan on attending a training session over lunch on Tuesday, Feb 15th.  
+(Lunch will be provided.)  I intend to discuss the operations of Houston Pipe 
+Line;  how gas is moved through the system, where our main supply and market 
+areas are, locations of specific points, etc.  We will be using a map of the 
+pipeline as the basis for the discussion.  So, come to the meeting with any 
+questions you have on HPL, anything is fair game.
+
+Yvette is currently working on securing a room.  I will let you know when 
+that is finalized.  
+
+Let me know if you have any questions.

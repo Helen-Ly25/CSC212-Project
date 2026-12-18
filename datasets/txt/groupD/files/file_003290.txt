@@ -1,0 +1,75 @@
+Could you ensure that the profiles are set-up accordingly and that CAS is=
+=20
+populated with a $5million minimum for each of these cp=01,s.
+
+I do not want to turn them on in Datamanager until tomorrow am.
+
+tm
+
+Tom,
+
+Per our discussion with Bill, please set up the following PG&E counterparti=
+es=20
+on EOL providing for transactions having a maximum tenor of 12 MONTHS:
+
+PG&E Energy Trading - Power L.P.-------> Physical Power
+PG&E Energy Trading, Canada Corporation---------> Physical Canadian Gas
+PG&E Energy Trading - Gas Corporation---------->Physical and Financial US G=
+as
+
+Thanks,
+Wendy
+
+I was just thinking, if you could get to my office a little earlier, say 5:00 
+on Monday, I could take you on my "nickle" tour of Houston while it is still 
+light outside, if you like?!
+
+I've got you down for Monday, can you do Monday?
+
+	Matthew Dawson
+	04/24/2001 08:24 AM
+		
+Hi Tana  5 is fine , but Nina has got me down for dinner with you on 
+tues(Ist)?................What is a "Nickle" tour?.........Sounds 
+interesting.  
+
+I was just thinking, if you could get to my office a little earlier, say 5:00 
+on Monday, I could take you on my "nickle" tour of Houston while it is still 
+light outside, if you like?!
+
+	Tana Jones
+	04/17/2001 03:46 PM
+		 
+Bill,
+
+I think you are about to become my new best friend!
+
+We have another long standing counterparty we cannot get approved on 
+EnronOnline because we cannot get the counterparty set up in GCP.  The 
+Counterparty sent in a Password Application styled:  Koch Industries, Inc., 
+acting through its Koch Hydrocarbon Company Division.  (Which also happens to 
+be the same styling on the Master Swap Agreement we have in place with this 
+Counterparty.)
+
+They way I understand it, GCP has the two following Counterparties already 
+set up:  (1) Koch Industries, Inc., and (2) Koch Hydrocarbon Company Division.
+
+The EnronOnline Team has been trained to never set up a company as a 
+division, to always send the Password Application back to the Counterparty 
+and try to get the Counerparty to resubmit the application with the legal 
+incorporated name as part of the counterparty name, which they sucessfully 
+did in this instance, but now we cannot get the counterparty set up in GCP.
+
+Can you help us?!!!
+
+Are you ok with this (they would not be listing, as agent for 3 listed 
+utilities)?
+	Sharen Cason
+	04/24/2001 09:34 AM
+		 
+I have checked with Kim Theriot and if no one has any objections, we would 
+like to be consistent with the way we have handled agency situations 
+previously.  Set the name  up in Global as Alliant Energy Corporate Services, 
+Inc. , as authorized agent .  I will make a counterparty specific template 
+that includes the rest of the legal name of the counterparty.  We have sent 
+this format to other agency entities and it was accepted.

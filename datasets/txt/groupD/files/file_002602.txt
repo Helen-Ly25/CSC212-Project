@@ -1,0 +1,75 @@
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
+
+ - 04-03-00 Daily VolsAM.xls
+
+dkinney@columbiaenergygroup.com on 03/31/2000 09:07:48 AM
+The attached file contains our daily volume requirements for   3/31 thru 4/3
+.    There are two worksheets:  The one labelled with today's date contains 
+the
+volumes that we need at each of the delivery points indicated.   The 
+schedulers
+will want to check this sheet to see how much gas is needed at a specific
+point.    The AGL volumes are not current and should be ignored.
+
+The sheet labelled 'Daily Change' shows the change (increase +/decrease -) in
+the requested daily volume relative to a prior value.  For the current gas 
+day,
+the change is an intra-day change and is calculated using the previous day's
+volume request for the current day (e.g., If the current gas day is 3/28, then
+the change is computed with respect to the 3/27 request for 3/28).  For
+tomorrow's gas day and any subsequent ones shown, the change is computed using
+the First-of-the-month volumes requested for those days.  (e.g., If today is
+3/28, then the change for 3/29, 3/30, etc. is computed with respect to the
+first-of-the-month volumes for those days.)   This sheet should be useful in
+determining prices for daily changes in gas volumes that we take or turn back.
+
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
+
+ - 03-31-00daily volsAM.xls
+
+My fault.  The numbers in yellow are estimates.
+
+Ain't I just the nicest guy you know, MODEST TOO!
+
+Joan Veselack@ENRON
+04/19/2000 07:57 PM
+Chrisseeeeeeeeeeee!!!!!!!!!!!!!!!!!!!!!!!!
+
+Thank you so much for the spreadsheet.... it helped in working on Calp's 
+pricing for April. I still have a couple questions.
+
+Did Tim and Dick ever chat about the FOM stuff??
+
+What numbers should I be using now, FOM number, Volume sold back at Index 
+Flat?
+
+12/01/2000 10:51 AM
+Jeffrey Porter@EES
+Jeffrey Porter@EES
+Jeffrey Porter@EES
+12/01/2000 10:51 AM
+12/01/2000 10:51 AM
+I bought 15,000/d at the TCO Pool from Dick J at $6.895 for 12/2 through 
+12/31. At first he was concerned we were swinging on ENA and not storage and 
+I assured him you folks knew what volume we buy/sell @ GD as soon as you get 
+my nom. I have even included my estimate on the bottom of my daily nom sheet.
+
+Transport Pricing info
+
+Formula
+
+                    RP
+                DP =    -----------      +    Commodity
+  (1 - F)
+
+Where:
+DP = Delivered Price
+RP = Receipt Price
+F = Fuel
+Commodity = Usage Rate ($.0226 on CGAS)
+
+The password is 2000tran04.

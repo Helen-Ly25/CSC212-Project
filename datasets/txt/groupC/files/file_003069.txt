@@ -1,0 +1,76 @@
+Copies will be distributed.
+
+On this request, I meant "Users", not "readers, so he can have edit access.
+
+	ARSystem <ARSystem@mailman.enron.com>
+	05/15/2001 11:57 AM
+		 
+Thank you for your request. You will be notified by email when your request 
+has been processed. You can check the progress of your request by clicking 
+http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000034919&Page=
+MyReq.
+
+I bet Martin is going to have a different Company Code and Legal Cost Code 
+than London.  His info in the computer also isn't complete.  Can you track 
+that down for me.  Thanks!
+
+What did you revise?
+
+	Mark Greenberg@ENRON
+	05/15/2001 12:18 PM
+		 
+Tana -
+
+Below are the final versions of the BETA and Fee Agreement for Natsource.  
+Please use these at the forms for Natsource Tullet.
+
+Thanks.
+
+  
+
+ Mark
+Senior Counsel, EWS
+Phone:     713-345-8897
+Facsimile: 713-646-3490
+E-Mail:      Mark.Greenberg@enron.com
+
+Anna's information is not completed and I bet her cost center is different 
+from yours (company the same?).
+
+I've got everyone's access submitted except Martin Rosell and Anna Reich and 
+Oliver Harrison whose company codes and cost centers I will need.  Justin, 
+Mark Illiott, Robert Quick and Paul Simons already had edit access into the 
+database and does your assistant Nicola Beales who should be checking that 
+when she approves counterparties for EnronOnline (although I don't think the 
+UK agreement are currently up-to-date, although they need to be for 
+EnronOnline, it will save her a lot of time).
+
+I'm a little worried about your Credit people making changes.  When you 
+approve Credit people, warn them that they are should not make any changes 
+except to Credit comments.
+
+Edmund will need to go in and add your Legal and Credit people to the 
+Database Keywords as only he should have access to add Keywords.  You might 
+want to get him started on that because you have a lot of people to add.  
+It's taken me quite a bit of time get all these approvals done!
+
+On or about 5/2/01we opened the above counterparty to transact Canadian/US 
+Currency Swaps on EnronOnline (which they cannot transact under the old 
+Master Energy Price Swap Agreement, they would have to transact udner the 
+GTC).  After discussing this counterparty w/Sara Shackleton, an attorney in 
+the swap group, it appears that Sara has been talking to Morgan Stanley and 
+Morgan Stanley does all its interest rate & currency business out of Morgan 
+Stanley Capital Services, Inc.  We can keep Morgan Stanley Capital Group open 
+for currency swaps, but if they don't trade currency swaps out of that 
+company we'll know why.  Sara is already working on an ISDA Master for 
+Capital Services for Gary Hickerson's group.
+
+	Tom Moran/ENRON@enronXgate
+	05/15/2001 02:20 PM
+		 
+Please see attached
+
+ 
+Regards,
+Tom Moran
+3-3017

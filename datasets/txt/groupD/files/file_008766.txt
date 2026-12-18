@@ -1,0 +1,74 @@
+Brian,
+
+Another interesting problem that may lead to a trip to an exotic place.
+
+As you know, Brazil is in the midst of a very severe power shortage. About
+95% of installed capacity in Brazil is hydro (out of about 65 GW) and the level of
+water in the reservoirs  is about 20% of the normal. We have a huge
+exposure in Brazil given our LDC investments and merchant power plants.
+
+Measuring water level in the reservoirs is a critical project and boys from Brazil 
+are asking for help. We have looked into a similar problem in Norway and came up with interesting
+technical solutions but had to drop it because of lawyers' objections. These
+objections may not apply to Brazil.
+
+Can we arrange for a conference call between you and me and Remy Collonge from
+Sao Paulo to discuss the problem? He will be  back in his office on Tuesday .
+
+I shall call you tomorrow about it. What is your phone number?
+
+Vince
+
+Please let Martin know.  I found that there is "some" reporting to Western power traders on the status of the inter-tie but I do not know how timely that information is.
+
+Gina had mentioned to me tat you had spent time in Sardinia which is why I found the restaurant.  I have no idea what this place is like but it is rated well by gourmands.
+
+On another note...  should I slip Mr. Lay my resume?  I hear that there is a vacancy.
+
+Attached is the latest issue of Btu's Weekly Power
+
+mail: info@Btu.net
+phone: 732-758-8222
+fax: 732-758-8286
+
+ - wp122401.pdf 
+
+Tom, 
+
+The attached C routine is a HJM forward curve modeling module in the storage model.  
+Please study it and then we get together to talk about how to use it for your optimization
+model. Pay attention to the blue section. 
+
+Zimin
+
+void HJMsim( int nRun, int nfactor, int toEndMonth, \
+			 double *F, double *vol, double s0, double *svol, double *correl, 
+			 double *LHP, double *mean_spread,
+			 int freq,int freq1, int *bin_dim, double **bin, int bin_dim2, \
+ 			 double **a, double **c, double **d, float ***prob, int *index0){
+
+long traj;
+int  i, j, k, it,is, is2,index,month, *pBin, Nt, index_old;
+double  *price, **fwdCv, **fwdCv2, *ffVol, *bin2, temp1,temp2, DT, sqrtDT;
+double correlp, x;
+float  ***nrv;
+double F0_0,F0, spot0,spot1, spot, prompt,prompt2, spread; // two state variables
+double **L,**LH, **Correl;
+FILE   *fp;
+double var_s, var_F0, delta, b,cc;
+int    nperiods;
+
+if(RECORD){
+   fp=fopen("C:\\temp\\curve.txt","w");
+   fprintf(fp,"traj\tmonth\tperiod\tspot\t\tprompt\t\tprompt+1\tzeroFwd\n");
+}
+
+Nt = freq1 + toEndMonth*freq;
+
+DT=1.0/(12.0*freq);  //freq=4 is weekly step, freq=30 is daily step;
+sqrtDT=sqrt(DT);
+
+ffVol =dvector(1,toEndMonth);
+LH    =dmatrix(1,toEndMonth, 1,nfactor); // historical factor loadings
+Correl=dmatrix(1,toEndMonth, 1,toEndMonth);
+L     =dmatrix(1,toEndMonth, 1,nfactor); // current factor loadings

@@ -1,0 +1,74 @@
+John/Don - can you let everyone know how you plan to move forward. 
+
+As most of you know, NRG's proposed purchase of two coal plants in Conneticut (UI's territory) was recently cancelled due to regulatory issues at FERC.   The purchase and sale transaction between Wisvest and NRG was originally entered into almost two years ago.   The proposed purchase price of $350 million for 1000 MW of coal was a "bargain price" at the time due to environmental risks that are specific to the state of CT.
+ 
+Over the past 2-3 years, the State of Conneticut has threatened to have these coal plants shut down due to pollution issues and Wisvest was concerned enough about this risk that they "puked" the plants to NRG for $350/kW in early 2000.   At a minimum, it is expected that $100-150/kW of SCR and/or scrubbers will be required at these facilities to appease the CT regulatory bodies.
+ 
+My strong view is that, as a practical matter, the plants cannot be shut down or the lights would go out in CT.   The area where the plants are located is quite possibly the most congested area in the entire Eastern Interconnect.   The load pocket is significantly short MW and transmission import capability is inadequate to serve the load in this area.   In a true "locational marginal price" environment, the prices would likely be similar to Zone J in New York   Currently, pricing in NEPOOL is generally socialized with congestion costs spread equally to all loads, regardless of who causes the congestion.   
+ 
+In the recently proposed "single NE RTO" model, it is about 80% certain that the PJM "locational marginal price" market model will be implemented sometime between mid-2003 and mid-2004.   At that point in time, consumers in the congested areas of NEPOOL (in-city Boston and CT) will be exposed to higher energy prices, while consumers in Maine, New Hampshire, and Rhode Island should see lower prices.
+ 
+Given the facts above, coupled with traditional asset companies too long to show good bids for incremental assets, I think EWS should pursue discussions with Wisvest immediately and attempt to buy these coal plants at what could be extremely favorable economics relative to our forward curve in NEPOOL and our bullish view for relative pricing at the asset "node".   
+ 
+If we could buy these plants for approx $250/kW with $150/kW of environmental upgrades, the resulting "all-in" (depr, fixed & variable O&M, fuel costs, NOx, SO2, capital reserve, interest) 7x24 plant cost would be approx. $34-36/Mwh.    This is lower than our energy only socialized NEPOOL curve.   Additional upside is derived from positive basis, ICAP, ancillary services, emissions allowances, and long term requirements sales to LSE's.
+ 
+Lavo and Louise - This could be the "Alberta PPA" for 2002.   Lots of "hair" but lots of upside.
+ 
+Any thoughts?
+
+As most of you know, NRG's proposed purchase of two coal plants in Conneticut (UI's territory) was recently cancelled due to regulatory issues at FERC.   The purchase and sale transaction between Wisvest and NRG was originally entered into almost two years ago.   The proposed purchase price of $350 million for 1000 MW of coal was a "bargain price" at the time due to environmental risks that are specific to the state of CT.
+ 
+Over the past 2-3 years, the State of Conneticut has threatened to have these coal plants shut down due to pollution issues and Wisvest was concerned enough about this risk that they "puked" the plants to NRG for $350/kW in early 2000.   At a minimum, it is expected that $100-150/kW of SCR and/or scrubbers will be required at these facilities to appease the CT regulatory bodies.
+ 
+My strong view is that, as a practical matter, the plants cannot be shut down or the lights would go out in CT.   The area where the plants are located is quite possibly the most congested area in the entire Eastern Interconnect.   The load pocket is significantly short MW and transmission import capability is inadequate to serve the load in this area.   In a true "locational marginal price" environment, the prices would likely be similar to Zone J in New York   Currently, pricing in NEPOOL is generally socialized with congestion costs spread equally to all loads, regardless of who causes the congestion.   
+ 
+In the recently proposed "single NE RTO" model, it is about 80% certain that the PJM "locational marginal price" market model will be implemented sometime between mid-2003 and mid-2004.   At that point in time, consumers in the congested areas of NEPOOL (in-city Boston and CT) will be exposed to higher energy prices, while consumers in Maine, New Hampshire, and Rhode Island should see lower prices.
+ 
+Given the facts above, coupled with traditional asset companies too long to show good bids for incremental assets, I think EWS should pursue discussions with Wisvest immediately and attempt to buy these coal plants at what could be extremely favorable economics relative to our forward curve in NEPOOL and our bullish view for relative pricing at the asset "node".   
+ 
+If we could buy these plants for approx $250/kW with $150/kW of environmental upgrades, the resulting "all-in" (depr, fixed & variable O&M, fuel costs, NOx, SO2, capital reserve, interest) 7x24 plant cost would be approx. $34-36/Mwh.    This is lower than our energy only socialized NEPOOL curve.   Additional upside is derived from positive basis, ICAP, ancillary services, emissions allowances, and long term requirements sales to LSE's.
+ 
+Lavo and Louise - This could be the "Alberta PPA" for 2002.   Lots of "hair" but lots of upside.
+ 
+Any thoughts?
+
+How exactly are we exposed?
+
+Kevin & John -
+
+We will likely experience significant exposure as a result of force majeure related to the recent WTC events.  A preliminary assessment is as follows:
+
+Total exposure $7MM - $10MM.  This assumes we lose the entire contractual commitment.
+
+Largest Exposure:  American Express - approximately $5.5 - $6.0 MM
+Mass Market Customers: - approximately $1.5 MM
+
+I am also anticipating additional credit related exposure.
+
+We are assessing this exposure and will be determining how best to mitigate.
+
+Rogers
+
+Rika,
+
+Please provide an analyst to support this effort.   This information will benefit both EWS and EES as we move toward combining the genco/control area/unit dispatch function in the new building.   You may want to request additional support from Jim Meyn's group, as this will ultimately effect structuring valuation.
+
+Rika , as we discussed yesterday, the Physical Options Desk at EES is supporting products such as Load Curtailment and Distributed Generation.  The nature of these products puts specific restrictions on availability in terms of available hours for curtailing and generating.  Specifically, with curtailment a customer would not want Enron to be in a position to require the shut down of a manufacturing process all of the time, but through inventory management, they are able to allow some flexibility, with distributed generation, environmental limitations on emissions will likely define the number of hours an asset is available.  We anticipate a typical transaction to be restricted in hours to 500-2000 per year.
+
+As a result of the hourly limitation, the call options need to be priced as, for lack of a better term, super-peaking options.  Today, our models, and price curves allow for 4 hour block pricing of these products.  We do not, however, have our daily volatility curves in the same granularity.  This is where the support of your group is requested.  We would like for you all to use historical hourly data to determine the appropriate scalars for the daily volatility.  We will be supporting NY Zones A, G  and J, NEPOOL, PJM and ERCOT and would like to take an look at each of these markets for individual scalars for each.
+
+I understand that we have data to do the analysis, and simply need to decide the appropriate course of action and do it.  I anticipate it will take a single person one week to complete this task.  I have spoken with Kevin Presto and he has committed the resources to me.  Please let me know when today you are available to discuss further.  
+
+Thank you.
+
+Beth Jenkins
+x58023
+
+What do you need from me?   Do you want me to meet with him?  talk to him on the phone?   go to lunch?    is he looking for a job?    As you can see, I don't have much information of the objective here.
+
+Kevin,
+
+It looks like Tuesday morning will work best for Erik.  I am supposed to meet with him at 9:00 am Tuesday morning, but
+am flexible if that time works for you.  Just let me know what time is ideal and I will schedule it with Erik.
+
+Visit our website at http://www.ubswarburg.com

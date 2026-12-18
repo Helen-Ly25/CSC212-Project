@@ -1,0 +1,76 @@
+I looked at the code and it seemed to be pretty self contained module.  But a few things to look out for:
+
+1) Process for saving to the database
+	- after allocations
+	- after storage allocations
+	- after confirmations
+2) rollback of allocations to include storage
+3) SBS - currently it turned off for the storage allocation process.  How does it get turned back on?  Business group has to make a decision on how whether SBS needs to turned on or off for the confirmation process
+
+Please let maggie or gerry know the time estimate.
+
+Thanx
+
+<Embedded StdOleLink>
+
+Mike, since Terry is out this week, can you take the lead to find out
+status of this report as you are checking to consistency with this report
+and the automation of the storage report.  Let's discuss on Tuesday.  Thanks. Lynn
+Here are the stored procedures with their parameters in parenthesis.  Most of them are single selects and could be incorporated into SQL in the Excel add-in if desired.  I thought stored procedures would make it easier to separate support for the add-in from support for the code.  The stored procedures are all on the server ETSADHOC, database adhoctest, under my id (dpowell).  I think we want to get the DBA's to move these into a production environment so they are protected (ie: dbo in the etsadhoc database)?
+
+ 1. NNG Storage FDD/IDD, SBA, & Swing
+	FDD:	ETSMorningReportFDD (date)
+	IDD:	ETSMorningReportIDD (date)
+	SBA:	ETSMorningReportSBA (date)
+	Swing:	above (+/-)
+		ETSMorningReportSales (date)
+		ETSMorningReportPurchases (date)
+
+ 2. NNG Point Specific Operational Capacity
+	ETSMorningReportOperCapacity (date, poi, role)
+
+ 3. NNG Point Specific Current Month Imbalance
+	ETSMorningReportSchdImbalance (date, poi)
+
+ 4. NNG Point Specific Imbalance Prior to Current Month
+	No yet available
+
+Richard, what is the status of this issue?  Thanks. Lynn
+Richard Hanagriff
+06/07/2001 11:36 AM
+Attached are the volumes and related values(San Juan index) for the La Plata "A" Fuel from September 1996 through April 2001.   We need to meet to discuss the issues related to this potential liability of $367k(total volume * SJ index * .05) and subsequent liability.
+
+ 
+
+I am in the Transaction Tax Section.  I talked to Rich Jolly.  He said you might have the volume, BTU and value of gas that was consumed in our Colorado compressor 
+station(s) since the acquisition of the La Plata facility.  Can you call me at Ext. 35734 so we can discuss the details of this request?
+
+<Embedded StdOleLink>
+
+Amy Mulligan
+04/30/2001 10:52 AM
+I have attached a spreadsheet that Elizabeth put together for us for our February invoicing so you can get an idea of the categories and the number of invoices.
+
+These are the 7 categories Elizabeth checks, and how they can be redistributed:
+
+Void Invoices: There are only two of these invoices each month, MSR's can check these, but Marketing will have to communicate when there are additional Invoices that need to be voided.
+Delete Line Items: This can also be checked by MSR's but new contracts with these exceptions need to be explained by Marketing to the corresponding MSR for that customer
+Volume Adjust: These are also only for exceptional contracts, MSR's can check these exceptions, but Marketing will have to explain exceptions on New Contracts to the corresponding MSR for that customer.
+Make-up Volume: MSR's
+Adjust Reservation Invoices for change in Credit for Commodity due to make-up: MSR's
+Adjust Rate: Marketing
+Regenerate Invoice: MSR's
+
+ 
+
+We will start checking these for May Accounting,
+The TW Team
+
+Ava, let's go ahead with this day and time.  I will cover for John.  Thanks. Lynn
+
+Ava Garcia
+06/25/2001 11:16 AM
+Lynn, Terry K. will be on vacation that day and John B. has a conflicting mtg. should I reschedule?  However, Shelley C., Mike B., Gary S., Darrell S., Scott A. 
+
+Thanks,
+Ava-35842

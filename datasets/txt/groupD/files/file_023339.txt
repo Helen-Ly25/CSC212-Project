@@ -1,0 +1,76 @@
+where nb_cmpy = 179
+ and nb_poi = 129
+ and b.dt_date = convert (char(10), getdate(), 111)
+-- and id_poi_role = 'R' ???
+ and b.dt_date between dt_effective and dt_termination
+
+group by 
+ a.nb_poi,
+ b.dt_date
+
+2.  NNG Current month imbalance
+
+	Alice in working on this one.
+
+3.  NNG Accum. month imbalance
+
+	Alice in working on this one.
+
+4. NNG Storage previous day / current day into.
+
+	Alice in working on this one.
+
+Jamie, FYI.  Thanks. Lynn
+Investinme@enron.com on 05/21/2001 04:26:21 PM
+     JAMES LYNN is now enrolled in: 
+
+     Basics of Risk Management
+     1400 Smith Street
+     Houston TX - Room 552
+     0.00
+
+     Class days and Times:
+     06/21/2001 - 06/22/2001
+       
+
+ Click here to review class session information.  
+
+We look forward to seeing JAMES in class.  Please call the Development Center at 713 853-0357 if you have any questions. 
+
+Cancellation Policy:
+Cancellation of class must be received at least 3 business days prior to class time in order to prevent charges to your Cost Center.  All "No Shows" will be charged the full cost of the course. Substitutes may be sent provided they have satisfied all course prerequisites. 
+
+Tery, what did we do on this?  Thanks. Lynn
+Fyi - I received a follow up memo from Linda on the above subject.  Should we investigate adding validation to CMS?
+
+Tammy - after further investigation I found that someone did activate a request on 4/25/01 that was effective for 4/1/01. There were two requests going on at the same time.  I don't know why it was activated on the 25th for the 1st - we normally do not do that - I will check into it.
+
+Linda
+ 
+Linda Trevino
+05/17/2001 07:35 AM
+The MDQ on this contract did not change on 4/25/01.  A change was made in the CMS system on 4/25/01 to change the MDQ EFFECTIVE 5/1/01to 53,000.  The MDQ for the entire month of April was 30,000.  
+There were no retroactive changes made on this contract.
+
+Linda
+
+ Terry,
+
+You raise an excellent point.  First, let me clarify that when the change to the point mdq was input on 4/25, it was made retroactive to 4/1.  The TMS revalidation caught the change and made the adjust on 4/25/01 because this is the day the change was made in CMS.   TMS doesn't currently have the functionally in place to retroactively change scheduled quantities because of a retro change made by the upstream system.  The question is why was this change allowed by the upstream system?  Is there any business reason why we are changing contract data retroactively?  Is the current policy working?    We should probably get Rick involved get some of these questions addressed.
+
+Regards,
+
+Tammy
+
+The revaildation worked for 4/25, but does not do anything to the prior days in the scheduling system,  unless we manual schedule it accordingly. Do we have any flags in the contract or scheduling system to keep us from back dating a contract to the first of the month, if prior days have scheduled volumes greater than the change made to that contract? In this case their were 13 days of 5,000 scheduled above the contract MDQ, which should be scheduled as overrun and billed at that rate.
+
+  It looks like the revalidation process in TMS is paying off.  Thanks Jill.  
+
+Raetta,
+
+The pointMDQ was lowered on this contract on 4/25 at 10:07AM.  If you look at the Scheduled Quantity by Cycle Screen you can tell that the volume was lowered on the ID1 volume for 4/25 with a CQC reduction reason code (revalidation code).  They then changed their nom volume for the rest of the cycles.
+
+If you have any questions, feel free to call me.
+
+Jill
+3-0664

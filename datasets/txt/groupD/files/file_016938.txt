@@ -1,0 +1,76 @@
+Yet for all its advantages over a file server model, one drawback of
+NAS is that it shifts storage transactions from parallel SCSI
+connections to the production network.   This means the LAN has to
+handle both normal end-user traffic and storage disk requests,
+including backup operations.
+
+Thus, NAS doesn=01,t resolve one of the core issues associated with file
+servers  bandwidth consumption during backups.  Unlike storage-area
+networks, which remove back-up traffic from the LAN, NAS still uses the
+production network for backup and recovery.
+
+That said, NAS technology still supplies companies with an easy-to-
+deploy solution for resolving cross-platform issues while speeding
+access to stored files.
+
+To contact Amy Larsen DeCarlo:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FOR RELATED LINKS -- Click here for Network World's home page:
+http://www.nwfusion.com
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Network Appliance
+http://www.networkappliance.com/products/filer
+
+Auspex Systems
+http://www.auspex.com/storage_guide2k/guide3_3.htm
+
+Dell
+http://www.dell.com/us/en/biz/products/line_storage.htm
+
+Other storage-related articles from Network World:
+
+IBM adds muscle to storage network line, Network World, 03/20/00
+http://www.nwfusion.com/archive/2000/90172_03-20-2000.html
+
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to this
+message.
+
+Other Questions/Comments
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
+mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Account Executive,
+at: mailto:jkalbach@nww.com
+
+Network World Fusion is part of IDG.net, the IDG Online Network.
+IT All Starts Here:
+http://www.idg.com
+
+Copyright Network World, Inc., 2000
+
+NETWORK WORLD FUSION FOCUS: DAVE KEARNS on NOVELL NETWARE
+Today's Focus: Databases galore
+03/21/00
+
+Dear Wincenty Kaminski,
+
+Today's Focus: Databases galore
+Longtime NetWare managers lament the greater amount of resources needed
+for newer versions of the network operating system, with many sticking
+to their NetWare 3.11/3.12/3.2 servers simply because the earlier
+version is leaner and meaner.
+
+<aside> My first NetWare server was nondedicated and ran with 512
+kilobytes of RAM. </aside>

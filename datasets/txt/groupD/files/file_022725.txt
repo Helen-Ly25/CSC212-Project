@@ -1,0 +1,78 @@
+Notes:  Bisti electric unit has been down since Thursday evening March 14.  TW posted a Force Majeure notice and began allocating
+           San Juan Lateral on Friday, March 15, down from 880,000 to 780,000 mmbtu/d.  There will be a conference call today to discuss
+           repairs and length of down time.  Preliminary estimate on down time is 4 to 6 weeks.
+
+We are allocating approximately 90,000 to 100,000 mmbtu/d from San Juan.  After the conference call today, I will revise the posting.
+
+ds
+
+The Bisti Motor failed Thursday evening and resulted in a station ESD.  Initially, it was thought that the ESD was the result of a faulure in one of the fire detectors.  Once the alarms were cleared by the Operators and the station was totally reset, an attempt at a restart was made.  A variety of alarms (primarily related to the Motor RTD's) started flagging.  The Operators continued through a trouble shooting process that lasted until late this afternoon at which point it was determined that the motor had failed.  
+
+Industrial Repair Service (IRS) out of Farmington Nm. was contacted and a rep. (Doug Harrison shop foreman) is due on site this evening (Friday) to further evaluate and provide timelines/schedules for removal.  Todd Ingalls has been in discussions with IRS's Paul Heikkinen (505-860-2398) in an effort to coordinate this removal process.   At this point, Operations is proceeding with a turnkey scope of work request from IRS for removal, repair and re-installation.  Moving as quickly as possible to turnaround this motor, field estimates tonight are in the range of 4 to 6 weeks.  We are looking at a "stator" failure this time versus the historic "rotor" failures that have occured at this facility.  
+
+A couple of issues need to be discussed so I have set up a conf. call for 1:00 pm CST Monday.  (877-795-3687  pin 151120)  Updates should be available by this time.  (In the mean while, we are moving forward, pending IRS's availability, with the removal of the equipment)
+
+Please see the attached.																
+
+  
+
+ 
+
+fyi
+
+ds
+I just finished talking to Bill. He said that his brother Louis is not giving up and neither ae the doctors. Bill said that Louis can hear them talk to him and that he responds to feel, though Louis is still in critical condition. Bill said that the Lubbock Fire Department has been very supportive with food and beverages. I ask that your thoughts and prayers be with the " Jones" family and we will keep you all updated as time goes by. Bill also said that visitation to see Louis has been very limited.   
+
+Food For Thought-------Some jobs treaten or take our retirements, and some jobs treaten or take our lives. Now that we know, the kind of cards that life can deal to 
+us, ask yourself how lucky do you feel.
+
+Mountainair Team  /  Norm Gonzales
+
+Please include John on your distribution list.
+
+ds
+
+ID2:		Had to manually schedule Northwest CR 20786/24954, PNM CR 20785/25397, and TW CR 22948 because the receipt 		points were considered invalid.  The system EPSQ'd all the volumes down to 50%.  I didn't have any problems with the 		Northwest or PNM contracts, but I had to trace the TW admin contract all the way down the West Texas and Central 		pools.  I was able to reinstate a lot of the gas, but Astra's ended up at Socal and part of Richardson's gas ended up at 		Socal and PG&E.  Sempra's went to Calpine, Reliant went to Southwest Gas Mojave, and USGT's went to both Rio 			Puerco 	and Westar Ward so I fixed their volumes.
+
+		I had to manually fix Williams' CR 24925 and Texaco's CR 25923/25924 due to variances at El Paso Blanco and 			Mojave, respectively.  Williams was off by 1 MMBtu while Texaco netted to zero.  West of Thoreau scheduled to 			938,382 and San Juan at 772,209.  I confirmed the scheduled volumes with Gas Control for all the points involved.
+
+EVE:		Had to manually schedule the Northwest and PNM Hub contracts again.  I did not touch the gas sales on the admin 			contract.  Hopefully it will schedule in the Non-Grid.  ANR is slightly off, and one Northwest Receipt changed by 1 on 		cycle 3.  The Northwest delivery from Milagro should schedule on the Non-Grid.  I submitted the volumes to WFS as if 		they did schedule on the Evening.
+
+NON-GRID:	Confirmed down USGT's 27161 at Halley since NNG did not have a nomination in their system.  I got caught up trying 		to fix the Hub contracts that I did not notice the problem on the Evening cycle especially since Debra is working for 			the South end.  I nominated the payback volume on ANR's OBA for 15,000 on the 19th as well as the 20th through 			22nd.  I also confirmed the volumes for each day.  Check to make sure I am going in the right direction.  At least the 		system didn't get hung up during the confirmations like they did over the weekend.
+
+If you need me on Tuesday, call me at home or page me.  I plan to work Wednesday night unless someone tells me otherwise.
+
+Bert
+
+Notes:
+1) This is a tuning day, so expect lots of swing.
+2)  MW outputs are average values only in order to schedule overall gas
+nomination for the 24 hour period.
+3)  Actual MW must be handled in real time.
+
+(Embedded image moved to file: pic29972.pcx)
+ - pic29972.pcx 
+
+ID2:		Had to manually schedule Northwest CR 20786/24954, PNM CR 20785/25397, and TW CR 22948 because the receipt 		points were considered invalid.  The system EPSQ'd all the volumes down to 50%.  I didn't have any problems with the 		Northwest or PNM contracts, but I had to trace the TW admin contract all the way down the West Texas and Central 		pools.  I was able to reinstate a lot of the gas, but Astra's ended up at Socal and part of Richardson's gas ended up at 		Socal and PG&E.  Sempra's went to Calpine, Reliant went to Southwest Gas Mojave, and USGT's went to both Rio 			Puerco 	and Westar Ward so I fixed their volumes.
+
+		I had to manually fix Williams' CR 24925 and Texaco's CR 25923/25924 due to variances at El Paso Blanco and 			Mojave, respectively.  Williams was off by 1 MMBtu while Texaco netted to zero.  West of Thoreau scheduled to 			938,382 and San Juan at 772,209.  I confirmed the scheduled volumes with Gas Control for all the points involved.
+
+EVE:		Had to manually schedule the Northwest and PNM Hub contracts again.  I did not touch the gas sales on the admin 			contract.  Hopefully it will schedule in the Non-Grid.  ANR is slightly off, and one Northwest Receipt changed by 1 on 		cycle 3.  The Northwest delivery from Milagro should schedule on the Non-Grid.  I submitted the volumes to WFS as if 		they did schedule on the Evening.
+
+NON-GRID:	Confirmed down USGT's 27161 at Halley since NNG did not have a nomination in their system.  I got caught up trying 		to fix the Hub contracts that I did not notice the problem on the Evening cycle especially since Debra is working for 			the South end.  I nominated the payback volume on ANR's OBA for 15,000 on the 19th as well as the 20th through 			22nd.  I also confirmed the volumes for each day.  Check to make sure I am going in the right direction.  At least the 		system didn't get hung up during the confirmations like they did over the weekend.
+
+If you need me on Tuesday, call me at home or page me.  I plan to work Wednesday night unless someone tells me otherwise.
+
+Bert
+
+I've been trying to go into nominations and have not had any luck for 2
+days now.  Did something change?  My login id is  mclifton PW dominion.
+
+I wasn't sure who to contact so if you aren't the correct one please let me
+know.  Thanks
+______________________
+Vicki Tribble
+Dominion Exploration & Production - OKC
+Gas Marketing
+(405) 749-5243
+8-670-5243

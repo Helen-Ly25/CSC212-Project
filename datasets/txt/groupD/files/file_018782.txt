@@ -1,0 +1,75 @@
+This may be one of the things we have to deal with in connection with the SA 
+restructuring.  In the past it was easy enough to justify using Don's budget 
+since in theory all of your work was for his benefit.  Now it isn't quite so 
+clear.  I think we need to figure out exactly who you are supporting - is 
+there a separate RC for Argentina trading?
+
+Brent Hendry@ENRON_DEVELOPMENT
+02/03/2000 08:28 AM
+Do you have any information on this?
+Hi Brent!
+
+Quick question.  In the past I have been charging your expenses to RC 0303 
+which is Don Black's and Scott  Neal's RC.  You are listed in the system as 
+having RC 0807.  Which should I be using?  Should your expenses come out of 
+Don's and Scott's budget or yours?
+
+-Becky
+
+I sent the web address of the address of the site we were talking about last 
+week as part of another e-mail(1/27).  This is just to check and make sure 
+you knew it was there and have been able to access the site.
+
+The web site address is at the bottom.
+	
+	
+
+Christian has not yet gotten back to me but I have asked him to check on the 
+dates we discussed for early/mid March.
+Michael Etringer
+
+01/27/2000 07:09 PM
+
+I am not sure if Christian got back with you on the possible timing for our 
+legal seminar in Portland but Tim Belden is out until Friday and Christian is 
+out until Monday.  Christian indicated to me that he was going to call you on 
+Monday with a definitive date.  
+
+The web site is now available outside the firewall.  The location is 
+http://www.enronwest.com    Be aware that this is currently only a template 
+site. 
+
+Let me know if you need any additional information.
+
+Regards,
+Mike
+503-464-3836
+
+Dear Schuyler:
+
+It seems to me that you used to chair a seminar put on by the Euromoney
+people on swap documentation.  We used to send our new lawyers and more
+experienced paralegals to the introductory course and the more
+experienced lawyers to the advanced course.  It appears that Euromoney
+is no longer putting this on.  Are you doing something similar through
+another provider?
+
+Mark Taylor
+
+The system is certainly not set up to accommodate that now but we could 
+probably draft around it on a case by case basis.  It strikes me that while 
+we might be able to come up with a legal framework that would allow for this, 
+the credit considerations are more problematic.  I would guess that the back 
+office will also be unhappy about having to manually rearrange all of the 
+trades.  This really seems like it is similar to the Aquilla problem in some 
+respects.  When we suggested allowing one entity to trade for another, Credit 
+was quite concerned because the system wouldn't be able to check the 
+appropriate headroom.  I suppose Credit could just assign the lowest headroom 
+for any of the eligible entities to the entire relationship - would  that be 
+acceptable to everyone?  Another possibility is for the fund to set up a 
+master trading entity which does the trades with us and then does back to 
+back deals with whichever entities need the allocations.  That would let them 
+do a large transaction on EOL and then smaller transactions with the other 
+entities.  Of course, the master trading entity would need to qualify for 
+credit on its own somehow.  Guarantees from anyone other than the owner would 
+be difficult (upstream guarantee problems).

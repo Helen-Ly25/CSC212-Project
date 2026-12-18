@@ -1,0 +1,78 @@
+i'll stop by while making my rounds this afternoon.  and, you'll have to get someone else to tell the stories...i don't remember much of friday night and, as a result, susan had a "come to Jesus" meeting with herself this weekend.  may be the last of the truly good stories involving me for a while.
+
+Of course I'd like you to swing by, I like talking with you ... I hear you have some stories from Friday you need to tell anyway.
+
+Dave
+
+If you pull the Curves up under Pub Names you should be able to tell if the have any Omicrons attached to them on the Erms side...if the do, then you have to talk to Nilay Basu to make sure they are mapped on the Germs side...if they don't, then you'll have to attach an omicron and then speak with Nilay.  I can swing by later if you'd like me to explain in a little more detail.
+
+Susan
+How do I find out the omicron curves for these curves?  Would George know?
+
+Dave
+
+Please see below and note that the following curves do not have any omicron vol curves.  Can you help map these?
+
+Thanks,
+Frank
+
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for ALLIANCE in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for IF-PORTLAND in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for NGI/CHI./NIPSCO in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-TR-PH      ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: ARUBA-TP-PHY1        ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: ARUBA-TP-PHY1        ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for BB IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for CENTRAL IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for GBA IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for GBA TGS IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for NQN TGN IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for SALTA IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for SZ SUR IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for BB IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for CENTRAL IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for GBA IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for GBA TGS IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for NQN TGN IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for SALTA IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for SZ SUR IM in table RMS_INTRA_IF_VOL
+[Book: FT-DEN-GDL           ] Can't not find mapping for GDP-CIG/CHEYENN in table RMS_INTRA_IF_VOL
+[Book: INTRA-TEXAS-P1       ] Can't not find mapping for IF-TEXOMA OFFER in table RMS_INTRA_IF_VOL
+[Book: GD-NEW-GDL0          ] Can't not find mapping for GDP-CIG/CHEYENN in table RMS_INTRA_IF_VOL
+[Book: FT-IM-ENOV-PHY       ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: FT-IM-ENOV-PHY       ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for CORNWALL/IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for EMPRESS-CDN/IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for PARK-CDN/IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for ALLIANCE in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for IF-PORTLAND in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for NGI/CHI./NIPSCO in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-MT-2       ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: INTRA-CNT-TR-PH      ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: ARUBA-TP-PHY1        ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: ARUBA-TP-PHY1        ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for BB IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for CENTRAL IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for GBA IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for GBA TGS IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for NQN TGN IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for SALTA IM in table RMS_INTRA_IF_VOL
+[Book: SC-GAS               ] Can't not find mapping for SZ SUR IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for BB IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for CENTRAL IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for GBA IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for GBA TGS IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for NQN TGN IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for SALTA IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ARG-PH         ] Can't not find mapping for SZ SUR IM in table RMS_INTRA_IF_VOL
+[Book: FT-DEN-GDL           ] Can't not find mapping for GDP-CIG/CHEYENN in table RMS_INTRA_IF_VOL
+[Book: INTRA-TEXAS-P1       ] Can't not find mapping for IF-TEXOMA OFFER in table RMS_INTRA_IF_VOL
+[Book: GD-NEW-GDL0          ] Can't not find mapping for GDP-CIG/CHEYENN in table RMS_INTRA_IF_VOL
+[Book: FT-IM-ENOV-PHY       ] Can't not find mapping for CHI./N/BORDER in table RMS_INTRA_IF_VOL
+[Book: FT-IM-ENOV-PHY       ] Can't not find mapping for NGI/CHI./PEOPLE in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for CORNWALL/IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for EMPRESS-CDN/IM in table RMS_INTRA_IF_VOL
+[Book: INTRA-ONTARIO4       ] Can't not find mapping for PARK-CDN/IM in table RMS_INTRA_IF_VOL

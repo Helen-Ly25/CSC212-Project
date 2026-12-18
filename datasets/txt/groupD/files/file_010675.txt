@@ -1,0 +1,75 @@
+Our hedge fund group needs clarification on the issue of doing Brent and other European product deals w/ our hedge fund counterparties and booking them back to ENA, the entity with which all the funds have ISDAs. We just did two WTI/Brent crude oil spreads today, one w/ very large volume, and expect to be doing more such deals. 
+
+This is more than just a legal issue; it's going to impact credit and our strategy to get the funds trading on EOL as well.
+
+As we understand it, the main legal issue is that all the funds have an ISDA only w/ ENA and not w/ ECTRIC, so they (and I assume we) want all deals and legal exposure to be w/ ENA. To satisfy both parties' desires, all European product deals must be booked from ECTRIC to ENA. Sara, from speaking to you and from Justin's response below, it seems to me that the only legal hurdle we, the funds, and our traders might face is if no trader w/ ENA in Houston okays w/ the counterparty on ENA's behalf. However, there seem to be 2 other solutions (a netting agreement and novating) that get around this. As Sara knows, dealing on legal agreements w/ the funds can be onerous and time-consuming; negotiating more paperwork is not a viable option.
+
+From the credit side, as we understand it, the issue w/ not back-to-backing the trades w/ ENA is that the credit exposure will not be aggregated to the funds' net position in Houston and, therefore, not monitored. In other words, any exposure not sitting w/ ENA will be invisible to credit. so daily margining, etc. will  be incorrect. 
+
+From the EnronOnline side, as we see it there are a couple of issues. EOL wants the funds to trade online; an increasing number of funds also want to trade online. However, they do not want to be restricted to trading products that are only US based. Also, they would like to see more arb spread products like a WTI/Brent crude oil spread online. If neither desire can be easily met b/c we need a separate ISDA w/ ECTRIC (which potentially means, as above, more onerous and time-consuming negotiation), then it will certainly be detrimental for volume and also foresake a certain momentum that we are gaining now. 
+
+The point has been raised that the funds could trade European products if credit in London cleared them and if they were willing then to accept the general terms and conditions that pop up on EOL. We can assure you that they will not accept this.
+
+These are the issues as we see them from the origination side. There may be other issues that we're missing from the sides that I've mentioned as well as the trading/back office side. 
+Regards,
+Russ
+ 
+
+This is what we have heard from Legal and Tax so far.  We're trying to get a list of couterparties that currently will not trade with ECTRIC and only with ENA.
+
+i agree - assuming you follow janine's approach, then no adverse UK regulatory issues will ensue
+
+justin
+I assume that these are financial transactions. The current approach is the right one in the circumstances - i.e trade between ECTRIC and ENA, trade between ENA and third party (eg Bank of America). It is important that the trader agreeing to the deal with the third party in the name of ENA is located in Houston (they cannot agree deals in the name of ENA when located in London).  The pricing should be such that ENA is compensated for taking the credit risk with respect to the third party but otherwise all the economics should be with ECTRIC. 
+
+To avoid booking the back to back trades, a possibility would be an agreement on netting to be entered into by ECTRIC, ENA and Bank of America if all parties can get comfortable with the legal position.
+
+Another alternative sometimes put forward is that ECTRIC does the deal with Bank of America, the contract is then novated from ECTRIC to ENA, and ENA enters into a back to back swap on the same financial terms with ECTRIC.
+
+Note that we are currently working on a project to enter into financials through EFET LLC (arranged by EEFT) instead of ECTRIC (effective 1 November).
+
+Regards
+Janine
+
+Hi
+
+I am currently working in the London Risk group for Global Markets.
+
+At the moment we have a number of counterparties who do not want to transact with ECTRIC but would like to do deals only with ENA (e.g. Bank of America). As a result, if a London trader wants to carry out a trade with Bank of America, he will do an internal trade with a trader in Houston and then book a trade between the Houston trader (who trades under ENA) and Bank Of America. The trades are then confirmed from the Houston office.
+
+We were wondering about a couple of things:
+
+Are there any tax/legal implications we should be aware of as a result of booking the trades as we do
+Is there a way to approach these counterparties to get them to trade with ECTRIC (as this currently creates a lot of paperwork and administration)?
+
+Thanks for your help
+Maya
+
+Since I have to attend the Enron Net Works staff meetings Thursdays at noon, might it be possible to pick a different day?
+
+Joanne Rozycki
+Senior Administrative Assistant
+
+Are you still taking care of the Portland guys?  Do you have time to look at this?
+
+Here is the document.
+
+ 
+
+Mark,
+
+Per my voice mail, I would be very grateful if you or someone in your department could give this confirmation letter a quick review before lunch.  The intent of the deal is that we will pay Deseret a fixed price in exchange for a floating price based on the DJ-PV index.  However, if Deseret's plant goes down, then both parties will suspend payments the day following the unit outage, and resume payments once the unit comes back online.  If the index turns out to be greater than our fixed payment, we will pay Deseret  50% of the delta between the index and the fixed price.  
+
+Please call or e-mail me with your comments.  My number is (503) 464-7795.
+
+Thanks so much,
+
+Steve
+
+As long as this remains an internal only document, I do not have any problems with it.
+
+Mark,
+
+We are going to begin distributing a monthly newsletter for EnronOnline. This newsletter will be internal only for distribution to the trading floors including EOL, Enron Traders, Originators, Back & mid-office. There are some minor adjustments to be made to the layout and an additional quote to be added. 
+
+Please let me know your thoughts. If you have any questions, please give me a call.

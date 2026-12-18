@@ -1,0 +1,75 @@
+Financial Description :
+A US Methyl Tertiary Butyl Ether (M.T.B.E.) financial Swap Transaction with 
+The term of the Transaction shall be from the Effective Date of 01 Dec 2000 
+to the Termination Date of 31 Dec 2000.
+
+The Index for a Determination Period shall be the arithmetic average of the 
+mean of the daily high and low quotations for M.T.B.E. located in the talbe 
+entitled "Product Price Assessments:  U.S. Gulf Coast:  Waterborne:  c/Gal:  
+MTBE" for those issues of Platt's Oilgram Price Report published for the  
+applicable Determination Period.
+
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be gallons and 
+the volume shown shall be in total number of Barrels (42 US Gallons) per 
+month.
+
+==============================================================================
+=====
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+  
+Thanks - Rob Cass  -  Melba Lozano - Kevin Meredith
+                   x35491           x58986                  x39555
+
+Attached is my proposed form of Amendment, which would delete the old style 
+"ERMS" Collateral Annex and replace it with an ISDA Credit Support Annex.  
+Tanya, please take a look at the stairstep, and the segregation of collateral 
+provisions.  
+
+	Bradley Diebner
+	12/12/2000 06:03 PM
+		 
+
+Sure!
+
+	Lora Sullivan@ENRON
+	12/13/2000 09:19 AM
+		 
+Tana,
+
+Rick Shapiro has just scheduled a conference call at 10:30 AM Friday, 
+12/15/00.
+Could Linda Roberston and Chris Long arrive 15 minutes later for your meeting 
+on Friday?
+Hope this works.  Thanks!
+
+Lora Sullivan
+Federal Government Affairs Representative
+Enron
+1775 Eye Street, NW
+Suite 800
+Washington, DC  20006
+202-466-9142
+202-828-3372 (fax)
+email:  lsulliv@enron.com
+
+10:45 AM.-12:30 PM Meeting w/ Tana Jones
+     EB 3802
+Arranged by Taffy @ 713-345-7373

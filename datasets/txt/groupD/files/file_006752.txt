@@ -1,0 +1,74 @@
+I thought you would like this.
+Sarah Palmer
+10/27/2000 02:35 PM
+	Ruth A Lancaster@ENRON
+	10/27/2000 09:38 AM
+		 
+This is no way relects my political views?!?!?!?
+
+> http://www.cwdzyns.com/dubya/ <http://www.cwdzyns.com/dubya/>
+
+HEAD!!  PANTS!! NOW!!
+
+That boy's cranium should is a virtual planetoid..It should have it's own 
+weather system.  That was low, the poor boy will probably cry himself to 
+sleep on his large pillow.
+
+Great flick.
+PL
+
+I figured you would come back with that.  Did he ever marry that charger doll 
+or whatever they are called or did she wise up to the scam?
+PL
+
+Speaking of chargers, when is Ryan Leaf going to be stoned to death in the 
+town square?
+PL
+
+that is correct.
+PL
+
+plove,
+
+I'm looking in the _Converted folder in NetCo.  i count 6 files.  pls confirm.
+
+thanks
+
+Please do this ASAP...I have to head out of town for a few days and we need this done ASAP.  Thanks.  Curves are under NW and SW in the netco directory - ask Kam for help.  Thanks.
+PL
+
+The curve files for Netco will need to be modified before they are used in the new environment.
+
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
+
+2) Then hit the  << OLE Object: Picture (Metafile) >>  button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
+
+3)	Save your curves as normal
+
+4)	Any questions or problems, please give me a call 
+
+done.
+PL
+
+Again, let me know if you have not been taken care of.
+
+Cecilia
+
+Attached is the list of counterparties we need moved today.  The list has 140 counterparties on it.  Please let me know if you are not going to be able to move these today by 3:30.  Below is what we need done:
+1.  Only financial deals with these counterparties
+2.  Change the ENA book name from NG-Price to ENA-FT-WC-SJ
+3. commodity code should be NG
+4. cutoff date 1/1/02
+
+Please shout if you have any questions.  Thanks.
+PL
+ << File: cecilia book move.xls >> 
+
+This is done.
+PL
+
+With the bankruptcy filing of ENA Upstream yesterday, please find a listing of auto-terminating deals that need to be moved into the bankruptcy books.

@@ -1,0 +1,75 @@
+Twyla_S._Strogen@DOM.COM on 03/22/2001 11:25:07 AM
+Something I thought you might find useful..............
+
+Machelle F. Grim
+03/22/2001 11:11 AM
+
+FYI
+Based on a request by Dennis Bond, a new report has been added that allows
+external customers to see the group, name, and description for all reports 
+that
+they can run.  The report is called RPT_GROUPS_EX (group Reports), and can be
+run by internal users as well.  Only reports that are available to all 
+external
+customers are included, so company specific reports will not be displayed.
+Currently the report is 10 pages, and does not include a data file 
+(description
+can be up to 200 characters, and doesn't fit well into a spreadsheet).  Dennis
+wanted to be able to give new customers something to help them get started 
+with
+the various billing report options.  Since showing all reports didn't require
+that many pages, thought it might be helpful to include everything.  Good 
+idea!
+
+Robin Barbe did a long term sale to EES.  The volume is 1200 dt/day.  EES has 
+the option of taking delivery at Tenn Zone 5, meter #20816 or on CNG 
+(Dominion), meter DOMSP.  The contract price to EES is the same at both 
+locations.
+
+Deal 624140 is the sale on Tenn.  EES requested the volumes on CNG effective 
+3/23/2001.  I created deal 686905 for the sale on EES.  
+
+Kimat, I assume the CNG will need to hedged.
+
+Let me know if you guys are receiving the Transco postings.
+
+Re: Offers for Permanent Relinquishment of Firm Capacity in
+Conjunction with the Momentum Expansion Project
+
+As a part of the Momentum Expansion Project ("Momentum"),
+Transcontinental Gas Pipe Line Corporation ("Transco") is
+soliciting offers for the permanent relinquishment of firm
+transportation capacity on the Transco system from Station 65 in
+Zone 3 or mainline receipt points in Zone 4 to delivery points
+in Zone 4 or Zone 5 at or upstream of Station 165. Subject to
+certain conditions, Transco intends to combine such relinquished
+capacity with newly constructed capacity in order to render
+service under Momentum. Offers for capacity relinquishment may
+be made only for existing transportation services provided under
+Part 284(G) of the FERC's regulations.
+
+Valid offers must meet the following criteria:
+
+1. The capacity offered must result in a reduction of the
+facilities otherwise required to serve the subscribing
+shippers under Momentum;
+
+2. Inclusion of relinquished capacity in the project must result
+in a lower cost of service for the project than if additional
+facilities were constructed;
+
+3. The remaining contract term for the relinquished capacity must
+not extend beyond the 15-year primary contract term of the
+Momentum service agreements;
+
+4. Offers for permanent relinquishment will not be accepted from
+shippers who nominate for service under Momentum;
+
+5. Offers must identify the specific contract(s), MDQ, receipt
+and delivery point(s) in each contract at which delivery point
+entitlements (DPEs) will be reduced as a result of the
+relinquishment of firm capacity to those points.  Shippers
+will not be permitted to relinquish a geographic portion of
+any contract; and
+
+6. Offers must be unconditional, binding and irrevocable.

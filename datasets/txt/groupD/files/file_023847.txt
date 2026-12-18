@@ -1,0 +1,75 @@
+As promised to you below.  Kevin Howard and his group will now be reporting to Rod Hayslett in EGS.  The company number is 0366.  The cost center is 111718.
+If you need additional information, please do not hesitate to contact me at X36528.
+
+Thanks so much for your help.
+
+I understand that you have spoken with Leticia Leal in search of updated information on above group.  I have requested this information from Mr. Howard.  However, he is currently involved in the credit packages and has not had time to get this information.  I will get it from him as soon as he is available.  
+
+Terri Bachand  
+
+Enron Global Finance
+(713)853-6528
+
+FYI
+
+Please feel free to forward this message throughout your organizations. =20
+
+It has been decided that given current environment PEP will not open to the=
+ general employee population until further notice. The Performance Manageme=
+nt Team is poised to go 'live' when nescessary and we will keep you informe=
+d of developments as they occur.
+
+If you have any questions please contact your Performance Management Adviso=
+r.
+
+Global Performance Management Team
+
+FYI
+
+I received word today that given the current environment, PEP will not open to employees for feedback on Friday, November 9 as originally planned.  I will keep you informed of developments as they occur.
+
+Which company?
+
+Did we reduce interco int rate this year? number seems significantly lower than last year $21.7MM.  We have $23MM interest income shown in long range projections.
+
+Where do you stand on this stuff now?
+
+For everyone, if we are going to get this done, we need things taken care of.    If there is a problem you need to let us know ASAP!
+
+we need to provide Andersen:
+signed legal letters from V&E and the Special Committee (Rogers and Butts)
+a legal perspective on backdrafts (Fossum)
+a copy of the bank letter regarding material adverse changes (Howard)
+signed management re letter (signees to be determined)
+footnote cleanup (Saunders, et al)
+
+we are scheduled to close on Friday but more likely over weekend and fund Tuesday of next week.  Any help I can give you with AA, just let me know.  What are we still waiting on from them?
+
+Kevin
+
+side question...when is the formal NNG and TW debt financing going to close.
+we still have yet to finish Andersen review activities
+
+Do you have a candidate?    I would argue that we are looking at a process review, so anyone who can do a process review could do this.
+
+Rod,
+
+I agree with Kenneth Cessac's response.  We should evaluate our current process for collecting, validating and distributing measurement data and consider new ideas and alternatives to improve the process.  Assistance from a consulting firm that specializes in this area would probably be better than using Rutherford.
+
+Charlie      
+
+This question has been raised several times over the past 10+ years, should we combine GMS, Field Operations, and some of the Gas Control functions to create a single source for measurement data.  I do not feel that changing a reporting relationship would correct any problems.  
+
+I feel the time and effort can e better spent improving our current data collect process and data flow between SCADA and PGAS.  While this process is working I feel that it requires to much manual intervention and handling.  The IT department, Measurement Technology, Gas Control Hot Seat, and the Data Analysis are all involved in keeping the data flowing between SCADA and PGAS.  We should step back and re look and the current process and see what improvements can be made to better control and maintain this process.
+
+ A second area that should be looked at is the data validation process.  Currently Field Operations, Data Analysis, and GMS all  manually review measurement data.  With all of the computer and software technology available I feel that we could easily automate most of the current manual data validation.
+
+I have limited experience with the Rutherford company and what they could provide towards improving these items.  I feel that a company that specializes in SCADA and such as UTSI would be a better option.  
+
+Charlie, Ken, I would like to meet with you this afternoon if possible (2:00 pm) so you can bring me up to speed on PGAS and Sullivan's concern so we can respond to Rod by early next week.
+
+Thanks,
+
+Don
+
+I'm going to defer this to the experts.  Please convey your thoughts to Rod.

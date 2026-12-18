@@ -1,0 +1,74 @@
+NOV		DEC		
+	Flash	ISO Short-Pay 	Flash	Total Payment	
+Willamette	(836,787)	(189,532)	(307,544)	(497,076)	
+CRC	(227,274)	(51,477)	(326,887)	(378,364)	
+
+Melissa,
+	Just make payment for the Willamette portion of the e-mail below. CRC has agreed to be paid when we complete actualization for Nov. and Dec.
+
+								Chris
+							
+
+Melissa,
+	The payments that we need to send out to these counter parties are listed below. These payments are being made based off of our estimates for both the month of Nov. and Dec. The Nov. payment is being calculated at 23 cents on a dollar (Due to the ISO short-pay) while the Dec. payment is dollar for dollar.  We will then actualize both Nov. and Dec before the close of the May accounting month. Please give me call if you have any questions on this topic.
+
+					
+	NOV		DEC		
+	Flash	ISO Short-Pay 	Flash	Total Payment	
+Willamette	(836,787)	(189,532)	(307,544)	(497,076)	
+CRC	(227,274)	(51,477)	(326,887)	(378,364)	
+
+I got it and will give you feed back by close of business tomorrow.
+
+				Chris
+
+Chris,
+
+I just wanted to follow up with you to ensure that you received the ISO Audit
+Plan draft yesterday.  If you did not receive it, please let me know so that I
+can re-send it.  We would like to receive your feedback before we finalize the
+document.
+
+Thanks,
+Linda
+
+*******************Internet Email Confidentiality Footer*******************
+
+Privileged/Confidential Information may be contained in this message.  If you
+are not the addressee indicated in this message (or responsible for delivery of
+the message to such person), you may not copy or deliver this message to anyone.
+In such case, you should destroy this message and kindly notify the sender by
+reply email. Please advise immediately if you or your employer does not consent
+to Internet email for messages of this kind.  Opinions, conclusions and other
+information in this message that do not relate to the official business of my
+firm shall be understood as neither given nor endorsed by it.
+
+Melissa,
+	The payments that we need to send out to these counter parties are listed below. These payments are being made based off of our estimates for both the month of Nov. and Dec. The Nov. payment is being calculated at 23 cents on a dollar (Due to the ISO short-pay) while the Dec. payment is dollar for dollar.  We will then actualize both Nov. and Dec before the close of the May accounting month. Please give me call if you have any questions on this topic.
+
+					
+	NOV		DEC		
+	Flash	ISO Short-Pay 	Flash	Total Payment	
+Willamette	(836,787)	(189,532)	(307,544)	(497,076)	
+CRC	(227,274)	(51,477)	(326,887)	(378,364)	
+
+This is to notify everyone that STAR operations are going resume in Folsom
+on Tuesday, May 8 2001.  The synchronizing of the databases is going to
+start at 10:00am.  Starting at 10:00 please discontinue sending data and
+requests for data to the Alhambra site (166.49.55.18).
+
+After 10:00 please send all data and requests for data to the Folsom IP
+address which is 166.49.120.18.
+
+The STAR application should be available in Folsom at 11:00am.  Any data
+submittals and data requests will be processed at that time with the ack
+file being sent out.
+
+Thanks for your patience.
+
+FYI
+
+This is to notify everyone that STAR operations are going resume in Folsom
+on Tuesday, May 8 2001.  The synchronizing of the databases is going to
+start at 10:00am.  Starting at 10:00 please discontinue sending data and
+requests for data to the Alhambra site (166.49.55.18).

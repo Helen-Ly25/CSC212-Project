@@ -1,0 +1,97 @@
+My manager had a question concerning the ETA's and if they can be modified
+if our Lawyers have comments or changes that they would like to make.
+Thanks
+
+Any concerns?
+Sent by: Arfan Aziz
+The EOL help desk received a call from Isabelle Ealet at J Aron in London 
+(0171 774 2103).  She was asking them why she could not trade with her id and 
+password that she had been given.
+
+I called her and explained that she could not use a Guest Id to trade and 
+told her that she needed to send in a UK PA (explained to her the location of 
+the form on the web site).  She said she would send one to us.
+
+Then she told me that it was not a problem anyway because she called her New 
+York office and asked them to give her and id - they set her up as a sub 
+user.  She then told me that she transacted a deal in London for EN590.  I 
+told her that her PA would not cover this and I am not sure she understood 
+this ?
+
+Therefore she will have transacted in London under a US PA - correct ?  
+Please advise as to how we are to deal with this.
+
+Thanks
+
+Arfan
+
+Happy 1999 and welcome back.  Sorry to hear about your travel problems.  I 
+know how much fun a night in the airport can be.  I'd be happy to talk about 
+the US commodity laws at one of our group meetings.  I'm going to be in 
+London the last week of this month - maybe we can set something up for then?
+
+Scott Sefton
+12/27/98 11:06 AM
+I've been thinking about what we could cover at our London trading meeting 
+every Tuesday and thought it would be a good idea if we could get you to give 
+the group a 15-20 minute overview of US commodities law. I think this would 
+be particularly helpful for our newest members, Robert Quick and Mark 
+Elliott. Please let me know what you think. Thanks!
+
+Yes, thanks - I think Tana is going to call to get some help interpreting the 
+numbers.
+
+Rudi Zipter
+01/27/2000 07:42 AM
+Mark,
+
+Was the market data on gas and power volumes useful to your project?
+
+Rudi
+
+Christian has not yet gotten back to me but I have asked him to check on the 
+dates we discussed for early/mid March.
+Michael Etringer
+
+01/27/2000 07:09 PM
+
+I am not sure if Christian got back with you on the possible timing for our 
+legal seminar in Portland but Tim Belden is out until Friday and Christian is 
+out until Monday.  Christian indicated to me that he was going to call you on 
+Monday with a definitive date.  
+
+The web site is now available outside the firewall.  The location is 
+http://www.enronwest.com    Be aware that this is currently only a template 
+site. 
+
+Let me know if you need any additional information.
+
+Regards,
+Mike
+503-464-3836
+
+Do we know where J Aron wants us to settle the trade done from London?  If it 
+is still settled by payment to New York, this one trade probably does not 
+cause too much heartburn. (See the note from Steve Douglas in Tax next 
+following.)
+Yes.  Our tax compliance system is premised upon the trading "pattern" (type 
+of trader, location, etc.) represented to us in the materials pursuant to 
+which we establish a counterparty.  In this case, J Aron is transacting via 
+either a different legal entity in London or a branch of the entity that was 
+initially approved that is located in London with a password acquired on the 
+basis that they would be trading from New York (presumably from a U.S. 
+corporation).  In either event, while there may not be an issue as to this 
+particular transaction, because we do not know the type of counterparty with 
+whom we are transacting, we could potentially have a U.S. tax withholding 
+issue when settlement payments are made (this, of course, assuming that we 
+settle with the London branch/entity trading with the U.S. approved 
+password).  Consequently, we would prefer to more tightly contain the trading 
+patterns of counterparties and not permit this type of trading (doesn't this 
+violate reps made in the GTC?).  Alternatively, if all that is occurring is 
+that a U.S. approved counterparty is using a password to transact from a 
+different physical location, this presents an issue for the counterparty 
+(namely, creation of a taxable presence in London or such other location) 
+but, so long as we only settle with the approved counterparty under the terms 
+pursuant to which their account was set up (i.e., in the U.S. in the case of 
+this transaction), this should not present an issue for EOL.  Give me a call 
+should you want to follow up.  Steve.

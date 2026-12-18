@@ -1,0 +1,74 @@
+Steve Harris would like to let you know that your hard work during the past few months has been sincerely appreciated.
+
+A "Thank You Luncheon" has been scheduled to express this appreciation.  Please mark your calendars to attend a luncheon on Friday, September 7, 2001, from 11:30a - 3:00p at Jillian's, 7620 Katy Freeway.
+
+We hope that each of you will be able to share this time with Steve and the TW Commercial Group.
+
+Please RSVP to me by Friday, August 31. 
+  
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
+
+	Lori, please coordinate any testing for the Customer teams for NNG and TW with Mike Bodnar.
+	Thanks. Lynn
+
+As we discussed this morning in Shelley's staff meeting, below is the information about the Business Objects Upgrade.  
+
+Lori:  We are recommending a coordinated testing effort to verify that the upgrade does not effect customer reports.  Please coordinate with Legale and any individuals from Rick's, Lynn's or Sheila's group as they so designate.  
+
+Brad
+
+Brad,
+
+This is what I would like to convey to the users at this time.  Also, let everyone know that I am available to attend their individual staff meetings.
+
+The Business Objects IT staff is currently in the process of upgrading the hardware and software for Business Objects.  The hardware will provide better processing times and more stability.  The software upgrade will provide some bug fixes and enhancements.
+
+As far as the effect to the users, the impact should be minimal.  
+
+If the users accesses Business Objects through InfoSource.ETS.Enron.com, there will be no changes.
+If the users accesses BO through ZABO, they will need the new version installed.  This will accomplished through a Corp script that will either push the new software onto the users PC or they will have to select a Start menu item.
+
+The go live date is Dec 1.
+
+Lori Saffer will be sending reminder e-mails as the deadline approaches.  
+
+Thank you for all your help,
+Lori Saffer
+713-853-0641
+
+	fyi.  Thanks. Lynn
+
+Lynn--
+  Today during the team leader meeting you mentioned setting up a meeting with the Solution Center for next Tuesday. I realized
+later that I was planning to comp next Tuesday because I am working this coming weekend. Possibly they might be short-staffed
+next week with it being Thanksgiving week. Could we schedule with them for the Tuesday after Thanksgiving?
+
+                                          Thanks-
+                                                 Shirley 
+
+	Shirley, I have forwarded your message to John.  Thanks. Lynn
+
+Lynn--
+  Today during the team leader meeting you mentioned setting up a meeting with the Solution Center for next Tuesday. I realized
+later that I was planning to comp next Tuesday because I am working this coming weekend. Possibly they might be short-staffed
+next week with it being Thanksgiving week. Could we schedule with them for the Tuesday after Thanksgiving?
+
+                                          Thanks-
+                                                 Shirley 
+
+	FYI.  Thought you guys might be interested in this.  Thanks. Lynn
+
+ 
+
+could you also send a copy to Lynn Blair and myself.  thanks fs
+
+Frank, I sent the draft of the summary to Dave yesterday, I'll let you know if I receive any comments. 
+
+Dave, here is another example of the underlying issues concerning the practice of index readings because of late charts. Courtney will distribute a summary draft of our recommendations later today, specifically addressing the 7 and 16 day charts issues.
+
+Gary,  I received a call on 11/13 from Bill Lindley (Clayton Energy) agent for City of Hartley, IA.  Bill was inquiring about the actual daily volume allocations at POI 60551, Meter Number 722015-01.  He incurred about $5,503.35 in DDVC penalties for the month of Oct.  2001 due to daily variances at the TBS.  Bill was asking if the actuals were estimated from the 17th - 31st.  In checking with Frankie the end of the month index readings were used to estimate the volume due to the chart being received after close.

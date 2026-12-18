@@ -1,0 +1,79 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>17</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:10:22 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/24/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>11/24/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>11/24/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/24/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/24/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/24/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNISubject>Thanksgiving Holiday
+</OMNISubject>
+        <OMNICategories>Public Holiday</OMNICategories>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/24/2000 10:10:39 AM;10/24/2000 10:14:40 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>18</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:16:46 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>UT vs. A&M
+</OMNISubject>
+        <OMNICalendarDateTime>11/24/2000 02:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>11/24/2000 02:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>11/24/2000 02:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/24/2000 02:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/24/2000 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIBookFreeTime>1</OMNIBookFreeTime>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/24/2000 02:30:00 PM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>19</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:11:39 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/27/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>11/27/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>11/27/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/27/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/27/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>NXB2
+</OMNISubject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/27/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

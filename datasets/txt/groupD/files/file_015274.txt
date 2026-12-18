@@ -1,0 +1,74 @@
+Ed, 
+
+I believe that Jill was going to show EEX a bid with the understanding that any deals on HPL would go with the pipeline after the sale. We were working under the thought that we need continue to conduct business as usual for HPL until the sale is finalized. The HPL piece is just a portion of supply that we are bidding on, and Jill was going to present them with bids for their total package (Enron and HPL).  Let me know what you want to do. If you don't want to place a bid, I will pass that on.
+
+D
+Daren,
+
+It is my understanding that Enron should not be attempting to purchase wellhead supply on HPL per the contract 
+
+Bob, 
+
+I have made a few adjustments to the wellhead file, with some comments. Please review the file and make the changes in Sitara today. Let me know if you have any questions or if something changes.  Thanks.
+
+D
+
+P.S. How do you like the shading?
+
+ 
+
+That's no problem.
+
+D
+
+Daren,
+
+Not to be picky, but this deal is in for 5322 and I confirmed 5323, do you mind if I up it one giant decatherm.  I need to so I can path in balance and prevent  errors on our reports.
+
+Thanks.
+
+That's fine.
+
+Daren,
+
+Is it alright if I enter the following deals?
+
+Bob
+
+Bob,
+
+The following production is now on-line and a ticket should be created and entered into sitara based on the following:
+
+Counterparty			Meter			Volumes	Deal #	Price				Period		Global No.
+Louis Dreyfus Nat Gas Corp		9874			750mmbtu/d	NYA	If del vols <300/d, 88% GD
+											>300/d, 100% GD less $0.29	4/12-4/30	96058618
+
+Pure Resources, L.P.		9882			425mmbtu/d	NYA	100% GD less $0.14		4/17-4/30	96058384
+	
+FYI, we will create and submit committed reserves firm tickets for the remaining term of the deals beginning with the appropiate month.  Additionally, these are Producer Svcs. deals and should be tracked in the IM Wellhead portfolio... attached to the gathering contract.
+
+Thanks,
+
+vlt
+x3-6353
+
+See attached files
+
+ << File: fdlet.doc >>  << File: fdlet2.doc >> 
+
+FYI.
+There was flow at HPL meter 1505 on April first that didn't have a deal ticket out there ....
+
+but now there IS a deal ticket out there to cover it .... 740374
+
+Please link it or whatever you have to do to make it work
+
+THANKS
+
+Lee
+
+Go ahead and adjust the deals to bring us in balance.  What is the daily flow for the Saxet well now?
+
+D
+
+In looking at  the MTD prod. vs. nom numbers, we have consistently been under nominated by about 2,000/day at Three Rivers and 2,000/day at the Saxet well.  We are making our imbalance worse, cumulative.  We need to update our forward position and our nomination by 4,000/day to stay in balance to entitlements.

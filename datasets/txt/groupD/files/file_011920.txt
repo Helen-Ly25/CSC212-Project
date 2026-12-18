@@ -1,0 +1,74 @@
+Hi everyone!
+
+Once again I find myself being tasked by Geof Storey. Houston has requested that we make lists of all applications that we use and also that we consolidate all of the files (models and data) that are critical to our business (I don't think MP3's count) into one directory on the network. This is so that these items can be included in the proposed deal with newco. The Calgary Trading group has set up a directory on I:/trading/newco and I think if each group did the same that would be great. Each group should probably have one person in charge of the directory so there isn't any overlap. Call me with any ?'s/
+
+Thanx 
+
+Chris
+
+sounds good 
+
+I will make sure the trading stuff get there. Any dirt on my brother would be greatly appreciated.
+
+Chris - In order that we are able to set up the transfer of files in an orderly fashion and, more importantly,  maintain security protections for certain directories (e.g. legal) I believe a better approach is to replicate our existing directory tree structure under a new I:/Newco/ directory.  At this level we can then break things out into the required subfolders (e.g. accounting, trading, legal, ...). 
+
+In this regard we have set up the I:/Newco/ directory and started to create subfolders. I ask everyone who has put information in the I:/trading/newco directory to move it to  I:/Newco/ under their applicable subdirectory (which may need to be created).  I apologize that this is a hassle for those who have already transfered files.
+
+If you have any concerns please let me know.
+
+Regards
+Chris
+
+Hi everyone!
+
+Once again I find myself being tasked by Geof Storey. Houston has requested that we make lists of all applications that we use and also that we consolidate all of the files (models and data) that are critical to our business (I don't think MP3's count) into one directory on the network. This is so that these items can be included in the proposed deal with newco. The Calgary Trading group has set up a directory on I:/trading/newco and I think if each group did the same that would be great. Each group should probably have one person in charge of the directory so there isn't any overlap. Call me with any ?'s/
+
+Thanx 
+
+Chris
+
+ 
+
+Peg,
+
+When you get that list together could you please send it to me?
+
+Thanx
+
+Chris
+
+1
+
+If you're receiving this email its because we're still waiting on a response from you.  Please reply to this message ASAP.  See below for details.
+
+Thanks,
+
+Dan
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop (stand alone computer).
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank you,
+
+Dan Diamond
+
+This is an example of what one analyst sent me for his personal directory
+
+ 
+
+Then sign in
+
+am not
+
+Dan Dorland - Affraid of his brother's IM furry
+
+ << File: Energy Companies Hit By Investor Fears of Illiquidity.pdf >>
