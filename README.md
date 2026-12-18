@@ -1,23 +1,6 @@
 # CSC212-Project
 Project focuses on clearing duplicate and near-duplicate `.txt` files within a provided directory of the system. Runs entirely on your computer.
 
-## Build and run
-
-Needs a C++17 compiler (GCC or Clang) and CMake. Plots also need Python with matplotlib.
-
-```
-cmake -S . -B build && cmake --build build
-./build/run_tests
-./build/make_dataset data/d2500 2500          # add --originals DIR to use your own texts
-./build/dupfinder data/d2500/files            # options: --t 8  --cache data/my.cache  --show 0
-```
-
-Without CMake:
-
-```
-g++ -std=c++17 -O2 -Iinclude -Iinclude/dupfinder src/*.cpp apps/main.cpp -o dupfinder
-```
-
 ## How it fits together
 
 `src/pipeline.cpp` runs every stage in order. No data structure calls another one directly, except where a

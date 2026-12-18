@@ -7,3 +7,5 @@ datasets/pdfs/
 .vscode/
 outputs/
 results/
+datasets/demo.cache
+.venv/
