@@ -45,7 +45,7 @@ cache is saved, so their old entries disappear without calling `erase`. The exac
 
 ## What counts as a near-duplicate
 
-Two files that are not identical and whose similarity hashes differ by at most `t` = 8 of 64 bits. Files can
+Two files that are not identical and whose similarity hashes differ by at most `t` = 5 of 64 bits. Files can
 also be grouped through a chain: if A matches B and B matches C, all three are one group.
 
 ## Running the evaluation
@@ -73,8 +73,8 @@ On generated text, with a 2-core Linux machine. Times are means of 5 runs, excep
 | Seen before, 25,000 files | cuckoo filter: 21 bits per file | hash set of full keys: 236 bits | 11x less |
 | Seen before, 25,000 files | cuckoo filter: 21 bits per file | Bloom filter: 13 bits | **1.6x more**, but it can delete and is 5x faster |
 | Near search, 23,000 files, t = 2 | BK-tree: 8 us per query | linear scan: 100 us | 13x faster |
-| Near search, 23,000 files, t = 8 | BK-tree: 1,048 us per query | linear scan: 111 us | **9x slower** |
-| Near quality, 25,000 files, t = 8 | precision 100%, recall 84% | | |
+| Near search, 23,000 files, t = 5 | BK-tree: 1,048 us per query | linear scan: 111 us | **9x slower** |
+| Near quality, 25,000 files, t = 5 | precision 100%, recall 84% | | |
 
 The cuckoo filter's measured false-positive rate was 0.09% to 0.15%, below its limit of 0.20% (the limit assumes a
 full table). It uses more memory than the Bloom filter because each 12-bit fingerprint is stored in 16 bits, and the
