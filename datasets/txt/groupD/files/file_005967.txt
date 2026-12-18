@@ -1,0 +1,77 @@
+I haven't had the nerve to look at the stock price this AM.  At least the Chronicle article allowed that the world was not necessarily ending for Enron.
+ 
+Have a Happy Thanksgiving if possible!!!
+ 
+
+hayslett
+
+And (from home - I'm working the polls this week) pray tell whom do I get the capital structure from.  
+
+saunders will provide ovhd rate; professor rosenberg w provide afudc factor...we both need a direct cost estimate for the project
+
+Can you give us the overhead rate and AFUDC rate for the Trans Pecos (Transwestern) estimate? 176 miles of 24" in west Texas, with one compressor station of 13,000HP.
+
+George Davis 
+Senior Project Estimator 
+Phone:713-345-6199 
+Fax:   713-646-7522 
+George.C.Davis@enron.com 
+
+Do you have this data?
+
+Rod,
+
+Per our conversations yesterday there is one other item that we would like to obtain: the current percentage ROE and return on rate base allowed by FERC.  If there is someone in your organization that I can contact please let me know.
+
+Thank you for all of your help!  I hope that you get to relax and enjoy at least some of your holiday.
+
+Regards,
+Sarah
+
+Thanks.
+
+I have it - I will get it to her.
+
+Do you have this data?
+
+Rod,
+
+Per our conversations yesterday there is one other item that we would like to obtain: the current percentage ROE and return on rate base allowed by FERC.  If there is someone in your organization that I can contact please let me know.
+
+Thank you for all of your help!  I hope that you get to relax and enjoy at least some of your holiday.
+
+Regards,
+Sarah
+
+The data is actually aggregated and netted, the specific deal data is not provided.   The detail he described might be the aggregate of 40 deals at that point none of which may directly relate to transportation deals.   See the bolded data below.   The example given basically says I am in a position of having more gas at Ventura in January 2002
+than I have commitments to sell by 10 MMCF/d.     Did you understand that?    
+Rod,
+
+Hopefully, the firewall procedure would be enough for FERC on the trading data we provide.
+However, it would be better if we could cut back on providing specific data.
+Do you see any way to do this?
+
+Frazier
+
+FYI
+
+I would confirm Jerry's comments.
+
+Regards.
+
+I have the following comments:
+Credit Data
+I believe the write-up is accurate, but I have cc'd Paul on this memo to confirm.
+
+Financial Trading Risk Data
+We provide aggregate position data for ETS not aggregate VAR, e.g.  ETS is long 10 MMCFD natural gas at Ventura for January 2002, etc. vs. ETS has $1.5 million total VAR.  This is necessary for two reasons: 1.) Enron's VAR does not necessarily equal the sum of its subsidiaries VAR since there may be offsetting positions  throughout the business units.  2.)  Our trading books software (Caminus) does not have the capability to compute VAR in accordance with the specific methodology required (Monte Carlo simulation) in the Enron policy.
+
+Project Analysis Data
+I think this write-up is accurate, but I have cc'd Lisa and Cheryl to confirm.
+What do you think of this?
+
+Rod and Joe,
+
+Here is a proposed write up of the procedures we use to protect the data that we send to RAC.
+Please take a look and give me your comments.
+Thanks!

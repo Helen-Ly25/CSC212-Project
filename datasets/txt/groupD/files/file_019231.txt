@@ -1,0 +1,75 @@
+prompt=fwdCv[month+1][j];
+				if(month==toEndMonth-1)  //spot month
+			    	prompt2=prompt;  // end point
+				else
+                    prompt2=fwdCv2[month+1][j];
+               
+			
+				
+				F0= prompt - (nperiods-j)*(prompt2-prompt)/(double)freq;
+			
+				spot = F0 + spot1; // new price process 11/99
+
+				spread=prompt-spot;
+
+                if(RECORD && month<toEndMonth && traj<=10) //Since toEndMonth itself is not in the deal term because we did toEndMonth++ in main routine
+					fprintf(fp,"%d\t%d\t%d\t%f\t%f\t%f\t%f \n", traj,month,j, spot,prompt, prompt2,F0);
+
+			
+				it++;
+				is=hist3(spot, bin_dim[it],  bin[it]);  ///
+				if(is<1) is=1;
+
+				for(i=1;i<=bin_dim2;i++)
+					if(is-bin_dim2/2+i-1<1)
+						bin2[i]=bin[it][1]-bin[it][is];
+					else if(is-bin_dim2/2+i-1> bin_dim[it])
+					    bin2[i]=bin[it][bin_dim[it]]-bin[it][is];
+					else
+						bin2[i]=bin[it][is-bin_dim2/2+i-1]-bin[it][is];   //chose bin_dim2 odd
+
+				
+				is2   =hist3(spread,bin_dim2, bin2);
+				if(is2<1) is2=1;
+
+				index= (is-1)*bin_dim2+is2;
+
+				pBin[it]=index;
+				a[index][it] +=1.0;
+				c[index][it] += spot;
+				d[index][it] += prompt;
+
+/* = populate the transition matrix = */
+  
+				prob[pBin[it-1]][pBin[it]][it-1] +=1.0;	//[1..Ns]2 [0..Nt-1]?				??			}//end of j?		}//end of month???} // end of traj??/*  =============== free space ===============  */??if(RECORD)?   fclose (fp);??free_ivector(pBin,0,Nt);?free_dmatrix(fwdCv, 1,toEndMonth,1, freq);?free_dmatrix(fwdCv2, 1,toEndMonth,1, freq);?free_dvector(price,0,toEndMonth);?free_f3tensor(nrv,0,toEndMonth, 1, freq, 1, nfactor);?free_dvector(bin2, 1,bin_dim2);?free_dvector(ffVol,1,toEndMonth);??free_dmatrix(L,1,toEndMonth, 1,nfactor); ????}?/*?	for(i=1;i<nCurvePts;i++)?		for(k=Krange[i];k<=Krange[i+1];k++)?			volume[k]=volumeBin[i]+(k-Krange[i])*injectionRate[i];?*/???	return 1;?}?
+
+Marshall,
+
+Thanks. My assistant will call him to confirm.
+
+Vince
+
+Vince,
+     Patrick is confirmed for today.  His cell phone is #713-301-7158.
+
+Marshall Brown
+Vice President
+Robert Walters
+Phone #: 212-704-0596
+Fax #:212-704-4312
+marshall.brown@robertwalters.com
+www.robertwalters.com
+
+This email and any files transmitted with it are confidential and
+intended solely for the use of the individual or entity to whom they
+are addressed. If you have received this email in error please notify
+the system manager.
+
+This footnote also confirms that this email message has been swept by
+MIMEsweeper for the presence of computer viruses.
+
+Kevin,
+
+Thanks.
+
+Vince

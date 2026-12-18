@@ -1,0 +1,74 @@
+I would like to set up a conference call for Monday the 8th to discuss this. Let me know if you will be available around 09:30 am CST and I'll set it up. If I have left anyone off the list let me know. 
+Thanks
+RJ
+
+Gary would you please respond to their question as it is our concern as well.
+
+ds
+
+Rich / Rick,
+
+Operations & the Gas Controllers didn't know about this till yesterday, when alarms started to appear in Houston.
+I'm not sure what is expected from operations. In the last paragraph of Gary's letter, he indicates shutting down
+for 30 minutes, 7 times a month. Is that what he is saying? Let us know what you find out.
+
+Thanks,
+Korey
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+We have added some point to the Scada database that are provided to us
+by Gary Choquette's Peak Power Predictor.  His message below describes
+their function better than I would.
+
+I've listed the points below with their descriptions, alarm value(s) and
+comment.
+
+Although these points are listed with the other Analog/Discrete points,
+they are not coming from the field RTU.  They will act like normal
+points so it's easy to put them together.  For those using the intranet
+"Adhoc" reports, they will show up on that.  The key is that the
+Discretes that we receive from Gary all end in ".CC" and the Analogs end
+in ".SC".  We also try to include the (CLC) in the description to depict
+that the information is coming from the Closed Loop Control Systems.
+
+Register	Description				Alarm Value
+Gary's Comments
+
+GALP.1901.CC	Tri-State Data Old - site Unavail (CLC)	0 = Normal, 1 =
+Alarm 		(can not retrieve data from Tri-States site)
+GALP.1902.CC	Tri-State Calc Off-Line / Data Error (CLC) 	0 =
+Normal, 1 = Alarm 		(utility is off-line or error in the
+data)
+GALP.1903.CC 	Tri-State Power Peak In Progress (CLC)	0 = Normal, 1 =
+Peak 		(a power peak is currently in progress)
+
+GALP.7901.SC	Probability % Today is Peak (CLC)     HI = 95  HIHI = 96
+A number between 0 and 100 indicating that today is likely to be a power
+peak day.
+GALP.7902.SC  Probability % Now is Peak (CLC)       HI = 95  HIHI = 96
+A number between 0 and 100 indicating that a power peak is active now.
+GALP.7903.SC	Peak Time (hour.min) (CLC)
+
+Please let me know if you have any questions,
+
+Thanks,
+
+Angela Sayegh
+713-853-5021
+
+>  -----Original Message-----
+
+no.  Let me try and catch up with Rich.'
+
+DS
+
+Darrell - Did you ever find out what we have on the Atoka points regarding sulfur monitor?
+
+Lorraine after looking over what volumes we'll be receiving we'll be needing a total sulphur instrument at this location. I understand NGPL has one at the Indian Basin Plant which is an Old Barton Recorder type. These type of instruments will not pick up all the sulphur we're experiencing out of the field in that area. We have instruments that will pick up butyl sulphur along with many others that most other companies equipment can't read at this time. We're also experiencing large amounts of butyl which is a major problem for us in the Atoka field. By receiving this into our system we're having to batch or inject corrosion inhibitor's in our pipelines for protection. This is a cost to operations that we need to get a handle on. Thanks for your help in this matter
+RJ
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+Rich Jolly
+10/02/2001 11:07 AM
+Perry I agree with Arnie and the team. In order to keep our pipelines in good shape we need to know what we are receiving, especially from these larger delivery points. It seems like every time we agree to something different than what we require operations has to go back to marketing for dollars or put in equipment to correct the situation. We're trying to cover all bases up front so this doesn't happen in the future.
+Thanks
+RJ

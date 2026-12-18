@@ -1,0 +1,76 @@
+Bill-
+
+Can anyone answer Cheryl's question below.
+
+Thanks,
+Eric
+
+Eric:
+ 
+    Could you please tell us what the maximum temperature of cooling water
+at maximum ambient temperature will be?  Could you also tell us what the
+minimum temperature of cooling water at minimum ambient temperature will be?
+We'll need this fairly quickly to design the generator for this job.  Your
+help is greatly appreciated!
+ 
+    Thanks!
+ 
+Cheryl
+
+Stewart and Paul,
+
+I have heard that MPC has contracted with Avista to do their load balancing. Has anyone contacted MPC to discuss continuing or renewing our relationship with them in the future. MPC is likely month-to-month with Avista as they were with us. Has there been any progress with EPE? What are your expectations for retaining them? Of all our service customers these would be the only two I am truly concerned about getting back. I think we have seen significant revenue from both, more because of the information they provide then because of the fee structures. Please let me know if you have any questions, or if there is anything I can do to assist.
+
+Thanks,
+Bill
+
+Count me in...
+
+Bill
+
+You are invited to an Employment Law training for Managers on July 12 from 1:15 pm to 4:30 pm at 2 World Trade Center (2WTC) - Mezzanine 5.  Managers from EBS - Portland will also be attending.
+
+The training is sponsored by Enron's Fair Employment Practices Department and will help Enron's Managers and Supervisors better manage the daily employment decisions and risks. You will gain a better understanding of the laws and regulations that define your individual and organizational accountability. This training will address the complex realms of employment opportunity, unlawful harassment, discrimination, retaliation, as well as aspects of selection, promotion and performance management and corrective discipline.  In addition, this training will discuss roles in managing risk - keys to supervisory success - some basic information on privacy obligations and some discussion of key HR policies.  
+
+Please RSVP by emailing or calling Grace Rodriguez at x8321.
+
+Thanks!
+Amy
+
+Jim,
+On Tuesday we sold the CAISO replacement reserves at Malin for HE 15 and HE 16, then HE 18 through HE 22.  We were exercised for the first 40 minutes of HE 15 (for the last 20 minutes of HE 15 our energy was uninstructued and we received the dec price).  For HE 16, and HE 18-22 we were awarded the capacity payment but were not exercised.  The capacity payment should be at least $91.86 for each hour it was received.  If you have questions, please let me know.
+Thanks,
+Bill
+
+Group,
+
+When doing swaps please use the swap function in Enpower. Do not enter annuities anymore for financial deals. Be sure to specify whether you are buying or selling index and then what index you are selling (NP15 inc/dec...etc).  An example appears in the attachment.  Swaps have caused disputes that have dragged on for months in the past, so call me with any questions.  
+Thanks,
+
+Bill
+
+ 
+
+We will pay APS losses of 1 mw for HE 1 PDT only on July 4th.  Lisa has made the tag and put the losses in the preschedule sheet.  Kate has made the enpower for this deal (#672781, and #672785).  Please put the price in for deal #672781 (buy from EPE).
+
+Thanks,
+Bill
+
+Group,
+
+Two totally different issues for you.
+
+First:  When scheduling transmission on Portland General Electric from John Day to Malin we MUST use deal #146517, we MUST make the price zero.  We extend this deal in scheduling and change the delivery points.  We then make an annuity to ST-NW for losses.  Easy.
+
+Second: For the third time in two weeks the behavior of the Real-Time Group after 6 PM has been brought up.  We will talk more regarding this in our meeting next week.  It is important to note that we need to remain within the bounds of professional behavior at all times.  Enron has a zero tolerance policy regarding harassment (language or behavior that offends or belittles others).
+
+Thanks for your attention.
+
+Bill
+
+Fran,
+If this deal was zeroed out (and it has been after the fact), then we should also have received a credit for no longer buying from MPC (the other side of the deal, 
+deal #549160). We should only lose $40 (the net difference). Any ideas?
+
+Thanks,
+Bill

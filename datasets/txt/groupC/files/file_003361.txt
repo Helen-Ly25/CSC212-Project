@@ -1,0 +1,79 @@
+GUI/Formulas Example:
+
+Constants
+Intensity Factor: [4]
+Dead Interval: [240]
+Offset Reversion Ratio (ORR): [0.3]
+Transaction Reversion Ratio (TRR): [0.3]
+Spread Minimum [0.04]
+Spread Maximum [0.50]
+Offset Minimum [0]
+Offset Maximum [0.49]
+Spread-Offset Minimum [0.01]
+
+         INPUTS           OUTPUTS
+Intensity Formula
+Formula # Intensity   Spread Offset  Suspension
+S1  >220   -0.01 n/a F
+S2  <30   +0.01 n/a F
+S3  <10   +0.02 n/a F
+
+Transaction Formula
+Formula # # Transactions  Spread Offset  Suspension
+V1  <4   n/a -0.01 F
+V2  >3   n/a +0.01 F
+V3  >5   +0.01 +0.02 F
+V4  >10   +0.02 +0.04 F
+V5  >15   +0.04 +0.15 F
+V6  >20   n/a n/a T
+    
+Note that #Transactions would be #Buys or #Sells, as appropriate. Note also 
+that #Buys and #Sells are not intended to be an absolute count, but rather 
+are a moving measure of the number of buys or sells which have recently 
+occured.
+
+In this example, all Constants and Formulae are editable by the user through 
+the GUI.
+
+Simulation
+
+Obviously, if we want to proceed, we will want to conduct several simulations 
+to prove concepts and evaluate responsiveness. However, to give some idea of 
+how the above might work when a market starts to run in a particular 
+direction, please see the attached:
+
+Additional Features
+
+System Notifications
+
+There should be two kinds of notifications for the Robotrader, which will be 
+similar to Stack Manager Garbage Checks: Warning and Failure levels for both 
+Offset and Price. The warning levels will trigger a pager message. The 
+Failure levels will trigger a pager message and the product will be 
+automatically suspended. The Price checks will be against prices input by the 
+trader (not relative price movements, but actual price). There should be both 
+maximum and minimum price checks (e.g. gas is trading at $5.50. The 
+notification levels could be $8 at the top end and $2 at the bottom end). 
+Offset checks will only be against a maximum value.
+
+Dave
+
+Jim: 
+Your words of encouragement are greatly appreciated.  I've certainly had some 
+troubles this quarter.  I do appreciate your offer but I don't want to take 
+away from the amazing year you've had so far.  Maybe you should come trade 
+this...
+John
+
+Jim Schwieger
+12/06/2000 05:42 PM
+Through the year's (Sounds like Im really old) I have learned that the really 
+great Individuals come down on themselves for circumstances beyond their 
+control when in fact their performance is far beyond what anyone else could 
+have done.  I believe you are one of those individuals.  I appreciate what 
+you have done with EOL and the burden you have had to take on.  This 
+especially hits home when I see what has happened to you P/L the last 3 
+months.  You are expected to carry the world without having any NYMEX 
+liquidity to cover your risk.  I would like to offer to transfer $30 million 
+out of the Storage Book to the Price Book.  Without you and EOL I could never 
+have done what I've done.

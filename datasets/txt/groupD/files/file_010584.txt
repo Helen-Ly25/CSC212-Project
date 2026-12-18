@@ -1,0 +1,74 @@
+3. What happens in case we use simulation technology?
+
+We can discount at the risk free rate along each scenario (each scenario will 
+recognize the downside and/or
+upside at different points in time in different states of the world).
+If we run a sufficient number of scenarios, we shall get a distribution of 
+NPV as of today.
+Knowing this distribution means that we can estimate risk, but in most cases 
+we are still holding
+it. The expected value should be, therefore, adjusted for risk. This is 
+equivalent to using a 
+discount rate with a risk premium.
+
+I hope this helps. Please, call me with additional questions. Sorry for a 
+delay in responding
+to this question. I ran my response by Stinson and Vasant, to make sure we 
+all agree.
+It's a very complicated technical problem and the financial theory does not 
+have
+good answers.
+
+ 
+
+Vince
+
+Stinson,
+
+Original version.
+
+Vince
+
+Vince,
+
+Would you mind looking this over and suggesting or making any changes you 
+feel necessary?  Now that we are past Stinson and Samer's series, I'd like to 
+use it next week.
+
+Thank You!
+
+Sam
+
+Alex Huang
+06/20/2000 03:38 PM
+Sam, 
+My 2 cents.
+Alex
+
+http://www.mackichan.com/products/version_3.5_prices.htm
+
+Sevil,
+
+Please, take a look at the attached newsletter.
+
+Vince
+
+Energy Info Source <custsvc@energyinfosource.com> on 06/23/2000 07:24:22 AM
+Energy Info Source - http://www.energyinfosource.com - is privileged to
+make available to you a free trial subscription to Restructuring Today
+until July 11.
+
+Restructuring Today is the leading daily trade newsletter focused solely
+on the deregulation, restructuring and convergence of the electric, natural
+gas and telecommunications industries, with a special focus on emerging
+markets.
+
+You do not need to do anything to continue to receive this trial. However,
+if you do not want to receive any more trial issues, please reply to us
+and with the word "cancel" in the subject line.
+
+Restructuring Today has distinctive industry news and analysis which Energy
+Info Source can't deliver from the wire services, and at only $487 (regular
+price for an individual subscription) for 250 issues each year, we consider
+it a bargain. As a special offer to Energy Info Source users, Restructuring
+Today is offering $50 off the regular subscription price.

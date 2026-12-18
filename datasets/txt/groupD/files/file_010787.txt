@@ -1,0 +1,75 @@
+Done.
+
+D
+
+   
+
+We are finally closing another month.  Please change the demand fee on deal 157278 for July 2000 from $33,239.39 to $22,159.22.
+
+Thanks,
+Megan
+
+Gary, 
+
+Do you have any record of this?
+
+D
+Daren - was there a deal for 5.000 at CP&L on Feb. 21?  CP&L shows 5.000, but I have looked in MOPS and there is not a deal.  Can you verify whether or not there was a deal for that day?  Thanks.
+
+Aimee
+
+Rebecca Griffin@ENRON
+03/20/2001 01:18 PM
+Aimee,
+
+I received a call from CP&L about the February 2001 production invoice.  They are showing 5,000 mmbtu on February 21 for HPL.  We are not showing anything for HPL on that day.  Could you verify if this is correct?
+
+Thanks for your help.
+
+Rebecca
+
+Bob, 
+
+I guess you need to make sure that this is the same well that they nominated during bidweek.  If it is, then we do need to change the price to GD.  If it is a new well behind the meter, you can either create a new deal ticket for this piece, or create a pricing tier on the old ticket.
+
+D
+
+   
+
+Daren,
+
+Please read this memo and the one dated 2/21/01 from Vance.  He told me all new production should be entered at IFHSC.  The deal in question is 634075.  Do you want it changed to Gas Daily?  Please advise.  Thanks.
+
+Bob
+
+Tom/Bob,
+
+The following production is now on-line and a ticket should be created and entered into sitara based on the following:
+
+Counterparty			Meter			Volumes		Price				Period		Global No.
+HESCO Gathering Co., LLC	9876			85mmbtu/d		100% GD less $0.17		3/13 - 3/31	96057368
+
+FYI, Susan will create and submit a committed reserves firm ticket for the remaining term of the deal beginning with the month of April.  Additionally, this is a Producer Svcs. deal and should be tracked in the IM Wellhead portfolio... attached to the gathering contract.
+
+Thanks,
+
+vlt
+x3-6353
+
+See attached letter
+
+ 
+
+Briant, 
+
+I'm not going to be interested.  I'm looking for a boat that is a little bigger.  Thanks.
+
+D
+
+Briant Baker
+03/21/2001 08:17 AM
+I checked the boat and it is 17 ft, 7 in. long, it is a Capri model # 1750CH, it has a am/fm cass.  The motor is 3.0L MerCruiser Alpha Sterndrive (135 hp) 
+
+<Embedded StdOleLink>
+
+Tim,

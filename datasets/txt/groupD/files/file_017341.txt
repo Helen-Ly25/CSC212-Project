@@ -1,0 +1,74 @@
+Thanks,
+Melissa
+
+Fran - It looks like you either made changes or added legs to this deal 
+today. Do they need to reconfirm this? Please let me know.
+
+Thanks,
+Kate
+	
+	
+
+Can you find out if we are supposed to confirm the legs of this City of 
+Roseville deal that were input today.  And what it is exactly that they are 
+doing with these legs.
+
+Thanks!
+
+This was just a practice deal entered by Phil yesterday to test our new 
+version of deal entry. He zeroed out the volume, but neglected to kill the 
+deal or at least change it to no confirm. So this is NOT a good deal - I'm 
+killing it now.
+
+Thanks,
+Kate
+
+Evelyn Metoyer@ENRON
+03/09/2001 09:46 AM
+Kate can you ask Phil Platter is Dane Energy Corp the correct broker on this 
+deal?
+
+Thanks
+
+Tom Alonso's deal has been entered - Deal #461177
+
+Kerri Thompson@ENRON
+11/16/2000 02:10 PM
+missing deals
+
+jeff r
+selling williams
+20-30th
+25 mw
+sp15
+115.00
+on peak
+
+jeff r
+buying ees
+20-30th
+25 mw
+sp15
+114.95
+on peak
+
+tom a
+buying koch
+20-30
+25 mw
+114.00
+palo
+on peak
+
+Testing was done in the test database; however, once they released the new 
+version of deal entry into production, they tested one more time to make sure 
+that the new fields were pulling into our scheduling reports. It was a 
+precautionary measure taken so that we wouldn't enter deals all day long only 
+to find out that they wouldn't show up in the Enpower to CAPS report at the 
+end of the day. Sorry for the confusion.
+
+Kate
+
+Evelyn Metoyer@ENRON
+03/09/2001 10:34 AM
+Hi Kate,

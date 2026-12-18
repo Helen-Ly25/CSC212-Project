@@ -1,0 +1,74 @@
+You will enter a box which should already be set for REXEC and an XWindow 
+emulation. You need to specify the Host Type as Sun, enter your User Name and 
+Password, set the Host Name to: 
+
+capers.ect.enron.com
+
+and then, on the Command Line, type the following (carefully):
+
+/usr/openwin/bin/xterm -display @D
+
+Then, use the file menu to Save this as capers.xs and then click on the Run! 
+menu. within a second or two, a window will open up with you logged into the 
+serve capers. You are now on a Unix server, and the directory is your home 
+directory. From here, if you simply type "sas" the 3 windows for an 
+interactive session with SAS should open on your desktop. You are in business.
+
+5) you also need to install your ftp. follow the procedures with the 
+software, and then create a new session called "enron" where you choose as 
+the server simply "earth" (do not add any further descriptors such as 
+.enron.com). supply your user name and *unix* password, check the "remember 
+password" box, and the default communication setups should be correct (eg, 
+host type as "automatic detect").
+
+when you invoke ftp and connect to enron, it will put you in your home 
+directory on the Unix system, the same directory your xwindow comes up in 
+under Exceed.
+
+if you have any problems, i'll be happy to help
+
+Clayton
+
+PS i have a complete set of new SAS manuals i am happy to loan out if you'll 
+just write your name down when you take them.
+
+Kevin,
+No prolem.
+
+Vince
+
+Kevin G Moore
+07/27/2000 02:12 PM
+Soon we will be losing two members of the Research
+    group.
+They are not leaving the same day however ,a same
+day celebration will cut cost somewhat.
+
+Please let me know ,
+
+Alexios leaves on Monday - July 31
+and Farouk will soon follow.
+        
+
+     (menu)
+Peach cobbler
+ice cream
+fruit tray
+
+Please inform before Monday..
+
+                                                                           
+Thanks
+
+                                                                      Kevin 
+Moore
+
+Richard,
+
+Please, let me know what the timetable is. I would like to talk to Anjam a 
+few days before
+to break the news to him. I hope I can save him for the company and offer him 
+a position in Houston.
+We desperately need skills he has.
+
+Vince

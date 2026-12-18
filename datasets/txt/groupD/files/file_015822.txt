@@ -1,0 +1,77 @@
+I wanted to confirm that I will be walking in the Heart walk on November 3rd.  I'm working on collecting those pledges.  I hoping that it is kosher to hit up family members for pledges.
+
+Mary
+
+I don't know if Carl is going to walk in American Heart Walk becuase of his knee problems, heaven forbid that walking would injure his knee so he couldn't play tennis.  You could probably talk him into walking, because he won't do it for me after seven years of marriage I have lost my influence/I'm officially taken for granted.
+
+I will be walking this Saturday so lets meet at my house and drive over together.  
+
+Thanks, Mary ... will you be joining us after the walk at my house?  Is Carl walking, too?  It's kosher to hit up family members (I've collected from my Mom and Lloyd's Mom), as long as they don't mind.
+
+Are you going to walk this Saturday in "Race for the Cure"?  Do you want to head over there together?
+
+Leesa
+
+Leesa,
+
+I wanted to confirm that I will be walking in the Heart walk on November 3rd.  I'm working on collecting those pledges.  I hoping that it is kosher to hit up family members for pledges.
+
+Mary
+
+I just checked the SAP reports on Harrier I LLC, Grizzly I LLC, Pronghorn I LLC, Roadrunner I LLC that the total losses of $710,594,336 have not been booked in SAP for September.
+
+Facundo:   Essie and I will confirm with Donette tomorrow, but for the time being, plan on reversing the $710 million book loss on the entities listed below (if you determine that they were in fact booked) and include Schedule M adjustments to deduct as interest expense the purchase price paid by Harrier $6 mill., Roadrunner and Grizzly $15 mill. each, and Pronghorn $1,000 for the lower tier entities purchased from LJM. 
+
+We will confirm and let you know before noon tomorrow.   Thanks, John. 
+
+I just talked to Ron Baker, who advised me that the total losses to be booked are $710,594,336 and they will be booked as follows:
+
+Raptor I		Harrier I LLC		$406,326,409
+Raptor II	Grizzly I LLC		$15,531,889
+Raptor III	Pronghorn I LLC		$309,508,781
+Raptor IV	Roadrunner I LLC	($20,772,742)
+
+Please check SAP to see if the numbers have been booked before the close as Ron wasn't sure if they had been booked or not.
+
+Essie
+
+Facundo:   See the note below.   Please note that you will need to reverse the book loss recorded on the upper tier entities (Harrier, Roadrunner, Pronghorn and Grizzley) for the purchase of the lower tier entities in the amount of about $600 million.   In place of the reversal of the book loss, you should record a tax Schedule M to deduct the same (about $600 million) of interest expense.   I am working with Essie to determine which entities will report how much of the $600 million purchase price.   Thanks, John.
+
+FYI
+
+Essie:
+
+The purpose of this message is to communicate to you, for co-ordination with the appropriate "MARC" personnel, the relevant facts of the transactions that closed on Friday, September 28, to unwind the Raptor structures.  As I likely will not return to the office until just at the time of September close, I thought it might make sense for you, with Brent's assistance, to make sure that the appropriate reporting personnel are notified of the tax adjustments that should be made to book these transactions.
+
+Each of the "top tier" Raptor entities (Harrier, Roadrunner, Pronghorn, and Grizzly) "purchased" from LJM the membership interest that LJM owned in the "bottom tier" Raptor entities (Talon, Bobcat, Porcupine, and Timberwlf, respectively).  Harrier paid $6 mil, Roadrunner and Grizzly each paid $15 mil, and Pronghorn paid $1,000.  As a result of these transactions, the purchased entities became book consolidated with Enron. Also as a result of these transactions, a total book loss of around $600 mil was recorded (divided among the books of each one of the four structures).  
+
+For tax purposes, the purchasing and purchased entities are all disregarded entities of Enron Corp. (or EES, in the case of Pronghorn and Porcupine).  The repurchases are to be treated as merely a final payment made by Enron Corp. (or EES, as the case may be) on a contingent debt instrument.  Accordingly, the entire book loss should be reversed for tax, and instead an interest deduction recorded on the tax books of each purchasing entity for the amount that was paid to purchase the bottom tier entity.  For examply, Harrier will record an interest expense deduction for $6 mil.  
+
+We have not been told yet exactly how the book loss will be spread among the four structures, and whether it will be booked on the top tier or bottom tier entities' books.  Ron Baker likely will have an answer on this issue by the time you see this message.  
+
+Please leave me a voice mail if you need assistance before I return to the office on October 10.  Thanks! 
+
+DMD
+
+Per my conversation with Eloise Williams the proceeds of $138,475,829 were never recorded on 33R but were recorded on 33Q.  Since this is a sale of inventory I'm assuming that the gain will be ordinary and should be reduced by the tax basis in the credits of $104.8 million.
+
+Mary, I'm not sure what accounting is doing.  The entry below is not complete.  For third quarter close company 33R received proceeds of $138,475,829 for SO2 credits.  The credits are held in inventory on company 33Q, the mark-to-market revenue for the SO2 is reported on 33R.
+
+The attached workbook is my best guess of the tax basis in the credits ($104.8 million); the tax gain should be about $33.7 million.
+
+Can you check with your accounting contacts for company 33R to get a complete picture of the accounting entries?
+
+ << File: so2 inv1.xls >> 
+
+The correct entry is a debit to 19999995 (Cash) and a credit to 45000000 (Revenue)
+
+Jeff,
+
+The SO2 entry was booked to the following accounts:
+
+Debit to 19999995             $138,475,829.50
+Credit to 20011000            $138,475,829.50
+
+Eloise Williams
+Enron Global Markets
+713-345-1667

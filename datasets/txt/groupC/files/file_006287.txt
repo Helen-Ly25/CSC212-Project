@@ -1,0 +1,74 @@
+Kevin, 
+
+Per your request, here is some basic information on Trans Pecos.  Please let us know if you need additional information or prefer it in a different format.
+
+Thanks, Kim.
+
+   
+                                                     
+
+              
+
+Yes, this would be fine.  Please stop by and mark your day(s) on the calendar that is pinned up on my wall.
+
+Thanks, Kim.
+
+Hi Kim - Would it be alright if I take my 2002 floater day 2/14 pm and 2/15 am?  I've got to take my mother to the Treemont to sign the papers,etc. on Thursday afternoon and then help in the early morning on Friday when the movers come.  Thanks.
+
+Lorraine 
+
+Julie, it looks like a slip of the finger on Roger Hayes vs. Robert Hayes.  FYI, K. :>)
+
+Please note there will be a meeting at 3:00 today in Danny's office regarding the floor plan.  We hope that everyone can accommodate their schedules to attend the meeting.  
+
+If you have any questions, please call Julie at x33597.  Thanks.
+
+I checked with our Travel Agency and they cannot secure cheaper tickets than what we are seeing on the internet.  It looks like $1,100 - $1,200 is about the price for the Houston to Rome roundtrip.
+
+FYI, Kim.
+
+James,
+
+Would you please send Kevin Howard the email version of the economics for Trans Pecos and copy me.  Kevin is working with ArcLight as a potential equity investor for our portion of Trans Pecos.  Please let me know if you have additional questions.
+
+Thanks, Kim.
+
+Kim and Eric:
+Could we send to ArcLight the models for TransPecos and Sun Devil that reflect what we had in today's presentation? You can either send directly to him (and cc me) or send to me and I will forward on to them.  Everyone did a great job today.  Thanks again.
+Kevin
+
+I have no off duty time to report.  I've been here.
+
+Thanks, Kim.
+
+Please submit!!!
+
+adr
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
+
+FYI, Kim.
+
+Everyone,
+
+As stated below in Rich's memo, the quantities that will be posted in the new daily unsubscribed report are the same quantities that TW is currently sending in EDI files. As part of the permanent solution, the EDI process will need to be modied when the website is modified.
+
+I would like to review messages that are sent in TW EDI files for unsubscribed capacity and operationally available capacity.
+
+ TW currently sends a text message with each of the EDI unsubscribed capacity files that are sent to customers.  This message is:
+
+	Capacity at these points is subject to the capacity available on the relevant path for the receipt and delivery point combination(s) requested. (2)  Please contact your Marketing Representative for information concerning point with capacity less than 5,000 Mcf/day. (3)  Transwestern is willing to consider expressions of interest concerning available capacity or requests for capacity.  Shipper interested in available capacity may either contact their Marketing Representative or submit a request for service to Transwestern Transportation Marketing, P.O.Box 1188, Houston, Texas 77251-1199 or by facsimile to (713)646-8000.
+
+For operationally available capacity, TW currently sends the following text message with each EDI operationally available file:
+
+	The below listed capacity is an estimate of the unutilized capacity that will be available on the effective date above, until further notice is posted.  The capacity is only an estimate and is subject to change without notice due to the transient nature of pipeline operations.  There are no guarantees expressed or implied that this capacity will be available.  Formal nominations to the pipeline will be processed in accordance witht he company's tariff provisions for scheduling of all available capacity.
+
+Please review and let me know if any revisions need to be made to the above text messages.
+
+Thanks,
+Mary 
+In a meeting to discuss a new FERC commission ruling, it was decided that TW needs to post daily unsubscribed capacity information to the web by August 10th.  Since the daily numbers will be the same as the monthly numbers for August through October, we will post the monthly numbers published through the new TW unsubscribed capacity system as if they were daily numbers.  The posting will be for two days in advance.  (i.e. on August 1, we will post numbers for August 3).  Since these will be the same numbers used by EDI, TW's unsubscribed capacity EDI will not need to change at this time.  To do this, TW's new unsubscribed capacity posting must be in production by the 10th.  We will do our best to be ready for testing the daily posting by Monday,  August 5. (Jeanne & Patty - is August 6th doable for testing and August 10th doable for production?)

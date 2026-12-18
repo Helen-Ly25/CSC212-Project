@@ -1,0 +1,77 @@
+Ray
+ - CZN102301mod.doc 
+
+Below is a perliminary report that Citizens sent and their recommendation.  Please note Rob's message.  
+Gary will you and Tiny review the report and next week we can set a conference call to discuss what we 
+think that can be done if we choose to regulate our pressure to the Citizens site.  The call will include all
+the above personnel.  After we have our call I would like to call Citizens and let them know if there is anything
+TW can or is willing to do, or is it a Citizens design problem.
+I will let everyone know the dial in number on Monday.  I will be on vacation tomorrow.
+
+Thanks DS
+
+ 
+Since  I was temporarily assigned to another position during the time that gas was  introduced to this line, I have asked my employee Martin Conboy to create a log  of events on how these stations had been operated.  I will send it to you  later today.  
+ 
+Can  you have David Roensch review to see if anything is missing.  I feel that  it is a good idea to document the different operation modes with results prior  to agreeing on any further changes.
+ 
+I had to delete a couple figures to get the size  below 1 meg to email.
+ 
+Call if you have questions.
+ 
+Ray
+ - CZN102301mod.doc 
+
+Darrell 
+
+This report shows the Williams balance that has accrued in December.  
+
+ 
+
+We need to watch this real close.  We are scheduled for a conference call with Griffith and Citizens and El Paso.
+They want to discuss operational scenarios.  Jesse I will let you know when and where so you can listen and add
+your view points from a gas control perspective.
+
+Thanks DS
+
+This schedule is for performance testing as follows:
+
+1) Cold Start Test
+     Must bring the plant up to Base Load in less than 8 hours.
+     Scheduled to start both CT's during HE 8:00
+
+2) Steam Turbine Trip Test:
+     Scheduled to occur in HE 17:00 then bring CT back up to base.
+
+3) Operation at Minimum Load:
+     Scheduled to occur  HE 21:00 to HE 22:00
+
+Special Request to DETM for today is to permit Griffith to change plant
+output without constraint as long as we strive to make the average MW shown
+on this schedule for each hour.
+
+Note: If something happens and BVZ cannot stay on this schedule, then DETM
+can again call for limits on the timing of ramp up or down as required.
+
+(Embedded image moved to file: pic22741.pcx)
+ - pic22741.pcx 
+
+This is an email sent to me after my conversation with Rob last week.  I don't know where he is leading with this.  However will
+every one please read the below and Jerry in my absense please work with everyone to try and come up with a solution that 
+TW is willing to live with as we go forward as TW and EMAR (operators for Citizens).  
+Sorry I won't be able to any help this week as I will be traveling to New Mexico for my Mom's funeral.  I will try and stay in the
+loop as best I can.  Thanks for everyone's help in resolving this issue.
+
+DS
+
+Citizens had concerns about the amount of noise and vibration at our Citizens Plant Station and has recently had an expert on this subject visit the site and take measurements.  The preliminary report indicates that the current configuration could potentially fail at full load conditions with a inlet pressure exceeding 740 psig.  Since Citizens does not want to limit the capacity of the power-plant, we are asking that your delivery pressure be temporarily reduced to 700 psig.
+I have attempted to document the different operation modes that we have observed your station operating under along with any back-ground information that I was able to document. As discussed, in the design phase of this interconnect, I was informed that batching would only occur under low flow conditions, and do not understand the benefit of batching in the manner that was done earlier this year.
+Per our customers request (Griffith Energy) Citizens installed equipment capable of measuring down to extremely low flow rates that include three measurement runs.  A 10" Instrument Ultrasonic, a 4" Invensys Turbine meter, and a 2" Instrumet Rotary meter.  Although I questioned this requirement at the time, the low flow condition occurs so rarely, it is inconsequential.
+I have analyzed our log files for the month of November (11/1/01-12/6/01) and found that the only time the smaller runs operate is momentarily as the power plant starts up.  The following volumes are accumulated totals per run for this time period.
+Run Size        TW      Flow (Mcf)     Percent of Flow                              EPNG    Flow (Mcf)        Percent of Flow 
+2"                                   107.9              0.0089%                          0.2            0.0018% 
+4"                      1,280.8              0.1059%                                                 2.1                  0.0153%
+10"                         1,208,076.9            99.8852%                                          13,714.4                99.9829%
+My point is that in the event that you do not feel comfortable in setting your actuated valve immediately downstream of your flow control valve to take Citizens' requested pressure cut, consider temporarily using the flow control valve as  pressure control.  The month of November included considerable power-plant testing, and therefore the above numbers are higher that during commercial operation.
+When TW found it's in a difficult situation in regards to finding a solution to measuring a low flow (which appears to be erroneous information), Citizens worked with you in good faith.  All we are asking is the same in return.
+ <<Griffith-TW-Chrono.xls>>

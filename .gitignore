@@ -1,7 +1,7 @@
 build/
 *.o
 .DS_Store
-datasets/
-.vscode/datasets/.venv/
-datasets/.venv/
+.vscode/
+datasets/demo/
+datasets/pdfs/
 data/

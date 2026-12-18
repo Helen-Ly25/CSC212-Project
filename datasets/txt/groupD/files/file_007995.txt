@@ -1,0 +1,74 @@
+The Counterparty to our trades
+
+Enron's counterparties to trades will be the individual market participants 
+with whom our bids and offers get matched - our counterparty will not be the 
+Exchange itself or a clearing house.
+
+We shall only be told the identity of the counterparty(ies) with whom we have 
+neen matched after that matching process has occurred.  There is no mechanism 
+to filter counterparties based on credit quality, types of counterparty etc.  
+Hence, there is no effective credit control left to trading participants over 
+whom they should do deals with.
+
+Collateral Arrangements
+
+As far as security by way of collateral for trading exposures among the 
+participants is concerned, initial collateral of Euros 100,000 is posted with 
+the Exchange in one of the prescribed methods (bank guarantee, cash,etc) via 
+one's "clearing" bank.  The Exchange will monitor the exposures of all the 
+counterparties and can require more collateral to be posted overnight, on a 
+variation margin basis, if a counterparty is exposed over the level of 
+collateral previously posted.  Note that the collateral which the Exchange 
+may require to be posted does not seem to include cover for any unpaid 
+amounts where a participant has not paid for power delivered - it appears 
+that it will only cover the mark-to-market value of deals struck on the 
+Exchange which remain outstanding (i.e., pre-delivery)
+
+In terms of the amount of collateral required to be posted, it would appear 
+that each trade will be calculated on a gross, rather a net, basis (even for 
+buys and sells with the same counterparty and not just trades with different 
+counterparties).  The rules are very vague here.  I would suggest that your 
+traders and RAC touch base on this issue and understand - by speaking to the 
+Exchange if necessary - exactly the methodology of calculating our collateral 
+posting requirement.  
+
+Whilst the Exchange will monitor the participants' exposures and call for 
+margin from the Participants' clearing banks as appropriate, there is an 
+obligation imposed on each participant itself to be able itself to monitor 
+its own exposures and its own collateral posting requirement.  It is unclear 
+whether the Exchange has provided sufficient information in relation to the 
+model to be used to enable us to fulfill this requirement.  I suggest that 
+back office and RAC look into this immediately in conjunction with your 
+trading staff.  Technically we can have our membership suspended if we do not 
+comply with the Rules; more importantly,  from a good buisness practice 
+perspective, we should be able to comply with the rules plus be able to know 
+these figures each day.   RAC and your traders should therefore check that we 
+can do this immediately.    
+
+In the event that a counterparty defaults, there are two points to note.   
+Firstly, what constitutes a default is unclear.  The Rules state that a 
+default is where a counterparty is, to quote, "unable" to meet its 
+obligations under the Rules.  Strictly, inability (e.g., insolvency) would 
+not cover unwillingness (e.g.,, counterparty can pay but does not wish to pay 
+for whatever reason).  Clifford Chance Germany have advised me that they feel 
+that a German court would stretch the meaning to include unwillingness to 
+meet obligations  but, of course, point out that this would be for a judge 
+ultimately to decide.
+
+Secondly,  even if a counterparty is in default as defined, there is no 
+absolute legal obligation on the EEX to realise / call upon the collateral 
+posted with it.  This will depend upon whether the management board of the 
+EEX exercsies a discretion to instruct the EEX to do so.  In my view. the 
+Exchange could well take the view that as the trades are a matter between the 
+individual participants (as the Exchange is not the counterparty), the 
+Exchange may well be unwilling to realise collateral until the outcome of 
+arbitration between the parties to a dispute.  Clearly this could be a number 
+of weeks or months after the non-payment dispute arose and hence increasing 
+our credit risk.  Please note that there is no clear recourse to the Exchange 
+in the event that the Exchange itself refuses to realise collateral.
+
+If the Exchange does realise the collateral however, it will hold it for the 
+benefit of all Participants.  Note, however, that this does not seem to cover 
+previously unpaid amounts as mentioned above. 
+
+Taxes

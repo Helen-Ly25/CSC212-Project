@@ -1,0 +1,74 @@
+Forward this information to:   
+    Joseph A. Thompson
+    Manager, Business Development
+    Dominion Transmission
+                                Gathering & Production Division
+    500 Davisson Run Road
+    Clarksburg, WV  26301
+
+After all requests are received, we will review the request and make a 
+determination on granting compression based on capacity available and the 
+capacity requests.  You will be contacted as soon as possible after June 12, 
+2000
+to notify you of those requests that have been approved.  Please realize that
+this is a "window" and the opportunity will close after Noon on June 12, 2000.
+
+I hope that this will provide opportunity for you to increase the value
+of your production facilities, and I look forward to working with you on this 
+opportunity to add compression.  You can contact Joe Thompson at (304) 
+623-8709
+or Dan Stuart at (304) 623-8705 with any questions you may have regarding 
+this compression  "open season" request on Dominion Gathering.
+
+Sincerely, 
+H. Dale Rexrode
+Director, Producer Services & Business Development 
+
+Recalls need 24 hr notice - we require them to recall by 8 AM for gas to be
+flowed the following day.
+
+Hi gang.  We still need to make some changes to Sea Robin.
+
+I believe we need 2 pricing zones, Mainline Pool and Offshore.  The new Sea 
+Robin curve will be used to value the Offshore zone and we will use CGLF/La 
+curve to value everything else.  Per my discussion with Christine, the 
+following meters should be moved/mapped to the Offshore zone;
+
+Meter
+4743
+4747
+4741
+4754
+4771
+4753
+4794
+4728
+4700
+4749
+4751
+9740
+6335
+6333
+4794
+4700
+4850
+ISRP84
+FSRP3
+2SRP9
+
+Please let me know what I need to do or if anyone has any questions.
+
+   
+	
+	
+
+Chris,
+
+Here is the thread on the Sea Robin Curve
+
+Dave
+
+I think the best thing to do would be to create a separate zone for all of 
+those ISRP meters.  The traders typically take deals from ISRP to the Pool 
+and incur transport.  Therefore having two zone would more accurately 
+represent what is actually happening.

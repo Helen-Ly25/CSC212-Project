@@ -1,0 +1,75 @@
+Bill
+
+It still is in the master file at 87.92. I will follow-up and make sure that
+it is changed to 80.  
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+K:
+
+Clearly there is some weird stuff going on here.  In addition to not
+getting the instructions through ADR, it looks to me like we are getting
+dispatched for some strange quantities.  My theory is we have reduced
+the PMAX on some of these units through formal unit outages, but the ISO
+dispatch system does not communicate with the unit outage system.  Can
+we check this theory for the dispatch on September 4 for Harbgn_7_units?
+Your spreadsheet is showing a dispatch of 7.92 MW.  Our records indicate
+that Harbor's PMax is 80 MW as we changed the PMax some time ago.  I
+believe the old PMax was approx. 87 and maybe even 87.92.  Can you check
+on this?  This might help explain what's going on.
+
+Chris
+
+If you can shed some light on the 82% Decline Count that would be
+helpful.
+Thanks
+
+ <<ADS_StatusCount_Big-5-SCs.xls>> 
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+Group,
+When tiering adjustment bids, the CAISO system will not read more than 10 bids. Also, remember to have the tier monotically increasing.
+Thanks,
+Bill
+
+What do you guys think?
+
+http://republican.senate.ca.gov/news/38/PressRelease1539.asp
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+Group,
+There is a new schedule out for October. Please take a look at it. If you need to switch days, feel free. Please send Bert and I an email notifying us of the changes and be sure to write your changes on the schedule. Schedule changes need to be communicated for obvious reasons.
+
+Thanks,
+Bill
+
+And here is the attachment
+
+Bill
+
+ 
+Group,
+
+Please take a look at the following attachment. It details how we will be entering our Enpower and CAPS 99% of the time. If you have any questions, just let me know.
+
+Thanks,

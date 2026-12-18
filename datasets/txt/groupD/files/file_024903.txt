@@ -1,0 +1,74 @@
+I shall attend.
+
+Vince Kaminski
+
+   
+
+Sent by: Cheryl Kuehl@ENRON
+
+Vasant,
+
+I shall E-mail you every article I get.
+
+Vince
+
+Vasant Shanbhogue
+01/03/2001 10:17 AM
+I have left a message for Brad Blesie in Global Risk Markets, because he used 
+to get constant updates from CERA and WEFA.  
+Vince, do you get access to CERA.com ?
+
+Vasant
+
+Sevil Yaman@ENRON
+01/03/2001 09:25 AM
+Vasant,
+
+Do you know if we have any CERA.com username and password?
+
+Sevil,
+
+Kohli, Sandeep
+
+Phone: (713) 857 6826 (c)
+ (713) 965 0593 (h)
+ (713) 646 6282 (o) 
+ (713) 646 6029 (sec)
+
+Amitava,
+
+Can you schedule a brainstorming session with Vasant, Tanya, Rakesh, myself
+and Ben (if possible)? 
+
+What about the trip on Monday. Has it been scheduled?
+
+Vince
+
+Amitava Dhar@ENRON
+01/03/2001 08:30 AM
+The following is a good summary from Vasant about the projects and what is 
+ahead of us.
+Ben, please let me know when things are ready; I can plan my trip accordingly.
+Thanks, 
+Amitava
+
+EnronCredit.com is working on 3 main models --- the FMC model, the Placement 
+model, and the Movement model.
+FMC Model : provides credit default swap price curves for 16 ratings with 33 
+industry offsets.  Each day, this model takes the previous day's trader 
+curves and adjusts them for the movement in Bloomberg yields and observed 
+swap prices.
+Placement Model : uses linear regression to credit default swap prices using 
+dummified ranges for Market Capitalization, Liquidity, KMV Score, etc.  One 
+main issue here is that the dataset is biased towards investment grade 
+names.  Alternate approaches looked at developing separate models for 
+separate sunsets of names.
+Movement Model : provides an alert system for news.  This is under 
+development.
+
+Current involvement of Houston Research Group members is in the 
+development/modifications of the Placement Model, especially in thinking 
+through the various single vs multi model approaches.  We can help in the 
+brainstorming for better models for subsets.  One main project right now is 
+to get a separate model for subsidiaries, and to exclude subsidiary names 
+from the main regression.

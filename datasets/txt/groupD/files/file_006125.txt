@@ -1,0 +1,95 @@
+Laura Jahnke
+Corporate Recruiter
+Smith & Associates
+T 713.430.3076
+F 713.430.3071
+www.smithweb.com
+
+<OMNI>
+<OMNINotes></OMNINotes>
+
+<OMNIPAB>PERSON~emily~~~~boon~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~=
+~~~~emily.boon@msdw.com ~#PERSON~jennifer~~~~bowles~~~~~~~~~~~~~~~~~~~~~~~~=
+~~~~~~~~~~~~~~~~~~~~~~~~~~jkbowles@hotmail.com~#PERSON~~~~~dad~~~~~~~~~~~~~=
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~charliecoyote@compuserve.com~#PERSON~D=
+oug~~~~Epperson~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~d.epperson=
+@mail.utexas.edu~#PERSON~elizabeth~~~~edrington~~~~~~~~~~~~~~~~~~~~~~~~~~~~=
+~~~~~~~~~~(210) 949-0208~~~~~~~~~~~~edrington@uthscsa.edu~#PERSON~Julie~~~~=
+Gibson~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~julieg@qualcomm.com=
+~#PERSON~Emily~~~~Hillegeist~~~~~~~~~~~~~~713-266-3500~~~~~~Hart Galleries~=
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ehillegeist@hotmail.com~#PERSON~Katy~~~~Hester=
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~katyhester@hotmail.com~#P=
+ERSON~Travis~~~~Kelley~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~512-263-4117~~~=
+~~~~~~~~~tdkelley@ev1.net~#PERSON~Wilson~~~~Kriegel~~~~~~~~~~~~~~~~~~~~RESC=
+O~~~~~~~~~~~~Manager~~~~~~~~~~~~(877) 461-9489~~~~~~8774619489@skytel.com~#=
+PERSON~Corey~~~~Leahy~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~cele=
+ahy@hotmail.com~#PERSON~Ashley~~~~Marynick~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~=
+~~~~~~~~~~~~~~~~~Ashley.Marynick@chase.com~#PERSON~Lisa~~~~Meador~~~~~~~~~~=
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Lisa.A.Meador@chase.com~#PERSON~Jes=
+sica~~~~Pulliam~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~JesPulliam=
+@aol.com  ~#PERSON~Chuck~~~~Scott~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~=
+~~~~~~~~cscott_korea@yahoo.com~#PERSON~Stephanie~~~~Spence~~~~~~~~~~~~~~~~~=
+~~~Price Waterhouse Coopers~~~~~~~~~~~~Consultant~~~~~~~~~~~~~~~~~~stephani=
+e.j.spence@us.pwcglobal.com~#</OMNIPAB>
+
+<OMNIToDos></OMNIToDos>
+
+<OMNICalendarEntries>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>1</OMNICalendarEntryID>
+        <OMNICreatedDate>10/23/2000 12:32:01 PM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>10/24/2000 12:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/24/2000 12:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/24/2000 12:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>10/24/2000 01:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/24/2000 01:00:00 PM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription>Lunch</OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject>Brown Bag lunch w/ Billy Lemmons VP EIM.  EB30C1</OMNI=
+Subject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>10/24/2000 12:00:00 PM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/23/2000 12:35:05 PM;10/23/2000 12:35:05 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>2</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:22:31 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>10/24/2000 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/24/2000 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/24/2000 05:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>10/24/2000 06:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/24/2000 06:30:00 PM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>10/24/2000 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNISubject>Run Roll-off file for NX3
+</OMNISubject>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/24/2000 10:22:56 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

@@ -1,0 +1,75 @@
+4. With respect to point #7, the answer is yes.
+
+All of the other points need to be discussed.  Can we now schedule a call for 
+later this week or next week to walk through the remaining issues?  Please 
+let me know some times that work for you and Mike roach.  I am not in the 
+office on Mondays.  I look forward to hearing from you.  
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+	Keith Ferguson <keith.ferguson@fmc-law.com>
+	05/30/2001 12:44 PM
+		 
+Carol, thanks for your list. I have inserted some comments/responses on a
+preliminary basis in the hope that it will help Encore focus on the issues.
+I have not spoken to Mike Roach on the credit issues since receiving your
+email.
+
+Keith:
+As we discussed, here is Enron's legal/credit issues list on the ISDA:
+
+1.   We cannot agree to cross-acceleration.
+[KF: I assume you are referring to "Default under Specified Transaction".
+Encore's view (and the view of a majority of its counterparties) is that
+where the same parties have both physical and financial transactions
+outstanding, a default under one category of transaction is sufficiently
+significant that it should trigger a default under the other. There may be
+reasons why Enron feels this is inappropriate, and we would appreciate your
+comments.]
+
+2.   There is a note that the cross default threshold needs to be
+discussed.  Enron's $100 million threshold is based on the threshold that
+its banks accept in its credit agreements.
+[KF: In the transactions documented in November/December of last year, the
+$100 million threshold was accepted as a materiality threshold in relation
+to Enron Corp., and a $50 million threshold was accepted for Epcor Utilities
+Inc.  I'm not sure why the reduction to $25 million for Epcor was suggested.
+More importantly, I understand Mike Roach and Ed Sacks have been discussing
+an alternative, which would be a percentage of net tangible assets, and that
+Mr. Sacks was going to give that some thought.
+
+3.   We prefer elective termination on bankruptcy.
+[KF: Our concern is that creates a risk for the non-insolvent party in
+relation to other creditors of the bankrupt party who may have automatic
+termination clauses in their agreements. The short-form agreements signed in
+late 2000 appear to accept automatic termination.]
+
+4.   We prefer the Loss method.
+[KF: Are you opposed to the non-defaulting party having the choice between
+Loss and Market Quotation?}
+
+5.   We would like to discuss with you your credit rating test for defining
+the "materially weaker" standard in Credit Event Upon Merger as well as the
+timing for posting collateral as it appears in this provisions as well as
+the Credit Support Annex.  We believe that 7 Business Days is too long for
+posting an LC.
+[KF: I need to discuss the first point with Mike Roach. With respect to the
+second point, we are advised by Epcor's treasury group that the time frame
+is necessary, and that is part of the reason we wish to have cash qualify as
+Eligible Collateral; if the time frame is required to produce an LC, we
+would envision putting up cash within, say, a two Business Day period and
+substituting an LC when it is issued.]
+
+6.   We would like to make the GP of Encore a "Specified Entity".  We need
+to discuss with you your request to modify the definition of "Specified
+Transaction" to include physical transactions.
+[KF: I assume this is related to your first point.]
+
+7.   In the MAC Additional Termination Event, we would like to propose a
+cure through the posting of collateral.
+[KF: Agreed; I assume the value would be an amount determined by the other
+party, acting reasonably?]

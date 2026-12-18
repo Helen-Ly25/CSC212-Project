@@ -1,0 +1,82 @@
+Mike
+
+James New
+18/12/2000 09:10
+Rick,
+
+Thanks you for your note below. We are today implementing a flash P&L 
+process. We aim to report daily numbers at 7am Houston time and will start 
+today with the P&L. We will build on this and hope to have draft positions 
+and VAR for most books within a week or so. There will be a reconciliation of 
+flash to final numbers which will be included in our return to Houston. 
+ 
+I will put together a note on the London DPR production process which goes 
+into the process we currently have, the process we actually need to have, and 
+the obstacles that are in the way. I would expect this to be finalised 
+tomorrow. Obtaining the USD interest rate curve on a more timely basis is 
+just one of our problems but it is unfortunately by no means our only or most 
+serious problem.
+
+James
+
+   
+
+	
+	                           
+	
+
+Need your help on the following: Each day we are delayed in finalising var, 
+p&L and positions because the UK must wait for a USD  interest rate curves 
+before submitting their data to Houston. I am also told that it is really not 
+necessary to wait for this curve and the data could be submitted close of 
+business London. Even if there was some minor inaccuracy from this method it 
+would be better than what we have now. This would greatly improve the 
+efficiency (by 4 to 6 hours) in reporting to senior management. Can you guys 
+initiate this change or get me to the right person there. Thanks, Rick
+
+Deal needs to go to Skilling (or OOC) because capital price exceeds return. 
+Otherwise Frevert could sign. I am authorised to sign for Jeff up to $25 MM 
+after I leave him a voice mail. After I review deal I will voice mail Jeff 
+and that should work. Rick
+
+fyi, please respond, tx rick
+Larry L Izzo@ENRON_DEVELOPMENT
+12/19/2000 10:04 AM
+Rick, I was provided a copy of the DASH at 6:30 PM last evening and asked to 
+sign off soonest.  My comments follow:
+
+Cost:  the DASH is incorrect.  EECC has provided both a cost - plus price and 
+a guaranteed price.
+EECC has provided a NEPCO-guaranted price of $215MM.
+EECC has indicated that it's estimate of actual costs is most likely $205MM.  
+We indicated this cost estimate was somewhat conservative.  Since last week, 
+the cost estimate has been further revised to $202MM.  It is unlikely that 
+the actual costs of the project will be significantly less than $202MM.  
+$202MM represents a cost estimate with the Owners maintaining the risk of 
+overruns and schedule.  This would require the Owner to maintain a 
+contingency in his proforma above the most likely expected cost of $202MM.
+After providing the above information to the Developer, the Developer was 
+going to take a look at the carrying cost of turbines which were inside this 
+estimate; I have no update on whether the turbine price changed from the 
+numbers I saw last week.
+Schedule:  Neither my team nor I had seen the provisions of termination by 
+Petrobras, as stated in the DASH, prior to last evening.  The ability of 
+Petrobras to terminate at April 30, 2002 if the project is not completed due 
+to circumstances within Enron's controls, is an unlikely risk, but not 
+totally impossible.  Further, the project is subject to a June 30, 2002, 
+termination by Petrobras if the project is not completed due to force 
+majeure.  This is considered more of an onerous risk.  It's not clear to me 
+whether the requirement to complete the pipeline and bring gas to the project 
+would be considered under Enron's control, considering that Enron is a 
+partial Owner in CEG, the gas distribution pipeline company.
+On the other hand, we have indicated that an October 31, 2001 start-up, is 
+reasonable, based on a full NTP by January 1, and site access on February 1.  
+If the schedule is constrained by the RAC recommendation to limit expenses to 
+$15MM, the October 31, start-up could be at risk.
+Performance:  The stated agreement with Petrobras for 365 megawatts (site 
+condition) and an average net degraded heat rate of 9169 btu/kWH, appears 
+correct, if it is LHV.
+O&M Guarantee:  The DASH is not clear on what O&M availability guarantee 
+Enron is prepared to sign with Petrobras.  I would suggest that OEC insure it 
+agrees with any availability guarantees prior to Enron signing the Petrobras 
+agreement.

@@ -1,0 +1,76 @@
+*** Weekly Electric Output (Week 15)***
+
+Electric output reached 63,528 GWh for the week ending April 14 (Week 15), with the highest increase over 2000 levels in the South Central states, which both had a 12.6 percent increase over 2000 for week 15.  Year-to-date, the Rocky Mountain region experienced the greatest increase in output (7.6 percent) over 2000. For more information, email alliance@eei.org.
+
+The Alliance Express is a free news service sponsored by the Alliance of Energy Suppliers.  This document can be redistributed.  Please send questions, comments, or requests to alliance@eei.org, or telephone 202/508-5680.
+
+Nancy Tarr
+Manager, Business Development
+EEI Alliance of Energy Suppliers
+701 Pennsylvania Ave., N.W.
+Washington, D.C.  20004
+Telephone:  202-508-5680
+FAX:  202-508-5600
+www.eei.org/alliance
+
+ntarr@eei.org
+ - TEXT.htm 
+ - FASB-The Impact on Energy Companies of Treatment of Capacity C 
+
+TO:   JGS Faculty and Staff
+
+>X-From_: owner-alldepts@listserv.rice.edu Tue Jan 22 11:09 CST 2002
+>X-X-Sender:  <glratt@san-gabriel.is.rice.edu>
+>X-foo-then-bar-then: baz
+>Date:         Tue, 22 Jan 2002 10:36:03 -0600
+Suzana G. Vazquez
+Staff Assistant
+Jesse H. Jones Graduate School
+      of Management
+ramos@rice.edu
+(713) 348-3736
+
+Brian,
+
+No problem.
+
+Vince
+
+Vince, I finally joined a team that only had two members.  It looks like our
+paper will only be about 13 to 15 pages.  We were wondering that since our
+team is less than half the size of some of the other teams, if you could
+possible relax the length requirement?
+
+Thanks,
+Brian Nelson
+
+Brian,
+
+The last class + plus a few days (depending on when I have
+to submit the grades).
+
+Vince
+
+Please respond to <nelsonb@rice.edu>
+
+Mr. Kaminski,
+
+I had an interview last Thusday in Dallas and could not attend class.  Did
+you set a project deadline?
+
+Thanks,
+Brian Nelson
+
+This is the list of projects for the members of the "quant" team.
+If you are working on different project, please, ignore this message.
+
+Please, develop in a spreadsheet solutions/examples for the following:
+
+1. Black-Scholes formula
+2. Black's formula
+3. Develop a spreadsheet to simulate price trajectory using:
+     a. GBM
+     b. GBM + jump (Formula 2.16 in the book, Figure 2.7)
+     c. Mean reversion + jump (Formula 2.17, Figure 2.8)
+4. Schwartz Single Factor Model (Formula 6.12)
+5. Develop models corresponding to the Figures 7.1, 7.3, 7.5, 7.6, 7.8

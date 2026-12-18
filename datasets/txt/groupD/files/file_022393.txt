@@ -1,0 +1,75 @@
+As we move forward with enhancements to GIS, the International HR group would 
+like to capture the following valuable information related to international 
+skills sets:
+
+Demographics
+Birth Place (Country)
+Current Residence (Country)
+Citizenship (Country)
+Passport (# / Issuing Country)
+
+Mobility
+Authorization to Work (Countries)
+Travel Availability (% Domestic / % International)
+Relocation Availability (Y/N)
+Relocation Preferences (Countries)
+
+Global Exposure
+Countries Visited (Business vs. Leisure - Length of Visit)
+Current International Assignee (Y/N)
+Current Assignment Location 
+Former International Assignee (Y/N)
+Location and Length of Past Assignment(s)
+Reason for Return (As Scheduled, Premature - Change in Business Strategy, 
+Premature - Personal, Other)
+
+Jane - is there anything you wish to add or change at this point?
+
+Tim - I will run these by Mike to see what SAP can incorporate in the future 
+(particularly Demographics).
+
+Kathy - Please advise how you envision this process to work; it might be a 
+good idea to discuss the various ways this information could be laid out - 
+thanks!
+
+Charla
+x58293
+
+Kathy, here is Ann Park's due diligence template for Canada, which should be 
+of use in Project Canary.  Michelle
+
+Michelle Cash
+08/01/2000 01:03 PM
+t:  Please print for me.  Thanks a lot! Michelle
+Ann Park@ENRON
+08/01/2000 10:11 AM
+Attached is my due diligence template for Canada.  Please feel free to use 
+those parts of it you feel appropriate.  Michelle, if I do not hear back I 
+will assume the deal team has decided to have the counsel handle this in my 
+place.  Please be sure to let Patrick Wade know.  If I can be of any other 
+assistance please let me know.
+
+T:  Would you please print this and attached and file in BP amoco file?  
+Thanks.  MHC
+
+Bob, Glenn;  attached word doc provides our recommended responses to BP 
+Amoco. 
+Michelle indicates that we are requesting copies of collective bargaining / 
+union agreements.  Please let me know if I can be of further assistance.  
+
+                 Regards,  Rj                    
+
+EI Security Admin@ENRON_DEVELOPMENT
+04/03/2000 06:15 PM
+Attached are two different programs that have to be installed first to be 
+able to open Ghost Files "*.gho".
+
+1. Launch gexp12.exe to install Ghost Explorer v1.2 then
+2. Launch Ghost60.exe, then go into the folder Ghost60 and launch 
+Ghostexp.exe, ( you will need to unzip to c:\temp )
+3. Then goto Start...Run and type:   \\eitxhou1f06\security or 
+\\172.20.249.102\security   to access the secure location of users Ghost 
+Files.
+4. Double click the ghost file you want to access and the lastest version 
+should work from then on from just going to the security folder and 
+doubleclicking on the ghost file.

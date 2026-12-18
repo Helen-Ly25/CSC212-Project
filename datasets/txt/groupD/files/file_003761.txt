@@ -1,0 +1,74 @@
+Do you have permission to access anyone's Email/Calendar? =20
+    If yes, who?  No
+
+Does anyone have permission to access your Email/Calendar? =20
+    If yes, who?  Yes, my secretary, Alice Wright
+
+Are you responsible for updating anyone else's address book? =20
+    If yes, who?  No
+
+Is anyone else responsible for updating your address book? =20
+   If yes, who?  =09Yes, my secretary, Alice Wright
+
+Do you have access to a shared calendar? =20
+    If yes, which shared calendar?  Yes
+
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)? =20
+    If yes, please list here: =20
+
+Address Books:   Enron, Personal, ECT, EES, EI Lotus Notes, EC, Eott's, Azu=
+rix NAB, Transredes, MGUSA, New Power, Local Address Books.
+
+Please list all Notes databases applications that you currently use:=09ECT =
+Sec Resource, ECT Bulletin Boards, Catalog 5.0, Personal Web Navigator, Dev=
+elopment Center, ECT Legal Foreign and Domestic, New Power Contracts, On Lo=
+cal, Journal on Local, Favorites on Local, Finanical Trading Agreement, ECT=
+ Technical Support for SRRS.
+
+Media - Wall Street Journal, New York Times, Carthage Today
+
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
+
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
+
+At the request of Ed Sacks, attached is a draft form of agreement pursuant to which EPMI would be able to assign certain power trades to a third party in order to reduce AEP's exposure to EPMI.  Please do not hesitate to call me if you or your attorneys have any questions.
+ 
+
+Elizabeth Sager
+713-853-6349
+
+Elizabeth Sager
+713-853-6349
+
+Dan DiDio
+Customer Relations
+518-356-6097
+                    market_relations@nyiso.com
+                    09/27/2001 05:18 PM
+                    Please respond to
+                    market_relations
+
+Dear Market Participants:
+
+Methodology used in developing the NYISO Virtual Bidding Credit
+Requirements:
+
+Day Ahead Market Hourly Zonal LBMP and Real Time Market Integrated Hourly
+Zonal LBMP values were used as the data source for developing the NYISO
+Virtual Bidding Credit Requirements.  These values are available on the
+NYISO web site.  The time period of June 1, 2001 through August 31, 2001
+was used.  Peak hours are defined here as the hours of 6am (06:00) through
+and including 10pm (22:00).  The absolute value of the difference of the
+DAM and R/T price was calculated for each peak hour.  The 97th percentile
+of these series of prices was calculated for each zone.  The maximum of
+these zonal 97th percentiles was calculated to be $159.33.  The data
+manipulation and calculation was performed in MS Excel. The attached
+spreadsheet contains the data used in the June 2001 to August 2001
+calculations.
+
+(See attached file: Virt Bidding Credit Req data.xls)
+
+Please contact the Customer Relations department with any questions.

@@ -1,0 +1,77 @@
+5. IMPORTANT CHANGES TO BUSINESS PRACTICE HERE EpmiCalPool deals are used to simulate the purchase of transmission from the California ISO. 
+
+	a.) If you have a wheel from tie point to tie point for example Malin to Four Corners for congestion management--than an EpmiCalPool deal from Malin to Four 	Corners would be appropriate. For seperate wheels from tie point to tie point we will NOT be putting in deals from Malin to NP-15, NP-15 to SP-15, and SP-15 to 	Four Corners. 
+
+	b.)However, from Congestion zone to congestion zone inside of California, or if you are moving tie point to a congestion zone--for example Malin to SP-15 we will 	need a Malin to NP-15 and NP-15 to SP-15. This will allow us to better capture congestion across congestion zones in California, and will prepare us for the move 	to FSP.
+
+6. We will initiate this change in business practice HE 1 on Tuesday November 20th.
+
+Epmicalpool deals continue to provide problems with reports. Please see me with any questions.
+
+Thanks,
+
+Bill
+
+Jim,
+You can find HE 10 through 18 at the bottom of the November Service Sheet. This should be in the same location as the Trading sheet in the Inc sheet section. My understanding is that you were given a copy of the service sheet with the trading sheet yesterday morning. You should find probably another $60,000 maybe $70,000 at the bottom of the sheet. If you have any questions just let me know.
+
+Thanks,
+Bill
+
+HE	MW	Rate	 Charge 	
+1	50	-36.99	   (1,849.50)	
+5	129	-73.99	   (9,544.71)	
+6	50	-41.88	   (2,094.00)	
+7	50	-40.99	   (2,049.50)	
+8	86	-42.99	   (3,697.14)	
+9	80	-42.99	   (3,439.20)	
+20	129	-73.99	   (9,544.71)	
+21	102	-34.93	   (3,562.86)	
+22	126	-31.99	   (4,030.74)	
+23	130	-47.99	   (6,238.70)	
+24	140	-34.93	   (4,890.20)	
+			 (50,941.26)	
+
+Bill, 
+
+I got a hard copy of your inc sheet, and the above is what I calced for yesterday.  When the system comes up,
+I'll be sure this is reflected.
+
+Jim
+
+I know Jim. You guys are doing well.
+
+Thanks,
+Bill
+
+Bill,
+
+We haven't missed it for a long time, but thanks for the heads up.
+
+Jim
+
+Good afternoon.
+We have recieved significant amounts of congestion revenue on real-time for 11/13. Please use the inc sheet or CAPS to settle in the morning. The inc sheet has correct pricing and schedule ID's.
+
+Thanks,
+Bill
+
+This article has good quotes reponding to McCullough's claim that Enron manipluated forward markets.
+
+Thanks to Dave Perrino, former Enron employee who is now a consultant, for bringing this to my attention.
+
+GAC
+
+ Email a Friend brought to you by BayArea.com and SiliconValley.com
+ **************************************************************************   
+ 
+ Wed Jan 30 11:15:18 2002
+ Robert McCullough Strikes again!  The "Robinhood" of the PNW discovers the evil Enron's western price fixing scheme!
+Address of original story:
+http://www0.mercurycenter.com/premium/front/docs/enron30.htm
+
+ 
+ **************************************************************************
+ Promotion
+ Be sure to visit the Bayarea's web site http://www.bayarea.com
+ **************************************************************************

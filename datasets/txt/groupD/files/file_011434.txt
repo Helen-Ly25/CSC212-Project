@@ -1,0 +1,86 @@
+?
+
+Chapter 7 shows how the prices of  path dependent and American style option=
+s=20
+can be evaluated for the models in  Chapter 6.? Simulation schemes are =20
+developed for the evaluation of European style options and applied to a=20
+variety  of path dependent options.? In order  to price options which=20
+incorporate early exercise opportunities, a trinomial  tree scheme is=20
+developed.? This tree  is built to be consistent with the observed forward=
+=20
+curve and can be used to  price exotic as well as standard European and=20
+American style options.
+
+?
+
+Chapter 8 describes a methodology  for valuing energy options based on=20
+modelling the whole of the market observed  forward curve.? The approach=20
+results  in a multi-factor model that is able to realistically capture the=
+=20
+evolution of a  wide range of energy forward curves.?  The user defined=20
+volatility structures can be of an extremely general  form.? Closed-form=20
+solutions are  developed for pricing standard European options, and efficie=
+nt=20
+Monte Carlo  schemes are presented for pricing exotic options.? The chapter=
+=20
+closes with a discussion of  the valuation of American style options.
+
+?
+
+Chapter 9 focuses on the risk  management of energy derivative positions.? =
+=20
+In this chapter we discuss the management of price risk for institutions =
+=20
+that trade options or other derivatives and who are then faced with the=20
+problem  of managing the risk through time.?  We begin with delta hedging a=
+=20
+portfolio containing derivatives and look  at extensions to gamma hedging =
+=01)=20
+illustrating the techniques using both spot and  forward curve models.? The=
+=20
+general  model presented in Chapter 8 is ideally suited to multi-factor=20
+hedging of a  portfolio of energy derivatives and this is also discussed.
+
+?
+
+Chapter 10 examines the key risk  management concept of Value at Risk (VaR)=
+=20
+applied to portfolios containing  energy derivative products.? After =20
+discussing the concept of the measure, we look at how the key inputs =20
+(volatilities, covariances, correlations, etc) can be estimated.? We then=
+=20
+compare the fours major  methodologies for computing VaR; Delta, Delta-gamm=
+a,=20
+historical simulation and  Monte-Carlo simulation, applying each to the sam=
+e=20
+portfolio of energy  options.? In this chapter we also  look at testing the=
+=20
+VaR estimates for various underlying energy market  variables.
+
+?
+
+Finally, in Chapter 11 we review  modelling approaches to credit risk.?  We=
+=20
+look in detail at two quite different approaches, CreditMetrics (J. P. Morg=
+an=20
+(1997)) and  CreditRisk+ (Credit Suisse Financial  Products (1997)) for whi=
+ch=20
+detailed information is publicly available.? Together these provide an=20
+extensive set  of tools with which to measure credit risk.? We present=20
+numerical examples of  applying these techniques to energy derivatives.
+
+?
+Before  we begin we stress that the models and methods we present in this=
+=20
+book are tools  which should be used with the benefit of an understanding o=
+f=20
+how both the =01+tool=01,  and the market works.? The  techniques we descri=
+be are=20
+certainly not =01&magic wands=018 which can be waved at  data and risk mana=
+gement=20
+problems to provide instant and perfect solutions.? To quote from the=20
+RiskMetrics Technical  Document =01&=01( no amount of sophisticated analyti=
+cs will=20
+replace experience and  professional judgement in managing risk.=018.?  How=
+ever,=20
+the right tools, correctly used make the job a lot  easier!

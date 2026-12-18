@@ -1,0 +1,89 @@
+Security software maker Finjan Software has reported seven variants of
+the South Park virus, which itself is a variant of the PrettyPark virus
+that made the rounds a few weeks earlier.
+
+For more information on South Park and its variants:
+http://www.nwfusion.com/news/2000/0306southpark.html
+http://www.finjan.com/attack_release_detail.cfm?attack_release_id=3D32
+
+Before we get to the latest alerts, two other resources to check out:
+
+1. The Shmoo Group, a security consultancy, has written a paper entitled
+"How to Write Secure Code." It can be found at:
+http://www.shmoo.com/securecode/
+
+2. Eric Knight of Security Paradigm has written an online book entitled
+"Computer Vulnerabilities." The book looks into how hackers exploit
+vulnerabilities and what methods they use. Knight's book is available in
+PDF format at:
+http://www.securityparadigm.com/compvuln_draft.pdf
+
+Now on with the latest alerts and patches:
+
+W97M/Melissa.AO virus
+
+Computer Associates is reporting a new version of the Melissa
+macrovirus that could be making the rounds. This one disables the
+Tools/Macro command bar, Virus Protection, SaveNormalPrompt and
+ConfirmConversions options in Microsoft Word. It also makes a couple of
+changes to the Windows registry. Like the original Melissa, this
+version replicates itself to the first 25 users in the Outlook address
+book.
+http://www.ca.com/virusinfo/
+***********
+
+Microsoft had a busy week, releasing three patches covering a variety
+of problems:
+
+1. Patch available for "Registry Permissions" vulnerability.
+
+It seems as if the security on a couple of registry settings in Windows
+NT 4.0 is not as secure as the Redmonians first thought. This patch
+fixes the problem, which could let a malicious user gain additional
+privileges on a system they are logged into.
+http://www.microsoft.com/technet/security/bulletin/fq00-008.asp
+
+2. Patch available for "SQL Query Abuse" vulnerability.
+
+This patch for Microsoft SQL Server 7.0 and Microsoft Data Engine 1.0
+plugs a hole that could enable a remote user to author malicious SQL
+queries that allow the user to take unauthorized actions against on the
+database or underlying operating system.
+http://www.microsoft.com/technet/security/bulletin/fq00-014.asp
+
+3. Patch available for "Clip Art Buffer Overrun" vulnerability.
+
+A feature in Microsoft Office that lets users download and install clip
+art from the "Microsoft Clip Art Gallery" has a potential hole. Using a
+very long embedded field in the clip art files, a malicious user could
+crash or even execute code on the system where the clip art file is
+downloaded.
+http://www.microsoft.com/technet/security/bulletin/fq00-015.asp
+***********
+
+Red Hat releases nmh packages
+
+Following up a vulnerability that was reported here last week, Red Hat
+has released new nmh packages. A vulnerability in the previous nmh
+releases allowed specially formed MIME headers to execute code using
+nmh's 'mhshow' utility.
+http://bugzilla.redhat.com/bugzilla/show_bug.cgi?id=3D9921
+***********
+
+Network file resource vulnerability
+
+Eric Hacker of Lucent=01,s NetworkCare division is reporting that
+applications running in Windows could provide remote access to user name
+and password information. Hacker warns that programs such as Internet
+Explorer, Eudora, Word and Outlook running on default configurations of
+Windows can be duped into sending a user name and password information
+to unsuspecting users. Though this information may be encrypted, it is
+easily crackable, Hacker reports.
+For more information:
+Windows 95:
+http://support.microsoft.com/support/kb/articles/Q165/4/03.ASP
+NT 4.0:
+http://support.microsoft.com/support/kb/articles/Q147/7/06.asp
+Win2000:
+http://support.microsoft.com/support/kb/articles/Q239/8/69.ASP
+***********

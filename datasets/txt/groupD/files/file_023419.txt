@@ -1,0 +1,75 @@
+Unable to draft volume in Unify due to the expired deal ticket;
+
+A preliminary copy of the Cleburne activity for Oct 2001 is attached.  Mike will be in tomorrow, and will finalize it.
+
+D
+
+ 
+
+Well, the staff level is prettly low here, for just about every group related to HPL.  Stacey did leave, so I am back to trading Waha.  However, it's going a lot better this time.  I am actualy enjoying it somewhat.  With the majority of the desk leaving, I am looking into moving into the day trading arena for the new Texas Desk.  We'll see how that goes.  Bidweek was kinda rough this time.  In addition to Stacey leaving during the middle of the week, we have some major outages on the A/S line where we have to stay balanced on Texoma and balanced on the south end.  The line has been split into two seperate systems.  Handling that has been a constant battle.  Plus, with the pending sale, people just don't care as much about the business.  It's a little harder to get things done.
+
+Anyway, things are going pretty good at the house.  But, the list of things to fix and do keeps getting longer and longer.  We are extremely busy.  The kids are loving the stairs.  You ought to see Jake go down.  We taught him to turn around backwards and crawl down the stairs on his belly.  Well, that was too slow for him.  Now, he get's on his belly, feet up in the air, and slides down, barely skiming the stairs.  He looks a penguin sliding down a snow bank, except on his stomach.  Cole is doing his best to either run Jake off or make him tough.  Cole runs over Jake with his toys, pushes Jake out the way, or just walks right over him.  It doesn't affect Jake, though, he gets right back up and keeps on going.
+
+Anyway, I need to get back to work.  Hope the family is doing well.  Maybe you can come down for lunch next week.  I'll give you a call in the next couple of days.
+
+D
+
+Did you survive bid week?
+ 
+I hear you lost another employee (Stacey). If you need someone  to work for you I suppose I'm free (in a freedom sense, not $). Do you have any  staff left?
+ 
+Just giving you a hard time. (like you need one)
+ 
+Gotta run. Almost have my *&%$#!!@# taxes done. If people  had to write a personal check every quarter for their taxes there would be some  big changes. It sucks.? ?Later,?Ken? ? ??
+
+You need to path the change at mtr 8055.  You should not path the buyback at mtr 1040 (Only deals 538950 and 702826 should be pathed with volume.  All other deals at mtr 1040 should be pathed with zero volumes.)
+
+D
+
+Daren,
+I have HPL Resources meter 988055 wasn't sure if I should path this for April 3rd's deal change.
+and I have Mobil Oil meter 981040 that I pathed on the first for 30,000 that change to 50,000 for the 3rd.
+I didn't path them since they are industrials and Aimee's notes told me to path Industrials -
+except for a few exceptions.
+Thanks, Julie
+x58639
+
+March Midcon volumes at Mobil should be 30,000 each day.  Any swings should be on the buyback HPL has with Mobil.
+
+D
+
+Rebecca Griffin@ENRON
+04/02/2001 11:04 AM
+Just want to confirm the March MidCon volumes for Mobil:
+
+3/21	28,271
+3/22	26,221
+3/23	24,459
+3/24	30,000
+3/25	30,000
+3/26	26,852
+3/27	30,000
+3/28	30,000
+3/29	30,000
+3/30	20,164
+3/31	12,365
+Total    288,332 mmbtu
+
+This is what I saw in POPS - please let me know if there should be any different volumes/days.  
+
+Thanks for your help.
+
+Rebecca
+Rebecca
+
+For Mobil in March, beginning on March 21, HPL started delivering 30,000/d for MidCon (just like we did in Dec and Jan, and maybe in Feb too)
+
+Check with Daren Farmer when you get ready to do the flash invoice on the first to confirm the MidCon volume amounts and dates
+
+Thanks!!!!!
+
+Lee
+
+Gary,
+
+Please call Pat Anderson with Southern Union as soon as possible regarding the info listed below.  She wants to work a fixed price swap for 25% of their booked volume for July '01 - Oct '02.

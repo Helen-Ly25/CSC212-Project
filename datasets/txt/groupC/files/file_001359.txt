@@ -1,0 +1,76 @@
+With gas risk names in.   << File: _6th floorplan 01 301.xls >> 
+
+Do we need to have our assistant put in churn requests,  or wait until this is all settled?
+
+Attached are the excel floor plans with this morning's information.  Please utilize these as a working tool to put names on seats.  Hopefully Presto and Lavorato will not make major changes to the layout.  
+
+Operations on the 6th floor are between 401 and 494.
+
+Please phone me with any questions.
+
+Regards,
+Tammy
+x36589
+
+ << File: 5th floorplan 0130.xls >>     << File: 6th floorplan 01 30.xls >>   
+
+I understand all the following except the Index-Option.  Why would it be treated as a Spread-Option?
+
+Stacey
+
+Are you okay with this?
+
+Frank,
+
+We were just informed by Norman Lee's group that ENPower is going to put out a new instrument type code called 'TRANSMISSION' and it basically is a kind of SPREADOPTION, so we will modify the code and capture them as SPREADOPTION.
+
+Also we were told that we should handle one existing instrument type code INDEX-OPTION as SPREADOPTION too.  INDEX-OPTION has been captured as OPTION so far.  We will also make the code change for this.
+
+Anytime when ENPower introduces new instrument type code in the future, we need to be informed because there are 15 - 20 instruemnt type codes existing in ENPower system and we need to convert them into one of the six instrument type codes in RisktRAC.
+
+I am going to make the changes tomorrow.
+
+Regards,
+
+Wei
+
+    
+Come Celebrate Jeff's 30th  Birthday!!!
+ 
+ 
+Will and I are planning a  little get together for Jeff's birthday - here are the  details:
+ 
+ 
+ 
+When:      Monday October 15th  
+Time:        6:30  pm 
+Place:       Goode Company Barbque -  on Kirby  
+ 
+ 
+ 
+Come join us on Monday night to  celebrate Jeff's 30th birthday (he actually turns 30 on the 13th, but we will be  in College Station).  We will be at Goode Company most of the evening so if  you can stop by for a beer with the birthday boy.  I know he would love to  see all of you.
+ 
+Please email me back and let me know  if you can stop by - and feel free to forward this on to anyone I may have left  off.
+ 
+See you Monday,
+ 
+Deanna and Will
+ 
+ 
+
+Wasn't sure if you had gotten this answered, but there is really no reason that should want to see this.
+
+Stacey
+
+Should RAC have access to the Trading Track reports on the website, or does it matter?
+
+Chris
+
+Sounds good, I will abide.
+
+Stacey
+
+After my recent budgeting experience, I think we need to tighten up our procedures around filling vacancies and adding head count.
+
+When filling vacancies, I would like to have each of you review the positions.  I think we need to challenge ourselves and the managers
+to be as conservative as possible.  I would like to sign off on all replacements.  I promise not to be difficult.

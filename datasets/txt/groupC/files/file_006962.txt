@@ -1,0 +1,78 @@
+_______________________________________________________________
+Today's focus: Panda: Virus authors getting trickier
+
+By Jason Meserve
+
+I got a couple of interesting items in my inbox this week. The
+first was an antivirus vendor press release doing the annual
+look-back-at-last-year and look-forward-to-this-year pitch.
+
+The Panda Software release says virus authors are getting more
+tricky in their attempts to spread viruses, using social
+engineering techniques to get unsuspecting users to open their
+malicious wares. Panda is hoping that 2002 will not be a repeat
+of 2001, when a number of simple "bait" messages caused mass
+mailing viruses to spread like wildfire.
+
+Panda also suspects that viruses in 2002 will go after known
+system exploits like buffer overflows to run code on infected
+machines. Users are urged to keep systems and antivirus
+software up-to-date with the latest patches and updates. Sounds
+like common sense to me. For more, go to:
+http://www.pandasoftware.com/
+
+The second item was an e-mail alert sent around by the authors
+of the SiliconValley.com newsletter warning that their systems
+had been hacked and used to send messages infected with
+Magistr.B virus. Not good when a major media outlet's systems
+are hacked and used to attack unsuspecting readers. Let's hope
+Network World's systems never suffer such a fate.
+
+Today's bug patches and security alerts:
+
+* More mutt updates available from Linux vendors
+
+A buffer overflow in mutt's e-mail address parser could be
+exploited by a malicious user to overwrite arbitrary bytes in
+memory. Red Hat users can download new versions of mutt from:
+https://www.redhat.com/support/errata/RHSA-2002-003.html
+
+Linux-Mandrake users can get more from:
+http://www.mandrakesecure.net/en/advisories/2002/MDKSA-2002-002.php
+
+Conectiva users:
+http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000449
+
+SuSE users:
+http://lists2.suse.com/archive/suse-security-announce/2002-Jan/0000.html
+
+Trustix users:
+http://www.trustix.org/pipermail/tsl-announce/2002-January/000045.html
+
+* Cisco SN 5420 Storage Router vulnerability
+
+According to an alert from Cisco, three vulnerabilities have
+been discovered in Cisco SN 5420 Storage Router software
+releases up to and including 1.1(5). Two of the vulnerabilities
+can cause a denial-of-service attack. The other allows access
+to the SN 5420 configuration if it has been previously saved on
+the router. There is no workaround for these vulnerabilities.
+For more, go to:
+http://www.cisco.com/warp/public/707/SN-multiple-pub.shtml
+
+* SGI reports NQE vulnerability
+
+The Network Queuing Environment (NQE) that shipped in the past
+with SGI contains a remotely exploitable buffer overflow
+vulnerability that could lead to a malicious user gaining root
+access. SGI considers this product retired and will not be
+releasing a patch for the problem. For more, go to:
+ftp://patches.sgi.com/support/free/security/advisories/20020101-01-I
+
+* Sun releases patch for CDE Subprocess Control Service
+
+A buffer overflow flaw in the CDE Subprocess Control Service
+(dtspcd) daemon could be exploited by a malicious user to gain
+root access on the affected system. Sun users can download the
+appropriate patch from:
+http://sunsolve.sun.com/securitypatch

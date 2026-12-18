@@ -1,0 +1,88 @@
+In addition, counterparty rights that did not exceed rights of common=20
+shareholders should be acceptable, for example, rights to sue for damages i=
+n=20
+the event of misrepresentations or a breach of warrranties or if a company=
+=20
+simply refused to perform under the contract, as long as a common sharehold=
+er=20
+would also have those rights.
+
+With respect to events that would cause a contract that was compliant with=
+=20
+the model at inception to later become noncompliant (for example, because a=
+n=20
+acquisition consumed enough authorized shares that otherwise were needed to=
+=20
+satisfy the contract), the EITF concluded that, at the time the contract is=
+=20
+no longer compliant, the fair value of the contract should be transferred=
+=20
+from equity to an asset or liability at fair value with prospective changes=
+=20
+in fair value reported currently in earnings. There would be no immediate=
+=20
+earnings effect at the time of this transfer.
+
+Further, if, at a later date, sufficient shares were authorized to again=20
+satisfy the contract, the carrying amount of the contract (that is, its fai=
+r=20
+value) would be transferred back to equity and the contract treated as equi=
+ty=20
+prospectively to the extent the contract continues to comply with the model=
+.=20
+(The company would not be permitted to reverse the gains and losses in fair=
+=20
+value recognized in earnings during the period the contract was treated as =
+an=20
+asset or liability.)
+
+Transition
+
+The EITF tentatively concluded that all contracts entered into after the da=
+te=20
+of a final consensus will have to comply with the model at contract incepti=
+on=20
+to achieve equity treatment. (The goal is to reach a final consensus at the=
+=20
+September 2000 EITF meeting.) For contracts entered into before the date of=
+ a=20
+final consensus, a company will have until June 30, 2001, to modify the=20
+contract to comply with the final consensus.
+
+For example, if a company entered into a contract before the date of the=20
+final consensus, the company will have until June 30, 2001, to obtain any=
+=20
+shareholder authorization of shares needed to satisfy the criteria or to=20
+modify their contract for the other criteria or any EITF changes to the=20
+tentative model.
+
+Since a variety of viewpoints are discussed at Emerging Issues Task Force=
+=20
+(EITF) meetings and it is often difficult to characterize the conclusions,=
+=20
+the following minutes may differ in some respects from the final minutes=20
+available from the Financial Accounting Standards Board (FASB).
+
+Would you please generate a fresh ENE guaranty and email to the lawyer (see 
+Lotus Notes - Emma Nakakuki is the new attorney).  Also, please verify with 
+credit (Rod Nelson in London) that the guaranty cap has not changed.  I have 
+the file in my office.  Thanks.  SS
+
+Here's the info for documentation.  Please call.  Sara
+Sara, we need your help with the following:
+
+We have closed our first financial power swap in Argentina, with the
+following terms:
+Counterparty: Central Puerto S.A.
+Notional volume: 30 MW, 24 hours/day, 7 days/week
+Trade date: July 20, 1999
+Effective date: November 1, 1999
+Termination date: April 30, 2000
+Calculation Period: each calendar month beginning with November 01, 1999
+and ending on April 30, 2000
+Fixed price payer: ECT Corp.
+Fixed price: $18.40
+Floating price payer: C. Puerto
+Floating price: Simple average of the quotations for the Argentine hourly 
+monomic power price at the load center (Ezeiza) published by Cammesa for the 
+applicable Calculation Period

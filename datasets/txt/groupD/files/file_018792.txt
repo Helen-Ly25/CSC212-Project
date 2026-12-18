@@ -1,0 +1,78 @@
+John
+
+Hi John,
+
+Do you remember working on a Harvard case study related to Sutton Bridge?  If 
+so, do you have a copy?  Vince is looking for it, but can't find it on any of 
+Harvard's sites.
+
+Mark
+	Vince J Kaminski@ECT
+	11/10/2000 01:23 PM
+		
+Mark,
+
+It was done in collaboration with John Sherriff.
+
+Vince
+
+I'm not aware of a Sutton Bridge case study.  I'm checking with some other 
+folks and I'll let you all know what I find.
+
+Mark
+
+Sevil Yaman@ENRON
+11/10/2000 01:10 PM
+george,
+
+here is the presentation. I wasn't able to add a table showing the 
+distribution of bids by fuel type for April 2000 since the database is not 
+updated. Also, in the map I didn't make those minor changes. Because when I 
+try to erase those names, the map looks ugly. when i get back from california 
+let's get together and discuss the feedbacks from traders.
+
+sevil,
+
+Sam,
+
+This is the paper by Sharad.
+
+I shall Stinson  to do some editing.
+
+Vince
+
+Stinson ,Vince ,Zimin,
+
+Here's a brief document on constraints on the shape of a smile for a fixed 
+expiry date.
+the constraints are neccessary and sufficient for no arbitrage in this case.
+I've used a template created by Dr. Leppard which is why it looks so scary. 
+
+If you need constraints in the time direction then I will have to think a 
+little bit more about it.
+I think constraints in this direction are very model depenendent e.g. 
+stochastic volatility and local volatility models
+will throw up different constraints.
+
+Steve,
+I am not sure if our traders (or quants for that matter) are aware of these 
+constraints
+and some desks are beginning to build smiles...
+
+Regards
+Sharad
+
+Tanya, Naveen,
+
+Just a thought. Changes in the portfolio values may combine both the changes 
+of prices and positions.
+This happens if one tracks changes in the value of our historical gas 
+portfolio. A big jump in
+the volumetric position from day to day, combined with a moderate price 
+movement may produce an
+observation that looks artificially big.
+
+If the volumetric position was frozen, it's just a scaling factor and there 
+should be 
+no discrepancy between your numbers. Of course, the correct approach
+is to separate the price process from the position changes.

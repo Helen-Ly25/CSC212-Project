@@ -1,0 +1,74 @@
+Sara Shackleton
+11/09/99 07:03 AM
+Before I send the draft, please let me know the type of customer (general 
+corporate, utility, municipal, etc.).  Thanks.  Sara
+
+John Malowney
+11/08/99 06:26 PM
+Sara, would you e-mail me a sample Master ISDA and "two page" confirmation 
+that I can forward on to a customer in regards to a financial fixed for 
+floating swap.  Thanks !!    JOHN
+
+Laurel:  I have left messages with Rhett Jackson (RMT vs. ENA) and Brad 
+Kirchhofer (why doesn't "Compagnie de Papiers Stadacona" show up on the 
+corporate database).
+
+Sara Shackleton
+	Laurel Adams
+	04/24/2001 02:43 PM
+		 
+Sara,
+
+Have you had a chance to look into this?  Per Stuart, this company is owned 
+by Enron.  We bought it outright, with the intent of putting into an 
+off-balance sheet company.  I'm not sure if that part has happened yet, but 
+we theorize that when we entered into the hedge, it was still fully Enron 
+owned.  Bob Crane would really like to get this resolved, so if you could let 
+me know your thoughts, I'd appreciate it.  Do I need to check with Rhett 
+Jackson in tax as well?  
+Laurel Adams
+04/17/2001 05:22 PM
+Sara,
+
+Are we able to do FX deals with the company shown below?  Also, would this be 
+an RMT confirm or an ENA confirm?
+see below...
+
+ana
+
+Ana,
+
+The information on the confirm executed (deal no. m439607) between EGM and 
+EIM needs a couple of changes.  Please make the counterparty:
+
+ Compagnie de papiers Stadacona
+ Bay Wellington Tower - BCE Place
+ 181 Bay Street, Suite 1540, P.O. Box 822
+ Toronto, Ontario, Canada
+ M5J 2T3
+
+And the bank accounts should be 
+
+Account Name    Currency  Notes
+2013883015	EIM Holdings, (Canada) Inc.	US$		Primary concentration & funding account
+	Co# 1469			Receives US$ deposits from BoA collections
+				US$ collection
+				Funds FX settlement for Can$
+				Funding source for BNS US$ accounts
+				
+				
+2013883007	EIM Holdings, (Canada) Co.	Can $		Can$ deposit account
+	Co# 1469			Deposit Acct for FX purchases of Can$
+				Primary funding account for operations
+				
+
+Thank you
+
+Bob Crane
+
+Yair:
+
+Tracy and I would like to discuss the "Transfer" issue with you tomorrow, if 
+possible.  We think this should be a short discussion (maybe 10 minutes).  
+How is 1 pm NY time, tomorrow Wednesday April 25?  This seems to be the most 
+convenient for both of us, but we will entertain times before 3 pm NY time.

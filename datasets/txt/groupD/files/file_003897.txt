@@ -1,0 +1,74 @@
+Yes, all templates should include language covering corrections to published prices.  On October 9th, I forwarded an email to you requesting your review of that language that we received from Brent Hendry.  I had not heard back yet, but was planning to add that to our templates after I got your approval.  If you would like that email re-sent, please let me know.
+The only rounding language that I am aware of, is in the second to last paragraph of this template.
+Please let me know what changes are necessary.
+
+Kim: 
+
+A very general question:  shouldn't all of the financial power templates provide for corrections to published prices and rounding to four places for commodities quoted in MMBtus?  Your template does not contain either of these.
+
+Per our discussion this morning I have attached the new form for our confirms.  Please let me know if further changes are necessary.   
+ << File: sampledoc.doc >> 
+Thank you for your help!
+Kimberly Hundl x31647
+
+TD{FONT-SIZE: 10pt; COLOR: black; BACKGROUND-COLOR: white}
+[IMAGE]	 	
+
+Now that you have access to the following applications without requiring VPN access...  Outlook Web Access (email and calendar) PEP XMS (Expense Reporting application)  And, COMING SOON... eHROnline (year-end) Benefits Election (Oct. 29, 2001) Electronic Pay Stubs (year-end), and Much More,  through the ClickAtHome Portal and the Internet, do you still believe you need remote access through VPN from home to Enron networks (must have a valid business reason with supervisor approval and a monthly cost)?   YES NO NOT SURE Please answer this survey from your computer at work, not via Outlook Web Access.  	
+
+Carol:
+
+As the log is continually updated, we should be clear as to which entities we are reviewing for purposes of informing the book ad mins.
+To date, we have only focused on:
+
+	ENA 
+	EPMI
+	ENE
+	ENA Upstream Company LLC
+`	EPMI
+
+We have consciously excluded EES and the London entities or US entities trading through EEFT in London (such as ECTRIC).
+
+Since Enron Global Markets (and presumably EIM next) is under a mandate for liquidation, don't we need to liase with Alan (for his US products) and London (for products such as weather) which are EGM products?  Since ENA includes FX/rate, we have included that global product in our original review.  This is needed to understand the process of liquidation of the FX/rate book (as netted against other ENA outstanding positions). 
+
+Or is our focus still only gas and power? I just don't want to miss anything or slow down the process.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Kim:
+
+I didn't save the email verison of the "corrections to published prices" so I'll state the changes below and you can revise:
+
+(1)  You will need two different versions:  one for GTC's and the other for ISDA confirmations	
+
+(2)  Don't capitalize the word "party" in either version
+
+(3)  Use the capitalized term "Interest Rate" for the GTC version
+
+(4)  Use the capitalized term "Applicable Rate" for the ISDA version
+
+When I hear back from Kim T., we can finalize the rounding convention for online and offline confirmations.
+
+Thanks.  Sara
+
+Yes, all templates should include language covering corrections to published prices.  On October 9th, I forwarded an email to you requesting your review of that language that we received from Brent Hendry.  I had not heard back yet, but was planning to add that to our templates after I got your approval.  If you would like that email re-sent, please let me know.
+The only rounding language that I am aware of, is in the second to last paragraph of this template.
+Please let me know what changes are necessary.
+
+Kim: 
+
+A very general question:  shouldn't all of the financial power templates provide for corrections to published prices and rounding to four places for commodities quoted in MMBtus?  Your template does not contain either of these.
+
+Per our discussion this morning I have attached the new form for our confirms.  Please let me know if further changes are necessary.   
+ << File: sampledoc.doc >> 
+Thank you for your help!
+Kimberly Hundl x31647
+
+Frank:
+
+Ellen Su is very anxious to begin trading under this master.  Can you please provide me with an update?  Is there anything I can do to facilitate completion of the master?  Thanks.  Sara

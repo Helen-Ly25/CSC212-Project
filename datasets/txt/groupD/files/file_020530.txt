@@ -1,0 +1,76 @@
+John,
+
+At some point I would recommend setting up a mailbox for your new controls group.  That way we won't have to worry about who is doing what, everyone in the group will get it.  The current controls group did that and it was much easier.
+
+KK
+
+Cheryl,
+
+Thanks for taking care of these so quickly.
+
+I have reattached the central book request with some additional books.  The blue highlighted "Cent" books were on the original request but were labeled as "FB" and should have been PB as the book name.  I assume you did nothing with those books because there was no id next to it.  Is that correct?
+I corrected them and also added two new books at the bottom.
+
+Thanks again,
+
+Kam
+x3-5781
+
+Hi Kam,
+
+Per your request, the books have been created in GCP, and the CP ID's are on the attached spreadsheets.
+
+ << File: Book Request Form  Financial1 010702.xls >>  << File: Book Request Form Central 010702.xls >>  << File: Book Request Form East 010702.xls >>  << File: Book Request Form Texas 010702.xls >>  << File: Book Request Form West2 010702.xls >> 
+Please let us know if you need anything further.
+
+Cheryl x33103 
+
+Cheryl,
+
+The risk management group will be taking over the duties from the controls group as far as setting up new books.  I have attached five book requests that need to be set up for Netco.  Once these are set up can you please call me so I can tell Cecilia.  I will also need the Global ID # to give to EOL for their needs.
+
+Thanks,
+
+Kam
+x3-5781
+
+ << File: Book Request Form  Financial.xls >>  << File: Book Request Form Central.xls >>  << File: Book Request Form East.xls >>  << File: Book Request Form Texas.xls >>  << File: Book Request Form West2.xls >> 
+
+Correction
+Please ignore post-id #1457413
+It should be #1457867 with a value of $(392,639)
+
+Thanks
+
+Kam
+
+Tiffany
+
+This is the value by risk type as of Nov-30th.
+Price					$(1,252,140,705)
+Basis					$(230,828,141)
+Index					$(6,649,278)
+Gas Daily				$498,824
+Gas Daily Index			$3,984,475
+Canadian Gas Daily		$1,265,707
+Canadian Gas Daily Index	$44,840
+
+Let me know if this is what you needed.
+
+KK
+x3-5781
+
+Kam,
+
+Could you please provide us with the natural gas unliquidated value of the Bankruptcy book with book code HH as of 12/31/01 using 11/30/01 commodity and interest rate curves.  We saw the following post ID's associated with Natural Gas Bankruptcy book in Run M:
+
+	HHY	NG	1452835
+	HHM	NG	1452834
+	HHI	NG	1452833
+	HHD	NG	1452832
+	HHP	NG	1452831 
+
+Thanks for your help.
+
+Tiffany Miller
+5-8485

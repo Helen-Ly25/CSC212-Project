@@ -1,0 +1,74 @@
+I can go home now !!!! Everybody is getting ready to leave here !    Let's 
+go!   he he. 
+Well, let me know if you need to do anything before we leave tomorrow.  I can 
+actually help you since I am pretty much done. Well, there is always 
+something. 
+
+Gabriel
+
+Are you thinking that there's a problem with Canada's position?
+
+   
+	
+	
+
+Brian, please see the file below.  It  represent an example of a spreadsheet 
+that we use on a regular basis for uploading positions.  I am sure that you 
+guys are familiar with the format and what goes where.  The important thing 
+is to have the book name and the reference dates and the delta positions all 
+correct.  Call me if any questions.
+
+BM
+
+No Problem.  One question though, why are we taking Enovate out of Agg-gas?
+Bilal Bajwa
+11/22/2000 11:54 AM
+Robin,
+Don't make the changes to the portfolios yet. We have been looking at these 
+books already- for we need to actually take Enovate out of Agg-gas IV as 
+opposed to adding it in Agg-Gas...
+Lets talk about it before we add these books!
+Thanks,
+Bilal
+
+Ramesh,
+
+Here is the reconciliation of the portfolios.  The third sheet shows what 
+books need to be added to Agg-gas and what needs to be added to Agg-Gasiv.
+
+Thanks,
+Robin
+
+Ganapathy Ramesh
+11/22/2000 11:29 AM
+
+Debbie,
+
+I would like to have access to the VAR reports in RisktRac.  I am responsible 
+for preparing the Gas Benchmark and the VAR report that is given to ENA 
+management each morning.   Therefore I already have access to the VAR 
+information.  Please let me know what I need to do to be granted this access.
+
+Thank you,
+Robin
+x57478
+
+EFF_DT PORTFOLIO_ID DOWN95
+3/2/01  MANAGEMENT-COAL 0
+3/2/01  MANAGEMENT-CRD 0
+3/2/01  MANAGEMENT-GAS 844,045.
+3/2/01  MANAGEMENT-PWR 173,922
+3/2/01  AGG-MANAGEMENT 969,159
+
+Kathy/Brian,
+
+As I'm sure you know we are trying to determine what is causing the Canadian 
+VAR to be so high.  One possible cause that we would like your help 
+investigating is the Curve Codes that are being loaded in the position files 
+that are manually loaded into the system each night.  It is my understanding 
+that positions will be correct even if the curves loaded are spelled  
+incorrectly. However, incorrect curve names will result in the positions not 
+being captured in the VAR calculation.  Please verify that all the curves are 
+spelled correctly in all position files.  
+
+Please give me a call if you have any questions.

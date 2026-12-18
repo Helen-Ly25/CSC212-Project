@@ -1,0 +1,89 @@
+<OMNICalendarEntry>
+<OMNICalendarEntryID>722</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+<OMNI$Busy>1</OMNI$Busy>
+<OMNI$BusyPriority>1</OMNI$BusyPriority>
+<OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+<OMNIAppointmentType>0</OMNIAppointmentType>
+<OMNI_ViewIcon>160</OMNI_ViewIcon>
+<OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
+<OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
+<OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Pay parking</OMNISubject>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>
+
+<OMNICalendarEntry>
+<OMNICalendarEntryID>723</OMNICalendarEntryID>
+<OMNICreatedDate>11/17/1999 6:16:06 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+<OMNI$Busy>1</OMNI$Busy>
+<OMNI$BusyPriority>1</OMNI$BusyPriority>
+<OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+<OMNIAppointmentType>0</OMNIAppointmentType>
+<OMNI_ViewIcon>160</OMNI_ViewIcon>
+<OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
+<OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
+<OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Pay parking</OMNISubject>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>
+
+<OMNICalendarEntry>
+<OMNICalendarEntryID>724</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+<OMNISubject>Pay parking</OMNISubject>
+<OMNI$BusyPriority>1</OMNI$BusyPriority>
+<OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+<OMNIAppointmentType>0</OMNIAppointmentType>
+<OMNI_ViewIcon>160</OMNI_ViewIcon>
+<OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
+<OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
+<OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNI$Busy>1</OMNI$Busy>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>

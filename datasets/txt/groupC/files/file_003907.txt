@@ -1,0 +1,76 @@
+Upcoming goal -- we will be working to clear all 1999 tranport OA issues by 
+the end of 2/2000 accounting...  Once the numbers booked in Unify are final, 
+we should be able to resolve the PMA issues we have had outstanding.
+
+We sold Cove Point gas to CES, the volume is 228 dth - deal 155139.
+
+I deleted 2 meters from deal 418282 for 12/1/2000 - 3/31/2001.  Please make 
+sure the risk assignment is still ok.
+
+Thanks
+
+I'm forgot, what do you need at Tenn O&R for tomorrow?
+
+We will deliver 46 dth to Tenn NYSEG meter 020221on contract 31533 at first 
+of the month prices.
+
+Also, we are selingl you the 600 dth of CNG delivered at $5.00 for the rest 
+of the month.
+
+How many days do you need this CNG Nimo gas?
+
+Sylvia - Please set up the following contracts...
+
+Pipe:Southern Natural
+Contract:  FSNG236
+ENA-IM EAST agent for City of Huntsville
+FT umbrella
+Rec:  Zone 0
+Del:  Zone 2
+Term:  1/8/2000--10/31/2019
+
+Pipe:  Southern Natural
+Contract FSNG262
+ENA-IM East agent for City of Decatur
+FT Umbrella
+Rec:  Zone 0
+Del Zone 2
+Term:  1/8/2000--10/31/2019
+
+Thank you,  Please page me at 800-467-8971
+Scott Goodell
+
+We purchased gas from COH (deal 154530) and sold it to CES (deal 154531).
+
+We bought gas from CPA (deal 154508) and sold it to CES (deal 154516).  The 
+upstream contract number is 38095.
+
+CES just purchased 8580 dth for 25th and 26th for Union Camp - deal 154286.
+
+I just sold CES 515 dth in Mrkt area 12.  We can use IT to flow this gas - 
+deal 154200.
+
+We also sold CES 5000 dth at BG&E, I am entering this deal as a Transco 
+sale.  However, we may move it to CGAS.  I'll keep you posted.
+
+Please set up the following CES contract with ENA as agent
+
+Pipeline CGAS
+Firmness IT
+Rate Sched IT
+Type  Transportation
+Term  1/1/2000 - 1/31/2000 evergreen
+k#  38295
+
+Thanks
+
+	
+	
+
+I'd like to set up a meeting with the two of you (and whoever else you think 
+needs to be there) to go over the booking of various deals.  For example, 
+Dayton P&L--we pay out to them a big demand charge each month, but the desk 
+should be getting an annuity payment back.  Where will they see this in their 
+p&l?
+CALP is another example.  Are you two available Tuesday around 12:00 to 
+discuss?

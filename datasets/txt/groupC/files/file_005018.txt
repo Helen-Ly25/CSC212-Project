@@ -1,0 +1,75 @@
+Boarding  <javascript:FlightPBT('IAH||||12/26/2001||1610|||||*|');> Totals
+(PBT) 	          Pass
+<javascript:NonRevList('IAH||||12/26/2001||1610|||||*|');> Rider List
+Change  <javascript:ChangeSeg('1+1610+Wednesday, December 26,
+2001+VZW60V+IAH+EWR+0');> Segment
+  <https://intranetres.coair.com/res/images/spacer.gif>
+  <https://intranetres.coair.com/res/images/spacer.gif>
+633 	Friday, December 28, 2001 	LGA 	6:00 AM 	IAH 	8:40
+AM 	738 	3 hr 40 min 	Snack
+
+Boarding  <javascript:FlightPBT('LGA||||12/28/2001||633|||||*|');> Totals
+(PBT) 	          Pass
+<javascript:NonRevList('LGA||||12/28/2001||633|||||*|');> Rider List
+Change  <javascript:ChangeSeg('3+633+Friday, December 28,
+2001+VZW60V+LGA+IAH+12/26/2001');> Segment
+  <https://intranetres.coair.com/res/images/spacer.gif>
+Pass Class	 Name
+<https://intranetres.coair.com/res/images/spacer.gif> Assigned Seat(s)
+SA1P72 	JAMESH WHITTAKER
+<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+
+SA1P72 	CHERYLL WHITTAKER
+<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+
+SA1P72 	NICOLEE WHITTAKER
+<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+
+SA1P72 	SALLY BECK
+<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+
+SA1P72 	MEGAN BECK
+<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+
+Boarding
+<javascript:FlightPBT('IAH||||12/26/2001||1610|||||*|LGA||||12/28/2001||633|
+||||*|');> Totals (PBT) 	          Pass
+<javascript:NonRevList('IAH||||12/26/2001||1610|||||*|LGA||||12/28/2001||633
+|||||*|');> Rider List
+
+  _____
+
+This PNR has been eTicketed.
+In order to make changes to this eTicketed PNR please click on the Change
+Segment link below each segment,
+call Continental Reservations or call 1-866-Fly-ePass.
+  <https://intranetres.coair.com/res/images/spacer.gif>
+
+  <https://intranetres.coair.com/res/images/left_corner_bottom.gif>
+<https://intranetres.coair.com/res/images/spacer.gif>
+<https://intranetres.coair.com/res/images/right_corner_bottom.gif>
+  <https://intranetres.coair.com/res/images/spacer.gif>
+
+  <https://intranetres.coair.com/res/images/select.gif>
+<javascript:CancelPNR('VZW60V');> Cancel PNR
+<https://intranetres.coair.com/res/images/pipe.gif>
+<javascript:ChangePage('VZW60V', 'RequestReceipt.asp', '3');> Request R
+
+The Document Company
+            XEROX
+ Cheryl Whittaker
+Business Planning & Productivity
+TOSS Marketing Operations
+(713) 888-6319  or  8*758-6319
+
+ - Notebook.jpg << File: Notebook.jpg >> 
+
+We need your help in completing the following today, per Sally Beck's voice mail message:  
+
+Review your tab in this e-mail to verify the list of retained employees (your name should be in the list as well).
+
+Where applicable, if you have employees designated to go to NewCo, please indicate that on your list (we are striving for a list of employees who will remain with the estate).  
+
+Return a hard copy of your list to Marla Barnard by 2:00 PM today, with your signature that the list is accurate and complete, or with appropriate changes/updates noted.  
+
+Complete a summary template being sent to you by either Kerry Roper or Mike Galvan that will give us your total number of employees (with subtotals for those going to NewCo and those remaining with the Estate) and your total number of employees.  Please complete this by 2:00 PM also.

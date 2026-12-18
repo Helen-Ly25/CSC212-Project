@@ -1,0 +1,76 @@
+0010 Lone Liquidations:
+Phillips N45554.3 is a take to the desk, deal was killed in sitara
+PGL&C should be transferred to the Peoples desk - tagg has the book as 
+FT-Peoples.
+Take remaining variance.
+PL
+
+0011 Lone liquidation variances:
+CES-Dynegy - these tagg numbers are EFP deals and we had variances show up in 
+forms and we should have used these to clear.
+ECS - this tagg number has a sitara deal - 309408 that did not flow.  The gas 
+that was suppossed to flow on this deal, flowed on 310637 - Northern 
+Natural.  This tagg should be part of that variance for settlements. 
+Reliant Energy - that is a synthetic storage deal that flowed, sitara 
+#456560, again, no variance to the desk.
+Move WPL variance to its own line and we will take the remaining variance to 
+the desk.
+
+Let me know if you need further info on this category.
+PL
+
+Also, in 0006 theres is a synthetic deal identified as NN4016 with NNG for 
+$265K, this deal is in sitara 301891 under CPR Pipeline storage. The terms 
+match and we should have no variance.  Please ask Gas accounting why we do 
+not have a variance on synthetic line - probably Jim Pond.  Thanks.
+PL
+
+We will also take the interdesk variance for 0011 - $123K
+PL
+
+looks like my boy.
+PL
+
+We need to keep this for Jackson.
+PL
+
+?
+?
+The Paul Harvey Philosophy
+
+These things I wish  for each of you.....
+We tried so hard to make things better for our kids that  we made them worse.
+For my grandchildren, I'd like better. I'd really like  for them to know 
+about hand-me
+down clothes and homemade ice cream and  leftover meatloaf sandwiches. I 
+really would. I hope you learn humility by being  humiliated, and that you 
+learn honesty by being cheated.
+
+I hope you learn  to make your bed and mow the lawn and wash the car. And I 
+really
+hope nobody  gives you a brand new car when you are sixteen.
+
+It will be good if at  least one time you can see puppies born and your old 
+dog put to
+sleep. I hope  you get a black eye fighting for something you believe in.
+
+I hope you  have to share a bedroom with your younger brother. And it's all 
+right if  you
+have to draw a line down the middle of the room, but when he wants to  crawl 
+under the
+covers with you because he's scared, I hope you let him. When  you want to 
+see a movie
+and your little sister wants to tag along, I hope  you'll let her.
+
+I hope you have to walk uphill to school with your  friends and that you live 
+in a
+town where you can do it safely. On rainy days  when you have to catch a 
+ride, I hope
+you don't ask your 'driver' to drop you  two blocks away so you won't be seen 
+riding
+with someone as uncool as your  Mom. If you want a slingshot, I hope your Dad
+teaches you how to make one  instead of buying one.
+
+I hope you learn to dig in the dirt and read  books. When you learn to use 
+computers,
+I hope you also learn to add and  subtract in your head.

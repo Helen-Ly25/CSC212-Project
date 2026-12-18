@@ -1,0 +1,75 @@
+Subject to Tax and other internal considerations, it would also be possible 
+for EEFT to act as agent to do this business for, as principal, either 
+ECTRIC, the proposed replacement vehicle for ECTRIC,  or a new UK unregulated 
+entity (the latter would apply if a UK book was required).  A UK entity, as 
+principal, would be "unregulated" if it was a purely passive booking company.
+
+Provided that the ultimate principal is either ECT Investments, Inc., ECTRIC 
+or an unregulated UK principal, there should not be any UK regulatory capital 
+requirements.
+
+The SFA would need to be informed in advance of our intention to have an 
+equity trading capability in London and EEFT's SFA business profile would 
+need to be extended to cover both arranging and dealing as agent in respect 
+of equities.
+
+Transaction Reporting        
+
+As the business would be SFA regulated per the above, SFA Rule 5-49 would 
+require all transactions to be "Transaction Reported" - for pure cash equity 
+business (wherever the equities are listed) this would be accomplished by 
+computer-entry of trade details which would then download to one of the 
+London Stock Exchange's ("LSE's") systems known as either "SEQUAL" or 
+"CHECKING".
+
+The purpose of such reporting  is not only to enable the LSE and SFA to 
+establish daily market volumes, etc.,  but also, for example, to provide the 
+relevant information to the LSE's surveillance unit which actively monitors 
+all trades for signs of Insider Dealing.
+
+Systems' impact 
+
+On the above structure, there should be no extra systems' requirements, 
+except:-
+
+ PC screens for the traders having feeds of market quotes / market 
+information (e.g., Reuters, Telerate, etc):
+
+potentially a computer-link for settlement purposes
+
+a computer-link for the Transaction Reporting of executed deals to the LSE 
+(see above)
+
+a computer-link to produce exception reports of executed deals to enable a 
+Compliance Department to monitor for Disclosable Interests in Shares (see 
+below) 
+
+a computer-link to produce reports of executed deals for monitoring against 
+the Watch and Restricted Lists (see Insider Dealing below)
+
+Accountants, e.g., Arthur Andersen, would be the best placed to advise on the 
+correct form of computer-links, especially those for Transaction Reporting 
+purposes.
+
+Disclosure of Interests in shares          
+
+Re UK listed companies there are the following disclosures to be made of 
+equity interests:-
+
+S. 198 Companies Act '85 - acquisition of 3 % interest or more, or disposal 
+to below a 3% interest, or acquisition of each whole % above a 3% interest of 
+a UK Public Co's voting capital requires to be disclosed to the company.  
+Group interests / concert party interests are aggregated to arrive at the 
+thresholds and "interest" includes a right or option to acquire shares.
+
+Substantial Acquisition Rules - acquisition of over 15% interest in a UK 
+public company requires separate disclosure to the Company and, if listed, to 
+the LSE.
+
+Rule 9 Takeover Code - acquisition of 30 % or more of UK public company's 
+voting shares leads to a requirement to make a cash offer for the remainder.
+
+S. 212 Companies Act '85 - UK public companies can request at any time an 
+entity to disclose to the company particulars of their, and other persons', 
+interests in the company's share capital, including such details for the last 
+three years.

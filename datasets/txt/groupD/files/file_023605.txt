@@ -1,0 +1,75 @@
+I'd like your opinion on the best way to make sure we keep Steve happy and 
+keep him at Enron.  There are several things I see we can do:
+
+1)  Give him a mid-year pay increase to move him closer to market.  I'm not 
+sure this is the best way to go, especially if we only offer him a token 
+salary increase.
+
+2)  Offer him more responsibility:  What are your thoughts on timing for 
+making Steve the official head of the London research team?  With my move to 
+EBS, should we accelerate this?  I think this is good way to keep him happy 
+and motivated, and then follow up with a more meaningful salary review at 
+year-end (as part of the regular process) that takes into account his greater 
+responsibility.
+
+3)  We have some people that we're trying to get under long-term (3-yr) 
+contract with a 12-month notice clause.  Obviously anyone signing one of 
+these will want significant up-front compensation for being handcuffed.  
+We've not had a lot of success with these here in London, and I would prefer 
+to keep Steve happy so he wants to stay with Enron rather than contractually 
+binding him to the job.
+
+I'd value your thoughts on this.
+
+Thanks,
+
+Dale
+
+Beth,
+
+I cannot read this message.
+
+Vince
+
+   
+	
+	
+
+Anita,
+
+Thanks.
+Vince
+
+Anita DuPont@ENRON
+07/11/2000 08:30 AM
+FYI.   Whenever I make an appointment for you and enter it on your calendar, 
+I will put my initials in parenthesis (ald) so you will know I made the 
+appointment.  Anita
+
+Steven Leppard
+06/21/2000 04:13 AM
+All
+
+Attached in the latest version of my real options presentation, which I'll be 
+presenting at a Real Options Group conference in Cambridge next month.
+
+I've removed the gas storage pricing example, and instead put in a simple 
+example to show that my method can reproduce decision tree approaches (should 
+one wish to do so).  This is a response to the heavily decision-tree 
+dominated approach taken by most people at the last conference I spoke at.  I 
+want to demonstrate explicitly that my approach covers both decision tree and 
+option pricing as special cases, the synthesis needed for correct real option 
+valuation.
+
+My presentation now covers:
+1. Decision trees.
+2. Binomial option pricing trees.
+3. Power station valuation.
+4. Power asset development.
+The option pricing and power examples are based on the (too simplistic) 
+binomial tree method.  I obviously won't indicate my thoughts on the most 
+correct way to do this.
+
+Steve
+
+Tom,

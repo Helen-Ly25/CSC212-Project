@@ -1,0 +1,80 @@
+Notes for this Week's Report:
+
+*  Enron Metals trades done via EOL has risen by approximately 56% since 
+December, from a daily average of 357 to a daily average of 611 for January. 
+This trend continues to demonstrate the sharp growth in the popularity of EOL 
+as a metals trading platform.
+
+* UK Gas trades on EOL has also increased by approximately 58% since 
+December, from a daily average of 51 to a daily average of 80 for January.
+
+* US Power trading via EOL has continued to come back further and increased 
+its average daily EOL Deal Count by about 87% since December, from 181 to 340 
+deals per day.  In addition, the average daily Non-EOL Deal Count has now 
+increased by about 11% since December, from 373 to 433 deals per day.  The 
+average daily EOL volumes have remained steady.
+
+* East Power EOL trades have rebounded from last months daily average of 127 
+to a new daily average high of 258.
+
+* East Gas has decreased its average daily EOL Deal Count by about 20% since 
+December, from 777 to 632 deals per day.  
+
+* Canadian Gas has seen a 72% increase in EOL daily average of 113 to a daily 
+average of 195. 
+
+AVERAGE DEAL COUNTS FOR COMMODITIES (excluding Global Products, which 
+displays monthly totals)
+
+If you have any questions regarding this breakout, please contact one of the 
+following:
+
+Torrey Moorer x3-6218
+Matt Motsinger x3-5221
+Pete Berzins x5-7597
+
+Matt
+EnronOnline
+
+Please include the transactions by desk sheets?
+
+It does.  However Kelli is transacting about 425 a day
+
+Is the chart range wide enough?  Kelli and Patrice do more than 250 trades 
+per day.
+
+Thanks
+Hunter
+
+?
+
+	
+	                           
+	
+
+Hunter,
+
+I am conducting Book website audit.  Please provide the trader names for the 
+following IDs under the ENA- IM Central book and if they should be active:
+
+Users under ADM11515
+
+Market01 - kill
+Market02 - kill
+andylewis - kill
+canada01 - last log in 1/24/01 - kill
+canada02 - kill
+chuckames - log in 1/30/01 Chuck Ames (keep)
+gulfcoast1 - kill
+gulfcoast2 - kill
+jason001- log in 1/30/01 Jason Williams (keep)
+lisakinsey - kill
+lizshim01 - last log in 1/8/01 - kill
+massimom - kill
+midcon01- kill
+midcon03 - kill
+originat - kill
+richardtom - kill
+tarapiazze - kill
+transport - kill
+vladipimen - log in 1/30/01  Vladi Pimenov  (keep)

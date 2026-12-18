@@ -1,0 +1,76 @@
+We have the actuals for December 2000.  We need three demand fees.  Let me 
+know if you have any questions. 
+ Deal 529856 - $878,330.63 to offset price difference on Tenaska IV sale
+ Deal 384258 - $459,483.51 to bill Tenaska IV for payable reimbursement
+ Deal 514353 - change demand volume from 45,000 to 45,333 to update agency fee
+
+Also, I need one more adjustment to Nov 2000 and then we will be done.  
+
+ Deal 529856, day 11/01 - change demand fee from $409,145.72 to $407,547.02
+
+Thanks,
+Megan
+
+I have created a spreadsheet to assist in the tracking and booking of the gas 
+supply related to Tenaska IV.  If you have suggestions or comments on the 
+file, contact either me or Mark.
+
+Megan - You can copy the Jan 01 Est tab and update the volumes with actuals.  
+The file should calculate the resulting settlement with Tenaska.  I will then 
+update the demand fee on the deal ticket to true-up the month.  Since we 
+haven't gone through actuals in the spreadsheet, we may have to do some 
+tweaking with the formulas.  Anyway, this should give us a good start and you 
+will be able to see where we closed the month in Logisitics.
+
+The file is located in O/Logistics/Cleburne Plant/2001FuelMgmt.xls.  If you 
+don't have access, we can look into creating a new location on the O drive.  
+The spreadsheet is attached for this month.  This is definitely a work in 
+progress.  So, if you have ideas to make it easier, or if you need something 
+added, let us know.
+
+D
+
+I would like to receive the alerts.
+
+D
+
+Brandee Jackson@ENRON
+02/07/2001 10:50 AM
+Are you interested in receiving these alerts?
+   Please advise.
+
+Lyelle Bellard
+02/07/2001 10:28 AM
+Please send the e-mail addresses of the traders in your group, to Steve 
+Bigalow, he will put them on an alert list for reversal signals on the gas 
+charts
+
+           Thank You
+           Lyelle J. Bellard
+
+I don't have any open positions.  Thanks.
+
+D
+
+Brandee Jackson@ENRON
+02/06/2001 02:38 PM
+Hi guys,
+
+   Just wanted to know if you have any open positions that you are currently 
+interviewing for?
+
+   Let me know,
+   Brandee
+
+   
+
+After speaking with Danny Conner, I have created deal 606396 to cover this 
+meter for the next year.
+
+D
+
+Michael Olsen@ENRON
+02/05/2001 03:06 PM
+For Dec. and Jan. production there are flow volumes without a deal.  Deal 
+502952 was good for November.  Do you want to extend this deal or should 
+there be another counterparty added?

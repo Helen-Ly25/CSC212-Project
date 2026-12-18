@@ -1,0 +1,76 @@
+PG&E National Energy Group and any other
+company referenced herein that uses the PG&E name or
+logo are not the same company as Pacific Gas and
+Electric Company, the regulated California utility.  Neither
+PG&E National Energy Group nor these other
+referenced companies are regulated by the California Public
+Utilities Commission.  Customers of Pacific Gas and Electric Company
+do not have to buy products from these companies in order
+to continue to receive quality regulated services from the utility.
+
+Wade, please forward this to the person that pays Statoil.  AND I just faxed 
+you a copy of the invoice Kara faxed me.  I believe Heidi Boyd told me that 
+ENA was not  making payments to Statoil so CES made the payments.  Let me 
+know what you find out.
+
+Please include Scott Goodell on all responses.
+
+Hi gang.  I will be out of the office quite a bit over the next 4 weeks.  
+Please make sure you copy Scott and Molly on all emails and send all faxes to 
+Scott Goodell, just to make sure we don't miss anything.
+
+Thanks
+
+Here's how I spent my weekend.  What did you do?
+
+Mary
+
+ - OnTheLift.jpg
+ - MaryCopper.jpg
+ - MaryFrisco.jpg
+ - MaryTrail.jpg
+ - MaryTrail2.jpg
+ - MaryTrail3.jpg
+
+I took off all last week.  Chad was married last Saturday, and I spent the 
+rest of the week at Dad's and the hospital.
+
+I talked to Jerry today - He has been up there since last Wednesday.  The Dr. 
+said Pops has anywhere from 2 weeks to 1 month.  They are taking him out of 
+the hospital tomorrow or Wed.  I'll be going up there quite a bit for a while.
+
+There is nothing wrong with a good heart attack.
+
+This deal (#227738) was booked in our system on Jan 17th.  According to my 
+notes, this is an "unwind" for AK Steel.  It was done as a physical fixed 
+price deal and it goes through September.  The volume is 5,000 per month for 
+April through August and 20,000 per month for September.
+
+CES sold the physical gas back to ENA.  The only gas CES has are the Exhibit 
+1 volumes.  So I created a sell (#226553) to CES for the same volume at a  
+price of IF CGAS + $.0075.
+
+The deal numbers for March are 157559 and 205228.
+
+dkinney@columbiaenergygroup.com on 08/03/2000 06:57:54 AM
+Chris--There is a recurring set of monthly transactions on ENA's invoices that
+I don't recognize.  Perhaps you can help me understand what they are.   In 
+each
+case, CES is invoiced for purchasing approximately 4,000 to 5,000 Dth/month at
+TCO pool at an IF TCO Appl index price.   The Sitara # for this transaction is
+SA-226553.  Then, this same monthly volume is re-purchased by ENA at a fixed
+price.  The Sitara # for the "buy-back" is SA-227738.
+
+Do these transactions have something to do with the physical gas that we have
+purchased from ENA for our retail customer retention activities?
+
+Thanks.
+
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
+
+Media Inquiries: Chris Stockton
+                 (713) 215-2010
+Other Inquiries: Rate Department 1-800-248-0404 Option #7
+July 1, 2000

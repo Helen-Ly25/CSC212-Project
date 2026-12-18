@@ -1,0 +1,75 @@
+Darron:
+
+I understand from Chris Abel that the deals contained within this book were 
+transferred to a new book.  Would that be the FT-Lonestar book recently 
+created?  If so, did you calc and officialize the book one last time to 
+insure that the positions are zeroed out for credit purposes?  If you did 
+not, can you please do so.  You can make the effective date the 19th as that 
+is the day the deals were moved to a new book.  It necessary for you to calc 
+and officialize one last time as the Credit system looks back at the last day 
+officialized to pick up credit information.  This will insure that duplicate 
+datat is not present for credit.
+
+Thanks for you help in this matter.
+
+Regards,
+
+Nancy
+
+See if this works.
+
+DG
+
+Could you please let me have a signed original copy of your review.  Thanks.
+
+DG
+
+William E Kasemervisz
+01/19/2001 02:00 PM
+Make sure your group is looking out for this.  
+
+1. If copying post ids to run mini books they need to take the TDS flag off
+2.  Since not everyone will do #1 - they should watch their position loads to 
+make sure they are bringing in the correct post ids (they are listed in the 
+load statement)   After they have closed this screen there isn't a way of 
+seeing this.
+
+Note I have changed working hours & currently come during lunch.  If you have 
+questions concerning TDS systems call Bill Fortney x39952, or you can talk to 
+Russ Severson.
+
+Thanks,
+Bill
+Bill:
+
+The PortCalc screen has been changed in production to copy the TDS position 
+load flag as is,
+instead of setting it to 0. 
+
+Jeremy
+x3-0573
+
+William E Kasemervisz
+11/16/2000 07:08 PM
+It seems after some discussion the prevailing wisdom is to change the way the 
+TDS flag works when copying a Post ID.
+
+Risk would like to have the TDS flag copy to new Post IDs.  
+
+Please make the change when possible.  I would put the Meta Calc having the 
+flag a higher priority.
+
+Thanks,
+
+Bill
+
+The TDS position load flag has been added to the PortCalc screen in
+production. Please close your PortCalcs screens and bring up new ones 
+to access this feature.
+
+(The field is labelled TDS, and is located in the middle, left side of the 
+screen.)
+
+Thank you,
+Jeremy
+x3-0573

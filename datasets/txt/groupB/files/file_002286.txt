@@ -1,0 +1,78 @@
+"
+http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
+=(00-377)"
+
+Note: If you click on the above line and nothing happens, please copy
+the text between the quotes, open your internet browser,
+paste it into the web site address and press Return.
+
+	Mark Taylor
+	10/25/2000 03:34 PM
+		
+My answers below in red.
+
+	Bob Bowen
+	10/19/2000 10:39 AM
+		 
+I assume you have heard that EOL is soliciting HoustonStreet.com and 
+QuickQuote.com in order to 
+increase their volume and market coverage.  The message below is from Ron 
+Nolte, our IT person
+for the confirmation systems.  I think he is asking some very pertinent 
+questions that may need your
+legal opinion.
+
+I guess my fear is that you have not been included in the conversations and 
+set-up of EOL's discussions
+with HoustonStreet.com and QuickQuote.com.
+
+Ron Nolte
+10/16/2000 12:37 PM
+Just came back from a meeting in which Jennifer deBoisblanc Denny and Torrey 
+Moorer informed everyone about the new venture 
+between HoustonStreet.Com and Enron and QuickQuote.com and Enron.   In 90 
+days, HoustonStreet.Com and QuickQuote.com will be offering products offered 
+on EOL.
+
+I solicit comments from everyone.
+
+As I understand it, a party wishing to trade gas and power can log onto 
+HoustonStreet.Com and  deals offered on EOL will 
+magically appear. The party might think, "Hey, I can't do better than this on 
+EOL, I'll take this deal".  The deal is transacted   
+and HoustonStreet.Com number is assigned.  As soon as the "Do the Deal"  
+button is clicked, the transaction is sent to EOL where
+it is validated.  An EOL deal number is assigned but as far as the party 
+doing the deal is concerned, the deal is a HoustonStreet.Com deal.
+
+In the case of a gas deal,  the deal will be bridged to both Sitara and 
+TAGG.  The deal at this point would have four deal numbers:
+
+  HoustonStreet.Com Deal #
+  EOL Deal #
+  Sitara Deal #
+  TAGG Deal #
+
+Based on the meeting, the following requirements surfaced.  If you are in 
+TAGG,  you should be able to access the deal using
+HoustonStreet.Com  Deal #, or the EOL Deal #, or the TAGG Deal #.
+
+If you are in DCAF II,  you should be able to access the deal using 
+HoustonStreet.Com Deal #, or the EOL Deal #, or the Sitara Deal #.
+
+This requirement implies that the capture windows in TAGG and Sitara ( I 
+assume ) will need to be changed to capture both
+the HoustonStreet.Com Deal # and EOL Deal #.  The TAGG Deal number itself  is 
+assigned by the Capture program.
+
+This will require a database change as well as fairly significant ( it was 
+assumed that there is only one "Originating System")  program modifications 
+to TAGG Deal Capture, TAGG Deal Clearing,  DCAF II, and Enpower Autoconfirm ( 
+clears Power deals ).
+
+Now for some issues:
+
+1) Who is the internal party on the deal that is to appear on the 
+confirmation?  Whichever Enron entity  offers that product on EnronOnline 
+will be the party for these trades as well.  Will a HoustonStreet.Com and
+ a QuickQuote internal party be set up in Global Counterparty?

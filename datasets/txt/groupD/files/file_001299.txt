@@ -1,0 +1,75 @@
+Frank,
+
+For all gas basis curves, if it does not have its own vol, then NG Nymex Vol will be used.
+
+Regards,
+
+Winston
+
+Winston,
+Bharat meet with Francis Lim regarding ERMS and he learned that NGI-MALIN does not have any vol curve assigned to it.  However when we simulate that curve in ad hoc we don't get any errors.  Can you tell us what vol curve is being used for NGI-Malin in risk trac?
+Thanks
+Frank
+
+Monique has resigned and will be leaving October 12.  Please take one of her monitors and give it to Mog.
+
+Thanks,
+Mike
+
+Mike,
+
+Mog is asking me to order her one more monitor.  They run about $700   is this okay with you.  
+
+-Ina
+
+John,
+
+Monique Sanchez submitted her resignation this afternoon. She is moving to Salt Lake City with her fianc? and will not be working in the industry.  I moved all of her positions to my book today.  We have cancelled her EOL trading rights and her stack manager ID.  She will be managing the Permian cash position on EOL for my book, much like Matt and Jason are doing right now.  We have asked her to stay until October 12 so that she may complete her SJ/PERM  production and work on west fundamentals.
+
+Please let me know if you have any problems with this arrangement.
+
+Mike  
+
+Thank you for the information.
+
+Here is a brief overview of the WSCC Coal Plants.  It gives you a basic idea of where plants are, what kind of coal they burn, and how big they are.  If you have any questions feel free to let me know.
+
+ << File: Kevin WSCC.ppt >> 
+
+Aaron Martinsen
+713-853-6726
+
+If you guys would like this sheet as well, then send an email to Amy Felling.
+ 
+Mike
+ 
+ 
+
+ 
+ 
+ 
+I was just talking to counsel in Phoenix who informed me that a number of planned merchant generators in Arizona were in danger of being killed by the Arizona Corporation Commission.  There are apparently concerns with interconnecting these plants where existing plants already are located, and reliability and terrorist-threat possibilities that they raise.  I don't know if this matters to you but in case it does, just wanted you to know. 
+
+Here is a brief overview of the WSCC Coal Plants.  It gives you a basic idea of where plants are, what kind of coal they burn, and how big they are.  If you have any questions feel free to let me know.
+
+ 
+
+Aaron Martinsen
+713-853-6726
+
+Please call her and let her know that I cancelled my Bloomberg a few weeks ago.  Have her confirm it via email.
+ 
+Thanks,
+Mike
+
+ 
+
+Thanks.  Will you add West to the report title.  West Natural Gas Prices.
+
+Nice work
+
+The attached file has been created and is intended to be run daily, per Mike Grigsby.  It contains West gas prices as set for the day, and soon will include certain heat rate calculations.
+
+ << File: West Prices 0925.xls >> 
+
+If you would prefer to not receive a copy everyday, let me know.  If you see any errors, please help me to identify them.

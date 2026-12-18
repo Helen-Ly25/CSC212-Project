@@ -1,0 +1,83 @@
+12.  Placement Model v1.0:  Discussion Document
+by Ben Parsons, Research Group, 2000
+
+13.  Credit Pricing Methodology - EnronCredit.com
+by Ben Parsons, Research Group
+
+14.  Correlation:  Critical Measure for Calculating Profit and Loss on 
+Synthetic Credit Portfolios
+by Katherine Siig, Enron Credit Group
+
+15.  Discussion Document:  VAR Model for Enron Credit
+by Ben Parsons, Research Group, (1/3/01)
+
+16.  Methodology to Implement Approximate VAR Model for the Credit Trading 
+Portfolio
+by Kirstee Hewitt, Research Group
+
+Please, take a look.
+
+Vince
+pj@austingrp.com on 11/08/2000 09:11:49 AM
+Vince,
+Per our discussion, please find the resume of  Andrei Smilenov. Please call 
+me with your thoughts.
+?
+Paul Johnson, CPC
+President
+(281)  497-8595
+?
+Please visit our website
+? www.austingrp.com  
+ - Andrei Smilenov.doc
+
+Stinson ,Vince ,Zimin,
+
+Here's a brief document on constraints on the shape of a smile for a fixed 
+expiry date.
+the constraints are neccessary and sufficient for no arbitrage in this case.
+I've used a template created by Dr. Leppard which is why it looks so scary. 
+
+If you need constraints in the time direction then I will have to think a 
+little bit more about it.
+I think constraints in this direction are very model depenendent e.g. 
+stochastic volatility and local volatility models
+will throw up different constraints.
+
+Steve,
+I am not sure if our traders (or quants for that matter) are aware of these 
+constraints
+and some desks are beginning to build smiles...
+
+Regards
+Sharad
+
+Frank,
+
+Great idea. I think it will be an opportunity to brainstorm about the problem.
+
+Vince
+
+Vince,
+Now that's an interesting idea -- the problem is that I don't really HAVE any
+work yet, as I am just now beginning!  But yes, why don't I put a talk 
+together
+as to what I'm thinking about, why it's important, why existing methods may be
+inadequate, and how I think econometricians can contribute.  Does that sound
+ok?
+F.
+
+Vince.J.Kaminski@enron.com wrote:
+
+> Frank,
+>
+> Thanks a lot. Are you planning to make a general presentation on your work
+> in the weather area? If this is the case, I would
+> invite to our lunch meeting the traders from the Weather Derivatives
+> desk.
+>
+> Vince
+>
+--
+Francis X. Diebold
+WP Carey Professor

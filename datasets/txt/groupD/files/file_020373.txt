@@ -1,0 +1,75 @@
+done
+
+Phillip:
+Here is the spreadsheet I received from PSEG regarding the price issue with deal 759607.  It looks like our price does not include the fuel percentage for any month or the change in GPS beginning with August.  I have highlighted these rows on the spreadsheet.  From their spreadsheet, we have under billed by $350K.  Please review and let me know what you think.  I also have a copy of the confirm from PSEG if you need it.
+
+Megan
+
+ << File: PSEG - Enron Bankruptcy Revised.xls >> 
+
+here is the excel file for value of empire.
+PL
+ 
+
+You should have received feedback from me shortly after you paid.  Please check your feedback and let me know if you do not have it posted and I will repost.  Thanks again, and please leave positive feedback for me as well.
+PL
+
+Golf balls arrived in fine shape, please leave positive feedback!
+
+Ron
+
+Phillip.M.Love@enron.com wrote:
+
+> Thanks.  I will put the balls in the mail today.
+> PL
+>
+>     -----Original Message-----
+
+	
+
+>
+> From Dr. Andrew Sorenson, President of the University of Alabama at
+> Tuscaloosa, in an editorial from the Wednesday, Nov. 27, 1996 edition
+> of
+the
+> Tuscaloosa News...taking a "shot" at Auburn for having been selected
+> to
+play
+> in the Independence Bowl in '96...
+>
+> "A winning football team has a positive effect on the recruitment of
+> students, and I know unequivocally that it has a (positive) effect on
+> faculty morale and the president's morale.  I mean, if you're the
+president
+> of a university, how would you like to tell someone that you're going
+> to
+the
+> Independence Bowl?"
+
+done
+
+Phillip:
+I see the changes coming through, but I have one more problem.  PSEG terminated their contract on 11/30, so we only need to bill them for 29 days.  Can you change the volumes on the demand fees for Nov. only to a monthly volume?  I have detailed the changes below.  Thanks.
+
+change 1,700/day to 49,300/month
+change 2,500/day to 72,500/month
+change 5,800/day to 168,200/month
+
+I think we should also put the position report file in there that Jad/Couch created as a backup to the CEPos/East Positions.  Couch can you put the query file you set up for the price desk?
+PL
+
+Jeff was able to create a Netco file under O:\erms\erms_adm without an erequest.  There is a file for each region out there now.  I will save the new p&l to each region but could each of you please pick an p&l from your region as a back-up just in case. 
+
+these are the files I know of
+
+Exotica
+P&L
+Hedgestrips
+All excel queries
+Weapon-X & new version
+Access financial reports
+Exotics file
+Transport model
+Curve files
+
+Do you guys have anything else?

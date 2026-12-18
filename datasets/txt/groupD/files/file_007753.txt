@@ -1,0 +1,77 @@
+Gas Control we need to call  Mid Am by around 5:45 P.M. (Intra day 2 process) to see what their intention are on Quad Cities and Cedar Rapids points if they are outside their 20,000 plus 5% of their order. ETS scheduler should call you around this time to see if we need to allocate them based on the information they have given you. Also be sure and log this conversation.
+
+Gary 
+
+	Maggie, Terry and Hasan, I would like to meet with you and Sheila to review both reports
+	before we turn anything off. How about 1:00 Tuesday, October 9th in my office or Sheila's
+	office?  Thanks. Lynn
+
+Hasan,
+
+The new Service Requestor Report does not have operator information and the Scheduled Quantity Report does have the operator option.  We need to discuss this further before making a decision to turn the old reports off.
+
+Maggie
+
+All,
+some time back we implemented shipper and operator scheduled quantity reports in TMS that were designed to replace the ones that existed at the time.  Since the format of the new reports was slightly different from the old ones, the idea was to wane users off the old ones.  Unfortunately, that has not happened and we are in a situation where we are having to maintain two set of reports that are used for same information.
+
+At this time we would like to take the opportunity to turn off the old reports as part of changes implemented on 10/13.
+
+Thanks
+
+        FYI.  Thanks. Lynn
+ 
+Lynn,
+ 
+Thanks for setting this up.  Given our recent discussions and the beginning of the heating season, this is very timely.  Thanks for sharing your expertise!  
+ 
+Kent
+
+Please forward this to everyone in marketing.  This is a presentation on nominations, scheduling, allocations etc. given by Lynn Blair. This is for anyone who wants a basic course on scheduling, and can also be a refresher for those already familiar with this.  Please include the Minneapolis, Omaha, and Houston marketing groups.
+
+Thanks, Jo 
+ Training session on Nominations, Confirmatins and Scheduling process.  Presentation given by John Buchanan and Lynn Blair
+
+	Shelley, on NNG and TW, things were quiet.  The SoCal/West of Thoreau spreadsheet
+	is on your desk.  
+
+	Thanks. Lynn
+
+	Sheila, FYI.  I guess she did get a ticket for $153.  Thanks. Lynn
+
+Lynn, attached is Jean's Omaha itinerary and the fee was $153.25.  Also I put 2 batteries on your desk I wasn't sure what size.
+
+Ava
+
+ TOTAL  USD 153.25
+ LAST TKT DATE 05OCT01
+ NON-REFUNDABLE
+ $100 change fee
+
+                                          AGENT HM/HM BOOKING REF ZQOPAB
+
+                                          ADAMS/JEAN
+                                          EB
+                                          ETKT RECEIPT
+  ENRON CORP
+
+  DATE:  OCT 05 2001
+
+SERVICE               DATE  FROM           TO             DEPART  ARRIVE
+
+CONTINENTAL AIRLINES  09OCT HOUSTON TX     OMAHA NE       842P    1048P
+CO 1812    Q          TUE   G.BUSH INTERCO EPPLEY AIRFIEL
+                            TERMINAL C
+                                                          NON STOP
+                            RESERVATION CONFIRMED         2:06 DURATION
+                  AIRCRAFT: BOEING 737-300
+                            SEAT 22D NO SMOKING CONFIRMED ADAMS/JEAN(IDS0
+
+CONTINENTAL AIRLINES  11OCT OMAHA NE       HOUSTON TX     735A    951A
+CO 1612    Q          THU   EPPLEY AIRFIEL G.BUSH INTERCO
+                                           TERMINAL C
+                            SNACK                         NON STOP
+                            RESERVATION CONFIRMED         2:16 DURATION
+                  AIRCRAFT: BOEING 737-300
+                            SEAT 24A NO SMOKING CONFIRMED ADAMS/JEAN(IDS0
+                YOUR ETKT CONFIRMATION NUMBER IS: UKFF03

@@ -1,0 +1,75 @@
+Thanks: John Buchanan
+
+FYI, with regards to item (3) below:
+SBS will remain off after storage allocations are completed.  This will be a slight change for our customers.  Currently during the processes for example, the evening process, SBS is available during the Rollover, Allocation and Confirmation process, and turned off during the Storage Allocation process.  With this change SBS will only be available during the Rollover and Allocation process and remain off during the Storage Allocation and Confirmation process, if a storage allocation is necessary.  I am unsure how you would want to communicate this to your customers.  
+
+Also, Jill will be working on these changes over the weekend, and have Joe confirm her change by Monday the 18th.  Changes should be available for production by Tuesday the 19th.
+
+Jill,
+Lynn and Steve January want to change the storage allocation from after confirmation to after regular allocations during all cycles except timely (for the timely cycle it storage allocations will be after confirmations).
+
+I looked at the code and it seemed to be pretty self contained module.  But a few things to look out for:
+
+1) Process for saving to the database
+	- after allocations
+	- after storage allocations
+	- after confirmations
+2) rollback of allocations to include storage
+3) SBS - currently it turned off for the storage allocation process.  How does it get turned back on?  Business group has to make a decision on how whether SBS needs to turned on or off for the confirmation process
+
+Please let maggie or gerry know the time estimate.
+
+Thanx
+
+<Embedded StdOleLink>
+
+Larry, I want to know if you did not get the response you needed.  Thanks. Lynn
+
+The NNG Doc System is now open and  ready for your updates on OBA imbalances.  Please input your updates before Tuesday, June 19th, 5pm.
+
+The reason for the short timeframe is due to the WINDOWS 2000 upgrades on the nights of June 19 & 20 and the unavailability of the DOC system during this time.
+
+Please see me if you have any questions.
+
+Larry
+
+terry, are these instructions on the Intranet where we have critical and no=
+n critical
+procedures?  If not, can we put them out there?  Thanks. Lynn
+
+Terry Kowalke
+06/14/2001 03:25 PM
+
+=20
+
+Shelley, just to keep you in the loop since I am out next wee.  This is the information we
+sent to Regulatory (Mary Darveaux) as we finalize info on the Strangers Gas Settlement.
+Tangie is working closely with Mary and will get her what she needs.  we are also
+working with Dan Fancler and Debbie Mosley in Finanace.    If you have
+any questions, please let Tangie or Raetta (who is working with Tangie on this) know.  Thanks. Lynn
+Tangie Dykes
+06/14/2001 12:53 PM
+Mary, as you requested, on yesterday  I have added January 1998 thru May 1998 affidavit volumes.
+I have also made adjustments to June and July 1998 volumes.  I didn't multiply the volumes by
+the correct number of days for these two months.  If you have any questions or concerns please 
+feel free to give me a call. 
+
+<Embedded StdOleLink>
+
+Ricki, I just wanted to follow up, I was told Cynthia and Linda neither
+one had damage.  Cynthia's mother and sister had flooding and Linda was without
+electricity for awhile.  If you are hearing something different, please
+let me know.  Thanks. Lynn
+
+Lynn, below was the notice sent to employees that had flood damage.  While I was there, so was TK and she asked me if Linda Ward and Cynthia Rivers were included because she did not see them there.  I just wanted to make sure to pass this on to you.
+
+Thank you,
+Ricki
+
+We know that many of you have been severely impacted by Tropical Storm Allison and the devastating flood. Enron cares about you and your family and would like to make sure that your immediate needs are being met. 
+
+To assist you, Enron is providing employees and contractors who have had their houses damaged with $1000 in travelers checks. To receive the checks, please come by EB1625 after 12 noon tomorrow, June 13.   Please be patient as we may temporarily run out of checks depending on the demand.
+
+Please know that the paycheck you will receive on June 30th will be grossed up to account for the taxes that will be taken out if you are an employee. Also please know that you will be asked to sign a certification of your situation in order to receive the funds.
+
+We hope that this helps you and your family. Our thoughts are with you.

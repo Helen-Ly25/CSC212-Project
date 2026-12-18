@@ -1,0 +1,75 @@
+Now the report is able to show both the term and schedule (liquidation) 
+data. The term data are the way the deal was entered with
+   Deal Entry, Deal Blotter or EOL bridge, signed and confirmed. The schedule 
+data should be very much the same with all the changes
+   in Deal Scheduling. There is no difference between schedule and 
+liquidation data, schedule data is a subset of liquidation one in time and
+   it is about 2-3 weeks. At the moment the schedule strips for WEST contain 
+data from 3/22/2001 to 4/5/2001, and the liquidation
+   the same data from 4/2/1996. 
+
+   Because we don't schedule normally desk-to-desk deals (I think we schedule 
+between EAST and WEST only) we don't have schedule
+   (liquidation) data for desk-to-desk. I hided the check box to avoid 
+confusions. The option Show Desk is very simple, changes the format
+   of the header for Region, nothing else.
+
+   Kroum
+
+Kroum,
+
+I was running the new version of the Obligation Report.  I was not included 
+in the testing phase of the new version and apparently the report is still 
+not doing what the "fix" was initiated for.  Originally, my discussions with 
+Doung Luu was for the Obligation report to capture: 1. All deals with any 
+changes made in Deal Scheduling and  2.  All Desk to Desk deals.  Number 
+(2),   I believe was the difficult one.  When selecting the option on "Show 
+Deals"  in order to capture schedule changes you must select "Liquidate".  
+This does work, but it does not give you the option to select "Show Desk to 
+Desk", which like I said before, was the intent of the changes.  Please 
+contact me for further discussion.  I apologize for not participating and 
+wasting your time.  
+
+Sincerely,
+
+Diana Scholtes
+(503) 464-3807
+
+Good afternoon, IT Wizards -
+
+I'm curious about a feature on the new Forward Obligation Report. It is now 
+possible to run the report showing term, scheduled, or liquidated deals. In 
+the past I've always run the report showing term deals, then entered my 
+desk-to-desk deals from those numbers. Now I believe the report is designed 
+to pull data from our scheduling database, so I'm wondering what the 
+difference is between the term deal report and the scheduled deal report. 
+Each produce completely different numbers! Please let me know when you get a 
+chance.
+
+Thanks,
+Kate Symes
+Trading Support
+503-464-7486
+
+It should be COB S/N.
+
+Kerri Thompson@ENRON
+04/04/2001 12:57 PM
+568843
+should the delivery point be cob s/n or cob n/s?
+
+thanks
+
+I just finally heard back from the traders on this deal. Apparently, Idaho's 
+schedule was cut by the ISO on Sunday, and therefore, we had to cut our sale 
+to them. The deal was originally 25 mw on peak, but was cut about 10 mw each 
+hour. That's why each hour now shows 15 mw and some scraps. The remainder of 
+the schedule we sold in the hour ahead market. This is a typical maneuver 
+when the ISO cuts schedules, but I guess you guys haven't had to confirm 
+daily deals in this situation before. Let me know if this is going to be a 
+problem, and we'll figure something out.
+
+Thanks,
+Kate
+
+Stephanie Piwetz   04/02/2001 12:00 PM

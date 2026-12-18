@@ -1,0 +1,77 @@
+Monday evening will include a tour of Enron Field and dinner at Ruggles 
+Center Field Terrace.  Bill Bradford will join us for dinner, and we are 
+waiting for an RSVP from Ted Murphy.  
+
+Tuesday morning will start with Jeff Skilling as our real keynote speaker.  
+He plans to spend an hour plus with the group.  He will make an informal 
+presentation and then will entertain questions.  The rest of the morning will 
+be spent in breakout teams, with assignments to come up with specific action 
+steps to strengthen operating controls, improve the accuracy of information 
+provided and move toward best practices in providing mid and back office 
+services within Enron.  
+
+Before lunch, Tom Gros and I will share a short story on CommodityLogic.  
+Philippe Bibi will join us for lunch to share his IT vision with the group.  
+After lunch, we will wrap up and summarize next steps, including a date to 
+reconvene much of this group perhaps early in 2001 to check progess against 
+our designated next steps (wholesale group in London perhaps).  
+
+Please call me or e:mail any comments or suggestions.  The only details still 
+in flux are Tom Gros' availability and confirmation of Philippe's 
+attendance.  
+
+FYI re: schedule 
+
+I will be out of the office for most of the day on Friday, October 20.  My 
+dad is experiencing serious health problems, and he is coming to Houston for 
+a doctor's appointment with a specialist that I have arranged.  I will be 
+going with him to the appointment.  I will have my cell phone with me 
+(713-417-1591) and I will check messages throughout the day.   
+
+In my absence, please contact the following persons on Friday regarding 
+trading operations issues:
+
+Gas Operations  Jeff Gossett  x37306
+    Bob Hall  x36956
+    Leslie Reeves x37962
+
+Power Operations Jenny Latham x33982
+    Leslie Reeves x37962
+
+DPR    Mike Moscoso x35242
+    
+MPR    David Maxwell x36983
+
+What is the latest on this one?  I gather that they are still using 
+spreadsheets, which in and of itself is not necessarily a problem.  Are their 
+positions not being captured and aggregated?  What does Scott Mills have to 
+say about this?  --Sally 
+
+	
+	                           
+	
+
+Shona,
+When we returned from Argentina we concluded that a proper risk management 
+system needed to be implemented in order to posture the office for success. 
+They have been trading there for over 2 years which is plenty of time to do 
+so.  We used Enpower as a phrase meaning "Proper Risk System".  If there are 
+real questions about the functionality of such, then that obviously begs the 
+question as to why we allow someone to transact on behalf of Enron 7500 miles 
+away that doesn't understand.  That being said Mike Guerrero seems perfectly 
+hip to having the best platform available.  It was Enron NetWorks that said 
+that they could implement a "controlled spreadsheet environment" that would 
+have ALL the functionality of a proper risk system, including risk 
+aggregation into RisktRAC, credit aggregation and tracking, option valuation, 
+scalability, security and stability. I will not opine on such matters.  They 
+must produce or stop transacting.
+Ted
+
+   
+
+I believe they have implemented a secure spreadsheet environment in which to 
+work.  I know I discussed this during a meeting with Ted and Donna a few 
+months ago and we decided we could live with the change to a secure 
+environment in lieu of a full EnPower implementation.  Although EnPower would 
+be great to have, if commercial decides that the office does not have the 
+transaction volume there is not much we can do.

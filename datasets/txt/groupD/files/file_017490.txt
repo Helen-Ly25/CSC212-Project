@@ -1,0 +1,74 @@
+In preparation for the upcoming move to Enron Center South we are moving yo=
+ur Home Directories to a new trading cluster.
+
+WHAT YOU NEED TO DO:
+This will occur for you this EVENING after 6PM. =20
+We will need to restart your computer in order to complete this action. =20
+Please log out or your computer by 6PM, if the machine is not logged off we=
+ will reboot the machine in order to complete these actions. =20
+Save your data before going home this evening.
+If you have outstanding circumstances that we should address, please reply =
+to this e-mail and we will change our schedule accordingly.
+
+HERE ARE A FEW OF THE BENEFITS OF THIS ACTION:
+Newer, more stable environment
+More disk space available for common data
+Faster network connections
+
+HOW THIS WILL EFFECT YOU:
+If you are a laptop user and have to work at home, you should save any work=
+ to your 'C:' drive on the laptop.  DO NOT use the "My Documents" folder.  =
+When you return to work and reconnect to the network, any changes made to f=
+iles/folders in the "My Documents" folder may be deleted from the laptop.
+Laptops reconnecting to the network for the first time will receive a synch=
+ronization error.=20
+
+RESOLUTION:
+Please call the Resolution Center (x3-1411) and they will correct the probl=
+em ASAP.
+We will have additional Technicians available on the floor if the Resolutio=
+n Center has any problems.
+
+thanks.
+PL
+
+All,
+
+We're experiencing some database-related issues at the moment with the ERMT database.  The DBAs are looking into the problem right now & it will be resolved soon.  We'll keep you posted of the status.
+
+Thanks & regards,
+
+Karima Husain
+Project Manager, Gas Tactical
+(713) 345-7252
+
+I actually was just wanting a copy of the confirms or contracts that we/they signed in order to verify the prices and volumes.  I will try and work on asap tomorrow.  Thanks.
+PL
+
+Darla and I tried to go out on the livelink to view some, but it errored on us and wouldn't let us view them.  I have also requested assistance from Mark Thorne that handles the physical files to see if he can help, but have not heard back from him.  If you have another way of getting a copy you might try it as I am not having much luck today.  The only other thing I have was a copy of the tariff and if you want it let me know.
+
+Marlo
+
+I really would like to see the contract to verify things are not being booked correctly.  I spoke with Patrice and she does agree that we should not have a large receivable balance.  Try and get me the contract and I will see what I can do.  Thanks.
+PL
+
+Have you been able to look anymore into this?
+
+Marlo
+
+It has been Sylvia's understanding that Nicor Gas Company is a hub which is a storage facility, not the inverse.  We believe there has been a misinterpretation as to what has been stated.  In fact, these contracts have been setup since 1995.
+
+Attached please find the contracts for Nicor Gas Company and Northern Illinois Gas Company.
+
+ << File: Nicor Gas Company Contracts.xls >>  << File: Northern Illinois Gas Company.xls >> 
+
+These contracts have existed in the Global Contracts system.  Per the letter dated January 23, 1998, Northern Illinois Gas Company changed its name to Nicor Gas Company.  It indicated that any existing contracts did not have to change its name to Nicor Gas Company.  Thus, the contracts remained under the name Northern Illinois Gas Company.  Further, these existing contracts were Parking, Storage, Transportation and Pooling Service Agreement.
+
+We suggest that you setup deal tickets and if necessary, we setup new contracts with the service of Balancing ,Wheeling and Loan.  These contracts will feed to Unify accordingly.  Some of the contracts already have deals, which is indicated on the contract title or you can run the Sitara Report to locate the deals behind the contracts.  
+
+If you need our assistance, please do not hesitate to contact us. 
+
+Thank You.
+
+Marlene D. Hilliard 
+That will be good going forward if all goes well, however we still need to address the outstanding issues in order to clear the Receivables and Payables.  I will be giving Marlene a copy of the tariff and see if she can get contracts setup.

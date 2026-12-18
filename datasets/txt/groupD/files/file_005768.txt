@@ -1,0 +1,76 @@
+Phillip M Love
+01/22/2001 09:39 AM
+I have a few concerns about this.  We are suppossed to be the only point of 
+contact for changes in tagg.  This is an internal control issue that leaves 
+all responsibility for errors in tagg with risk.  If other people are 
+touching deals in tagg, any errors will then have to be investigated further 
+and thus take longer to resolve.
+
+I guess my main question for you is, does a problem exist in the current 
+system?  Is risk not addressing your issues and needs on a timely basis?  If 
+so, we need to readdress that issue and resolve it in a more timely manner.
+
+Please let me know if the others disagree with me.
+
+Thanks.
+PL
+
+I have a few concerns about this.  We are suppossed to be the only point of 
+contact for changes in tagg.  This is an internal control issue that leaves 
+all responsibility for errors in tagg with risk.  If other people are 
+touching deals in tagg, any errors will then have to be investigated further 
+and thus take longer to resolve.
+
+I guess my main question for you is, does a problem exist in the current 
+system?  Is risk not addressing your issues and needs on a timely basis?  If 
+so, we need to readdress that issue and resolve it in a more timely manner.
+
+Please let me know if the others disagree with me.
+
+Thanks.
+PL
+
+	
+	                           
+	
+
+	
+	                           
+	
+
+I already have access.
+PL
+
+sounds like a great plan.  Talk to you more about it tonight.
+PL
+
+FYI.
+William E Kasemervisz
+01/19/2001 02:00 PM
+Make sure your group is looking out for this.  
+
+1. If copying post ids to run mini books they need to take the TDS flag off
+2.  Since not everyone will do #1 - they should watch their position loads to 
+make sure they are bringing in the correct post ids (they are listed in the 
+load statement)   After they have closed this screen there isn't a way of 
+seeing this.
+
+Note I have changed working hours & currently come during lunch.  If you have 
+questions concerning TDS systems call Bill Fortney x39952, or you can talk to 
+Russ Severson.
+
+Thanks,
+Bill
+Bill:
+
+The PortCalc screen has been changed in production to copy the TDS position 
+load flag as is,
+instead of setting it to 0. 
+
+Jeremy
+x3-0573
+
+William E Kasemervisz
+11/16/2000 07:08 PM
+It seems after some discussion the prevailing wisdom is to change the way the 
+TDS flag works when copying a Post ID.

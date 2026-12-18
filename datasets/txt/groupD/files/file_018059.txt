@@ -1,0 +1,85 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>91</OMNICalendarEntryID>
+        <OMNICreatedDate>10/3/2000 3:38:59 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>10/04/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/2000 10:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>10/04/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>opm survey</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>10/04/2000 10:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>92</OMNICalendarEntryID>
+        <OMNICreatedDate>10/4/2000 8:28:42 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>10/04/2000 02:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/2000 02:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/2000 02:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>10/04/2000 03:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/2000 03:30:00 PM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$AlarmOffset>-10</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNISubject>meet with pete</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>10/04/2000 02:30:00 PM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/04/2000 08:29:22 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>93</OMNICalendarEntryID>
+        <OMNICreatedDate>10/3/2000 12:34:26 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>10/05/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>10/05/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>10/05/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>10/05/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/05/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$AlarmOffset>-10</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNISubject>meet with John Rexer</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>10/05/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>10/03/2000 12:34:53 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

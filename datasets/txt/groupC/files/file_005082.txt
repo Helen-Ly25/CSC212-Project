@@ -1,0 +1,75 @@
+The last class + plus a few days (depending on when I have
+to submit the grades).
+
+Vince
+
+Please respond to <nelsonb@rice.edu>
+
+Mr. Kaminski,
+
+I had an interview last Thusday in Dallas and could not attend class.  Did
+you set a project deadline?
+
+Thanks,
+Brian Nelson
+
+This is the list of projects for the members of the "quant" team.
+If you are working on different project, please, ignore this message.
+
+Please, develop in a spreadsheet solutions/examples for the following:
+
+1. Black-Scholes formula
+2. Black's formula
+3. Develop a spreadsheet to simulate price trajectory using:
+     a. GBM
+     b. GBM + jump (Formula 2.16 in the book, Figure 2.7)
+     c. Mean reversion + jump (Formula 2.17, Figure 2.8)
+4. Schwartz Single Factor Model (Formula 6.12)
+5. Develop models corresponding to the Figures 7.1, 7.3, 7.5, 7.6, 7.8
+
+Vince
+
+Stinson Gibner
+12/18/2000 04:28 PM
+John,
+
+Attached are updated results of Zimin's model assuming each trade is on a 
+total notional of 30,000 bbls.   Note that I have re-scaled the results to be 
+in $MM.
+
+--Stinson
+
+Open-Close prices Continuous Prices
+
+Shirley,
+
+Is this an upgrade for Maureen?
+
+Vince
+Vince, I have your new PC.  I will get with you when I'm done to schedule a 
+delivery time.  I will need your network and notes password to test your apps.
+
+Thanks,
+
+Felix
+
+Test message
+
+Vincent Kaminski
+Managing Director - Research
+Enron Corp.
+1400 Smith Street
+Room EB1962
+Houston, TX 77002-7361
+
+Phone: (713) 853 3848
+Fax  :  (713) 646 2503
+E-mail: vkamins@enron.com
+
+I am asking Molly Magee, our HR rep,  to set up an interview for Iris Mack
+with, depending on your availability between Christmas and New Year.
+
+ Iris was interviewed by a number of my associates for a position
+with the Research Group and my objective is to introduce her to a number
+of Enron  units that she may eventually support. I shall appreciate your 
+comments.

@@ -1,0 +1,82 @@
+A debit-spread is profitable if the value of the position exceeds
+the initial cost of the spread when the play is closed. However,
+because we track plays based on the current cost/value, potential
+gains may not be reflected until both positions are closed.
+******************************************************************
+    - DEBIT STRADDLES -
+******************************************************************
+Stock   Pick     Last    Position   Debit  Value    G/L   Status
+
+JMED   $35.19   $34.50  MAR35C/35P  $5.62  $4.75  ($0.87)  Open
+NXTL   $29.68   $28.94    MAY30C    $2.87  $3.38   $0.50   Open
+
+A debit-straddle is profitable when the value of the position
+exceeds the initial cost of the spread.
+******************************************************************
+    - CREDIT STRADDLES -
+******************************************************************
+Stock   Pick     Last      Position   Credit  Cost    G/L   Status
+
+ESCMF  $10.65   $7.38   JAN10C/JAN10P $2.25  $1.25   $1.00  Closed
+
+A credit-straddle is profitable if the cost to close the position
+is less than the initial credit from the spread.
+******************************************************************
+    - NEW PLAYS -
+******************************************************************
+ABI - American Bankers Insurance  $48.87     Call Debit Spread
+
+American Bankers Insurance Group (ABIG) sells wholesale, credit
+related specialty insurance. Financial institutions, retailers,
+automobile and manufactured-housing dealers, and representatives
+then retail these policies to consumers. Products include property
+insurance (on items ranging from mobile homes to appliances), as
+well as life, unemployment, and disability insurance.
+
+Trading in American Bankers Insurance Group options has been brisk
+lately following weeks of inactivity as bid speculation reemerges.
+Traders cited talk that American International Group, which had
+attempted to buy American Bankers last year, (before Cendant Corp
+outbid AIG and then pulled out of the deal because of accounting
+problems) would return with another offer. Things are heating up
+as ING Baring Furman Selz said it resumed coverage of ABI with a
+"strong buy" rating. The report says American Bankers is one of
+its favorite companies among specialty insurers and states the
+company is likely to resume double digit revenue and earnings
+growth in the second half of 1999 while earning 15% to 20% on its
+equity. The 1999 share price target is $58 and the technical
+outlook is favorable.
+
+PLAY (conservative):
+
+BUY  CALL FEB-45 ABI-BI OI=3D261  A=3D$5.87
+SELL CALL FEB-50 ABI-BJ OI=3D2612 B=3D$2.62
+NET DEBIT TARGET=3D$3.00 ROI(max)=3D33%
+INITIAL GTC CLOSING PRICE=3D$4.25
+
+Chart =3D http://quote.yahoo.com/q?s=3DABI&d=3D3m
+******************************************************************
+HUM - Humana Inc.  $19.50     (Neutral) Calendar Spread
+
+One of the largest health care companies in the US, Humana offers
+health maintenance organizations (HMOs), preferred provider
+organizations (PPOs), and Medicare supplement insurance. They have
+about 6 million members and Humana tries to cut costs by offering
+physicians incentives and requiring pre-authorization for hospital
+inpatient services and outpatient surgery. Medicare accounts for
+almost one-third of sales, but Humana is cutting back its Medicare
+HMO business. The company markets its products to employers and
+other groups, as well as to certain Medicare-eligible individuals.
+In the past year, Humana has been the sector's most active merger,
+acquisition and divestiture participant as the company moved to
+purchase health plans in its largest markets while divesting non-
+strategic assets to focus on profitable core businesses.
+
+A Florida appellate court recently ruled that a lawsuit against
+Humana could not proceed as a class action and that it should be
+dissolved. The opinion strongly supports HUM's contention that
+the class action had no merit. This may help investors regain
+favor with the company as its likely their business practices have
+always been both ethical and legal. The chart reflects a new range
+of trading developing near $20 and that makes it perfect for a
+calendar spread.

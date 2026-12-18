@@ -1,0 +1,74 @@
+Brace yourself.  I'm putting in the June charge of $6.26 !!!  I just got the 
+invoice today.
+
+Sherry Anastas
+07/14/2000 01:03 PM
+Chris, 
+
+I sent a check to KO Transmission for Monday, 7/20 for $71.19.  This amount 
+covers 2/00 - 5/00 production.
+
+Sherry
+
+Chris Germany
+07/11/2000 12:19 PM
+I made the following changes so we can track and pay the KO Transmission 
+invoice.  I terminated deal 236178 (CGAS k#60094) effective 6/30/2000.  I 
+believe Joann has been using this deal to path the KO Transmission activity.  
+I created deal 327869 effective 2/1/2000 - this is a CGAS contract with KO 
+Transmission as the service provider.  We will still do the noms via CGAS on 
+this contract.  However, we will pay KO Transmission for the transport 
+expense.
+
+According to KO, we have not paid our Feb - May invoices.  I set these 
+charges up on deal 327869 as demand charges.  The amount are small.  
+Beginning with July, we will reflect a usage charge on deal 327869.
+
+Questions??
+
+Chris Germany
+06/29/2000 09:10 PM
+This is what we have so far.
+
+Primary on k#.7537
+ Volume  Comment
+ 60,000  Telescoped to NY
+ 30,000  Z3 to NY
+
+ 3,000  Z3 to Non NY
+
+ 17,000  Z3 to Z4
+ 
+Note:  Maybe Scott will Highlight in Red what we have for retail.
+
+Primary 6-6 space from Leidy/Wharton to NY
+ Volume  k#
+ 16,500  3.4367
+
+ 8,850  2.2390
+
+ 12,800  2.2173
+
+Segmented 6-6 Space
+k#3.4367   30,000 maybe ( need to check 1st thing in the morning)
+
+Backhaul k# 3.5806  6-1 space     20,000 smackerooooos.
+
+Segmented Space  3-3
+k#.7537    112,800 definite  and another 15,600 maybe( i need to check 1st 
+thing in the morning)
+
+No segmented 4-4 space
+
+This deal is gas ENA sold to CES for Energy Express.  The daily volume was 
+10,322 dth (a total of 309,660 for the month).  The price is CGAS IF + $.0175 
++ Variable + $.02 demand for ENA transport
+
+I just changed the price in Sitara.  My calculation shows a price of $4.6738.
+
+Jeff, I apologize for this if you have sent out the invoice already.  Please 
+correct the invoice for this deal and let me know when you send it out.
+
+Thanks.
+
+FYI - we are moving our local production behind Peoples to Clinton's pool.

@@ -1,0 +1,74 @@
+Gulf 2 - 1424884, 1424920, 1424921, 1424922, 1424928, 1424929
+
+New York - 1425035, 1425036, 1425037, 1425038, 1425039, 1425046, 1425052
+
+I need all of your official post ids from your old books for the date of 11/30/01.  Please email them to me ASAP.
+PL
+
+thanks
+
+ 
+
+I am going to call the vet school and check the authenticity of this.
+PL
+
+ 
+> > > A friend of my Dad's works with multimedia services at  Auburn and  
+> > > told him that he is leaving this weekend with Tiger  (War Eagle VI) to  
+> > > be in the Winter Olympics opening ceremonies. The  opening  
+> > > ceremonies will be a two hour event and Tiger will be  in the second  
+> > > hour. Tiger is going to fly down from the top of the  stadium to the  
+> > > ground - like football games. Too bad Alabama isn't  invited. Maybe  
+> > > Big Al could just jump from the top of the stadium -  only kidding.  
+> > >  
+> > >  
+
+Are you going to handle this?
+PL
+
+If the central books have 2 set up then I'll leave MC assigned to GD and we need another set of central books set up for P/B/I.  Please have the new books set up in Global first (with new book codes, not MC) then email me the new IDs, book names, book codes and region codes.
+
+CP ID	Short Name	Code	Region	Commodity	Uom	Currency	Commodity/UOM/Curr	P	B	Idx	GD	PHY	Y	
+	FB-CENT1-CAD-GD?		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+	FB-CENT2-CAD		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+	FB-CENT3-CAD		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+	FB-CENT4-CAD		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+	FB-CENT5-CAD		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+	FB-CENT6-CAD		CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X			X	
+
+Call me if you have any questions.  Thanks.
+
+Cecilia
+x53362
+
+The West books should be GD and GDY for Canadian deals.  I would think that the central books should have two set up, one for P/B/I and one for GD.  I believe I had called you and said that the books should be set up like FT-ONT-GDL for the gas daily books.  This is correct.  Thanks.
+PL
+
+Phillip/Kam,
+
+The following new Canadian gas books are all assigned to "MC" but a canadian book can either be price/basis/index or gasdaily but it cannot be both (otherwise cause problems in PortCalc).  I remember we discussed about this last time and I was told to use FT-ONTARIO as the example, but there are a lot of FT-ONTARIO books like FT-ONT-CENTRAL and FT-ONT-GDL with different setup.  
+
+For example, 166860 has all P/B/Idx/GD checked which it shouldn't be.  And 166859 has GD checked so does it mean it should be set up as a Canadian gasdaily book?  Then if 166860 - 166877 are Canadian price/basis/index, another book code should be assigned instead of using MC.  Please advise.
+
+CP ID	Short Name	Code	Region	Commodity	Uom	Currency	Commodity/UOM/Curr	P	B	Idx	GD	PHY	Y	
+166860	FB-CENT1-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166863	FB-CENT2-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166867	FB-CENT3-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166871	FB-CENT4-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166875	FB-CENT5-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166877	FB-CENT6-CAD	MC	CENT	NGGJ	GJ	CAD	NG/GJ/CAD	X	X	X	X		X	
+166859	FB-WEST1-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166865	FB-WEST2-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166869	FB-WEST3-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166873	FB-WEST4-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166876	FB-WEST5-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166880	FB-WEST6-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166881	FB-WEST7-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166882	FB-WEST8-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+166883	FB-WEST9-CAD	MC	WEST	NGGJ	GJ	CAD	NG/GJ/CAD				X		X	
+
+Also as per our conversation with Kam, all PB-HDG books set up from the original list have been removed from the database as they were not supposed to be set up in Tagg/Erms.
+
+Thanks,
+Cecilia
+x53362

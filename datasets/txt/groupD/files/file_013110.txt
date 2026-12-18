@@ -1,0 +1,74 @@
+Sincerely,
+ 
+Gary Pitt
+Director
+Intercontinental Staffing Group Inc.
+Phone:  (713) 850-8399
+Fax:  (713) 850-7746
+Cell Phone:  (281) 467-0022
+email:  possibilities@istaffinggroup.com <mailto:possibilities@istaffinggroup.com> 
+
+we would also like to keep all files under g:\west desk\gas reports
+and matt lenhart needs to keep a file on his h: drive called "matt-pl"
+
+Jeff,
+
+If there is no limit to size, we would ideally like to move everything within the following directories:
+
+o:\ect_trading\West
+r:\webcontent\GasTrading\west_desk
+
+Let me know if we need to narrow these anymore.  They include all west desk files on the network excluding those in the central fundies directories.  Also, will we have a mechanism to transfer individual network directories from the H: drive?  In not, we'll move everyone's directories into one of the above directories.  Thanks.
+
+Mat
+
+so - here's the synopsis - everything is business as usual - we have alot of cash and almost all of our counterparties are supporting us 100% - we are about to get more credit lines within a few hours - it's going to be rough but everything being done right now is to protect the gas and power trading businesses and we will be the best compensated people in the company.
+
+Here are Jake's thoughts on the situation.  Chris said he would be willing
+to take you to lunch - completely under the radar if you can break away
+sometime.  He said you can also just call him at home to discuss how the
+environment is (team vs. individuals focused on bonuses).  He also indicated
+the package for your level is in the six figures.  I have all his
+information if you need it.  By the way, he reports up through Randy right
+now...
+
+On another topic.  Rick Riley thinks we are about to see capitulation in
+Enron.  He thinks we should through out a number we are comfortable with and
+when the stock comes down hard, it will take the number out (10K shares a $9
+is what he recommends).  He also believes it will be a short-lived hard
+drop. Then the stock will spring back up very quickly (I suppose he means to
+above book value) and underperform the market for six months.  He thinks
+Enron employees who stay on board will be rewarded handsomely..
+
+I have heard that a couple of companies have stopped trading with them, but
+I don't know which ones.  I don't think the banks will let the company
+totally go down, but I do think they are in for a rough ride over the next
+year or so.  The problem is that Enron is such a huge player in the energy
+markets that the market is fairly illiquid and inefficient without them.
+Therefore, it is in everyone's best interest (including the banks and
+counterparties) for Enron to make it out of this.
+
+Beginning to get real nervous about the big E.  It's below book value now
+and there is no bounce in sight.  I can't imagine what kind of interest rate
+a
+bank would slap on Enron right now in their dire situation for money. 
+
+note - don't open if it is not warranted or welcomed
+
+ok - let me know when you guys can try to come up with a solution.  also, mike would like to know if eol can work on a new functionality that would allow a trader to create a fixed price physical product that could link to price, basis, and index in order to prevent arb opportunities from the market.  any ideas on that?
+
+I apologize for not getting back with you all last week.  We ran a few transactions on the spread product with the Auto Hedge function, but no hedge transaction was booked.  Unfortunately, this function is not available on the spread product itself.  I will let you know if/when a solution is available to accomodate this request.  It has been brought to our attention before.  The only immediate solution would be to manually change the risk book, but I know you guys do not want to go that route.  I'll be in touch.
+
+Chris
+
+Any ideas, yet on whether we can get these spreads into the correct books ?
+
+Let me know.
+
+Thanks
+
+Anne
+
+I will leave it in Chris' hands.  Once we have a solution.... then we will start testing again.
+
+Thanks,

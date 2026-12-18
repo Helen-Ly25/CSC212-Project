@@ -1,0 +1,75 @@
+Probably 3 to 5 months ago David Poston demonstrated a new position manager=
+ to work with both FSP and Enpower. David Poston showed the position manage=
+r to me, Cara Semperger, and Phil Platter. Dave suggested that the new posi=
+tion manager would replace the current stand-alone position managers in CAP=
+S and Enpower. When Dave and I ran through the demonstration, I was told th=
+at the East desk had driven most of the development work to date. The funct=
+ionality of the position manager in the stage Dave presented to me seemed u=
+seful, with little development needed for us to implement it. The position =
+manager looked like it would offer several improvements over Real-Time's cu=
+rrent position and report reconciliation methods. My impression of the appl=
+ication was that it would be a portion of FSP when implemented and was not =
+a stand alone application. Within a week after demostrating the new positio=
+n manager, Dave relayed to me that production of the position manager would=
+ be delayed until after FSP was in production. As a result of the FSP delay=
+, I have heard nothing of the position manager and have had no input on it =
+since that first meeting. I think this application (as I saw it last) has t=
+he potential to improve our reports and reduce our time spent running them.=
+ This application should be of benefit to preschedulers, risk and deal cont=
+rol. Now that the position manager is back on the table, I would like the r=
+eal-time group to be involved in the implementation of this portion of FSP =
+and work to improve its ability to act as a report reconciliation tool.
+
+If you have any questions please let me know.
+
+Thanks,
+Bill
+
+Kysers and Mary-
+
+ST-WBOM is long at PV parking with PNM for HE 2 through HE 5, 20 mws each hour--for Friday and Saturday. The price of the power after the parking fee is $15.50. The deal number is 826094. This deal is just hanging out there under W-BOM and should make us 80 mws long at PV on Friday and Saturday. 
+
+Also--we are still short the two BOM pieces in SP-15 for a total of 50 mws each hour on peak-Friday and Saturday- average price of $27.60. You would have the deal numbers on this one.
+
+Sweet.
+
+Keoni,
+I am not concerned with the improperly posted ATC's. I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect. We have had problems in the past with misentry of our congestion management bids. However, in this case, the awarded congestion management bids look correct to me, and it appears that the CAISO published price is not appropriate for the amount of mws flowed. I would like to figure this out as soon as possible so that we can fix any problems that might exist on our end.
+
+Please give me a call when you have a chance.
+
+Thanks,
+Bill
+
+Jim got back to me with regards to your question on congestion.  See note
+below. 
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+Thank you Les.
+Bill
+
+REAL TIME TRADERS,
+
+SPS HAS MANAGED TO OVER SCHEDULE BY 100MW PER HOUR ON PEAK HOURS SUNDAY 1/20 AT PV THEIR EDDY/PV SWAP WITH EPE. Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE. El Paso already has tags out there showing EPE as the source for SPS sales. 
+
+SPS/PSCO will supply the energy to El Paso at PV and El Paso should show it going to their system. Steve was supposed to let the dispatchers know all the details.
+
+Les 
+
+Group,
+
+David Porter will be moving to the Utility Risk Management group with Enron Energy Services beginning Tuesday October 23. Please join me in thanking David for his effort in the real-time group over the past year (especially the 24-hour long shift), and wishing him good luck in his new position.
+
+Stay tuned for a "going away" party for Dave in the near future.
+
+Bill
+
+Kate,
+We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index.

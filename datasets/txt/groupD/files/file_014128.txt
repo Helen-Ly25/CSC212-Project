@@ -1,0 +1,81 @@
+PLAY (very conservative):
+
+BUY  CALL FEB-12.50 EUQ-BV OI=351  A=$6.75
+SELL CALL FEB-17.50 EUQ-BW OI=4098 B=$3.25
+NET DEBIT TARGET=$3.38 ROI(max)=47%
+
+PLAY (conservative):
+
+BUY  CALL FEB-12.50 EUQ-BV OI=351 A=$6.75
+SELL CALL FEB-20.00 EUQ-BD OI=281 B=$2.12
+NET DEBIT TARGET=$4.38 ROI(max)=71%
+
+Chart = http://quote.yahoo.com/q?s=CIEN&d=3m
+******************************************************************
+SDTI - Security Dynamics  $25.50     Put-Credit Spread
+
+SDTI provides enterprise network and data security solutions to
+help companies conduct business securely, protect corporate assets
+and facilitate electronic commerce. Most of the recent lawsuits
+have been forgotten and the analyst upgrades have had a positive
+effect. The company started a market trial program designed to
+simplify implementation of higher levels of security for customers
+like IBM and also introduced SecurWorld, a new flexible program
+for delivering two-factor authentication on the web. Just a good
+technical play with Internet bias. The stock price is trading
+above all recent resistance and the current trend remains bullish.
+
+PLAY (aggressive):
+
+BUY  PUT FEB-17.50 QSD-NW OI=25 A=$0.87
+SELL PUT FEB-20.00 QSD-ND OI=12 B=$1.38
+NET CREDIT TARGET=$0.62 ROI=33%
+
+Chart = http://quote.yahoo.com/q?s=SDTI&d=3m
+******************************************************************
+SRCM - Source Media  $20.87     Put-Credit Spread
+
+SRCM is a provider of on-demand information and programming
+through cable television and telephone lines, using the company's
+proprietary digital operating systems to mass market consumers.
+Source Media delivers more than 15,000 advertiser-driven audio
+programs. Customers can subscribe to Source Media audio content
+and have it featured on their web site as a type of Internet radio
+show. The company has launched new audio programming with online
+broadcaster, Broadcast.com which includes weather, sports and
+stock news. SRCM says the roll-out of Internet audio shows means
+it now has content and advertising on personal computers, digital
+cable TV and telephones. A rumored deal with American Online may
+also be causing some of the buying pressure and the stock has good
+technical suppport around $17.
+
+PLAY (aggressive):
+
+BUY  PUT FEB-15.00 SQ-NC OI=2   A=$1.38
+SELL PUT FEB-17.50 SQ-NW OI=280 B=$2.00
+NET CREDIT TARGET=$0.75 ROI=$42%
+
+Chart = http://quote.yahoo.com/q?s=SRCM&d=3m
+******************************************************************
+AAPL - Apple Computers  $41.38     Put-Credit Spread
+
+AAPL designs and manufactures and markets personal computers and
+related personal computing and communicating solutions for sale
+to business, education, home and government customers. A few weeks
+ago, shares of Apple jumped after its iMac consumer PC was named
+the top-selling personal computer at the retail level during the
+month of November. Not only was the iMac the leading product, it
+has been the number one selling PC since its introduction back in
+August. The iMac has captured 5.9% of retail unit sales and it was
+the only PC to break into the top five best-sellers group in four
+months.
+
+Now the bad news; one day after reporting excellent earnings, APPL
+dropped $5.12 when an analyst voiced concerns about the pricing of
+its iMac. This surprise downgrade comes even as the computer maker
+reported revenues that easily surpassed Wall Street expectations.
+The APPL chart looks negative from a short-term perspective but
+there is still a long history of support around $37. Play this one
+on downward momentum by opening the long position first. Then sell
+the short position when the stock price firms, to create the credit
+spread.

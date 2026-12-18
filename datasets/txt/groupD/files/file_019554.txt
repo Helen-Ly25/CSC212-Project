@@ -1,0 +1,111 @@
+I need all of your official post ids from your old books for the date of 11/30/01.  Please email them to me ASAP.
+PL
+
+Please modify the curve files you are currently loading to incorporate the database changes.  These changes need to be made today.  Please ask myself or Russ if you need any help.  Thanks.
+PL
+
+Currently the curves are being published into the old production database and are being replicated to the new environment.      
+
+Here are the steps to migrate the Curve files to the new env.
+
+1)	Load new ODBC driver utilizing script provided
+      A) Go to ( Start\Programs\System Utility Applic \ Installation&Diskette Creation)
+     Double click on "ODBC DSN Entries for ERMT & ESTERMTP"
+              This will load the correct ODBC on your machine
+  
+  2)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to estermtp
+Change the service name on the 5th row to 7550     
+
+3) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
+
+4)	Save your curves as normal
+
+5)	Any questions or problems, please give me a call 
+
+Russ
+X37386
+
+<Embedded Picture (Metafile)>
+
+absolutely.  I will make the changes and have something to you this afternoon.
+PL
+
+Thanks.  Can we combine the file for Gas Daily and Physical Index curves - I will be updating this file and the Balance of the month file.  Keith Holst will update the CA basis, while Frank Ermis updates the ROX and SW file.
+
+Mike
+
+Attached is the curve file for phys and gas daily.  I made this extremely simple on our first pass, but I left in the tabs that were in the old/current file.  All you would do would be to go to the fin tab and hard code balance of month price for each of the curve locations(yellow column).  This will then set the gas daily curve.  We will continue to true up to gas daily each day.  You may want to also reset the next day's curve as well, since this is a hardcode, you simply type over the previous day's load.  The phys tab pulls from the fin tab and adds the phys prem to it.  We can increase the complexity of this file by adding formulas or tabs if you like.  I figure you will want to keep your model and I can pull info from there as well.  I simply wanted to start out at a baseline and build it to best fit your needs.  Please let me know what you would like to see changed and we will do it.  Thanks.
+PL
+ << File: West phys curve.xls >> 
+
+Pretty funny.
+PL
+ 
+> > Ever wondered what it would be 
+>like if Dear Abby were a man? 
+> 
+> > > > > > 
+> 
+> > > > > > Life could be 
+>so much simpler (for everyone)! 
+> 
+> > > > > > 
+> 
+> > > > > > 
+> 
+> > > > > > Dear Mr. 
+>Abby: 
+> 
+> > > > > > Q: My husband 
+>wants a threesome with my best friend and me. 
+> 
+> > > > > > 
+> 
+> > > > > > A: Obviously 
+>your husband cannot get enough of you! Knowing 
+> 
+> > > > that there 
+> 
+> > > > is 
+> 
+> > > > > > only one of 
+>you he can only settle for the next best thing -- 
+> 
+> > > > your best 
+> 
+> > > > > > friend. Far 
+>from being an issue, this can bring you closer 
+> 
+> > > > together. 
+> 
+> > > > Why 
+> 
+> > > > > > not get some 
+>of your old college roommates involved too? If you 
+> 
+> > > > are 
+> 
+> > > > still 
+> 
+> > > > > > apprehensive, 
+>maybe you should let him be with your friends 
+> 
+> > > > without 
+> 
+> > > > you. 
+> 
+> > > > > If 
+> 
+> > > > > > 
+> 
+> > > > > > you're still 
+>not sure then just perform oral sex on him and 
+> 
+> > > > cook him a 
+> 
+> > > > > nice 
+> 
+> > > > > > meal while 
+>you think about it.

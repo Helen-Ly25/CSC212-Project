@@ -1,0 +1,74 @@
+Gentlemen, here's the first round.
+
+I would like to set up a meeting to go over the outages on TW for 2002. The attached outage report includes the outages I have in the system data base. All the dates are up for discussion, thus the reason for this meeting. If there are any other outages the group is aware of for 2002, this would be a great time to put them on the list. That way we can work on the best plan for 2002. I would like to set up a conference call sometime next week. Maybe Tuesday, Wednesday or Thursday, let me know. If your plans allow you to be Houston would be even better. 
+
+Jerry Graves
+713-345-8923
+                                                             << File: 07281alb.xls >>  
+
+The attached summary will be discussed after the gas control meetings tomorrow  (Tuesday 7/24/2001)
+
+ 
+
+ <<Southpoint Gas Model.xls>>
+
+Lisa Reichel
+Mgr., Corporate Risk Management
+Calpine Corporation
+700 Louisiana Street, Suite 2700
+Houston, Texas  77002
+713-830-8841 Direct
+713-830-8749 Fax
+
+ - Southpoint Gas Model.xls 
+
+When doing allocation process and we allocate points or groups on the Timely, Evening, or Non-Grid. 
+We allocate with the capacities that are loaded from CAS.  When allocating points or groups that have
+not previously been allocated on any of the previous cycles during ID-1 or ID-2 we need to use the flow rate calculation.
+.
+Example :  Allocations are as follows
+
+The only point to be exempt from this method should be Socal Needles because of their window issue
+Timely:        M/L Thoreau West System                1093.000  (capacity)
+                   I/B Link                                             700.000  (capacity)
+                   Laplata/Ignacio                                  500.000  (capacity)
+                   Socal Needles                                   775.000  (Window)
+Evening:      Same sequence 
+Non-Grid:     Same sequence
+
+ID-1or ID-2:  Same sequence shows up to be allocated.  
+                   Since they were previously allocated on the earlier cycles we do not need to right mouse 
+                   click and calculate flow and update capacity based on flow rate.  The only time we should 
+                   have to calculate flow rate is when there is a new point or group shows up that has not been previously
+                   allocated.                   
+             
+ The reason for the change is we have recieved more FERC data requests on capacities and scheduled volumes.
+lets try this for a while and see how it is working.
+
+The attached scheduled will be discussed at the TW imbalance meeting tomorrow - Tuesday 7/31
+
+ 
+                           
+
+Griffith Gas & Electric Schedules for the next 3 days:
+
+1) Monday 7/30 HE 8:00 AM to Tuesday 7/31 HE 7:00 AM
+2) Tuesday 7/31 HE 8:00 AM to Wednesday 8/1 HE 7:00 AM
+3) Wednesday 8/1 HE 8:00 AM to Thursday 8/2 HE 7:00 AM
+
+(Embedded image moved to file: pic32591.pcx)
+(Embedded image moved to file: pic18762.pcx)
+
+(Embedded image moved to file: pic01655.pcx)
+ - pic32591.pcx 
+ - pic18762.pcx 
+ - pic01655.pcx 
+
+After talking with Ken and our Gas Control it appears we had and operater error, a setpoint was put in at the TW mainline.  The problem
+was corrected and the plant pressure came back.  We think with an open line of communications between the plant and gas control
+we hope to minimize the mistakes.  If any other concerns please call.
+
+Thanks DS  713-853-4299
+
+Please advise why the gas supply to Griffith Energy was shut off on 3 Sep
+01 and what measures we can take to insure this does not repeat.

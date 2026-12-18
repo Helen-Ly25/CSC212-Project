@@ -1,0 +1,102 @@
+(iv) Section 5.2 (Taxes);
+
+(v) Article XIX obligation to maintain insurance;=20
+
+(vi) arising from or related to environmental harm caused by an action or=
+=20
+inaction of Seller, its agents, employees or Vendors during the performance=
+=20
+of the Scope of Work;
+
+(vii) resulting from the gross negligence or willful misconduct of Seller,=
+=20
+their agents, employees or Vendors;
+
+(viii) patent or copyright infringement in accordance with Section 15.2, or
+(ix) Article XXI (Non-Disclosure of Information).
+     =20
+which liabilities shall not be limited.  Additionally, any liability of=20
+Seller provided for by the proceeds of the insurance maintained pursuant to=
+=20
+Article XIX shall not be counted toward any of the foregoing limitations of=
+=20
+liability.=20
+
+The indemnity language in the ABB contract probably wouldn't work.  I'll lo=
+ok=20
+around.
+
+Scott,
+
+We have outside counsel looking at this.  Thanks for the update.
+
+Kay
+
+Kay Mann
+12/06/2000 06:36 PM
+Hi.
+
+You probably thought that I feel off the end of the world.  Please take a 
+look at this and give me a call.
+
+Thanks,
+
+Kay
+Scott Laidlaw@ENRON_DEVELOPMENT
+12/06/2000 03:41 PM
+john - thanx for your time on phone this afternoon.
+
+a) just received cc of letter from westinghouse.  in it, they assert that:
+
+"title to the existing generator passed to enron upon delivery into the 
+united states.  delivery occurred at houston on or about 23jul00.  as 
+required by the contract and incoterms 1990, risk of loss to the generator 
+passed to enron when the generator arrived (ddp) at houston while the 
+generator remained on board the common carrier.  the generator was delivered 
+in an undamaged condition.  title and risk of loss passed to enron before the 
+water damage to the generator occurred."
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+b) per the contract between enron and westinghouse:
+
+section 15.1.2 title to Equipment - Title to the Equipment will pass to 
+Purchaser immediately upon entry into the united states.
+section 15.2 risk of loss - Seller shall bear the risk of loss and damage 
+with respect to the Equipment until delivery of the Equipment to the Delivery 
+Point in accordance with Section 3.2.1.  Seller shall be required to inspect 
+the Equipment for damage at the Delivery Point.
+section 3.2.1 - Seller shall cause the Equipment to be delivered to the 
+Delivery Point on a DDP basis in accordance with Sections 10.2.1 by the date 
+set forth therein.
+section 3.2.2 - Seller shall be responsible for delivering the CT-Unit DDP to 
+the: (iii) u.s. port of export by any means of transport.
+section 3.2.3 - Seller shall perform customs clearance for the Equipment 
+through u.s. customs and pay any import duties.
+section 10.2.1 Guaranteed Unit Delivery Date - Seller will cause the CT-Unit 
+(author's note - includes the generator) to be delivered in an undamaged 
+condition in accordance with the Specification-CT to the Delivery Point (DDP) 
+in accordance with Schedule I below (the Guaranteed Unit Delivery Date).  
+(author's note - the date specified in the contract was later slipped per 
+agreement with enron).
+section 10.2.3 Completion of Delivery - delivery of the CT-Unit to the 
+Delivery Point shall be considered complete for the purposes of Delivery 
+Liquidated Damages as it pertains to the delivery of Major Components 
+(author's note - includes the GT and generator) when the last Major Component 
+of such CT-Unit is delivered DDP to the Delivery Point in complete and 
+undamaged condition.  ...  Purchaser shall have the right to inspect the 
+Equipment for condition of the Equipment upon actual delivery.  Purchaser 
+reserves the right to reject damaged Equipment at any location; however, in 
+the event a portion of the Equipment is damaged or defective upon delivery to 
+the Delivery Point, Purchaser after making an initial assessment of the 
+damage or defect and consulting with Seller as to how such damage will affect 
+the installation , operation, performance, reliability, efficiency, and 
+warranty of the damaged Equipment may either:
+(i) reasonable determine that such damage or defect is such that the 
+preceding criteria is so adversely affected that Purchaser cannot accept 
+delivery of the damaged Equipment and declare that delivery has not occurred, 
+or
+(ii) after taking into account such criteria and Seller's proposed plan for 
+correcting such damage or defect in accordance with Section 9.5, declare that 
+delivery has occurred: in the event Purchaser discovers such a damage or 
+defect, it shall notify Seller of such as soon as practical.

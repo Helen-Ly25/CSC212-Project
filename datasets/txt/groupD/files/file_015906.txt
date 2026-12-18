@@ -1,0 +1,74 @@
+Please find attached an excel spreadsheet of Bloomberg deals I can't seem to match up with our deals in Enpower.  This is for August 1 through August 22.   None of these deals have Bloomberg as the Broker in Enpower.  I was told in June to allow a two day grace period before the deals should be in Enpower and that did not occur.
+
+Please let me know if there is anything I can do to help resolve these problems. 
+
+<<August Missing Hourly Bloomberg.xls>> 
+
+Evelyn Metoyer 
+Enron Networks 
+713-853-3389 
+
+Christel,
+How are you? Hope you are doing well. I got your message last night about leaving the NW. Where are you going? When do you take off?
+Drop me a note if you have a chance. 
+
+Take care.
+Bill
+
+Please respond to cfredrikson
+I'm back.  How was your weekend?  Still putting in long hours or is that over?  I'm pretty pissed. My five day weekend is over and I don't have any more vacation now until I graduate.  A whole month of no vacation????  Aughhhhh!  I'm never going to make it!
+ 
+:)
+
+Group,
+EOL is off to a great start and is already becoming an integral part of the real-time market! Each person who has put in substantial extra time entering and reconciling deals deserves congratulations. I do recognize and appreciate the hard work. As always, there is more work to be done. We have had significant difficulty integrating the increased volume of EOL trades into our current business practice. Some members of the group have experienced limited success, others have experienced little to no success. A standardization in our process will benefit the entire group and will allow us to make consistent improvements as time goes on. So going forward.
+
+	1.	All deals will be done under ST-Whourly. If there is lending, parking or a cut that corresponds to another book, we will make that deal for the entire strip (for 	example, W-BOM sells to EPE for HE 7-22--all one deal). We will then sell or buy the appropriate amount of energy from Whourly to that book (this interdesk deal 	will not be routed). We will do the interdesk transaction as one deal and will enter deal strips with pricing for each hour or hours where appropriate and will include 	transmission charges when necessary. In Enpower, use strips wherever possible...try to avoid extending deals in scheduling.
+
+	2. 	All imports and exports will be under the appropriate desk (for example ST-SW exporting from SP-15 to FC MUST be under ST-SW in CAPS).
+	This will allow us to put everything under Whourly and have export/import fees paid for by the appropriate desk. Otherwise the Whourly book will be charged for 	wheeling and/or potentially congestion for other desks. When filling a Service customer (such as Wheelabrator or EES) we should pay for the import and export 	fees.
+
+	3.	A "skeleton" of an inc sheet should be developed as soon as possible each day.  Sales/purchases to or from EES should be made for the day and 	immediately input into the service sheet. Likewise...Service deals/Lending/Parking should be put into the sheet for the day where possible.
+
+I would like to implement all of these practices immediately. Effective HE 1 08/29/01, THIS is our new business practice. Spread the word. I am looking for more suggestions for improvements on our process. We will have a meeting on September 4 to discuss group direction and ideas for improvement. This will be an important meeting at 4 PM on Tuesday September 4th. Please plan to attend.
+
+See me at any time with suggestions or comments.
+
+Thanks,
+Bill
+
+What do you mean adjust our system according to MPC's numbers until you do? 
+
+Are we correct? If the answer is yes. Tell MPC we are correct, we have checked out with our counterparties (thereby verifying our incredible correctness), but..because we love them so much...we will...this time only...take it in the proverbial shorts.  Next time...it will of course...be there turn...
+Good luck and thanks for your help.
+B
+
+Bill-
+
+  As we have been back and forth for 5 months now, there has to be a decision made on the Montana Imbalance piece for March 2001.
+  Kate and I have done everything to find information to support ours or MPC's numbers and we have knocked out most of the issues, however, there are 6 discrepancies that we do not agree on and both we and MPC are standing on our numbers. I have filled out tape requests for these 6.  Please keep in mind, though, that we do not have access to these tapes(and have not had since April). These requests will go to Tim.
+
+  Five disputes are for MW or to add a deal.  These will be deals that we will not be negatively affected by as we will pass them thru to another counterparty.  The only problem I can forsee is that the other counterparty will dispute the 'pass thru', especially since we have already checked out with them.
+  Only one dispute (a pricing issue) could potentially leave us with a negative $1500 DPR.
+
+  I need you to make the call today.  Kate has the tape requests in her posession as well as all of the backup information from the research that we have done.
+
+  If I don't hear from you by tomorrow morning, I'll adjust our system according to MPC's numbers until I do.
+
+  Thanks,
+
+  Virginia
+
+Sound reasonable? Or should I be more firm?
+
+A reminder....
+
+In an effort to curb El Paso settlements issues, I've requested several sets of tapes over the past few days. As you know, these are the most reliable resource we have in determining the truth behind our everyday dealings. However, none of the taped conversations I've listened to recently have made mention of the time they were being traded for; many didn't name a delivery point; and some left out a price. 
+
+Because mistakes are almost inevitable in a job as abstruse as yours, re-confirming deals just after making them is a valuable habit to form. A quick summary at the end of the conversation can potentially clear up discrepancies at the moment they're created, or serve as a tool for resolving them if they make it further than that.
+
+(This looks good --though no one will know what you mean by abstruse--you might want to clear up the language regarding summarizing at the end of the deal. Make it a bit more firm and condescending)
+
+As always, let me know if you have questions about this.
+
+Kate

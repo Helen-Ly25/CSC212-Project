@@ -1,0 +1,96 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>20</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:28:45 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/27/2000 05:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>11/27/2000 05:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>11/27/2000 05:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/27/2000 06:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/27/2000 06:00:00 PM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Run roll-off report for NX1</OMNISubject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/27/2000 05:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>21</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:11:47 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/28/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>11/28/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>11/28/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/28/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/28/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>NX1</OMNISubject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/28/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>22</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:29:11 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/28/2000 05:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>11/28/2000 05:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>11/28/2000 05:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/28/2000 06:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/28/2000 06:00:00 PM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Change prompt month formulas in LarryOpt</OMNISubject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/28/2000 05:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>23</OMNICalendarEntryID>
+        <OMNICreatedDate>10/24/2000 10:29:31 AM</OMNICreatedDate>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>11/30/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>11/30/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>11/30/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>11/30/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>11/30/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Liquidate basis options in the Exotics file
+</OMNISubject>
+        <OMNI$BusyName>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>11/30/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DSusan M Scott/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

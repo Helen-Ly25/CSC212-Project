@@ -1,0 +1,74 @@
+On a happier note, we are going to dinner with your parents this weekend.  
+Should be fun.  Talk to you soon - don't work too hard.
+PL
+
+rachel.bonilla-kragel@accenture.com on 02/18/2001 09:02:30 PM
+Hey Phillip.....I am on a plane back to St. Paul (Sunday night).  My life
+completely (other than Jason and Drew) sucks right now.  I can not wait
+until this project is done and over with.  I have reached the point of
+thinking about quitting.  Funny how only 5 weeks ago my career counselor
+asked me regarding that same question...and I had zero intention.
+
+Anyhow, I spoke with Fabiola..and she is still interested in coming out to
+Jazz Fest....and was curious in speaking with you and/or Ashley about
+rooms.  She is not 100%...but is curious in talking with you re:
+possibilities.  Her email is fabiola_rock@hotmail.com...and her cell number
+is 617-515-6760.
+
+Give the little one love for me...
+rbk
+
+Rachel Bonilla-Kragel
+Accenture
+North American C&HT
+Denver - Octel 359/6017 - Direct Dial (720) 359-6017
+rachel.bonilla-kragel@accenture.com
+
+This message is for the designated recipient only and may contain
+privileged or confidential information.  If you have received it in error,
+please notify the sender immediately and delete the original.  Any other
+use of the email by you is prohibited.
+
+pretty funny.
+
+We will take the variance on Central back page for approx. $791K for prior 
+month book balance in 1100.  1100 was the first month that we switched the 
+central transport flash from GD central to Intra Ontario so we flashed it 
+incorrectly.  Thanks.
+PL
+
+thanks for the info.
+PL
+
+Per reconciliation with TAGG, I have changed this price to be IF/NNG/VENT - 
+.03.  If you have any more questions, please let me know.  Please let me know 
+what the increased invoice amount was for 11/00 & 12/00.  Thanks.
+PL
+
+I will attend.
+PL
+
+We will take the DPR/Consolidated flash variance of 259K expense.  Thanks
+PL
+
+We will take this variance to the desk then.
+PL
+
+   
+	
+	
+
+Ok, Phillip, here's the story I was given by Jim Little, you tell me if it 
+makes sense.  In January this liquidation was out of the intra-month book.  
+Sometime betwen January and August, the liquidation was changed to the  
+FTbook and we don't liquidate out of the FT book, so the expected offset 
+didn't happen.
+
+Phillip M Love
+02/16/2001 01:10 PM
+I am curious why N70012.Q is a variance in 0001 and N70012.R is not a 
+variance in 0008.  If you look in the two fred files, 0001 has the liq 
+flashed and not in the GL, and in 0008 the liquidation is in flash and the 
+GL.  The counterparties in both are the same.  Jim needs to revise 0001 
+file.  Shout with any questions.  Thanks.
+PL

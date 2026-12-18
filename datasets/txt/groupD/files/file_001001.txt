@@ -1,0 +1,74 @@
+Good Morning Darling,
+
+Do you know when the UBS paydays are?  We are just trying to figure out what to expect.
+
+Also,  I need a copy of my signed agreement with UBS, the loan folks for my new condo want it.  If you will fax it to me, but call me first so I can wait by the fax for it, I would be grateful.
+
+Thanks,
+
+Cara Freeland! ;)
+
+Good Morning,
+
+Only one open contract for December left to find a sink for!  
+
+Please call me to confirm reciept
+
+ 
+
+Cara Semperger
+West Power Scheduling Supervisor
+
+I have re-started Enpower since the e-mail came out saying that the new version has been put into production.
+
+I ran the attatched sheet, and the last group of deals that I was given had old deals blended with new deals.
+
+These start on line 757.  
+
+Cara
+
+ 
+
+Donald was trying to sort by POR AND POD,  Donald gets a repeating error of "invalid variant type conversion".
+
+I tried to do that and no problem, but I am using the app locally, and Donald for some reason still has to go thru the windows 2000 terminal server.  I really want him to be able to use the app locally like it was designed to be used.
+
+Please let me know.
+
+C
+
+It happened twice
+
+Cara,
+Did the error take place again, or did it just happen the one time.  If it
+just happened the 1 time, everything is ok, the server that you were on just
+restarted that piece of code.  If it is continually happening, please let me
+know right away.  From the logs that I was able to look at, everything
+looked fine so I think the server just restarted that piece of code.  Please
+let me know if it keeps happening.
+Thank you,
+Mary Tollefson
+Error(s) Encountered While Processing Your Request 
+Web+ Error Message: Error Code = 10650: Incorrect file read password.
+Occurred in WebMail around line(42) in Script File
+\\vdb01\d\ets\web15\fax-send.wml  Explanation: An incorrect password was
+used when trying to read from a file.  Troubleshooting Information
+Verify that the password in the script is the same as that in the [FILE
+IO] section of the Web+ server configuration file (webpsvr.ini).	
+Please inform the site administrator <mailto:support@oatiinc.com> that
+this error has occurred. Be sure to include the contents of this page in
+your message to the administrator. 
+
+Please see Stacy's sheet.
+
+Is it possible that if the "Get Now" button is pressed twice BEFORE results are given that this is done?
+
+It might help to grey out the GET Now button when it is pressed, and have it re-light when the New Data button has been pressed?
+
+ 
+
+Error(s) Encountered While Processing Your Request 
+Web+ Error Message: Error Code = 10650: Incorrect file read password. Occurred in WebMail around line(42) in Script File \\vdb01\d\ets\web15\fax-send.wml  Explanation: An incorrect password was used when trying to read from a file.  Troubleshooting Information Verify that the password in the script is the same as that in the [FILE IO] section of the Web+ server configuration file (webpsvr.ini).	
+Please inform the site administrator <mailto:support@oatiinc.com> that this error has occurred. Be sure to include the contents of this page in your message to the administrator. 
+
+We also need a box that says "Include only Dart Deals"

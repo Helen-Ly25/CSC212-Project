@@ -1,0 +1,74 @@
+Not from the credit side as all financial exposure is netted together for our queries.  The details can be found by tracing the exposure through TAGG, ERMS or Enpower to the deal level detail. 
+
+Thanks,
+Tanya
+
+Any way to break this out by commodity, with a summary column?
+
+Don
+
+All,
+
+Attached is the 11/30/01 file which is probably the best information we have.  I have screened it so that it only includes those counterparties with financial mark to market exposure.  Additionally, I screened out all Enron entities except for ENA, ECC, and EPMI.  While I cannot guaranty that the data is completely accurate, it should give you the starting point you need to proceed with processing/prioritizing financial terminations.  Obviously, the values will be different from what is specified here based on the Termination Date specified by each counterparty.
+
+Thanks,
+Tanya
+
+ << File: ALL EXP COB 11 30 011_fmtm.xls >> 
+
+Good Morning!
+
+Can you please print?  thanks.
+
+See '1130' tab.  We were due net $58.4MM on this day.  Call if you have questions.
+
+ 
+
+Thanks,
+Todd
+
+Francisco tells me that all of the Mexican ISDA Master Agreements provide for automatic early termination (as of the day prior to filing).  Valuation would have occurred as of Friday, Nov. 30, 2001.
+
+The valuation info. that I had (for the parties below) must have come from the commercial people and incorrect.
+
+Have they been terminated?  Our file is as of 11/30, but if they have not terminated, the value could be vastly different from that file.
+
+I just wanted to verify that the following parties are out of the money (as of 11/30/01):
+
+Compania Minera Autlan
+Copamex
+Galvak
+
+I was told that these are now in the money to ENA.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Alex:
+
+Sorry for the delay (meetings).  The authorized signers (for both the authorization letter and the Waiver and Release) are:
+
+(1)	Enron Credit Inc.
+	Gary J. Hickerson
+	Managing Director
+
+(2)	ECT Investments, Inc.
+	Gary J. Hickerson
+	President
+
+(3)	Enron Credit Limited
+	Bryan R. Seyfried
+	Director	
+
+(4)	ECT Europe Finance, Inc.
+	[leave blank as I will have to find someone]
+
+Please note proper spelling of the company names.
+
+Hope this does it.  I'll see Gary at a 1:30 meeting (Houston time) and can secure his signature; will have someone locate the remaining signer.  Please email to London as well for the Enron Credit Limited signature.
+
+Thanks.  Sara

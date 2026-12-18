@@ -1,0 +1,75 @@
+If the previous day's data is sufficient then MDMA should be good enough.
+
+Let me know if you still need me to pursue further.
+
+Vivian,
+	Have you heard anything back on the time in which they sink up MV90 and MDMA. Also, were you able to find out the password to get into MV90 just in case we have  to go straight to the source. Thanks again for all of your help on these issues.
+
+							Chris Stokley
+
+Thanks
+
+Hey Chris, I sent an E-request in for you and the ticket number is: #46593  I'll let you know when it's been completed. rock on brother!
+
+Chip,
+	Could you please help me with this issue, I hear you are the man with the answers.
+
+						Chris
+
+Chip,
+	Could you please help me with this issue, I hear you are the man with the answers.
+
+						Chris
+
+I just talked to the developer and the MV90 and MDMA data sinks up daily.  The previous day's
+read should be available in MDMA the next day.  I haven't asked for a logon and password to get
+into MV90 because I am not sure you would want the data from MV90.  From my understanding,
+MV90 will hold the raw usage and it does not get validated for high low checks or other errors until it gets to MDMA.
+
+If the previous day's data is sufficient then MDMA should be good enough.
+
+Let me know if you still need me to pursue further.
+
+Vivian,
+	Have you heard anything back on the time in which they sink up MV90 and MDMA. Also, were you able to find out the password to get into MV90 just in case we have  to go straight to the source. Thanks again for all of your help on these issues.
+
+							Chris Stokley
+
+Hey, I was just thinking about you and Kristian yesterday. I never see you on the IM anymore, do you still have access to it? Spending most every week in Houston is getting old, but I think we may finally be making some progress. Family is doing great when I see them  and I will evaluate my situation at year-end. How is your job going and is Kristian going to remain in the fold. I think things have finally gotten much better in Risk, so that is a very good thing. You and Kritian pop on IM sometime so we can chat. 
+
+						Chris
+
+We haven't heard a peep from you in ages.  How's life treating you?
+
+I am forwarding emails relevant to the Team Ranger initiative from the time I became involved to the time the scope of the effort was limited.  My understanding from my notes and recollections and a discussion with Glen Matthys this morning is as follows:
+*  Team Ranger is co-sponsored by Greg Young, Scott Mills, and Mary Lynn Ruffer.
+*  Team Ranger's objective is to capture all the data necessary for Ruffer to provide flash reports to Mills on what should liquidated from the risk book  vs actual costs and revenues experienced; Young's involved because his Operations group provides the link to CSC's billing and invoicing systems.
+*  Since I had been discussing my forecasting data needs and RPS tie-ins with Scott, he viewed this as an opportunity for the organization to gather more information than strictly needed to meet this objective and invited me to lobby for an expanded scope.
+*  Clearly I was outvoted, since the subsequent scope was severely restricted to retrieving only the financial data that is readily available to CSC and which will enable flash report development quickly (for power only); an expanded scope would have compromised timely deliverables.
+*  The system will pull down monthly data from STAT and LodeStar billing systems on a daily frequency (and will still provide some valuable information for me).
+*  The data collected for Team Ranger will be housed in an Enron-controlled database (not CSC's), supposedly for easy access to Enron users.
+
+Chris, this clearly falls in the realm we were discussing last night -- a limited scope "silo" initiative to solve a localized problem.  Like I said, I'm a culprit, too -- if no one else wants to provide the data I need, I'll pull it myself just as you counseled a month ago when we were struggling to get answers from CSC (via Operations). I admit you were right: we've gotten more data since then with access privileges than I could have wrangled out of requests to CSC in six months (despite California).
+
+Let me know what else you need from me to facilitate your efforts.  Please keep me updated with what you learn and where we stand.  I'll do the same.
+Michael
+
+There is a meeting scheduled for Monday (see below) to discuss information that must be provided by CSC and Avista so that we can start tying out what is actually billed to what is in the Risk books.  This is a lot of the same information that I know you are trying to get your hands around.  If you are interested in attending, please do so.  If you are not available, give me some data points so that nothing is overlooked.  This will be the first of many "get togethers".  Evan Hughes and his group will be there to represent what we are currently getting from the outsource providers as well as what we are collecting internally.
+
+SRM (x33548)
+
+After looking at this, a couple of thoughts:
+
+Assuming that we will create a "global" repository that will support everyone's needs for all EES activity (purchases and sells)
+
+	Internal as well as outsource data
+
+Outsource data needs to be "Enronized" (consistent internal formatting of field values)
+
+	We should be able to use the GCP/EES Settlement System cross reference mapping that is set up and maintained by Global Counterparty as a way to get 	to Enron's Global Counterparty number
+
+This should be a daily feed
+
+We will need the same information for payments
+
+Additional information needed in the file:

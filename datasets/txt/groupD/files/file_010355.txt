@@ -1,0 +1,75 @@
+Gas
+
+Weekly P&L - $79 MM (of which $87 MM is on the West Desk)
+VaR as of 2/15 - $55 MM (mostly West and Financial Desks)
+
+Two large down moves on Nymex of about $0.50 during the week, the curve flattened significantly and the 01 strip moves in-tact now, for the most part. Socal prices increased substantially to ~$25-30 for Feb and ~$14-15 for Mar.
+
+Most traders have flattened their books, except for the following two trades:
+
+- West Desk is long Socal Feb/Mar (Feb @ ~$25 and Mar @~$9.50). There is a great deal of bullish sentiments: PG&E hit the "90% rule", San Onofre plant   may stay off-line for quite some time and the 6-10 day forecast calls for Much Below weather in So. California.
+- Financial Desk is preserving the Oct-01 length. Arnold argues that the end of the season is the best contract to hold - it moves up with the front on up moves and holds value on the down moves (I think he is right). He did a good job of hedging around this position.
+
+Deals:	closed KCS Energy VPP deal on 2/16 - adds about 4,000 contracts of HH gas for 2001-2006 and about $4 MM of incremental VaR to the floor.
+
+East Power
+
+Weekly P&L - <$4.6> MM
+VaR as of 2/15 - $22 MM (down from $35 MM)
+
+The desk took off a lot of positions on Thursday ("chopped a lot of wood") - Presto wants to stay flexible and mobile, and have the opportunity to go either way (long or short) if market conditions change.
+
+Deals:	unwinding Dayton P&L  for $13 MM cash, short 100 MWs of 4-hour calls (a hairy deal, out-of-the money ~$15 MM)
+	submitting an indicative bid on 2/16 to TNMP for a full-requirements power deal in Ercot
+
+West Power
+
+Weekly P&L - $44 MM
+VaR as of 2/15 - $22 MM (down from $35 MM)
+
+The desk has been taking off some of their length in CA. Most of the risk on the desk comes from Long positions in Cal 03/04 and the Longs in 01. The outlook in the West is bullish, consistent with the gas story.
+
+Deals:	negotiating a monetization with Avista ~$66 MM) - Enron delivers 25 MWs @ MidC 3/01-2/02 and receives 83 MWs 2/02-12/03 from Avista
+
+Canada
+
+Weekly P&L - $2 MM
+VaR as of 2/15 - $20 MM
+
+Southern Cone
+
+Weekly P&L - $1.7 MM (new deals)
+VaR as of 2/15 - $2 MM (increased from $0.3 MM)
+
+Deals: 	executed 2 external deals with Gerasul and CGN Energia: bought 500,000 Mwhs for Cal 01/02.
+
+EES
+
+Reduced VaR from $12 MM to just over  $5 MM this week - taking off length in the West in 01 and further out. 
+
+PS. Honored to have had the opportunity to manage you book last week - great learning experience. Also, makes me appreciate more the job of all the guys on the desk.
+
+Vlady.
+
+Tim
+
+You will get stopped out.  I talked to David Port today because last year we spent a lot of time cleaning up gas var and now we must spend the time fixing power var.  However, until its fixed I have no choice but to use the reported numbers.
+the numbers being generated for the west's var do not comport with what i believe our risk to be.  i think that it may have to do with the correlation across months and across locations.  for example, the ltnw book has a grant total of <3,000> MWh from now through September On-Peak and 194,000 MWh from now through September Off-Peak.  the var report shows mike with $20 million of var -- about $16 million of it coming between now and september.  we have a total var of $30 million, with about $20 million between now and september.  by my rough calculations, we would have to have the entire curve move roughly $100/MWh in one day for this var to be accurate.  that means that once every 20 days the entire summer curve -- peak and off-peak -- would have to move in excess of $100/MWh.  i might add that we are short q4 which i'm not giving us any credit for as an offset. 
+
+i understand that there is a lot of risk on our books.  i just don't think that it is as much as the var model is spitting out.  wierd things happen in the var model and option valuation models due to the interaction of the blending formula on the volatility and the correlations as we approach delivery.  we see the same thing with option valuations.  we see option model valuations (e.g., transmission spread options) going through the roof when they are trading for fractions of our model valuations in reality.  similarly, the var model valuations move up really fast as the summer approaches.
+
+bottom line.  i need to know what you want us to do.  we are chewing up a lot of var.  if we are going to get stopped out i need to know now.  i think that it would be a shame to close out of a largely spread position that wouldn't necessarily have any practical impact on our real profitability but would make the "model" happy.
+
+love dceg
+
+John, I read the Bloomberg note [or whatever they call it] that was on their
+news site this a.m. Do they have a bee in their bonnet over Enron or what?
+That is about as negative, if not personal, an article as one could want.
+Normally when a company embarks on an expanded path to better use its
+internal capabilities the market will first take a look at the recent
+performance in making a case for its own judgement. Bloomberg seems to want
+to ongnore your recent performance. After all one does not embark on any
+vertical or horizonbtal expansion after a bad year, but when it can afford
+the capital and time to do so before real results are generated.
+
+So there. I did not like the article, nor the trone of it.

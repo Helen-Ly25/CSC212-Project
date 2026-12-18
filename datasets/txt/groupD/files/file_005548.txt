@@ -1,0 +1,76 @@
+Some pieces of information you might want to have
+handy
+ 
+-required new student orientation is August 11-12;
+classes start on the 13th
+
+-fees will be $1580 per unit; 42 units required,
+including the two units for MPAR
+
+-orientation packages will be sent out mid-June
+
+-administration will call each new student in July
+with class schedules
+
+-second round of admits come out in early June
+
+Thanks very much for helping.  Let me know if there is
+anything else you may need or could suggest to help in
+this effort.
+
+Joseph Tambornino
+
+__________________________________________________
+Do You Yahoo!?
+Get email at your own domain with Yahoo! Mail. 
+http://personal.mail.yahoo.com/
+
+Here's how I think this thing has played (is playing) out:
+
+PG&E was very tactical.
+They knew that the Edison deal was imminent.
+They see the Edison deal as extremely adverse to their interests.
+They feared that the pressure on them to do the same deal would be enormous 
+once the Governor announced the Edison deal.
+Thus, in an incredibly dramatic attempt to pre-empt the possibility that 
+they'd have to accept the Edison deal, PG&E threw itself into bankruptcy.  
+(Preemption seems to have been very successful, at least at this point.)
+So I think that they wanted everyone to know, including Wall Street and the 
+Governor, that the decision's been made---they're going the way of Ch. 11, 
+not the way of J. Bryson and Edison.
+
+This make sense?
+
+Best,
+Jeff
+
+	Karen Denne
+	04/10/2001 10:22 AM
+		
+What was the point of that statement?  It sure seemed like a non-statement...
+
+FYI.  PCG is up $1.6 as we speak.
+
+Hi.  Any word on the mower?  
+
+very sorry.  hang in there.
+
+Here are the components as I see them:
+
+1999 numbers for C&I are fine; I'd do 10%, 15%, 20% reductions.
+Assume C&I takes its proportionate share of the DWR's net short (i.e., if C&I 
+is 2/3 of load, then 2/3 of CDW purchases should go to C&I)
+You can use the average price used in the DWR presentation to Legislators to 
+the $ amount.  The copy I've got sez that the average price for the first 5 
+years is $79/MWH.  That seems like the # we ought to use.
+Now the hard part.  The state reportedly sez that they aren't buying the 
+entire net short---only that part that they feel like covering.  So how do we 
+factor that in?  Not sure that we can get detailed data (but check with Alan 
+Comnes, who might be able to provide ISO real time prices (which is where the 
+net short (of the net short) is being filled ISO---the ISO then sends that 
+bill to PG&E.
+An easier way might be to use PG&E's numbers.  In their bankruptcy 
+announcement, PG&E sez that it's been costing them $300MM per month ($300MM * 
+0.67 * 0.10 =~$20MM).  We could scale this number up to account for summer 
+purchases.
+Alternatively, we could use ENA's forward curve.

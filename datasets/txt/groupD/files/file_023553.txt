@@ -1,0 +1,75 @@
+2. Could it be possible to have some of the data sets you use in the
+book to check if I achieve the
+        same estimated parameters with my programs ? (estimacion_mbg.m
+and estimacion_mr.m)
+
+    3.. Once you have estimated the unknown parameters from the data
+set, in
+         particular the speed of mean-reversion,
+         and, if you want to use the option formula under
+mean-reversion,
+         which is the value for this parameter
+         to introduce in the formula, the annualized one or not?
+
+4. In case I have to use the annualized value into the pricing
+formula, I have a very important question which
+   is driving my crazy.
+   In the particular case of electricity price series, the estimated
+annualized speed of mean reversion I obtain are really very high,
+   and very far from zero. In this case, if you compare the pricing
+values obtained using the usual black formula
+   and the one obtained under mean-reversion, we achieve very different
+values. Is that correct? Did you have similar results
+   to mine when working with electricity series? (I computed these two
+values under the same volatility).
+
+5. Going back to the previous point, why do we have to use the spot
+price volatility and not the forward volatility
+   in the pricing formula?
+   I do not understand why, since the underlying in this case is the
+forward price.
+
+6. If I compute the speed of mean-reversion for the same data set,
+working with hourly data and with daily data (constructed
+   as the sample mean of the hourly observations) I obtain very
+different values for this parameter (for the annualized value). Is that
+normal?
+   Can be the different volatility values in these two series the reason
+
+of that? Should not be both numbers very similar (the annualized ones of
+course)?
+
+7. If the estimated numbers we obtain for the speed of mean-reversion
+have to be
+different depending on the time between observations,
+   has it sense the following question? : if the underlying of my
+product is a monthly forward price, should I compute
+   the speed of mean-reversion ( I mean the annualized value) with
+monthly spot prices?
+   In such a case, I expect to obtain a value closer to zero than in the
+
+   other cases (with hourly and daily data) and then, I will obtain a
+pricing value not as different
+   to that obtained with the usual Black formula.
+
+8. Finally, can you give me references (papers, working papers,...)
+about who to value swing options ?
+
+Thank you very much in advance. You can not imagine how much I
+appreciate your answers. Looking forward to hearing from you.
+
+Best regards,
+
+Lorenzo Pascual.
+
+ - estimacion_mr.m 
+ - estimacion_mbg.m 
+ - price_gbmMC.m 
+ - price_gbm.m 
+ - price_mrMC.m 
+ - price_mr.m 
+
+Mike,
+
+Perhaps it makes sense to shorten it a bit. I think the highlighted paragraphs can be removed.
+Makes no sense to sound too apologetic.

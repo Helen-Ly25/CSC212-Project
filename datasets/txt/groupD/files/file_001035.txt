@@ -1,0 +1,75 @@
+Invitation
+Chairperson: Colin Tonks
+
+Start: 03/14/2001 03:00 PM
+End: 03/14/2001 04:00 PM
+Room: EB32C2
+
+Description: Demonstration of Seibel
+
+This meeting repeats   starting on    (if the date occurs on a weekend the 
+meeting ).
+Meeting Dates: 
+
+Cynthia Pearse/ENRON@enronXgate
+Hunter S Shively/HOU/ECT@ECT
+Chris Gaskill/Corp/Enron@Enron
+Frank W Vickers/NA/Enron@Enron
+Ryan Orsak/ENRON@enronXgate
+Barry Tycholiz/NA/Enron@ENRON
+Airam Arteaga/HOU/ECT@ECT
+
+Detailed description:
+When: Wednesday, March 14, 2001 3:00 PM-4:00 PM (GMT-06:00) Central Time (US 
+& Canada).
+Where: EB32C2
+
+*~*~*~*~*~*~*~*~*~*
+
+Customer relations manager currently implemented by Industrial Markets.
+
+I would like for Colin and David to create security that gives access to the 
+site for certain users only.  There are too many people logging in that we do 
+not know.  We need to begin creating this list.  
+
+All Central, Texas, East, West, NYMEX desk and Chicago office traders 
+(Richard Tomaski will provide the Chicago office names)
+Power traders
+Fundamentals Gas, Power, EIM
+Fred's group
+Lavo, Whalley, Kitchen, Frevert,
+
+If you can think of any more let me know.  Can we implement the security this 
+week?
+
+The "banned" users should now be unable to view the site in development or 
+production.
+
+Dave
+
+Ok, Done.
+
+Just an FYI for WebOps:  gasfundy.dev.corp.enron.com and 
+gasfundy.corp.enron.com have a special group named 
+"Corp\Web_GasfundyBanned".  This group is added at the wwwroot level and deny 
+all is selected.  This will allow David and his group to deny access to the 
+gasfundy site to a small group of users.
+
+Thank you,
+
+I confirmed that this does work, could we please remove Colin from that 
+group, and put the same restriction on the production server?
+
+Thanks,
+
+David Dronet
+
+You will have to close your browser and maybe even log out of your machine 
+before the change will take place.
+
+I just tried and I can access both prod and dev.
+
+Colin
+
+Colin has is now a part of the group.  Please test and let me know when to go 
+forward.

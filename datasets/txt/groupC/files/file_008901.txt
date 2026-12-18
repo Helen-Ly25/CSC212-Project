@@ -1,0 +1,78 @@
+work on the wording of the preamble
+make "two-way" protecting our terms and conditions etc.
+add agreement term
+add "confidentiality" term
+define "products"
+require their signature
+
+Comments???
+
+Thanks,
+
+Doug
+
+P.S.  This transaction has about $5 million in value to Enron.  Thanks for 
+your urgent attention.
+
+Douglas,
+Attached please find the confidentiality agreement that will cover
+information received by Enron from OPP in connection with the proposed
+transaction. Please review and then send to OPP. Please fax me a copy of the
+signed confidentiality agreement as well so that I can send you all the
+information that you requested regarding OPP.
+ <<enron confidentiality agreement.doc>>
+
+Regards,
+
+Jasja De Smedt
+
+ - enron confidentiality agreement.doc
+
+Paul:  Enjoyed your talk in San Antonio.  Now for the real issues:  could you 
+send to me the confirmation templates that you have devised for credit 
+derivatives in the UK?  Also, are there any other materials which might be 
+helpful in the credit derivatives area?  Shari has passed this on to me and 
+I'm reviewing a couple of Deutsche Bank transactions executed last month.  
+Thanks.  Sara
+
+Carol:  I haven't heard a peep about this deal until this email.  You may 
+want to check with someone on the weather desk.  SS
+David Minns@ENRON_DEVELOPMENT
+04/19/2000 01:34 AM
+Attached is the Aquila/ENA weather HDD confirmation. A couple of points to 
+note.
+
+The Aquila company listed on the Confirmation is the one having an ISDA with 
+Enron. I'm not sure if ENA is the Enron counterparty.
+If we elect we can put a specific payment date in or just leave it to as 20 
+Business Days after the Floating Amount is detetmined.
+If there is an Aquila/ENA ISDA then that should be referenced  in Paragraph 1.
+
+Will you pass it on
+
+Marty:  I will have a response to setoff shortly.  With respect to the CSA 
+and calculation of the "Credit Support Amount," our change should not create 
+any inconsistencies in the calculation of that amount among your 
+counterparties since it would only change IF the calculation yielded a 
+negative number.  The only reason for "specifying otherwise" in Paragraph 13 
+is to capture the situation where the Pledgor MIGHT be holding Independent 
+Amounts (if there are ever any specified in a particular Transaction) of the 
+Secured Party as cushion (which is not meant to be returned until termination 
+of Transactions) and subtraction of that amount would create a negative 
+number when calculating the Credit Support Amount.  By specifying that the 
+Credit Support Amount will be "the higher of" the amount calculated (deemed 
+to be zero if a negative number) or the sum of the Pledgor's Independent 
+Amounts, the latter would prevail.  This calculation method will make a 
+difference if, for example, the Secured Party asks for a Return Amount when 
+the Pledgor intends to retain any Independent Amounts as cushion (such that 
+only Posted Credit Support exceeding the sum of the Independent Amounts will 
+be returned).  I hope this helps.  Sara
+
+Marty_Oelmann@cargill.com on 04/18/2000 04:53:26 PM
+     Hi Sara,
+     Confirming or conversation, only 2 issues remain unresolved.
+
+     1.  Please remove subclause (B) in Part 5(g) Setoff.  As we discussed,
+         this contemplates including all kinds of "obligations of any kind
+         whatsoever" and it is our intent to include only Energy trading
+         under this Agreement.

@@ -1,0 +1,74 @@
+The following is a list of employees already signed up for the clinic.
+
+			
+Last Name	First Name	Quantity	
+Alport	Kysa	1	
+Axford	Kathy	1	
+Belden	Tim	2	
+Bruce	James	1	
+Calger 	Chris	1	
+Clark	Ed	2	
+Cutsforth	Diane	1	
+Davidson	Debra	1	
+Driscoll	Michael	1	
+Elafandi	Mo	1	
+Eriksson	Fredrik	1	
+Fuller	Dave	1	
+Gilbert	Jim	2	
+Gustafson	Mollie	1	
+Hall	Steve	1	
+Hall	Erin	1	
+Malowney	John	1	
+Mays	Wayne	1	
+Meyer	Jim	1	
+Miles	Darryl	2	
+Mumm	Chris	1	
+Nalluri	Susmitha	2	
+Nelson	Kourtney	1	
+Oh	John	1	
+Rance	Susan	2	
+Rasmussen	Dale	1	
+Semperger	Cara	2	
+Sheppard	Kathryn	1	
+Shields	Jeff	2	
+Slaughter	Jeff	2	
+Soderquist	Larry	1	
+Van Gelder	Jon	2	
+Villeggiante	Theresa	1	
+Wente	Laura	1	
+Williams	Bill	1	
+Williams III	Bill	1	
+Yoder	Christian	2	
+
+Either Sean or I will be forwarding the e-mails to real-time for now on.
+
+Diana
+
+Diana,
+Here is the message that Kate sent to Diane, and the original messages from Diane are below that. I think we will have this sorted out going forward.
+Let me know if you have any questions.
+Thanks,
+Bill
+
+Diane -
+
+I'd like to clarify the type of information Real Time needs in order to fulfill positions for the short term desks. 	As we're all sadly aware, PGE has become increasingly frustrated with our confusion regarding delivery points when we do lending and parking deals with them, so it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower. Following are the discrepancies I see between Enpower and the information given to Real Time:
+ 
+1. On Sunday, according to Enpower, STNW is long on peak @ PGE System. The deal number that would be relevant to Real Time in this case would be the purchase (855033, not 855032). That way we can link our real time sales to the day-ahead purchase in Deal Scheduling. Also, Diana confirmed that this length should be sold off @ Mid-Columbia, not PGE System, which is not what is shown in Enpower. 
+
+2. On Monday, according to Enpower, STNW is short 53 mw on peak @ Mid-Columbia. The relevant deal number here would be 855044 - again, we only need to know the deal number that corresponds with your position. Also, since anything that alludes to the wrong hours, delivery point, or deal number only serves to confuse the traders on shift, I was thinking it might work better if we sat down and went over these positions together before sending anything out to the group. (This is what I do with Holden when STSW does lending or parking deals.)
+
+Please let me know if you have any questions about this, or any suggestions about how to make this work more smoothly.
+
+Thanks,
+Kate 
+
+Forgot the light load on Monday and deal numbers - 
+The deal number is 855032.1 for Sunday the 4th 7-22 Heavy Load  Hours only.  
+
+The deal numbers for the 53 MWH on light load for Monday is 854942.1/855044.1 - please supply at PGE System.
+For November 4th, Midc HL hours 7-22 only, we are 50 long, please supply at PGE system.
+
+Diane Cutsforth
+
+FYI

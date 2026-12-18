@@ -1,0 +1,77 @@
+Important! Please notice, the specific of this web site is that all individuals filmed or depicted are not younger than 18 years of age.
+Due to this fact CLOSE RELATIVES stands out from other sites of similar content.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+If you wish to be removed from this mailing list, just click here <http://remove.yellowsun01.com>.
+
+Can you please take care of this for the estate curve files?  It will have to be done on your machine, Ashely, for you to be able to load them after today.
+
+Thanks
+
+KK
+
+The IT group would like to turn off the replication of curves tomorrow.  Have all the ESTATE curve files been converted per the 
+instructions below.  Any file that has not been updated will not be able to load curves effective Thursday.
+
+If there is any problem with this timing, please contact me.
+
+Thanks
+Russ
+x37386
+Currently the curves are being published into the old production database and are being replicated to the new Estate environment.      
+
+Here are the steps to migrate the Curve files to the new env.
+
+1)	Load new ODBC driver utilizing script provided
+      A) Go to ( Start\Programs\System Utility Applic \ Installation&Diskette Creation)
+     Double click on "ODBC DSN Entries for ERMT & ESTERMTP"
+              This will load the correct ODBC on your machine
+  
+  2)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to estermtp
+Change the service name on the 5th row to 7550     
+
+3) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
+
+4)	Save your curves as normal
+
+5)	Any questions or problems, please give me a call 
+
+Russ
+X37386
+
+<Embedded Picture (Metafile)>
+
+Here you go.
+
+My memory needs refreshing as I'm noticing curve type codes and risk type codes that I don't know.
+
+Curve Type Code:
+AP [Keiser, Kam]  	Ask Price	 
+AV [Keiser, Kam]  	Ask Volatility 
+BP [Keiser, Kam]  	Bid Price 
+BV [Keiser, Kam]  	Bid Volatility 
+PR [Keiser, Kam]  	Forward Price 
+SP [Keiser, Kam]  	Settle Price	 
+VO [Keiser, Kam]  	Volatility 
+
+Book type code:
+D [Keiser, Kam]  	Basis 
+I [Keiser, Kam]  	Index	 
+M [Keiser, Kam]  	intra-month and gas daily 
+P [Keiser, Kam]  	price	 
+X [Keiser, Kam]  	Exchange 
+
+I should probably be shot for forgetting this stuff, but your help will be appreciated.
+Thanks
+Frank
