@@ -1,0 +1,111 @@
+Vince
+
+Albert Wang <wangfa@rice.edu> on 04/23/2001 11:23:22 AM
+Enron Seminar Series in FinanceJones Graduate School of Management, Rice UniversityLuigi ZingalesUniversity of Chicagowill give a seminar at the Jones School on Friday, April 27,  "The Great Reversals: The Politics of Financial Development in the 20th Century."The seminar will begin at 3:30 in Room 105.A pdf of the paper is available through the seminar website: http://www.ruf.rice.edu/~jgsfss/.
+
+Fu-Kuo Albert WangAssistant ProfessorJones Graduate School of Management -- MS 531  Rice University  6100 Main Street  Houston, TX 77005  Phone: 713-348-5404  Fax:     713-348-5251email: wangfa@rice.eduhttp://www.ruf.rice.edu/~wangfa/
+
+jgshelp <jgshelp@rice.edu> (by way of Suzana Gamez-Vazquez <ramos on 04/23/2001 09:00:36 AM
+MESSAGE FROM IT STAFF:
+
+>(((((((((((((((((( McAfee.com Dispatch )))))))))))))))))))))
+>
+>_______________________VIRUS ALERT__________________________
+>
+>
+>**VIRUS Advisory - W32/Badtrans@MM and W32/Matcher@MM**
+>
+>
+>Dear McAfee.com Dispatch Subscriber:
+>
+>The incidence of the following 2 MEDIUM-RISK viruses has
+>been rising over the last several days. McAfee.com recommends
+>that you scan your system to check for infection.
+>
+>1. W32/Badtrans@MM is a mass-mailing worm that spreads via
+>the email program MS Outlook. This worm creates an Outlook
+>object that sends an infected document as a reply to all
+>unread email messages. If the attachment is opened, the worm
+>displays a message box:
+>
+>Title: Install error
+>
+>Message: File data corrupt: probably due to a bad data
+>transmission or bad disk access.
+>
+>Once running, the Trojan attempts to mail the victim's IP
+>Address to the author. When this information is obtained,
+>the author can connect to the infected system via the Internet
+>and steal personal information such as usernames, and passwords.
+>In addition, the Trojan is capable of capturing other vital
+>information such as credit card and bank account numbers.
+>
+>Click here for detection and removal instructions:
+>-> http://www.mcafee.com/anti-virus/viruses/badtrans/
+>
+>2. W32/Matcher@MM is a mass-mailing worm that spreads via MS
+>Outlook.
+>
+>Once running, the program attempts to email itself to everyone
+>in the Outlook Address book repeatedly, until the worm is
+>removed from the system. The email message appears as follows:
+>
+>Subject: Matcher
+>
+>Body: Want to find your love mates!!! Try this its cool...
+>Looks and Attitude Maching to opposite sex.
+>
+>Attachment: Matcher.exe
+>
+>Click here for more information:
+>-> http://vil.mcafee.com/dispVirus.asp?virus_k=99072&
+>
+>McAfee.com VirusScan Online and Clinic Subscribers: If you
+>don't have ActiveShield installed and updated, you are not
+>protected from these worms. Click here to download ActiveShield:
+>->
+>http://clinic.mcafee.com/clinic/virusscan/activeshield/default.asp?area=activeshield
+>
+>New Users: Click here to scan your system for free:
+>-> http://www.mcafee.com/myapps/vso/ov_scan.asp?
+>
+>
+>
+>--McAfee.com
+>
+>_______________________Virus Fixes__________________________
+>
+>
+>Find out more about this virus. Click here to go to the
+>W32/Badtrans@MMHelp Center:
+>-> http://clinic.mcafee.com/clinic/ibuy/campaign.asp?cid=2208
+>
+>Purchase the latest copy of VirusScan, please click here:
+>->
+>http://mcafeestore.beyond.com/AF77887-VS_700/Product/0,1057,3-18-SN101924,00.html
+>
+>Purchase the VirusScan Maintenance Plan which entitles you
+>to updates and an upgrade to the latest version of VirusScan,
+>click here:
+>->
+>http://mcafeestore.beyond.com/AF77887-SMP_400/Product/0,1057,3-18-SN102899,00.html
+>
+>Download the latest DAT files, click here:
+>-> http://download.mcafee.com/updates/updates.asp
+>
+>
+>_____________________Anti-Virus Tips________________________
+>
+>
+>Find out how to detect and prevent viruses with these handy
+>tips. Click here:
+>-> http://clinic.mcafee.com/clinic/ibuy/campaign.asp?cid=2212
+>
+>
+>______________________Special Offer_________________________
+>
+>
+>Complete Security.Get both anti-virus AND firewall protection
+>at over 20% off. Buy Now:
+>-> http://clinic.mcafee.com/clinic/ibuy/campaign.asp?cid=2209
+>

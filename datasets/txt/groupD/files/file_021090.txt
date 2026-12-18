@@ -1,0 +1,78 @@
+ps.  this closes Friday morning
+Attached in Word are blacklines of the following documents marked to show 
+changes from the previous version distributed:
+
+1.    Facility Agreement;
+2.    Trust Agreement;
+3.    Swap Schedule;
+4.    Swap Confirmation;
+5.    G-Present LLC Agreement;
+6.    G-Past LLC Agreement;
+7.    G-Future LLC Agreement;
+8.    Put Option Agreement;
+9.    Put Option Assignment; and
+10.  Notice of Assignment.
+
+Please call me with any questions or comments.   Please note that I will be 
+in our Houston office on Thursday and Friday.  You may reach me in Houston at 
+(713) 220-4200; (713) 220-4285 (fax).
+
+Danny Sullivan
+Andrews & Kurth L.L.P.
+(214) 659-4409 (Dallas Phone)
+(214) 659-4401 (Dallas Fax)
+
+ - 221589.doc
+ - 221586.doc
+ - 221581.doc
+ - 221592.doc
+ - 221606.doc
+ - 221602.doc
+ - 221603.doc
+ - 221604.doc
+ - 221605.doc
+ - 221599.doc
+
+Please confirm the Enron Corp. account for the swap:  
+
+Citibank
+ABA #021000089
+A/C = 0076486
+
+I think that this transaction is called "Project Moosehead".  I have a 
+meeting on it this morning.  Please comment to the draft I sent to you 
+yesterday.  I don't know if the structure works.  I couldn't decide upon the 
+format; it also looks like a cap.  Thanks.  SS
+
+RECAP:  This is Project Moosehead.  After the meeting, we determined that the 
+transaction should be structured as a cap and not a swaption.  The Fixed 
+Price is the premium.  The Strike is the Cap Price (remember, strikes are for 
+options and strikes are cap/floor in those deals).  We'll need to revise 
+today to send in the morning.  CP is "Merrill Lynch Capital Services, Inc.".  
+Enron party normally is ENA but we may change to EPMI and create a new ISDA 
+Master for the deal.  There must be a zero floor (ie, no negative payments in 
+the other direction).  Don't worry about weekend quotes yet because we may 
+eliminate weekends and extend the term of the deal. 
+
+Could you begin revising?  Also, do the calculations work?  Please feel free 
+to call me as I'm buried in my office today and things change as the day goes 
+on.  SS
+	
+	
+
+Sara,
+
+If it's a Cap, is the Fixed Price then the Strike Price?  I think the format 
+looks good.  I would prefer a "Notice of Exercise" provision, but it's not 
+necessary.
+
+Thanks,
+Joe
+ 
+
+Sara Shackleton
+12/16/99 09:35 AM
+I think that this transaction is called "Project Moosehead".  I have a 
+meeting on it this morning.  Please comment to the draft I sent to you 
+yesterday.  I don't know if the structure works.  I couldn't decide upon the 
+format; it also looks like a cap.  Thanks.  SS

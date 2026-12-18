@@ -1,0 +1,75 @@
+Function VerifyManualInputs(FromDate As String, ToDate As String, PutCall As String, Lots As String, Strike As String, Price As String, CParty As String, sType As String) As Boolean
+
+ 
+Within this routine, about 15-20 lines down, you should see the following two lines :
+ 
+  If (isdate(FromDate) And isdate(ToDate)) Then
+    If (ToDate < FromDate) Then
+ 
+You need to change the second line to :
+    
+    If (CDate(ToDate) < CDate(FromDate)) Then
+ 
+This should fix the problem.  The intent of the line is to prevent the "To Date" of a deal from being earlier than the "From Date".  In the original line of code, it does a TEXT based compare (like comparing is "ABC" < "DEF") instead of comparing the two values as DATES.  The modification I've laid out converts the from and to dates to date values before comparing.
+ 
+I have tested the fix here and it should work fine.
+ 
+I hope everything runs smooth for you next week.
+ 
+Have a good Thanksgiving.
+ 
+Greg
+
+ 
+
+Antonio, 
+
+I am John Griffith, I sit next to Mike Maggi and John Arnold, my yahoo messenger address is johngriffith65.  Send me info whenever you need.  Thanks.
+
+By the way my phone number is 713-853-6247.
+
+Thanks.
+
+John
+
+ 
+
+here are the settles thanks
+
+John
+
+ 
+
+thank you very much, talk to you soon.
+
+John
+
+updated with today's MID price, screens are down so I can give you bid value tomorrow
+
+ << File: aig cash out.xls >> 
+
+Thanks, call me with any questions.
+
+John
+
+ 
+
+Deal Numbers by trade are on the individual tabs
+
+Thanks, call me with any questions.  
+
+John
+
+Sherry -
+As you can see from the attached, all but $109,630 of AIG's combined position is natural gas related. Give me a call if you have any other questions.
+Have a great Thanksgiving.
+Rgds,
+Russ
+
+ 
+
+Hey sugar, I am still at work, just waiting on the IT people to set up a new folder in the UBS directory so that I can move all my files over.  Once that is done I will be leaving.  I will probably go directly to the Container Store.  Just let me know if that is okay.  
+
+Are you getting hungry?  Do you want me to bring something?  Or do you want to eat at home.
+
+Love you

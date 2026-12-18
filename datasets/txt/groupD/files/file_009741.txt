@@ -1,0 +1,77 @@
+Thanks you for your note below. We are today implementing a flash P&L 
+process. We aim to report daily numbers at 7am Houston time and will start 
+today with the P&L. We will build on this and hope to have draft positions 
+and VAR for most books within a week or so. There will be a reconciliation of 
+flash to final numbers which will be included in our return to Houston. 
+ 
+I will put together a note on the London DPR production process which goes 
+into the process we currently have, the process we actually need to have, and 
+the obstacles that are in the way. I would expect this to be finalised 
+tomorrow. Obtaining the USD interest rate curve on a more timely basis is 
+just one of our problems but it is unfortunately by no means our only or most 
+serious problem.
+
+James
+
+   
+
+	
+	                           
+	
+
+Need your help on the following: Each day we are delayed in finalising var, 
+p&L and positions because the UK must wait for a USD  interest rate curves 
+before submitting their data to Houston. I am also told that it is really not 
+necessary to wait for this curve and the data could be submitted close of 
+business London. Even if there was some minor inaccuracy from this method it 
+would be better than what we have now. This would greatly improve the 
+efficiency (by 4 to 6 hours) in reporting to senior management. Can you guys 
+initiate this change or get me to the right person there. Thanks, Rick
+
+To continue to keep you in the loop - looks like Mike is moving in the right 
+direction on this --Sally 
+Mike Jordan
+12/24/2000 08:15 AM
+In response to the below, there was a short planning meeting between 
+Commercial Support and IT, specific objectives were identified which would 
+enhance the DPR and reporting process, and improve the robustness of our 
+processes, the following has been agreed in principle:
+
+1. Commercial groups to input all trades and save out all curves by 6 PM GMT, 
+pending agreement from the Office of the Chair.
+2. IT to investigate/develop a report showing valuation of new trades, to be 
+signed off by risk management before end of day.
+3. Full valuation to start at approximately 7 PM GMT.  On completion, a 
+comparison of the portfolio valuation will be made to the prior day's 
+portfolio valuation and any material (threshold to be specified) movements to 
+be reported to risk management ( for consideration of rerun )
+4. IT Operations to monitor valuation for software and hardware errors, to be 
+reported to technical support in the event of a failure.  
+
+The benefits of this process will be to trap problems early and allow time 
+for completion of the rerun of the valuation systems prior to the beginning 
+of the next trading day.
+
+Early in the new year we will produce daily process timelines for each 
+business area/valuation system for the following:
+a) current state
+b) proposed interim state without automated trade capture/booking
+c) target final state including automated trade capture/booking ( note - 
+Market Tracker for UK Power business is currently in system test - 
+implementation timelines for other businesses not yet available )
+
+Upon completion of these analyses we will circulate and request full 
+commercial signoff
+
+Regards
+
+Mike Jordan, James New, Mark Pickering, John Paskin and Brian Hudson
+Mike Jordan
+19/12/2000 16:02
+Just to follow up on James's note of yesterday - my apologies for being out
+
+The elimination of the requirement to 'grab' the FX and IR market environment 
+from Houston ( and consequently use European data ) can improve our ability 
+to kick the overnight batch processing off earlier in the evening. James and 
+I will be working with Brian Hudson to determine the timetable for effecting 
+this change

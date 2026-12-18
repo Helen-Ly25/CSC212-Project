@@ -1,0 +1,77 @@
+Rod and Susan:  The CP's lawyer asked for a new draft so we can redraft on 
+our new form.  Unless Rod objects, we will use the same credit.  Rod, there 
+will be  cross default  and transferability issues (check Lotus Notes) but we 
+can discuss when CP returns comments.  Our Portland trader is Kim Ward and 
+she would like to be copied on the redraft.  Thanks.  Sara
+
+Susan:  Yet another name to deal with!  It appears that Paul opened my 
+original memo a day late.  Sara
+	Paul Simons
+	05/24/2000 04:13 AM
+		 
+Sue - can you help with this? Thanks - Paul
+Mark Elliott
+24/05/2000 09:46
+Apologies, Sara, but I have no info on this.
+
+Kind regards
+
+Mark
+
+All:  Sheila and I have been trying to coordinate the account(s) to receive 
+the shares of the above entity.  I can't locate the company on the corporate 
+database.  My understanding is that CF First Boston will receive the shares 
+and then transfer to our Morgan account (upon our instructions).  
+
+CF First Boston has an Enron Corp. account (pre-1994) and can open a 
+subaccount for EIplc.  However, two (2) items are required:
+(1)  a letter of beneficiary ownership
+(2)  Is EIplc a regulated UK company?  If the answer is no, then it (or the 
+company reporting for it) must provide a net  asset valuation
+
+Has someone in London already handled these issues?  If not, can one of you 
+supply me with that information?  We have spoken with Andrew Bracken in 
+London (0207 888 3196) at andrew.bracken@csfb.com
+
+Thanks for your help.  Sara
+
+Carol:  Haven't you been speaking with the confirm desk about identifying 
+high volume transactions with "masterless" counterparties?  I don't want to 
+duplicate work efforts.  Maybe you and I can chat during the time originally 
+set aside for Richard (this morning).  Thanks.  Sara 
+	Tanya Rohauer
+	05/23/2000 05:44 PM
+		
+Definitely want to upgrade #1 - its on my list of ISDA upgrades as follows:
+
+Done:  TXU, JAron
+In Progress:  El Paso, Occidental, Reliant
+To Do:  Morgan Stanley, Dynegy, Statoil, Vitol, Valero, Sempra
+
+Can your dept provide a breakdown of type of executed masters? There are (as 
+of today) 423 masters - can we break out which ones are old ECT masters?  
+That may give us some insight in to any others that need upgrades.  Also, the 
+confirm desk should be able to tell us the level of activity (as they did 
+before) to determine priority.  Eventually, we would like to get to all of 
+these; however, establishing new documents where we have none (Cargill, 
+Mieco, Idacorp, PanCanadian) is my first priority.
+
+Rod should be able to address #3.
+
+Thanks,
+Tanya
+
+As a result of Jeff Nogid's request, here is a recap of the Morgan Stanley 
+situation:
+
+(1)  Morgan Stanley Capital Group Inc.
+ This is the entity for commodity trading.
+ (i)  ECT has a Master Energy Price Swap Agreement dated 6/16/92
+ (ii)  ECTRIC has an ISDA dated 3/2/99, but eff. 8/27/97
+
+(2)  Morgan Stanley Capital Services Inc.
+ Jeff Nogid requesting new master for fixed income transactions
+
+(3)  Morgan Stanley International Limited
+ This is the entity for equity trading.  Will Nogid or Kinneman ever need 
+this one?

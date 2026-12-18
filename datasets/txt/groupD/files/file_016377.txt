@@ -1,0 +1,76 @@
+Hey John,
+
+We'd briefly spoken on the phone last week, but I haven't been able to come 
+by and talk to you like I'd promised.  Louise had mentioned you did not like 
+Cynthia Kase's newsletter and may not want us to put Cynthia's weekly 
+summaries on EnronOnline.
+
+Since Fred (Lagrasta) and his group think publishing her summaries on 
+EnronOnline will attract more of the smaller customers, would you have any 
+objection over us publishing the Kase newsletters.
+
+Pls. let me know ASAP so we can proceed with this further.
+
+Regds.,
+Rahil
+x. 3-3206
+
+yes
+
+Under the alternative "bumping" method, if the market is 3.75/5.25 and our 
+EOL and ICE market's are both 4/5 in that case, would we pay brokerage if 
+someone executes on ICE rather than EOL?
+
+Fletch
+
+Thanks
+
+   
+
+	
+	                           
+	
+
+John,
+Delainey asked Buy and Skilling to extend it for the next two weeks.  
+Consider it extended thru 9/12/00.
+Ted
+
+Ted:
+Lavorato wanted me to check on the $5,000,000 VAR extension.  Is it possible 
+to get this extended indefinitely until the west basis market settles down?  
+We will have a good percentage of the west position rolling off over the next 
+week as well as indices get published.  Please advise ASAP.
+John
+
+Dave:
+Just a reminder, can you send me a list of grandchildren to my products.   
+Also, is it possible to systems-wise deny grandchildren to a specific product 
+to ensure that the rule is enforced?
+John
+
+no thanks.  
+
+Andy Zipper@ENRON
+11/28/2000 08:25 AM
+Do you care about seeing this report ? I use it for general benchmarking. Let 
+me know if you want to see it regularly.
+	
+	
+
+If you have any questions, I would be more than happy to answer them.
+
+Thanks,
+Pete
+x5-7597
+
+Just some feedback on our EOL discussion.  Whalley had similar thoughts about 
+how to address the ICE issue.  His thoughts are that if we are 4/5 on EOL, we 
+post 1/8 on ICE.  If someone betters the bid to 1.5, a logic server 
+automatically bumps up our bid to 1.75.  If someone betters that to 2 bid, we 
+immediately go 2.25 bid.  So we are always the best market on ICE so long as 
+it is not inside our EOL 2-way.  Thus the only way our best market shows on 
+ICE is if without us the market is 3.75/5.25, at which point our 4/5 market 
+gets shown.  If the 3.75 bid pulls out, so does our 4 bid.   Our proposal was 
+that if EOL was 4/5 we would always show ICE 3.75/5.25.   Think about which 
+system you like better.

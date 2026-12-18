@@ -1,0 +1,76 @@
+Burton
+(x57197)
+
+ << File: GAS-CENTRAL BOOKS.xls >> 
+
+works for me or I can do it.  I can not do the first one (I vote for Kam)
+PL
+
+I take it that the second one is mine?
+
+John
+
+From talking with my guys, I came up with 2 more topics for brown bags - curve mapping and how physical deals flow through the systems
+PL
+
+From talking with my guys, I came up with 2 more topics for brown bags - curve mapping and how physical deals flow through the systems
+PL
+
+FYI we will be having a meeting next Wednesday from 1:30 to 2:30 with logistics in 32C2 to go over what risk does and what logistics does.  Should be an informative session.  Please also remember to email your goals for the next six months so that we can work on making sure you meet those objectives.  Thanks.
+PL
+
+Can you guys map the following curve:
+EMPRESS-US/IM needs to be mapped to Dawn and Omicron 14.  Please shout if you have any questions.  Thanks.
+PL
+
+ 
+Please make sure all of your book admins running WeaponX are compressing the databases on a weekly basis AT LEAST.
+ 
+I've seen a couple recently approaching 1/2 gigabyte.  As a result, we are wasting tons of disk space.
+ 
+Let me know if you have questions.
+ 
+Thanks,
+Greg
+ 
+
+You have received this message because someone has attempted to send you an e-mail from outside of Enron with an attachment type that Enron does not allow into our messaging environment. Your e-mail has been quarantined and is being held at the MailSweeper server.
+
+Sender:  Plove570@cs.com
+Date:  Thu, 11 Oct 2001 14:27:25 EDT
+If the intended email is of valid business-related content and you believe it requires Enron resources to retrieve it, you may call your Help Desk and ask to have it released from quarantine and delivered to your e-mail Inbox. Your message will be scanned and checked for viruses prior to requested release.  If it contains a virus or there is reason to suspect it is malicious code, it will not be delivered.
+
+North American Resolution Center: 713 853 1411
+European Resolution Center: 0044 207 78 36777
+EES Help Desk: 888 853 9797
+ETS Solution Center: 713 345 4745 (Houston) or 402 398 7454 (Omaha)
+
+Please DO NOT reply to this address as it is not a monitored system mailbox.
+
+Yes it will.  This deal is still in the structuring stage.  We simply wanted to get the books set up in TAGG and Sitara for if and when this deal goes live.  I will keep you posted.  I think that logistics is also going to be setting up a pipe called MGU that will have all of these deals on them.  I will get with you when I hear the final so that we can map the correct curves to these locations.  Thanks.
+PL
+
+A new Central desk has been set up "ENA - IM MGU" in Sitara.
+Is this a new physical desk that will need to have it's positions rollup into the "Central Region Intramonth Position".
+
+Russ
+
+sounds great.
+PL
+
+Phillip - we are set with the soda & cookies - I will get with you when I get back on Tuesday and we can go over who goes first.
+Lisa
+
+Sounds good - I will bring the soda and cookies.
+Lisa
+
+I got 32C2 for next Wednesday from 1:30 - 2:30.  How does that sound?
+PL
+
+Lets make it for like an hour.  I think once we get together we are going to find that we all have a lot of questions.  How about next week?  Like Wednesday afternoon.  Thats the only day that I can do it. 
+Lisa
+ What do you think about setting up a meeting between your group and mine in which each of us gives a short 15 minute presentation on what we do and how things other groups do affect our group.  If you think we will need more time, maybe we set up two meetings.  Let me know what you think.  Thanks.
+PL
+
+Can you do the same thing with a different book id?  Instead of book counterparty FT-CAND-TERMIN, move any deals with the FT-TERMIN-GD book to the bankruptcy book from NG-Price.  Financial deals only.  Thanks.  Let me know if you need any further clarification, should be the exact same script as yesterday, just substitute FT_TERMIN-GD for the two books you were looking for yesterday.
+PL

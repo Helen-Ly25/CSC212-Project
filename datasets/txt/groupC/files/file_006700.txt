@@ -1,0 +1,89 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>941</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:40:27 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>04/27/2000 05:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>04/27/2000 05:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>04/27/2000 05:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>04/27/2000 05:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>04/27/2000 05:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>04/27/2000 06:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>04/27/2000 06:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>04/27/2000 05:00:00 PM-04/27/2000 06:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Jackie review</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>942</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:40:27 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>04/27/2000 06:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>04/27/2000 06:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>04/27/2000 06:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>04/27/2000 06:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>04/27/2000 06:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>04/27/2000 07:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>04/27/2000 07:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>04/27/2000 06:00:00 PM-04/27/2000 07:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Settlements</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>943</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:40:27 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>04/30/2000 05:35:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>04/30/2000 05:35:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>04/30/2000 05:35:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>04/30/2000 05:35:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>04/30/2000 05:35:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>04/30/2000 06:35:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>04/30/2000 06:35:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>04/30/2000 05:35:00 PM-04/30/2000 06:35:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Langdon farms</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

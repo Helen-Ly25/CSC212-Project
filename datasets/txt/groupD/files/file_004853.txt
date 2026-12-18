@@ -1,0 +1,77 @@
+Rule 8.3 Takeover Code - during an "offer period" relating to a UK public 
+company (and the offer is a "securities exchange offer"), persons owning or 
+controlling directly or indirectly 1% or more of relevant securities of that 
+company (including cash-settled derivatives) must disclose such interests to 
+the Take-Over Panel.
+
+Please note that there may be similar rules in other jurisdictions, depending 
+on where the relevant equities are listed - indeed in some jurisdictions 
+there may be  prohibitions on foreign ownership of equities. 
+
+Insider Dealing   
+
+Looking just to the UK legislation (The Criminal Justice Act 1993), the 
+various criminal offences of Insider Dealing are committed, basically, when 
+an individual has Inside Information (meaning unpublished price-sensitive 
+information) concerning the securities of an entity or entities (whether UK 
+or non-UK) which are officially listed in any State within the European 
+Economic Area or admitted to dealing, or quoted, on a "Regulated Market" 
+(e.g., including the major European markets, NASDAQ, etc).  Please note that 
+"price-sensitive"  means likely to have a significant effect on the price of 
+any securities - not just those of the entity or entities in respect of which 
+one has the knowledge; and "securities" includes shares, debentures, options 
+to subscribe for shares / debentures, depository receipts, futures and CFDs.  
+Once in knowledgeable possession of insider information, the offences are 
+commited if one deals in price-affected securities in relation to  that 
+information, or encourages another to so deal or discloses the information.  
+The offence is punishable by imprisonment and / or fines.
+
+        The offences are highly technical and there are certain defences 
+available.  
+
+The manner in which to try to prevent the internal commission of the offences 
+is to put in place, simply, "established and effective" Chinese Walls between 
+those individuals who would be involved in the Equity Trading facility and 
+others in within the Enron Group who may have such inside information, to 
+prevent the potential flows of Inside Information between those with such 
+information and the Equity Traders in London.  Both I and Slaughter & May 
+feel that potentially replicating in London the Enron Chinese Wall  policy 
+actively followed in Houston could suffice in this respect as it is generally 
+felt that the US requirements should be at least as stringent as those 
+required in the UK.  Alan Aronowitz is in the process of  sending me 
+Houston's policy in this regard for review and upon receipt that policy will 
+be reviewed accordingly.
+
+However, the relevant Chinese Walls would need to be put in place for Insider 
+Dealing purposes between, in my and Slaughters' views, (a) on the one side, 
+the Equity Traders and (b) on the other side, originators and traders, and 
+persons involved in any corporate finance, M&A, Joint Venture, and financing  
+activity.         
+
+Not only would the Chinese Walls need to be implemented, but also they would 
+need to be actively monitored by a Compliance Department in London to ensure 
+that they were being observed and effective.
+
+In addition to the Houston Chinese Wall policy, there should be implemented 
+both a "Watch List" and a "Restricted List" procedure (I understand the 
+latter already exists and would need to be combined with additions to such 
+list in London ) - the Watch List does not actively prevent trading in 
+relevant securities, but is an intermediate step before a stock is placed on 
+the Restricted List: i.e., companies in which Enron is involved in sensitive 
+transactions would be placed on such a list and an internal Compliance 
+Department should then actively monitor for any unusual deals by the Equity 
+Traders (e.g., by volume etc) in stocks of the Companies on  such list.  If 
+any irregular trading activity is then spotted - it could be internally 
+investigated.  Obviously, an internal procedure would need to be established 
+to gather information on sensitive transactions so that they could be placed 
+on the Watch / Restricted Lists as appropriate.
+
+Other Confidential Information
+
+In addition to any specific Insider Information, various Enron Group entities 
+will be party to specific Confidentiality Agreements (or other forms of 
+Agreement, e.g., Master Agreements, containing confidentiality clauses) with 
+third parties, pursuant to which the Enron entities may have confidentiality 
+obligations to those third parties and which may prevent the contracting 
+Enron entities from disclosing certain information to affiliated Enron 
+entities.

@@ -1,0 +1,75 @@
+$2.84 is right, I changed it.
+
+Thanks
+
+Holden-
+
+  Can you look at deal # 702460.1.  This is priced at $2.70 adn all other tranny for hte month is at $2.84.
+  Can you confirm what the price is or if there is a special deal this day?
+
+  Virginia
+
+  I think the OASIS # is 17737
+
+We have the approval from the business unit (Matt Motley) to implement Index Option deal type as such:
+
+Index Option will be a physical option with a strike @ an Index.
+For a BDay option expiry the analysis will work as follows:
+
+The forward position will be valued taking the deal strip hours, these hours
+will be valued against the scalars - the hours in the money compared
+to the forward underlying price will be estimated as exercised. Only the hours
+in the money will be evaluated.  For the day of exercise the hours evaluated will
+be the hours exercised in scheduling. 
+
+Daily the Option Exercise function in Enpower will create an Index Forward Leg
+from the Index Option (expiry will be daily but the price will be hourly) @ a strike of the specified Index.
+
+Liquidation:
+Liquidation for the next day will be calculated using the actual exercised strip against the curve as the mid price.
+The True-up will be index vs curve when the index is published.
+
+This is how we would analyze each hour.  
+The sum of each hour will be the value of the option.
+
+For each hour:
+HE7 = 
+Strike = Forward Price (since Index is not available)
+Underlying = Forward Price * scalar
+Vol = Daily Vol
+Rate = Libor
+Time = same as daily (treated as a daily option for time)
+
+Vo =f(u,s,v,r,t)
+V = Intrinsic + Extrinsic
+
+Matt I need written confirmation regarding the analysis of the new Deal Type "Index Option" for IT to implement.
+
+Index Option will be a physical option with a strike @ an Index.
+For a BDay option expiry the analysis will work as follows:
+
+The forward position will be valued taking the deal strip hours, these hours
+will be valued against the scalars - the hours in the money compared
+to the forward underlying price will be estimated as exercised. Only the hours
+in the money will be evaluated.  For the day of exercise the hours evaluated will
+be the hours exercised in scheduling. 
+
+Buy Call: Estimated Exercised hour will have a price above the mid
+Buy Put: Estimated Exercised hour will have a price below the mid
+
+Daily the Option Exercise function in Enpower will create an Index Forward Leg
+from the Index Option (expiry will be daily but the price will be hourly) @ a strike of the specified Index.
+
+Liquidation:
+Liquidation for the next day will be calculated using the actual exercised strip against the curve as the mid price.
+The True-up will be index vs curve when the index is published.
+
+yes
+
+Update...
+
+The Internal Communications department has not yet released the original video. I don't have an ETA at this time.
+
+I would like to have a feel for how many people are still interested in viewing this meeting. Please send me an email if you are interested in viewing the replay of the All Employee Meeting. I will then communicate with those who are interested. DO NOT select reply to all as it will go to all Calgary and Portland employees.
+
+Regards,

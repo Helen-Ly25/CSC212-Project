@@ -1,0 +1,108 @@
+Content-Transfer-Encoding: quoted-printable
+Date: Wed, 14 Nov 2001 12:43:34 -0600
+http://spyfx.clanpages.com/flash/miniputt.swf
+
+http://www.businessweek.com/magazine/content/01_46/b3757078.htm
+
+the book is ENA-FT-WT-SOCAL.  Answer to question 2 & 3 - yes
+Commodity code NG
+Move deals as of 1/1/02
+Do not understand question number 6 - other side should remain counter party
+PL
+
+Darron,
+
+Please confirm the following:
+1. I can't find the book ENA-WT-SOCAL in Estate database (please provide the CP ID)
+2. Move active Financial Deals from NG-PRICE (CP ID 11360)
+3. Move active Financial Deals from NG-PR-OPT (CP ID 92649)
+4. Commodity code: NG or NGGJ?
+5. Please provide the cutoff date to determine active deals (e.g. instr_end_dt > ? 1-jan-2002?)
+6. Use ENA CP ID 1305 as the other side counterparty?
+
+If I can have all the answers soon then I think the deals move can be completed around 3:00p.m.
+
+Thanks,
+Cecilia
+x53362
+
+Cecilia,
+In addition to moving the deals detailed in my previous email, please move only financial deals with the same counterparties from NG-PR-OPT to ENA-WT-SOCAL.  I realize it's a big list, but how long will the entire process take?  If you have any questions, please let me know.  Thanks.
+
+DG
+
+Attached is a long list of counterparty names to move from NG-PRICE into ENA-WT-SOCAL.  Please move only financial deals only.  Please let me know when this is complete.  Thanks.
+
+DG
+
+ << File: PositiveMTMCounterparties.xls >> 
+
+thanks
+
+DG
+
+Mkt CG - 1418061  
+
+Aruba - 1418057  
+
+Central Transport - 1418060 
+
+1418051  Ontario
+ 
+1418052  Market Mich
+
+1417922   Gulf
+
+1417982  Midcon South
+
+Thanks
+
+>
+>  1. If you take an Oriental person and spin him  around several times,
+does
+> he become disoriented?
+>  2. If people from Poland are called Poles, why aren't people from Holland
+> called Holes?
+> 3. Why do we say something is out of whack? What's a whack?
+> 4. Do infants enjoy infancy as much as adults enjoy adultery?
+> 5. If a pig loses its voice, is it disgruntled?
+>  6. If love is blind, why is lingerie so popular?
+> 7. When someone asks you, "A penny for your thoughts," and you put your
+two
+> cents in, what happens to the other penny?
+> 8. Why is the man who invests all your money called a broker?
+> 9. Why do croutons come in airtight packages? It's just stale bread to
+begin
+> with.
+> 10. When cheese gets its picture taken, what does it say?
+> 11. Why is a person who plays the piano called a pianist but a person who
+> drives a race car not called a racist?
+> 12. Why are a wise man and a wise guy opposites?
+> 13. Why do overlook and oversee mean opposite things?
+> 14. Why isn't the number 11 pronounced onety one?
+> 15. "I am" is reportedly the shortest sentence in the English language.
+> Could it be that "I do" is the longest sentence?
+> 16.If lawyers are disbarred and clergymen defrocked, doesn't it follow
+that
+> electricians can be delighted, musicians denoted, cowboys deranged, models
+> deposed, tree surgeons debarked, and dry cleaners depressed?
+> 17. If Fed Ex and UPS were to merge, would they call it Fed UP?
+> 18. Do Lipton Tea employees take coffee breaks?
+> 19. What hair color do they put on the driver's licenses of bald men?
+> 20. I was thinking about how people seem to read the Bible a whole lot
+more
+> as they get older, then it dawned on me .     they're  cramming for their
+> final exam.
+> 21. I thought about how mothers feed their babies with tiny little spoons
+> and forks so I wondered what do Chinese mothers use?  Toothpicks?
+>  22. Why do they put pictures of criminals up in the Post Office? What are
+> we supposed to do, write to them? Why don't they just put their pictures
+on
+> the postage stamps so the mailmen could look for them while they delivered
+> the mail?
+> 23. If it's true that we are here to help others, then what exactly are
+the
+> others here for?
+>
+>
+>

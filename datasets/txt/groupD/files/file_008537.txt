@@ -1,0 +1,75 @@
+The debit spreads did better this month, primarily because the
+market was so bullish. Our main focus next week is the LU play.
+We already have a profit and will plan to exit early on any bump
+before the earnings. We are also watching FTL for any further
+downward movement and hopefully some new take-over rumors will
+surface. Good Luck!
+******************************************************************
+   - CREDIT SPREAD SUMMARY -
+******************************************************************
+Stock   Pick     Last      Position   Credit  Cost    G/L   Status
+
+AAS     $59.53    $79.50  JAN70C/65C  $0.68  $0.62   $0.06  Closed
+AAPL    $38.00    $41.31  JAN47C/45C  $0.50  $0.25   $0.25  Closed
+AAPL    $41.38    $41.31  FEB35P/37P  $0.87  $1.00  ($0.12)  Open
+AGPH    $48.93    $58.00  JAN40P/35P  $0.43  $0.00   $0.43  Closed
+ALA     $23.19    $24.56  JAN15P/17P  $0.31  $0.00   $0.32  Closed
+AOL    $154.62   $146.50 JAN120P/125P $1.25  $0.00   $1.25  Closed
+ATHM    $80.25   $102.00  JAN65P/70P  $0.38  $0.00   $0.38  Closed
+BMCS    $44.56    $40.06  JAN35P/40P  $0.87  $1.12  ($0.25) Closed
+CMGI   $119.87    $96.38  JAN80P/85P  $0.62  $0.00   $0.62  Closed
+GT      $52.12    $50.00  JAN65C/60C  $0.43  $0.00   $0.43  Closed
+IGEN    $30.62    $34.25  JAN22P/25P  $0.38  $0.00   $0.38  Closed
+MCHP    $39.25    $35.13  JAN30P/35P  $0.50  $0.50   $0.00  Closed
+SDTI    $25.50    $27.50  FEB17P/20P  $0.50  $0.62  ($0.12)  Open
+SRCM    $20.87    $19.75  FEB15P/17P  $0.75  $0.75   $0.00   Open
+VNWK    $35.25    $43.50  JAN25P/30P  $0.50  $0.00   $0.50  Closed
+
+Credit spreads are profitable if both positions remain OTM until
+expiration. The cost-to-close price can be used to compare the
+initial opening credit to the current spread value.
+******************************************************************
+   - CALENDAR SPREAD SUMMARY -
+******************************************************************
+Stock   Pick    Last    Position     Debit   Value    G/L  Status
+
+ATI    $64.93  $83.38 LJAN70/FEB75C  $8.50   $8.00  ($0.50)  Open
+BGP    $23.19  $18.75    FEB25C      $1.38   $0.25  ($1.12)  Open
+CD     $19.93  $20.75 LJAN20/FEB20C  $3.50   $3.62   $0.12   Open
+CPQ    $42.68  $46.63 APR45C/FEB45C  $0.00   $1.62   $1.62   Open
+DIS    $38.00  $36.00 LJAN40/FEB40C  $4.00   $4.00   $0.00   Open
+GM     $71.50  $83.31 MAR70C/FEB75C  $4.50   $4.25  ($0.25)  Open
+NOVL   $18.19  $20.06 MAY17C/FEB20C  $1.12   $2.38   $1.25   Open
+OHXP   $20.06  $18.88    MAY20C      $2.75   $2.50  ($0.25)  Open
+PCS    $21.81  $25.38 MAY22C/FEB25C  $1.50   $3.00   $1.50   Open
+SUNW   $94.50 $100.44 LJAN100/F100C $14.00  $14.00   $0.00   Open
+T      $79.50  $84.25 FEB80C/JAN80C  $2.31   $6.00   $3.68  Closed
+WCOM   $74.25  $75.06    LJAN75     $10.87  $14.38   $3.50   Open
+
+The calendar (or time spread) is profitable if the value of the
+position exceeds the initial debit (or cost-basis) at the end of
+the expiration period for the long position. However, because we
+track the plays based on the current closing cost/value, and some
+of the plays have diagonal positions, the gains will rarely be
+reflected until the play closes. Each month, as we sell a new call
+against the long position, the net cost should decline or position
+value should increase.
+******************************************************************
+    - DEBIT SPREADS -
+******************************************************************
+Stock   Pick     Last      Position   Debit   Value   G/L   Status
+
+AOL    $146.50  $146.50  FEB155C/160C $2.50  $1.87   $0.62   Open
+AOL    $146.50  $146.50  FEB155C/160C $1.50  $1.87   $0.38   Open
+BGP     $23.19  $18.75  JAN22C/JAN25C $1.38  $1.75   $0.38  Closed
+CIEN    $18.68  $18.94  FEB12C/FEB17C $3.50  $3.25  ($0.25)  Open
+FTL     $18.50  $16.69  FEB15C/FEB20C $1.50  $1.62   $0.12   Open
+LEVL    $38.00  $38.63  FEB30C/FEB35C $3.25  $3.50   $0.25   Open
+LIPO    $14.12  $13.88  JAN12C/JAN15C $1.50  $1.50   $0.00  Closed
+LU     $107.87  $110.25 FEB105C/110C  $1.75  $2.50   $0.75   Open
+LUV     $26.06  $26.38  FEB22C/FEB25C $1.25  $1.62   $0.38   Open
+MTRS    $45.88  $44.13  FEB40C/FEB45C $3.25  $5.00   $1.75  Closed
+OXHP    $20.06  $18.88  FEB17C/FEB20C $1.38  $1.12  ($0.25)  Open
+OXHP    $20.06  $18.88  FEB17C/FEB20C $1.00  $1.12   $0.12   Open
+QNTM    $24.87  $26.88  FEB22C/FEB25C $1.25  $1.38   $0.12   Open
+RSLN    $20.68  $20.78  JAN17C/JAN20C $1.75  $2.25   $0.50  Closed

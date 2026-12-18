@@ -1,0 +1,77 @@
+(iv)  The Board of Directors of the corporate to have approved (a once and 
+for all basis is sufficient) the relevant financial limits and the authorised 
+designated officials who can conclude the hedge transactions.
+
+Please note that the derivatives mentioned above concern the hedging of 
+underlying "loan" transactions.  Hence query, e.g., whether a simple currency 
+swap just to hedge exposure in one currency where there is no actual 
+underlying loan has the benefit of any exemption - and if not, query how one 
+obtains the prior approval of the RBI to do this.  This needs to be 
+investigated.  If transactions cannot take advantage of an exemption we shall 
+need to investigate how one obtains the specific approval of the RBI to a 
+transaction.   
+
+Speculative transactions are void:  Please note that transactions entered 
+into for purely speculative reasons would be void pursuant to Section 30 of 
+the Indian Contract Act 1872.  Indian counsel opines that provided the rate 
+or currency derivative transaction is entered into in respect of hedging or 
+protection against an actual underlying then the transaction would be valid. 
+
+Capacity and Authority: It appears that Enron would also have to ensure that 
+the transactions were covered by its objects' clause and similarly that our 
+counterparties' objects' clauses covered the products in which we wish to 
+deal - there is no third party protection against entities dealing outside 
+their capacity.  Furthermore, in relation to authority to enter into 
+transactions, it would appear that we would need to authorise certain Enron 
+officials to enter into specific transactions through Board Resolutions or 
+Powers of Attorney and that we would need to check our counterparties' 
+documentation in this regard.  
+
+Derivatives and Borrowings:  If we were to establish a company in India, we 
+would be subject to the Companies Act 1956 in relation to limitation on the 
+quantum of monies which it could borrow.   Any borrowing in excess of 
+stipulated limits would be required to be sanctioned by the members in the 
+company in general meeting.  Accordingly, in relation to derivatives' 
+transactions incidental to the borrowing of monies in foreign currency, one 
+would need to ensure that the underlying borrowing itself was sanctioned by 
+the members of the company in general meeting. The power to borrow itself, 
+must be exercised by a full meeting of the board of directors. 
+
+Collateral: It would appear that charges taken over collateral provided / 
+received, for example, in relation to obligations under an ISDA Master 
+Agreement where the cash charged was situated outside India, would be legal, 
+valid and binding, as against the liquidator of an Indian counterparty in its 
+insolvency; however, the approval of the RBI to the creation of the charge, 
+pledge or mortgage would be necessary in the first instance.  The due 
+diligence does not state how such approval would be gained nor does the due 
+diligence consider outright transfers of collateral (e.g., under English law) 
+rather than charges over the collateral nor does it deal with collateral 
+situated locally in India;  these issues need to be checked. 
+
+Choice of Law and Arbitration:  It would appear that Indian entities may 
+enter into agreements (e.g., ISDA Masters) governed by New York or US law and 
+it would appear that provisions for arbitration would work.
+
+Insurance business:  Indian counsel opined that interest rate/FX derivative 
+transactions would not be categorised as insurance business in India.
+
+Income Tax:  Please note that if an Enron entity, or a branch of an Enron 
+entity, was set up in India or if Enron appointed an agent there to undertake 
+such business, then any income arising to the Enron entity / branch in India 
+from a derivative transaction would be subject to Indian Income Tax.  Please 
+note however that there are Double Taxation Agreements with USA, UK and 
+Singapore with India.  However, no details of rates of taxation or further 
+explanation of the mechanics of the Double Taxation Agreements are given in 
+the opinion.
+
+Gross-Up Clauses:  Contractual gross-up clauses re withholdings (e.g., the 
+standard gross-up clause in the ISDA Master) would need to be approved by the 
+RBI.  Indian counsel does not state how this is achieved. 
+
+Close-out netting:  Whilst it appears that the netting concept of an ISDA 
+Master Agreement would work according to Indian counsel, the existing due 
+diligence is slightly ambiguous in that it states that an official liquidator 
+or official assignee of an Indian entity would be able to disclaim 
+unprofitable contracts which Indian counsel opines would mean the net sum 
+(e.g., if our Indian counterparty owed us a balance on a close-out against 
+them in their insolvency).  This needs to be revisited with Indian counsel.

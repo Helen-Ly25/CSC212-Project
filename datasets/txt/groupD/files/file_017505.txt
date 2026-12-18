@@ -1,0 +1,94 @@
+Dear Dr. Kaminski:
+
+I am interested in working on a part-time, telecommuting basis
+(roughly the equivalent of 1 to 2 days a week) for about a year or
+two. I can visit as necessary. I am attaching a brief resume.
+
+Is this something that might be of interest to you? Should you have no
+opportunities, can you suggest other groups? I look forward
+to hearing from you.
+
+Regards
+Reddy
+
+Chandrasekhar R. Gukhal
+Assistant Professor of Finance
+S.C.Johnson Graduate School of Management
+Cornell University
+Ithaca NY 14853
+Ph: (607)255-0053
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
+
+ - aaPart-vita.pdf << File: aaPart-vita.pdf >> 
+
+Rakesh,
+
+This is the memo with some additions.
+Major changes are in magenta. 
+
+Please, let's review it one more time.
+
+Vince
+
+ 
+
+Hi Paula,
+
+No, cannot do it tonight. 
+Finishing a few projects.
+
+Vince
+
+Lou just called to see if you are up for dinner downtown tonight at his favorite place?
+
+Vince, I contacted Albanese and you can see here the reply I got from him.
+
+The experiment I could suggest to test the "Convolution VAR" for non-normal variables 
+would be: to generate prices with non-normal log returns and compare VAR based on simulations
+versus "convolution VAR" for chosen non-normal distributions.
+
+The spreadsheet Dr.Albanese attached compares different techniques (Monte-Carlo, Historical, Convolution)
+on real data. The results are different. It is hard to come up to any conclusion after such experiment.
+
+Tanya
+
+Hello Tanya,
+
+our method is meant to be used for non-normal distributions. The assumption
+of independence works out very nicely in my experience. The key point is
+that the kind of principal component analysis we developed is portfolio
+dependent, so we rank directions in risk factor space according to their
+impact to portfolio returns. The agreement with empirical VaR or backtesting
+performance is excellent. I am attaching a test Excel spreadsheet for our
+VaR software library, which includes our fast convolution method together
+with a variety of variance-reduced Montecarlo implementation.
+
+If I can be of further help, don't hesitate to contact me.
+
+best regards, Claudio
+
+> Dear Dr. Albanese,
+> my name is Tanya Tamarchenko. I work at Enron's Corp Research department
+>
+> in Houston. I have a question related to your paper "Fast convolution
+> method for VAR
+> and VAR gradients". I am wondering if you (or anyone else) have applied
+> the "Convolution"
+> or "Analytical" VAR method to non-normal distributions.
+> We can estimate distributions of the marginals using historical time
+> series as you suggest on
+> page 3 of the paper, then we would have to assume independence of
+> marginals and calculate
+> VAR. How different that VAR would be compared to historical VAR based on
+> the same time
+> series of xi?
+>
+> Have you heard of any such experiments?
+>
+> Best regards,
+>
+> Tanya.
+>
+>
+>

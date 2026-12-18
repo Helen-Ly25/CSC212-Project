@@ -1,0 +1,75 @@
+I agree with Dick.
+
+Andy, this is some what short of the ENTERGY restrictions but still much to restrictive to allow effective parking.  TheFIST program has shown that they do not need these schedules until they reach implementation.  The utilities within the MISOare not showing Source and Sink .  They are using there own systems to hide there true S$S.  I do not think we should support this solution even if we can not get it changed.  It will undermind other efforts to eliminate the advance requirement for source and sink.
+
+Yesterday, at the Midwest ISO, we successfully managed to quash the MISO's "at least one source-to-sink reservation" proposal.
+
+MISO has been attempting to figure out a way to do security analysis on transmission reservations, and felt that the Entergy Source/Sink policy was too restrictive, but the policy of not requiring source-to-sink at any point was too relaxed.  Their proposal was that "at least one" reservation on a tag/schedule must have the true source-to-sink; otherwise, the tag/schedule would be denied for improper use.
+
+Representatives from CINergy, Duke, Dynegy, ACES, Ameren and LG&E worked with me to fight this concept, arguing that it was effectively identical to the Entergy Source/Sink policy in almost all cases.  After a meeting and two conference calls, in which the MISO ignored our comments and continually pressed for their option, we finally managed to convince them that it was unacceptable.  
+
+The new policy that MISO is planning to operate under is as follows:
+
+	1.) If, at the time a transaction is tagged/scheduled, the MISO reservation specified accurate source and sink, the tag/schedule will be approved.
+	2.) If, at the time a transaction is tagged/scheduled, the MISO reservation did NOT specify accurate source and sink, but analysis indicates the transaction can flow without compromising reliability, the tag/schedule will be approved
+	3.) If, at the time a transaction is tagged/scheduled, the MISO reservation did NOT specify accurate source and sink, and analysis indicates the transaction cannot flow without compromising reliability (i.e., the transaction will cause or contribute to a constraint), the tag/schedule will be denied
+
+While this is not as unrestrictive as we might want, it allows us a great deal more flexibility that the Entergy Source/Sink barrier while at the same time allaying the MISO's reliability concerns.  Effectively, this allows us to redirect both firm and non-firm at the time of tagging/scheduling without a loss in transmission priority.  Not only will this give us more flexibility within MISO, but the MISO intends to sell it to the Alliance as well under the IRCA.  
+
+This also can give us a cornerstone in proving to the FERC that the Entergy S/S policy is not required for reliability, as other entities are able to meet reliability goals without the stifling limits Entergy claims are necessary.
+
+As an aside, we are also pressing the MISO for a Redirection policy that will allow for "partial" redirects of service on a short term basis (the Separate proposal referenced in the attached document).  This will allow us to accomplish the same goals as the new MISO policy, but reduce the availability risk by allowing us to redirect prior to the time the transaction is tagged/scheduled.  These two proposals, when combined, will allow us for much more flexible uses of transmission without ignoring the reliability mantra providers chant whenever we ask for innovation and change. 
+
+A detailed write-up of the work accomplished is attached.  Proposal 4, Discussion item "Confusing POR/POD Naming," Discussion Item "MISO Proposal  ...time of scheduling," and the Resolutions should be of primary interest to those wishing to see more detail on the directions MISO is heading.
+
+Andy Rodriquez
+Regulatory Affairs - Enron Corp.
+andy.rodriquez@enron.com
+713-345-3771 
+ << File: MISO PPRSG ReviewV4-FINAL.doc >> 
+
+Please review resume.   She comes highly recommended by Paul Racicot.   She is part of the EBS redeployment.
+
+Kevin,
+
+I currently work for Paul Racicot and support his trading organization in the areas of logistics and operations.  Paul asked me to send you a copy of my resume.  I am interested in meeting with you to learn more about Enron's power trading business and to discuss employment opportunities in ENA.
+
+Enclosed in my resume.  I look forward to talking with you. 
+
+Debra
+
+  
+
+The pricing information on the website is fine.  
+
+Please let me know if I can give him full access including the forward curves. 
+
+Rika 
+Rika,
+
+I am working on the Natural Gas derivatives desk. I would like access to all the individual modules in the east power fundamentals website. I particularly need the meta stock historical prices. Mike Symms told me that you were the person to speak to. I would appreciate any help you can give me. If you need a reference, please talk to Harry Arora.
+
+Thanks,
+Andy Zipper
+
+No cash, but yes to the confidentiality agreement.
+
+Just a note to confirm that you are on board with bringing Kelly "Brant" Reves into the group in Realtime.  Don indicated that he discussed it upon my suggestion spoken to Bill Bradford in Credit.   Bill indicated that while Brant rated a "4" he was a solid performer and Don felt based on what he heard that Brant would be a good fit for our group.  Are you comfortable?  Do we need to do a confidentiality agreement with him as we have done with the other internal transfers? And, if yes, do you want to offer any cash with this one as we have done with some of the others?
+
+Does 5:00 work?
+
+I cannot stop by this morning or early afternoon - - does sometime after 4pm work for you?
+
+Let me know.
+
+Jim and Paul know that I am interested in going back to power - - the only issue is when.  I would prefer that you and Jim/Paul agree to a schedule that works for both sides.
+
+Let me know your availability.
+
+Please put on my calender.
+
+5:00 works - - see you then......
+
+Can you please add Rogers to the interview list.   I like Dale as a candidate to run the URM desk.  Given that Jay Lewis has expressed interest in moving into a marketing role under Dave & Janet, we very much need a solid sr. person to run this group.   I understand the West is trying to get one of Jay's people to come to Portland.   Is Dale a candidate to run both groups?
+
+If Jay leaves, we are big time short.

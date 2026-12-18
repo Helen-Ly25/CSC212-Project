@@ -1,0 +1,75 @@
+well, people are in better spirits now that the deal is done.  Too bad
+there's still a bunch of uncertainty as to how we'll integrate the two
+companies.  at least i'm pretty sure that i will keep my job.  so now i
+just need to decide whether i want to keep it.  there's going to be some
+opportunities elsewhere as people leave Enron and join other companies.
+How's Kate doing?  are they worried?  there probably aren't a ton of
+other trading shops in Portand.  At least there are a bunch of other
+shops in Houston for people who get screwed from this deal...
+
+I heard the news.  How are you doing?  
+
+Thanks Kam.
+
+Matt,
+
+You're positions will not show up tonight until we "load" them.  This will be done once your P&L is calculated for the night.  After tonight, your trades will hit immediately after they are executed.
+
+Please call with any questions.
+Kam
+
+3-5781
+
+Kam,
+
+Now I tried msmith18_pc and my trading track simulation book was available to select, but nothing else.
+
+Mat
+
+Kam,
+
+It appears my TDS is linked to Keith's book and not mine.  I don't mind having access to his position, and i actually will probably want it, but the book names probably got confused since his is WT and mine is WC.
+
+Mat
+
+Matt,
+
+You're positions will not show up tonight until we "load" them.  This will be done once your P&L is calculated for the night.  After tonight, your trades will hit immediately after they are executed.
+
+Please call with any questions.
+Kam
+
+3-5781
+
+Kam,
+
+Now I tried msmith18_pc and my trading track simulation book was available to select, but nothing else.
+
+Mat
+
+Thanks.
+
+Matt,
+
+There was a problem with your book on Friday night.  The IT group did not have it ready to calculate so I was unable to report it.  They will have this done today and I will then load your positions into TDS.  As of Friday you were short 30 NYMEX contracts in Dec-01.
+
+Sorry for the delay.
+
+Kam
+x3-5781
+
+Kam,
+
+Hey, there's a nymex sale of 5000 /day Dec at 2.945 that shows up as a changed deal in my P&L from last night.  The deal is a valid sale that I executed, but it does not appear to be valued correctly.  It's valued at $3,096 when nymex was marked at 2.735 so the value should have been $32,550.  I would contact Ashley directly, but I don't know her last name.  Thanks.
+
+Mat
+
+thanks.
+
+http://ebb.wbip.com/queries/point_cap_avail_main.asp
+
+Manual Entry is fixed
+
+Steve,
+
+As I remember the output from your power forecasting model gets stored in the MOD_Load table.  However, that table does not appear have results for California for the scenario ID 25 (New Model).  Does the California data have a different scenario ID?

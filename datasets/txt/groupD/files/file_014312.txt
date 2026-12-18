@@ -1,0 +1,76 @@
+les
+
+Thanks for keeping me up to date. Out of curiosity, do you know why El Paso 
+changed the trade date in the first place?
+
+Kate
+
+Stephanie Piwetz   12/20/2000 01:45 PM
+
+Kate, 
+just fyi, El Paso struck thru our 12/6/00 trade date and placed 12/5/00.  I 
+spoke to Chi, of El Paso and he said the 12/6/00 was okay.  I just made a 
+note on the confirm and sending it to the fileroom to be executed.
+Thanks
+Stephanie
+
+sure thing! thanks for letting me know.
+
+kate
+
+Kerri Thompson@ENRON
+12/20/2000 02:48 PM
+kate, 
+
+the tfs broker was supposed to call me back to check out, but i think he is 
+already gone.  so i will check the deals out in the morning.
+
+kerri
+
+I have changed the following deals to reflect a monthly expiry frequency 
+instead of daily:
+
+483753
+483759
+483765
+483766
+
+Since I don't enter options very often, and have only done daily options 
+before, I'm still getting familiar with all the different parameters of the 
+deals. I'm sorry for the confusion. Thanks for catching that.
+
+Kate
+
+I've heard some mumbling about problems with EES deals, so this doesn't come 
+as much of a surprise. Here's what I've done:
+
+On the first deal, #481619, I'd feel more comfortable if Mike Swerzbin, the 
+trader who did the deal, gave his okay to change the price. I've left a 
+message with him to verify the price, and at the very latest I'll see him 
+tomorrow morning.
+
+Deal #480433 cannot be killed because it contains liquidated strips; however, 
+it looks like Phil Platter, the Short Term California scheduler, has alreday 
+zeroed out the deal. Will this work? Or is there another method by which I 
+can go about killing a deal? (Sorry to ask so many questions, but 90% of our 
+office is already gone for the holidays and quite difficult to get ahold of.)
+
+I've changed #481620. I think the trader just overcompensated for the change 
+back from Daylight Savings Time. I'll remind these guys to always enter PPT 
+for the time zone, to be on the safe side.
+
+I hope this solves at least some of the problems for now. I'll let you know 
+as soon as I talk to Swerzbin tomorrow. Let me know if there's anything else.
+
+Kate
+
+   
+	
+	
+
+Happy Holidays!
+
+We have a few problems with deals with EES.  We have tried to get them 
+straightened out here, but I think it has come to the traders duking it out.  
+Our contact at EES, Judy Dyer has checked these deals with her traders and 
+they won't come around to our way of thinking on these deals.

@@ -1,0 +1,75 @@
+This message is for the designated recipient only and may contain
+privileged or confidential information.  If you have received it in error,
+please notify the sender immediately and delete the original.  Any other
+use of the email by you is prohibited.
+
+FYI.
+PL
+
+	
+	
+
+Please distribute to your book administrators:
+
+If you enter deals with the following entities, please use the TAGG shortname 
+below and Enron entity of ECC:
+
+Counterparty    TAGG shortname
+
+AEC Oil & Gas (any AEC name)  AEC-OIL&GAS
+
+Alberta Energy Co.   AEC-OIL&GAS
+
+Agrium     AGRIUM
+
+Dynegy Canada   DYNEGYCAN
+
+Engage Canada   ENGAGEENECAN
+
+TransCanada    TRANSCANENEFIN
+
+Duke Energy Mkt (Canadian point) DUKEENEMARLTD
+
+Thanks for the help.
+Joe Hunter
+
+Thanks VIc.
+PL
+
+looks good to me.(steve talked to me about him).
+PL
+
+Dawn C Kenne
+01/26/2001 12:18 PM
+Oh man, ouch.   This one hurts.
+
+>
+>
+ - jackson.jpg
+
+	
+	
+
+Phillip,
+The Price Report file will display the information in the same columns as it 
+does on the site, so the format  should be the same.  I don't think it is a 
+problem to get it to the O:/ drive by 2:30.  The price reports will start 
+going to the folder on Monday, February 5.  
+
+To make things easier for now, is there a folder that you already have access 
+to on the O:/ drive that we can have this file sent to everyday?  Please let 
+me know when you get a chance, so we can get that folder name into the 
+scripts.
+
+Thanks.
+Julie
+3-4890
+
+Phillip M Love
+01/23/2001 03:52 PM
+Thanks for your help.  This sounds like a good fit for us.  The only issues I 
+have or need addressed is for this file to have the same name and have the 
+curves in the same cells so that we can just link to the file in our curve 
+file.  The other concern is that the data be there by 2:30 p.m. 
+everyday(prices for the next gas day).  Thanks so much for your help.
+PL

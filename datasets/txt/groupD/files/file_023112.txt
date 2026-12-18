@@ -1,0 +1,77 @@
+The below file shows the results of the two stress test requested.  Under the 
+$7 dollar stress, NYMEX curve was shifted to $7 dollars with all other price 
+curves proportionally shifted.  Under the $9 dollar test, not only were the 
+price curves shifted, but volatilites were stressed as well with NYMEX 
+volatility going to 100% and all other vol locations being raised accordingly.
+
+Key findings include:
+$7 dollar stress only raised VaR by 79%  
+$9 dollar stress raised VaR by 134% 
+
+       
+
+It is interesting to note that with the seven dollar stress, VaR on the 
+financial desk actually decreased.  This would seem to imply that up to the 
+seven dollar strike, the financial desk is long gamma (which overall reduces 
+risk).  But between the seven dollar and nine dollar strike, it appears that 
+the desk becomes short gamma, thereby acceralatering the amount of risk and 
+increasing VaR by 74%.  Does this make sense or is something else happening?
+
+Frank
+
+	
+	
+
+Attached below are the $7 and $9 stresses that were run at the request of 
+Lavo ($7) and Arnold ($9).  I ran the results against the AGG-IV portfolio.
+
+i think it is something we need to do.  please set it up
+
+Caroline Abramo@ENRON
+11/14/2000 11:06 AM
+John- 
+
+What do you think of getting a direct mic from New York to Houston as soon as 
+possible?  We had one at my last employer from NY to London which worked 
+great.  You can tun it on or off but it allows us to communicate without 
+getting on the darn phone - I am sure its a total annoyance to pick us up.
+
+The steno is still a phone to me and its not recorded. 
+
+We could keep it between you and Mike. 
+
+We are getting a few more funds to trade now- some program guys among them 
+who will need quicker execution.  I know you and Per have discussed the idea 
+of them calling you direct but I think, for now, the mic is a better answer.  
+I can sit down with you when I am down there to discuss and give you an 
+update of who we are planning to trade with.
+
+Best Rgds,
+Caroline
+
+Hey freak:
+So we finally had LA type weather here for the past two days.  Highs in the 
+mid-70's.  Beautiful.  Life's just cruising along.  Nothing new.  I put a bid 
+in for a condo in a new mid-rise building going up in West U that they 
+accepted.  If all goes as expected I'll move in next X-Mas.  So are you 
+adjusting to the big city.   Got yourself a big Hollywood actor boyfriend yet?
+John 
+
+It's getting harder and harder to root, root, root for the home team.  
+
+Heather Robertson <hrobertson@hbk.com> on 09/25/2000 06:09:01 PM
+I KNOW!!!  I was even in San Francisco ...!!  How humiliating...
+Apparently, you were not cheering hard enough.
+
+What'd you do to my Cowboys?
+
+Heather Robertson <hrobertson@hbk.com> on 09/01/2000 09:02:04 AM
+
+Just read it...great article!
+
+Have fun in Costa Rica... I hear it is amazing.
+
+The Fortune article is about grassroots change within a company.   It is
+written about the lady who started EOL, but I'm in it a little.   Chief of
+natural gas derivatives...I'm not really sure what that means.  I run the
+Nymex book now but not the floor..just the derivatives desk of five people.

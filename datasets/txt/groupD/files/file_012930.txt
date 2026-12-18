@@ -1,0 +1,74 @@
+HOTEL                 21OCT HOTEL VINTAGE PLAZA
+                      24OCT 422 S.W. BROADWAY
+                            PORTLAND, OR 97205
+                            UNITED STATES OF AMERICA
+                            TELEPHONE: 503 228 1212
+                            FAX: 503 228 3598
+                            TELEX: TLX NONE
+                            CONFIRMATION: 1090489164
+                            REFERENCE: A04A1Y
+                            SINGLE ROOM KING SIZE BED
+                            RATE: THR USD 117.00 PER NIGHT
+                            GUARANTEE GIVEN
+                            RQST NS KING
+         *24* HOUR ADVANCE XCL POLICY AT THE HOTEL VINTAGE PLAZA
+ 
+CONTINENTAL AIRLINES  24OCT PORTLAND OR    HOUSTON TX     300P    905P
+CO 128     Y          WED   PORTLAND INTL  G.BUSH INTERCO
+                                           TERMINAL C
+                            SNACK                         NON STOP
+                            RESERVATION CONFIRMED         4:05 DURATION
+                  AIRCRAFT: BOEING 737-300
+                            SEAT 14F NO SMOKING CONFIRMED SMITH/MATHEW
+D
+ 
+      AIR FARE 1834.42      TAX 147.58          TOTAL USD       
+1982.00
+                                            AIR TOTAL USD       
+1982.00
+ 
+                                        INVOICE TOTAL USD       
+1982.00
+ 
+PAYMENT: CCCA5424180314178838/0104/A803494
+ 
+RESERVATION NUMBER(S)  CO/UJ106D
+ 
+SMITH/MATHEW D                           TICKET:CO/ETKT 005 7035060324
+ 
+CO  FREQUENT FLYER COEG235566
+***********************************************
+THIS IS A TICKETLESS RESERVATION. PLEASE HAVE A
+PICTURE ID AVAILABLE AT THE AIRPORT. THANK YOU
+***********************************************
+                  THANK YOU FOR CALLING VITOL TRAVEL
+
+=====
+Vitol Travel Services
+713 FARGO AVE.
+HOUSTON, TX 77006
+
+713-526-0633 NEW NUMBER
+800 724-7002 24 HOURS
+
+__________________________________________________
+Do You Yahoo!?
+Make a great connection at Yahoo! Personals.
+http://personals.yahoo.com
+
+Yan,
+
+The merged reports look great.  I believe the only orientation changes are to "unmerge" the following six reports:  
+
+31 Keystone Receipts
+15 Questar Pipeline
+40 Rockies Production
+22 West_2
+23 West_3
+25 CIG_WIC
+
+The orientation of the individual reports should be correct.  Thanks.
+
+Mat
+
+PS.  Just a reminder to add the "*" by the title of calculated points.

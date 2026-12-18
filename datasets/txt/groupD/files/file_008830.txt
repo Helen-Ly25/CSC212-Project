@@ -1,0 +1,76 @@
+Mat
+
+   
+
+Where is the file located?
+
+Matt Smith
+03/22/2001 02:33 PM
+Amanda,
+
+Please add add a link called "Plant Outages (portland)", to the Gas 
+Fundamentals website under the Power tab.  The description is as follows:
+
+"Query of Portland's database of plant outages for yesterday and today."
+
+Thanks.
+
+Mat
+
+Amanda,
+
+Yes, it appears that the link you set up works properly, however, I have a 
+slight change.  Please modify the title to read "WSCC Plant Outages 
+(portlant)".  Also add the WSCC to the description.  In addition, please add 
+an additional link under the Power tab called, "Cal Plant Outages (Cal ISO)", 
+with a description of "Daily plant outages posted on the web by the 
+California ISO."  The file will be called "ISO curtailments.xls".  Thanks.
+
+Mat
+
+fyi,
+
+Mat
+
+Ya, it was finalized last thursday night.  this should already be in our 
+forecasts.
+
+Mat
+
+Denver Plachy
+03/26/2001 10:01 AM
+Kern River plans to double their pipeline capacity by 2003. Please forward to 
+others who may be interested. 
+
+Team,
+
+The attached spreadsheet identifies the manual entry points for each 
+pipeline.  Please send me additional points for your respective pipelines and 
+highlight in green.  Make particular note of any information that will be 
+tracked on a schedule other than the standard cycle schedule of the relative 
+pipeline.  The blue highlighted meters already exist in the database.  Where 
+appropriate add the IHS DRN.  If it does not exist, leave blank and the IT 
+group will create an ID using the description provided.  Please let me know 
+if you cannot get this done by the end of the day, since I'd like Hyde to 
+incorporate these first thing tomorrow.  Call me if you have any questions.   
+
+Mat
+
+that's fine.  thanks.
+
+Mat
+
+Justin O'Malley
+03/26/2001 04:15 PM
+Sent by: Justin O'Malley
+I don't know where you wanted to save this file, but  I added a tab for 
+NGPL.  
+
+Justin
+
+Chris,
+
+Here are the additional manual entry meters.  Those highlighted in blue 
+should already be in the database, while green highlighting designates new 
+records.  Those without web DRN numbers need Enron designations which I will 
+leave up to you.  Let me know if you have any questions.

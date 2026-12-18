@@ -1,0 +1,90 @@
+cc:	"Michael Frazier" <mfrazier@enron.com>, "Richard
+	Miller"
+
+<rmiller8@enron.com>, "Maurice Winter"
+<mwinter@enron.com>, "Kenny
+Ha" <kha@enron.com>, "Steven Gullion"
+<sgullion@enron.com>, Stephen
+Walker/TMG/CSC@CSC
+          Subject:	WIP for MV-90 data
+
+Chris-
+To clarify what I meant regarding prioritization:
+CSC handles multiple, often independent, requests from
+ENA as well as EES,
+many
+of which are of the "we need this as soon as possible"
+variety. What they
+want
+from us (not just EES, but Enron as a whole) is a
+prioritization of *all*
+of
+these outstanding requests, not just what our group
+might have asked of
+them.
+Sorry about the confusion,
+* John
+
+          ---------------------------
+
+(Embedded     Enron Energy Services
+image moved
+Frazier/HOU/EES@EES
+          cc:	Richard Miller/HOU/EES@EES, Maurice
+Winter/HOU/EES@EES, Kenny
+
+Ha/HOU/EES@EES, Steven Gullion/HOU/EES@EES
+          Subject:	WIP for MV-90 data
+
+Steve-
+Here's a quick synopsis of what we need:
+Users want actual historical metered data. If they
+can't get the data
+before
+it has been EEV'd (?) by MV-90, they need to know,
+for each value,
+whether it
+is the actual metered amount or an estimated value.
+Users understand that there may be missing data, but
+do not require the
+meta-data detailing this. However, this is with the
+understanding that
+the
+back-fill data will eventually arrive at some later date.
+We want any account- and meter-descriptive data as
+well as the
+associated
+volumetric data.
+A  test file to see what kind of data are available
+and a few
+consecutive
+days worth of data to get a feel for volumes are needed.
+If data is received from 12 - 6 a.m., how soon after
+6 a.m. can we get a
+file?
+Please do not "burn in" this process just yet because
+data and timing
+requirements may change.
+
+Chris-
+With the bullets above, Steve has promised to turn
+around the completed WIP
+by
+COB today or tomorrow morning. Hopefully this will at
+least get the ball
+rolling. It is then up to the business to determine
+whether to proceed and
+how
+to prioritze it. There must be concerted effort from the
+business to
+prioritize
+requests to CSC. Steve gave me Richard Miller's name as
+the EES coordinator
+for
+these requests. Please contact him and let me know what you find out.
+Going forward we MUST establish who is responsible for
+filling these things
+out
+and keeping track of them. I've heard different things
+from different
+people,

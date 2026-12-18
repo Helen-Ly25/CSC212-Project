@@ -1,0 +1,74 @@
+Anyway, enough of that. She and I have reached an understanding that just 
+because we're roommates does not mean we have to be friends. We've never been 
+good at that anyhow. In other news, we had an amazing housewarming party. I 
+really wish you could have been there. Molly and I didn't know 90 percent of 
+the people there, which is a good thing because it meant they were all 
+interesting, successful, gracious and cute. I think there were about four 
+girls there - you could tell who planned the party. Sadly, no love 
+connections were made that evening, but I've decided that's my new M.O. - 
+keep 'em guessing. My friend Michael from Maui who now lives in Seattle came 
+down with his friend Jordan who happens to be hot and writing an article for 
+Food & Wine magazine. Very interesting guy, but potentially in the closet, so 
+I'm keeping my distance. But they invited me up to Seattle next weekend for a 
+five-course meal and $100 bottles of wine at some Microsoft dude's mansion. 
+Definitely sounds like my crowd. Should I wear my dirty jeans or my clean 
+jeans?
+
+I've got my eye on flights to Denver, but right now it's looking like the end 
+of March before I can scrape up that kind of cash. Amber on the other hand 
+will be there five times before that because some psycho over there keeps 
+buying her tickets. That's fair for ya.
+
+Okay, that's all I can do for now, but call me tonight and we'll do the rumor 
+mill justice. Take care and hang in there - we'll be booting a roommate soon 
+if you feel like coming back to Portland.
+
+Kate
+503-288-6546
+
+Whoo-hooo!
+
+Evelyn Metoyer@ENRON
+02/21/2001 02:16 PM
+Amerex West Checkout 
+No errors- Clean Checkout
+
+Prebon West Checkout
+No errors-Clean Checkout
+
+Bloomberg Checkout
+No errors-Clean Checkout
+
+Thanks!!
+
+I'd like to inquire about the Dow Jones index price database currently being 
+maintained by the Fundamentals group. It's come to my attention - by virtue 
+of the fact that I receive the Dow Jones data each afternoon - that several 
+people are interested in having access to those figures. I've had requests 
+from mid-marketing, trading, and scheduling, and am working with IT to put 
+the NP-15 and SP-15 data online. Cara Semperger, in particular, relies on the 
+index prices in order to run one of her reports.
+
+I'm wondering if it  would be possible to give these people access to your 
+database, or maybe if your group would benefit from the data I receive. Your 
+spreadsheet looks like a compilation of the documents I receive from Dow 
+Jones, and one might be more useful for an individual or group than the 
+other. I don't have a preference either way - I'm more than happy to compile 
+the reports in a separate folder. Please let me know what works best for you. 
+(I sit in the middle of the room between Tracy Ngo and Val Sabo.)
+
+Thanks,
+Kate
+
+Here's what I heard back from Tim. Do you want me to go ahead and save the 
+Dow Jones data to a shareable file in the meantime?
+
+Kate
+TIM HEIZENRADER
+02/21/2001 05:32 PM
+I'm not exactly sure where the spreadsheet on our site comes from. Our 
+preference is to keep everything in our SQL Server database, and many of the 
+people that you mentioned have read access to that. When Julie Sarnowski gets 
+back from vacation next week, let's talk about uploading these data to the 
+server and providing a central facility for the floor.
+Tim

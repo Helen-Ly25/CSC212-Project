@@ -1,0 +1,75 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>154</OMNICalendarEntryID>
+        <OMNICreatedDate>8/28/2000 1:54:49 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>08/30/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>08/30/2000 08:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>08/30/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Exercise Entergy $50 monthly calls</OMNISubject>
+        <OMNIEndDateTime>08/30/2000 08:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/30/2000 08:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>08/30/2000 08:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>155</OMNICalendarEntryID>
+        <OMNICreatedDate>8/28/2000 1:25:02 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIEndDateTime>08/30/2000 10:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/30/2000 10:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Chris Dorland - East Power Overview</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>08/30/2000 09:00:00 AM</OMNIOriginalDateTime>
+        <OMNICalendarDateTime>08/30/2000 08:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDateTime>08/30/2000 08:30:00 AM</OMNIStartDateTime>
+        <OMNIStartDate>08/30/2000 08:30:00 AM</OMNIStartDate>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>08/28/2000 01:25:30 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>156</OMNICalendarEntryID>
+        <OMNICreatedDate>8/25/2000 10:36:12 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>08/30/2000 02:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/30/2000 02:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/30/2000 02:00:00 PM</OMNIStartDateTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Exercise - MET Center</OMNISubject>
+        <OMNIEndDateTime>08/30/2000 03:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/30/2000 03:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIOrgEntityNumber>0</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>08/30/2000 02:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>08/25/2000 10:41:03 AM;08/25/2000 10:41:03 AM;08/25/2000 10:41:03 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

@@ -1,0 +1,73 @@
+This sounds like a good candidate for a waiver application to FERC.  If we 
+can save the $60,000/yr, it would be worth asking FERC for authority to 
+simply use an ET&S market services person to administer the farm tap sales 
+from time to time, without any functional separation or other junk.  We could 
+even list the specific sales contracts we have so FERC would be comfortable 
+that we are not going to expand the business.  The NN situation was different 
+(I think) because NN had formally notified FERC that it was discontinuing use 
+of its sales rate schedule.  Would TW use the FTS-2 rate schedule?  We have 
+never formally discontinued the TW sales function, right?   What do you guys 
+think about the likelihood that FERC would approve such a waiver?  Has it 
+ever approved similar small-volume waivers?  DF   
+
+   
+	
+	
+
+I've been asked to look into whether TW may administer its farm tap sales 
+contracts directly or whether we need to continue to use AmGas.  TW no longer 
+has any gas purchase contracts, just a handful of sales contracts to persons 
+who granted rights of way to TW.  Many of these parties don't even buy gas on 
+a regular basis, but they still have the contractual right to do so.  We pay 
+AmGas around $60,000/year to administer the contracts.  The AmGas contract is 
+terminable on 30 days notice.
+
+I know that last year NNG re-established its pipeline sales division to make 
+occasional gas sales and for other economic reasons (i.e. the base gas 
+deal).  Do you think it would be worthwhile for TW to do the same?  Looks 
+like NNG had an easy time getting its filing approved, but would like to hear 
+from you what all was involved behind the scenes -- in other words, was it as 
+easy as it looked?  
+
+Another idea that Maria suggested would be to apply to the Commission to 
+waive the Section 284.286 requirements in this instance since the remaining 
+sales contracts are so few and insignificant. 
+
+Your comments would be most appreciated!
+
+Here's the answer to your question regarding 28.  The depth and complexity 
+are overwhelming.
+
+Thank you.
+
+Nick
+
+nice.
+
+Can you guys book a few deals this way in the test environment.  They are 
+testing to see if they are able to generate an accurate confirm this way.  
+Thanks for your help!!!
+
+JG
+Bob Bowen
+04/14/2000 01:30 PM
+As per our discussion of this a.m., ENA IT has a "program fix" in Stage which 
+will handle 
+the generation of confirmations for Gas Daily swaps that may be booked as two 
+legs in the
+future.  This change effects both TAGG - Deal Capture and TAGG - Deal 
+Clearing.
+
+In order to be ready for the commercial people in case they use the two 
+legged Gas Daily
+deal, I am requesting that your Gas Daily team input maybe 20-25 deals in 
+TAGG - Deal
+Capture using the new guidelines.  Ron Nolte has outlined below how the input 
+process 
+should be handled for these types of deals.
+
+I will be out of the office Monday and Tuesday of next week so I am 
+requesting that the Gas 
+Daily team have these deals in by next Wednesday.
+
+Thanks for your help.

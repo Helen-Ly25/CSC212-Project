@@ -1,0 +1,75 @@
+Kara D. aka the lone ranger at CES
+
+Effective immediately we are changing the way we handle deliveries to 
+Oglethorpe on Transco.
+
+Current Process
+ENA sales gas to Oglethorpe at St 85
+ENA buys gas from EPMI (deal 318335) at St 85 at Gas Daily
+ENA sells gas back to EPMI at Doyle Plant at Gas Daily plus variable cost.
+
+New Process
+ENA sells gas to Oglethorpe at St 85 (deal 329314, baseload deal  and deal 
+318423, gas daily deal)
+ENA does an exchange buy (deal 338732) at St 85.  Curretly, this volume will 
+match the sale to Oglethorpe at St 85
+ENA does an exchange sell (deal 338735), volume on this deal will be the 
+amount on deal 338732 less Z4 to Z4 fuel.
+
+FYI    I requested fuel waivers from Canajoharie to Trco-Leidy for Aug and 
+CNG said no.  I think they will still have the waivers to most of the 
+citygates though.
+
+Read below, are you interested?
+James T Javins@EES
+07/20/2000 12:16 PM
+Chris:
+
+Milton Beattie called me about this, and on the second call, he said this was 
+currently being utilized by ENA via the Columbia Energy acquisition.  If ENA 
+still wants this, could you have the appropriate party call Milton Beattie at 
+the number below.
+
+Jim
+James T Javins
+07/13/2000 03:35 PM
+Willard Kinzer, via his wholly owned LDC Belfry Gas, has 142/day of firm 
+transport available on 8/1/2000 for one year, which delivers into TCO.  He 
+has released and sold this in the past, as he has his own supply that he uses 
+to feed his Belfry Gas market.  (Kinzer is the largest independent producer 
+in Kentucky, with about 18,000/day).
+
+His agent, Milton Beattie, would like to know if we want to bid on this small 
+piece of firm transport.  He  can be reached at 1-606-679-8812.
+
+Call me or him if interested, and either way, please let me know.
+
+Jim
+
+FYI    The 4,000 the East Desk bought from Ontario for tomorrow will probably 
+get constrained but we wanted to try it. 
+
+I changed the rate on transport usage deal 227992 from $.27 to .32.  Impact 
+will be ($18,400)
+
+I need your help  changing the curve formula - please.
+
+I'll give you a call in the morning around 8:15 am.
+
+Later Buddy.
+
+Chat with Alan at EES, I bet its the same escript you currently use.   This 
+might be one of those "let me get Alan to help me for a free lunch" things.
+
+Angie Zeman@ENRON
+07/19/2000 09:46 AM
+Should I have this software installed???  
+
+kdestep@columbiaenergygroup.com on 07/19/2000 09:06:47 AM
+PNG and EOH have their own EBBs but they use the same Escript software.
+You have to log in through PNGaltra and EOHaltra once you click into Escript.
+If you don't see them they probably aren't installed.
+If not maybe you could walk me through how to do it?
+
+Angie.Zeman@enron.com on 07/19/2000 10:03:20 AM
+Please respond to Angie.Zeman@enron.com

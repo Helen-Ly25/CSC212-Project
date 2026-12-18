@@ -1,0 +1,76 @@
+Julia Murray
+	05/24/2001 06:28 PM
+		 
+fyi
+
+Julia Heintz Murray
+Managing Director and General Counsel
+Enron Wholesale Services
+Enron Industrial Markets LLC
+1400 Smith Street, EB3838
+Houston, TX  77002
+(713) 853-4794
+Fax:  (713) 646-3393
+julia.murray@enron.com
+
+	"Ireland, Emory" <eireland@foleylaw.com>
+	Sent by: "Steiner, Judith A." <JSteiner@foleylaw.com>
+	05/24/2001 11:36 AM
+		 
+ - 1014549_1.DOC
+
+approved
+	Cheryl Nelson@ENRON
+	Sent by: Cheryl Nelson@ENRON
+	05/25/2001 03:31 PM
+		 
+Hi Mark, at Taffy's suggestion, I am writing to request a Flat Computer 
+Screen.  (I have an old model).  If you approve, please confirm by email and 
+we can forward the approval to Jeanette.
+
+Thanx.
+
+Cheryl Nelson
+Senior Counsel
+EB3816
+(713) 345-4693
+http://gss.enron.com/
+
+My mistake in raising the issue - Peter Sceats is with the broker in London 
+who arranged the trade.
+
+Is this one OK as well?
+	Chris Walker/ENRON@enronXgate
+	05/24/2001 04:18 PM
+		 
+Please approve the following product type in Data Manager after 11:00 A.M.  
+Attached are the GTC and long description.
+
+CAN Newsprint Phy
+
+CAN Newsprnt Phy 48.8 gm East Canada     Jul01           CAD/Mt
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+	Mark Taylor
+	02/23/2001 02:02 PM
+		 
+Subj. test
+
+Julia sent me a copy of your memo following up on one of the questions asked 
+at the session earlier this week.  I would like to ask a follow-up question:

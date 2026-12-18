@@ -1,0 +1,74 @@
+We will have to change the links to the NGP&L and anything else that links to files in Netco.  Let me know this morning if that will be a major problem for anyone.
+
+Thanks
+
+Z,
+
+Attached are the files that need to be copied for the Netco files.
+
+ 
+I will get you the list of curves tomorrow and you should talk to Louise for a list of the Netco traders.
+
+Thanks
+
+Kam
+
+We all need to sit down again.
+
+Then who is my strongest person? I do not know anything about Kristen. I prefer at least one aggressive person on the desk, Monte and Ashley are kind of shy.
+
+Scott,  
+
+I really think that Melissa would be able to handle Storey better than Kristen.  I think we should keep her on Central and let you take Kristen on the East.
+
+Are you ok with that?
+
+KK
+
+Ashely,
+
+I noticed that there isn't a wacog being used in your P&L.  Currently it is taking the UA4 volume and multiplying it by $0, it needs to have a dollar value in cell M83 on the physical tab.
+
+Thanks
+
+Ok, once that is done, we need to set up the RMS access query to extract the new VaR and dump it in the positions by trader spreadsheet.
+
+KK
+
+No, they are not.  Risktrac DB not set up for NETCO.  Jeff just talked to me.  He wants it all done by Friday.  Will do.  Just can't take excuses anymore from idiots and need to go around them.
+
+Do you know if all of our books are set up and ready to go in risktrac, ready to report VaR?  
+
+KK
+
+Do you know if all of our books are set up and ready to go in risktrac, ready to report VaR?  
+
+KK
+
+Thank you.
+ 
+
+Kam,
+ 
+Here's an example of the file we use to reconcile one book from the DPR to G/L.  If you need me to walk someone through this, just let me know.
+ 
+thanks
+ 
+ 
+Tracy Irvin
+
+Scott,  
+
+I really think that Melissa would be able to handle Storey better than Kristen.  I think we should keep her on Central and let you take Kristen on the East.
+
+Are you ok with that?
+
+KK
+
+Brian,
+
+In an effort to keep things consistent at UBS we have tried to perfect a roll spreadsheet that all regions should use.  We added extra rolls so we should never have to add rolls.  We have saved copies for our new P&L's in O:erms\erms_adm\netco\2002\0102\Regions0102 (this will be out new regions file until further notice.  
+
+Can you copy one of those files and use that as your new P&L's?  Let me know if you see a problem in doing that.  We are trying to start linking up all new P&L's to the DPR, can you save yours out to that file when you are ready.  
+
+Thanks

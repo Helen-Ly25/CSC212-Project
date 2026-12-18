@@ -1,0 +1,80 @@
+1 user of accumap
+
+ I'll look into the other issues, I just thought that you may know who may be handling it, we may just do it directly from Calgary
+
+John:
+
+I have not found anyone who was trying to renew these contracts.  I am meeting with IHS on Thursday so I will make sure we add Accumap.  How many user of Accumap will you need?  I will forward the cost to you prior to sending the contracts to UBS.  
+
+Do you know who managed the contracts with NOVA, Power Pool of Alberta, OASIS or ESBI so that I can gather contact information and begin the contract management of these applications.
+
+Thanks,
+
+Danielle  
+
+I have no knowledge of anyone looking into the resources listed.
+
+Chris
+
+Chris / Lloyd:
+
+To answer John's question do you know if anyone is looking into NOVA, Power Pool of Alberta, OASIS, or ESBI ? 
+
+Thanks,
+
+Danielle
+
+Danielle, in general we need everything that Houston gets in addition to the info that is listed as Calgary on your spreadsheet.  One information source in not listed on your sheet.
+
+IHS Accumap		Priority 2	Contact: Carmen (403) 770-4503 phone, (403) 874-4218 cell
+
+Can you tell me if anyone in Houston is working on setting up accounts with NOVA, Power Pool of Alberta, OASIS, ESBI?  These are gas and power related entities that we have to have accounts with the schedule physical gas and electricity.
+
+John:
+
+Here are the contracts we are currently creating with UBS.  Please verify that we have not missed any applications/publications or subscriptions.  
+
+Highlight in Red the systems you will need and mark the priority from 1-5,  1 being critical.
+
+Thank you,
+
+Danielle 
+
+ << File: md.xls >>   
+
+Offer price is $61.50
+Hi John;
+
+I have a commitment (signed application) from the client to contract for power from Enron Direct. I now need to fix the price with you. I had given the attached spreadsheet to Jason last week and the load following ratio was calculated at 1.12 to the flat block pricing. 
+
+The power flow date is July 20, 2001 and ends at 0:00 A.M. on August 1, 2002.
+
+The data on the spreadsheet is the notional quantity of power in kW, for each day, by hour ending, by month. 
+
+Total annual consumption is 3,778,235 kW.
+
+Normally I would get Jason or Shawn to give me the price but I understand they are out of the office for the afternoon.
+
+Please advise me if you need anything else.
+
+Thanks,
+Mark Dickin.
+
+  << File: Capri-Trading Price July 11.xls >> 
+
+Dear Participants:
+
+I'm writing to provide you with an update on our progress to launch the
+Automated Dispatch and Messaging System, or 'ADaMS' for short. In my May 25
+note I outlined the efficiency benefits of the new system, and attached a
+copy of our tentative implementation schedule.
+
+Since then, we've been busy testing the product to make sure it meets the
+Power Pool's standards for quality, and the expectations of our
+participants. And to be frank, at this point in time it doesn't quite
+measure up. We feel we'd be jeopardizing the quality of the product to meet
+the timeline. And that's not the way we do business. Instead, we've decided
+to shift the launch to early September 2001. The change will also provide
+additional time for participants to prepare, especially during the summer
+holiday season, and allow for more one-on-one training with individual
+participants as requested.

@@ -1,0 +1,111 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>199</OMNICalendarEntryID>
+        <OMNICreatedDate>9/25/2000 2:29:20 PM</OMNICreatedDate>
+        <OMNIStartDateTime>09/25/2000 02:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/25/2000 03:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>09/25/2000 03:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>09/25/2000 02:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>09/25/2000 03:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/J. Lavorato, D. Dalaney, J. Dietrich (Lavo office)</OMNISubject>
+        <OMNIStartDate>09/25/2000 02:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>09/25/2000 02:30:00 PM-09/25/2000 03:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>09/25/2000 02:30:16 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>200</OMNICalendarEntryID>
+        <OMNICreatedDate>9/21/2000 1:47:48 PM</OMNICreatedDate>
+        <OMNIStartDateTime>09/26/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/26/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>09/26/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>09/26/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>09/26/2000 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject> (Imperative) Mtg. w/Sager and Bob Madden reg TVA  rm 3125</OMNISubject>
+        <OMNIStartDate>09/26/2000 10:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>09/26/2000 10:00:00 AM-09/26/2000 11:00:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>09/21/2000 01:48:22 PM;09/21/2000 01:48:23 PM;09/21/2000 01:49:01 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>201</OMNICalendarEntryID>
+        <OMNICreatedDate>9/22/2000 12:23:46 PM</OMNICreatedDate>
+        <OMNIStartDateTime>09/26/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/26/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>09/26/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIAPPTUNID>68B718A55D8ED1D786256962005F8F83</OMNIAPPTUNID>
+        <OMNIREQUIREDATTENDEES>CN=George Hopley/OU=HOU/O=ECT@ect;CN=Lloyd Will/OU=HOU/O=ECT@ECT</OMNIREQUIREDATTENDEES>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>09/26/2000 01:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Will and Hopley reg Fundamentals Project Review rm 3125</OMNISubject>
+        <OMNITimeRange>09/26/2000 01:00:00 PM-09/26/2000 02:00:00 PM</OMNITimeRange>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNIBody></OMNIBody>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIPostedDate>09/22/2000 12:24:52 PM</OMNIPostedDate>
+        <OMNIRecipients>CN=George Hopley/OU=HOU/O=ECT@ect;CN=Lloyd Will/OU=HOU/O=ECT@ECT</OMNIRecipients>
+        <OMNIStartDate>09/26/2000 01:00:00 PM</OMNIStartDate>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNICalendarDateTime>09/26/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIOPTIONALATTENDEES></OMNIOPTIONALATTENDEES>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>

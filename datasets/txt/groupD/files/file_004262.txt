@@ -1,0 +1,75 @@
+ds
+I received a call from Ben Tanner saying that 2 discrete points have been discovered to not be working at Griffith Power Plant (Citizens).
+
+CITZ.1001	General Alarm 2" Rotary Meters
+CITZ.1002	General Station Alarm
+
+They are working to see what is going on and will let us know when they are working.
+
+Also, George Marshall found out that the Accums for the 2" runs on both the TW and El Paso side do not appear to be resetting at gas day.  Calls have been place to Citizens to follow up on this.
+
+Let me know if you have any questions,
+
+Angela
+
+ 
+
+ <<Southpoint Gas Model.xls>>
+
+Lisa Reichel
+Mgr., Corporate Risk Management
+Calpine Corporation
+700 Louisiana Street, Suite 2700
+Houston, Texas  77002
+713-830-8841 Direct
+713-830-8749 Fax
+
+ - Southpoint Gas Model.xls 
+
+It's the same as the name, but with no spaces.
+
+	DL-ETSGasControllers@enron.com
+
+Please send us a test case. 
+
+Thanks DS
+ 
+
+fyi
+
+ds
+
+Griffith Energy will be off line until approx. 18 July.
+Please share this with your staff.
+
+David A. Bowers
+Primesouth, Inc.
+www.griffithenergyproject.com
+
+ <<Southpoint Gas Model.xls>>
+Lisa Reichel
+Mgr., Corporate Risk Management
+Calpine Corporation
+700 Louisiana Street, Suite 2700
+Houston, Texas  77002
+713-830-8841 Direct
+713-830-8749 Fax
+
+ - Southpoint Gas Model.xls 
+
+fyi
+
+ds
+
+Griffith Energy will be off line until approx. 18 July.
+Please share this with your staff.
+
+David A. Bowers
+Primesouth, Inc.
+www.griffithenergyproject.com
+
+This is the error I got when trying to update capacity.  This was done in model office.
+
+ 
+
+<Embedded Picture (Device Independent Bitmap)>

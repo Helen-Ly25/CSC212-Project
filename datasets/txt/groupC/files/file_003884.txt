@@ -1,0 +1,77 @@
+1)  Rule 10b-5.  When Enron enters into a derivative, it must be sure it
+does
+not have undisclosed
+material inside information regarding its affairs.  It is my understanding
+that the traders are
+supposed to check with Rex Rogers on the issue of whether Enron possesses
+such information.
+Although it could discharge its obligations under Rule 10b-5 by disclosing
+the information to the
+counterparty, that would probably be unacceptable since the counterparty
+would then be in
+possession of material inside information and could not engage in a market
+transaction to hedge.
+Thus, each time it enters into an equity derivative in its own stock, Enron
+must be confident that
+the public has available to it all material information regarding Enron.
+
+2)  Rule 10b-18.  This rule permits issuers and persons acting in concert
+with issuers to repurchase
+the issuer=01,s  shares under a =01&safe harbor=018 that says in effect tha=
+t if
+purchases are made pursuant
+to the rule they won=01,t be deemed to be manipulative by reason of the tim=
+ing
+and amounts of the
+bids or purchases.  It is typical for an issuer to require its counterparty
+to make purchases
+pursuant to the rule.  Sometimes this is a contractual undertaking in the
+confirmation, and in
+some cases the issuer will simply obtain an oral commitment from the
+counterparty to engage in
+its hedges pursuant to the rule.  Obviously, it is better to have it in
+writing.
+
+3)  Registration of Sales.  If Enron decides to net share settle and issues
+shares to the counterparty,
+those are obviously restricted securities that cannot be sold by the
+counterparty in the absence of a
+registration statement.  But what about the resales by the issuer when it
+unwinds its hedge that it
+has put on by buying shares in the open market?  Are those sales
+attributable
+to the issuer so
+therefore required to be registered?  I have seen lots of counterparties,
+based on advice of their
+law firms, take different positions on this:
+
+a)  Some counterparties say that they want registration rights covering
+resales of shares
+purchased in the open market to hedge a derivative with the issuer.  If the
+economics of
+the derivative are determined based on the net proceeds from the sales, it=
+=01,s
+
+a more
+difficult case because the issuer itself is realizing benefits and
+detriments
+from the sales.
+b)  Some counterparties say they want registration rights covering resales
+of
+shares
+purchased in the open market to hedge a derivative with the issuer only if
+there is a
+strong correlation at the onset of the contract between the terms of the
+derivative and the
+hedge.  It it=01,s a total return swap, for example, there will be a 1:1
+correspondence (i.e.
+the economics will tell you that the counterparty will buy 100% of the
+shares
+covered by
+the swap immediately upon entering into the swap); but if it=01,s something
+like
+a collar
+with divergent strike prices and involves dynamic hedging where it=01,s not
+clear whether
+and to what extent the counterparty will make purchases or sales in the ope=
+n

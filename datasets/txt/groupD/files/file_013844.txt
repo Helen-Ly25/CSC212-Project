@@ -1,0 +1,77 @@
+I show five fixed for float swaps done for September Production.  The deal 
+numbers and prices follow:
+
+   Deal #                 Vol         Swap Px           Resulting Customer Px
+ES5823.20        5,000/d        $2.21                          $2.10
+ES5823.21        5,000/d        $2.21                          $2.10
+ES5823.30        10,000/d      $2.7475                     $2.5975
+EW2883.1         10,000/d       $2.265                       $2.155
+EW5406.1          5,000/d       $2.35                          
+$2.15                          
+
+Let me know if this clears everything up.
+
+Eric
+x3-0977
+
+   
+
+Eric, 
+
+Can you please help per Stephanie's note below.  The audit record shows that 
+you changed the tiered pricing on this Cabot deal for 9/99.  Both Stephanie 
+and myself thought that Cabot and HPL were in agreement on these prices for 
+September.  Can you provide insight into why the tiers were changed for this 
+month?
+
+Thank you,
+Melissa
+	
+	
+
+Melissa, 
+
+Someone has changed one of the price tiers on Cabot for 9/99 production.  Due 
+to the price change, it is now showing that I need to take a credit of $ 
+52,996.72 from Cabot.  Is this correct or not????  I thought we had figured 
+the pricing out for 9/99 and Cabot had also agreed.  Please let me know if 
+the price change is correct or not, and if I need to take this credit from 
+Cabot.  See below the change that was made in Sitara and I am also showing 
+what we paid versus what is now showing up in the system.
+
+Original payment ( per your email below )
+
+          0  -  10,000  $2.1000
+10,001  -  20,000  $2.1550
+20,001  -  30,000  $2.5975
+30,001  +  $2.7100
+
+Change that has been made in system
+
+          0  -  10,000  $2.1000
+10,001  -  20,000  $2.1550
+20,001  -  30,000  $2.5975
+30,001  -  35,000  $2.1500
+35,001  -  50,000  $2.7100
+
+   
+
+Shawna, 
+
+Per my voice mail, please add the following confirmations in addition to the 
+items you are sending to Cabot:
+
+ Period of Delivery:  September 1999
+ Price:    $2.7475
+ Flexible Pricing Volume:  10,000/d
+ Date Agreed:   8/9/99
+
+ Period of Delivery:  November 1999
+ Price:    $2.925
+ Flexible Pricing Volume:  5,000/d
+ Date Agreed:   10/13/99
+
+ Period of Delivery:  November 1999
+ Price:    $2.9325
+ Flexible Pricing Volume:  10,000/d
+ Date Agreed:   10/13/99

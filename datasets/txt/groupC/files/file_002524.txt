@@ -1,0 +1,77 @@
+1.  On every future trade you do, tell the trader taking the position (i.e LT 
+NW, ST CA, etc.) that you should be identified as the trader.  By doing this, 
+you will be responsible for making sure the deal is confirmed properly.  
+Otherwise, they are responsible for the accuracy of the Confirm.  
+2.  I will be sent a copy of all MM group confirms from Houston and will be 
+putting them into a Master MM Confirms notebook.  When received, I will 
+indicate to you that it is here and you will be responsible for checking it 
+and making sure it is accurate.  An accurate confirm generally means the deal 
+was entered correctly into EnPower.
+3.  For all existing deals that you think should be included in this notebook 
+because they are a little hairy and you want to make sure your hands are 
+clean with respect to an accurate confirm, please make sure I get a copy as 
+soon as possible.
+
+Thanks
+
+Chris
+
+When you guys do loss return deals like this one with PGE, could you include 
+a note in the comments section regarding the zero price and "no confirm" 
+status? The Confirms group in Houston has requested some kind of comment in 
+these deals so they don't try to track down a price or confirm the deal.
+
+Thanks,
+Kate
+
+Would you let me know when you might have a minute today, or sometime this 
+week, to go over the EES spreadsheet with me? I want to understand how the 
+Real Time group uses this data so I can depict it more accurately and avoid 
+making errors.
+
+Thanks,
+Kate
+
+Thanks!
+
+This has been changed.
+
+Kerri Thompson@ENRON
+11/16/2000 01:53 PM
+460524
+dianna
+
+broker has 230.00
+
+Please note slight changes in volumes at SP-15 on 2/5 and 2/22. Cuts were 
+made to generation on these days, and deals were changed in EnPower, but this 
+spreadsheet was not updated. Sorry for the delay....
+
+Kate
+
+Spreadsheet has been updated and sent to Neil Bresnan, Daniel Kang, and 
+Jubran Whalan at EES. Thanks for your help on this.
+
+Kate
+
+Mark Confer
+03/05/2001 09:03 AM
+Kate, I am checking out EES February deals with Brocklyn Couch and problems 
+were noted on two deals 512775.1 on the 5th & 527967.1 on the 22nd.
+
+EES was not agreeing to what we (Enron Power) has in Enpower.  Per Phil 
+Platter our numbers are correct and the worksheet needs to be updated to 
+reflect Enpower.
+
+EES stated they will adjust their numbers once they get an updated sheet. 
+Thanks,
+
+Mark 
+
+Energy type is Firm in EnPower - is this correct? Counterparty seems to 
+disagree. Please let me know when you get a chance.
+
+Kate
+Kate, could you ask Tom if this transaction is suppose to be Firm in Enpower. 
+Their confirmation says Non-Firm, Transmission Contingent. Could you ask him 
+which is correct?

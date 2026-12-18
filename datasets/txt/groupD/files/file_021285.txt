@@ -1,0 +1,111 @@
+| APR   |  62.00  |  +0.00  |  58.00  |  +0.00  |
+| MAY   |  62.00  |  +0.00  |  58.00  |  +0.00  |
+| JUN   |  62.00  |  +0.00  |  78.00  |  +0.00  |
+| Month | Entergy | Change  | Cinergy | Change  |
+| JUL   |  84.75  |  -1.75  |  77.25  |  -2.00  |
+| AUG   |  79.00  |  -1.50  |  70.25  |  -0.75  |
+| SEP   |  41.90  |  -0.85  |  36.55  |  -0.55  |
+| OCT   |  36.95  |  -0.55  |  34.65  |  -0.40  |
+| NOV   |  36.95  |  -0.55  |  34.65  |  -0.40  |
+| DEC   |  36.95  |  -0.55  |  34.65  |  -0.40  |
+| JAN   |  39.00  |  -0.50  |  37.50  |  -0.75  |
+| FEB   |  39.00  |  -0.50  |  37.50  |  -0.75  |
+| MAR   |  35.75  |  -0.50  |  35.00  |  -0.25  |
+| APR   |  35.75  |  -0.50  |  35.00  |  -0.25  |
+| MAY   |  41.00  |  -0.50  |  39.25  |  +0.25  |
+| JUN   |  52.00  |  +1.25  |  49.50  |  -0.25  |
+POWER FUTURES
+| Month |  PJM  | Change |
+| JUL   | 73.25 | -3.75  |
+| AUG   | 67.00 | -1.25  |
+| SEP   | 38.75 | -0.70  |
+| OCT   | 36.00 | -0.50  |
+| NOV   | 36.00 | -0.50  |
+| DEC   | 36.00 | -0.50  |
+| JAN   | 41.25 | -0.60  |
+| FEB   | 41.25 | -0.60  |
+| MAR   | 37.00 | -0.50  |
+| APR   | 37.00 | -0.50  |
+| MAY   | 39.50 | -0.50  |
+| JUN   | 49.50 | -0.50  |
+NATURAL GAS OPTIONS
+|       | Closing | Days | Implied ATM |
+| Month |  Price  | Left | Volatility  |
+| JUL   |  4.038  |  13  |   56.23%    |
+| AUG   |  4.123  |  43  |   57.87%    |
+| SEP   |  4.171  |  76  |   58.20%    |
+| OCT   |  4.218  | 104  |   59.10%    |
+| NOV   |  4.415  | 135  |   59.62%    |
+| DEC   |  4.612  | 167  |   59.70%    |
+PHYSICAL POWER PRICES
+|            | High  |  Low  | Average |
+|            | $/MWh | $/MWh |  $/MWh  |
+| Cinergy    | 58.00 | 51.00 |  53.60  |
+| ECAR       | 46.65 | 42.85 |  45.35  |
+| ERCOT      | 42.00 | 41.00 |  41.50  |
+| Entergy    | 54.00 | 50.00 |  51.35  |
+| TVA        | 61.10 | 52.40 |  57.35  |
+| ComEd      | 54.50 | 46.50 |  48.50  |
+| PJM West   | 57.00 | 54.00 |  55.25  |
+| Main       | 45.00 | 39.75 |  42.75  |
+| MAPP       | 42.50 | 38.50 |  40.40  |
+| Palo Verde | 71.00 | 52.00 |  66.50  |
+| Mid C      | 60.00 | 51.00 |  54.55  |
+| COB        | 58.00 | 58.00 |  58.00  |
+| 4 Corners  | 50.00 | 36.00 |  42.30  |
+| Mead       | 63.00 | 53.00 |  60.50  |
+| NP 15      | 57.00 | 55.00 |  56.20  |
+| SP 15      | 65.00 | 48.00 |  56.75  |
+_______________________________________________
+Today's Power Bulletins
+* FPL Energy to Build 517 MW Natural Gas Fired Power Plant in Blythe, Calif=
+ornia=20
+* Marriott Expands Energy Surcharge Outside California
+* Mirant Begins Commercial Operation of 248 MW Natural Gas Fired Power Plan=
+t in Bosque County, Texas
+* NRC Reports 1,106 MW Salem Unit 1 Operating at 32%, While Unit 2 Operates=
+ at 83% =20
+* EU Approves BHP-Billiton Merger
+* Salomon Initiates Coverage of DTE Energy with a Buy Rating and $54 Target=
+ Price
+* Alcoa to Idle Wenatchee, WA Smelter for 15 Months, Resale Power Back to G=
+rid
+* California Lawmaker Probing Hack of ISO Electricity Grid
+* Puget Sound Energy and BPA Reach Federal Hydropower Accord Agreement Help=
+s Keep Rates Stable for PSE Customers
+* Midwest Independent Transmission System Operator Terminates Agreement wit=
+h Mid-America Interconnected Network
+* Tennessee Valley Authority to Redeem All 1993 Series C Power Bonds Due Ju=
+ly 15, 2003
+* DTE Energy's International Transmission Asks FERC to Help Stop 'Free Ride=
+rs' on Transmission System
+* APX Opens Palo Verde Market, Introducing Rolling 40-Hour Trading Flexibil=
+ity to Arizona
+* TXU Energy Services Launches Large Business Energy Management Portal
+* Western Spot Power Prices Fall with Less Weekend Demand and More Hydro
+* Northeast Spot Power Prices Plunge Again with Lightened Loads
+____________________________________________________
+GET REAL about energy risk management with KWI
+In today's fast moving energy markets you need to be able to manage risk in=
+ real time.
+That means knowing before you hit a risk problem, not afterwards when it ma=
+y be too late to prevent big losses spreading right through your enterprise=
+.
+With kW3000(tm), our multi-commodity, integrated front to back office softw=
+are, you can monitor your Profit At Risk(tm), counterparty risk and mark-to=
+-market all in real time.
+Keep alert to risk. Do it in real time. Call KWI - http://www.kwi.com=20
+Americas: +1-281-681-3301 / Europe: +44 (0) 20-7386-2700 / Asia Pacific: +6=
+1(0) 2-9976-6111=20
+________________________________________________
+Today's Gas Bulletins
+* BC Gas and Westport Innovations in Deal with T Boone Pickens to Create No=
+rth America's Largest Supplier of Natural Gas for Vehicles
+* Alberta Premier Klein Talks Energy with VP Cheney
+* Canadian Energy Service Firms Expect Drilling Boom-Times to Continue with=
+ Increasing US Interest
+* EIA Says Iraq May Cause US Crude and Heating Oil Stocks to Drop
+* Producer Price Index Inches Up 0.1% in May, After a 0.3% Rise in April
+* Hong Kong & China Gas in Consortium with Royal Dutch/Shell to Bid for $4.=
+8 Billion West-East Natural Gas Pipeline in China
+* ExxonMobil Says Japan Natural Gas Pipeline from Russia's Sakhalin Field i=

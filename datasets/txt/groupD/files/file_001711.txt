@@ -1,0 +1,76 @@
+Thanks,  Errol
+
+Dawn,
+
+John Arnold is now hitting the crude oil stacks.  Currently the deals are 
+booking to NG-Price.  Attached is a completed new book request form with the 
+short name for his new crude book - NG-Price-Crude.  We are changing the 
+deals to the new book today, but we need them to start booking automatically 
+tomorrow, if possible.  We can discuss in the meeting at 4 pm.
+
+Thanks, 
+
+Errol
+	
+	
+
+Attached please find completed bookrequest 691.  
+
+For Information purposes the following is a detail of the various portfolios 
+which contain the newly created book.
+
+Root Portfolio     Portfolio Name 
+AGG-ECT     NG-PRC-CRUDE-P1 
+AGG-ENE      NG-PRC-CRUDE-P1 
+GASUSER      NG-PRC-CRUDE-P1 
+COMMODITY-VAR     NG-PRC-CRUDE-P1 
+NG-HOUSTON     NG-PRC-CRUDE-P1 
+US-VAR      NG-PRC-CRUDE-P1 
+COMMODITY_VAR1     NG-PRC-CRUDE-P1 
+AGG-CREDIT      NG-PRC-CRUDE-P1 
+DISCOUNTING-USD     NG-PRC-CRUDE-P1 
+INFINITY-USD      NG-PRC-CRUDE-P1 
+POS-GAS-TRD     NG-PRC-CRUDE-P1 
+CREDIT-AGG      NG-PRC-CRUDE-P1 
+AGG-GASII      NG-PRC-CRUDE-P1 
+COMP-INC-VAR     NG-PRC-CRUDE-P1 
+AGG-GASIV      NG-PRC-CRUDE-P1 
+
+Regards,
+
+Nancy
+
+Please change these to BT.
+
+   
+
+Errol-
+
+These are still showing Bankers Trust International. Can you please change 
+them back to Bankers Trust.
+
+Thanks.
+
+Errol-
+
+Can you please rebook those two deals back to BT. (QT6916 and QT7116)
+
+Thanks.
+Cheryl Johnson@ENRON
+02/27/2001 04:49 PM
+Done-OK per Credit who gave instructions to suspend.
+
+Jason Moore@ECT
+02/27/2001 11:25 AM
+It looks like Bankers Trust Company (CP# 27) needs to be unsuspended.
+
+Jason Moore
+
+	
+	
+
+Jason,
+
+Per the below notice from Legal.  "Bankers Trust" is still a valid Trading 
+entity, and we should continue to book Trades to this Entity.  Can you please 
+change GCP from "Suspended" to "Active".

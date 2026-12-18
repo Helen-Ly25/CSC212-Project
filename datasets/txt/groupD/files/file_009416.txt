@@ -1,0 +1,77 @@
+These two deals are the only ones active for January  and are being performed on.  They are booked out financially. All other deals I found are for Q3 '02 and beyond.  
+
+I hope this clarifies some things. 
+
+PP
+
+fyi
+
+Group,
+
+We are long on Sunday.  15 mws for HE 12-20 at NP15 in PGE3 at $25.  I made the deals as DA schedules in CAPS.  I have made the purchase from the APX and the sale to imbalance (#685979, #685978).
+
+We are long on Monday.  Shaped schedule.  Price of $35.
+
+	HE 10:	35
+	HE 11:	30
+	HE 12:	25
+	HE 13-17: 15
+	HE 18: 10
+	HE 19-21: 15
+
+I have made the purchase from APX and the sale to the imbalance in Enpower (#685980,685981).
+Schedules are in CAPS under ST-WBOM.  Templates have been submitted Day ahead.
+
+Please make real-time purchases from the Calimbalance and corresponding sales under ST-WBOM in Enpower during real time.
+
+Please call me with questions. 503-887-3449
+
+Thanks,
+Bill
+
+wow. this is bad news.  If he had pounded his girlfriend instead, I would feel better about our chances of winning a national championship.
+
+http://sportsillustrated.cnn.com/football/college/news/2001/07/11/nebraska_brown_ap/
+
+Dennis,
+
+I'm attempting to understand how the UC-Davis deal, if done, will impact us .  How is this different than all of the other retail contracts that you service?
+One concern that I had was if they opted to go for direct access and still had provisions to change their load on short notice(real time) this would cause some big problems for our real time group. To my knowledge, we don't currently have any contracts like this.  Is this the reason UC-Davis wasn't included in the original deal with the UC System?  Can you give me a call or an e-mail?  The number below is correct.
+Thanks!
+
+Got your voicemail regarding this call.  Please give me a call to discuss.  Is 503-464-3934 your correct number?
+
+Dennis
+
+Western responses to UC-Davis questions are indicated below.
+
+In blue are my questions for this afternoon.
+
+ 
+Keith/Sukhi:
+
+The following are my preliminary responses to Keith's email questions:
+
+		?	You can not be an "x/y" customer under 2948A and take Direct Access (DA) service through the same meter point.  Therefore, to receive Western power and third party power (other then PG&E) as an "end-user" retail load you must acquire DA service from PG&E and become a "scheduling" customer with Western.
+
+		?	The key steps from Western's perspective to becoming a Western "scheduling customer" involve modifying your Electric Service Contract and receiving agreement from PG&E.  I would think you could accomplish these two items in no less than thirty days.  You appear to be familiar with the DASR process and timing to acquire DA service from PG&E.
+
+		?	Western does provide Scheduling Agent services and does have a rate for this service.  It is approx. $75 per hour. (HOW MANY HOURS PER DAY/MONTH WOULD BE TYPICAL CHARGE?)  Pending the outcome of the PG&E 205 Filing before FERC (pass-thru of costs incurred by PG&E under 2948A), your SC could incur the typical CAISO charges for both Western power delivery and third party energy.  You will also be billed by PG&E under their DA Tariff for delivery (wheeling).
+
+		?	PG&E has suggested to me in a recent phone conversation that if you are taking PG&E DA service the 2948A delivery service (wheeling) would no longer apply.  (DOES THIS MEANS E20T T&D RATES APPLY TO WAPA DELIVERIES, INCLUDING SURCHARGES?)
+
+		?	Western's scheduling customers receive monthly load factor energy as an "energy entitlement" (EE) based on a rolling average of their last five years of monthly historical usage.  EE are calculated using the customer's total monthly peak capacity and total monthly energy and are updated annually.  I do not believe there are any exceptions to the methodology for determining EE (i.e. 5-year rolling average); therefore, the full benefit of your increased LF these next few years will take time to be fully realized.
+
+		?	As a scheduling customer you are required to take at least 35% of your CRD in any hour or your total load, whichever is less.  You may schedule 100% of your CRD in any hour provided you have not exceeded your EE.  There are limits to the schedule differential between hours  . . I will research and get back with you.  (PLEASE CONFIRM THAT IT IS THE CUSTOMER - OR ITS AGENT - THAT DETERMINES HOURLY SCHEDULE.  WOULD DELIVERIES BE HANDLED AS AN SC TO SC TRANSFER BETWEEN WAPA AND ENRON? IF NOT? HOW?  WHAT IS TIMING REQUIREMENT TO NOTIFY WAPA OF DA HOURLY SCHEDULE? HOW ARE HOUR AHEAD CHANGES ACCOMMODATED?)
+
+		?	I am unable to provide any thoughts on how the timing for making changes to Western power delivered to your SC for submission as a DA schedule would be handled at this time.  I will research and get back with you.
+
+		?	As a relatively "smaller" customer, I do not believe that there would be much (if any) benefit to you or Western by participating in any of our load management programs.
+
+		?	The existing Western meter set is CAISO certified and we may be able to accommodate a third party polling the meter.  I will check into it.
+
+		?	Unsure of what you are asking in regards to "off ramps".  Please clarify.
+
+Russell Knight
+Western Area Power Administration
+(916) 353-4523

@@ -1,0 +1,85 @@
+Please see attached.
+
+	Marie Heard@ENRON COMMUNICATIONS
+	03/29/2001 09:13 AM
+		
+Tana:
+
+Under the entry for  Broadwing Telecommunications, the notation is that it 
+should roll up under the parent "Broadwind" Communications Services.  It 
+should be "Broadwing" Communications Services, Inc.
+
+Marie
+
+Marie Heard
+Senior Legal Specialist
+Enron Broadband Services
+Phone:  (713) 853-3907
+Fax:  (713) 646-8537
+Marie_Heard@Enron.net
+
+	Tana Jones@ECT
+	03/29/01 09:06 AM
+		 
+	Walter Guidroz/ENRON@enronXgate
+	03/28/2001 04:42 PM
+		 
+Please see attached.
+
+No.
+
+	Carol St Clair
+	03/29/2001 12:00 PM
+		
+Tana:
+Mark said that he has already approved these.  Do I need to do anything?
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+	Tana Jones
+	03/23/2001 05:33 PM
+		 
+	Harry M Collins
+	03/23/2001 10:05 AM
+		
+Carol St. Clair is the appropriate attorney to review these financial 
+products.
+
+	Kevin Meredith@ENRON
+	03/23/2001 08:24 AM
+		 
+Your review and approval of the following 5 product types in the EOL 
+Datamanager is needed (for directions on approval , please see steps for 
+approval at the bottom of this e-mail). If you have any questions please call 
+me at ext. 39555.
+
+US Newsprint Fin Swap      USD/MT/M
+
+US Packaging Fin Swap      USD/ST/M
+
+US Recycled ONP #8 Fin Swap     USD/ST/M
+
+US Recycled OCC #11 Fin Swap     USD/ST/M
+
+US OSB Fin Swap       USD/MSF
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"

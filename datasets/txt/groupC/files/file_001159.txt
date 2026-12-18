@@ -1,0 +1,76 @@
+Physical settlement - the party designated in the contract as the buyer 
+delivers the full stated amount of cash to the seller, and the seller 
+delivers the full
+     stated number of shares to the buyer.
+
+     Net share settlement - the party with a loss delivers to the party with 
+a gain shares with a current fair value equal to the gain.
+
+     Net cash settlement - the party with a loss delivers to the party with a 
+gain a cash payment equal to the gain, and no shares are exchanged.
+
+The contracts described above may be either freestanding or embedded in 
+another financial instrument. A freestanding contract is entered into 
+separate and
+apart from any of the company's other financial instruments or equity 
+transactions, or it is entered into in conjunction with some other 
+transaction and is legally
+detachable and separately exercisable.
+
+This Issue applies only to freestanding derivative financial instruments (for 
+example, forward contracts, options, and warrants). This Issue does not apply 
+to
+security price guarantees or other financial instruments indexed to, or 
+otherwise based on, the price of the issuer's stock that are issued in 
+connection with a
+purchase business combination [Note See STATUS section.], nor does it address 
+the accounting for either the derivative component or the financial instrument
+when the derivative component is embedded in and not detachable from the 
+financial instrument. This Issue does not address the accounting for 
+contracts that
+are issued to compensation employees or to acquire goods or services from 
+nonemployees.
+
+The issue is how freestanding contracts that are indexed to, and potentially 
+settled in, a company's own stock should be classified and measured.
+
+EITF DISCUSSION
+
+A. Framework for Accounting
+
+The Task Force discussed the accounting for freestanding contracts that are 
+indexed to, and potentially settled in, a company's own stock and reached 
+several
+consensuses, as described below. The consensuses in this Issue are to be 
+applied to all freestanding derivative financial instruments that are indexed 
+to, and
+potentially settled in, a company's own stock; however, nonpublic companies 
+may continue to apply the consensus in Issue No. 88-9, "Put Warrants ," to the
+instruments covered by that Issue. Hereinafter, the framework for accounting 
+that is established in this Issue is referred to as the "Model."
+
+(1) Initial balance sheet classification
+
+The initial balance sheet classification generally is based on the concept 
+that contracts that require net cash settlement are assets or liabilities and 
+contracts that
+require settlement in shares are equity instruments. If the contract provides 
+the company with a choice of net cash settlement or settlement in shares, the 
+Model
+assumes settlement in shares; if the contract provides the counterparty with 
+a choice of net cash settlement or settlement in shares, the Model assumes 
+net cash
+settlement. However, this Model is not applicable when settlement 
+alternatives do not have the same economic value attached to them or when one 
+of the
+settlement alternatives is fixed or contains caps or floors. In those 
+situations, the accounting for the instrument (or combination of instruments) 
+should be based
+on the economic substance of the transaction.1
+
+          1 For example, if a freestanding contract, issued together with 
+another instrument, requires that the issuer provide to the holder a fixed or
+          guaranteed return such that the instruments are, insubstance, debt, 
+the issuer should account for both instruments as liabilities, regardless of 
+the
+          settlement terms of the freestanding contract.

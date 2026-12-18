@@ -1,0 +1,77 @@
+7. With respect to point #19, we want the ability to convert the LC into cash 
+collateral when an Event of Default occurs even if we have not yet terminated 
+all transactions.  Once we have terminated and established a termination 
+amount, we would only draw to cover that amount if we didn't draw earlier.
+
+8. The "deemed occurrence" language  is meant to cover termination events 
+that occur automatically without either party electing to terminate, such as 
+in a bankruptcy scenario where automatic early termination is elected.  We 
+could probably take it out since there is no automatic early termination on 
+bankruptcy.
+
+I look forward to hearing from you.  My credit person is out this week, but 
+maybe you and I can make some progress.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+	"Falconi, Jack (TIFS)" <Jack.Falconi@guarantygroup.com>
+	05/29/2001 10:16 AM
+		 
+Hi Carol -
+Sorry for the delay.  The "credit person" at Inland is probably Julie Beck,
+although she can naturally be overruled by the Temple-Inland Treasurer, Dave
+Turpin, or CFO Randy Levy, since Temple-Inland will be obtaining the letter
+of credit and will serve as guarantor.  Since they are at least one step
+removed from the process, if you could tell me what questions/comments from
+my 5/16 memo they will need to address, and ideally your
+responses/commentary in some summary format, I can upstream this information
+to them, obtain their feedback, and speak on their behalf.
+Thanx,
+Jack Falconi
+
+Jack:
+My assistant will be calling you to set up a time next week when Ken Curry
+and I can discuss your comments with you and your credit person.  Her name
+is Suzanne Adams.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Morris:
+Thanks.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+	Morris Richard Clark/ENRON@enronXgate
+	05/30/2001 02:33 PM
+		 
+Carol,
+
+Sorry for just getting back to you but I have been out of the office for the 
+last couple of days.  I will review the steel master this evening and turn 
+around any comments by EOB tomorrow. Thanks.
+
+MRC
+
+Morris:
+Could you please review and sign off on the tax language?  Thanks.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+Julia and harry,
+Enclosed is a revised draft of the Steel Master Agreement for your review.  
+Could you please forward this to Cheryl?  Thanks.

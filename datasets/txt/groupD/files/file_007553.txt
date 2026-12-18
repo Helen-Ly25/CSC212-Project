@@ -1,0 +1,78 @@
+The main differences between the registered loans and the non-registered 
+loans are that the non-registered loans are not subject to prior approval by 
+the Central Bank of Brazil (and therefore not subject to scrutiny as to their 
+minimum tenors and applicable interest rates) and the applicable foreign 
+exchange rate to non-registered loans is the floating rate (as opposed to the 
+commercial rate of exchange). All transfers of funds to Brazil as 
+International Transfers are subject to a Financial Transactions Tax ("IOF") 
+at the rate of 2% on the amount transferred, plus a bank fee that normally 
+ranges from 0.4% to 0.6% of such amount.  Any interest payments under a 
+non-registered loan are subject to withholding tax at the rate of 15% (or 25% 
+if the lender is located in a tax-haven jurisdiction).
+
+I don't think this type of transaction is the best way to circumvent some of 
+the Brazilian regulations regarding prepayment given the bad press that deals 
+via the CC 5 Account mechanism would bring to Enron but I have it addressed 
+just in case someone does not share the same opinion. 
+
+Examples
+
+Financial prepay between two Brazilian companies
+Not allowed unless the company providing the prepay qualifies as a financial 
+institution as per Brazilian law. Since it will not be the case in Enron's 
+cases, we should not focus in these kind of transactions.
+
+Financial prepay between a Brazilian company and an offshore company
+As it has been mentioned before it is allowed as long as Enron can structure 
+the prepay in way where there is a pre-established amortization schedule for 
+principal and interest. It is very hard to structure a prepay with specific 
+split between principal and interest because the objective of the prepay is 
+to lock on a certain volume of a product and not on a specific price. 
+Therefore, if Enron prepays for a specific product on a floating basis the 
+attached value of that commodity can go up or down as the market fluctuates 
+as well as the total value associate to the deal. Such value can be either 
+principal or interest and it is impossible to determine what it will be.
+
+Financial prepay between two offshore companies but one being a subsidiary of 
+a Brazilian entity
+I think there is no restrictions in this case given the whole deal will be 
+closed offshore and the Brazilian authorities are not going to be involved. 
+It will most likely be a deal involving three parties: a company in Brazil, 
+its offshore subsidiary and Enron.
+
+Physical prepay between two Brazilian companies
+No restrictions.
+
+Physical prepay between a Brazilian company and an offshore company
+No restrictions as long as there is physical deliveries.
+
+Physical prepay between two offshore companies but  involving Brazilian 
+exports
+No restrictions. It would also involve three parties: a company in Brazil, 
+its offshore subsidiary and Enron.
+
+Thanks,
+
+Gustavo
+
+Please send credit worksheet to Susan Bailey.  SS
+
+   
+
+Sara:
+
+I just spoke with Rolo and he advised the ownership structure of 
+Transportadora de Gas del Sur S.A. (TGS):
+
+70% of TGS is owned by Compania de Inversiones de Energia S.A. (CIESA)
+CIESA is owned 50% by Enron and 50% by Perez Companc.
+In the corporate workbook the ownership structure of CIESA is outlined.  
+
+The ownership structure of CIESA is somewhat complex and it appears that 
+Enron Pipeline Company-Argentina S.A. is the legal entity that owns the 
+shares in CIESA.  
+
+I am assuming the best way to structure the event of default is to say if 
+Enron Corp. through its wholly-owned subsidiaries no longer owns 50% of CIESA 
+and/or if CIESA no longer owns 70% of TGS then, a Change in Ownership Event 
+of Default will have occurred.

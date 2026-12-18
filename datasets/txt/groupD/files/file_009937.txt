@@ -1,0 +1,74 @@
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	CANADA-PWR-BU	NG	8298324.949	
+11/26/2001	CANADA-PWR-BU	NG	8691997.5495	
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	CANADA_PWR_GAS	NG	8298324.949	
+11/26/2001	CANADA_PWR_GAS	NG	8691997.5495	
+
+Any ideas on why Canadian numbers wouldn't have made it into V@R calc today?  --Sally 
+
+FYI - this is out there as a possible reason why Americas VaR did not come down to within limits as we expected.
+In the absence of a fix it looks as though we have another VaR violation.
+
+Kathy,
+It looks like the Canadian positions didn't hit VAR last night.  Can you re-check?
+Also, I understand Zufferli bot a ton of NG and I thought he was short? (Why is system showing he is long?)
+
+Frank
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	J_ZUFFERLI	NG	8241559.1328	
+11/26/2001	J_ZUFFERLI	NG	8568832.813	
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	CANADA-PWR-BU	NG	8298324.949	
+11/26/2001	CANADA-PWR-BU	NG	8691997.5495	
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	CANADA_PWR_GAS	NG	8298324.949	
+11/26/2001	CANADA_PWR_GAS	NG	8691997.5495	
+
+Bradford called last night - some problem with SO2 marks.  Bill thought that our curves were way off.  Sounds as if that is not the problem but instead that the book in which these deals were put had previously housed only intercompany deals and not third party deals.  Book wasn't picked up in Credit's exposure, making it look as if we were off on our mark versus Barclay's mark by $20MM.  I have gotten one story from Brent.  What do you know about this?  --Sally 
+
+Elizabeth/Jim:
+ 
+This is a "Draft" of process that I mentioned in our meeting in Jim's office on Monday.
+ 
+ 
+ 
+
+Attached is the memo that Christina delivered to you/Jim on  Tuesday.  One update is that Scott Mills is now out of the office through Christmas.  Kristin Albrecht would be the appropriate risk rep in Scott's place is a meeting were to be held this week.  --Sally 
+
+ 
+
+Sorry that we didn't get together today.  I plan to be out of the office from now until  Monday, December 31.  I will be in Houston through Christmas, and can be available by cell phone on Thursday and Friday this week, December 20 and 21.  I will be in New York for several days following Christmas, from December 26 through December 28.  
+
+Tomorrow, I will send you a contact list for Mid and Back Office Operations for the remainder of this week and the week of Christmas.  That contact list contains my hotel number in New York, if something critical were to arise while I am out of the office.  
+
+I had provided you yesterday with a list of IT and Operations personnel to be included in the meeting to be set with Elizabeth Saeger regarding the process for handling terminations of transactions and arriving at the residual value of deals non-terminated deals in the risk books.  I have not seen a meeting scheduled yet, and as you can see from the memo that I sent you yesterday, many risk book administrators will begin their vacations around Christmas this week.  If you still plan to hold the meeting this week, please notify my assistant, Christina Valdez (x39106) and I will try to join in by phone.  
+
+I hope that you and your family have a great Christmas.  I will see you back in the office on December 31. Feel free to call me in the interim either at home or on my cell phone.  --Sally 
+
+Your champagne is under my desk.  I hope that you and Craig will enjoy it!!   Have a wonderful holiday and I will see you on the 31st.  
+
+Don't know what works best with your schedule.  Ernie Pitterelli (head of Operatins for UBS Americas) will be here on Monday and Tuesday and one of the things that we will discuss is the risk roles - position rerporting and calculation of P&L.  Ernie is targeting Tuesday to discuss Canadian operations, so it could be helpful for you to be here.  What was Wes' response?  --Sally 
+
+Sally, I was planning on going home tomorrow but Peggy just informed me that she was coming down on Monday and Tuesday to discuss settlements and risk.  Do you think I should plan on being here for that also?
+
+FYI...
+Can you have someone send me the list that you said you have provided to suitors of the ENA business?  I haven't seen it yet since we talked this morning.  Bob Hall and I thought that list would be the best one for us to reconcile to for reporting to you and John on resignations.  SInce you have submitted that list, we should also decide on a process for updating that with new names that we would substitute for someone who leaves.  
+
+Since I haven't received the list yet, please send it to both Bob Hall and me.  I will be out of the office on Thursday, so Bob will handle the details of a daily report starting tomorrow.  
+
+Thanks.  --Sally 
+
+Can you have someone send me the list that you said you have provided to suitors of the ENA business?  I haven't seen it yet since we talked this morning.  Bob Hall and I thought that list would be the best one for us to reconcile to for reporting to you and John on resignations.  SInce you have submitted that list, we should also decide on a process for updating that with new names that we would substitute for someone who leaves.  
+
+Since I haven't received the list yet, please send it to both Bob Hall and me.  I will be out of the office on Thursday, so Bob will handle the details of a daily report starting tomorrow.  
+
+Thanks.  --Sally 
+
+Thanks for your call a few weeks back.  Has been totally crazy here, with incredibly long hours over the last 6 to 8 weeks.  Today is my last day in the office until Monday, December 31.   I need the break!  Has been hard to squeeze in time to get ready for Christmas.  And we are hosting Tyler's 4th birthday party on Friday this week.  Christmas at home, as usual, and the Meagan and I will be off to New York the morning of December 26th with her friend Nicole and her mom.  We thought it would be a fun trip with our seniors!  Shopping, eating and seeing plays - will be back on the night of the 28th.  
+
+Our upcoming trips are to Orlando for four days in early March with the high school drill team for nationals competition. Then spring break in mid-March in Telluride for our first family ski trip!  Hopefully we will all come back in one piece!

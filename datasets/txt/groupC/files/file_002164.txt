@@ -1,0 +1,75 @@
+2. The remark (p. 2) that my paper with Jun Pan
+addresses only normal returns is not
+correct. The main point of our paper was to allow
+for jumps, including fat tails and skewness.
+The comment that we rely on delta-gamma
+is a good criticism,and the main potential
+advantage of the reliability approach,
+if it works in practical cases.
+
+3. There is a typo at page 2, at 9 lines from
+the bottom, where I presume g(T(u)), not g(T(x))
+
+4. There is a missing `we' on page 5, 9 lines
+from the bottom.
+
+5. The remark on CPU time (page 7) does
+not mention what machine was used.
+
+6. The example (page 8) does
+not really have much non-normality. Skewness=0,
+and kurtosis (4) (is this excess kurtosis?)
+are not much compared to most practical cases, in which kurtosis
+is an extra order of magnitude, with lots
+of skewness.
+
+Overall, the paper piqued my curiosity a lot,
+and left me wanting more clarity,
+and a cookbook.
+
+I hope `events' at Enron have not made things
+difficult for you.
+
+I will later bill you for one hour, if that is OK.
+
+Warmest personal regards, Darrell
+
+> X-MimeOLE: Produced By Microsoft Exchange V6.0.4418.65
+> content-class: urn:content-classes:message
+> MIME-Version: 1.0
+> Subject: The first document for audit
+> Date: Mon, 16 Jul 2001 12:47:45 -0500
+> X-MS-Has-Attach:
+> X-MS-TNEF-Correlator:
+> Thread-Topic: The first document for audit
+> Thread-Index: AcEOH2t+YrCeSfbQQ9uW1MfwNSwcgg==
+_____________________________________________
+Darrell Duffie
+mail  GSB Stanford CA 94305-5015 USA
+phone 650 723 1976
+fax   650 725 7979
+email duffie@stanford.edu
+web   http://www.stanford.edu/~duffie/
+_____________________________________________
+
+Patrick,
+
+Thank you. I have forwarded the resume to my friend at AIG.
+
+Vince
+
+Dear Mr. Kaminski:
+ 
+Thank you for spending the time to talk to me on  Friday. I'm looking forwards to meeting people at Enron. Per our conversation,  I'm attaching a copy of my resume. 
+ 
+I'm looking forwards to hearing from  you
+ 
+Patrick Henaff
+
+ - PatrickHenaff.doc << File: PatrickHenaff.doc >> 
+
+Traci,
+ 
+Thanks.
+ 
+Vince

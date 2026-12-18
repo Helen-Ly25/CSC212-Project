@@ -1,0 +1,82 @@
+I thought I'd drop you a line to inquire about the energy marketer position you have had open.  I understand you had the position open internally and that if you did not find a qualified candidate you would consider outside candidates.  I am currently awaiting an offer from UBS, the new owner of Enron's wholesale trading assets.  I want to reiterate my desire to return to Omaha and  to work for OPPD.  Please let me know of the status of your search for an energy marketer.
+I can be reached on my cell at 503-701-9736.
+
+Thanks!
+
+Dear Mr. Platter:  
+
+We currently have one opening for an energy marketer who works rotating
+shifts.  This position will be posted internally in the next week or
+two.  If we do not receive any qualified internal applicants, I will
+forward your resume to the Manager of Energy Marketing for
+consideration.   
+
+Thank you for your interest in OPPD.      
+
+David Ried, P.E.	
+
+Division Manager - Energy Marketing & Trading
+Omaha Public Power District 
+444 So. 16th Street MALL, 10E/EP 1 
+Omaha, NE 68102-2247
+
+Phone 402-514-1025
+Fax     402-514-1035
+Cell     402-679-3265
+
+fyi for your neighbor
+Everyone - I wanted to tell you about a new promotion that the Alumni Association has going on - the Fall Life Promotion.  Be among the first 400 people to purchase a life membership by Dec. 1, and you'll be entered in a drawing for one of the following prize packages:
+
+*	Trip to the 2001-2002 Husker Bowl Game (One Winner)A trip for two to the 2002 Rose Bowl (or to whichever bowl the Huskers appear in) including round-trip airfare, hotel accommodations, Husker Huddle
+pre-game event, game tickets and more.
+
+*	The Ultimate Game-day Experience (Seven Winners)Each package will give the winner an ultimate game-day experience for a home football weekend in 2002.  Winners will receive two round-trip tickets 
+on *Southwest Airlines, two nights' accommodations at Lincoln's Cornhusker Hotel, two game tickets and two guest passes to the Nebraska Champions Club for pre- and post-game parties.  *If the winner lives within driving distance, Southwest Airline tickets can be used any time for a round trip between two "Southwest cities" by Dec. 1, 2002.  
+
+*	Gift Certificates for Husker Merchandise (20 Winners)
+Winners will receive a $25 gift certificate for Husker merchandise from the Red Zone.  Thousands of choices are available in fine Husker clothing, memorabilia and accessories.
+
+*	Benefits for a lifetime
+As a life member you'll continue to receive the award-winning publications, including Nebraska Magazine, the Good NUz, the Alumni Resource Guide and your college newsletter.  In addition, you'll receive highest 
+consideration when ordering football tickets for  selected members-only football games each fall.  You'll also have the opportunity to request up to 
+four tickets for these select games rather than two.  Your life membership supports an endowment to offer programs that further the mission of the university and enhance the quality of student life.  In addition, these programs keep alumni and friends involved and informed.  Be a part of that effort and purchase a life membership today.
+
+The quest for 400 new life members through the fall promotion officially kicked off on Wednesday, August 15.  The first 400 new life or paying life members who join between August 15 and December 1 will automatically be considered for the fantastic promotional prize drawing to be held in early December.  
+
+An individual can qualify for the drawing by joining as a new life/paying life member or by upgrading from an annual membership to a life/paying life
+membership.  Current life and paying life members who joined between July 15 and August 15 will also be considered for the drawing, BUT they must first call 
+the Association at 888-353-1874 to indicate their interest in being included.  Be sure to use our chapter code ORE when completing the membership form.
+
+I have attached a membership form for your use or find out more about the Alumni Association by going to www.unl.edu/alumni.  Good luck in the drawing!  
+
+Get your FREE zHuskers.com e-mail account at http://www.zhuskers.com
+
+Where are the aggie headlines????  This is no big deal. A 20 year old gets drunk,some asshole cops treat them like shit and they mouth off to the asshole cops, who being the only ones able to excercise the power trip, get the last word.  Same thing happened to me in Lincoln and I was not a football player.  I had no sanctions and my charges were dropped.  He will miss the opener because he's a player.  When will espn give equal time to all of the other teams who have drunk 20 year olds getting into trouble.
+
+How are you by the way?  I really miss having you around, especially this time of year.  OUT
+
+http://espn.go.com/ncfnews/2001//0819/1241589.html
+
+\BEGIN TRANSACTION PREFERRED
+SC_ID "EPMI";
+DAYAHEAD 20010806;
+
+\BEGIN TEMPLATE I_INTRCHNGE
+TIE_POINT "SYLMAR_2_LDWP";
+INTERCHG_ID "LDWP_EPMI_0806DS";
+ENGY_TYPE "CSPN";
+EXT_CNTRL_ID "LDWP";
+SCHED_ID "";
+CONTRACT_TYPE "";
+CNGS_MGT_FLG "SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF","SELF";
+PRIOR_TYPE "OTHER";
+LOSS_CMP_FLG "NO";
+WSCC_TAG "";
+HRLY_MW -10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10,-10;
+RAMP_RATE   1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1;
+CAP_RES_PRC   0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0;
+ \BEGIN ADJ_BID
+24*{(  0, 91.86),( 10, 91.86)};
+\END
+\END TEMPLATE
+\END TRANSACTION

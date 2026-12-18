@@ -1,0 +1,74 @@
+Thanks
+
+Vance Meyer
+
+FYR
+ 
+
+Jim -- 
+
+We would appreciate your blessing on this revised Q&A for the web.  All of the questions previously of most concern to you have been removed.  We have added in a question about related parties and basically put in the broad FASB parameters.  The Q&A enables us to stick in some fashion to the commitment Ken made on the last analyst call while also removing some low-end calls into public relations from people who have no idea what any of this means.
+
+Thanks
+
+Vance Meyer
+
+I also believe this was sent to me in error.
+
+I believe this was also sent to me in error.
+
+I believe this e-mail was sent to me in error.
+
+Dori;
+
+I realized there is a problem with disabling all of our local accounts.  We use the local accounts to log on to the posting tool.  We need access for production support.
+
+Access to the posting tool does not require us to be admin users, but to be part of the postadmin_grp.
+
+If you have questions, please let me know.
+
+Thanks.
+
+FYI:
+
+As part of the continued cleanup of the production IIS environment on the DMZ I am making some more changes. These changes are meant to secure the production environment and stabilize the server.
+
+All local admin ID's will be disabled ( except for existing service accounts)
+All web development persons should access the server with HotTap domain ID's and not local ID's
+NO PC Anywhere access will be granted except for server support personnel
+Any server changes will need to be made by the Server Support team or HotTap Support team ( ODBC settings, IIS settings, ...etc)
+
+We will make sure that all domain accounts have the permissions needed to function properly. Please let us know ASAP if you need more rights than given and we will correct it immediately.   
+
+We are also working to migrate the SQL services off of X12 by the end of the week. This should help stabilize the server and free up resources.
+
+Thanks for your help and patience.
+
+Dori
+
+I have instructed David Oxley by voice mail that this matter is not to proceed until legal and tax have approved it.  He has responded, in a voice mail that I have forwarded to Sharon Butcher, that he will not proceed until approval is given.  I assume you and Sharon will take it from here. Jim
+
+Jim, Rex is out of pocket, and this issue may spin out of my control or influence before the day is over.  Pat 
+
+FYR
+
+I propose that we send the following to Kristina from Jim:
+
+  "Re:  LJM1 Issues
+
+Kristina,
+
+Thank you for providing information about LJM1 to Wilmer Cutler.  
+
+Until we have more clarity about the issues with respect to LJM1, we believe it is advisable that you do not work on any transaction involving a sale of assets to LGM1, LGM2, or any related entities.
+
+Please call me if you have any questions about the foregoing."
+
+Please let me know if you agree and I will prepare this for Jim's signature.
+
+Thank you.
+
+Bob
+
+Gail, your proposal is fine by me. Jim
+ Jim Derrick

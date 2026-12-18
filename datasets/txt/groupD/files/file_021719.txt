@@ -1,0 +1,75 @@
+Guest only users
+This concept was raised to us for the first time yesterday - and I have some 
+process queries on it. See above.
+How do we separate/ identify the applications? See above.
+What will be the process for upgrading users f they successfully apply for 
+full rights?  They need to receive a notice when their password expires which 
+prompts them to follow the application process.
+
+2 other queries  -
+Why do they need an ETA when they will not be allowed to trade 
+electronically? Need a Read Only ETA - see document for further understanding
+Limitations to be imposed - where is this being coded and who by? There will 
+be a timetable impact. This is not new and therefore isn't
+
+Bob's comments
+
+1. Existing Enron Customers (approx 2,000)
+The first person from the customer's company logging Online has to accept 
+ETA. After that ETA has to be available for viewing and printing for all 
+other users.
+The first person logging on will always be the Administrator (to set up his 
+users) so how can a probable non-trading user accept ETAs for his traders?  
+Probably will be a trader - change the password to TRADER ADMINISTRATOR 
+PASSWORD/ MASTER TRADING PASSWORD
+
+3. Unknown Customers (currently not trading with Enron) willing to get 
+Trading Access
+Alternative 1 most closely mirrors what we're doing for our existing customer 
+base and so the procedures will already be in place for EOL Product Control / 
+System Admin to run this. If the marketing pack mailing method is utilised we 
+cut down on extra effort in a number of areas (marketing pack will be signed 
+off by legal, business processes already there, no extra development effort, 
+single point of reference).
+The marketing pack is a glossy brochure advertising our site within it there 
+will be the registration form, I think we do both alternatives.
+
+Tim's comments
+
+ The process you have described is as I understood things, except
+that for Guest Users ( also referred to as Read Only Users - Regulators,
+Lawyers, Brokers, Potential Traders etc).  As we discussed on Wednesday and
+as Andrew mentioned yesterday, I understood the process to be as follows:
+
+ The Guest will phone or sent e-mail (possibly fill in a form online,
+that will be automatically e-mailed) to Enron System Administrator.
+Customers will provide info on their name, e-mail address, mailing address,
+country of incorporation  etc.   If Enron approves the customer as a Guest
+user, the System Administrator will  e-mail/fax to the Guest the Read Only
+ETA.  The Guest will execute the Read only ETA in hard copy and return it to
+Enron (by fax or post).  Enron will then issue a Guest ID and Password.  The
+Read Only ETA will be available on the website as a reminder to the Guest.
+This will not be in hard copy it will be online, see above we are not going 
+to advertise this read only capability.
+
+OK?  
+
+Louise
+
+From the NYT article:
+
+The business that Thomas D. Gros is building for Enron remains untested.
+ But his entire career seems to have been aimed at the opportunity. 
+
+ He studied aerospace engineering, worked as an analyst for the Central
+ Intelligence Agency, earned an M.B.A. and set up a natural-gas trading
+ operation -- competing against Enron -- for British Petroleum. He also did a
+ stint on Wall Street with Chemical Bank. 
+
+Edmund Cooper
+07/13/99 03:53 PM
+Mark, here is a summary of the telephone conversation I had with Clifford 
+Chance earlier today - I outlined to you the issue which was raised earlier 
+today on the telephone.  Perhaps you could apprise Louise of the situation, 
+and find out for definite (if possible!) what will in practice occur with the 
+trading system (viz. viewing the long descriptions).

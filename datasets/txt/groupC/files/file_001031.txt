@@ -1,0 +1,79 @@
+2.  This group also utilizes the Stentofon and Amtel Systems.
+ a.  Again this floor is not wired to support these devices.
+
+3.  The Response Time would be affected.
+ a.  The Trading Floor Support Team is located on level 31, near the ENA 
+trading floors.
+  A team of only three supports all Enron's IPC phones, Recording channels, 
+Stentofons and Amtels on the Trading Floors.
+  Team members would have to use two elevator banks, instead of the stairs 
+for one or two floors, before they could be on site for this group.
+ b.  We now have three other Trading Floors that we support that are not on 
+Levels 30, 31 or 32 and one more would hurt us even more.
+  The groups are EBS, EES and Bridgeline.
+
+4.  There is no UPS power for that floor; so their computer systems would be 
+susceptible to power outages.
+
+I am not sure what the reason(s) are behind this business unit wanting to 
+move to level 14, but I have an alternative plan.  Level 29 has been 
+completely cabled out with 12-pair cables for the IPC Tradenet phones and is 
+also cabled for Stentofons and Amtels.  This floor has been built out with 
+Trading Desk furniture as well.
+
+My suggestion is to have this group relocate to level 29 instead of level 14; 
+this will save the company both money and time.  Your help is needed to 
+convince Jeff's group to move to level 29 instead of 14.
+
+Any help that you can provide would be appreciated.
+
+Thanks,
+Darren Adamik
+Mgr.-Trading Technology
+Enron Net Works
+713-853-4764
+
+I'm so sorry.  My cell phone died, and wouldn't work with the car for some 
+reason.   And was in the office by the time you called at 6:30  ( a  little 
+problem this morn here)--thanks for the repeated attempts......
+
+_______________________________________________________________
+
+This message and any attachments are intended for the individual or entity
+named above.  If you are not the intended recipient, please do not read,
+copy, use or disclose this communication to others; also please notify the
+sender by replying to this message, and then delete it from your system.
+Thank you.
+_______________________________________________________________
+
+You didn't call last night after Walgreens and you didn't answer this
+morning.   ???????
+
+proceed with your recommendation.  Also, we do not need to store any data 
+once I see report. 
+
+   
+	
+	
+
+Jeff:
+
+If further conversations with our technical folks, they have a suggestion 
+which I believe increases the flexibility of this report and a key question 
+which helps determine the resources required to support it.
+
+First the suggestion.  If the report is designed to run with a Start date and 
+End date, you will be able to pick the reporting period.  For example a 
+particular week, a calendar month, the latest four weeks, etc.  This would be 
+in lieu of the more structured (hard coded) format in my e-mail of 
+yesterday.  I recommend this option.
+
+Second the question.  How far back in time do you want to query?   60 days?  
+90 days?
+
+There is an extensive data capture requirement to prepare this report.  Each 
+product will be queried a minimum of 24 times each day to capture the time, 
+bid price, bid volume, offer price, offer volume.  All of this data will need 
+to be stored for as long as you want to be able to query.   By limiting the 
+amount of time the data is kept, we can minimize the amount of data storage 
+resources required to support this report.

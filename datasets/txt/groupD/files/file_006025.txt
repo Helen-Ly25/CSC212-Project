@@ -1,0 +1,74 @@
+Michael,
+
+Can you remind me who all gets these reports?
+
+Stacey
+
+Stacey,
+
+Let me know if this is what you are looking for.
+
+Approximately every one to two weeks or as requested by the options traders an option sensitivity report is run using PortCalc.  Three parameters are tested:  Price (increments from -5 to +5), monthly Volatility (increments from -25% to +25%), and Time (increments up to 90 days.  The data is imported from PortCalc into an Excel pivot table.  The pivot table is then used to show how the various Greeks (delta, gamma, theta and Vega) change for each trader's book, generally with a 3 month look ahead.  The data can also be sorted by and grouped by other criteria, if requested, such as by region and delivery date.
+
+Michael Mattox
+x34317
+
+Michael,
+
+Can you remind me who all gets these reports?
+
+Stacey
+
+Stacey,
+
+Let me know if this is what you are looking for.
+
+Approximately every one to two weeks or as requested by the options traders an option sensitivity report is run using PortCalc.  Three parameters are tested:  Price (increments from -5 to +5), monthly Volatility (increments from -25% to +25%), and Time (increments up to 90 days.  The data is imported from PortCalc into an Excel pivot table.  The pivot table is then used to show how the various Greeks (delta, gamma, theta and Vega) change for each trader's book, generally with a 3 month look ahead.  The data can also be sorted by and grouped by other criteria, if requested, such as by region and delivery date.
+
+Michael Mattox
+x34317
+
+Yes.
+
+Stacey
+
+Thanks Casey. Shouldn't these restrictions apply to all portfolios? (commodity only, and excluding ancillary curves)
+
+Tom,
+
+For East Power, when you do your extract, you should select "commodity" only as the deal category so you will not pick up any capacity positions, as they are included in neither Var nor our position reports.  Also, you should query by delivery point and exclude all of the following delivery points (region codes in parentheses) as they are ancillary and credit positions and not energy positions, per se:
+
+10 Min Spinning (R1J)
+10 Min Non-Spinning (R1K)
+30 Min Op Reserve (R1L)
+Op Cap (R1N)
+Renewable Energy Credits (R6R)
+Regulation Up (R6W)
+Regulation Down (R6X)
+Responsive Reserve (R6Y)
+Non-Spinning Reserve (R6Z)
+
+Let me know if you have any questions!
+Casey
+
+1) RisktRAC
+2)Yes, except South America is not in EnPower yet.  The portfolio is set up, but no transactions are captured there.
+3) The West looks close but the East is completely off.  Also, AlbertaENA should not be zero.
+4) RetailEast & RetailWest are test Portfolios and should not be included!
+
+Stacey
+Hi Stacey.
+
+We've generated the numbers below directly from EnPower/Adhoc (effective date 10/24). Just a couple of points I need to confirm before we can try to generate our DPR numbers from this query --
+
+1) where can we get the spreadsheet positions from?
+2) are these all the Enpower portfolios we should be picking up for Power?
+3) do the numbers for NA look correct? 
+4) I will be sending the numbers daily to the "contacts" listed -- any other names I should add?
+
+Thanks.
+- Tom
+
+ << OLE Object: Picture (Metafile) >> 
+
+Stacey,

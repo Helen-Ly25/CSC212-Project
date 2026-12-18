@@ -1,0 +1,89 @@
+Consensus
+
+The proceeds should be allocated between the debt liability and the warrant 
+and the resulting discount should be amortized in accordance with Opinion 21.
+The warrants should be considered, in substance, debt and accounted for as a 
+liability because the settlement alternatives for the warrants do not have the
+same economic value attached to them and they provide the holder with a 
+guaranteed return in cash that is significantly in excess of the value of the 
+share
+settlement alternative on the issuance date.
+
+(5) Put warrants
+
+Description
+
+Put warrants are instruments with characteristics of both warrants and put 
+options. The holder of the instrument is entitled to exercise (a) the warrant 
+feature to
+acquire the common stock of the issuer at a specified price, (b) the put 
+option feature to put the instrument back to the issuer for a cash payment, 
+or in some
+cases, (c) both the warrant feature to acquire the common stock and the put 
+option feature to put that stock back to the issuer for a cash payment. Put
+warrants are frequently issued concurrently with debt securities of the 
+issuer, are detachable from the debt, and may be exercisable only under 
+specified
+conditions. The put feature of the instrument may expire under varying 
+circumstances, for example, with the passage of time or if the issuer has a 
+public stock
+offering. Under Opinion 14, a portion of the proceeds from the issuance of 
+debt with detachable warrants must be allocated to those warrants.
+
+Consensus
+
+Because the contract gives the counterparty the choice of cash settlement or 
+settlement in shares, public companies should report the proceeds from the
+issuance of put warrants as liabilities and subsequently measure the put 
+warrants at fair value with changes in fair value reported in earnings. 
+Nonpublic
+companies may continue to classify and measure the put warrants in accordance 
+with the consensus in Issue 88-9.
+
+D. Earnings per Share
+
+The Task Force reached the following consensus on how written put options 
+affect the earnings-per-share calculation:
+
+If the written put options are "in the money" during the period being 
+reported on, the potential dilutive effect on earnings per share should be 
+computed using
+the reverse treasury stock method. Under that method, the incremental number 
+of shares is computed as (a) the number of shares that would need to be issued
+for cash at the then current market price to obtain cash to satisfy the put 
+obligation less (b) the number of shares received from satisfying the puts.
+
+The Task Force discussed whether it should comprehensively address issues 
+relating to earnings per share in this Issue. The Task Force agreed that the 
+FASB
+should address the issues relating to earnings per share as part of its 
+project on earnings per share. [Note: See STATUS section.]
+
+STATUS
+
+In February 1997, the FASB issued Statement 128, which supersedes Opinion 15. 
+Statement 128 is effective for financial statements for both interim and
+annual periods ending after December 15, 1997, and earlier application is not 
+permitted.
+
+Statement 128 affirms the consensus reached by the Task Force on how written 
+put options affect the earnings per share calculation. That is, in computing
+diluted EPS, Statement 128 requires use of the reverse treasury stock method 
+to account for the dilutive effect of written put options and similar 
+contracts that
+are "in the money" during the reporting period. Statement 128 states that 
+purchased options should not be reflected in the computation of diluted EPS 
+because
+to do so would be antidilutive. At the July 23 and November 18-19, 1998 
+meetings, an FASB staff representative made an announcement (Topic No. D-72,
+"Effects of Contracts That May Be Settled in Stock or Cash on the Computation 
+of Diluted Earnings per Share ") that for those contracts that provide the
+company with a choice of settlement methods, the company shall assume that 
+the contract will be settled in shares. That presumption may be overcome if 
+past
+experience or a stated policy provides a reasonable basis to believe that it 
+is probable that the contract will be paid partially or wholly in cash. For 
+contracts in
+which the counterparty controls the means of settlement, past experience or a 
+stated policy is not determinative. Accordingly, in those situations, the more
+dilutive of cash or share settlement should be used.

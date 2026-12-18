@@ -1,0 +1,75 @@
+GDC-CHI./N/BORD: Map to NGI/CHI.GATE and OMICRON_11
+
+GDP-EMERSON: Map to NG and OMICRON_5
+
+IF-MONCHY: Map to NG and OMICRON_5
+
+IF-NGPL/OK-NW: Map to and OMICRON_11
+
+NGPL-IOWA-ILLIN:  Map to NG and OMICROM_11
+
+Let me know when it is done...............
+
+Thanks
+
+Bharat
+
+Just wanted to follow up and make sure we were still on for tomorrow?  Can we make it 12:15 at Chucks BarBQue?  I have your numbers and will give you a call if we run into trouble.  Thanks.
+PL
+
+Phillip ... greetings from Auburn, where in 9 days the eagle will fly, the
+stadium will rock and the tigers will welcome ball state to our newly named
+"jungle."
+
+WE have this week received the $12,500 matching money from Enron.
+
+Also, can you email me your work number again. I think the dean of the vet
+school wants to call and say thanks for setting up the scholarship.
+
+I still have you on my calendar for a tour of the raptor center on Friday,
+Oct. 12, the day before we (am I getting giddy here?) shock the number one
+ranked gators.
+
+sam
+
+thanks.
+
+It will be available around 11AM today
+Truong
+
+>  -----Original Message-----
+
+can you unarchive post id 1280448.  Thanks.
+PL
+
+Can you run a component VaR report again for me.  We can not figure out where Souad's VaR is coming from.  IT fixed the curves and Burton fixed them on his side, the VaR should be virtually nonexistent.  I am also noticing a high VaR for Virawan Yawaponsiri, can you also run one on hers please.  Sorry to continue to bother you with this, Jeff Gossett just wants this resolved ASAP.  Thanks.
+PL
+
+You know what he's talking about.....?  Talk to Burtaon Mcintyre if you don't.....
+It will get fixed
+Bharat
+
+ Bharat ,
+ I've done the mapping of omicron but you need to contact book administrators to do the sec-prim. mapping as I don't have permission to do that.
+
+ Thanks.
+
+ Nilay
+
+Hi Nilay,
+Did you gets these taken care off?
+
+The traders VaR is still not coming in correctly.  Let me know ASAP..........
+
+Thanks
+
+Bharat
+
+Hi Nilay,
+The curves below have not been mapped.  It's causing a problem with a traders VaR.
+
+EMERSON-US/IM: Map to NG and to OMICRON_5
+
+GDC-CHI./N/BORD: Map to NGI/CHI.GATE and OMICRON_11
+
+GDP-EMERSON: Map to NG and OMICRON_5

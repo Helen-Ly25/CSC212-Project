@@ -1,0 +1,75 @@
+Mary J. Heinitz has provided me with a list of these which I'll forward to 
+Mark for his consideration under the cover of a separate email.
+
+Thanks, Edmund.
+
+John Metzler
+03/03/2000 02:27 PM
+Edmund, 
+
+Please review the CA implications, as stated below.
+
+Thanks
+John
+
+Tomas Valnek
+03/03/2000 13:29
+Unfortunately, it's not quite that simple.  Duke Energy Trading & Marketing 
+is a marketing sub and does not prepare separate financials.  The S&P rating 
+is based on an implied guaranty from Duke Energy.  Legal would also need to 
+review this counterparty from the standpoint of confidentiality agreement 
+violations. 
+
+Also, as a trading counterparty, Sempra Energy Trading is not authorized for 
+credit derivative trading, because the existing guaranty does not explicitly 
+cover this type of transaction.  If Sempra wishes to transact out of this 
+entity, we can look into amending the guaranty to cover this product.  This 
+will require legal efforts and approval.
+
+Rod
+
+Tomas Valnek
+03/02/2000 08:36 AM
+Both of  these entities have an E-rating of 3. Any issues?
+
+Tomas
+
+John Metzler
+01/03/2000 15:41
+Reference Name:  Duke Energy Trading & Marketing (sub of Duke energy -- he 
+claims they have their own debt)
+Counterparty:   Sempara Energy Trading
+Term:    2 years
+Notional Amount:  $2 million (I made that up)
+
+John
+
+Can I get a copy?  I don't really know what we're talking about.
+David Forster
+03/02/2000 10:07 PM
+Mark?
+
+Carol St Clair
+03/02/2000 03:27 PM
+Dave:
+I've read the comfort letter.  With respect to item #1, the first paragraph 
+is fine.  With respect to the second paragraph, what situation is he trying 
+to address?  For example, I thought that in situations where the counterparty 
+clicked on a price and the price changed in the counterparty's favor before 
+the trade was executed, that the counterparty would get the better price.  
+The second paragraph might negate this as written.  Can a situation really 
+arise where the system misreads a counterparty's offer?  I think that we need 
+to be very careful in what we say here.
+
+With respect to point #2, I need to defer to Mark Taylor on this because I 
+thought that the confirmations control, but it could be the case that our 
+electronic records could prevail if there is a conflict between the 2.  That 
+would seem to make sense to me but I would prefer that Mark concurred with 
+this.
+
+Carol
+
+Rod - I got your voice mail & we can talk when I get back.  Here is a note I 
+sent to Edmund last week with a suggestion - let me know what you think.
+I have asked Kaye for copies of the CA's referred to.  I agree completely re: 
+the need for a procedure.  Let me know what you think about the following:

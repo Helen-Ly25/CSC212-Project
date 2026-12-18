@@ -1,0 +1,81 @@
+Here is the EOL information
+
+ << File: eol for 10-17.XLS >> 
+Dutch
+
+This guy is working on an EOL project for me right now.  Can you send him a file with our EOL trades for today or yesterday with product, price, buy/sell, and timestamp but counterparty names deleted
+
+John, just a reminder, please send a sample gapping data when you get a chance.
+
+Ravi Thuraisingham, CFA
+Director, Storage Trading
+Enron Broadband Services
+p  713.853.3057
+c  713.516.5440
+pg 877.680.4806
+ravi.thuraisingham@enron.com
+
+ 
+
+term is Jan 02 to Sep 09
+total volume is 358.6 contracts
+the volume adjust is -0.045 cets
+the all in bid as of 10:05 am is $3.60
+
+call before closing this deal
+dutch
+3-9257
+
+Dutch,
+
+Please provide your NX3 Bid for the attached.
+
+Thanks
+
+Russell / Eric
+
+ << File: CGAS NYMEX Quote 10.19.01.xls >> 
+
+good to see you made it back to the states
+
+where are the dreads ???
+
+dq
+
+I just wanted you to know that i am thinking about you and hope that you are having a ok day
+
+ily
+
+dq
+
+at 3.525 
+
+Dutch,
+Texas Independent Energy is looking for fixed price gas for their two power plants.  This is the strip of volumes and the term they are looking for. Please send me back your offer.
+Thanks,
+ << File: NYMEX Offer.xls >> 
+
+J.D. Buss
+Work:       713-853-3851
+Cell:          713-962-5561
+E-mail:      jd.buss@enron.com
+
+Question 1:
+When we talk about "the market" reacting to events, what are the prices
+that we are talking about? From a simulation standpoint, I am trying to
+figure out what prices we need to show as being affected by these many
+events.  Is it the forward curve? Is it the spot market price?  Is the
+bid/offer prices for the various instruments? And, if we are having users
+trade basis, we will need different prices for different locations, right?
+
+[Quigley, Dutch]  
+for each event we need to build a change matrix that will change the previous price curve to a new one
+depending on each event it could change all parts of the sport and forward curve
+
+Question 2:
+Given that the calculation of VaR is rather involved, we decided that it
+would not be worth our effort to have that calculation in the model.
+However, we understand that the user needs to 1) know their VaR and 2) know
+that they need to make sure they stay within their VaR limit.  So, we will
+need to set a VaR limit for the user and "fake" the individual VaR to
+reflect their risk exposure.

@@ -1,0 +1,75 @@
+I have spoken with Ruben this morning.    He is currently working in Structuring for Sempra,  focusing on the Ercot retail market.    Additionally,  he has worked for the California PX.    This and his educational background would have me recommend scheduling an interview with this applicant.
+
+JFORNEY
+
+thanks,   tell these guys to trade it up!
+
+John,
+
+Your new daily swap seems to be generating a lot of interest. I've gotten calls from friends at both Reliant and Dynegy in the last 24 hours about it. 
+
+Good job. 
+
+http://mospublic.ercot.com/ercot/jsp/balancing_services_mcp.jsp
+
+This is the public Ercot ISO site.    You can query for prices.    We have an internal site,  the East Power Portal site,  which has a section for Price and Load. 
+This scrapes info from the Ercot website.   I would think that you need special access to use the link below.
+
+http://eastpower.test.corp.enron.com/portal/basic_page.aspx?mod=35&url=/portal/modules/regions/ercot/priceload.aspx
+
+JMF
+
+A reminder,   I am 55 mws long for hours 23 & 24 today.   This has been scheduled into the North Zone.    If you sell make sure that you cut the Enpower deal and make the appropriate entries in the Portal.   Enpwr deal   834600   is the sale to North Zone.
+
+The Ercot Asset desk is long 5 mw's  for the offpeak hours at $9.20.   The  Enpwr deal number is #836534
+If you sell hours 1-6,  cut this sale to Ercot Imbal and replace with the appropriate counterparty under Hourly Ercot book.    We will leave
+
+Additionally,   Frontera needs to sell the following:
+
+hour ending 4 - 30 mw's
+he 5 - 30 mws
+he 6 - 85 mw's
+Put these purchases/ sales in the Teco Services book.
+
+I have sold them the power swap where I sell them 100 mw for 7&8 ($25).    I then pay the pool price.    If prices somehow appear that they will be greater than $25 for these hours,  please cover and schedule to the South Zone
+
+The Swap went very well today,  since we had a physical position:
+
+Although the physical may lose $1500,  the financial swap will make $17,000.
+
+Here's how it works:
+When you buy balday,   you buy fixed ($30) and sell floating (Ercot Pool)
+Today I sold fixed ( $37) and bought floating.     
+
+The floating components cancel and we are left with a $7 margin.
+
+Call if you have questions.
+JMF
+
+i have zeroed this price out.   thanks
+
+jmf
+
+JMF,
+
+Heads up for you on ERCOT-Imbalance deal 835169.1 from 10/24/01 had a price associated with it, I have zeroed out this out but thought you needed to know.
+
+Thanks,
+MJ
+
+Save the file attached below to your desktop.    You can just click and drag.
+
+You can view the data by interval or by hourly average.     Make sure that the dates are in the following:
+10/25/01
+10/26/01
+
+To view today (10/25) make sure the ending date is tomorrow to pull in he 2400.
+
+The purpose of this toy is to paint certain blocks,  ie 14-22 and get an average in the excel format.   I have found this to be a quick and easy to use tool.
+I used a similar tool in the California pool.    For example,  take yesterday and compare to today, same period.   Factor in weather,  unit outages, etc.
+
+This should give you a general idea of where prices should be for these hours.
+
+Let me know your feedback.
+
+JMF

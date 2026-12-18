@@ -1,0 +1,86 @@
+Thanks,
+
+Molly 
+x34804
+
+Ken,
+
+I may miss this meeting. Go ahead with the meeting anyway. I shall join you 
+in progress. Christie is coming
+at 1:30 to meet the students and talk to me. I can talk to her for a few 
+minutes and then
+we can meet the team around 2:00.
+
+Vince
+
+Kenneth Parkhill@ENRON
+04/05/2001 05:47 PM
+fyi
+Tomorrow, Friday, at 1:00, I've scheduled a meeting for you with Dan Diamond, 
+manager of e-commerce in EOL.  Please let me know if this time is bad for 
+you.  see you tomorrow
+
+ken
+
+Hi Vince,
+?
+I'm sorry you weren't around in Sydney this week.  You missed a very good 
+book launch party that John Martin organised here for us.  Paul made a short 
+speech in which he relayed some great comments which he said  came from?you - 
+thanks very much!
+?
+Please find attached the next EPRM article. Its not  really tided up fully 
+from our end yet, but I wanted to send it off before the  weekend in case you 
+got chance to look at it. Because of the Easter break Robin  is after it by 
+Thursday of next week.
+?
+Best regards.
+?
+Chris.
+?
+ - EPRM_10_fwd_curve_simulation.doc
+
+Martin,
+
+Let me read it Friday. We run our papers by our PR
+department to review for any potential conflict with the company line.
+I shall fwd it to them.
+
+I think you should submit it as an Enron employee with a note
+that it was developed when you were at UT.
+
+Vince
+
+My supervising professors from UT and I are finishing a paper (finally!) that 
+is based on work done for my PhD.  All of the research was done while I was a 
+grad student.  I have a couple of questions regarding submission of this 
+paper (to IEEE Transactions on Power Systems).
+
+1.  Should I submit it with my affiliation as The University of Texas at 
+Austin or as Enron (ENA, Corp, etc)?
+
+2.  What legal or other reviews/clearances would I need?
+
+A draft of the paper for your review is attached.
+
+Thanks,
+Martin
+
+Bryan Seyfried
+03/30/2001 10:08 AM
+Martin McDermott
+23/03/2001 18:47
+John, 
+
+I haven't had much time to put something together on this issue.  
+Fundamentally both instruments represent the same credit risk, i.e. same 
+credit events and contingent payments, both represent senior unsecured credit 
+risk.  The differences in pricing therefore arise purely from supply and 
+demand.  One would expect generally that the asset swap would be lower than 
+the CDS because of liquidity:  there are only so many bonds out there, and so 
+demand for Asset swaps is limited.  I am attaching a one page note by JP 
+morgan where they claim that one of the principal reasons for the CDS to be 
+more expensive is people hedging convertible bonds by combining  (1) a call 
+option on the equity and (2) a CDS.  If the call is cheap they will be 
+willing to pay more for the CDS, driving the price up.  I'll try to 
+synthesize something more complete next week.

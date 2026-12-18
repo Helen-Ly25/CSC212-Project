@@ -1,0 +1,71 @@
+Also on the CNGP deal where we (EES) has 186,180 at 3.406 - this is a 
+financial deal that was turned physical.  You may need to check with a Chris 
+Germany on both of these deals.  ENA doesn't even have this 186,180 entered.
+
+Let me know.
+
+THX
+Patricia
+
+Jeff, I believe the manual billing items are in the "febsaleinv2.xls" file.  
+I will be out for the rest of the afternoon.  I will try to touch base with 
+you later today.
+
+Brian, all of the support for the billing is in the "2000ces02.xls" worksheet.
+
+I think we are good to go.
+
+	
+	
+
+We have WV produced TCo.  To my knowledge we have no Mountaineer.  CES never 
+wanted to buy Mountaineer production because of the daily balancing for both 
+the production and the end-user side.
+John
+
+Chris Germany@ECT
+03/13/2000 10:14 AM
+Do we currently have any Mountaineer or West Virginia production?
+
+	
+	
+
+I have no contacts to buy from.  Mountaineer production is normally sold on 
+term deals.
+
+Chris Germany@ECT
+03/13/2000 09:36 AM
+CES needs 17dts/day of Mountaineer gas for the rest of March.  The request 
+was made by Kim Novesak??
+
+I will be out this afternoon.  Please call Brian Perrone (703-561-6486) or 
+Scott Goodell at 713-853-7711.
+
+Thanks
+
+Robert, I changed the volumes on the CES buy/sale deals 204462 and 204471.  I 
+just entered a volume for the last day of the month.  You don't need to do 
+this right away, when you get a chance go into Unify for Feb and show an 
+actual volume of 0 for the 25th - 28th and a volume of 991014 for the 28th.  
+Then retrack and balance.  
+
+Jeff, I will include these deals on my manual billing worksheet to you.  You 
+should be able to apply the payments to these deals.  
+
+Do we currently have any Mountaineer or West Virginia production?
+
+	
+	
+
+I have no contacts to buy from.  Mountaineer production is normally sold on 
+term deals.
+
+Chris Germany@ECT
+03/13/2000 09:36 AM
+CES needs 17dts/day of Mountaineer gas for the rest of March.  The request 
+was made by Kim Novesak??
+
+I will be out this afternoon.  Please call Brian Perrone (703-561-6486) or 
+Scott Goodell at 713-853-7711.
+
+Thanks

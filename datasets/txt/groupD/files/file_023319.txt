@@ -1,0 +1,75 @@
+Thanks,
+Kate
+
+I just entered these deals for Mark - 
+
+586761 - sell pac
+586763 - sell bp
+
+Thanks,
+Kate
+
+Stephanie Piwetz   04/19/2001 01:43 PM
+
+Prebon shows:
+
+enron sells pacificorp  palo verde  4/23-4/30  25 mws   215.00
+
+enron sells bp energy  4/23-4/30  palo verde   212.00
+
+thanks
+
+These have been changed - and I changed the broker fee in 586569 to $15 flat.
+
+Stephanie Piwetz   04/19/2001 02:19 PM
+
+Please ch cp name for 2 bloomberg trades from Pinnacle to Arizona.....
+w/ contact names
+
+586507.01  Leaf H.
+586569.01 Tom A.
+
+Thanks
+
+It looks like both of these are in with Pacificorp. Were they corrected?
+
+Kate
+
+Stephanie Piwetz   04/19/2001 02:41 PM
+
+586761.01   586762.01  should be Pacificorp.
+thanks
+
+I just spoke with Heather Dunton in Risk, and she said they've had problems 
+valuing index forward deals that settle at the last 5-day NYMEX average. So 
+to remedy the situation, they're taking a fifth of the volume out of the deal 
+each day, beginning five days prior to the expiry date. In this case, the 
+expiry date is 4/25/01, so they began with taking 5 MW out of deal 585480 and 
+putting it into a fixed price forward deal - 586775. Each day Heather will 
+take another fifth of the volume in 585480 and put it into 586775, and she'll 
+average the fixed prices each day to eventually end up with the last 5-day 
+average. That's the long and short of why this new forward deal - 586775 - 
+doesn't need to be confirmed. Our position with Deseret stays the same - it's 
+just split between two deals temporarily. 
+
+Please call Heather or me with any questions. She's going to add another 
+comment in both deals to indicate the changes she'll be making, so it should 
+be apparent to everyone that 586775 does not need to be confirmed at any 
+point. When we get to the expiry date, Heather will kill that fixed forward 
+deal, since the index price will pull into the system and 585480 will value 
+properly.
+
+Sorry for the winded explanation, but I thought it was better to give you 
+more than less!
+
+Thanks,
+Kate
+
+   
+	
+	
+
+Can you check and see why we are not confirming this deal with Deseret?  It 
+is on the not to be confirmed list.
+
+Thanks!

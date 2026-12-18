@@ -1,0 +1,75 @@
+what will this book hold?
+
+Thanks
+
+Susan,
+
+Can you please set up the attached book for the estate.  
+
+Thanks
+
+KK
+
+ << File: estate book reqeust.xls >> 
+
+Susan,
+
+Can you please set up the attached book for the estate.  
+
+Thanks
+
+KK
+
+ 
+
+Question:
+
+Once the new database for ERMS is split for Netco. we will have to make some changes to the gas daily curve mapping tables.  Is there another way to create these mappings other than adding them one at a time.  We are getting rid of a large percentage of curves and will be making many changes to the current mappings.  Doing it one by one will be very time consuming and I want to see if you are able to load them another way.
+
+Kam
+ 
+
+Will you still need the GD curves, GD-HPL/SHPCH and GD-WAHA, or can the GDP be used instead?
+
+KK
+
+Attached are the book requests for the NetCo. books.  They have already been set-up in Global Counterparties.
+
+Thanks,
+
+Kam
+
+     
+
+We don't have access to UBS applications today.  They are supposed to make the switch for us tonight.  I have Stephanie a list of risk people that need access to the reports so after tonight we'll be able to test it out. 
+
+Thanks
+
+KK
+
+To prepare for the simulation test that will run this week, can you please make sure the necessary people in your group have the appropriate access to the UBS application to perform their job function.  For example, I know that the Reports application was used by most groups and that the risk groups also used the Bridge Monitor application.
+
+Although we are not expecting any problems to arise, please let me know of any issues your group has logging onto the system.  Thank you for your help!
+
+Dawn
+3-9353
+
+Zhiyong needs to get a list of all curves we will be loading for Netco. by tomorrow.   
+
+When you all are done identifying those curves could you please get me a list of the curves by risk type?
+
+Thanks
+
+Kam
+
+Attached are the original spreadsheets with additional book requests in yellow.  This should be the end, or close to it, for the Netco gas book requests.  As before, could I get the global id's once you are finished? 
+
+Thanks, 
+
+Kam
+
+    
+
+Sorry,
+
+I forgot to attach the spreadsheet.

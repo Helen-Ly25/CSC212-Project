@@ -1,0 +1,74 @@
+Dutch,
+
+We have created a table in our SQL Server database which is almost similar to the one in the EOL Database. 
+This new table is populated at realtime from the Tibco Data Feed.
+
+After evaluating your existing eol_macro.xsl query, we discovered that we can not fully preserve the functionality of your model due to the missing REFERENCE_PERIOD_END_DTM field.  This field is used in your macro for grouping and sorting purposes.  We have requested this field to be added to the Tibco Data Feed but have encountered a road block, EOL is unwilling to add to this field at this time.
+
+The next technology currently being developed by EOL will solve this problem but is not available until November.
+
+As soon as EOL-IT shuts off access to the EOL database, your macro will no longer work.  
+We anticipate that this is going to happen in the next month.
+
+Let me know if you have any questions.
+
+Thanks,
+Franky 
+
+I saved the file
+let me know if you have any questions
+
+dq
+
+I love you and do not worry about the car as long as you are ok
+
+ily 
+dq
+
+thnx , talk to the furniture people and they will call back , they thought tonight between 5:30 and 7
+that fits in with the rug right ?
+
+I cancelled Entex gas at Durness effective tomorrow- they will send final bill to Durness
+ily
+kay
+
+that is great news , can we send them all the visits ?
+
+i should be able to be at the house at 5:30
+
+luv you
+
+Yes - told the rug guy to make it around 6:45p- I have a call that might keep me at work until 6pm
+FYI- talked to our insurance (health) about all the claims we have been paying in full for services
+and they will reimburse us 50% of reasonable and customary charges even though he is out of network
+so that is good news- I have just mailed them my last visits- please keep your receipts thanks
+
+thnx , talk to the furniture people and they will call back , they thought tonight between 5:30 and 7
+that fits in with the rug right ?
+
+I cancelled Entex gas at Durness effective tomorrow- they will send final bill to Durness
+ily
+kay
+
+so do we really splurge and go ocean view or save the money and get messages and shop ?
+
+Workbooks.Open Filename:= _
+        "\\enehou\houston\common\Global_Trading\Financial_Trading\Book\ExchangeFile.xls"
+
+volume 1 bid is 3.31
+volume 2 bid is 3.325
+
+Dutch,
+
+Per your request, please see attached volumes set 1 and 2 for your bid.
+
+Thanks,
+Russell
+
+ << File: NYMEX Quote.xls >> 
+
+the day is already bad, the NYMEX had a bomb threat and they evacuated 
+
+ILY
+
+dq

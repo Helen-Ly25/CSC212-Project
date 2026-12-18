@@ -1,0 +1,82 @@
+?
+
+In order to meet our objectives the  book is divided into 11 chapters.?  In=
+=20
+chapter 1 we give an overview of the fundamental principals needed to  mode=
+l=20
+and price energy derivatives which will underpin the remainder of the  book=
+.?=20
+In addition to introducing  the techniques that underlie the Black-Scholes=
+=20
+modelling framework we outline  the numerical techniques of trinomial trees=
+=20
+and Monte Carlo simulation for  derivative pricing, which are used througho=
+ut=20
+the book.
+
+?
+
+In Chapter 2 we discuss the  analysis of spot energy prices.? As  well as=
+=20
+analysing empirical price movements we propose a number of processes  that=
+=20
+can be used to model the prices.?  We look at the well-know process of=20
+Geometric Brownian Motion as well as  mean reversion, stochastic volatility=
+=20
+and jump processes, discussing each and  showing how they can be simulated=
+=20
+and their parameters estimated.
+
+?
+
+Chapter 3, written by Vince  Kaminski, Grant Masson and Ronnie Chahal of=20
+Enron Corp., discusses volatility  estimation in energy commodity markets.?=
+ =20
+This chapter builds on the previous one.? It examines in detail the methods=
+, =20
+merits and pitfalls of the volatility estimation process assuming different=
+ =20
+pricing models introduced in chapter 2.?  Examples from crude, gas, and=20
+electricity markets are used to illustrate  the technical and interpretativ=
+e=20
+aspects of calculating volatility.
+
+?
+
+Chapter 4 examines forward curves  in the energy markets.? Although  such=
+=20
+curves are well understood and straight-forward in the most financial =20
+markets, the difficulty of storage in many energy markets leads to less wel=
+l =20
+defined curves.? In this chapter we  describe forward price bounds for ener=
+gy=20
+prices and the building of forward  curves from market instruments.? We =20
+outline the three main approaches which have been applied to building=20
+forward  curves in energy markets; the arbitrage approach, the econometric=
+=20
+approach, and  deriving analytical values by modelling underlying stochasti=
+c=20
+factors.
+
+?
+
+Chapter 5 presents an overview of  structures found in the energy derivativ=
+e=20
+markets and discusses their uses.? Examples of products analysed in this =
+=20
+chapter include a variety of swaps, caps, floors and collars, as well as=20
+energy  swaptions, compound options, Asian options, barrier options, lookba=
+ck=20
+options,  and ladder options.
+
+?
+
+Chapter 6 investigates single and  multi-factor models of the energy spot=
+=20
+price and the pricing of some standard  energy derivatives.? Closed form =
+=20
+solutions for forward prices, forward volatilities, and European option=20
+prices  both on the spot and forwards are derived and presented for all the=
+=20
+models in  this chapter including a three factor, stochastic convenience=20
+yield and interest  rate model.

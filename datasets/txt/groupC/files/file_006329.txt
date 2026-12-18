@@ -1,0 +1,80 @@
+J. Economic Dynamics And Control Vol. 21 (8-9) pp. 1471-1491
+Copyright (c) 1997 Elsevier Science B.V. All rights reserved.
+Order flow and the bid-ask spread: An Empirical Probability Model Of Screen=
+-Based Trading=20
+a Tim Bollerslev
+b Ian Domowitz
+c Jianxin Wang
+a , Department of Economics, Rouss Hall, University of Virginia, Charlottes=
+ville, VA 22901, USA
+, NBER, Cambridge, MA 02138, USA
+b , Department of Economics, Northwestern University, Evanston, IL 60208, U=
+SA
+c , School of Banking and Finance, University of New South Wales, Kensingto=
+n, NSW 2033, Australia
+Abstract
+A probabilistic framework for the analysis of screen-based trading activity=
+ is presented. Probability functions are derived for the stationary distrib=
+utions of the best bid and offer, conditional on the order flows. By identi=
+fying the unobservable order and acceptance flows, our estimation method pe=
+rmits the prediction of the stationary distributions of other market statis=
+tics. A test is proposed that allows a comparison of predicted and sample b=
+id-ask spread distributions taking parameter estimation error into account.=
+ The methodology is applied to the screen-based interbank foreign exchange =
+market, using continuously recorded quotes on the Deutschemark/US dollar ex=
+change rate.=20
+Keyword(s): Screen-based trading; Limit order book; Order flow; Bid-ask spr=
+eads; Statistical model evaluation; Foreign exchange quotations
+
+Journal of Banking & Finance
+Volume 18, Issue 1, 01-January-1994=20
+
+J. Banking And Finance Vol. 18 (1) pp. 199-206
+Copyright (c) 1997 Elsevier Science B.V. All rights reserved.
+Variance increases following large stock distributions: the role of changin=
+g bid--ask spreads and true variances=20
+a David R. Peterson
+a Pamela P. Peterson
+a , Florida State University, Tallahassee, FL, USA
+Received 1 June 1992; Revised 1 December 1992
+Abstract
+In this study we examine two factors affecting variance increases following=
+ stock distributions: changing bid--ask spreads and the true variability of=
+ the underlying value of the firm. Employing data from the CRSP NASDAQ and =
+NMS files, we find a relatively minor role for changing spreads. Increases =
+in true variances are the major component of variance increases with change=
+s in return autocorrelations playing an important role.=20
+Keyword(s): Stock distributions ; Return variances ; Bid--ask spreads ; Ret=
+urn autocorrelations
+
+Journal of Financial Markets
+Volume 1, Issue 1, 30-April-1998=20
+
+J. Financial Markets Vol. 1 (1) pp. 89-119
+Copyright (c) 1998 Elsevier Science B.V. All rights reserved.
+Bid--ask spreads with indirect competition among specialists=20
+a Thomas Gehrig
+b Matthew Jackson
+a , Institut zur Erforschung der wirtschaftlichen, Entwicklung, Universit?t=
+ Freiburg, D-79085 Freiburg, Germany
+b , Humanities and Social Sciences 228-77, California Institute of Technolo=
+gy, Pasadena, CA 91125, USA
+Abstract
+We examine the prices quoted by specialists (or dealers) who have monopoly =
+power to set prices (bids and asks) for a given asset, but who face indirec=
+t competition from other specialists who trade in related assets. In the co=
+ntext of a simple model where investors have mean-variance preferences, we =
+characterize the equilibrium bids and asks quoted by K specialists in N ass=
+ets, where some specialists may control more than one asset. We compare the=
+ equilibrium spreads as the number (and factor structure) of the assets eac=
+h specialist controls is varied. It is shown that for some constellations o=
+f initial portfolio holdings and asset covariance it is socially preferred =
+to have competing specialists, while for others it is socially preferred to=
+ have their actions coordinated (or to have one specialist control several =
+assets). In a simple factor model, we show how the optimal specialist contr=
+ol structure depends on whether the assets trade as substitutes or compleme=
+nts. In some situations it is beneficial to have specialist power concentra=
+ted within industries, in other situations, across industries, and in yet o=
+ther situations, not to be concentrated at all. ? 1998 Elsevier Science B.V=
+. All rights reserved.=20
+JEL Classification: D43; G12

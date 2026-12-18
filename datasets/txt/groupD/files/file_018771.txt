@@ -1,0 +1,77 @@
+When the underlying obligation/right is registered with the Central Bank, the 
+corresponding hedge transaction must be informed to the Central Bank within 
+10 days of its execution. When there is no registration with the Central 
+Bank, the banks executing the foreign exchange agreements relating to the 
+hedge transaction must verify the existence of the obligation/right being 
+hedged.
+
+Examples
+
+Commodity swap between two Brazilian companies:
+As per what has been said above, there is nothing that precludes Enron Brazil 
+of entering into a swap with another Brazilian company regarding any 
+commodity traded by Enron (Pulp, Paper, Petrochem products, Power, Gas). 
+Enron does not need to be a financial institutions to provide swaps 
+transactions. On the other hand, I am not sure yet on the following points: 
+(1) Does such swap agreement should be registered with CETIP or any other 
+clearing system to be valid under Brazilian regulations? (2) What are the 
+taxes involved in a swap?
+
+Commodity swap between a Brazilian company and an offshore company:
+This kind of deal seems to be also available in the Brazilian market and the 
+only difference from example 1 would be the fact that it must be registered 
+with the Central Bank and it would involved transfer of foreign currency.
+
+Commodity swap between two offshore companies but involving Brazilian exports:
+I am not sure if Brazilian regulations would have anything to do with a 
+transaction like this one. I would assume that a Brazilian exporter would 
+sell to their offshore subsidiary and such subsidiary would sell to their end 
+customer. Enron would step in and offer a swap agreement for the offshore 
+subsidiary of the Brazilian company therefore Enron would not have any 
+involvement with Brazilian regulations because it would not be dealing with 
+Brazil. 
+
+Prepays (Pulp & Paper, Petrochem, Power)
+
+The regulations currently in force governing export prepayments, especially 
+Central Bank of Brazil's Carta-Circular 2624, of February 14, 1996, establish 
+that all repayments of principal under such transactions must necessarily be 
+made by means of shipments of the relevant exported goods.  Carta-Circular 
+2624 allows cash remittances abroad only in regard to payments of interest 
+under the facility.  Therefore, it is not possible to structure a transaction 
+where the repayment of principal will be made only in cash or where the 
+borrower has the ability to choose between paying cash or exporting the goods.
+
+A transaction that involves structuring a direct loan to the Brazilian 
+company where the value of the principal of which would be tied to the price 
+of the relevant commodity is very difficult to be approved.  Under a direct 
+loan registered with the Central Bank the borrower may remit all due amounts 
+of principal and interest in accordance with the schedule of payments 
+attached to the certificate of registration. The problem with such 
+alternative is that, although there are no express regulations preventing it 
+to do so, the Central Bank will most probably not issue a prior authorization 
+for such type of loan, as it only normally issues authorizations for normal 
+loans where the principal is a fixed amount and the interest rate is either a 
+fixed rate or a floating rate (normally based on LIBOR or US Treasury).  It 
+should also be noted that generally speaking all interest payments under such 
+an agreement are subject to withholding tax at the rate of 15% p.a.
+
+CC 5 Account
+
+A possible alternative way to structure a prepay would be by using a 
+non-registered loan with the Central Bank.  Under such alternative, the funds 
+disbursed by Enron under the loan would be remitted to Brazil through an 
+international transfer of Brazilian currency, as allowed by Circular 2677 of 
+the Central Bank of Brazil. The international transfer of Brazilian currency 
+("International Transfer") is a system which uses a non-resident current 
+account in Brazil and the Brazilian interbank foreign exchange market to 
+effect remittances of funds to and from Brazil.  Under such system, a lender 
+that wishes to disburse funds to a Brazilian borrower makes a foreign 
+currency deposit with a bank located outside of Brazil ("offshore bank")  and 
+instructs the offshore bank to deliver such dollars to a Brazilian bank in 
+exchange for Brazilian currency.  Such Brazilian currency is then deposited 
+in a non-resident account held by the offshore bank in Brazil and thereafter 
+transferred to the borrower. The repayments follow the inverse procedure, 
+i.e. the borrower deposits the amount in a non-resident account of an 
+offshore bank and instructs it to exchange the funds into foreign currency 
+and deliver them to the lender abroad.

@@ -1,0 +1,78 @@
+The following are the  personal and work e-mail addresses of the Polish
+trainees in College Station.
+
+Sylwester Rutkowski  sylwesterr@usa.net, sylwester.rutkowski@destia.com
+Patricia Dalecka  pdalecka@hotmail.com, patrycia.dalecka@destia.com
+Danusia Mas   danusia.mas@destia.com
+Lidia Olczyk   lolczyk@usa.net, lidia.olczyk@destia.com
+Robert Lyczak   rlyczak@yahoo.com, robert.lyczak@destia.com
+
+I would like to invite you to join us for a paintball game next Saturday,
+Feb 5th. The purpose of this event is to develop team building among our
+student members, Board of Advisors, and corporate clients.
+
+In addition, I would like to invite you to participate in our Mock
+Sales day on Saturday, Feb. 12th.  During this day, the new members will
+first receive training on AIESEC sales/knowledge and then role play with our
+Board of Advisors and alumni acting as company
+representatives. Sharing your AIESEC and work experience would be a
+valuable contribution to our training program.
+
+I will get in touch with you regarding these events in the beginning of
+next week, as soon as I have the time and place finalized.
+
+I appreciate your interest in working with us.
+
+Best regards,
+
+Biliana Pehlivanova
+Vice President of Incoming Exchange
+AIESEC Houston
+
+Bryan,
+
+FYI
+
+Vince
+Dan sent this information as a follow up to our meeting this week.  If there 
+is any additional information you would like to see, please let me know.
+
+In the absense of any objections, I would like to begin having our analysts 
+use the Financial Stress score to underwrite small exposures where financial 
+statements are not received.  In addtion to saving some expense, this will 
+allow greater consistentency.  And moving forward, I believe we can map 
+expected defaults from FStress score ranges to those implied in credit 
+spreads, and in doing so map to E-ratings for use in credit reserve 
+analytics.  I've had prelimiary discussions with Rabi and Amititava regarding 
+this.
+
+Any additional insights would be helpful, and thanks for your help.
+
+Mark,
+
+Attached are a presentation on the Financial Stress Score and the countries
+that have risk scores available today. Please let me know if you have any
+questions.
+
+In response Vince's question regarding false positives from the model, that
+is a little difficult to answer.  The model is predicting the likelihood of
+a company experiencing financial distress.  We are not saying that all
+companies with a high risk score will experience financial distress.  In
+other words, it is not really a yes or no proposition.  It' not like a drug
+test where the test either comes back positive or negative and ocassionally,
+you get a false positive test result.  We are identifying companies that are
+at high risk for failure.  Some of those high risk companies will fail and
+some will not fail.  How many in each classification that will ultimately
+fail is addressed in the performance charts attached below.
+
+Please let me know if you have any other questions or need any additional
+information.
+
+Dan Barry
+Dun & Bradstreet
+Analytical Services
+barryd@dnb.com
+Phone (713) 953-5458
+Fax     (713) 953-5454
+ <<enron fss.ppt>>  <<Globalfailure.ppt>>  <<Fin Stress Understanding.doc>>
+ <<FSS performance.doc>>

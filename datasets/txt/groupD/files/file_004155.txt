@@ -1,0 +1,74 @@
+Mary
+
+Done.  Deal #749217.
+
+D
+
+Please add a deal in March for 17, 18, & 19th for 5,000 a day at HSC GD -.03
+
+Hollis Kimbrough
+04/10/2001 01:31 PM
+Mark,
+
+Since we have not heard back from legal let's use this phrase:  "The data on 
+this disk is intended for the exclusive use of NREL and is not intended for 
+further distribution."
+
+HK
+
+I think I have the formulas fixed in this one.
+
+Tom,
+
+Here is a sample of the output for this request. For this I have only used 
+May 2002. I for the boxplots one has had records removed when the ambient and 
+gearbox temp is less than 0 (I can provide turbines and times if needed). 
+There were many records where this occured. There were also 5 records where 
+the Gearbox temp was over 100 and these were also removed. All of these over 
+100 records occured on turbine 105 on May 1st between 1640 and 1740 (UTC). 
+Temperatures were as high as 366. 
+
+If this format is acceptable let me know and I will generate graphs for the 
+data we have (Jan - "current" 2002).
+
+Mark
+
+Tom,
+
+The graphs attached are formatted the same as the sample set I sent you 
+earlier. As of today, Desert Sky 10-minute data has not been uploaded for 
+June 2002 yet, and the data for Jan is nonexistant, so the graphs go from Feb 
+to May 2002. 
+
+If you have questions or comments let me know.
+
+Mark
+
+Andre,
+
+Here is a short subset of 10-minute records containing the extreme 
+temperature event (approximately 3 hours of before/after data). The turbine 
+was #105 at Desert Sky on May 1st. Times are in UTC. The values are 10-minute 
+averages.
+
+If you have additional questions let me know.
+
+Mark
+
+Joe,
+
+Attached is the Curtail200206.db file. I have a question about a sequence of 
+events. For turbine 840006029 on June 19th the turbine is "Energy curtailed" 
+(Index = 10843), THEN it has the message "Turbine Com Established" (Index = 
+10855). Then there are no other messages (for that turbine) until a "Energy 
+curtailed" message (Index = 11134).
+
+Is there anything I can assume about the time between the curtailment 
+messages? For example, was the turbine uncurtailed when the com established 
+message was recorded? Or are did the turbine become uncurtailed and no 
+message was recorded? 
+
+Thanks,
+Mark
+
+Tom,

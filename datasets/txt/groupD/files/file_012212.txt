@@ -1,0 +1,75 @@
+A list of additional objectives to be addressed by the cross functional tea=
+m has been prepared by Wanda.  These include:
+=09
+Develop a qualitative operational risk assessment approach and implement.  =
+This approach should enable a quick review of key functions and standards t=
+o identify weaknesses, monitor progress over time, and provide management w=
+ith a representation of operational risk.
+Assess and improve integrity of daily risk reports, i.e. require confirmati=
+on that all books are captured, aggregated and processed through RisktRAC, =
+CreditAg, and Infinity applications
+Ascertain the extent of spreadsheet usage across Enron and develop the abil=
+ity to monitor NOP, V@R, and MTM for spreadsheets separately, i.e. a Spread=
+sheet DPR.  Work with GRMO to develop "rules of use" for financial valuatio=
+n models and spreadsheet "books"
+Utilize the existing RMS database and develop the ability to monitor interc=
+ompany - interbook activity (initially for forward positions only) and repo=
+rt variances=20
+Recommend metrics for quantitative measurement of operational risk
+Access need for additional or improved risk databases
+
+Wanda will be contacting each of you to identify your designated operationa=
+l risk contact that will participate on this cross-functional team. =20
+
+Thanks,
+
+Rick Buy
+
+UGHHHHH!!
+
+As you are all aware, the latest Risk Management Policy specifically addresses Operational Risk, and more specifically commits Enron to develop systems and processes that enable Enron to better evaluate its operational risk.  To that end, I have asked Wanda Curry to lead a cross-functional team (the "Operational Risk Committee"), which will be jointly accountable for meeting this commitment. I would like to have representatives from Enron Assurance Services, RAC, Research, Information Technology, GRMO and Arthur Anderson.  
+
+Enron's primary objective for monitoring its exposure to operational risk is to (a) identify the derivation of operational risk exposures and (b) improve the Company's systems and processes to mitigate such risk. The guidelines for operational risk assessment are essentially undeveloped.  It will be our challenge to identify, assess, categorize, quantify and mitigate exposure to operational risk.   
+
+The risk capital allocation process includes the consideration of operational risk.  Initially, this assessment will be based on a qualitative view of the business unit's internal processes, people and systems. The initial goal, for completion prior to year-end 2001, is to establish a baseline and/or report card to convey a sense for where we are now.  It is Enron's objective, as reflected in the Risk Management Policy, to increase the sophistication of risk measurement for operational risks through documented qualitative assessments and quantitative measurements.  
+
+A list of additional objectives to be addressed by the cross functional team has been prepared by Wanda.  These include:
+	
+Develop a qualitative operational risk assessment approach and implement.  This approach should enable a quick review of key functions and standards to identify weaknesses, monitor progress over time, and provide management with a representation of operational risk.
+Assess and improve integrity of daily risk reports, i.e. require confirmation that all books are captured, aggregated and processed through RisktRAC, CreditAg, and Infinity applications
+Ascertain the extent of spreadsheet usage across Enron and develop the ability to monitor NOP, V@R, and MTM for spreadsheets separately, i.e. a Spreadsheet DPR.  Work with GRMO to develop "rules of use" for financial valuation models and spreadsheet "books"
+Utilize the existing RMS database and develop the ability to monitor intercompany - interbook activity (initially for forward positions only) and report variances 
+Recommend metrics for quantitative measurement of operational risk
+Access need for additional or improved risk databases
+
+Wanda will be contacting each of you to identify your designated operational risk contact that will participate on this cross-functional team.  
+
+Thanks,
+
+Rick Buy
+
+Thanks for keeping me posted.  --Sally 
+
+Sally -- just FYI in case it comes up, a counterparty search was done on the potential Terrorist list related to the Asset Freeze that bush ordered
+
+We found one name in the system that matched, and we are currently working on determining if we have actualy transacted with the person.
+
+Will keep you posted if we find out that we have or are doing business with him
+
+Beth
+
+Beth,
+
+I have voice mailed John Brindle, Sr. Director, Corp-Public Affairs, who according to Bill Donovan is currently responsible for International Security and the correct Enron Contact on this matter.  
+
+In summary, the CP in question (Mustafa M Ahmad - only a name match we are not certain of an exact match) was set up in GCP as an EES Gas customer as part of the legacy cleanup during August.  A CP with this name is listed in the HP9EESOCA billing system as active.  The record has been suspended in GCP by London and based on our records and research there is no active A/R or MTM exposure.
+
+Expect that upon further instructions from John Brindle, and confirmation of an exact match, we will proceed with Settlements and potentially CSC as appropriate.
+
+Awaiting further instructions from John Brindle.
+
+James
+
+Regarding the CP mentioned below (Mustafa M Ahmad).  A CP with this name is listed in the HP9EESOCA billing system as active.  We could not find a contract with this Counterparty.  
+
+More detailed info on the CP is below.  Do we have any additional information regarding the person listed in the published list?

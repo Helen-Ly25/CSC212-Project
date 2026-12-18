@@ -1,0 +1,75 @@
+Latter
+							 Chris
+
+ 
+
+Is this the Class Average Profile?
+
+Chris,
+
+We require 2000 load profiles for SDG&E.  Unlike the other utilities, SDG&E does not have 2000 LPs loaded on their web-site.  Do you know of a contact at who may be able to help us?
+
+Thanks,
+
+Ken
+
+Jeff:  I just reviewed data on the Cal Poly SLO campus which is up to date through yesterday.  The logon and password I am giving you is the campus' and should be kept confidential. 
+
+Url for web   <http://ci.ees.enron.com>
+Logon = John Doe
+Password = uccsuweb01
+
+Enter the Site
+
+Click on  "Cal Poly SLO"
+Click on "your energy account" (on left)
+Click on  New-Energy Sense 3.0 (under Demand Profiling)
+
+At Logon enter edward
+password = slojo
+company = uc/csu
+
+Let me know if you need help.
+
+Paulett,
+	What is the phone number for that room? Murray O'Neil calling in from Portland.
+
+REMINDER:
+
+	Calendar Entry	
+
+Brief description:
+Date:
+Time:
+
+Systems Meeting - Intermediate Solutions & Intramonth Book - EB8c1
+07/31/2001
+02:00 PM - 03:30 PM
+
+Detailed description:
+Sent for Sean Holmes/Paige Grumulaitis/Glenn Dickson
+
+MEETING RESCHEDULE NOTICE:
+THIS IS AN IMPORTANT MEETING, PLEASE PLAN TO ATTEND
+
+Please respond to this invitation.
+
+Thanks,
+Paulett
+
+Invitations have been sent to:	Sean A Holmes/HOU/EES@EES, Paige Grumulaitis/HOU/EES@EES, Glenn Dickson/HOU/EES@EES, Anthony Dayao/HOU/EES@EES, Phil Layton/HOU/EES@EES, Scott Mills/HOU/EES@EES, Beth Apollo/Enron@EnronXGate, Kenny Ha/HOU/EES@EES, Larrissa Sharma/HOU/EES@EES, Steven Gullion/HOU/EES@EES, Todd Taylor/HOU/EES@EES, Todd Busby/NA/Enron@Enron, Jeff Richter/Enron@EnronXGate, Murray P ONeil/ENRON@enronXgate, Chris Stokley/ENRON@enronXgate, Berney C Aucoin/Enron@EnronXGate, Rogers Herndon/Enron@EnronXGate, Todd Perry/Enron@EnronXGate, John A Pierce/HOU/EES@EES
+Optional invitees:	Viviana Palma/HOU/EES@EES, Yvette Stevenson/HOU/EES@EES, Blanca Carrizales/Enron@EnronXGate, Kathy Bass/HOU/EES@EES, Debra Coleman/ENRON@enronXgate, La Donna Finnels-Neal/Enron@EnronXGate, Christina Liscano/HOU/EES@EES, Tasha Lair/HOU/EES@EES
+
+Diane,
+
+	Jeff Richter has put me on task to resolve the issue that we currently have in trying to get meter data from CSC in a timely matter. Michael Frazier mentioned that you had sent a proposal to Jeff, and that you were waiting on him to review it and give you a sign off to go forward on your proposal. However, when I spoke w/ Jeff last night he had not yet received your proposal. Could you please forward your proposal to myself and Murray O'Neil so we can get up to speed as to what our option are in resolving this issue.
+
+									Chris Stokley
+									503-807-8959
+
+fyi
+
+I just talked to the developer and the MV90 and MDMA data sinks up daily.  The previous day's
+read should be available in MDMA the next day.  I haven't asked for a logon and password to get
+into MV90 because I am not sure you would want the data from MV90.  From my understanding,
+MV90 will hold the raw usage and it does not get validated for high low checks or other errors until it gets to MDMA.

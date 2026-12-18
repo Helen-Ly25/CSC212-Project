@@ -1,0 +1,74 @@
+One Long Tier 1 NG or NN	(1 * $4,500)			=
+$4,500
+One Short Tier 2 NG or NN	(1 * $4,000)			=	-
+$4,000
+Net Scan Risk		($4,500-$4,000)			=		$
+500
+Spread Rate			(1* $500)			=	+
+$   500
+Total Requirement						=
+$1,000
+Scan Risk Example Summary
+Margin on a Spread Between a Tier 1 and Tier 2 Futures Contract
+Clearing Member (Maintenance Margin):
+$1,000
+Member Customer (Initial Margin):
+$1,100
+Non-Member Customer (Initial Margin):
+$1,350
+
+ Inter-Month Spread  Margins on Natural Gas and Henry Hub Swap Futures
+Contracts
+				Clearing			Member
+
+				Member		      Customer
+Non-Member
+Tier 1 (1st  Nearby Month):			 $500			$550
+$675
+Tier 2 (2nd  Neaby Month):			 $250			$275
+$237
+Tier 3 (3rd  - 6th  Nearby Months):		 $250			$275
+$237
+Tier 4 (7th   - 12th Nearby Months): 		 $250			$275
+$237
+Tier 5 (12th  and greater):			 $100			$110
+$135
+
+The inter-commodity spread margins will be $0 between Natural Gas (NG) and
+Henry Hub Swap (NN) futures contracts. Spread credits between Henry Hub Swap
+futures and all other NYMEX energy products will be the same as the Natural
+Gas spread credits.
+Should you have any questions regarding these changes, please contact Arthur
+McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.  This notice
+supersedes all previous notices regarding outright and spread margins for
+the NYMEX Natural Gas (NG).
+
+At the request of Brandon Wax, I am attaching our proposed form of Non-Disclosure Agreement.  If the enclosed meets with your approval, please execute the agreement and return it to me via fax no. (713) 646-3490.  I will then have it executed by Enron.  If you have any comments or questions please call Anne Koehler, Senior Counsel, at (713) 853-3448 or me at (713) 853-3399.  We look forward to hearing from you.
+
+ 
+
+Please see attached.
+
+ 
+Regards,
+
+Wendi LeBrocq
+3-3835
+
+OK for me.
+Tana/Kelly/Karen:
+
+The product long descriptions below will fall under the new product type:  
+
+						US Recycled DLK Phy
+
+ Credit (Tom Moran) has approved copying the profiles for the new product type from the following:
+
+						US Recycled OCC Phy
+	
+
+Please respond no later than 10am on Wednesday, September 26.
+
+Thank you.
+
+I agree with that we should copy the profile from US Recycled OCC Phy for this new product.

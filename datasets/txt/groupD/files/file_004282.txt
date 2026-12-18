@@ -1,0 +1,75 @@
+The reason for the change is we have recieved more FERC data requests on capacities and scheduled volumes.
+lets try this for a while and see how it is working.
+
+                    Kenneth G
+Becky:
+There will be a meeting at 3:00 PM MST today to update our startup plan.
+My predicion this morning was that we would not need gas before Monday,
+morning July 30, but there is a slim chance that startup may occur late
+Sunday, July 29.
+
+The good news is that the gas requirement for the startup day will be less
+that 10,000 MMBTU's.  Can we take that much on Sunday if they get ahead of
+schedule?
+
+By copy to Kim:  We do not expect to make any MW on the startup day. In
+fact after the Steam Blow activity, we will shut down for several hours to
+put the steam piping back in an operational state.
+
+Ken
+
+When doing allocation process and we allocate points or groups on the Timely, Evening, or Non-Grid. 
+We allocate with the capacities that are loaded from CAS.  When allocating points or groups that have
+not previously been allocated on any of the previous cycles during ID-1 or ID-2 we need to use the flow rate calculation.
+.
+Example :  Allocations are as follows
+
+The only point to be exempt from this method should be Socal Needles because of their window issue
+Timely:        M/L Thoreau West System                1093.000  (capacity)
+                   I/B Link                                             700.000  (capacity)
+                   Laplata/Ignacio                                  500.000  (capacity)
+                   Socal Needles                                   775.000  (Window)
+Evening:      Same sequence 
+Non-Grid:     Same sequence
+
+ID-1or ID-2:  Same sequence shows up to be allocated.  
+                   Since they were previously allocated on the earlier cycles we do not need to right mouse 
+                   click and calculate flow and update capacity based on flow rate.  The only time we should 
+                   have to calculate flow rate is when there is a new point or group shows up that has not been previously
+                   allocated.                   
+             
+ The reason for the change is we have recieved more FERC data requests on capacities and scheduled volumes.
+lets try this for a while and see how it is working.
+
+                    Kenneth G
+Due to additional work that needs to be completed before staem blows.
+Please move this schedule back 24 hours
+We will not be needing gas before Thusday the 31st.
+
+Griffith Gas & Electric Schedules for the next 4 days:
+
+1) Saturday 7/28 HE 8:00 AM to Sunday 7/29 HE 7:00 AM
+2) Sunday 7/29 HE 8:00 AM to Monday 7/30 HE 7:00 AM
+3) Monday 7/30 HE 8:00 AM to Tuesday 7/31 HE 7:00 AM
+4) Tuesday 7/31 HE 8:00 AM to Wednesday 8/1 HE 7:00 AM
+
+(Embedded image moved to file: pic04966.pcx)
+
+(Embedded image moved to file: pic07376.pcx)
+
+(Embedded image moved to file: pic13931.pcx)
+
+(Embedded image moved to file: pic26308.pcx)
+
+(Embedded image moved to file: pic16944.pcx)
+ - pic04966.pcx 
+ - pic07376.pcx 
+ - pic13931.pcx 
+ - pic26308.pcx 
+ - pic16944.pcx 
+
+I will be here Tuesday only this week.  Tuesday works for me.
+
+ds
+
+Tuesday, Wednesday or Thursday should work for me to participate on the conference call...   thanks

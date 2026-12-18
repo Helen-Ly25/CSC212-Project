@@ -1,0 +1,74 @@
+Debra Perlingiere
+	Kathryn Franz@ENRON
+	07/21/2000 03:11 PM
+		 
+Taffy, Debra:
+
+The instructions for fixing the Word saving problem are below. 
+
+If you need me to do this, please open a ticket with the Resolution Center 
+and then call me.
+
+Thanks!
+
+===========================
+Kathy Franz
+Windows 2000 Desktop Support
+Enron Corporate - EB2254C
+kathryn.franz@enron.com
+713-345-4928 (voice)
+713-327-4709 (pager)
+
+	Office: Save As... responds very slowly when naming the file
+Mike Hernandez on 06/12 at 10:04 AM
+Category: Applications 
+
+Problem: When a document is created or renamed using the Save As option under 
+the File menu, the system responds very slowly when typing in a file name.
+
+Cause: Office keeps a directory full of shortcuts to recently opened files.  
+As this directory gets larger, the problem starts to occur.
+
+Resolution: Delete the h:\application data\microsoft\office\recent 
+directory.  It will be re-created when the next file is saved.  Note: This is 
+a workaround, as this directory will re-populate itself over time and the 
+problem will resurface.  A long-term solution is being researched.
+
+Please place on your calender my vacation days beginning July 31st through 
+August 7th.
+
+Thanks!
+
+Debra Perlingiere
+
+Idacorp is faxing me a $10m guarantee from Enron to them with an expiration 
+date of 9/00.  In order for us to receive the $5m guarantee from Idacorp Inc. 
+as noted on your amendment sheet,  I need for you to speak to Bob Kenison 
+208-388-6407 in their credit dept.  
+
+Thanks 
+
+Debra Perlingiere
+
+A WMBE was executed in January of this year for this enitity and is in place.
+
+Debra Perlingiere
+
+Could I please see the following files as soon as possible. 
+
+Gulf Coast Utilities # 96003384 / 96003332
+Southern Union Company  # 96016888 / 96016887/ 96004620
+Markham Gas Corp. # 96008478
+city of Brazoria  # 96012228
+TXU Electric & Gas # 96022195
+TXU Energy Trading Co. # 96020552/ 96005359
+TXU Fuel #96003496 / #96001400
+TXU Fuel #96001402
+
+Thanks
+
+Debra Perlingiere
+
+Thanks!!!
+
+Did you get an answer to your question?

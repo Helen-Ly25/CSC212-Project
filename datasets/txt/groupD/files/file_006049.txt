@@ -1,0 +1,75 @@
+Today's round up of virus alerts:
+
+Win32/MTX.A.Worm - This Trojan virus infects the Windows
+directory and attempts to download files from a Web site. It
+then sends itself out as randomly named attachments. (Computer
+Associates)
+
+WM97/Verlor-I - Makes changes to the WINl.INI file and global
+Word template. (Sophos)
+
+WM97/Piper-A - This virus animates the Office Assistant when
+documents are opened, closed, created and saved in Word.
+(Sophos)
+
+WM97/Footer-O - This Word macro virus does nothing but
+replicate itself. (Sophos)
+
+W32/Apology - Sends an attachment of itself to anyone that an
+infected user e-mails. (Sophos)
+
+VBS/Lovelet-BF - Another Love Letter variant. This one comes
+with the subject "True Story...." and contains an attachment
+called MYLINONG.TXT.SHS. (Sophos)
+**********
+
+From the interesting reading category:
+
+The Encyclopaedia of Computer Security
+
+I got an e-mail from the publisher of this British-born site.
+The editor claims there are some 6,000 pages of information on
+the site and it's growing daily. Check it out at:
+http://www.itsecurity.com
+
+Sun admits to memory problem
+
+Problems with a memory component that Sun has been quietly
+trying to fix for the past several months are continuing to
+plague some large users of Sun's Ultra Enterprise Unix servers.
+And Sun has gone to extraordinary lengths to keep its customers
+quiet about the issue. Computerworld, 08/28/00.
+http://www.nwfusion.com/news/2000/0828sun.html
+
+Microsoft Word documents can be tracked on Web
+
+Creators of Microsoft Word documents can use the application's
+ability to include Web hyperlinks to remotely track who is
+reading a document, according to a study by the Denver Privacy
+Foundation published Wednesday. Network World, 08/31/00.
+http://www.nwfusion.com/news/2000/0831wordtrack.html
+**********
+
+Miss an issue?
+We keep all of our newsletters in an archive (thanks to Marlo
+and Chris) back on NW Fusion. Check out:
+http://www.nwfusion.com/newsletters/bug/
+
+To contact Jason Meserve:
+Got a security alert or bug patch question related to your
+corporate network? Post it at Experts Exchange on Fusion at
+http://nwfusion.experts-exchange.com/. Another network
+professional may have the solution to your problem.
+
+May We Send You a Free Print Subscription?
+You've got the technology snapshot of your choice delivered
+at your fingertips each day. Now, extend your knowledge by
+receiving 51 FREE issues to our print publication. Apply
+today at http://www.nwwsubscribe.com/nl
+
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail
+newsletters, go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp

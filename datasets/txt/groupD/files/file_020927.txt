@@ -1,0 +1,79 @@
+thanks
+
+also can you check on this one
+469388, broker has .0075
+
+Yes, these are deals 478198 and 478199. Both are entered under Natsource, and 
+should be for Q1-01. 478199 was entered with the wrong price (165.05). It 
+should be 164.95, and I'll change it when the Risk girls are done with their 
+calc.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+12/11/2000 02:32 PM
+missing 2 deals
+
+buys ees
+164.95
+25 mw
+Q1
+np15
+
+sell duke
+jan 
+25 mw
+np-15
+165.00
+
+these 2 deals kind of recognize 478198, and 478199.
+
+I like that. It has a homey, Mister Rogers ring to it.
+
+478199 has been changed to 164.95 price. And 477087 has been changed to 
+Q3-01. 
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+12/12/2000 07:56 AM
+has 478199 been changed yet?
+
+   Kate Symes @ ECT                12/11/2000 04:39 PM
+
+Yes, these are deals 478198 and 478199. Both are entered under Natsource, and 
+should be for Q1-01. 478199 was entered with the wrong price (165.05). It 
+should be 164.95, and I'll change it when the Risk girls are done with their 
+calc.
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+12/11/2000 02:32 PM
+missing 2 deals
+
+buys ees
+164.95
+25 mw
+Q1
+np15
+
+sell duke
+jan 
+25 mw
+np-15
+165.00
+
+these 2 deals kind of recognize 478198, and 478199.
+
+	
+	
+
+There is an hourly trader named Geir Solberg whose trades appear on our 
+reports to be confirmed.  We go into each trade and change them to not to be 
+confirmed.   The other hourly deals do not appear on these reports.  I think 
+perhaps his defaults are not set correctly.  Can you check with him on this. 
+I don't know why his are appearing on the reports and not other hourly deals.

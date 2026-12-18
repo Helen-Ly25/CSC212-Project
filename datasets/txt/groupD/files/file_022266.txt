@@ -1,0 +1,73 @@
+Attached is an updated list of questions after everyone's input.  I would like to discuss the changes
+	with you after Shelley's staff meeting.  Appreciate everyone's input.
+
+			
+			 
+
+	Thanks. Lynn 
+
+	Richard, are you Elizabeth's back up on this?  I want to be sure all the reps
+	have reviewed the capacity release info.  Please work with Terry to be sure
+	we have covered all the bases.  Thanks. Lynn
+
+Attached is the Transwestern Capacity Release Report that provides information for September 2001 invoicing.  The spreads to the California border narrowed during the month of September.  Therefore, two of the three index-based packages released by PG&E (Core) are below TW's max tariff rate and the third should be billed using the floor defined on the offer ($0.4455/dth), which does exceed the max tariff rate.
+TW Schedulers - I have left a copy of the flash invoices (processed as of late Friday) for all capacity release transactions and global settlement contracts in Amy's chair for your final disposition.  I have flagged all which may require some additional review/correction on your part.  I will be on a flight out Monday lunchtime for customer training and will not be back in the office until Thursday.  If you have any questions, please feel free to contact me by pager (800-718-0830). 
+ 
+ 
+
+Thanks,
+Elizabeth
+
+	FYI.  Thought you would like to see this. Thanks. Lynn
+
+UAT was completed today, 09/28/01.   
+
+All accounting reports are now ready for migration to the Business Objects Production environment effective 10/01/01.
+Note: 	Per discussions.....Please implement fix to resolve issue with the GISB Code hyperlink before 10/01/01 production date.
+
+Beta testing also concluded on 09/28/01.   Feedback from all participating beta testers was received.  Also, there were four beta testers (shippers) who were willing to participate in the NNG Beta test.  (Utilicorp, U.S. Energy, Nebraska Public Gas, and Virginia Power)
+  
+In summary, the overall comments were positive and the general reaction of beta testers is that they were "rather impressed with the progress that had been accomplished by NNG."  Detailed customer comments by report type including any "suggestions" will be forthcoming.
+
+Thanks.
+
+Legale and Larry.
+
+  
+
+	Vernon, looks good to me with Steve Kirk's small fix on last paragraph.  Thanks. Lynn
+
+Here is the final draft of the response letter for Virginia Power.  Please review and provide comments by Tuesday, October 2.  
+
+Thanks!
+ << File: VPEM9272001.doc >> 
+
+	Larry and Raetta, do we need to communicate this to the teams?  Thanks. Lynn
+
+FYI - Accounting types...
+
+Treasury, SAP, and GCP have been working together for a number of months to resolve payment issues.  During this time, Treasury has been reviewing each wire transfer manually.  It is now time to move to the next step and allow our banking system to provide these edits and focus our attention on just the wires that fail the edits.
+
+Treasury has partnered with GCP and SAP to quickly resolve any vendor master and data entry related issues.  This team will be working with business units as needed to expedite the correction and reprocessing of payments to meet the commercial needs of Enron.  We will need your cooperation to expedite the turn around on any items in your area.
+
+More detailed resolution procedures will be developed next week and communicated to all of you.  
+
+Thank you for your help in this process.
+
+Mary Perkins
+
+	FYI.  Thanks. Lynn
+
+Gas days Sept. 25 through Sept. 27 reflect a significant increase in volumes compared to previous days at the Lean Inlet and Outlet streams at Bushton.   Please verify the increased volumes for these dates before the PVR spreadsheet is submitted to Oneok .
+
+Thanks,
+Harry Woodson
+
+               Dates       Lean Inlet      Lean Outlet
+               09-21-01      -314,208         266,792
+               09-22-01      -303,783         257,499
+               09-23-01      -301,809         256,720
+               09-24-01      -304,705         286,232
+               09-25-01      -390,412         343,009
+               09-26-01      -423,215         368,703
+               09-27-01      -374,505         323,627

@@ -1,0 +1,76 @@
+Thanks!  
+
+I've forwarded this message to Geier and Bill Williams III, the Real Time 
+manager, who will remedy the problem - probably something to do with deal 
+blotter defaults.
+
+Thanks.
+Kate
+
+   
+	
+	
+
+There is an hourly trader named Geir Solberg whose trades appear on our 
+reports to be confirmed.  We go into each trade and change them to not to be 
+confirmed.   The other hourly deals do not appear on these reports.  I think 
+perhaps his defaults are not set correctly.  Can you check with him on this. 
+I don't know why his are appearing on the reports and not other hourly deals.
+
+Thanks!  
+
+The strips in this deal have been changed. Total MW for the deal is now 
+24,800. If this solves the problem, great. If not, let me know.
+
+Thanks,
+Kate
+
+The first two deals were already entered by Chris Mallory. Numbers are 478469 
+and 478477. I'll add APB as the broker on both those deals.
+
+The third deal was not entered and is actually a buy from Idaho, not Entergy. 
+478978
+buy Idaho
+25 MW
+325.00
+Jan
+Mid-C
+Off Peak
+
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+12/12/2000 02:26 PM
+missing deals
+
+buy scem
+25 mw
+560.00
+sp15
+next day
+on peak
+
+buy el paso
+25 mw
+375.00
+np15
+next day
+off peak
+
+buy entergy
+25 mw
+325.00
+jan
+mid c
+off peak
+
+Deal number 478905. Jeff Richter forgot to put the broker in. I'll change it 
+when the calc is done. 
+
+Thanks,
+kate
+
+Kerri Thompson@ENRON
+12/12/2000 02:29 PM
+missing deal

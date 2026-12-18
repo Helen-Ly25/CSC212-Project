@@ -1,0 +1,75 @@
+Have a nice day,
+Gary Sta. Maria
+Enron Messaging Security
+
+Iris Meunier@ECT
+01/23/2001 08:37 AM
+Hi everyone, and sorry for the delays all this is causing...
+
+The G&P calendar has not been used for months (ie.:  at least for the past 2 
+years...!).  I would not foresee any inconvenience with anyone using it.
+The request originally came almost 3 years ago from when I was working in 
+London (for the Gas & Power Trading groups).  Since then, I have moved to the 
+Madrid office and Lauren Urquhart has replaced me (with ext. 7359).
+
+I would suggest you maybe get in touch with Rachel Adams and see if she would 
+like to become the new "owner" of this calendar (if she sees any current 
+benefit in still having one), considering her important role on the trading 
+floor in London.  
+
+You can go ahead and erase my name from the owner list once you have a new 
+one.
+
+Best regards,
+Iris
+
+Enron Messaging Security@ENRON
+23/01/2001 15:31
+Good morning Ms. Meunier,
+
+V. Charles Weldon has submitted an eRequest to access the Gas & Power Trading 
+Calendar.  Please advise when the client has been given access or please 
+advise if the request should be rejected.  Thank you for your time and 
+assistance.
+
+Have a nice day,
+Gary Sta. Maria
+Enron Messaging Security
+
+European Notes Administration@ECT
+01/23/2001 08:12 AM
+Sent by: Sandra Freeman@ECT
+Hi Gary,
+
+Please contact Iris Meunier/MAD/ECT as she is the owner of the group and will 
+update any access.........she is listed below in my previous memo.
+
+Regards
+
+Sandra Freeman
+Enron European Messaging
+
+Good morning ENA,
+
+Please advise if V. Charles Weldon has been added to the ACL or if the client 
+needs to contact your Group to request access.  Thank you for your assistance.
+
+Have a nice day,
+Gary Sta. Maria
+Enron Messaging Security
+
+European Notes Administration@ECT
+01/23/2001 04:31 AM
+Sent by: Sandra Freeman@ECT
+	Gas & Power Trading Calendar
+
+Purpose:	This database is a group calendar, offering 
+appointment/event/reminder/anniversary booking and todo entry.
+Owner:	Gas & Power Trading.  Contact Iris Meunier at ext. 7359 for more 
+information.
+Designer:	This database is maintained by the Enron Europe Lotus Notes 
+Development Group. For information or maintenance call 6777.
+
+Group on ACL is as follows:
+
+ACCESS LIST: ECT$LON Cont. Power Trading Calendar - Editors DY

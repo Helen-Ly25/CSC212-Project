@@ -1,0 +1,77 @@
+If I don't drink anything, you get a ticket to the Blazers/Lakers game on 
+Dec. 13. If I do drink, you pay for it. How's that sound?
+
+Kate
+
+   
+
+So whats the bet for the game on Wednesday?
+
+I thought it might behoove you guys to know about this, even though I am 
+unclear as to its meaning myself. Basically, Cara made a change in scheduling 
+that she did not change in Enpower, and it has to do with an ongoing deal 
+being managed by the short and long term northwest desks. 
+
+In addition, Carla and I zeroed out a deal for Diana Scholtes in scheduling - 
+473338 - selling to Modesto at NP-15 for BOM on peak. For some reason, she 
+just needed it zeroed out for tomorrow, so we did not change the deal in deal 
+entry. If you have any questions, please let me know.
+
+Thanks,
+Kate
+819-2181
+Cara Semperger
+12/12/2000 03:45 PM
+I show now two Smurfit Deals,
+
+403522 for 25 flat, at 54.65,    and 246859.1 for 15  hlh, AND 25 hlh,   and 
+246859 for 15 llh AND 25 llh.
+
+I have zeroed out the 25's from 246859 in Scheduling, and we are flat now.  I 
+did not change it in the deal because we were calcing, and I want to check 
+with Diana first before doing it.
+
+What I show in Scheduling is a sale to Smurfit for 40 mw flat, which is what 
+is actually scheduled
+
+That sounds great. Just let me know when you guys are ready to run the test 
+upload. I can validate the deals and help work out any glitches, although it 
+sounds like everything will go smoothly.
+
+Thanks for all your hard work on this - having the swaps automated will make 
+my job much easier. Now you can kick back and relax before you make my job 
+obsolete!
+
+Kate
+
+I checked both of these deals, and they each show no broker fee. Mark Fischer 
+might have just changed this, but let me know if it's still not showing up in 
+your system.
+
+Thanks,
+kate
+
+Evelyn Metoyer@ENRON
+12/13/2000 11:55 AM
+Mark Fischer- traded 12-12-00
+deals 478539 and 478546
+Amerex shows no fee on these deals and we show $.0075
+
+Thanks!!
+
+I figured you'd probably see Geir before I do. If so, would you check with 
+him on these deals and find out if they should be with LADWPPX or Los Angeles 
+Department of Water and Power? I have a feeling it's the latter, but I'd like 
+to know for sure before I change the deals and eliminate the useless 
+counterparty name.
+
+Thanks,
+Kate
+Rhonda L Denton
+12/13/2000 03:39 PM
+There are several deals in the system for this month under this CP name.  If 
+this is supposed to be Los Angeles Department of Water and Power, please 
+change these deals and let me know when they have been changed.  There have 
+never been any deals under LADWPPX and I would like to inactivate if we are 
+not going to use this record ofr the California PX.  Please research and let 
+me know.

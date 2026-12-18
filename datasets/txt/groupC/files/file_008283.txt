@@ -1,0 +1,75 @@
+Thanks
+1:30PM is good for me.
+
+Chris Germany
+05/08/2000 09:22 AM
+Hi gang.  I want to meet tomorrow regarding the CES storage deal.
+
+Around 1:30PM?  Let me know.
+
+thanks
+
+Hi gang.  I want to meet tomorrow regarding the CES storage deal.
+
+Around 1:30PM?  Let me know.
+
+thanks
+
+I believe Kodak just doesn't support the USB connection very well.  I tried 
+the other connection and it works great.  I pulled all the tractor pictures 
+off the camera with no problem.  I still have not seen a photo as clear as 
+the very first one Chance pulled up of the family reunion though.
+
+All the tractor pictures are a little fuzzy.
+
+Doug, I believe this invoice from Consumers should be paid by CES.  Cora gave 
+a description of the invoice below.  Let me know what you think.
+
+Thanks
+Cora Pendergrass@ENRON
+05/05/2000 08:11 AM
+The title transfer fee is much like Michcon's in that if you move gas from 
+one marketer to another such as Columbia Energy Services to TXU instead of 
+nominating directly to the end user themselves they charge you a title 
+transfer fee.  TXU is the agent for Dahlmer Chrysler who is CES' end user 
+customer.  Therefore if Columbia were able to nominate from their pool 
+DIRECTLY to Dahlmer Chysler  they would not be charged the title transfer 
+fee.   However since TXU is there agent and CES has to nominate to TXU  
+(marketer to marketer) they are charge the fee.
+
+I love my sweats.  Hows muffy?
+
+achin@colcnr.com on 05/05/2000 09:39:44 AM
+Could you provide me with this rate again this month, please?
+
+Would you please write a description on how Consumers Energy works on the 
+billing for title transfers?  I need to explain this to Doug Kenny still.
+
+Thanks.
+
+I'm about to set up 11 contracts on Trco for May.  There is no rush on 
+setting these contracts up for Unify.
+
+I have fuel waivers on my CNG transport contracts.  I am entereing these fuel 
+waivers on the primary capacity deal in Sitara.  Do I need to enter them on 
+the secondary capacity deal ticket?
+
+Also, I have an IT discount on one of my Tennessee contracts on gas flowing 
+from the Gulf (East Region) to CNG (Market East Region).  Which transport 
+capacity deal ticket should I enter the discount on? 
+
+I think everything is OK now.  I set up deals 260724 (k#B00693026471), 260689 
+(k# F01978) and deal 260712 (k#I00454).  I changed the end date for deal 
+235701 (also k#B00693026471 - unpathed) to 4/30/00 and it still shows up in 
+Unify for May.
+
+Beavy, make sure you use the B*** k# with an MDQ of 9005 when you path May.
+Richard Pinion
+05/04/2000 08:12 AM
+I was under the impression that the new services were set up by Sylvia.  She 
+had discussed this several times with me in the last two weeks.  You should 
+only have to set up new deal tickets with the new service effective 5-1-00 
+and end the old tickets 4-30-00.
+The new service types should be as the below example - The new service type 
+is no longer "Transportation", it is now "Transportation-Pathed" for K# 
+B00693026471.

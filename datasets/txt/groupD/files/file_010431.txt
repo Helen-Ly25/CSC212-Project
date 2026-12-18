@@ -1,0 +1,75 @@
+Kathy
+
+	Dale, what is the timing for adding this information.  Also are you
+	or John setting up the meeting to discuss the accounting imbalance
+	info?  Thanks. Lynn
+
+Mike and I met today and have completed creation and testing of the database processes to breakup storage as follows.  Dale's team can implement these changes when ever they desire.  Please call Mike or I with questions.
+
+Service			Database / Excel Procedure
+Net FDD			No Change
+Packet				ETSMorningReportPacket (date)
+PNR				ETSMorningReportPNR (date)
+Total Net FDD/IDD Storage	Sum three items above
+Peak				ETSMorningReportPeak (date)
+Pack				ETSMorningReportPack (date)	
+Unanticipated Swing		No Change
+
+Don,
+Last week we talked about the Net IDD number displayed on the referenced report and the benefits of displaying the Net PNR activity separately from Net Packet activity. As a follow-up to that conversation I was able to confirm that the Service Sub Type in CMS was used to differentiate PNR contracts from Packets agreements in TMS.
+PNR has No Contract "Service Sub Type"
+Packets have a Service Sub Type of "A" (Seasonal), "B" (Backdraft) or "U" (Other). The Packet activity can be combined and reported as one number. 
+In addition, I have asked Contracts to establish Service Sub Types of Traditional, Non Traditional, and Storage for Service Type: SBA Pack/Draft so that Pack & Draft activity can be reported separately from the other activity. It is my  recommendation that the SBA line on the subject report be changed to report Peak activity (Service Type: SBA Winter Peaking) separately from Traditional Pack/Draft. The Non Traditional and Storage Pack/Draft should be used in calculating the Unanticipated Swing but should not be displayed on the report.
+If you have any questions or would like to discuss further, please call me     
+
+	FYI.  Thanks. Lynn
+
+ 
+Harry Woodson's grandfather passed away either last night or this am.  The services are to be held this weekend. He will be calling back with more details later today,  when we recieve the information we will forward to Ava.
+
+Harry is scheduled to work the core hours this weekend , Sherry is going to work for Harry on Saturday July 21st (the 6:30- the3:30 shift) Harry should be in on Sunday. Please make sure the weekend posting is updated accordingly.
+
+Will be keeping everyone up to date if there are more changes.
+
+Chris G
+
+	Ava, did you send out last weeks notes?  If so can you resend to
+	team advisors and coordinators.  Thanks. Lynn
+
+Today's team leader mtg., July 17th, will be held in conference room EB4194 at 2:30p.m-3:30p.m.
+
+Thanks,
+Ava-35842
+
+	Shelley, I think you want to continue using this report.  It is the report we have
+	used all along to confirm the number against the ultra sonic meters.  We can
+	discuss further if you like.  Thanks. Lynn
+
+Given the Oneok Arbitration Decision, does it make sense to continue to send this report out?  Is it consistent with the decision in that PVR is not used on a going forward basis?
+The attached is a copy of the spreadsheet reflecting the PVR  balance as of 7/16/01.
+If there are any questions, please contact me at (713) 853-7634.
+
+					 << File: PVR2001.XLS >> 	
+
+	Sheila, could I have one of the nights next week to give to Laura for Astro tickets?
+	I'll give you one of mine!!!!  Thanks. Lynn
+	
+
+Those tickets were given to Sheila for distribution.  Tuesday July 31st went to Rick and the next game is August 1,,,,,,,, I have not given these out, so let me know if you need them.
+
+Thank you,
+Ricki
+
+	Ricki, do we have any tickets for next week?  I would like to go ahead
+	and give Laura some as a "thank you" for switching pipelines.  Thanks. Lynn
+
+Lynn, If you have tickets available for the week of July 22nd and no one has a customer to take out, I would be interested
+in having them.  My Mother is in town and I would like to take her.  Thanks, Laura
+
+	
+	I have 4 astro tickets forTuesday, July 17 (Astro vs Cleveland Indians)  and
+	4 tickets for Friday, July 20 (Astro vs Cubs)
+
+	Does anyone have customers they would like to take. 
+
+	Please let me know the date, name of customer and customer company ASAP.

@@ -1,0 +1,75 @@
+Thanks!
+
+Min Zheng
+
+ 
+ 
+
+If you have not already done so, please send instructions to users (or IT support) to update machines in Portland.
+
+Thanks,
+Stacey		
+
+Dear all,
+
+Current Power Oracle production database has been retired. All Excel applications that directly involve with power database for "New ESTATE Alias" have been modified. Also, most of all PCs setting have been updated. Donnie's PCs setting will be updated on Monday.
+
+All those Excel applications infortrmation are in attached.
+
+Please let us know if there is any problem or need more information.
+
+Thanks!
+
+Min Zheng
+
+ << File: LatestEastApplicationForNewESTATEAlias.xls >> 
+
+ 
+
+I didn't hear much more than that myself.
+
+Stacey
+
+Not much else. Thursday the judge will approve or deny the deal. There is not too much worry about the creditors apposing the deal as has been reported. It is a matter of understanding the deal better since they were on the outside looking in.
+
+I heard that.  How was the floor meeting?
+
+Stacey
+
+UBS bought 100% of trading
+
+I heard that.  How was the floor meeting?
+
+Stacey
+
+UBS bought 100% of trading
+
+Steven Luong and Nick are working on a better list with more specific names.  I'll keep you informed.
+
+Stacey
+
+I could not find anything for Georgia Pacific or somebody called WAMP. There was also an SPPC which I really think is SPP(in Enpower) which is Sierra Pacific Power Company.
+
+John
+
+What is the exact name for Georgia Pacific?  We do not see any transactions with them in the system.
+
+Stacey
+
+ << File: customers served 1-9-02.xls >> 
+Don asked me to send you this file.
+
+Jeremy,
+
+We will need no additional curves.  Only those designated by the gas group will need to be moved.  Thanks for the heads-up.
+
+Stacey
+
+Stacey:
+
+The Gas Risk group is requesting that we preserve only a specified list of curves/pub codes for 
+NetCo/UBS, and to delete the rest of the curves from TAGG/ERMS.
+
+Please provide a list of Natural Gas curves/pub. codes that you would like to preserve in NetCo/UBS.
+
+I am attaching the list of Natural Gas curves to preserve that Kam provided, for your reference:

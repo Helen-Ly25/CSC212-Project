@@ -1,0 +1,74 @@
+I take this opportunity to request of Shirley that, subject to your
+approval, an overhead projector, screen and small lectern be made available
+for the room where the 11:30 luncheon meeting takes place.  Also, since I
+would like each participant to have his/her own copy, I would ask her to
+advise me as to the number of participants expected to attend, or
+alternatively, Shirley could make copies of the presentation handout when I
+bring the "master" copy in Thur. morn.
+
+I look forward to seeing you Wed. and Thur.  Best Regards,
+Ehud
+
+==============================================
+     Ehud I. Ronn
+     Department of Finance
+     McCombs School of Business
+     University of Texas at Austin
+     Austin, TX. 78712-1179
+     Voice:  (512) 471-5853
+      FAX:   (512) 471-5073
+      Internet:  eronn@mail.utexas.edu
+=================================================
+
+An interesting piece of information from the oil markets. 
+Iraq is trying to extract concessions from the US and threatens to shut down
+production as of Oct 1 (just in time for the US elections).
+
+The source of this info is Phil Verlaeger (an oil analyst).
+He is very good but excessively concerned with Iraqi machinations.
+He is the source of news (reported by Friedman of the New York Times in
+his op-ed columns) about massive Iraqi trading in the
+oil futures markets. I personally discount this info: the volume and 
+transparency of
+the oil markets  would not support this type of huge scale operations by 
+Saddam's
+government. There may be some trading by Iraqi officials on the side.
+
+Vince
+
+John,
+
+It seems to me that using a risk-free rate is not appropriate. I shall 
+elaborate on my 
+position and send you a longer message this afternoon (my time).
+
+Vince
+
+   
+
+Vince,
+
+John Sherriff recommended that I contact you regarding an interesting (and 
+potentially contentious) option valuation issue we are currently dealing with 
+in London.  We hold longish term options in a private company in Turkey which 
+is currently seeking to IPO.  The issue we are discussing with RAC is which 
+discount rate (i.e., risk-free? and if so Turkish or US?) should we use to 
+value these options
+
+First, some additional information.
+
+Option characteristics:
+-- 116,000 options (representing 9% of the company)
+-- Term:  minimum of 3 years but possibly longer -- still being renegotiated
+-- Strike price:  20% below the upcoming IPO price (either priced in US$ or 
+Turkish Lire)
+
+We currently hold the above number of options with a fixed price of $118.75 
+per option but 34,800 expire on July 15, 2000 with the remainder expiring on 
+December 15, 2000.  The company's investment bankers (ABN / AMRO Rothchilds) 
+are concerned regarding the strike price because it values the company at 
+$118 million and they believe the company is worth approx $300 million.  Due 
+to such a large "valuation gap", they originally encouraged us to exercise 
+all of the options by the end of June (IPO target date in late Sept / early 
+Oct).  Our counter-proposal is to "swap" instrinsic value for time value by 
+repricing the options strike higher while extending their term.

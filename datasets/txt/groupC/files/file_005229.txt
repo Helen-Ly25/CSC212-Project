@@ -1,0 +1,74 @@
+The Resolution desk has given me the password.   However,  George was not set up in deal blotter under North America,  East Region.   I have since submitted another E-request for George.   The reason is,   he cannot log onto blotter or create deals under his name.
+Can you watch out for this?
+
+JMF
+
+John:
+
+	The user ID was apparently set to GPHILLIP  The password should be the same.  If that does not work, please let me know.
+
+Regards,
+Bill x53492
+
+What again is the $ impact and the days involved that we are discussing.    
+Jeff/John,
+
+I have not heard back from either of you about this.  It is now time to allocate the bill and I don't know whose it is.  Shall I make them all Hourly ERCOT?
+
+Rebecca
+
+Jeff/John,
+
+We have found that DC tie trades affect RI and LI.  Here is a list of trades and the imbalances related.  They are not in the QSE MOS as far as I can tell.  Do you know what (or whose) they are?
+
+Rebecca
+
+ << File: DC Tie RI Imbalance 7-31 - 8-19.xls >> 
+
+William,   things look better  but,    George does not have access to the EPMI Hourly Ercot book.       This is the book that he trades primarily.
+He also needs EPMI Ercot Asset.
+
+Thanks,
+JMF
+
+John:
+
+	Have him log out of EnPower, log back in and try again.  I've got him set up in Blotter with East portfolio.  Let me know if this did not work.
+
+Regards,
+Bill x53492
+
+The Resolution desk has given me the password.   However,  George was not set up in deal blotter under North America,  East Region.   I have since submitted another E-request for George.   The reason is,   he cannot log onto blotter or create deals under his name.
+Can you watch out for this?
+
+JMF
+
+John:
+
+	The user ID was apparently set to GPHILLIP  The password should be the same.  If that does not work, please let me know.
+
+Regards,
+Bill x53492
+
+John:
+
+	One more thing I neglected to mention.  Deal Blotter only refreshed lookups once per day, the first time it is run.  After that, you must do it manually.  When Deal Blotter comes up, you will see that one of the main menu items is "Refresh."  Choose Refresh, Lookups, All and the lookups will be refreshed.  That should solve the problem.  Sorry for not mentioning that earlier.
+
+Regards,
+Bill x53492
+
+William,   things look better  but,    George does not have access to the EPMI Hourly Ercot book.       This is the book that he trades primarily.
+He also needs EPMI Ercot Asset.
+
+Thanks,
+JMF
+
+John:
+
+	Have him log out of EnPower, log back in and try again.  I've got him set up in Blotter with East portfolio.  Let me know if this did not work.
+
+Regards,
+Bill x53492
+
+The Resolution desk has given me the password.   However,  George was not set up in deal blotter under North America,  East Region.   I have since submitted another E-request for George.   The reason is,   he cannot log onto blotter or create deals under his name.
+Can you watch out for this?

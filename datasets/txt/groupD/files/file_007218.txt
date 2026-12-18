@@ -1,0 +1,76 @@
+The Sitara deal for the West Region is 555798
+
+DG    3-9573
+
+John Griffith@ENRON
+01/11/2001 06:17 PM
+Hey guys how are you doing?  Do you know the Sitara numbers for the Brazos 
+deals that we changed last week?  Please let me know.  Thanks.
+
+John Griffith
+
+hi john,
+
+do you have the new sitara deal tic # for these vpp vols?
+
+thanks
+joan
+
+Sent by: Enron Announcements@ENRON
+Want to Get Innovative at Home?
+
+We are excited to extend an invitation to you to participate in Pilot 3 of 
+Enron's new ClickAtHome program.
+
+The ClickAtHome program is Enron's innovative solution to provide eligible 
+employees with a high-end computer and high-speed internet connection.
+
+If you are interested in participating in the ClickAtHome pilot program, 
+please read about  "How to get started in Pilot 3" by clicking the link below.
+
+http://home.enron.com:84/messaging/pilot3.ppt
+
+Details pilot member expectations, commitments, and a tentative pilot time 
+table.
+
+Ordering will begin on Friday, January 12th.    To get more information about 
+the program or place your order, visit http://clickathomepilot.enron.com 
+
+Dell will be in Houston to assist you with any questions you may have :
+ 1/16/2001  8:00:00 AM-5:00:00 PM
+ 1/17/2001  8:00:00 AM-5:00:00 PM
+ 1/18/2001  8:00:00 AM-5:00:00 PM
+ 1/19/2001  8:00:00 AM-2:30:00 PM
+ Location: EB568 and EB560
+
+If you have questions, please send them to clickathomepilot3@enron.com.
+
+We look forward to enabling you to Get Innovative at Home!
+
+ClickAtHome Project Team
+
+Bill,
+
+I need to have FT-DENVER set up in TDS.  The trader is Jay Reitmeyer.  There 
+are two Tagg books that need to be mapped to this:  FT-DENVER and 
+INTRA-DENVER.  The following people in Risk need access to the book:  Darron 
+Giron, Chris Walker, Pat Ryder, Jason Wolfe, Carole Frank, Anne Bike, and 
+Jennifer Bagwell.  I also want it to roll up into ALL-WEST.  Call me if you 
+have any questions.  Thanks for your help.
+
+DG    3-9573
+William E Kasemervisz
+01/09/2001 04:51 PM
+To set up the Denver desk in TDS send a message to Bill Fortney with the 
+following:
+
+What to call it in TDS (it can be different than TAGG)
+The names of the TAGG books to map to it
+Who needs access
+A roll up desk if needed.  Does it need to be added to ALL-WEST, have a 
+different roll up or doesn't need a roll-up desk at all.
+
+Any questions give me a call x5-7579 or Bill Fortney x3-9952
+
+We have two new Analysts in this group, and therefore should probably go to 
+this.  I nominate the two of you.

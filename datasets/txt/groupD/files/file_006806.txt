@@ -1,0 +1,75 @@
+Hunter
+
+I have attached how I would do it.  check out the red comment marks.  Do not 
+add day ahead + 1
+I leave for Portland around 4:00
+
+Thanks
+Hunter
+
+next week sometime is possible.  not Tuesday
+
+Hunter
+
+Any more documentation on this deal?
+
+Midwestern Gas Transmission
+5/18/00 - Midwestern filed notice of a negotiated rate deal with Dynegy.  It 
+provides for a monthly reservation charge of $.025/dth and a tiered indexed 
+commodity rate based on spreads.  If the index spread is less than or equal 
+to $.02, then the daily commodity rate shall be $.01.  If the index spread is 
+greater than $.02 but less than $.10, then the rate shall be 50% of the 
+spread.  If the index spread is greater than $.10, then the rate shall be 
+$.05 plus 75% of the spread exceeding $.10.  The deal is effective 5/1/00 
+through 10/31/00.
+
+Donna
+
+What is the ANSI Compliance Team?
+
+Thanks
+Hunter
+
+Colleen 
+
+What is XML?
+
+Thanks
+Hunter
+
+I have little need for Volp at this time.
+
+Thank You
+
+Laura
+
+Dave Forster from Eol may be calling you.  I am trying to get the Hub online 
+and I am having trouble because Enron does not own more than 50% of the 
+Midwest Hub.  An EOL lawyer may have found a solution.  I have asked Dave to 
+call you.  I wanted to give you a heads up.  
+
+Thanks
+Hunter
+
+I talked to Louise and she said that Mark Taylor had the following idea.  If 
+the Chicago office signs an agreement that binds the Chicago office to every 
+"Midwest Hub" deal on EOL then we could avoid the PA and ETA.  I believe the 
+Chicago office is on the network so the stack manager should not be a 
+problem.  Louise said that she would have someone call Laura Luce.  Laura 
+manages the Chicago office and is the person that would authorize the above 
+agreement.
+
+Thanks
+Hunter
+
+Dave
+
+ 
+
+can you redo with day + 1 products only?  Also can you display the data 
+without placing multiple data in a given row?  I have attached an example.  
+The first row in this spreadsheet is how I would like to see the data.  This 
+way I can sort the data in any fashion.
+
+Thanks
+Hunter

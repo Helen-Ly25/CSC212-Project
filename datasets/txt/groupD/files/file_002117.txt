@@ -1,0 +1,76 @@
+John
+
+Chris you set up a meeting with me next week to talk about the structure of the 2001 DPR.  
+
+Greg 
+
+Don't forget to ask some option questions.
+
+Thank you for agreeing to interview Manu Asthana Monday, January 8, 2000.
+
+The schedule is as follows and Manu's resume is attached below:
+
+09:00 - 09:45	Rogers Herndon
+09:45 - 10:30	Fletch Sturm
+10:30 - 11:15	Dana Davis
+11:15 - 12:00	Kevin Presto
+12:00 - 01:30	Lunch with John Lavorato
+01:30 - 02:00	Greg Whalley
+02:15 - 02:45	Hunter Shively
+02:45 - 03:30	John Arnold
+03:30 - 04:15	Mike Maggi
+
+Please plan to meet with Manu in EB3316.  This is the conference room next to Dave Delainey's office.
+
+ - Manu Asthana.doc 
+
+current 5170
+
+tenn -6 200
+ny -4 200
+
+Ken
+
+I hereby resign from the management committee.
+
+John Lavorato
+
+I received my letter of resignation from the management committee back from you.  I'm a little confused.  You ripped it up and sent it back.  My letter was not a joke and your response confuses me.  
+
+John
+
+     
+
+RAC: Bill Bradford, Debbie Brackett
+
+Top analysts and associates - we have started ranking and will be finished today.
+
+What is Beck's list and does it include IT or is it the list we did?
+
+Power Scheduling too.
+...some bonuses this week (with some reclaw plus penalty), putting aside yourselves, the guys we already took care of, Colwell, Headicke, Beck and my people, is there anyone else in EA you would like to make a case to pay?
+
+Plan today is to get these names and proposed numbers pulled together for Greg this evening. Plan was to ask Colwell, Headicke etc., separately, if you want to review their names I can let you see them later tonight.
+
+I plan to sit over in old building (16.71) and do this this afternoon noon till 5pm. You can either call me on my cell or have Jeanie walk list across.
+
+David
+
+we bought 15000 contracts and our VAR didn't fall.  Something is wrong with the model
+
+FYI - this is out there as a possible reason why Americas VaR did not come down to within limits as we expected.
+In the absence of a fix it looks as though we have another VaR violation.
+
+Kathy,
+It looks like the Canadian positions didn't hit VAR last night.  Can you re-check?
+Also, I understand Zufferli bot a ton of NG and I thought he was short? (Why is system showing he is long?)
+
+Frank
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	J_ZUFFERLI	NG	8241559.1328	
+11/26/2001	J_ZUFFERLI	NG	8568832.813	
+
+EFF_DT	PORTFOLIO_ID	COMMODITY_CD	SumOfDELTA_POSITION	
+11/23/2001	CANADA-PWR-BU	NG	8298324.949	
+11/26/2001	CANADA-PWR-BU	NG	8691997.5495

@@ -1,0 +1,80 @@
+Alan/David-
+
+Attached hereto, are the GTC's with Enron Japan Corp. as counterparty for EOL 
+trading of Japanese weather derivative HDD swaps.  The US GTC's were utilized 
+as the basis of the documentation.  The GTC's have been tailored to the 
+Japanese market in conjunction with Baker & McKenzie, Tokyo.  
+
+Please review and provide comments prior to loading onto the EOL system.  I 
+note that September 1, 2000 is the date on which trading on this basis is 
+expected to begin.
+
+Cheers,
+
+John
+
+	MDunn1@milbank.com
+	08/15/2000 08:51 PM
+		 
+??????? Please find attached, for your review, Amendments to each of the 
+currently outstanding Delta Notes, together with forms of Consent to such 
+Amendments. These Amendments are needed in order to ensure that the Delta III 
+transaction does not violate the negative covenants of the oustanding Delta 
+Notes. Note that I have also attached a blacklined document with respect to 
+each Amendment (the current version blacklined against a composite document) 
+in order to highlight the alterations made to the definitions in each of the 
+Delta Notes.
+
+??????? Please note that these documents remain subject to further internal 
+review.? The Remainder of the Delta III documents will follow.
+
+??????? Please direct questions or comments regarding the attached documents 
+to Mike Dunn at (212) 530-5435.? Best Regards.
+
+ <<Yosemite III - Delta - Citibank Consent to Amendment No. 1 to Delta Note 
+2.DOC>>   <<Yosemite III - Delta - Citibank Consent to Amendment of Delta 
+Note 1.DOC>>   <<Yosemite III - Amendment No. 1 to Delta Note dated 
+2232000.DOC>> 
+
+? <<Yosemite III - Amendment No. 2 to Delta Note dated November 18, 
+1999.DOC>> ?????  << Yosemite III - (Blackline)Amendment No. 2 to Delta Note 
+dated 11.18.1999.rtf>> ????????  <<Yosemite III - (Blackline) Amendment No. 1 
+to Delta Note dated 2.23.2000.rtf>> 
+
+This e-mail message may contain legally privileged and/or confidential 
+information. If you are not the intended recipient(s), or the employee 
+or agent responsible for delivery of this message to the intended 
+recipient(s), you are hereby notified that any dissemination, 
+distribution or copying of this e-mail message is strictly prohibited. 
+If you have received this message in error, please immediately notify 
+the sender and delete this e-mail message from your computer. 
+
+ - Yosemite III - Delta - Citibank Consent to Amendment No. 1 to Delta Note 
+2.DOC
+ - Yosemite III - Delta - Citibank Consent to Amendment of Delta Note 1.DOC
+ - Yosemite III - Amendment No. 1 to Delta Note dated 2232000.DOC
+ - Yosemite III - Amendment No. 2 to Delta Note dated November 18, 1999.DOC
+ -  Yosemite III - (Blackline)Amendment No. 2 to Delta Note dated 
+11.18.1999.rtf
+ - Yosemite III - (Blackline) Amendment No. 1 to Delta Note dated 
+2.23.2000.rtf
+
+FYI
+	Andrea Bertone@ENRON
+	08/15/2000 10:43 AM
+		
+Mark: 
+
+Implementation of the EOL project in Brazil had been postponed for a while 
+because of regulatory matters. The Market Rules were still being discussed 
+and had not been approved by ANEEL, making it impossible for us to implement 
+EOL, from a regulatory standpoint. Recently (about a couple of weeks ago), 
+ANEEL issued Resolution 290/00, approving the Market Rules, subject to 
+certain amendments. The amendments will be implemented in stages over the 
+course of the next few years. After Resolution 290 was issued and the 
+regulatory issues were partially resolved, the EOL team decided to work on 
+the project again. I am now in the course of adapting the ETA, GTC and 
+Password Application for use in Brazil. I will probably have drafts for 
+comments within the next 10 days. I am not sure about the time estimate for 
+completion of the project as a whole. I believe Remi can give you a better 
+idea of the schedule.

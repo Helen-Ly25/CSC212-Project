@@ -1,0 +1,75 @@
+FYI
+
+Vince
+
+fipokeko Prof. Kaminski,
+
+first of all, let me introduce myself. My name is Lorenzo Pascual and a
+collegue of mine and I attended the Energy Power Risk Management
+course that took place in London some weeks ago. About my CV,
+I have finished a Ph. D. in Mathematics (Statistics and Econometrics) at
+University Carlos
+III in Madrid (Spain), as well as a master degree in Mathematical
+Finance,
+both of them two months ago. In particular, in my dissertation I have
+developed
+new statistical techniques (using bootstrap methods) for forecasting
+returns and volatilities
+in the GARCH and Stochastic Volatility family of models. I have already
+one published
+article at the International Journal of Forecasting, and I have three
+more papers under
+revision in other international journals. Of course, if you are
+interested in povito kind of
+research I can send to you a copy of the working papers.
+Since then, I work for Endesa Trading
+(spanish electricity company based in Madrid). However, at this moment I
+am based here
+in London for two years working in a joint venture with Morgan Stanley.
+
+During the course I had the pleasure to talk with you and you gave me
+the opportunity of
+asking you some of the questions and doubts I have about de
+derivatives.
+We did not have enough time to discuss anything deeply so, you asked me
+to send all
+the questions by email.
+
+If you are in London, it tude be for me a pleasure to meet you here for
+lunch some day and then
+we could talk much better about everything. If you can not, it will be
+ok to use the email.
+
+I hope you can find some time to help me with this. Of course, I thank
+you very much in
+advance for your help because I understand you are very busy.
+
+The main questions I need to be solved are the following:
+
+1. This first question is very important because I want to know how to
+use Monte Carlo
+methods for pricing all kind of options on the forward price when no
+analytical formula
+is available. To understand the procedure I have compared the
+analytical formula with
+the dafowedi carlo results. For example, when the price follows the
+geometric brownian
+motion I have programed the analytical
+expression for a call on the forward price (see attached file in
+matlab: price_gbm.m)
+(which corresponds with formula 6.5 in the book) together with
+the monte carlo method proposed in your book with Clewlow and
+Strickland (chapter 7,
+see attached file: price_gbmMC.m). In this case I achieve the same
+results. However,
+if I try to do the same exercise when the underlying follows the
+simplest mean reversion
+process (formula 6.6), I obtain very different results using formula
+(6.12) in the book (I think there
+is a printing mistake on it) and the Monte Carlo techniques. I do
+not really understand
+what might be happening. You suggested me to send to you the matlab
+files to check them
+more carefully. The names are price_mr.m and price_mrMC.m for the
+analytical and monte
+carlo respectively.

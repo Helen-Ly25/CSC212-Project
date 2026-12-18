@@ -1,0 +1,76 @@
+Suzanne,
+
+Please be advised that Kelly Lovvorn (x5-8997) will coordinate the FERC data requirements with IT personnel for the EES Systems.
+I passed on all the details regarding data specifications and a high level overview of ENAs plan.
+
+The EES data will need to be pulled from all Settlement applications which include HP9000, STAT, and Altra.  Kelly does
+have a few programming resources available in house, yet he may need to request the information from CSC.  If that is the
+case, there will be costs associated with the data pull and it will be much more difficult to validate the data.  In addition, there
+may also be timing issues (????)....
+
+I have asked Kelly to coordinate directly with you as he has questions/concerns.  You may want to check back with him in a few days to
+workout target dates for your team to actually receive the information, who he should forward info to, etc...
+
+Thanks,
+
+dg
+
+(note:  Just as an "extra" thought....as long as we Settle out of Altra/HP/Stat, all FERC data 
+ requests (involving pricing w/ volumetric actuals) will need to come from those systems.)
+
+There was a discussion today involving Home Depot and our inaction regarding not having sent out a DASR.
+
+To make sure that we are all on the same page (please let me know if anyone disagrees with the following) --
+
+1.	We (meaning EES broadly) do have customers with metered demand greater than 1 MW (otherwise known as non-Price to Beat).
+
+2.	For non-Price to Beat customers that have not been DASRd or have no contract, the Affiliated REP will provide service to the customer beginning on their first meter reading after Jan 1, 2002 under a blanket Term of Service Agreement (let me know if you want copies) under the following price terms =
+
+TXU Energy Services cost = $5 per kw for Demand (based on highest demand in last 12 months) + $50/Mwh + $100/month + Delivery Costs + Taxes.  
+Reliant Energy Services cost = [1.5 * Daily Gas Index * kwh] + [{1.15 * Capacity Price} * kw (billing demand)] + $490/month + Delivery Costs + Taxes.
+
+3.	If the customer does not pay their bill, they will then be placed on POLR service.
+
+4.	The AREP offers month-to-month service with a 30 calendar day notice provision for cancellation.
+
+5.	Next opportunity to DASR these customers will be Dec 16, 2001.
+
+6.	When we find a buyer for the Texas book or all of the company, EES intends to obtain permission from the customer to assign the non-Price to Beat customers.  This implies that we will not be sending out the Opt-Out provision to non-Price to Beat customers.
+
+Jim
+
+Thanks Marianne.  We've been in contact with the PUC but we will need some help next week.  Are you in Monday?
+
+Jim
+
+FYI.  The PUC's rule under which Enron Energy Sservices was certified as an
+REP in Texas requires that a REP notify the Commission of any petition in
+bankruptcy within 10 days of the filing.  In addition, 10-day notification
+is required for any material change in the financial requirements presented
+by a REP pursuant to which its application for REP certification was
+approved.  A REP has 30 days to notify the Commission of any change in the
+technical conditions presented in its application.  Finally, a REP may not
+cease operations as a REP without prior notice to the Commission, as well as
+to customers and any other affected persons (such as the T&D utility, etc.).
+
+Please let me know if we can assist Enron in any of these filings, and give
+me a call if you have any questions.  The relevant rule governing these
+requirements is PUC Substantive Rule 25.107.
+
+I don't know of any EES collateral at PJM.  Very small position in PECO territory.  
+ 
+Jim
+
+I can check with PJM, if necessary, unless there is someone else at EES that may know of the collateral situation.  Thanks.
+
+I don't have any knowledge of EES or EEMC posting collateral.  
+
+Ed--Does EES or EEMC have collateral at PJM?  Is it $0?  Thanks.  Christi 
+
+PJM 
+        EPMI  -  $31,000,000 in cash 
+
+ISO New England 
+        Enron Power Marketing, Inc.     $52,000,000 in bonds (aggregate) 
+        Enron Energy Services, Inc.     $20,000,000 in bonds (aggregate) 
+        Enron Energy Marketing Corp.    $14,423,297.39 in bonds

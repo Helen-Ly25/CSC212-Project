@@ -1,0 +1,75 @@
+If you have any questions concerning this new rule, please contact Bernard=
+=20
+Purta, Senior Vice President, Regulatory Affairs and Operations, at (212)=
+=20
+299- 2380; Thomas LaSala, Vice President, NYMEX Compliance Department, at=
+=20
+(212) 299-2897; or Arthur McCoy, Vice President, Financial Surveillance=20
+Section, NYMEX Compliance Department, at (212) 299-2928,
+
+NEW RULE 9.11A (=01&Give-Up Trades=018)
+
+(Entire rule is new.)
+
+Rule 9.11A Give-Up Trades
+
+In the absence of a give-up agreement whose terms and conditions govern the=
+=20
+responsibilities/obligations of executing brokers, customers and Clearing=
+=20
+Members, the following rules shall define the respective=20
+responsibilities/obligations of those parties to an order.  The =01&executi=
+ng=20
+broker=018, as used in this rule, is the registered billing entity, Member =
+Firm=20
+or Floor Broker to whom the order is transmitted.
+
+(A)   Responsibilities/Obligations of Clearing Members
+
+(1). Limits Placed by Clearing Member.   A Clearing Member may, in its=20
+discretion, place trading limits on the trades it will accept for give-up f=
+or=20
+a customer=01,s account from an executing broker, provided however, that th=
+e=20
+executing broker receives prior written or electronic notice from the=20
+Clearing Member of the trading limits on that account.  Notice must be=20
+received by the executing broker in a timely manner.  A copy of such notice=
+=20
+shall be retained by the Clearing Member.
+
+(2). Trade Rejection.  A Clearing Member may reject (=01&DK=018) a trade on=
+ly if: =20
+(1) the trade exceeds the trading limits established under Section I(A) of=
+=20
+this rule for that customer and it has been communicated to the executing=
+=20
+broker as described in Subsection (A); or (2) the trade is an error for whi=
+ch=20
+the executing broker is responsible.  If a Clearing Member has a basis for=
+=20
+rejecting a trade, and chooses to do so in accordance with the provisions o=
+f=20
+Rule 2.21(B), it must notify the executing broker promptly.
+
+(3). Billing.  A Clearing Member will pay all floor brokerage fees incurred=
+=20
+for all transactions executed by the executing broker for the customer and=
+=20
+subsequently accepted by the Clearing Member by means of the ATOM system. =
+=20
+Floor brokerage fees will be agreed upon in advance among the Clearing=20
+Member, customer and the executing broker.
+
+(B) Responsibilities/Obligations of Executing Brokers
+
+(1) Customer Order Placement.  An executing broker will be responsible for
+determining that all orders are placed or authorized by the customer.  Once=
+=20
+an order has been accepted, a broker or the broker=01,s clerk must:
+
+(a) confirm the terms of the order with the customer;
+(b) accurately execute the order according to its terms;
+(c) confirm the execution of the order to the customer as soon as=20
+practicable; and
+(d) transmit such executed order to the Clearing Member as soon as=20
+practicable in accordance with Exchange Rules and procedures.

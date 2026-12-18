@@ -1,0 +1,74 @@
+The term of the Transaction shall be from the Effective Date of 01 Jul 2001 
+to the Termination Date of 31 Dec 2001.
+
+The Index for a month shall be the Cents/Pound price of Ethylene Monomer 
+published under the headings "North America Product Prices for (DATE): 
+Ethylene Net Transaction Contract" in the month-end issue of Chemical Market 
+Associates, Inc.'s Monomers Market Report effective for such month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+#7
+
+LLDPE Call 
+
+US LLDPE Opt       CMAI     EC.30                    Jul-Sep01       c/LB
+
+The term of the Transaction shall correspond to the date(s) set forth in the 
+Product description on the Website.
+
+The Index for a month shall be the arithmetic average of the high and low 
+Cents/Pound prices of Linear Low Density Polyethylene - Butene film grade 
+published under the headings "North America Product Prices for (DATE): LLDPE 
+Domestic" in the month-end issue of Chemical Market Associates, Inc.'s 
+Monomers Market Report effective for such month.
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+The unit of measure against which the price is quoted shall be pounds.
+
+#8
+LLDPE Put
+
+US LLDPE Opt       CMAI     EP.30                    Jul-Sep01       c/LB
+
+The term of the Transaction shall correspond to the date(s) set forth in the 
+Product description on the Website.
+
+The Index for a month shall be the arithmetic average of the high and low 
+Cents/Pound prices of Linear Low Density Polyethylene - Butene film grade 
+published under the headings "North America Product Prices for (DATE): LLDPE 
+Domestic" in the month-end issue of Chemical Market Associates, Inc.'s 
+Monomers Market Report effective for such month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+
+Should this basket of weather swaps be treated special in any way?
+	Lisa Lees
+	04/18/2001 08:38 AM
+		 
+Tana/Kelly/Karen:
+
+The product long description below will fall under the new product type US 
+Weather BP BDD Swap.  Credit (Tom Moran) has approved copying the profiles 
+for the new product type from the following:
+
+ US Weather CDD Swap
+
+Please respond no later than 11 a.m. on Wednesday, April 18.
+
+Thank you.
+
+	Kevin Meredith@ENRON
+	04/09/01 03:59 PM
+		 
+Your review and approval of the following product type in the EOL Datamanager 
+is needed (for directions on approval , please see steps for approval at the 
+bottom of this e-mail). If you have any questions please call me at ext. 
+39555.   
+********* DO NOT APPROVE PRODUCT TYPES BETWEEN THE HOURS OF 6AM - 
+11AM***********

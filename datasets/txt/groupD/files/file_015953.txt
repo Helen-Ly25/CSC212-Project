@@ -1,0 +1,74 @@
+INVOICE TOTAL USD       
+1982.00
+ 
+PAYMENT: CCCA5424180314178838/0104/A803494
+ 
+RESERVATION NUMBER(S)  CO/UJ106D
+ 
+SMITH/MATHEW D                           TICKET:CO/ETKT 005 7035060324
+ 
+CO  FREQUENT FLYER COEG235566
+***********************************************
+THIS IS A TICKETLESS RESERVATION. PLEASE HAVE A
+PICTURE ID AVAILABLE AT THE AIRPORT. THANK YOU
+***********************************************
+                  THANK YOU FOR CALLING VITOL TRAVEL
+
+=====
+Vitol Travel Services
+713 FARGO AVE.
+HOUSTON, TX 77006
+
+713-526-0633 NEW NUMBER
+800 724-7002 24 HOURS
+
+__________________________________________________
+Do You Yahoo!?
+Make a great connection at Yahoo! Personals.
+http://personals.yahoo.com
+
+Mo,
+
+Hey, glad to know you are recovering swiftly from Friday nights festivities.  I think I just might have finally kicked my hangover.  Joe said he woke up early Saturday morning to find me passed out in my clothes face down on the couch with the cat snuggling up against me.  As exhausted as I was, I had to meet keith at the office Sat. and then went to a party Sat night where some asshole at the party backed into my car and didn't even come in and tell me!  Now I have to play detective to find out who did it.  Anyway, I had a great time hanging out Friday night and I'm glad you did too.  Hope to see you around soon.  Give me a call if you're going to be around anytime.    
+
+Mat
+
+Susan and I are suffering from extreme neck pain this weekend from 
+overenthusiastic dancing to "Nookie" at the Swan.  Just wanted to say thanks 
+for hanging out, I really had a good time.  I didn't think I was going to 
+get my second wind after dinner but I was pleasantly suprised.  I had a 
+monster hangover on Saturday and did not get out of pj's until 4pm..it was 
+pathetic.  But I had a great time and its only fitting that I get sloshed on 
+my last day.  Take care and catch you sometime at the FP or Lil W.
+Mo.
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+
+Bart,
+
+Sorry I didn't get back to you right away.  Because I had my hard drive switched out last week, I have to reinstall SQL server on my computer.  However, because of the latest virus scare, they've taken away my administrator access to my machine.  This should all be taken care of this week.  Please check back with me, and I should be able to provide you with the load data.
+
+Mat
+
+Chris, 
+
+The IHS DRN's are identified in red below.  Please make one up for the 608 Novelty Hill M/S point.  Thanks.  
+
+Mat
+
+PS.  This just reminded me that we need to start scraping that additional PG&E point that we discussed last week.
+
+Hello...since I was working to reload some cycle 13 data for Northwest today, it seemed like a good a time as any to take care of these few foreign key violations as well.  These 4 points are reported on the Northwest site, but do not appear in our PIPELINE_LOCATION table as of yet (hence the foreign key violation):
+
+458 OWYHEE COMPRESSOR - 3553
+611 NORTH DOUGLAS RECEIPT (2001) - 37032
+608 NOVELTY HILL M/S - (mkup one)
+612 FOUNDATION CREEK PLANT (2001) - 2603
+
+If we can get these matched to their IHS DRN counterparts, that would be great.  If not, we can make up the IHS number as we have in the past.
+
+Thanks,
+Chris
+
+Ina,

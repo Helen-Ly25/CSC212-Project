@@ -1,0 +1,74 @@
+Thanks for the invite.  Unfortunately, I have to go out of town tonight 
+unexpectedly.  Have fun.
+PL
+
+I have no idea, I went and early voted.  Have fun standing in line.  Call 
+Paul Bettencourt - Tax Assessor's office.
+PL
+
+Russ Severson
+01/25/2001 02:55 PM
+In order for the physical desks to roll out positions into TDS,  a mapping is 
+required between the Org region code used in Portcalc
+for the physical calc and the related Tagg book code that is used for that 
+region.
+
+An example would be similar to:
+
+Org Region Code                             Tagg Book Code
+CENTRAGULF                                  
+FT-INTRA-GULF                        This is just an example and might not be 
+a valid grouping
+
+ TDS knows the Tagg books to pick up, it just does not know which physical 
+region codes that are related to it.
+
+Can you provide for your desk all Org Region Codes used on your desk, and 
+what Tagg Book it would relate to.
+If you could send me the list, I will forward them to the TDS developers.
+
+Any questions or concerns, please call me.
+
+Thanks
+Russ
+x37386
+
+Thanks.  I think we have everything covered.  We are taking Jackson, I 
+believe everyone else is leaving their kids at home.  If you guys want to 
+bring Drew, we have no problem with that, there however won't be any other 
+kids his age to play with.  Talk to you next week.
+PL
+
+I have also been meaning to email you.  Unfortunately, I do not have much 
+time to talk with you, I have to head out to alabama unexpectedly, my 
+gradfather is pretty ill.  We were wondering if you guys might want to go to 
+Jazz fest.  THe dates are 4/226-4/30(thurs. arrival, monday departure).  We 
+have about 5 couples going right now and the room rate is $440 per couple for 
+all four nights total.  Let me know if you are interested, we have to have 
+the rooms paid for by 2/15/01.  Talk to you soon.  Thanks.
+PL
+
+FYI...please for my sanity, lets try and keep these to a minimum in the 
+future.  Thanks.
+PL
+
+P.S.  Thanks in advance for all of your help for me today and tomorrow.
+
+Jeffrey C Gossett
+01/25/2001 01:46 PM
+We have had a few recent instances where deals have been unwound in TAGG and 
+not in Sitara.  This, has,  in all cases resulted in a negative financial 
+impact.  Going forward,  no long-term physical deals will be unwound without 
+my signature,  and that of the physical trader responsible for trading the 
+area for which the deal was done.  Also,  all unwind tickets will require  
+the old TAGG and Sitara deal number to be written on the ticket.
+
+Julie Meyers
+01/25/2001 10:27 AM
+Southern Company Energy Marketing, LP has changed its name to Mirant Americas 
+Energy Marketing, LP.  It was a name overlay so you won't see Southern in the 
+system anymore.
+
+Phillip, if I left anyone out of your group, please forward this on.
+
+Thanks!!
