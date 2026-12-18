@@ -9,7 +9,7 @@
 
 // Default BK-tree threshold: fingerprints at most this many bits apart count
 // as near-duplicates. Chosen with "benchmark quality"; see the README.
-const int defaultThreshold = 8;
+const int defaultThreshold = 5;
 
 struct PipelineOptions{
     int threshold = defaultThreshold;
