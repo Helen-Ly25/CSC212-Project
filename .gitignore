@@ -1,6 +1,7 @@
 build/
 *.o
 .DS_Store
-results/*.csv
 datasets/
-.vscode/
+.vscode/datasets/.venv/
+datasets/.venv/
+data/
