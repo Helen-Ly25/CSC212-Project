@@ -1,8 +1,0 @@
-files,method,ms,work_unit,work
-2000,hash_maps,30.7287,files_hashed,958
-2000,two_pointer,26.6463,file_comparisons,667
-2000,brute_force,70386.1,file_comparisons,1999000
-8000,hash_maps,438.696,files_hashed,7231
-8000,two_pointer,361.555,file_comparisons,9434
-20000,hash_maps,1176.64,files_hashed,19822
-20000,two_pointer,2133.9,file_comparisons,56800
