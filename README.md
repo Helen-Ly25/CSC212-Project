@@ -255,39 +255,23 @@ all-pairs word comparison ran once.
 
 | Part | Ours | Baseline | Result |
 |---|---|---|---|
-| Exact, 2,000 files | hash maps: 320 ms | every pair, byte by byte: 648 s | about 2,000× faster |
-| Exact, 16,000 files | hash maps: 4.69 s | sort by size + two pointers: 12.81 s | 2.7× faster |
-| Exact, growth from 4,000 to 16,000 files | hash maps: 6.5× longer | two pointers: 12.9× longer | hash maps overtake two pointers between 2,000 and 4,000 files |
-| Exact, growth from 500 to 2,000 files | | brute force: 37.5 s to 648 s | about 4.2× per doubling: O(n²) |
-| Whole finder, 16,000 files | 13.8 s in total | | fingerprinting 41%, exact duplicates 35%, scanning 15%, near search 9% |
-| Near accuracy, 2,000 files | 1.3 s for the whole finder; precision and recall 1.00 at t = 10 | all-pairs word comparison: 10.6 s; best precision 0.99, recall 1.00 | same accuracy, about 8× faster |
-| Near search, 14,719 fingerprints, t = 2 | BK-tree: 7.2 µs per query | linear scan: 91 µs | 12.6× faster |
-| Near search, 14,719 fingerprints, t = 8 | BK-tree: 527 µs, 7,775 distances | linear scan: 91 µs, 14,719 distances | **5.8× slower**, despite 47% less work |
-| Near search memory, 14,719 fingerprints | BK-tree: 4.4 MB (300 bytes each) | linear scan: 0.12 MB (8 bytes each) | **37× more** |
-| Near accuracy, 16,000 files, t = 8 | precision 1.00, recall 0.86 | | |
-| Near accuracy, 16,000 files, t = 11 | precision 0.99, recall 0.94 | | best F1 (0.97) |
-| One lookup, 1,000,000 keys | hash map: 61 ns | `std::map`: 1,078 ns | 17.7× faster |
-| Grouping, groups of 512 among 20,000 files | union-find: 0.32 MB, 60 ms | store pairs + BFS: 41.4 MB, 81 ms | 129× less memory |
-| Seen before, 25,000 files | cuckoo filter: 21 bits per file | hash set of full keys: 236 bits | 11× less |
-| Seen before, 25,000 files | cuckoo filter: 21 bits, 15 ns per lookup | Bloom filter: 13 bits, 45 ns | **1.6× more memory**, but 3× faster and can delete |
+| Exact, 10,000 files | hash maps: 0.08 s | every pair, byte by byte: 247 s | about 3,000x faster |
+| Exact, 25,000 files | hash maps: 0.24 s | sort by size + two pointers: 0.46 s | 1.9x faster (slower at 10,000 files and below) |
+| One lookup, 1,000,000 keys | hash map: 35 ns | `std::map`: 1,187 ns | 34x faster |
+| Grouping memory, groups of 512 | union-find: 0.32 MB | store pairs + BFS: 41 MB | 129x less |
+| Seen before, 25,000 files | cuckoo filter: 21 bits per file | hash set of full keys: 236 bits | 11x less |
+| Seen before, 25,000 files | cuckoo filter: 21 bits per file | Bloom filter: 13 bits | **1.6x more**, but it can delete and is 5x faster |
+| Near search, 23,000 files, t = 2 | BK-tree: 8 us per query | linear scan: 100 us | 13x faster |
+| Near search, 23,000 files, t = 5 | BK-tree: 1,048 us per query | linear scan: 111 us | **9x slower** |
+| Near quality, 25,000 files, t = 5 | precision 100%, recall 84% | | |
 
-**Exact duplicates.** Up to 2,000 files, two pointers is slightly faster. With more files, more of them share a size,
-and two pointers compares every equal-size file byte by byte (38,436 comparisons at 16,000 files), while the hash maps
-compare 64-bit hashes.
+The cuckoo filter's measured false-positive rate was 0.09% to 0.15%, below its limit of 0.20% (the limit assumes a
+full table). It uses more memory than the Bloom filter because each 12-bit fingerprint is stored in 16 bits, and the
+table size is always a power of two, so it can be half empty.
 
-**Near search.** The BK-tree wins only below t = 4. It can only skip branches outside `d - t` to `d + t`, and
-unrelated 64-bit fingerprints are about 32 bits apart, so at t = 8 a query still visits 53% of the tree. Each visit
-also jumps to a separate node of about 300 bytes, while the linear scan reads 8-byte numbers in a row.
-
-**Threshold.** Precision is 1.00 at every threshold up to 10 on every set, and 0.98 or more through t = 12. From
-t = 13 it collapses, because the cleaning step only kept unrelated chunks more than 12 bits apart. Recall rises with
-t: at 16,000 files it is 0.66 at t = 5, 0.86 at t = 8 and 0.92 at t = 10. A threshold of 10 to 12 gives the best
-results on this data; the default (5) is set in `include/dupfinder/pipeline.h` (`defaultThreshold`), and `--t`
-overrides it.
-
-**Seen before.** The cuckoo filter's measured false-positive rate was 0.09% to 0.15%, below its limit of 0.20%. It
-uses more memory than the Bloom filter because each 12-bit fingerprint is stored in 16 bits and the table size is
-always a power of two.
+The BK-tree loses at t = 8 because it can only skip branches outside `d - t` to `d + t`. Unrelated 64-bit
+fingerprints are nearly all about 32 bits apart, so that range covers most of the tree: it still visits 51% of the
+nodes. Each visit also jumps to a separate node of about 300 bytes, while the linear scan reads 8-byte numbers in a row.
 
 ## Known limits
 

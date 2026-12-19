@@ -1,7 +1,7 @@
 build/
 *.o
 .DS_Store
-results/*.csv
+.vscode/
 datasets/demo/
 datasets/pdfs/
 .vscode/
