@@ -1,74 +1,80 @@
-If you have any questions please call.
+WHAT: I will cover some strategies to use when writing a resume and how to position yourself on a resume, so you are marketing what you want to do in the future, versus selling your previous jobs and companies. Limited seating. No need to reply just show up.
 
--Darren
+Thanks.  One other question, which seems like a legal question.  Assume that Enron openly advocates for the PUC to apply the charges to all customers, including ours, understanding that our customers neither benefited from or caused the charges.  If the PUC does it, and we go back to our customers and claim that an indirect tax has been applied, are we in any kind of bind for having pushed for it?  I'm hoping that the answer is no.  Thanks for the info.
 
-Dan,
+Best,
+Jeff
 
-See attached.
+a legal memo follows
 
- << File: JER-BRE Austin Tech.xls >> 
+A typical clause reads as follows:
 
-Hey Dan, Gary,
+" 'Taxes' means any and all new or existing governmental or quasi-governmental taxes, assessments, levies, duties, fees, charges and withholdings of any kind or nature whatsoever and howsoever described, including gross receipts, franchise, sales, use , property, excise, capital, stamp, transfer, employment, occupation, generatiion, privilege, Utility Taxes [separately defined to include "any and all franchise, utility, regulatory, BTU or energy, gross receipts, administrative services, municipality, and utility user taxes and similar taxes and energy resource and municipal land use surcharges and other similar surcharges"], regulatory, BTU, energy, consumption, lease, transaction, license, filing, recording, and activity taxes, levies, duties, fees, charges and withholdings, together with any and all penalties, fines, interest, and additions thereto, but excluding any taxes on the net income of EESI or any affilitates."
 
-Gary entered into this transation to sell this counterparty 1,000 mmbtu/d at 
-an Index related price with a Put option of $3.50 and a premium of 0.095.  As 
-I understand it, Gary will never be buying gas from his counterparty and this 
-is the only transaction he plans on doing with the counterparty.  If this is 
-the case, I would think only a Master Sales agreement would be needed instead 
-of a Master Purchase Sale Agreement and thus a Credit Worksheet is not 
-needed. Please let me know if this is not the case.
+Under the contracts the Buyer is usually responsible for taxes "applicable to Power at or after the Delivery Point" (the meter); the Seller is usually responsible for taxes "applicable prior to the Delivery Point."  The surcharge would seem to be applicable "at the Delivery Point."
 
-Thanks
-Russell
+Support for the argument that the surcharge is not a "tax" under the contracts:
 
-   
+     1.  The CPUC refers to it as a "rate increase"
 
-Russell,
-Please let Dan know you have approved this deal.
+     2.  It was not imposed by a governmental body (such as a state, county, or municipality)
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
-Dan J Hyvl
-01/09/2001 11:37 AM
-Gary,
- Credit has a hold on this deal.  As you are aware, we need a credit 
-worksheet before we can generate the proposed contract.  If you can get 
-Russell Diamond to issue a credit worksheet to me, I will be glad to start 
-work on the request.  
+     3.  When first implemented, all proceeds went to the utilities
 
-Dan,
-Did we ever send a contract out ot these guys?  I know we discussed it but I 
-bet I never requested a contract.  Let me know.
+     4.  It appears that a portion of the proceeds may continue to go to the utilities
 
-All of the assignment documents are supposed to be filed in the contract 
-file.  Please review the contract file for these assignment effective dates.  
-The date something is invoiced has nothing to do with the tariff filings, 
-what is important is the delivery period and terms.  imbalance cashouts 
-should be reported as such under the transport tariff, not a sales tariff, 
-unless the transport does not provide for cash-out in which case a separate 
-sales tariff needs to be set up to go with the Sales Contract which should be 
-in the contract file.  Do you agree?
+Support for the argument that the surcharge is a "tax" under the contracts:
 
-	Irene Flynn
-	10/27/2000 02:49 PM
-		 
-Dan:  The following sales contracts were listed on the HPL Annual Report 
-without a tariff number.  
+     1.  Since the "frozen tariff" remains in place it is disingenuous to refer to it as a "rate increase"
 
-Would you review the following information and advise as to whether a sales 
-tariff filing is required.  It appears that the transactions related to these 
-sales contracts took place prior to the time the contracts were assigned to 
-Houston Pipe Line Company.  Let me know if the tariffs we prepared to respond 
-to the Auditors query, should truly be included with our November 10th TRRC 
-Tariff Filing Report..
+     2.  It now appears that the proceeds will go to a governmental entity, the DWR
 
-Contract #96022611:  H&D Operating Company - Gas Lift Sales:  Delivery period 
-01/99 Invoiced 9/10/99; Delivery period 02/99 Invoiced 10/12/99.   HPL needs 
-sales tariff for period after assignment.
+     3.  The definition of "taxes" under the contract is broad and includes surcharges of all types
 
-Contract #96019866:  OXY USA. Inc. - Imbalance Cashout Contract: Delivery 
-period 03/99; Demand Charge Invoiced 3/26/99.  Why shouldn't this be under 
-the transport tariff for this transport imbalance.
+     4.  To the extent the $.01 surcharge is to pay for generation for bundled customers, those on direct access receive, if anything, only an indirect benefit, which is similar in effect to a tax and not to a rate increase
 
-Contract #96022610: Preferred Pipeline Company - GTC Sale Spot: Delivery 
-period 01/99 and 02/99; Invoiced 08/27/99. Who issued the GTC, if HPL, then 
-HPL needs to file a sales tariff.
+got it.
+
+Dasovich this is in your court.
+ 
+Jim
+
+Yes, I have known her for quite some time.  She is the one who recommended me to Korn Ferry for the job that I have at Enron.  I will be happy to make the introduction.  Shall I make arrangements for a meeting in Pebble Beach???  
+ 
+I'll give her a call when you say the word...Jean
+
+Jean --
+ 
+Laura Doll has been appointed head of the CA Power Authority.  Do you know her?  It would be good to have an introduction for Jeff Dasovich.
+ 
+Jim
+
+It seems that since we've already contributed, we're invited.  Given where Davis' numbers have gone recently, Riordan's imminent announcement and potential, and the fact that the Rs have played it about as well as could be expected under the circumstances (save for Morrow, who we may want to bring up with Brulte if the lunch is attended, this could be a useful gathering.  And it doesn't require crossing the border into California, to boot.
+
+Best,
+Jeff
+
+Enron gave $50k to the Rep party at Brulte and Cox's request.  If Enron
+is participating, please let us know.  Also, this is a reminder that
+Scott will be back in early Nov. and I will return Nov. 12th.  Behave
+yourselves.  Fondly,  Hedy
+
+This time with the attachment.
+
+SS
+
+(See attached file: letbetterinvite.doc)
+
+                    Scott A                                                                                        
+
+Theo, Hedy, Anne, Greg, John, Rachel, Mark, Carl
+
+Attached is an invitation letter from Reliant's CEO Steve Letbetter to the
+CEO and President's of your company/energy client.
+
+Jim Brulte and Dave Cox asked Reliant to host a lunch for them with energy
+industry executives in Houston and we will be doing do on October 29th.
+Jim and Dave will be making follow up calls to the principals.  I wanted
+you each to know this was happening and see the invitation.  The financial
+commitment is attached to attending the lunch but the pitch will be made to
+support the Senate/Assembly Leadership account at the CA Republican Party.

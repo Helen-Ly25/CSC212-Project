@@ -1,76 +1,77 @@
-(B) No Clearing Member shall assign an account number that would accept the
-entry of orders into NYMEX ACCESS
- for, or on behalf of, a customer, unless
-such customer is first provided with an Electronic Trading and Order Routing
-Systems Disclosure Statement in a form approved by the Exchange.
+Cassandra Davis
+Evening Word Processor  (5:00 PM-12:30AM)
+Andrews & Kurth L.L.P.
+1717 Main Street, Ste 3700
+Dallas, Texas  75201
+(214) 659-4590
+davica@andrews-kurth.com
 
-(C) ACCEPTANCE OF ORDERS FROM CUSTOMERS-No person or entity may accept an
-order for execution on NYMEX ACCESS
- unless the following information is
-received:
+ - 255729.wpd
+ - 254424.wpd
+ - 254802.wpd
+ - 254806.wpd
+ - 254816.wpd
+ - 254974.wpd
+ - 254975.wpd
+ - 254976.wpd
+ - 254977.wpd
+ - 254978.wpd
+ - 254979.wpd
+ - 254980.wpd
+ - 254981.wpd
+ - 254982.wpd
+ - 254983.wpd
+ - 255001.wpd
+ - 255084.wpd
+ - 255097.wpd
+ - 255146.wpd
+ - 255563.wpd
+ - 255568.wpd
+ - 255717.wpd
+ - 254423.wpd
 
-(1)   Commodity;
+attached is the template 
 
-(2) Contract Month;
+Subject to any deal changes, please review the attached format and comment.  
+Before further distribution, I wanted to make certain that we were in 
+agreement.  SS
 
-(3) Purchase or Sale;
+Bill:  Thanks for your message.  Here's the information you requested:
 
-(4) Customer Account Number (or certification that the order is for multiple
-accounts to be later allocated);
+(1)  Merrill Lynch:  1 year deal effective 8/4/00; 1,388,110 shares at 
+$79.125 initial price
 
-(5) Quantity;
+(2)  CSFB International:  1 year deal effective 5/11/00; 1,761,200 shares at 
+$76.125 initial price
 
-(6) Limit Price (except for stop, market discretion, MIT or market orders);
+Jeff Nogid is familiar with these transactions.   Sara
 
-(7) Clearing Member (or certification that the order is for multiple
-accounts to be later allocated);
+Attached are drafts of the foregoing items in connection with the equity 
+swap.  We will revise the swap again in the morning.  Thanks.  Sara
 
-(8) Strike prices, put or call (for options); and
+I spoke with Dale Neuner (confirm desk) a few minutes ago.  It seems that 
+Scott Neal sent the deal ticket to EI and not ECT.  We have retrieved the 
+ticket and Dale is talking to Scott about having the deal entered into trade 
+capture.  Dale is in touch with Brent and will advise when deal has been 
+entered.  SS
 
-(9) Any precondition for entry into the Matching System (i.e., stop, market
-discretion, MIT, stop limit).
+Sara,
 
-(D) ORDER RECORDATION-Immediately upon receipt, all customer orders for
-execution on NYMEX ACCESS
- must be (1) entered into the Matching System or
-Strategy Pad or, if such orders cannot be entered into the Matching System
-or Strategy Pad within one minute of receipt, they must be (2) recorded
-within one minute of receipt in non-erasable ink and time-stamped in
-accordance with Rule 6.18, and entered into the Matching System or Strategy
-Pad as soon as practicable.
+Was the confirmation sent to C. Puerto?
 
-(E) SPECIAL REQUIREMENTS
+Julian
 
-(1)   For any order known to be an order for multiple accounts to be
-allocated after execution, the Electronic Trader's Account Number followed
-by the suffix "999" shall be entered in satisfaction of subsection (B)(4) of
-this Rule.  Only a person with trading discretion over multiple accounts may
-place an order with a Member Firm, Electronic Trader or NYMEX ACCESS
+	Brent Vasconcellos@ENRON
+	08/30/2000 01:52 PM
+		 
+Attached for your review and comment is our Raptor III structure chart.
 
-Operator to be allocated after execution. No Member Firm, Electronic Trader
-or NYMEX ACCESS
- Operator may accept an order for allocation after execution
-unless the Member Firm, Electronic Trader or NYMEX ACCESS
- Operator or their
-employer has on file a prior, written procedure for the systematic and
-non-preferential allocation of executions among accounts. The customer's
-actual Clearing Member and Customer Account Number must be provided no later
-than 8:30 a.m. following the NYMEX ACCESS
- trading session in which the
-transaction was executed.
+JBV
 
-(2) No person may knowingly record false account number information in
-connection with any NYMEX ACCESS
- order.
+Attached are the latest drafts.  There have been some changes to the swap and 
+a new blackline will be circulated in the a.m.  These docs relate to the EBS 
+deal.  Sara
 
-(3) Unless otherwise agreed, all orders received for execution on NYMEX
-ACCESS
- shall be deemed to be cancelled if not executed during the trading
-session for which they were received.
-
-Thanks Sam, you're the best!
-We have received an executed Novation Agreement dated as of October 26, 200=
-1 wherein all of the current Bankers Trust Group financial trades shall be =
-transferred and governed under the ISDA Master Agreement  between Deutsche =
-Bank AG and ENA dated effective as of December 29, 2000.   The Master Agree=
-ment between  Bankers Trust Group and ENA shall no longer be in effect.
+fyi
+	Barton Clark
+	08/30/2000 05:36 PM

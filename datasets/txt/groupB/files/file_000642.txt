@@ -1,75 +1,80 @@
-??While acknowledging that it will be a close call, administration officials
-last week repeated their contention that the governor's rescue plan can be
-accomplished without raising rates beyond the 19%.
+Attached is a preliminary draft of a filing for capacity options on 
+Transwestern.  The attachments include a filing letter, proposed tariff 
+language and a proposed form agreement.
 
-??"Conceptually, I'm confident that the CPA mechanism operates in a manner 
-that
-gets us appropriate bond capacity," state Finance Director Tim Gage said.
+Obviously there are still quite a few details to be worked out.  I am 
+distributing a draft at this early stage in hopes of initiating a dialogue 
+about the larger issues first.  A few that come to mind are whether we want 
+to commit to selling options online, how best to explain or justify the 
+option fee, and what specifically in the industry has changed such that FERC 
+should depart from existing policy and allow TW to essentially reserve future 
+capacity for shippers.  Please let me know your thoughts on these and any 
+other issues.  
 
-??Angelides warned that the state needs to be wary of the utilities' taking
-more than their fair share.
+I would prefer to wait to discuss comments on wording, other conforming 
+changes to the tariff, and other comments concerning form until after we have 
+resolved the substantive issues.  Thanks.
 
-??"As the final divisions of the pie are made," Angelides said, "the utilities
-should recover no more out of that pie than the actual cost of generation plus
-their regulated return, and the state must be accorded the balance."
+With regard to capacity release I think we will have to give the replacement 
+shipper the cash-for-fuel option, because what if we have sold capacity that 
+was created by the releasing shipper's buying fuel from us?  If the 
+replacement shipper suddenly starts shipping fuel, that capacity goes away.  
+(It's sort of like the EFBH/resulting forward haul problem).  Probably we 
+should require that the cash for fuel election automatically transfer to the 
+replacement shipper.  This would probably have to go into our tariff 
+someplace when we make our FERC filing; otherwise it might run contrary to 
+our current tariff provisions and practice.  Another solution might be to 
+just sell resulting capacity as LFT, daily FTS-1 or even FTS-3 capacity (with 
+some modifications to the FTS-3 Rate Schedule, of course), which would allow 
+us the flexibility not to schedule on certain days.  For longer-term deals 
+this might not be practicable, though.  
 
-??*
+Further questions...let me know.
 
-??Times staff writer Nancy Rivera Brooks contributed to this story.
+Ramona Betancourt
+06/20/2000 02:04 PM
+Christine,
 
-LOAD-DATE: March 12, 2001
+After our meeting last week, John, Elizabeth, Gerry, Richard, Dave & I 
+discussed various options related to this cash for fuel process. We had 
+several open issues that came up in our discussions and they are as follows:
 
-Greetings Mark:
+Regulatory/Legal issue: Can we have contract specific language on our firm 
+contracts that would prevent the firm shipper from releasing this fuel 
+discount  cash option to an acquiring shipper?     If we must offer this 
+special cash option to the acquiring shipper we will need to build a process 
+to track this fuel option from the firm shipper to the releasing shipper. 
+This will require more system modifications that we have not accounted for at 
+this time.
 
-Here is the latest.  
+Shipper nomination issue: How will we handle shipper nomination line items 
+that are nominated as overrun paths on their firm contracts?  Could we 
+default these "02" overrun transactions to calculate the fuel in kind using 
+our existing tariff fuel %?  This would  make the process of trying to 
+reconcile the contracted MDQ fuel volumes easier when we verify that the 
+volumes the shipper elected to pay in cash tie back to the total volumes 
+scheduled & paid for in cash..
 
-ENA signed a short-term deal (5 -week term, I believe) with DWR that goes 
-through the end of the month, at which time we have the option to extend the 
-deal to a five-year term.  We are discussing other longer-term deals, too.
+Tariff Sheet issue:  When you state in the tariff provision that "The shipper 
+may use the cash for fuel option only if the posted point of sale is a 
+receipt point on shipper's service agreement" Does this only apply to the 
+shipper's primary receipt points?
 
-As Steve points out, we've had serious concerns regarding DWR's 
-creditworthiness.  (DWR, the Dept. of Water Resources, is the state agency 
-that Davis made the purchaser of power when the utilities hit the financial 
-skids a few months ago and the market stopped selling them power.)
+I would appreciate it if you could respond to these issues. If you feel like 
+we should meet to discuss, I will be glad to set up another meeting. Please 
+let me know.
 
-The problem has been simple and significant---while our brilliant Governor 
-and Legislature gave DWR the authority to buy power on behalf of the 
-cash-strapped utilities, they neglected to t spell out how DWR would recover 
-its costs of buying the power.
+Thanks Ramona
 
-Based on comments from us and other suppliers regarding the creditworthiness 
-issue, the California PUC issued an order last week establishing that 1) the 
-PUC would indeed pass DWR's power costs through to ratepayers and 2) the PUC 
-would NOT second-guess (i.e., impose "reasonabless" standards) on any 
-contracts signed by DWR as a condition of passing the costs through to 
-ratepayers.
-
-With the CPUC decision (and other language that ENA's negotiated into the DWR 
-contract), ENA is close to being comfortable signing the 5-year deal, even in 
-the face of the FERC order.  That's predominantly due to the fact that the 
-power price in the 5-year deal would come in well under the $150/MWH 
-threshold that FERC has set up for any sort of "refund review."  But other 
-things could crop up between now and the exercise date that could muck things 
-up. I'll keep you posted on developments  as they transpire.  
-
-The big problem (as Steve notes) is that the State is on the verge of (some 
-say hell bent on) taking over the entire electricity industry in California 
-in perpetuity.  Our original proposal focused on getting price volatility and 
-the utilities' financial position back under control.  Our contracting 
-proposals have always been couched in the context of a temporary, stop-gap 
-measure.  That is, the state would do the minimum amount needed via contracts 
-to stabilize prices while simultaneoulsly doing what was necessary to get 
-de-regulation back on track in California.  And once the situation had been 
-righted, the State would as soon as possible exit the industry and let the 
-market step back in.  Unfortunately, command-and-control, anti-deregulation 
-policymakers have taken hold of the agenda (with the blessing, seemingly, of 
-the Governor), and are moving the state toward a "takeover" response.  That's 
-what we're actively opposing.
-
-If you have any questions, don't hesitate.
-
-Best,
-Jeff
-
-	"Katie Kaplan" <kaplan@iepa.com>
-	03/12/2001 01:24 PM
+Ramona, "total cost commitment" in TW's tariff generally means total revenue 
+to be received from a transaction, taking 
+into account reservation rate, the term of the commitment, and the commodity 
+revenues associated with any minimum 
+throughput commitment the shipper may make.  Obviously some of these items 
+aren't applicable in the PNR context; the 
+language must have just been lifted from another part of the tariff.  For PNR 
+we would just multiply rate times number 
+of days the service will be used.  Practically speaking, I'm not sure how 
+this is done if you have an interruptible service with 
+no throughput commitment, but I think you should just be able to use the 
+number of days in the contract term.

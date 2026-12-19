@@ -1,74 +1,75 @@
-Lloyd, 
+We expect to have these rolled out this week.
 
-I was just thinking about some of the record peak demand levels set at some of the Midwest utilities despite less than record temps and slowing economic activity, and the resiliancy of the crude oil market to decline in the face of a slowing world economy.  My conspiracy theory...could the U.S. government be secretly building up military arms and parts at factories in the Midwest and other regions of the country, and if so, couldn't that help explain these records?  It's kind of a crazy thought, but I'd like to explore it fundamentally (do we know the locations of certain plants that might engage in these types of activities, how much power they could consume if called upon to expand production of military goods, etc.)  I talked to Rogers about it and he threw a buildup of the strategic petroleum reserve into the theory to help explain crude oil support in the face of a crashing world economy.  Let me know what you guys think...
+Doug
 
-Fletch 
+John Nowlan is concerned that this var number isn't right.  According to 
+john, the group significantly reduced postions (on the whole).  What about 
+the forward forward vol?  Have we looked at that?  My instinct is that 
+something is not accurate with this var number today if you look at the 
+resulting position as of Friday evening's postion report.  I'd like someone 
+to be dedicated to the crude and products group full time who can help us 
+with "what if" scenarios throughout the trading day, and who can work with 
+Pavel on the crude desk on the forward forward vol issue.  Also, I'd like to 
+isolate first gas holdings since that is taking up approx 2 million in var 
+each day.  
 
-after 3:30 today for about 10 min
- 
-fletch
+Jeff
 
-Fletch
-As you proposed, Daniel and me are exploring the subject above. So, you'd like to briefly talk to you about this.
-If convenient, please let us know most convenient time.
- 
-Gus
-East Power Fundamental Analysis
+Risk Ops. had problems loading the ERAC crude options spreadsheet  and VaR 
+had to be recalc. twice to confirm the $12.7MM violation.  Furthermore, we 
+had to scrub and confirm all positions with risk ops. before limits report 
+can be published.    
 
-does Doug know about King yet?
+Christian
 
-Don,
+Jeffrey A Shankman@ECT
+10/23/2000 03:27 PM
+Why did I not get this until 12:41?
 
-What's up with this?
+   
+	
+	
 
-Fletch
+Hi Lea, 
 
-In reviewing the Performance evaluations and self evaluations that you sent to Kim Melodick, I noticed that there is a self evaluation for John Kinser, but not a performance evaluation for him.  Just wanted to confirm that this is accurate.
+What are you thinking about with Jeff (Koons)?  
 
-Thanks!
-Sarah Zarkowsky
+Jeff
 
-Amanda,
+FYI.  I sent this monday 4pm if you hear any rumblings.  Jeff
+	
+	
 
-Could you please include Rogers Herndon on the distribution list for Consumer Weekly?  He runs EES East Risk Management and is a VP.  Thanks, and please send him the latest edition as soon as you can.
+It seems to me we are in the middle of no man's land with respect to the 
+following:  Opec production speculation, Mid east crisis and renewed 
+tensions, US elections and what looks like a slowing economy  (?),  and no 
+real weather anywhere in the world.  I think it would be most prudent to play 
+the markets from a very flat price position and try to day trade more 
+aggressively.  I have no intentions of outguessing Mr. Greenspan, the US. 
+electorate, the Opec ministers and their new important roles, The Israeli and 
+Palestinian leaders, and somewhat importantly, Mother Nature.  Given that, 
+and that we cannot afford to lose any more money, and that Var seems to be a 
+problem, let's be as flat as possible. I'm ok with spread risk  (not front to 
+backs, but commodity spreads).  
 
-Fletch Sturm
+The morning meetings are not inspiring, and I don't have a real feel for 
+everyone's passion with respect to the markets.  As such, I'd like to ask 
+John N. to run the morning meetings on Mon. and Wed.  
 
-x 3-9684
+Thanks.   Jeff
 
-Dude,
- 
-I sent a request to Amanda Hubble for you to be included on the distribution list and send you the latest edition.
- 
-Fletch
+It seems to me we are in the middle of no man's land with respect to the 
+following:  Opec production speculation, Mid east crisis and renewed 
+tensions, US elections and what looks like a slowing economy  (?),  and no 
+real weather anywhere in the world.  I think it would be most prudent to play 
+the markets from a very flat price position and try to day trade more 
+aggressively.  I have no intentions of outguessing Mr. Greenspan, the US. 
+electorate, the Opec ministers and their new important roles, The Israeli and 
+Palestinian leaders, and somewhat importantly, Mother Nature.  Given that, 
+and that we cannot afford to lose any more money, and that Var seems to be a 
+problem, let's be as flat as possible. I'm ok with spread risk  (not front to 
+backs, but commodity spreads).  
 
-Fletch -
- 
-I could not open the attachment - probably because you sent from home and this fouls it up for some reason.  If you have this at the office and have an opportunity to resend please do as I would like to read.
- 
-Thanks,
-Rogers
-
- 
-
-<<ConsNewsletter20010822.pdf>> 
-
-Amanda K. Huble 
-Gas Fundamentals 
-Phone: (713) 853-4384 
-Pager: (877) 482-0772 
-Fax: (713) 646-8453 
-
-TJ,
-
-Please put the Central Desk Gas meeting on my calendar every day 2:30 - 3:00.  Thanks,
-
-Fletch
-
-it is in room 3270
-
-Dale,
-
-I don't know if you had time to sit with Mitch before he left, but he put this together.  It may or may not be useful.
-
-Fletch
+The morning meetings are not inspiring, and I don't have a real feel for 
+everyone's passion with respect to the markets.  As such, I'd like to ask 
+John N. to run the morning meetings on Mon. and Wed.

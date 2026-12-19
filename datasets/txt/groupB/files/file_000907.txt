@@ -1,75 +1,90 @@
-Paul
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-HI Ruth???.Attached is the Balance Sheet as of June 30, 2001
- 
-If you have any questions let me know.
- 
-Juli
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>25</OMNICalendarEntryID>
+        <OMNICreatedDate>7/12/2000 11:35:41 AM</OMNICreatedDate>
+        <OMNIEndDateTime>07/14/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>07/14/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/14/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>Meet with Brenda about Susan in 3748 Susan P=
+RC Copy of Accomplishmnents Pre Ranking</OMNI$AlarmDescription>
+        <OMNIStartDateTime>07/14/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/14/2000 01:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Meet with Brenda about Susan in 3748 Susan PRC Copy of=
+ Accomplishmnents Pre Ranking</OMNISubject>
+        <OMNIStartDate>07/14/2000 01:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/14/2000 01:00:00 PM-07/14/2000 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>07/12/2000 11:35:53 AM;07/12/2000 11:35:54 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-Hey have you eaten lunch yet?  And when do I get Stacy Mack?
-
-Hey,
-
-It has been brought to my attention that the waivers has not been working
-correctly all the time so I have it set up now so that you can pick up
-playersTuesday through Saturday but it will rank each day individually.  I
-have to approve all adds or drops which I will do every evening.  if more
-than one team gose after a player then it will go to the team with the worst
-record and then with the least amount of points.  If you have any other
-questions let me know.  
-
-Thanks,
-
-Scott  
-
-I'll give you my first round pick next year, you give me Trent Green.
-
-We'll give you our 3rd round pick next year
-
-What do you mean draft picks?
-
-| trades, view                                                             |
-+--------------------------------------------------------------------------+
-
-<!-- Pizzahut Presenting Logo Spotlight tag - Do not remove until 12-31-01 -->
-<SCRIPT language="JavaScript">
-if (!random) {if (parent.random) {var random = parent.random} else {var abc = Math.random() + ""; var random = abc.substring(2,abc.length);}}
-document.write('<IMG SRC="http://ad.doubleclick.net/ad/N1549.sportsline.com/B44933.5;sz=1x1;ord=o;ord='+random+'?" WIDTH=1 HEIGHT=1 BORDER=0>');
-</SCRIPT>
-<NOSCRIPT>
-<IMG SRC="http://ad.doubleclick.net/ad/N1549.sportsline.com/B44933.5;sz=1x1;ord=1?" WIDTH=1 HEIGHT=1 BORDER=0>
-</NOSCRIPT>
-<!-- end Pizzahut Logo Spotlight tag -->
-
-This is an automated e-mail sent out from the Commissioner.COM
-web site.  Replying to this email is not enough to accept the
-trade; you must visit your web site.
-
-Go to http://fantasy.sportsline.com and sign in!
-
-Draft Picks, and Trent Green
-
-for Kurt Warner
-
-If you have a cell phone or pager, you can get this information even sooner! Go to your league's web site and click "Options, Notifications" on the main toolbar to have notifications sent to your pager or phone, via text messaging.
-
-Win a VIP Vegas Vacation! OR Win $600 CASH!  
-http://www.sportsline.com/links/6/1/223/sffn1002v.cgi
-+--------------------------------------------------------------------------+
-|        Copyright 2001 Commissioner.COM Inc and SportsLine.com Inc.       |
-|   Your site is always at http://football.fantasy.sportsline.com/getbad   |
-+--------------------------------------------------------------------------+
-
-FB10SP
-
-What do you mean draft picks?
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>26</OMNICalendarEntryID>
+        <OMNICreatedDate>7/19/2000 3:32:11 PM</OMNICreatedDate>
+        <OMNIEndDateTime>07/20/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>30C2 with the Mid market group</OMNI$AlarmDe=
+scription>
+        <OMNIStartDateTime>07/20/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/20/2000 01:00:00 PM</OMNIReminderTime>
+        <OMNISubject>30C2 with the Mid market group</OMNISubject>
+        <OMNIStartDate>07/20/2000 01:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 01:00:00 PM-07/20/2000 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>07/19/2000 03:32:32 PM;07/19/2000 03:32:32 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

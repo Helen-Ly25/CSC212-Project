@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>581</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/04/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>10/04/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>10/04/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/04/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/04/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>10/04/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/04/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/04/1999 12:00:00 PM-10/04/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+- Jeff Shankman.doc 
+ - Louis C. Shankman Fund.doc 
+ - Phil Grossman.vcf 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>582</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/04/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>10/04/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>10/04/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/04/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/04/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>10/04/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/04/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/04/1999 12:00:00 PM-10/04/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Okay, I am an idiot and forgot to give you Elizabeth's contact info:
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>583</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:52 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Hire#&|$</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+email: Elizabeth.Danes@capitalz.com
+phone: (212) 965-2374
+
+she is looking forward to your call.
+
+Kisses!
+
+Pb
+
+Sorry I didn't respond sooner, I was out almost all day. I hope dinner with
+Saar was fun, he never changes. We should definitely get together when you
+come to NYC. My tel # is 212.732.2277.
+Cell # is 1.917.806.0571. Speak to you soon, and by the way I hear that you
+are the King....Enron up 8% today.
+
+               Chris
+
+You are the king.  I'm in London this week, and am having dinner with Saar
+tonight.  He also mentioned you got engaged--congrats!  I'll be in the
+office in houston next week, and am coming to NY the week of April
+8---let's have dinner.  What's a phone number to reach you?
+
+    -----Original Message-----
+[mailto:IMCEANOTES-+22choffman+22+20+3Cchris+40sheckys+2Ecom+3E+40ENRON@ENRO
+N.com]
+
+   Sent:   21 March 2001 22:34
+   Long time no speak........how are things? Check out our
+   site........www.sheckys.com
+
+ The Advanced Book Exchange has forwarded the following order.
+This is only a confirmation of your order ... the book seller will contact you shortly to confirm this book's availability.  No response is required.
+
+Author...... Bony, D'Anne.:
+Title....... Les Annees 30.
+Publisher... Paris, Editions Du Regard, 1987.
+BookId...... 8809
+Price....... ? 220.00
+
+2 Volumes. 31cm. 1,380pp, hundreds of b/w and colour ills. Cloth. Slipcase.
+Terms....... We accept all major credit cards. Payment can also be made through our Giro account.
+
+To.......... Chichester Gallery
+39 East St
+Chichester, SXY
+United Kingdom, PO19 1HX
+01243 787 787
+Fax......... 01243 784 567
+Email....... booksonart@aol.com
+
+Your comments were as follows:
+is this book available?
+
+This mail was created 07/Nov/01 16:18 and postmarked 07/Nov/01 17:10.
+
+Jeff,
+
+It was good talking to you today. I hope you hae a nice trip back to Houston
+and that I see you soon. Give my best to your family. Below you may find ALL
+my contact info. Take care.
+
+-Dvey Wavey
+
+HOME
+Dave Herman
+8 Grove St. Apt. #8
+New York, NY 10591
+(914) 366-0444

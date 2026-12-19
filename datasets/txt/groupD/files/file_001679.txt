@@ -1,88 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>9</OMNICalendarEntryID>
-        <OMNICreatedDate>6/13/2000 12:01:45 PM</OMNICreatedDate>
-        <OMNIEndDateTime>06/14/2000 02:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>06/14/2000 02:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/14/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>call about error log </OMNI$AlarmDescription=
->
-        <OMNIStartDateTime>06/14/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/14/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>call about error log 3-5294</OMNISubject>
-        <OMNIStartDate>06/14/2000 02:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/14/2000 02:00:00 PM-06/14/2000 02:30:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/13/2000 12:02:27 PM;06/13/2000 12:02:27 PM;06/13=
-/2000 12:02:28 PM;06/13/2000 03:21:07 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+We are hard at work on the research that you and I have been discussing. 
+It is frankly quite complex and involves several unanswered questions of law. 
+The problem is that CA has a special statutory contribution provision (pro
+rata, not relative fault) in the state securities statutes and a common law
+doctrine of partial indemnity in tort actions that is based on relative fault.
+ The later doctrine may not apply to the securities causes of action against
+ECT Securities, but definitely applies to the common law fraud and negligent
+misrepresentation causes of action.  How all of this works together is
+virtually uncharted.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>10</OMNICalendarEntryID>
-        <OMNICreatedDate>6/16/2000 8:46:17 AM</OMNICreatedDate>
-        <OMNIEndDateTime>06/16/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>06/16/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/16/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>30c1    jeff gos</OMNI$AlarmDescription>
-        <OMNIStartDateTime>06/16/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/16/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNISubject>30c1    jeff gos</OMNISubject>
-        <OMNIStartDate>06/16/2000 10:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/16/2000 10:00:00 AM-06/16/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/16/2000 08:46:35 AM;06/16/2000 08:46:35 AM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+     With reference to your question about procedures at trial, none of the
+defendants has cross-complained against the other defendants for a
+determination of relative fault in the pending case; and, on the basis of the
+current pleadings, no such determination will be made at trial.  If Enron goes
+to trial and loses, along with others, theoretically the plaintiffs could
+collect their entire judgment from Enron and leave Enron to pursue the other
+defendants, post-trial, for their respective shares of the liability, whether
+such shares are determined pro rata or by relative fault.  We are working on a
+memorandum or outline that will lay all of this out for you.  I think you will
+find that Enron has some powerful incentives to settle (assuming that we can
+get the price low enough.)
+
+Steve Howard
+Alschuler Grossman Stein & Kahan LLP
+phone: 310-407-7613
+fax: 310-552-6077
+cell:  213-716-0536
+e-mail:  showard@agsk.com
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                             
+................................................
+
+ALSCHULER GROSSMAN STEIN & KAHAN LLP
+ATTORNEYS AT LAW
+www.agsk.com
+
+2049 Century Park East
+Thirty-Ninth Floor
+Los Angeles, CA 90067-3213
+Tel 310-277-1226
+Fax 310-552-6077
+
+This transmission is intended only for the use
+of the addressee and may contain information
+that is privileged, confidential and exempt from
+disclosure under applicable law. If you are not
+the intended recipient, or the employee or agent
+responsible for delivering the message to the
+intended recipient, you are hereby notified that
+any dissemination, distribution or copying of
+this communication is strictly prohibited.
+
+If you have received this communication
+in error, please notify us immediately
+via e-mail at postmaster@agsk.com or
+by telephone at 310-277-1226. Thank you.
+
+...............................................
+
+Please do not send me any other solicitation.

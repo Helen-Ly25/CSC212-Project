@@ -1,80 +1,75 @@
-2)  Definition of a global focus for trading operations:  Attached is a draft 
-memo that Rick Causey proposes to send.  This memo describes a coordination 
-role that I will play on certain operational policies and procedures that 
-should be coordinated in all trading locations.  Please let me and/or Rick 
-know if you have any comments or suggestions.  I had hoped to briefly discuss 
-this with you in person, as I would want you to understand two points:  (1) 
-This role will not prevent me from continuing a very strong focus on the 
-needs of ENA.  I have worked very hard to assure a level of accuracy, control 
-and service in ENA operations.  Through that hard work, I believe that I have 
-your confidence in my ability to deliver results.  I  would do nothing to 
-jeopardize that.  (2)  There is a need for this coordination function, and 
-some one will play that role.  If I play that role, I can be in the best 
-position to influence outcomes with ENA's needs in mind.    
+To prepare the confirmation for this deal, we need to make a few changes to 
+the standard form:
 
-3)   Gas Logistics:  I will talk with Whalley about my thoughts on this, but 
-I had wanted to make you aware that Jeff Shankman believes that he wants 
-logistics to report to him.  His stated reason to me is that he wants it to 
-"look like power".  I had wanted to discuss with you your thoughts on what  
-the criteria should be on which we make that decision.  I will propose to 
-Greg and Jeff that gas logistics should be located in direct proximity to the 
-regional traders in order to facilitate the flow of commercially viable 
-information about the pipes and capacity.  ( We have that now for the Central 
-and West desks, and should be able to make this happen as the 32nd floor is 
-built out for gas.)  I believe, however, that gas logistics should now report 
-to Brent Price, my business controller over gas for the East, Central and 
-West regions.  Brent would then have operations truly front to back (risk, 
-confirmations, scheduling and invoicing) and he sits on 31 and works very 
-closely with Jeff.   Also, Brent would be in the best position to ensure that 
-the logistics team meets requirements for timeliness and accuracy of 
-volumetric information so that we can achieve our target headcount reduction 
-in gas operations of 52 by year end 2000.  Without a continuing focus in 
-logistics on the downstream information needs, I will be concerned about our 
-ability to deliver our projected cost savings.  I also believe that Brent 
-will be in the best position to ensure minimal flash to actual variances.  
-While Greg and Jeff were certainly both with ECT in 1996 when we had an 
-earnings hit as a result of flash to actual variances, I am not sure that 
-either one was involved closely enough to appreciate the need for a strong 
-front to back focus to prevent these problems, and that includes holding 
-logistics accountable for their part in this.  
+1. Incorporate the revolver document  Articles 3-7 by reference that I 
+forwarded earlier.  I think this is the easiest way. We will need to make the 
+appropriate modifications to change for our transaction type. Laura Falk at 
+the company should be able to provide us with whatever information we need 
+(name of agreement, parties to, etc). She can be reached at 908-719-4242.  
+Since NUI must already comply with all of this for the bank, it should not be 
+too burdensome for them.  If they push back, I have marked the specific 
+sections that we need to include at a minimum.
 
-I will let you know the outcome of my conversations with Greg and Jeff on 
-this issue.   
+2. We need to delete the reference to the collateral threshold and 
+requirement to post performance assurance in the Master.
 
-Please print and put this in my folder for PRC.  Thanks. 
-	
-	
+3. Do we need to do anything about the fact that in some cases we have 
+redundant and perhaps conflicting defaults/remedies?  Or can we just state 
+that anything we incorpoarate from the revolver document supercedes the 
+Master, if applicable?
 
-Sally,
+Can you think of anything else that I am missing?
 
-I have not worked directly with Sheri Thomas until last week.  I work with 
-members of her group and we have successfully managed to take care of 
-trader's wishes for more flexibility related to logging in one time and 
-having the trades mapped to the appropriate system depending on commodity 
-traded.  The process is still taken care of through 'back-screen' programming 
-and in my opinion should be easier to apply to all traders with 
-cross-commodity portfolios.  The only one on one contact I have had with 
-Sheri was to request that Power Risk be involved in the approval process when 
-a trader was requesting an EOL login id.  There have been instances when 
-traders will get set up on EOL but have not been set up in Enpower.  When 
-this happens their transaction will not bridge because there is no place for 
-them to go as Enpower has no way of recognizing them as a trader.  Sheri 
-talked to one of her group members and had them include myself and my leads 
-(for back-up) into the approval process of EOL trader setup.
+Mark, please send me the updated model.
 
-She was understanding and responsive to my request.  I do not feel that I 
-have had the appropriate exposure to her work to give her a formal rating, 
-but I wanted to share the minimal experience I have had for your reviewal 
-process.
+Call me if you have questions.
 
-Stacey
+Thanks,
+Tanya
 
-We are working very diligently to accommodate the need for space on the 30th 
-floor.  Unfortunately, we are not able to do any major construction to 
-densify the floor during the next several months while Enron Property 
-Services is completing the build-out of levels 29, 31 and 32.   In the mean 
-time, we are going to build out the window spaces on 30 to increase the 
-capacity on the floor.  While these locations are not prime spots, people 
-will need to occupy them as our business continues to grow.  Once the window 
-seats have been constructed (estimated to be 2-3 weeks), we will realign 
-groups on the floor and people will need to move once again.
+Attached are the Transaction Confirmations for Nicor Enerchange.  
+
+Stacy
+
+Here is the latest draft which incorporates the language that you requested.
+
+Gregg, 
+
+Here it is!
+
+Per our long, rambling voice mail.
+ - 00.DOC
+
+Ellen,
+
+Attached is the letter we would like signed appointing Enline Solutions agent 
+for Jefferson-Cocke County Utility District.
+Please let me know if you have any questions.
+
+Stacy
+
+Ellen, 
+
+Attached is the letter that we would like to have signed appointing Enline 
+Solutions as agent for Elk River Public Utility District.  Please let me know 
+if you have any questions.
+
+Stacy
+
+Swap confirms
+	Stacy E Dickson
+	03/29/2001 05:04 PM
+		 
+Here are the swap confirmations.
+
+	Larry Joe Hunter
+	03/29/2001 04:45 PM
+		
+Stacy,
+
+See attached.  We do have an executed ISDA with NUI Energy Brokers, Inc.  
+Also, there is Draft language in the header and footer that you may want to 
+take out.
+
+Thanks,
+Joe

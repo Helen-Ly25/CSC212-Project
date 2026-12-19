@@ -1,74 +1,75 @@
-As we all know, our risk managment systems will not handle this kind of a 
-transaction without al ot of manual manipulation. Below are my 
-recommendations for booking this transaction.
+This E-mail message and its contents are copyrighted and are proprietary
+products of Continental Airlines, Inc.  Any unauthorized use, reproduction,
+or transfer of the message or its content, in any medium, is strictly
+prohibited.
 
-1.  enovate should book the expected usage pattern based on the current 
-market curve with a zero price (and hedge, if the trader wants) in enovate's 
-MTM risk books.  The trader should periodically adjust this usage pattern as 
-market conditions change.  The negative fallout from this expected usage 
-should be applied against the demand charge.
- 
-2. As Oneok actually withdraws or injects gas into the virtual storage, we 
-should record the transaction in Sitara and adjust our expected usage deal.  
-The trader can hedge this position financially, physically or may be able to 
-use the PGL Hub.
+This is a post only mailing.  Please do not attempt to respond to this
+message.  To subscribe or unsubscribe from the list, please visit the
+CO.O.L. Travel Specials page on our web site at
+http://airmail.continental.com/cgi-bin5/flo?y=eBfb03p650fs0CUd
 
-3. The demand charge should be booked in Tagg & Sitara and offset with 
-financial annuity so we will not realize any MTM gain on the demand charge.  
-We will adjust this financial annuity as losses are incurred.  Once the 
-annuity is all used up, we will take all losses as incurred.  Any annuity 
-amount left over at completion of the program will be taken as a gain at that 
-time.
+****************************************
+PLEASE DO NOT REPLY TO THIS EMAIL.  THIS IS A POST-ONLY MAILING; MAIL SENT
+TO THIS ADDRESS CANNOT BE ANSWERED.
 
-4.  This deal will be managed in the EMW book eventhough the actual 
-injections\withdraws will be recorded in the enovate book.  The enovate 
-physcial book will be flat - in and out at a zero price.
+LOOKING FOR MORE INFORMATION ABOUT CO.O.L. TRAVEL SPECIALS?
+Visit
+http://airmail.continental.com/cgi-bin5/flo?y=eBfb03p650fs0CUd
+This page will also allow you to enroll in domestic or International CO.O.L.
+Travel Specials FREE subscription e-mail service
 
-Cost of Carry should work in our favor unless they elect to go negative 
-early.  All cash requirement should fall out in our EMW books.
+TO UNSUBSCRIBE:
+We hope you will find CO.O.L. Travel Specials a valuable source of
+information. However, if you prefer not to take advantage of this
+opportunity, please let us know by visiting the CO.O.L. Travel Specials page
+on our web site at
+http://airmail.continental.com/cgi-bin5/flo?y=eBfb03p650fs0Bt8
 
-Jim will build a model to determine the expected usage and track his related 
-hedges (This will be similar to what Lee has, but not as complicated)
+TO SUBSCRIBE to the list, please visit the CO.O.L. Travel Specials page on
+our web site at
+http://airmail.continental.com/cgi-bin5/flo?y=eBfb03p650fs0Ccr
 
-This is not intended to be a comprehensive description of how to book this 
-transaction, only an outline what I believe should be reflected in our 
-books.  Please forward any questions or comments to me.  Thanks.
+FYI  - I wanted you to know that, despite all appearances, we are working on 
+finalizing Shari's move to Portland.  Shari is looking for a "relocation" 
+package.  HR has been tied up in PRC and is now searching for a package that 
+works.   HR has promised me a response today and then I can discuss w Mark H 
+and then present to Shari. End of Feb is still the target date.  
 
-Richard
+Hope all well (despite the press).
 
-	
-	                           
-	
+Elizabeth
+713 853 6349
 
-Sent by: Enron Announcements@ENRON
-Please join me and the Global Accounting leadership team in congratulating 
-the following individuals on their promotions to:
+Hi Shari
 
-To Managing Director
- Sally Beck (EWN) 
- Fernley Dyson (EEL)
- 
-To Vice President
- Beth Apollo (ENW)    
- Janine Juggins (EEL Tax)
- Phillip Lord (EBS)  
- Laura Scott (ENA)
- Chris Sherman (ENA)
- Wade Stubblefield (EES)
+I need help as well from JS on those two issues.  On the LDC supply we need 
+to understand the relationship between SD Warren, the LDC and NEPOOL - f/m 
+and supply obligation will be impacted but I don't know how until we 
+discuss.  Also need to understand the possible penalties from taking from 
+LDC.  CMS assignment of load I also need to understand - I think it relates 
+to getting the necessary NEPOOL credit but? .. I put a call into JS
 
-To Senior Director
- Buddy Aiken (EEL)
- Jim Coffey (ENA)
- Donette Dewar (Intl. Tax)
- Patricia Dunn (NEPCO)
- Mark Frank (ENA)
- William Gehle (EECC)
- Joseph Grajewski (EECC)
- Jan Johnson (Corp)
- Scott Mills (ENW)
- James New (EEL)
- Mary L. Ruffer (ENA)
- Richard Sage (EEL) 
- Elaine Schield (Corp)
- Kevin Sweeney (ENW)
- Beth Wapner (EBS Tax)
+	Leslie Hansen
+	12/14/2000 01:12 PM
+		 
+Attached please find my proposed revisions to the PG&E Guarantee format that 
+you sent to Bill earlier today.  Please give me or Bill a call with any 
+questions or comments.  I am only availabe until 2:45 pm CST this afternoon.  
+After that time, all comments should be directed through Bill or Elizabeth 
+Sager (713/853-6349).
+
+Regards,
+
+Leslie Hansen
+713/853-6121
+
+Thanks for your message - sorry to hear your schedule ( I thought mine was 
+bad).  No problem from my side not playing until 2001 - let's talk that first 
+week and arrange a time.  Hope you have a great holiday in NY.
+
+enjoy the snow
+
+With pleasure.
+
+822 Columbia
+Houston Texas  77007

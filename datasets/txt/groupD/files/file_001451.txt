@@ -1,75 +1,82 @@
-Please note that Southwest Gas Corporation has consented to the assignment of 
-both of these contracts.
+I changed the Oct 2000 volume on deal 203062 (tagg NA1167.8) from 95244 dth 
+to 95246 dth.
 
-Just kidding.  That would not be a problem.  Do I need to give a review of 
-our earlier Sitara training also?  Let me know what you want.
+Please make the following change:
+Deal 203030 (NA1137.4)  change the volume for April from 50,857 dth to 13,527 
+dth, and change the volume for May from 17,866 dth to 4,752 dth.
 
-D
-Daren J Farmer
-04/06/2000 08:40 AM
-No, I don't want to.
+Please verify the following info;
+The confirm for deal 169036 (NA0713.1) shows a price of $2.295 + $.6800, 
+according to CES this should be a price of $2.795 + $.6800.  Please verify 
+which price is correct.
 
-No, I don't want to.
+The confirm for deal 168997 (NA0713.4) shows a basis price of $.455 for April 
+and CES is showing $.175.  Please verify which price is correct.
 
-Mark McClure
-04/05/2000 02:55 PM
-Volume Management should be fine with this change. All name changes will be 
-still attached to the original path of the Buy/Sell deal. The Settlement 
-Group will have to make sure that the new name that is being added to the 
-deal has the appropriate 'Statement Group' attached.  Other than that this 
-change should flow smoothly.
+Do you need a HUG??    :o)
 
-Thanks,
-m.m.
+Crystal Hyde
+05/12/2000 09:29 AM
+That would be the coolest thing that has happened to me all week!!  not 
+really, but I just wanted to show some enthusiam which is really hard to do 
+on friday at 9am.  Let me know when it is done so I can get me numbers from 
+it ...okie dokie??
 
-   
+Thanks
 
-	
-	                           
-	
+IF + .0075 + transport + .17% fuel + $.0153
 
-FYI....
-
-This change went in for the Deal Validation group.   It gives them the 
-ability to change counterparties names after bridge back.
-
-Impact to Logistics - Unify
-If a counterparty name change takes place to deals that have been bridge 
-backed, it could cause problems on EDI pipes as that new counterparty name 
-will flow over to Unify and repathing should eventually take place.
-One problem may be with the Imbalance data sets, which are not in production 
-yet......(EDI Imbalance Qtys would not match up to paths)
-This may also cause an issue with the scheduled quantities (especially where 
-nominations were sent for entire month)
-can't remember the rules on this one, but I think Unify does have some safe 
-guards (idiot proofs) to force re-pathing.
-Unify does have the ability to over-ride duns numbers, yet would still cause 
-an additional step for EDI the scheduler would need to think through in order 
-to get a clean quick response.
-What are (if any) impacts to Vol Mgt if counterparty name changes take 
-place?  (prior periods?  re-pathing?)
-
-I have a call into Diane and Dave both.  After speaking w/ them, hopefully I 
-can get a clear understanding of the true impact.  I am sure we'll need to 
-put some processes and procedures together for Deal Validation to follow when 
-these type of changes are needed.
-
-Will keep you posted.
-
-Thanks,
-
-dg
-
-   
-	
-	
-
-Regarding the ability to change counterparties on deals in SITARA with 
-confirmed volumes - Tom's words of caution:
-
-If someone calls you and wants to change a counterparty - we created the 
-ability for you to invalidate the deal - and 
-then change the counterparty - however - I did add a warning message:
-
-"Warning - changing counterparty on deal with confirmed volumes - make sure 
-pipeline allows this change."
+> >
+> >
+> >There's an old couple, both in their 80's, on a
+> >sentimental holiday back to the place where they first
+> >met.   They're sitting in a pub when he says to her
+> >"Do you remember the first time we had sex together,
+> >over fifty years ago? We went behind the bar.  You
+> >leaned against the fence and I made love to you from
+> >behind."
+> >
+> > "Yes, she say, "I remember it well."
+> >
+> >"OK," he says, "How about taking a stroll round there
+> >again and we can do it for old times sake?"
+> >
+> >"Ooh Henry, you devil, that sounds like a good idea",
+> >she answers.
+> >
+> >There's a man sitting at the next table listening to
+> >all this, having a chuckle to himself.  He thinks,
+> >"I've got to see this, two old timers having sex
+> >against a fence.  So he follows them.
+> >
+> >They walk haltingly along, leaning on each other for
+> >support, aided by walking sticks.  Finally they get to
+> >the back of the bar and make their way to the fence.
+> >The old lady lifts her skirt, takes her knickers down
+> >and the old man drops his trousers.  She turns around
+> >and as she hangs on to the fence, the old man moves
+> >in.  Suddenly they erupt into the most furious sex the
+> >watching man has ever seen.  They are bucking and
+> >jumping like eighteen-year-olds.  This goes on for
+> >about forty minutes.
+> >
+> >She's yelling "Ohhh God!" He's hanging on to her hips
+> >for dear life.  This is the most athletic sex
+> >imaginable.  Finally, they both collapse panting on
+> >the ground.  The guy watching is amazed.  He thinks he
+> >has learned something about life that he didn't know.
+> >
+> >After about half an hour of lying on the ground
+> >recovering, the old couple struggle to their feet and
+> >put their clothes back on.  The guy, still watching
+> >thinks, 'That is amazing, he was going like a train.
+> >I've got to ask him what his secret is.'
+> >
+> >As the couple pass, the guy says to them, "That was
+> >something else, you must have been shagging for about
+> >forty minutes.  How do you manage it?  Is there some
+> >sort of secret?"
+> >
+> >"No, there's no secret", the old man says, "except
+> >fifty years ago that fucking fence wasn't electric."
+>

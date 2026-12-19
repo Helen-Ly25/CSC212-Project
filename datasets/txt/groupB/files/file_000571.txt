@@ -1,75 +1,92 @@
-Also, we are actually looking at -25,000 to 25,000 and we would be billed 
-fuel if the deal rolls from 1 month to the next.  
+FYI   Here is the language I gave Jeff to propose for an amendment to the
+Sher Bond bill  which will make sure Direct Access customers don't pay for
+DWR power costs through the bonds EXCEPT for power they actually used that
+was purchased by DWR.  Houston has to ok this and then Jeff has to sell it.
 
-Steve will find out what the pricing is and will let me know.
+I also strongly recommend that the next to the last sentence of Water Code
+Section 80110 be repealed in the bill.  That would leave direct access in
+place and force DWR to come to us to get a bill that would have reasonable
+exit fee provisions.  Without a change like this, the bill would simply
+reaffirm the ban on direct access and that could cause us to lose at the
+Commission.  There is nothing else in the bill which explicitly tells the
+PUC to not suspend direct access.
 
-   
-	
-	
+Mike Day
 
-Jeff A Crook@ECT
-03/21/2000 10:17 AM
-Any updates?
+ - X25946.DOC
 
-Thanks,
-Jeff
-	
-	
+California Power-Buying Data Disclosed in Misdirected E-Mail
+By Daniel Taub 
+Sacramento, California, July 6 (Bloomberg) -- California Governor Gray 
+Davis's office released data on the state's purchases in the spot electricity 
+market -- information Davis has been trying to keep secret -- through a 
+misdirected e-mail. 
+The e-mail, containing data on California's power purchases yesterday, was 
+intended for members of the governor's staff, said Davis spokesman Steve 
+Maviglio. It was accidentally sent to some reporters on the office's press 
+list, he said. 
+Davis is fighting disclosure of state power purchases, saying it would 
+compromise negotiations for future contracts. This week, Davis appealed a 
+state judge's order to release spot-market invoices, purchase orders and 
+confirmation sheets for power contracts signed through June 27. The state is 
+buying electricity on behalf of utilities, which are burdened by debt. 
+``It's an internal document,'' Maviglio said of the e-mail. ``We have a 
+meeting every morning where we discuss issues of the day.'' The e-mail 
+contained minutes of today's meeting, he said. 
+According to the e-mail, the state bought 283,000 megawatt- hours of 
+electricity for $37.4 million yesterday. One megawatt- hour is enough 
+electricity to light 750 typical California homes for an hour. Prices ranged 
+from $25 to $149.99 a megawatt-hour. Maviglio said the information in the 
+e-mail is accurate. 
+Power for next-day delivery during peak-use hours averaged $79.67 a 
+megawatt-hour on the California-Oregon border yesterday, according to 
+Bloomberg Energy Service. California paid an average of $132 on the spot 
+market, according to the e-mail. Prices on the spot market tend to be higher 
+than on the day-ahead market. 
+The governor has proposed releasing data on spot-market purchases once a 
+quarter, arguing that the state uses power-buying strategies tailored to each 
+season. Lawyers for the media and Republican legislators say state law 
+requires disclosure of contracts within seven days after they are signed. 
 
-Jeff A Crook@ECT
-03/17/2000 06:34 AM
-Under contract 96029523, deal 145321, ENA billed at rate of IF.CGAS.APPAL-MI 
-= $2.76.  The rate customer is showing is tiered as follows: 145,000 mmbtu @ 
-$2.47 and 145,000 mmbtu @ $2.455.  Please verify if volumes should be at 
-tiered pricing.
+gee, tough break.
 
-Thank you,
-Jeff 
+	Richard Shapiro
+	07/06/2001 01:22 PM
+		 
+Pat Shortridge
+07/06/2001 01:18 PM
+You hate to say that someone can't do anything right, but THESE GUYS CAN'T DO 
+ANYTHING RIGHT.
 
-Take a look at the "Spot Deals" tab in this worksheet and let me know if I'm 
-missing anything.  My comments are on row 5.  Everything else on this sheet 
-is a work in progress.
-
-That's ok.  I need to buy back  the gas CES is not taking.  I think that will 
-be easier to do after the month is over.  I will calculate the volume and 
-pricing in a worksheet and just enter a buy and a sale with CES on the last 
-day of the month.
-
-Joe A Casas
-03/21/2000 04:16 PM
-Chris, do u want me 2 change the dpl tkt?
-
-knovsek@columbiaenergygroup.com on 03/21/2000 03:29:00 PM
-DPL has issued an OFO for Thursday the 23rd and Friday the 24th.  I will need
-to adjust my volumes as follows:
-
-23rd - cut volume of 1203 to 883 dth on TGT K# 6057
-
-24th - cut volume of 1203 to 823 dth on TGT K# 6057
-
-Effective the 25th - 31st, please keep my volumes at 1203 dth per day.
-
-DPL may revise the OFO - in the event of a revision, Marianne Stiles is aware
-of the changes that need to be made.  I will be out of the office Wed.
-afternoon and all day Friday.
-
-I'm out tomorrow and if I win the Lotto tomorrow nite, Mr. Goodell will be a 
-busy fellow.  I think I visit Tahitti
-
-jporte1@columbiaenergygroup.com on 03/21/2000 03:22:27 PM
-how about we try this tomorrow when I have a clue?
-
-For Jan, the difference between volumetric and demand was less than $200.00
-
-   
-
-How does this compare with the charges shown to us by CES?
-
-I don't think 3rd times a charm.  Did you go to scholl at a&m buddy???
-
-jporte1@columbiaenergygroup.com on 03/21/2000 02:16:02 PM
-Let's try this.
-Tom Heckathorn
-03/21/2000 01:29 PM
-
-The far right column is winter and next to that is summer
+California Power-Buying Data Disclosed in Misdirected E-Mail
+By Daniel Taub 
+Sacramento, California, July 6 (Bloomberg) -- California Governor Gray 
+Davis's office released data on the state's purchases in the spot electricity 
+market -- information Davis has been trying to keep secret -- through a 
+misdirected e-mail. 
+The e-mail, containing data on California's power purchases yesterday, was 
+intended for members of the governor's staff, said Davis spokesman Steve 
+Maviglio. It was accidentally sent to some reporters on the office's press 
+list, he said. 
+Davis is fighting disclosure of state power purchases, saying it would 
+compromise negotiations for future contracts. This week, Davis appealed a 
+state judge's order to release spot-market invoices, purchase orders and 
+confirmation sheets for power contracts signed through June 27. The state is 
+buying electricity on behalf of utilities, which are burdened by debt. 
+``It's an internal document,'' Maviglio said of the e-mail. ``We have a 
+meeting every morning where we discuss issues of the day.'' The e-mail 
+contained minutes of today's meeting, he said. 
+According to the e-mail, the state bought 283,000 megawatt- hours of 
+electricity for $37.4 million yesterday. One megawatt- hour is enough 
+electricity to light 750 typical California homes for an hour. Prices ranged 
+from $25 to $149.99 a megawatt-hour. Maviglio said the information in the 
+e-mail is accurate. 
+Power for next-day delivery during peak-use hours averaged $79.67 a 
+megawatt-hour on the California-Oregon border yesterday, according to 
+Bloomberg Energy Service. California paid an average of $132 on the spot 
+market, according to the e-mail. Prices on the spot market tend to be higher 
+than on the day-ahead market. 
+The governor has proposed releasing data on spot-market purchases once a 
+quarter, arguing that the state uses power-buying strategies tailored to each 
+season. Lawyers for the media and Republican legislators say state law 
+requires disclosure of contracts within seven days after they are signed.

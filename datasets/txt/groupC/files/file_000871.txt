@@ -1,74 +1,75 @@
-Day 1, AM : Introduction to Energy Derivatives Modelling
+***Take the GARP Member Survey!***
 
-     Energy derivatives - structures and applications
-     Fundamentals of modeling and pricing
-     Analysing energy data
-     Spot price behaviour
-     Building forward curves - assessing available models
-     The relationship between the spot price and forward curve dynamics
+GARP, in association with CWB, has developed the "Risk Management and
+Technology
+in the 21st Century-Member Survey".  Over the next few weeks, we will be
+collecting
+your opinions on a variety of issues about the challenges risk managers will
+face
+in the coming years.  The survey is comprehensive, and covers many aspects
+of the
+risk management industry including:
 
-Workshop : Analysing the properties of energy data - mean reversion,
-volatility structures, jumps
+*the current state of the industry
+*the technological and business issues institutions have faced in order to
+get
+ where they are today and how those problems were overcome
+*how risk management will change and grow in stature due to technology
+*lessons learned
 
-Day 1, PM :Spot Price Models and Pricing by Simulation and Trees
+The results of the survey will be presented at GARP 2000 and posted on the
+GARP
+web site shortly thereafter.
 
-     Review of spot price models
-     The pros and cons of spot price models
-     Pricing standard options, swaptions, caps, floors, and collars
-     Simulation for spot price models
-     Pricing exotic options (barriers, lookbacks, Asians, etc.)
-     Building and using trees for energy derivatives
-     Building trees consistent with the forward curve
-     Pricing options in trees
+The survey contains 27 questions and will take approximately 15 to 20
+minutes
+to complete.
 
-Workshop: Using Simulation and trinomial trees to price energy
-derivatives
+To participate in the survey, please click on the following link:
+http://www.clicktomarket.com/cgi/form.pl/2202/4402647456101
 
-Day 2, AM : Forward Curve Based Models
+GARP and CWB appreciate your participation.
 
-     Forward curve dynamics and forward curve models
-     The relationship to spot price dynamics
-     Multi-factor forward Curve Models
-     Volatility function interpretation and estimation
-     Pricing standard energy options
-     Pricing energy swaptions
-     Pricing energy exotics using simulation
+***Financial Risk Manager of the Year Award Ceremony***
 
-Workshop : Using simulation to implement multi-factor models and price
-energy options
+The selection committee is now hard at work reviewing the nominations.
+Don't
+miss the special Gala Evening on Tuesday, February 1, 2000 where we will
+announce the 1999 Financial Risk Manager of the Year.
 
-Day 2, PM : Risk Management of Energy Derivatives
+The Gala Evening, sponsored by Reuters, will include a cocktail reception
+and casino games, followed by the prestigious Awards Ceremony and a
+three-course dinner. Last year's winner, Robert Mark, Executive Vice
+President
+at the Canadian Imperial Bank of Commerce (CIBC) will present the new
+recipient
+with the award.
 
-     Energy market risk and hedging
-     Computing hedge sensitivities
-     Determining the hedge instruments
-     Hedging a energy derivatives book
-     Value-at-Risk in energy markets - the pros and cons of the approaches
-     Credit Risk in energy markets - issues and models
+Advance reservations are required.  A reservation is automatically included
+as part of the GARP 2000 Convention registration.  Members who wish to
+attend the Gala Evening, but not participate in GARP 2000 may register for
+the dinner event separately.  The cost is $75.00 per person.
 
-Workshop: Hedging an energy portfolio
+Please use the following link to make your reservation:
+https://secure.garp.com/scripts/garp-application.plx?G2k
 
-Please feel free to e-mail us to register for this course and we will
-contact you regarding payment.
+We look forward to seeing you at GARP 2000.
 
-Course Leaders: Dr Les Clewlow and Dr Chris Strickland
+If you are not the intended recipient, any disclosure, copying, distribution
+or any action taken or omitted to be taken in reliance on it, is prohibited
+and may be unlawful. When addressed to our clients any opinions or advice
+contained in this email are subject to the terms and conditions expressed in
+the governing KPMG client engagement letter.
 
-Houston: 31 March 2000
-London:  5 April 2000
+Lenos,
 
-Fee : STG 950 / USD 1950
+Thank you again for the invitation. I shall be glad
+to attend and speak on the topic indicated in the program.
+One correction: I am a VP.
 
-This is an intermediate course aimed at the Energy professional who is
-familiar with energy derivative products but who requires an understanding
-of the theory and calculation of Value at Risk for energy derivative
-portfolios.
+Thanks 
 
-The format for the course will follow our usual highly practical and
-successful style of alternate sessions of lectures and Excel based computer
-workshops. To facilitate intensive interaction the course will be limited
-to a maximum of 15 participants so early booking is advisable.
+Vince
 
-The Excel based computer workshops deal with oil and gas as well as
-electricity derivatives. At the end of the course participants leave with a
-diskette containing answers to all the workshops as well as valuable code
-for pricing and VaR calculations.
+Lenos Trigeorgis <lenos@ucy.ac.cy> on 01/01/2000 01:17:11 PM
+The current version of the conference program is attached

@@ -1,0 +1,73 @@
+==============================================================================
+=======================
+Email excerpt between Diane (in magenta) and Chris Zachary in IT Dptmt at 
+National Fuel Gas Supply Corp (in blue) ===>
+
+>> 3) Please confirm that your model type is always "P" pathed from noms all 
+the
+>> way down to invoices.
+
+    Our model type is always "P" for pathed.
+
+Chris Germany
+05/04/2000 07:31 AM
+I took the volumes to 0 on the following deals
+
+Deal 257285 CES Exchange Buy and deal 257287 CES sale - term 4/1/2000 - 
+10/31/2000
+
+Deal 257288  CES buy and deal 257289 CES Exchange sale - term 11/1/2000 - 
+3/31/2001.
+
+Thanks
+
+Hey, regarding deals 226462 and 258420, should we take the volumes to 0 on 
+deal 226462?
+Victor Lamadrid
+05/03/2000 05:40 PM
+Look at the TCO deal below for accuracy....
+Elizabeth L Hernandez
+05/03/2000 05:02 PM
+The following are deals that I have completed for the CES split.  Please pass 
+along information to Logistics person that nominates on particular pipe.  I 
+have also created the hedge for thos deals that are in red.  Any questions 
+please call me at X3-3048. 
+
+OLD DEAL #  NEW DEAL #  DESK  PIPE
+
+134908   258411   Central  PEPL
+226462   258420   East  CGAS
+249183   249183   Central  ANR (Counterparty name change only)
+140015   258735   Central  ANR
+139451   258682   Central   ANR
+
+ What do I need to do?  Should I end the exitsting contracts effective 
+4/30/00 and create new ones effective 5/1/00?  Does Marlene need to create a 
+new type of FT rate service to make these contracts appear different ( maybe 
+that has already been done)?
+
+Marlene Hilliard
+05/03/2000 05:01 PM
+I was not aware ot the Sonat Style.  In that case, an IT request is not 
+necessary.
+
+Marlene Hilliard
+Richard Pinion
+05/03/2000 04:48 PM
+I have been speaking with Sylvia Campos on this.  Originally they wanted to 
+do this via IT request which I thought would cause some problems. Since then 
+they changed their minds and decided to so it Sonat style and merely create a 
+different service type (so as not to change historically).  To my 
+recollection that is the way that they were going and supposedly it was 
+cleared with Connie Sutton.  So this reversal does somewhat surprise me.  
+
+RP
+
+Chris Germany
+05/03/2000 02:36 PM
+Richard, according to Marlene, she needs to put in an IT request to change 
+the National Fuel contracts from non-pathed to pathed.  Does this sound 
+correct to you?
+
+Please let me know.
+chris

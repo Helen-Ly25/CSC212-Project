@@ -1,75 +1,73 @@
-Stinson Gibner
-11/30/2000 06:14 PM
-Alex,
+Andrea Yowman@ENRON
+10/25/2000 03:58 PM
+Already working on it... 
+ay
 
-Paulo and I have continued to look at the model and have come up with a 
-couple of additional changes.
+Michelle Cash@ECT
+10/25/2000 03:38 PM
+Andrea, would it be possible to update our list to show the current progress 
+on the "30 days" items?  I think you have a better handle on the timelines 
+than I would.  Thanks.  Michelle
 
-1.   The cash flow calculations need to include the overlying option strike 
-payment.   Also, Paulo is trying to clarify if the cashflows should be 
-discounted to the valuation date or reported as notional future values.
-2.  I would suggest trying changing the option valuation from a binomial tree 
-approach to a one-dimensional integration, perhaps using a quadrature 
-method.  This may allow us to minimize the size of the delta discontinuities.
-3.  Edith is supposed to check and see if the theoretical gamma is used for 
-anything.   If it is, we will probably need to revisit the gamma calculation 
-since we are not currently including any cross terms for gamma.
+Gerry Gibson@ENRON
+10/25/2000 11:49 AM
+Hi Folks:
 
-Thanks,
+Enclosed is the agenda for the Corporate HR Leadership Team Meeting that will 
+take place tomorrow in the Executive Board Room (50th Floor) from 9:00 to 
+10:00. Please note...we will meet in the Board Room not the Dining room on 
+the Mezzanine level... Our primary meeting objective will be to review where 
+the team stands implementing the short term Action Plans for the Key Focus 
+Areas established at the retreat. I understand that some very good work has 
+been done and that several potential "Wows" are either currently being 
+implemented or about to launch. 
 
-Stinson
+We look forward to getting the latest status reports relative to 
+accomplishing these critical activities and keeping the momentum flowing.
 
-Nie , jestem jedynym Polakiem urodzonym w Polsce.
-Prosze zadzwonic do mnie (713) 853 3848.
+Regards, Gerry Gibson
 
-Vince
+Marty/Tim,
 
-Julius Zajda
-11/30/2000 04:29 PM
-Szanowny Panie,
+Here is pricing information about harassment prevention training.  Feel free 
+to call Kerry directly about his availability.
 
-Przepraszam, ze zabieram Panu pare sekund na lekture tego listu. Wlasnie 
-zostalem przeniesiony do Houston i panskie imie czesto sie pojawia na 
-tutejszych ustach. Chetnie bym sie spotkal i porozmawial, ale jestem swiadom 
-cennosci Panskiego czasu. Czy sa jeszcze jacys inni Polacy (osoby polskiego 
-pochodzenia) w Enron NA?
+Michelle
+Michelle:
 
-Pozdrawiam 
+Thanks for the call.  I have not heard from Marty Christian (spelling?)
+about training but will be glad to talk to her about scheduling.  Regarding
+the cost, the price I quoted before was $1500 for half day, and $2500 for a
+whole day.  The actors are $100 apiece per presentation ($300 total for each
+presentation). Typically, I can do three sessions in a half day and five in
+a whole day.  Thus, total cost with the actors for a half day would be $2400
+and $4000 for a whole day.  One issue with the actors is that they do shows
+in the morning at their theater so afternoons usually are better for them.
+I know they have some Fridays in November in which they are open full days.
 
-Juliusz
+Kerry E Notestine
+Littler Mendelson, PC
+1900 Chevron Tower
+1301 McKinney Street
+Houston, Texas 77010
+713.652.4748
+713.951.9212 (fax)
+knotestine@littler.com
+www.littler.com
 
-Tod,
+----
+This email may contain confidential and privileged material for the sole use 
+of the intended recipient(s). Any review, use, distribution or disclosure by 
+others is strictly prohibited. If you are not the intended recipient (or 
+authorized to receive for the recipient), please contact the sender by reply 
+email and delete all copies of this message.
 
-I have no interest in the JPM product. I like to manage my own investments as 
-a hobby
-(expensive as it may be).
+To reply to our email administrator directly, send an email to
+postmaster@littler.com
 
-Vince
+Littler Mendelson, P.C.
+http://www.littler.com
 
-Shirley,
-
-No problem.
-
-Vince
-
-P.S. I shall   take 3 vacation days  12/27 through 12/29 (Wed through Fri).
-This leaves me with two extra vacation days I would like to take off in 
-December.
-I shall give you the dates later. 
-
-I shall roll remaining 5 vacation  days into 2001.
-
-Shirley Crenshaw
-11/29/2000 03:34 PM
-Vince:
-
-I have 4 days vacation left.  I would like to take Friday, the 8th and the
-27th, 28th and 29th.  Please let me know if this is ok.
-
-Anita will be here.
-
-Thanks!
-
-Shirley
-
-Shirley,
+Yes, thanks.  I was aware of that joyous news.  I am going to see if I can 
+get a copy of the petition to review all the allegations in detail.  Thanks.  
+Michelle

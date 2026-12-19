@@ -1,76 +1,76 @@
-ADA is willing to work with us on the future and we might have to do some 
-follow up meetings to get this type of news earlier.
-My personal opinion is that we might like to go ahead with our conversations 
-with regulators and officials but I doubt whether we should go with ADA or 
-not. There are various pros and cons.
+I got two numbers from Tammi De Paolis.  In her voice message she referred to 
+these numbers as meter numbers and then later as transfer point numbers so 
+I'm not sure which they are.  One number is 6562 and the other is 6068 
+(Public Serv. NC).
 
-Lets talk for 5 minutes,
+From this information can you determine whether these points are on the 
+Transco mainline or a lateral off the mainline?
 
-Bernardo
+Thanks
 
-FYI
-	Debbie R Brackett
-	11/02/2000 06:26 PM
-		
-I discussed with Mark .....since eratings are based on proprietary info we 
-have received, Chinese wall must stand. 
+Baby shower photo from last night.
 
-Sorry ...
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-Debbie
+I was going to send you a photo of your woman from the baby shower but I 
+can't load it from work.  I'll send it to you next week.
 
-Tomas Valnek
-11/01/2000 08:33 AM
-Debbie
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-I am aware there is information that EnronCredit is not allowed to see. 
-However as far as I can tell, the RAC website contains other counterparty 
-information like E-ratings that we are allowed to see, and it is that 
-information that I would like to get access to.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-Regards
+dkinney@columbiaenergygroup.com on 07/27/2000 04:26:11 PM
+The attached file contains updated August FOM volumes for CES.  This file is 
+an
+update to the one sent on 7/26/00.   The changes are listed on the 'Comment'
+worksheet.   Please call me if you have questions, problems, etc.
 
-Tomas
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
 
-   
+ - Aug00_FOM_Req03.xls
 
-	
-	                           
-	
+hherzog@columbiaenergygroup.com on 08/01/2000 08:55:15 AM
+The attached file contains our daily volume requirements for 8/1and  the
+following day(s) as listed .    There are three  worksheets labelled as
+follows:
 
-Tomas,
+'Total Reqs':  Contains the volumes that CES is requesting from Enron at each
+of the delivery points and dates indicated in the columns labelled "NOM".   
+The
+Enron schedulers will want to check this sheet to see how much gas is needed 
+at
+a specific point.   The AGL volumes are not timely and should be ignored until
+further notice.    CES schedulers note:  the attached file is archived on
+P:\Energy Ops\Enron\May_00\Daily\ *.xls, so you don't have to save a duplicate
+copy elsewhere on the network.
+'Daily Change' :  shows the change (increase +/decrease -) in the daily volume
+needed from Enron at the designated citygate delivery point relative to the
+supply volumes arranged previously with Enron prior to the current date.  For
+the current gas day, the change is an intra-day change and is calculated using
+the previous day's volume request for the current day (e.g., If the current 
+gas
+day is 3/28, then the change is computed with respect to the 3/27 request for
+3/28.  Note that this procedure assumes that the prior day supply change was 
+in
+fact effectuated).  For tomorrow's gas day and any subsequent ones shown, the
+change is computed as the latest Dth Nomination requirement less the
+First-of-the-month supply volume plus or minus any adjustments made since the
+first-of-the-month to the FOM supply for the (future) days shown.  (e.g., If
+today is 3/28, then the change for 3/29, 3/30, etc. is computed with respect 
+to
+the first-of-the-month volumes for those days adjusted for any additional
+purchases or sell-backs since the first-of-the-month thru 3/27.)   This sheet
+should be useful in determining prices for daily changes in gas volumes that 
+we
+take or turn back.   The column labelled "ENA Daily Swing +/- vs FOM volume'
+shows the absolute magnitude of the daily swings allowed by ENA at
+pre-specified prices.  Prices for Swing volumes exceeding these magnitudes or
+for swings at delivery points without pre-specified pricing must be 
+negotiated.
+'Comments':   Contains comments on selected items on various days.
 
-EnronCredit.com is prohibited from access to counterparty trade positions per 
-instructions from legal. That, in short, means you can't see counterparty 
-exposures, or CAS. Bryan asked earlier this year for him and Markus and we 
-had to give them the same response.
-
-As to access to the RAC site, you should have general access to public data. 
-I'll have to check with Mark Taylor about your access to other info. 
-
-Debbie
-
-Tomas Valnek
-11/01/2000 04:28 AM
-Any luck!?
-
-TV
-
-Tomas Valnek
-26/10/2000 17:08
-Debbie/David
-
-Would it be possible for my group and myself to get logins to the RAC 
-intranet site and trader view of CAS.
-
-Many thanks
-
-Tomas
-
-Looks good to me.  Brent is the only other lawyer out that day.
-
-	Sara Shackleton
-	11/02/2000 05:18 PM
-		 
-I would like to take Friday, Dec. 8 as a vacation day.  Please advise of any 
-conflicts.  Sara
+Hans Herzog
+ph: 703 561 6331
+fax: 703 561 7317

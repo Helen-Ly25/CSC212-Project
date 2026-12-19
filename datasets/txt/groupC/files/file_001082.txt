@@ -1,74 +1,75 @@
-FYI; please take any action you deem appropriate.  Jim
-Pat Brandt <pbrandt@lrci.com> on 11/30/2000 04:55:52 PM
-Hi James:
+Thanks,
+Ramesh
 
-My name is Pat Brandt and I work for the Legal Research Center ("LRC") in
-Minneapolis.  As you may know, we are the nation's leading provider of
-outsourced legal research and writing services.  Recently, we have entered
-into a strategic business alliance with Integrity Interactive Corporation
-("IIC"), to offer industry-leading, online compliance training - training
-that could help Enron save millions in the event of a DOJ prosecution.
-LRC's role in this alliance is to provide the legal research content for the
-compliance courses and assist in the marketing and selling of the IIC
-product.
+How about tomorrow morning at 9:30?  I have a meeting at 10:00 and I'm clear around that.
 
-You can view our compliance modules at work or home, as long as you have
-access to the internet and a personal access code.  To receive an access
-code or more information, please call (800-776-9377) or send me a reply
-email.  Thank you for your time and have a great day!
+KK
 
-Sincerely,
+Kam,
+I need to spend about 30 mins with you on the automation process and that you agree with the way we are generating the risktrac book-id. Please let me know a convinient time to meet you.
 
-Patrick C. Brandt, Esq.
-e-Compliance Sales Director
-Legal Research Center
-700 Midland Square
-331 Second Avenue South
-Minneapolis, MN 55401
-pbrandt@lrci.com
+Regards,
+Ramesh 
+Ramesh,
+     I told her that it is O.K to change the name.
 
-Nancy, I have just returned to Houston from New York.  I have not seen the 
-fax you mentioned.  Please call me or e-mail to me the information you need 
-me to consider.  Thank you.  Jim
+Thanks,
+Virendra 
 
-Randy, your proposal is fine by me.  Jim
+Could we change the gas daily intra-month and index to GDM and GDY, rather than GDL and GDX.  Tell me how much trouble that is to change.  IT also made some changes to the physical org region names.  I will have to get you those changes.
 
-I did not.  This is the first notice I have had of this matter.  Jim
+Thanks
 
-Did you by any chance sign off on Justin's choice of Indian law firm?
+This is a list of RisktRAC book-ids corresponding to what has been created in ERMS. Let me know if the book-id naming is ok with you.
 
-	Wade Cline@ENRON_DEVELOPMENT
-	11/30/2000 09:16 AM
-		 
-Sandeep, 
-
-Find out which firm Justin is discussing with. Hopefully, it is a "good" 
-firm, both in terms of quality and absence of conflicts with what we've done 
-in India to date. Let me know.
-
-I hope Justin contacted someone in Enron legal with some experience in India 
-before he hired a firm. Hopefully, he talked with you first, as this is 
-common courtesy. Maybe he talked with Sarah G, and that would be fine also as 
-she is generally aware of the Indian firms we use and don't use.
+Regards,
+Ramesh
+  
  
+ Book2.xls
 
-Wade:
+That sounds good.
 
-Thank you for your quick response!
+KK
 
-As I suspected, I was slow on the draw.  Justin Boyd with our London team has 
-already directed a firm in India to start looking at these issues.
+John,Kam,
 
-I'll forward your email to Justin, as he very well may want to coordinate 
-some of this through Sandeep, if Sandeep has the capacity to help us out.  
+We can inactivate these books enmasse in risktrac to start with. The position capture jobs will flip them to active if a position comes in on it.
+Please just confirm this and we will make it inactive.
 
-Thanks again for your help.  
+Regards,
+Ramesh 
+FYI - The books are already created in Erms (Netco) and we don't have a field to activate or inactivate books.  Please advise the users not to use the inactive books.
 
-Travis McCullough
-	Wade Cline@ENRON_DEVELOPMENT
-	11/29/2000 05:38 PM
-		
-Sandeep Katwala is our general counsel in India, and he should be able to 
-work with you and outside counsel on this. Sandeep -- since this is a bit of 
-a rush, I would like for either you or perhaps Lena to work directly with 
-Travis and outside counsel and try to get some quick answers.
+Thanks,
+Cecilia
+
+	 -----Original Message-----
+	This may help.
+
+	 << File: Summary of Book Requests.xls >> 
+
+	 -----Original Message-----
+	Attached you will find the new books that have been set up for UBS Energy.  There are some books that do not have a trader name attached.  These books will be inactive until a trader is assigned at a later date.  Please let me know if you have any questions.
+
+	John
+
+Could you tell me what the new Rac website address will be and when it will be ready to use?
+
+Thanks
+
+Kam,
+We created the real portfolios of all these books as well. We are waiting on the hierarchy from Risk Controls. If that is delayed, then we will simply dump all the real portfolios under a root portfolio for purposes of testing potential exposure, credit reserve and VaR.
+
+Regards,
+Ramesh
+
+Thanks for making those changes.  Let us know when we are ready to start setting up the hierarchy.
+
+Thanks
+
+Kam
+
+Kam, John, we found a few book_id name issues while trying to batch-load the books.
+
+We were able to figure out the issues ourselves, but for your reference here are the changes we made:

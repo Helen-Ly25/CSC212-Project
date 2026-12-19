@@ -1,0 +1,76 @@
+The contract must permit the company to settle net in shares, at its option=
+,=20
+in either registered or unregistered shares. (It was determined that the=20
+ability to deliver registered shares was outside of the control of a compan=
+y.)
+The contract must contain an explicit cap on the number of shares to be=20
+delivered in a net share settlement. This cap must exist even if the contra=
+ct=20
+terminates when the stock price reaches a stated price trigger. (The need f=
+or=20
+a cap was determined to be critical in determining whether a company had=20
+sufficient authorized and unissued shares to settle the contract.)
+At contract inception and on an ongoing basis, the company must have=20
+sufficient authorized but unissued shares available to settle the contract=
+=20
+considering all other claims on authorized shares for stock options,=20
+convertibles, and other transactions that may require the issuance of stock=
+.=20
+(This requirement was deemed critical as the ability to have a request for=
+=20
+additional authorized shares approved by the shareholders was deemed outsid=
+e=20
+of the control of the company. In this context, "the company" is defined as=
+=20
+the company's management rather than its management and shareholders.)
+There is no requirement in the contract to post collateral at any point in=
+=20
+the contract or for any reason.
+There are no required cash payments to the counterparty (true-ups) if the n=
+et=20
+shares initially delivered are insufficient to provide the counterparty wit=
+h=20
+full satisfaction of the amount due. However, true-ups may be included in t=
+he=20
+contract if the company only, not the counterparty, can choose whether to=
+=20
+satisfy the true-up in shares or cash and the true-up is subject to the=20
+explicit cap discussed in item 2.
+There is no economic penalty in the contract for net share settlement that=
+=20
+would economically compel the company to settle in net cash. (The right to=
+=20
+increase the number of shares delivered based on the fair value differentia=
+l=20
+between registered shares and unregistered shares was not deemed to be a=20
+penalty.)
+There are no provisions in the contract that would indicate the counterpart=
+y=20
+had creditor rights, or would otherwise contravene the objective of this=20
+model that the counterparty=01,s rights would rank no higher than those of =
+a=20
+common shareholder. (Subject to future EITF discussions, it may be possible=
+=20
+to meet this criterion by having a legal letter addressing the issue or a=
+=20
+specific statement of this concept in the contract.)
+
+Related Issues
+
+There was also discussion of the provisions relating to termination and=20
+settlement in the event of a merger or change in control. There was general=
+=20
+support for a position that, as long as the counterparty received the same=
+=20
+choice of compensation as other shareholders (for example, stock for stock,=
+=20
+stock and cash for stock, cash for stock), the fact that the counterparty=
+=20
+might receive cash in such circumstances would not preclude equity treatmen=
+t=20
+for the contract.
+
+Similarly, in the event of nationalization or liquidation, a net cash=20
+settlement of the same type afforded a common shareholder would not preclud=
+e=20
+equity treatment for the contract.

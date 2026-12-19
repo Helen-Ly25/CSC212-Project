@@ -1,75 +1,81 @@
-Maria,
+Maybe we can get together this afternoon or tomorrow. How about the status of 
+the FP&L meeting with Jim Broadhead?
+Janet R Dietrich
+05/25/2000 08:04 AM
+Hey guys. I would like an outline of the City of Austin project as far as how 
+this will be managed from ENA's standpoint. My understanding is that Jeff 
+Keenan will be the Project Manager for ENA and will be entirely responsible 
+for the implementation of all aspects to bring the plant to commercial 
+operations. This would include schedule, permitting, interconnect agreements, 
+managing NEPCO to the $88.3 million total cost, etc. Everyone needs to 
+realize that this team will realize a true loss on any overruns above the 
+$88.3 million. I've asked Tammy Shepherd to set up a budget, schedule and 
+weekly distribution similarly to how we handled Doyle and the other projects. 
+I'm assuming that this team is managing everything related to the Austin 
+project and is accountable for its successful implementation. 
 
-Do you know if you guys have started capturing the RT Final import flows from Oasis yet?
+If we need to discuss anything related to the above, let me know.  Thanks.
 
-Mat
+John and Dave:
 
-Come by and I'll show you where it is.
+Does Wednesday May 31 at 2PM work for you ? Please let me know.
 
-Mat
+Regards,      Ed
 
-Matt,
-dbo.MOD_Load table does not exist in the Fundamentals database on the Portland server. Any ideas?
+Vince J Kaminski
+05/23/2000 06:17 PM
+Dave,
 
-Dave, 
-	Since you've already gotten the connection built to portland could you created this for Matt?
+I will be glad to participate.
+
+Vince
+
+   
+
+Sent by: Kay Chapman
+During our off-site at Columbia Lakes recently,  we identified areas in ENA 
+where significant gaps exist that need filling at the Analyst and Associate 
+level.  We have scheduled an off-cycle Super Saturday on June 3, 2000 and I 
+would like your participation as an interviewer.  We will need approximately  
+25-30 interviewers to fill approximately 30 Associate & Analyst positions.  I 
+am counting on everyone making themselves available on the third to 
+facilitate this priority action item.
+
+Ted Bland will be forwarding information concerning the event to each of you 
+early next week.  
+
+Thank you for your participation.  
 
 Dave
 
-Dave,
+Jere C Overdyke
+05/24/2000 08:58 AM
+I plan on attending the Super Saturday.
 
-Hey,  can you create a view for me on Portland's database.  The SQL code is below.  Let me know if you need anything else.
+Jere
 
-Mat
+Guys, Wes is going to come talk to you about booking more value in Mariner in 
+order to meet Global Finance and ENA targets.  I want a view from you guys of 
+what is the prudent carry value for Mariner assuming current gas prices and 
+the reserve increases assumed to coming.  Keep in mind what would be a 
+reasonble sale value for the asset mid-next year as per our plan.
 
-SELECT     dbo.MOD_Load.DateTimeValue, dbo.LkpCalendar_Definitions.DateValue, dbo.LkpMOD_Scenario.ScenarioCode, dbo.LkpMOD_Region.RegionCode, 
-                      AVG(dbo.MOD_Load.Load_MW) AS [Ave Dly Ld], dbo.LkpCalendar_Definitions.MonthName, dbo.LkpCalendar_Definitions.DayNum, 
-                      dbo.LkpCalendar_Definitions.YearNum, dbo.LkpCalendar_Definitions.DayOfWeekName, dbo.LkpCalendar_Definitions.PeakOrOffPeak
-FROM         dbo.MOD_Load INNER JOIN
-                      dbo.LkpMOD_Region ON dbo.MOD_Load.RegionID = dbo.LkpMOD_Region.RegionID INNER JOIN
-                      dbo.LkpMOD_Scenario ON dbo.MOD_Load.ScenarioID = dbo.LkpMOD_Scenario.ScenarioID INNER JOIN
-                      dbo.LkpCalendar_Definitions ON dbo.MOD_Load.DateTimeValue = dbo.LkpCalendar_Definitions.DateTimeValue
-GROUP BY dbo.LkpMOD_Scenario.ScenarioCode, dbo.LkpMOD_Region.RegionCode, dbo.LkpCalendar_Definitions.DateValue, 
-                      dbo.LkpCalendar_Definitions.YearNum, dbo.LkpCalendar_Definitions.MonthName, dbo.LkpCalendar_Definitions.DayOfWeekName, 
-                      dbo.LkpCalendar_Definitions.PeakOrOffPeak, dbo.LkpCalendar_Definitions.DayNum, dbo.MOD_Load.DateTimeValue
-HAVING      (dbo.LkpMOD_Scenario.ScenarioCode = 'BEST') AND (dbo.LkpCalendar_Definitions.DateValue BETWEEN CONVERT(DATETIME, '2001-09-01 00:00:00', 
-                      102) AND CONVERT(DATETIME, '2001-12-31 00:00:00', 102))
-ORDER BY dbo.LkpCalendar_Definitions.DateValue DESC, dbo.MOD_Load.DateTimeValue
+Regards
+Delainey
 
-Dave,
+I think it would be great if Dan and Kevin could participate.
 
-Hey,  can you create a view for me on Portland's database.  The SQL code is below.  Let me know if you need anything else.
+Regards
+Delainey
+Dave, I am set on this.  Do you want me to schedule Reck - McGowan as well?
 
-Mat
+   
 
-SELECT     dbo.MOD_Load.DateTimeValue, dbo.LkpCalendar_Definitions.DateValue, dbo.LkpMOD_Scenario.ScenarioCode, dbo.LkpMOD_Region.RegionCode, 
-                      AVG(dbo.MOD_Load.Load_MW) AS [Ave Dly Ld], dbo.LkpCalendar_Definitions.MonthName, dbo.LkpCalendar_Definitions.DayNum, 
-                      dbo.LkpCalendar_Definitions.YearNum, dbo.LkpCalendar_Definitions.DayOfWeekName, dbo.LkpCalendar_Definitions.PeakOrOffPeak
-FROM         dbo.MOD_Load INNER JOIN
-                      dbo.LkpMOD_Region ON dbo.MOD_Load.RegionID = dbo.LkpMOD_Region.RegionID INNER JOIN
-                      dbo.LkpMOD_Scenario ON dbo.MOD_Load.ScenarioID = dbo.LkpMOD_Scenario.ScenarioID INNER JOIN
-                      dbo.LkpCalendar_Definitions ON dbo.MOD_Load.DateTimeValue = dbo.LkpCalendar_Definitions.DateTimeValue
-GROUP BY dbo.LkpMOD_Scenario.ScenarioCode, dbo.LkpMOD_Region.RegionCode, dbo.LkpCalendar_Definitions.DateValue, 
-                      dbo.LkpCalendar_Definitions.YearNum, dbo.LkpCalendar_Definitions.MonthName, dbo.LkpCalendar_Definitions.DayOfWeekName, 
-                      dbo.LkpCalendar_Definitions.PeakOrOffPeak, dbo.LkpCalendar_Definitions.DayNum, dbo.MOD_Load.DateTimeValue
-HAVING      (dbo.LkpMOD_Scenario.ScenarioCode = 'BEST') AND (dbo.LkpCalendar_Definitions.DateValue BETWEEN CONVERT(DATETIME, '2001-09-01 00:00:00', 
-                      102) AND CONVERT(DATETIME, '2001-12-31 00:00:00', 102))
-ORDER BY dbo.LkpCalendar_Definitions.DateValue DESC, dbo.MOD_Load.DateTimeValue
-
-copy to desktop and double-click to run.  
- 
- gzn
-
-Chris and Eddie,
-
-I noticed that since Sept. 20, cycle 13 from NWPL has not been making it into the database, thus showing errors in our Ops report.  The Latest Scrape Information does not current show any errors in capture.  Can you please look into this and get back to me.  Thanks.
-
-Mat
-
-  
- 
- gzn
-
-I have the Manual Entry process ready for testing again (testing as in testing by the analysts).  I would prefer to have it used by the analysts at least for a few days to iron out any more potential "bugs" before releasing it to users on the floor.  If the consensus is to have people on the floor be the testers, that is fine as well, as long as they know that the following URL points to a development server.
-
-Without further ado, the link to the Manual Entry Page:
+Sent by: Kay Chapman
+During our off-site at Columbia Lakes recently,  we identified areas in ENA 
+where significant gaps exist that need filling at the Analyst and Associate 
+level.  We have scheduled an off-cycle Super Saturday on June 3, 2000 and I 
+would like your participation as an interviewer.  We will need approximately  
+25-30 interviewers to fill approximately 30 Associate & Analyst positions.  I 
+am counting on everyone making themselves available on the third to 
+facilitate this priority action item.

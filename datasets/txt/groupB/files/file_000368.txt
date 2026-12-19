@@ -1,76 +1,74 @@
->>> > be OK!
-   >>> >
-   >>> >
-  >>>
- >
+Please find attached a DRAFT agenda for the morning discussion for your
+information.  I am in the process of finalizing the agenda and would
+appreciate advice on selecting bullet points to describe briefly the
+discussion on the Comparison of Master Agreements used in North America and
+Europe.  I have allowed 45 minutes for the discussion (12:15 PM - 1:00 PM).
+In addition, we would welcome any suggestions you may have on inviting an
+ISDA member from a another company to help you discuss topic.
 
-Megan, 
+ <<elizabeth sager.doc>>
 
-I have made these adjustments.  HOwever, I would like for you to double check 
-August.  We knew that Pan Energy would be over delivering at Cotten Valley 
-for 8/9/00 through the end of the month.  So I changed the pricing on the 
-deal to the GD-.10 settlement price for that time period.
+I will call you soon to discuss.
 
-D
+Thanks and regards,
+Liz
 
-   
+Ms. Liz O'Sullivan
+International Swaps and Derivatives Association, Inc.
+600 Fifth Avenue - 27th Floor
+Rockefeller Center
+New York, NY 10020
+(212) 332-2559
 
-Here are the cashout entries for 7/00 and 8/00.
+ - elizabeth sager.doc
 
-July 2000
-Deal 157278 ($759.75) excess charge
-  $33,992.14 cashout
-  $33,232.39 Total
-(There is no purchase cashout for 7/00.)
+Elizabeth Sager and Grant Cox
+822 Columbia
+Houston Texas 77007
 
-Aug 2000
-Deal 157278 $90.18  cashout
-  $6,745.50 excess charge
-  $6,835.68 Total
+	Brenda Whitehead
+	06/28/2000 10:58 AM
+		 
+per the request of Elizabeth Sager, please see this attachment:   
 
-Deal 157288 $9,575.45 cashout
+Elizabeth will get with you later to set up a meeting to discuss the 
+attachment and finalize.
 
-Thanks,
-Megan
+	Elizabeth Sager
+	11/30/2000 09:05 AM
+		 
+FYI
 
-I fixed it.
+	"Patricia Young" <PYoung@eei.org>
+	12/12/2000 11:29 AM
+		 
+A conference call has been arranged for Thursday, December 14 at 2:30 pm 
+Eastern Standard Time so that credit managers can discuss their comments 
+regarding Bill McCoy's draft collateral annex (attached).  Please dial in at 
+800/860-2442 and reference the EEI-Katz conference call.
 
-   
+ - EEI Collateral Annex version 2 .doc
 
-I am having trouble pulling in the demand charge for 6/00 on deal 157278 for 
-$1,129.09.  The only thing that is different from May is that the demand 
-volume is 0.  I think it needs to be a 1 for the charge to come through.  
-Please take a look.
+yes
 
-Thanks,
-Megan
+Mark
 
-Done.  I could not seperate the excess charge and cashout charges under the 
-demand expense.  They are combined on the ticket.
+Attached is a draft of the chart of power risks.  Let me know if there is 
+anything else you would like me to do on this.  We are still in the process 
+of reviewing top exposures with credit.
 
-D
+Elizabeth 36349
 
-   
+Hi Charlotte
 
-Here are the cashout amounts for 5/00 and 6/00 for Duke Energy Field 
-Services.  We also need to enter a demand fee to account for the excess of 
-103% charge on the sale side.  I have those amounts below.  Let me know if 
-you have any questions.
+Hope you had a good trip last week.  Work has been horrendous - power and gas 
+prices are decimating my free time - hope EES commercial is not suffering the 
+same onslaught.
 
-May 2000
-Deal 157278 $2,486.00 excess charge
-  $2.38  cashout
+When would be a good time to play (Dan keeps reminding me to finish up the 
+tournament) This week looks bad, but I maybe could play this weekend (less 
+preferable) or Monday, Tuesday (need to get baby-sitting but likely doable) 
+or Wed next week.  Let me know what works for you.
 
-Deal 157288 $71.85  cashout
-
-June 2000
-Deal 157278 $920.21  excess charge
-  $208.88  cashout
-
-(There is no purchase cashout for 6/00)
-
-Thanks,
-Megan
-
-I have no idea why payment would be suspended.  I don't remember having any 
-problems with Ocean Energy.  Sorry.
+See ya
+36349

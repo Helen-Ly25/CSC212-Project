@@ -1,76 +1,74 @@
-2. Calculation Agent - they want to be the Calculation Agent.  Since we have 
-no CSA with them, this means that they would be doing all of the calculations 
-required under each transaction that we enter into with them.    
-Specifically, the CA does the following:
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-- calculates the Floating Price and the Floating Amount, Fixed Amount or Cash 
-Settlement Amount payable
-- gives notice of Settlement and Payment Dates
-- determines whether a Market Disruption Event has occurred
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-Also, my notes indicate that we agreed to increase the Guaranty  cap to 
-$25,000,000 from $15,000,000.  Is that okay with you?  They had initially 
-requested no cap.
+Thanks.
 
-On Reliant Energy Services, Inc., you were going to think about the following 
-credit issues:
+John,
 
-1. Specified Transaction - they want to include physical energy deals.  You 
-were going to think about this and whether we needed a cap.  They wanted to 
-amend the definition of Specified Indebtedness to deal with this, but I think 
-you and I felt taht it should be dealt with in the definition of Specified 
-Transaction.
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-2. Cross Default threshold - is 3% of equity okay?
+Joe Capasso
 
-3. On Credit Event Upon Merger, they want to define "materially weaker" as 
-either (1) being below investment grade by either S&P or Moody's or (2) being 
-failed to be rated by either S&P or Moody's.
+Madup,
 
-4. On setoff, they did not have the "affiliate" language.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-5. In the CSA, they want the collateral that is posted to secure both 
-financial deals and physical gas and power deals entered into between ENA and 
-Reliant Energy Services, Inc.
+I will categorize the list based on Priority 1, 2 & 3.
 
-6. In the collateral threshold, they have proposed a matrix of S&P and 
-Moody's ratings, with the threshold amount being the lower of the 2 ratings.
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-AA-/Aa3 and above  $20,000,000
-A-/A3 to A+/A1   $15,000,000
-BBB/Baa2 to BBB+/Baa1  $10,000,000 
-BBB-/Baa3  $5,000,000
+Priority 1A:
 
- Also, they have defined MAC  to be going below BBB- by S&P or below Baa3 by 
-Moody's or a failure to be rated by either S&P or Moody's.
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-7. In the LC provisions, they have different cure periods for each of the 
-types of Letter of Credit Defaults that can occur.  Here is a summary of the 
-events and the time periods for transferring substitute colateral:
+Priority1B:
 
-- If issuer's credit rating is downgraded - 1 business Day after written 
-demand by the Secured Party
-- if issuer fails to comply with its obligations under the LC or disaffirms 
-or rejects the LC - 1 Business day after the pledgor receives notice of 
-dishonor
-- if LC fails to be in full force and effect or issuer declares bankruptcy - 
-3 Business Days after written demand by Secured Party
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-In our form, we require substitute collateral to be posted within 2 Business 
-Days of the occurrence of the above events, except for a downgrade where the 
-time period is 5 Business Days
+Priority1C:
 
-On SG Interests, you were going to talk to them about certain credit issues.
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
 
-Please let me know when you can where you stand on the above.  Thanks.
+Priority2A:
 
-Carol 
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
 
-Joe:
-The Master only covers financial so I assumed that we were just dealing with 
-financial trades.  Should we be covering physical?  If so, it may be best to 
-handle that in a separate letter.
-Carol
+Priority2B:
 
-	Larry Joe Hunter
-	06/02/2000 08:32 AM
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
+
+Proirity3A:
+
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
+
+Priority3B:
+
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
+
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
+
+Thanks,
+Joe Capasso

@@ -1,74 +1,78 @@
-Please call with any questions/comments.
+Thanks,
+JForney
+3/7160
 
- << File: UBS EEI Cover Sheet With Collateral Annex Version 1 2-4-02 FINAL.doc >>  << File: NETCO EEI Collateral Annex Version 3 FINAL 2-4.doc >>  << File: UBS-GTC(ONLINE CREDIT)2-4-02 FINAL.doc >>  << File: UBS-GTC(ONLINE WITHOUT CREDIT)2-4-02 FINAL.doc >> 
+Johnny,
+I just received this from Lloyd.   I dont want to cause any double coverage by HR, so you might want to check with Kim.
+Thanks!
+Talk to Kim she is running with this now I think.
 
-Elizabeth Sager
-713-853-6349
+I dropped George and Sanjay a quick note last night that Kim was working on the offer and hopefully this week they would see something.
 
-Enclosed are clean and mark revised (hopefully close to final) drafts of the EEI Collateral Annex and Cover Sheet.  Most of the changes were made to add Securities as Eligible Collateral.  This has not yet been done on the Cover Sheet since it is in a special format that I couldn't figure out.  It will be done tomorrow.  Please call or e-mail me with any remaining comments as we need to finalize this as early as possible tomorrow.  Thanks.
+Thanks.
 
- << File: NETCO EEI Collateral Annex Cover Sheet Version 2.doc >>  << File: NETCO EEI COLLATERAL ANNEX COVER SHEET RED.DOC >>  << File: NETCO EEI Collateral Annex Version 2.doc >>  << File: NETCO EEI COLLATERAL ANNEX RED.DOC >> 
+Johnny,
+What is the status of George?   I think that you have been speaking with Lloyd Will concerning bringing him over from EES.   George is inquiring about his status and wants to know whether he should mention anything to EES.    I would think not, at this time.
+Lloyd is out of town until Monday,  so I am trying to follow up on his behalf.
 
-Genia:
-I left the cover sheet in your chair with the changes that need to be made.  Can you please make those changes?  Thanks.
+Thanks,
+JForney
+3/7160
 
-Carol St. Clair
-EB 4539
-713-853-3989 (phone)
-713-646-3393 (fax)
-281-382-1943 (cell phone)
-8774545506 (pager)
-281-890-8862 (home fax)
-carol.st.clair@enron.com
+Mark,
+I called earlier today and left a lengthy phone message........sorry about that - we had a trading issue in the middle of my conversation with you.
 
-but we do have the 'w'.
+Anyway,  I received the following question from some of our Retail folks. 
+If you could help answer this question I would really appreciate it.
+Jeff Miller and I are planning to visit Austin next Friday to discuss Settlements.   We look forward to meeting you.
+Are you a golfer?   We may try to play Friday afternoon.
 
-Louise Kitchen
-Chief Operating Officer
-Enron Americas
-Tel:  713 853 3488
-Fax: 713 646 2308
+JForney
+ 
+Peter Maheu
+07/30/2001 12:55 PM
+Example assumptions:
+Market consists entirely of 4 QSEs who have the following schedule-actual variances in a particular hour; A=+50MW; B=+50MW; C=-25MW & D=-25MW.
+Market energy price is $100/MWH.
 
-Nice but he avoided the question.
+Since money paid by C & D is insufficient to fully reimburse A & B (5000+5000-2500-2500=5000), what happens in the settlement?  Do A & B get proportionally less than they otherwise would have gotten?  Or, is there a banking mechanism that builds up in hours where there are overages and is drawn down in hours where there are shortages (such as example above)?
 
-     looks cool, very exciting!!
+<Embedded StdOleLink>
+<Embedded Picture (Device Independent Bitmap)>
 
-     JC
+Here you go:
 
-______________________________ Reply Separator _________________________________
->  -----Original Message-----
-Visit our website at http://www.ubswarburg.com
+There is no banking mechanism.    If A&B are net long,  they receive the balancing energy price for all of their mw's.   If C & D are short,   then their short position is covered by the Ercot ISO;    C & D are charged the balancing energy price plus replacement reserve /mw.
 
-This message contains confidential information and is intended only
-for the individual named.  If you are not the named addressee you
-should not disseminate, distribute or copy this e-mail.  Please
-notify the sender immediately by e-mail if you have received this
-e-mail by mistake and delete this e-mail from your system.
+If the money, at the end of the day,   is insufficient to pay A&B,  then this full cost will be allocated on a load share ratio basis.     This charge will be allocated under the UFE (unaccounted for energy) charge type.      
+If C & D serve load,  then they will share the expense of paying for the balancing energy price to A & B.      A & B escapes this expense allocation, as they do not serve load.
 
-E-mail transmission cannot be guaranteed to be secure or error-free
-as information could be intercepted, corrupted, lost, destroyed,
-arrive late or incomplete, or contain viruses.  The sender therefore
-does not accept liability for any errors or omissions in the contents
-of this message which arise as a result of e-mail transmission.  If
-verification is required please request a hard-copy version.  This
-message is provided for informational purposes and should not be
-construed as a solicitation or offer to buy or sell any securities or
-related financial instruments.
-
-Long and boring story - at about 12 we got those admins but their were no numbers in them - zeros.  DAVID AND I sent them back - it doesn't change the numbers.  
-
-Just thought you may like to see the proposed look of our new website.  Do you want the W? We presume you do.
-
-Louise
-
-    .
+JForney
 
  
+Peter Maheu
+07/30/2001 12:55 PM
+Example assumptions:
+Market consists entirely of 4 QSEs who have the following schedule-actual variances in a particular hour; A=+50MW; B=+50MW; C=-25MW & D=-25MW.
+Market energy price is $100/MWH.
 
-Jim
+Since money paid by C & D is insufficient to fully reimburse A & B (5000+5000-2500-2500=5000), what happens in the settlement?  Do A & B get proportionally less than they otherwise would have gotten?  Or, is there a banking mechanism that builds up in hours where there are overages and is drawn down in hours where there are shortages (such as example above)?
 
-Please confirm it is ok for Vince to release source code to Jay Webb (Enron).
+<Embedded Picture (Device Independent Bitmap)>
 
-Thanks
+Kim,
+Keenon has been recommended to Doug as a possiblity in RT.   I think our roster has been filled out,  however,  I had promised this guy an interview before I knew that Lloyd had lifted some people.
+Can we schedule an interview with Keenon,  as I think that he is a strong prospect.
 
-Louise
+I will send you a copy of his resume via office mail.     He can be reached at 713-410-2255.
+
+Please let me know what you think.
+
+Thanks,
+JForney
+
+Doug,
+I am planning on attending this settlements deal;  we plan on meeting Mark Patterson there.
+JMF
+[Forney, John M.] I am planning on attending  -----Original Message-----
+Thresa--I plan to attend this meeting...Let me know if you're going, as well.

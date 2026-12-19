@@ -1,86 +1,75 @@
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
+Dave
 
-John Odam has asked me to go to lunch w/ his new partners. Would you like to 
-go? If not, how interested are you in sending them work? I think John is a 
-great guy but he did a marginal job representing EBS on some litigation I was 
-managing.
-	"John W. Odam" <johnodam@goforthlewis.com>
-	03/07/2001 06:37 PM
-		 
-Richard:? How bout April 4 or 5?? You,  plus whoever else that we discussed 
-who might be available.? Y'all are our  guests of course.? John Odam 
+Looks good to me - It should probably get one last look by Mike Corbally, too.
 
-I am checking
+Dale Neuner on 12/27/99 10:33:58 AM
+Attached please find a Weather Long Description, modified pursuant to our 
+conversation this morning.
+I will change the CDD Product Typre description as well. Also, last week we 
+changed the reference to the price quote to remove reference to "per unit of 
+volume".
 
-	"Fergus, Gary S." <GFergus@brobeck.com>
-	03/07/2001 12:31 PM
-		 
-One of my partners has asked me to seek a conflict waiver so that we may
-represent Clean Air Partners in a transaction opposite of Enron Corp.  We
-would be preparing transaction documents for the private placement such as
-Series A Stock Purchase Agreement, The Investors' Rights Agreement, Amended
-and Restated Articles of Incorporation, Voting Agreement, Co-Sale, Drag
-Along and Rights of First Refusal Agreement etc.  As a condition of this
-waiver, Clean Air Partners understands and agrees  that under no
-circumstances can Brobeck's representation of Clean Air Partners result in a
-conflict of interest for Brobeck in its representation of Enron.  The
-individuals at Enron that are involved in this potential transaction are:
-Charlie Vetters and
-Kyle Kettler.
+Please review and offer approval/comments.
 
-Will Enron grant a waiver for the firm to represent Clean Air Partners as
-described above?
+David:
 
-Thanks
-Gary
+For your ease of reference, bolding represents additional language; italics 
+represents changes.
 
-=======================================================
-This email message is for the sole use of the intended recipient(s) and may 
-contain confidential and privileged information. Any unauthorized review, 
-use, disclosure or distribution is prohibited. If you are not the intended 
-recipient, please contact the sender by reply email and destroy all copies of 
-the original message.
+Should I be changing the Norway and UK components as well, or will that be 
+done by PCG London? 
+(I am more than happy to do it.)
 
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
+Dale
 
-This memo looks good.
+That's fine with me - I don't anticipate any problems at this point.  Don't 
+worry about losing days, though.  We can always make under the table 
+adjustments next month if necessary.
 
-	"Fergus, Gary S." <GFergus@brobeck.com>
-	03/08/2001 09:17 PM
-		 
-Tim,
- Here is the email you should send out with respect to retention of
-hard copies of documents.
-IMPORTANT EPMI POLICY
- REGARDING HARD COPY DOCUMENTS
-WHILE LITIGATION IS PENDING
+Carol St Clair
+12/28/99 09:16 AM
+Mark:
+I apparently have 1 1/2 days left.  How would you feel about me taking 
+Thursday P.M. and next Tuesday off, assuming that I get these year-end deals 
+closed?  Feel free to say no to Thursday if you are not comfortable having 
+only 1 attorney here.
+Carol
 
-This policy is in addition to my prior email about the procedure for
-handling email and electronic documents.  While most of what we do is
-contained within Enron's electronic systems, there still are times when hard
-copies are made or needed for running our business.  Here is how you must
-handle those hard copy documents:
+	
+	
 
-1. The basic rule is that if you have hard copies of documents that are
-used in EPMI's business of selling energy in the WSCC, you must keep those
-documents until further notice.  If space becomes a problem, please contact
-_____ who can arrange for storage.
+We have not restricted access at this point given the request came from 
+Aquila contracts and credit.  Aquila can restrict themselves via the 
+administration function should the elect to.  This will mean that Aquila's 
+contract and credit people will need to talk to their commercial people. 
+Debbie Brackett requested collateral on all financial trades done by Aquila 
+Energy Marketing.  This prompted Aquilla's credit to say they would stop 
+trading as such.  Aquilla's traders feel we should provide an alternative 
+solution.    The contractual solution we have proposed will resolve the 
+contractual issues however it does not fix the intraday credit issue.  EOL 
+will not apply the trades to the correct headroom number when doing the 
+credit look prior to the completion of a transaction.
 
-2. What constitutes a document?  In some instances you will have one
-copy of a document that has your handwritten notes on it, and another copy
-that may be clean.  For these purposes both are considered documents and
-both must be saved.  Similarly, if several people have copies of the same
-document, each separate copy is considered a separate document.  On the
-other hand, if you made 10 copies for a meeting and there were 4 left over
-that were never handed out or were not used, those may be recycled so long
-as you keep the ones that were used.   If you keep handwritten notes for
-your work, those would be considered documents as well.  Telephone notes,
-charts, printouts of data, spreadsheets etc. all constitute documents.   If
-you have a question about what constitutes a document and whether it should
-be saved, please ask Christian Yoder and Steve Hall.
+We need to evaluate if there is a systematic solution which can afford to 
+give the customer what they want and cover all the credit bases.  The 
+solution would have  the system compare the ID and the product and then 
+allocates the trade to the appropriate company for both contractual and 
+headroom purposes.
+
+For now we will continue to assign trades between companies and credit will 
+continue to request collateral as appropriate.
+
+Please let me know how you would like to proceed.
+
+David Forster
+12/29/99 03:24 AM
+Bob,
+
+Is this the latest on Aquila?
+
+Is this still an issue for KN?
+
+I note that the Aquila contacts requesting a profile change are Contracts and 
+Credit - have we spoken to the traders? I'm not comfortable that limiting the 
+profiles provides the best solution for the customer - bearing in mind that 
+our primary customer is the trader, who will be the one actively using EOL.

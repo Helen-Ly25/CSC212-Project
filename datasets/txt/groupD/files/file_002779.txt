@@ -1,78 +1,74 @@
-I will talk to her again about the check that she sent.
+Good questions for which I don't currently have answers.
 
-We need to work on getting the pay phone transfer, and the small outstanding
-bills.  Let me know what I can do to help.
+	James D Steffes
+	10/03/2000 10:17 AM
+		
+Jeff --
 
+Looks fine.  Who is going to take these slides out to our "targets"?  What is 
+the gameplan for coordinating calendars?
+
+Jim
+
+If it's truly the real thing.  I'll take two cases.  Thanks for asking.
+
+	Nancy Sellers <Nancy.Sellers@RobertMondavi.com>
+	10/04/2000 11:49 AM
+		 
+Dad/Eldon is going to get some Acacia Chardonnay for $5 per bottle.  We had 
+some at Hopkins last night and it was really very good.  It is unlabeled but 
+it is Acacia chard.  I know you don't drink a lot of white wine - but you 
+might want some around.  Let us know - he needs to order it before he goes 
+and he is going to try to go tomorrow.
+Cameron - I need a few days to make any arrangements you want me to do in 
+Italy - so please let me know.  
+I will be out of the office the rest of the day.  Home around 6 or 7. 
+
+Nancy 
+(707) 251-4870 (phone) 
+(707) 265-5446 (fax) 
+"Plus je bois, mieux je chante" 
+
+I think Dennis, Shawne and I were supposed to work more on #2, but since I 
+can't recall, I'm sending to all.
+
+First, I apologize.  I tried to work directly with the excellent spreadsheet 
+Carolyn put together, but I kept fumbling, butchering, etc.  So I canibalized 
+her great stuff and created a new spreadsheet, attempting to incorporate the 
+"clarifications" (yeah, right) that Prof McCullough distributed via email, 
+and the stuff we talked about during break (i.e., timing of cash flows).  The 
+answers are at the bottom of the work sheet.  And I've also included the 
+report (though I did not peruse it for errors, relevancy, etc.).  
+
+My  biggest concern is question 6.  My answer (despite some outliers) sez 
+that there ain't no loan in June.  (This may mean my spreadsheet's got a 
+fatal flaw--significant probability.)
+
+Finally, doing a series of 1,000 trials resulted in some considerable 
+variability across runs--again, could be due to screw up on my part--so the 
+answers I generatd comes from a run of 5,000 trials.  (If you run the sheet, 
+beware, 5,000 takes some time, unless you've got DSL or something.)
+
+Let me know if this is completely out to lunch, or if you're coming up with 
+something remotely similar.
+
+Best,
 Jeff
 
-John,
+Greetings.  Let me know when you would like to discuss the "value" that GA 
+brought to our pipeline group. (We discussed it when I was in Houston week 
+before last.)  
 
-Two items:
-
-1.  I spoke to John McKay about Sumas.  His views seem well thought out.  He is short the summer due to the prospect of another 200,000+/day of supply coming back by July 1st.  See attached spreadsheet.  In order to displace Aeco gas coming down to Kingsgate his target for Sumas value is AECO -0.10.  But since his forecast for Aeco is that they will have 30 BCF left in storage at the end of March and current cash is trading down 0.70 or wider versus a rest of summer curve around down 0.50, he is expecting the AECO curve to widen to down 0.85.  Therefore, his ultimate target for Sumas is down 0.95 versus the current market of down 0.40
-	His winter Sumas shorts are based on his analysis of total supply capacity versus peak demand. See attached spreadsheet.  Sumas still commands the premium of an isolated market during the winter but the supply numbers don't  support that premium.
-	In conclusion, I think I will sell some more summer sumas for my book.
-
- 
-2.  I will stay after the meeting to talk about Mike G's issues.
-
-	
-
-Is there any chance that the request to gather data on financial trades is implemented?  Our understanding was that the commission had no jurisdiction over financial markets.
-El Paso Merchant filed comments yesterday in the Reporting Requirements docket.  They did not argue against the collection of the new proposed data, but rather argued that the Commission needed to add to the information to be gathered to include financial market data.  El Paso states that the financial market is believed to be ten times as large as the physical market.  El Paso suggests the following information be collected:
-the name of the counter party to the financial trade
-the quantitiy of gas underlying the financial trade
-all the pricing terms of the trade stated in price per MMBtu
-the time period of the trade, including starting and ending dates
-the date on which the deal was entered into
-the type of trade
-
-El Paso Merchant also argues for confidential treatment and a sunset date for the collection of the data (tied to when EIA finds supply and demand in California in balance.)
-
-I have a fax of the comments, but do not yet have them electronically.  Let me know if you want a copy faxed.
-
-jeff,
-
-Is the problem that the energy DWR purchased is above market and not needed by CORE  or  just above market.  If the energy is needed by CORE wouldn't the deals just be blended in as costs like utility gen and QF supply?  If the energy is not needed now could the state sell back the excess then compute the exact loss and put a surcharge on rates for all or some customers that recoup that amount over time.  Once again there would be a CTC type recovery period but there would not be the risk that the market price must stay below a fixed price for the stranded costs to be recovered.  
-
-Phillip
-PLEASE KEEP THIS NOTE, AND THE INFORMATION CONTAINED IN THE NOTE CONFIDENTIAL.
-
-As folks are aware, we have been engaged in closed-door negotiations for the past two weeks regarding a possible market-based solution to California's electricity crisis.
-In the room are the major large customer groups, environmentalists, small customers (TURN), Independent Energy Producers, labor, the Western States Petroleum Association, and Enron.
-The negotiations were convened by the Speaker of the Assembly (Bob Hertzberg).
-When Hertzberg convened the meeting, he told the parties that he wanted to achieve a core/noncore structure, similar to the structure in place in California's gas market (i.e., large customers are required to buy gas from the market, with Direct Access available to all other customers).
-In effect, "core" customers (rez and small business) would be served by the utilities' retained generating assets and QF contracts; and large customers would go to market.  
-The core/noncore structure would begin 1.1.03.
-The negotiating group has struggled over the past two weeks, but is close devising a framework for core/noncore in Californis (but who pays for the utilities' past debts and the costs of DWR power purchased between January and today remain very contentious).
-Unfortunately, with the release of the information regarding the DWR contracts last Friday, it is now clear that achieving a core/noncore structure will be very difficult unless something is done to mitigate the contracts.
-The problem is that, if core is served by utility gen and QFs, and large customers are in the market, there is no (or very little) need for the DWR contracts.  Instead, they look like a signficant stranded cost.
-Hertzberg and the negotiating group are looking to Enron for creative ways to address "the DWR contract problem" in order to prevent the contracts from 1) killing the core/noncore deal and 2) forcing California to accept a structure focused on a state power authority headed-up by David Freeman that does not include Direct Access.
-Christian Yoder and Steve Hall are reviewing the contracts to analyze any "out clauses" that the buyer and/or the seller might have under the contract provisions.  (My cursory review of the contracts suggests that "outs" for the state are minimal or nonexistent.)
-In addition, we've started batting around ideas about how the State might reform the contracts.
-All this said, want to let everyone know that we have made it extremely clear that Enron fundamentally opposes any and all attempts to unilaterally abrogate anyone's contract rights.
-
-We'd like to have a quick call tomorrow (30-60 minutes) to brainstorm some options that we can offer Hertzberg to handle the contracts and keep the core/noncore solution alive.  We'd like to try to have the the call at 1 PM PDT.  Please let me know if this works for you, and if it doesn't, please let me know if there's a time after 1 PM PDT that works for you.
-
-Thanks,
+Best,
 Jeff
 
-See  Attachement
- - Phillip & Kieth Lender decision 6.19.01.doc 
+Thanks, Sarah.  Question:  Could we, and should we, attempt to pre-empt the 
+FERC report and try to get press coverage of the BP paper before FERC 
+releases the results of its investigation?
 
-David,
-
-This note is to give you my feedback on Jeanie Slone.  
-
-She has been extremely helpful with all personnel issues during the last six months.  Without exception she has satisfied any request I have made of her.  She has done an excellent job dealing with performance reviews (both good and bad), salary, and title issues.  
-
-Phillip
-
-THE MEETING TIME HAS BEEN CHANGED!!!!
-
-PLEASE MARK YOUR CALENDAR
-Date:			Every Thursday
-Time: 			7:30 AM Pacific, 9:30 AM Central, and 10:30 AM Eastern time
- Number: 		1-888-271-0949 
- Host Code:		661877 (for Ray only)
- Participant Code:	936022 (for everyone else)
+	Sarah Novosel
+	10/04/2000 11:58 AM
+		 
+This is just a rumor, but we heard on the EPSA call today that Scott Miller 
+is trying to get his report on the California part of his investigation to 
+the Commissioners by Friday of this week.

@@ -1,79 +1,75 @@
-These deals have been changed - just thought I'd let you guys know, for 
-future reference, that deals scheduled to flow during on peak hours only 
-should not be booked through Sunday. Even though the system won't recognize 
-any Sunday hours, apparently it messes with Houston's reports. 
+There was no cash trading today due to Veterans Day.  Few utilities were in as a result.  Here is what we saw today.
+
+Won't Take Our Name
+AEP
+Mirant
+Powerex
+
+Limited Tenor
+Morgan Stanley (< 90 days)
+Reliant (Balance of the year)
+Allegheny (Balance of the year)
+
+Will Only Buy From Us
+El Paso
+Transalta
+Dynegy
+Coral
+Aquila
+Calpine
+
+Will Sell to Us Only
+Idacorp
+
+Deal by Deal
+Sempra
+
+Thanks Fran.  Let me know if it bogs down or anything.  I'd like to get it done.
+
+Sean, I am working with Nikolay in Enpower IT (Bill Crook's and Will Smith's group) on this project.  They advised the week after next week they shall give us something to test on.  I will update you on that when it happens.
+
+Fran Chang
+West Power Risk Management
+503.464.7973 (phone)
+503.464.3740 (fax)
+            
+
+I think that if the Enpower guys can modify the Build Route Reports to have a check box that says Exclude DART deals, and have it default to the checked position.
+
+That should take care of it.
+
+ (Both versions of build route, Will Smith will know what I am talking about). 
+
+Sean:
+
+Torrey Moorer in EOL IT group has created the Mid-C DART product on EOL.  In the future when a trade is done on EOL, it will be bridged into Enpower Deal Entry. However, although the "DART flag" will be on in deal entry, I believe for now it's informational only, and it's not doing anything to alert the schedulers.  I would like to know the rationale for creating this DART product and how you would like the schedulers in Day Ahead group (Cara's group) and Real Time (Bill's group) to see in their applications.  If I can get this info from you, I'll work with Enpower IT to put all necessary DART processes in place.  
 
 Thanks,
-Kate
-Evelyn Metoyer@ENRON
-02/16/2001 09:36 AM
-Kate,
 
-I understand that the deals are not actually flowing on Sunday but for 
-auditing/reporting purposes per Melissa Murphy, these deals need to display 
-the correct term of 2/17 only instead of 2/17-2/18.
+Fran Chang
+West Power Risk Management
+503.464.7973 (phone)
+503.464.3740 (fax)
+            
 
-The deals are:  523881, 523882, 523877, 523875, 523876, 523879, 523880, 
-523883, and 523884
+I think that if the Enpower guys can modify the Build Route Reports to have a check box that says Exclude DART deals, and have it default to the checked position.
 
-Thanks!!
+That should take care of it.
 
-   Kate Symes @ ECT                02/15/2001 05:54 PM
+ (Both versions of build route, Will Smith will know what I am talking about). 
 
-1. Because 2/18 is a Sunday and this is an off-peak deal, no hours will be 
-counted for 2/18. If you need me to change the term anyway, I can. Let me 
-know.
-2. The rest of these deals traded on Bloomberg after Jeff Richter and Chris 
-Mallory left for a power marketing conference. This caused many problems, as 
-you can see. Following are the added or corrected deals: 
+Sean:
 
-  1) 523831 - changed from Dynegy to Reliant - corrected
-  2) 524481 - buy Duke/March-01/NP/265.00] - added
-  3) 524482 - same terms - added
-
-Let me know if you have any further discrepancies with these deals.
+Torrey Moorer in EOL IT group has created the Mid-C DART product on EOL.  In the future when a trade is done on EOL, it will be bridged into Enpower Deal Entry. However, although the "DART flag" will be on in deal entry, I believe for now it's informational only, and it's not doing anything to alert the schedulers.  I would like to know the rationale for creating this DART product and how you would like the schedulers in Day Ahead group (Cara's group) and Real Time (Bill's group) to see in their applications.  If I can get this info from you, I'll work with Enpower IT to put all necessary DART processes in place.  
 
 Thanks,
-Kate
 
-Evelyn Metoyer@ENRON
-02/15/2001 02:56 PM
-Jeff Richter:
+Fran Chang
+West Power Risk Management
+503.464.7973 (phone)
+503.464.3740 (fax)
+            
 
-deal 523877
-Bloomberg shows term as 2/17 only not 2/17-2/18
+Hi there,
 
-I am missing the following deals:
-
-1)  Enron sells to  Reliant Energy 25 mw of 2/17-2/18 off-peak NP-15 at $295
-2)  Enron buys from Duke 25 mw of March'01 NP-15 at $265
-3)  Enron buys from Duke 25 mw of March'01 NP-15 at $265
-
-Matt just talked to his broker and verified the price at $260. If the back 
-office doesn't recognize this in the next couple minutes, tell them to TALK 
-to Rodney Drake, the Prebon broker who seemed to be quite sure that our price 
-was right. I'm sorry this is causing chaos on your end - but sometimes I 
-wonder if the brokers are communicating with people in their own office....?
-
-Kate
-
-Evelyn Metoyer@ENRON
-02/16/2001 09:42 AM
-Can you have Matt Call Prebon on this deal?  It has been a very hectic 
-morning!!
-
-Please let me know the outcome.
-
-Matt Motley - 524308 in trade log as buy Aquila/May-01/25 mw/Prebon at 
-$260.00 - Matt is tied up in conference right now, but judging from the other 
-May deals in his blotter and from his curves, this price is correct. $160 is 
-about $100 less than anything else trading at that time. Ask Prebon where 
-they got that from..
-
-   Kate Symes @ ECT                02/15/2001 06:18 PM
-
-Matt Motley - 524308 in trade log as buy Aquila/May-01/25 mw/Prebon at 
-$260.00 - Matt is tied up in conference right now, but judging from the other 
-May deals in his blotter and from his curves, this price is correct. $160 is 
-about $100 less than anything else trading at that time. Ask Prebon where 
-they got that from...
+Thanks for the note.  It is very weird for sure.  I never thought it would happen to Enron.  One of the reasons I didn't go to a smaller shop, even though I was offered more money, was because I didn't want to deal with crap like this.  Lo and behold.  Life is strange.  Anyway, at this point it looks like Dynegy is the suitor for the big E.  I think it will happen.  The question will become, where are we going to be located?  Fortunately, I only have about 8 months left in my contract, so I won't have to put up with too much crap for too long.  We'll see.

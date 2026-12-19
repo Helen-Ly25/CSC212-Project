@@ -1,75 +1,75 @@
-4. Current Fundamental Project Discussion 
+Please call with any questions,
+Gloria
+get on this.  we need to discuss
 
-Is this the office I selected?    Please confirm.
+Everyone - =20
 
-Here are the office locations that Louise has assigned: 
+I was just informed by EPMI that there may be a requirement for Retail Ener=
+gy Providers in ERCOT to serve a certain mix of residential rate class/indu=
+strial rate class customers once a certain industrial threshold is crossed =
+(300 Mw of industrial rate class load). =20
 
-Calger  06105 
-Presto  06103 
-Shively 06102 
+EWS has not set it itself up to monitor such requirements.  Therefore, I ca=
+nnot comment on the accuracy or details of this requirement.  However, it i=
+s something we definitely need to look into.  In addition, we (EPMI/EWS) ar=
+e getting feedback from the TX PUC that they are not pleased with how they =
+see the pilot and the market structure unfolding.  Specifically, they are n=
+ot pleased with retail energy providers' contracts that contemplate the rig=
+ht to switch between direct access and tariff (and visa-versa).  We will mo=
+nitor and need to get more clarity on how the PUC intends to address their =
+displeasure.
 
-T Jae, it was decided today that legal will move over here this weekend.  Can you please arrange for Kevin's things to be boxed up so legal can move in downstairs over the weekend.
+On the residential requirement front, someone needs to address this.  Speci=
+fically, is this true.  If so, what rate classes are considered industrial =
+vs. commercial?  Is there a similar requirement for commercial load?  Is TI=
+ considered industrial?  Do we already have industrial customers in our por=
+tfolio?  Who in EES tracks and monitors issues like these as we enter marke=
+ts?
 
-Ina, if there are any of John Arnold's personal effects left on 5 can you please have them boxed up? 
+Mike Curry is in the process of tracking this info down from an EPMI perspe=
+ctive as they are focusing on more of the pure, large industrial customers.=
+  We will share any information Mike receives with the EES group.=20
 
-If we can hold off until next week to set the new offices up I'm sure that Darren and David would be very grateful! 
+RH
 
-Thanks for your help! 
-Tammy 
+<Embedded Picture (Device Independent Bitmap)>
+<Embedded StdOleLink>
 
-Tammy, 
+I don't think we should require employees to walk around with their badges displayed.  I don't think they will and I think it will undermine the other measures we are trying to take.  Also, I want us to have sufficient additional security to do the badge checks to ensure we don't slow down the "badge in" process.  The other recommendations look fine to me.  I have left a voicemail for Greg for his approval.
 
-Chris indicated on Friday that he has an office on this floor.  Please let me know the location so I can have his office set up at a later date.
+Steve - below are the initial measures we believe we can take starting Wednesday.  The problem is guard force manpower.  The increased demands are so great now that the current force is working two 12 hour shifts instead of three 8 hour shifts.  We will be putting in a request for more guards in the next couple of days, but it takes 3 weeks for them to be hired and trained by the contractor.
 
-Thanking you in advance. 
+Please feel free to edit the text as you see fit.  Also - would you like the email to come from you, the Office of the Chairman, or business controls? 
 
-Tina Rode 
-Assistant to Chris Calger 
-713-853-9582 
-Cell 713-419-6237 
+Text of Message:
 
-Don't worry christi - I recognize what a great job your group did this year.   It was by far the best regulatory effort (from a power perspective) with more results than any of the previous 7 years I was at Enron.   You and your team deserve a great deal of credit and if we can keep this team together, we will reap the benefits for years to come.
+Due to recent events, Enron will be increasing security at its facilities around the world.  As part of this increased security effort, beginning Wednesday morning, September 26, the following access control procedures will be instituted at the Enron Building in Houston and, where applicable, at other Enron facilities:
 
-While seemingly small in the scheme of things these days at Enron, on 12/14/01 EPMI did get a FERC win against MISO's proposed $1000 fee for each non-confirmed transmission service request for firm PTP of one week or longer.  FERC used our (In house written) argument almost verbatim!
+	As employees swipe their badges at the card readers to enter the Enron Building, a guard will match the photo on 	the badge to the bearer.
 
-Can I hire Martin Lin back into Netco from the estate.   He has provided va=
-luable transmission & dispatch modeling expertise to our fundies group (he =
-worked for Vince in Research).   We have lost Anna Santucci to CMS and this=
- would not change our headcount in the fundies group.
+	All employees will be required to display their badges while in any Enron facility.  The badge must be attached to 	the front of the employee at some point between the waist and the shoulders.
 
-Additionally, if I was forced to cut additional bodies, most of the cuts wo=
-uld likely come from real-time (3), options (2), regional trading (2), logi=
-stics (1-2).
+	Employees who forget their badges must present a valid picture ID to obtain access to the Enron Building (U.S. 	driver's	 license, U.S. or foreign passport, or some form of U.S. federal, state or local identification). 
 
-For Martin's planning purposes, I need to know something ASAP.   Thanks.
+	Visitors to the Enron Building must produce a valid photo ID when signing in at the lobby reception desk and must 	completely fill out the visitor card.  Visitors without a valid photo ID (U.S. driver's license, U.S. or foreign passport, 	or some form of U.S. federal, state or local identification) will not be allowed access to the Enron Building.
 
-Kevin & Lloyd,
+	Visitors to Enron facilities must be escorted by an Enron employee or badged contractor at all times.
 
-As we re-asses the fundamental information needed by the traders, I think t=
-hat it is important to actively recruit Martin Lin to the power fundamental=
-s group.=20
+	Visitors to the Enron Building will be met in the lobby by an Enron employee or badged contractor, signed into a 	visitor's log at 	the lobby reception area by the employee or badged contractor, and escorted to their appointment.  	At the conclusion of the appointment, the visitor will be escorted to the lobby by an employee or badged 	contractor, the visitor badge collected, and the visitor signed out in the log at the plaza reception area by the 	escorting employee or badged contractor.
 
-Martin Lin has developed and continuously improved the current short term a=
-nd long-term Interconnect and Ercot models as well as played an important p=
-art in bringing fourth advancements with Powerworld. He is the only person =
-that has extensive and significant working familiarity with the Ercot power=
- system.   He is of significant importance if we continue to make any chang=
-es or improvements to the current Interconnect and Ercot models.  His knowl=
-edge extends beyond the process of the flow of electricity and the transmis=
-sion of power to include the ability to program in C++ and VBA.  In regards=
- to Powerworld, he has both academic and practical expertise as well as a t=
-echnical understanding of the functionality of the program. He has been lea=
-ding the advancements with Powerworld in order to tie in powerworld with th=
-e interconnect models as well as utilize powerworld to conduct contingencie=
-s analysis and automatic ATC calculations.   Another area of expertise is h=
-is knowledge of options.  He has worked on  options models for broadband  s=
-ervices.=20
+These will be the first in a series of new security procedures to be instituted at Enron.  We ask that all employees be patient during congested times in the lobby.  As we proceed and obtain increased guard personnel and equipment, we expect the inconvenience to decrease.  We hope you understand these measures are being instituted for the security of all our employees. 	   
 
-If you have any questiosns in regards to the impact of his continbutions, p=
-lease feel free to contact myself or Steve Benchluch.=20
+Thanks for the update.  Your approach makes sense to me.
 
-Thank You
+As you may know, Enron has ceased all funding of the efforst made by the Energy Services Coalition an entity that it was instrumental in establishing.  However, Linda recognised that we could not completely abandon our involvement with the ESC and the USTR effort to negotiate an energy services section of GATS.  Otherwise, Enron would risk damaging its reputation within USTR and among the other members of the coalition.  In fact, carol Ballassa of USTR spoke with me privately about her concern (and, alledegedly, Zoellick's concern) that Enron would abandon the effort. Therefore, Linda set me on the task to "rationalize" our ESC involvement.
 
-Rika Imai
+Upon further scrutiny of the ESC effort, it became apparent that the GATS effort on energy services had absolutely nothing to do with deregulation or liberalisation of the energy sector.  In fact, mention of open access - particularly gas pipelines - caused some of the ESC members to break out into a cold sweat.  Unfortunately, few, if any, of the energy services that could be provided by Enron can be offered in a monopoly market.  Therefore, there was little for Enron to gain in these negotiations unless the deregulation was adressed as a prerequisite to opening trade in energy services.
 
-Joe Holmes from IdaCorp (208-318-2100) called and expressed interest in Enron's services deals in the NA, presumably in the West.
+I met privately with the USTR negotiating team and made the case that deregulation had to part of the negotiating agenda.  Otherwise, I told her that there would be little to gain for Enron and we would not be an active participant as a result.
+
+We met today with USTR and other members of the coalition and in fact, deregulation was on the USTR negotiating agenda.  GE and Enron supported the way in which USTR would raise the issue in negotiations, but other members of the ESC (from the oil and gas sector) objected strenuosly to pipeline access provisions.  As it stands, the ESC will split or fold on this provision.  If the USTR agrees to water down its negotiating provision, they know that Enron will likely leave the ESC.  If the provision remains, then the USTR effort may actually prove beneficial to Enron in the long run. Regardless of the outcome, Enron's time and expenditure on this effort will be minimal to non-existant.
+
+If you have any questions, please call.
+
+FYI
+FYI. Sac Bee did a very big story recounting its version of how CA's electric market got upside down.  Cites Enron scheduling a large block of power over a "small" tx line as an indicator.  Also cites the dinner Davis had with generators leading up to the crisis, where, the paper says, the generators warned him, but Davis took the money and did nothing.

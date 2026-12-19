@@ -1,74 +1,75 @@
-*******************Internet Email Confidentiality Footer*******************
+Anita Luong
+	03/03/2000 02:11 PM
+	
+Jackie,
+I see that the gas at this meter is allocated to "stranger's" in POPS.   
+Stephanie Gomes in Settlement thinks that this could be Encina's gas.  I see 
+in Sitara that deal 152638 is only valid from the 21st - 31st.   Can you 
+please take a look.  
 
-Privileged/Confidential Information may be contained in this message.  If
-you
-are not the addressee indicated in this message (or responsible for
-delivery of
-the message to such person), you may not copy or deliver this message to
-anyone.
-In such case, you should destroy this message and kindly notify the sender
-by
-reply email. Please advise immediately if you or your employer does not
-consent
-to Internet email for messages of this kind.  Opinions, conclusions and
-other
-information in this message that do not relate to the official business of
-my
-firm shall be understood as neither given nor endorsed by it.
+Thanks
+	
+	
 
-(See attached file: leopard.jpg)
+Hey Anita,
+For meter # 0986725, 1/00 production, I am showing per meter statement that 
+41,671mmbtu flowed.  Is that gas really Encina's.  Has the volume just not 
+been allocated yet.  Could you let me know  what the deal is on the meter.
 
- - leopard.jpg
+Thanks, Stephanie ( 3-6004 )
 
-Stephanie E. Friedman
-Corporate Tax Department
-Stephanie_E_Friedman@reliantenergy.com
-(713) 207-3084
-                    gemma.moore@us.an
+	
+	
 
-                                             mgmateer@yahoo.com,
+Revision in bold.  Pass on to any who may need this.
 
-silvia.c.melendez@us.andersen.com,
-                                             Rabitbear2@aol.com,
-Bear4242@aol.com,
-                                             ksm_00_99@yahoo.com,
+In order to provide the ability to track transport expense by Desk, Sitara 
+was modified to allow multiple Transport Capacity tickets for the same 
+Service Contract provided that they are for different desks and only one is 
+tagged as "Primary".  Here is the procedure for setting up new Capacity 
+tickets to reflect the "other" desks:
 
-leticia.ramirez@us.andersen.com,
+a.  You will probably first notice this via a warning/error message in Path 
+Manager when building a new path.  The message will read something like   
+"Source/Destination 123456 for desk IMCT does not match Service contract 3434 
+and will be removed."
+b.  Make note of the deal number in the Service List of the Service contract 
+that you were using in the new path.
+c.  Open that Transport Capacity deal in Sitara.  Then hit Copy.
+d.  On the new deal:
+ Change the Buyer from the old desk to the new desk that matches the Supply 
+or Market deal that you are pathing with.  If it a deal for which we are 
+  agent, then don't change the Buyer but instead change the Agent to the new 
+desk.  The "primary" deal will carry the actual Agent.  The Agent
+  contract will get cleared.  Re-select the Agent Contract.
+ Changing the Buyer causes the Contract field to get blanked out.  Re-select 
+the Pipeline contract.
+ Just above the various exchange line items is a Primary Deal check box.  
+Un-check it.
+ On each exchange line item, change the MDQ to zero and for any Negotiated 
+rates, uncheck them as well.  The "primary" deal will carry the MDQ and
+  any negotiated Demand, Commodity or fuel.
+ Hit Release.
+e.  You may need to re-retrieve Path Manager.  You should see the Deal number 
+in the Service list now read "Multiple".  Right-click/Service Deals will list 
+the  specific deals.
+f.  Re-build the path as you originally desired.  The warning/error message 
+should not appear again.
 
-meredith.riekert@us.pwcglobal.com,
-                                             haley.c.smith@us.andersen.com,
+This could occur for any combination of Desk and Service Contract.
+Please file this in your "Call Dave If I Can't Find This" folder.
 
-                                             wallace_ashley@hotmail.com
+Thanks, d.n.
 
-                                             Subject:     slut......serves
-her right haha
+The deal for March was actually #210507.  I rolled it for one day.
 
-(See attached file: leopard.jpg)
+D
 
-*******************Internet Email Confidentiality Footer*******************
+Jackie Young
+04/03/2000 12:04 PM
+Daren,
 
-Privileged/Confidential Information may be contained in this message.  If
-you
-are not the addressee indicated in this message (or responsible for
-delivery of
-the message to such person), you may not copy or deliver this message to
-anyone.
-In such case, you should destroy this message and kindly notify the sender
-by
-reply email. Please advise immediately if you or your employer does not
-consent
-to Internet email for messages of this kind.  Opinions, conclusions and
-other
-information in this message that do not relate to the official business of
-my
-firm shall be understood as neither given nor endorsed by it.
+Can you please see if you can roll deal 156657 for day 1 for April?
 
-(See attached file: leopard.jpg)
-
- - leopard.jpg
-
-Stephanie E. Friedman
-Corporate Tax Department
-Stephanie_E_Friedman@reliantenergy.com
-(713) 207-3084
-                    gemma.moore@us.an
+This deal expired 3/2000.  There was no new deal # referenced nor was the 
+evergreen flag applied.

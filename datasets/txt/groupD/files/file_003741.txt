@@ -1,76 +1,70 @@
-Heather:  There was a proposed ASME standard relating to the testing of fuel 
-cells, but I don't know if it has been adopted yet.  If it has been, we could 
-make reference to that fact that the tests will be conducted in conformance 
-with ASME PT-50, or whatever it is.  I'm sure Ric knows.
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-Kay 
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-Hi Stuart,
+Regards,
+Tim
 
-I believe the plant manager was going to call someone at SW, to keep the 
-communication lines open.  I'll be glad to draft a friendly letter to follow 
-up.
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
-Kay
+Thanks,
+-John Anderson
 
-Kay,
+For Monday -
 
-I am not sure what we decided on Friday.  Are we going to send another (more 
-friendly) letter to the Westinghouse people evidencing a willingness to 
-discuss the draw issue?  Please let me know at your convenience.
+STNW is 35 mw short off peak @ Mid-Columbia. 
 
-Stuart
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
 
-9.6  Additional Factory Testing
-.  In the event that Purchaser reasonably determines that a factory test=20
-conducted by Seller or its Subcontractors was not conducted properly or the=
-=20
-results of the test were inconclusive Purchaser may required Seller to repe=
-at=20
-such test in a fashion as to obtain conclusive results. =20
+Thanks,
+Kate
 
-Purchaser may request Seller or its Subcontractors to  perform one or more =
-of=20
-its factory  tests using more precise instrumentation than planned, or=20
-conduct a test not in Seller=01,s or its Subcontractor=01,s standard factor=
-y test=20
-program.  In the case of a Purchaser request for an additional non standard=
-=20
-factory test the conduct of such test shall be subject to mutual agreement =
-by=20
-the parties. =20
+ 
+ 
 
-In the event as a result of such Purchaser requested repeat test, ormore=20
-precise instrumentation or non standard test  the Equipment is found to not=
-=20
-be compliant with the requirements of this Agreement, Seller shall correct=
-=20
-such noncompliance and the cost and time associated with such testing shall=
-=20
-be to Seller=01,s account.  If the Equipment is found to be compliant with =
-this=20
-Agreement, Seller shall be eligible for a Change Orderfor the cost and time=
-=20
-associated with such testing.
+ 
 
-John G Rigby@ENRON_DEVELOPMENT
-05/17/2001 05:13 AM
-Per the conference call of Wednesday, I revised Section 9.6 (with Scott=20
-fixing my drafting).  Attached document contains a redline of the section.
+Hey..
 
-I think this can be included in the version that goes to GE.  I discussed t=
-he=20
-concept with Jim Sutherland- he agreed with relaxing the unilateral=20
-requirement in the case of GE.  We would not want to do this in the case of=
-=20
-other vendors.
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
 
-Reagan,
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
 
-I've requested the issuance of a draft master (gas) for Clarksdale.  Yazoo 
-has theirs in hand, but I haven't heard any of any comments.
+Could you please make sure to charge EES with the congestion charges and not RT.
 
-The power side is a bit more complicated.  Yazoo City and Clarksdale have not 
-cut a deal between them to determine how to buy power - whether it should be 
-bought  by MDEA (easier in some accounting respects, but credit is more of an 
-issue) or by the individual Cities.
+Thanks.
+Geir
+
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
+
+GEIR
+
+Three things to be aware of for MONDAY:
+
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
+
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
+
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

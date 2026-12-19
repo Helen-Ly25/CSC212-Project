@@ -1,74 +1,75 @@
-I think that we should probably send the newest people to the first 
-training.  What do you think?
+i think you are done with hhd/cdd stuff -ie did you complete the cdds vs
+utilites demand? also monthly hdds vs residential and commercial
+demand?(combined)?, cdds vs total stock change??
+ if all these are done add them to the summary sheet in usable formula 
+form-ill
+show you what i mean
 
-Liz, Susan, Mary, Sabrae?
+then we start our price data base from bloom berg
 
-D
-Russ Severson
-09/12/2000 03:25 PM
-Daren 
+check this out-using the regression you did for nov-march 99/00 came to a draw
+of 155 with 195  gw hdds, i decreased the draw by the amount i beleive is the 
+y
+on y supply demand swing. ie 1.5 bcf prod
+                                                  1.1  bcf./d import
+                                                   3 bcf/d industrial
+                                                    1.16 fuel switching
+                                                    .5 ngl neg processing
+                                                   1.3 r/c conservation
+                                               
+=7.4* 7=103 aga came in at 101, so excellant, back testing vs the week prior 
+cam
+to 81, vs aga 81!!!
+nt bad-is a very bearish s&d is this continues cuz says injections will be
+enoromous in the spring
 
-The number of interested people turned out to be larger than the room can 
-handle.  Can you just send 3 or 4 for this meeting and I will set up a 
-secondary date for the others.
+Are you around next Tuesday? 
+The trader's roundtable meeting for Tuesday, March 6 at 4:00PM has been 
+cancelled. 
 
-Thanks
-Russ
-x37386 
-Daren J Farmer
-09/08/2000 02:14 PM
-Russ, 
+Thanks!
+Jennifer 
 
-I would like for the following people from the Texas region to attend:
+I think you need to check your AGA model.  7.2 bcf/d seems awfully high.  
+That's saying that had gas been at $2.5, the AGA for the week would have been 
+151.  Look at the AGA history for last week, this week and next week.
 
-Liz Bellamy
-Sabrae Zajak
-Mary Poorman
-Susan Hadix
-Tom Acton
-Mark McCoy 
-Eddie Janzen
+   94 95 96 97 98 99 00 01 
+3rd week of Feb  -64 -46 -64 -63 -77 -97 -136 -81
+4th week of Feb  -132 -118 -62 -76 -47 -128 -74 -101 
+1st week of Mar  -27 -132 -118 -57 -54 -69 -37 ??
 
-Let me know if this group is too large and move some to a later date.  Thanks.
+Do you really think the # would have been 151 with no demand destruction?  It 
+wasn't even really cold.  That would have been the highest AGA # of the three 
+weeks by 15 bcf.  
+Our guys are thinking 4.5 bcf/d.  Pira is saying that Feb as a whole averages 
+3.5-4 bcf/d. That's just destruction and does not include new production, if 
+any.  Further Pira estimates that March destruction will be about half of 
+Feb.  Assuming that gets to equilibrium:  2 bcf/d demand destruction, 2 bcf/d 
+more production, 2 bcf/d more gas generation demand.  Start with a 400 b 
+deficit and 200 injection days gets you to flat against last years storage in 
+current price environment.   I think we are fairly priced fundamentally, but 
+with huge customer imbalance for hedging from buy side, surprises in the 
+market right now are to the upside in my view.  Course hard to imagine $6 for 
+J.   Just sell vol.
 
-D
+slafontaine@globalp.com on 03/02/2001 10:54:14 AM
+my next aga number is 75-sllitely more than pira and assumes 7.2 bcf/d y on y
+s&d swing-the higher prices now the uglier it'll be later.
+contmaplating buying some 4.00 puts for lat 2nd q or early 3q for a few 
+pennies.
+so whaen we go above last years stx in may!!
 
-Russ Severson
-09/08/2000 08:53 AM
-I will be giving a training session on Wed   9/13/00  in 21C2 from 3:00-4:30 
-pm.
-I would like for you to send to the class any new logistics personnel that 
-you might think could use a Sitara overview.
-If someone cannot make it at this time, let me know their names and I will 
-try to schedule something for them at a later time.
+beleive it or not pero been worse chop fest than gas-all i know is going to
+steamboat co skiing next wed-sunday with mans refined prod groups next week so
+taking postion down to the stuff i really like, dont have to worry too much
+about.
 
-If possible, please send me a note on who might be attending, so I can get an 
-approximate head count.
+John.Arnold@enron.com on 03/02/2001 11:44:50 AM
 
-Call me or e-mail me if you have any questions
+i think this is the biggest chopfest in nat gas history.  scale up seller,
+scale down buyer.
+reviewing my aga model and assumptions later today.  i'll see if i have any
+new inspirations.
 
-Russ
-x37386
-
-CR, 
-
-Can you get with Duke and see if this gas should have been at Centana into 
-Mobil instead of HPL?
-
-D
-	
-	
-
-Daren,
-Deal 351653 is set up for 20,000mmbtu purchase from Duke at meter 981040 on 
-HPL, but the actuals on CENT show a volume of 19,606 mmbtu at meter 77455 on 
-8/2/00  with no deal set up.  Should this sale to Mobil have taken place on 
-CENT  instead of HPL?
-
-done.
-
-Katherine Herrera@ENRON
-09/11/2000 09:56 AM
-Daren-
-Thanks for completing Feb 2000 Cashout.
-Could you also enter a Demand fee into Sitara for March and April 2000?
+slafontaine@globalp.com on 03/02/2001 10:25:45 AM

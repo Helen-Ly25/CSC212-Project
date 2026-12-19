@@ -1,0 +1,76 @@
+I would say expect to file to TW slide for Sun Devil.  I am checking on the connections to gas fired plants.
+
+Comments	
+
+Attached pls find drafts of the ETS slides for the 3Q Investor Presentation.  I would like to get your comments prior to giving to Stan.  Pls let me know if you would like to discuss.  Also is there anything of significance that I have left out?  Anything incorrect or needs revision?  Pls let me have your comments as soon as possible.  Thanks! 
+
+ << File: gay.ppt >>  [Mayeux, Gay]  		 
+
+What are these charges for?
+
+Charges regarding the Brooker project had previously been charged to the following but are now being rejected by A.P. as an invalid charge 
+ 
+Company         01N9
+Work order       C.003619.02.05
+ 
+Can you give me the new number, or direct me to the person who can help?
+ 
+Thanks!
+
+Jan Cobden 
+Enron Transportation Services Company 
+1400 Smith Street, Suite EB4780 
+Houston, TX  77002 
+(713) 853-6044 
+(713) 646-2738 Fax 
+jan.cobden@enron.com 
+
+ 
+
+approved for view only
+
+SAP Security has received the following security request from ETS employee, Greg McIlwain, requiring your approval:
+
+FN IM View Management Information
+
+The user currently has the following roles
+
+Std End-User profile for basis and prntg
+FN_GL Viewer Enterprise
+MM Viewer ETS
+FN CO VIEWER ETS
+FN_AM VIEW ASSET HISTORY - ETS
+AR VIEWER - ETS
+FN_CBM Viewer - ETS
+FN Treasury Cash Viewer - ETS
+HR EMployee ESS CATS EECC HR
+
+Deme Berry
+SAP Security
+
+The following request information was recently submitted...
+
+REQUESTOR INFORMATION:
+
+   Business Unit:                ETS
+   Cost Center:                  112326
+   Company Code:                 1202
+   Business Unit for Roles:      ETS
+   SAP ID:                       P00405991
+
+GENERAL INFORMATION:
+
+   Supervisor:                   NORM SPALDING
+   Supervisor Telephone Number:  713 646 7585
+   Employee Name (Last,First,M): MCILWAIN, GREGORY, G
+   Employee Location:            ROSWELL, NM
+   Employee Telephone Number:    505 625 8020
+   Employee Email Address:       greg.mcilwain@enron.com
+   Job Title:                    Project Engineering Manager
+   SAP User Type:                Enron Employee
+
+   Business Reason:              
+   I am a Project Engineering Manager in Roswell, NM. I
+   requisition material for NNG, TW and EOTT capital projects.
+   I need to be able to track the PO's issued against my
+   requsitions for cost and scheduling purposes.

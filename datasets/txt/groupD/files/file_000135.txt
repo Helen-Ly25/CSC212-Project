@@ -1,85 +1,96 @@
-In summary, I suggest that NG actually propose the paper to reflect a 'for =
-profit' RTO but they do not state this anywhere (even if true, they do not =
-state anywhere that a transco. should have consistent OATT and CM protocols=
- if the assets they own are non contiguous or the transco. has a number of =
-owners). I agree with Luiz that in this form it is a hard sell and does not=
- resolve Enron's ongoing concerns...
+Vince
 
-regards
-Mike
- =20
-Jim
+Rodrigo Lamas
+08/24/2000 11:01 AM
+Vince,
 
-As per your request, I examined the attached doc (Response of National Grid=
- US to Questions posed by the  Com << File: National Grid Transco White Pap=
-er.doc >> m ission)
+I work for the Market Risk RAC London group. I review the quantitative issues 
+arising from Enron Europe models.
+I am in this function given my background (PhD from Imperial College-London) 
+and also due to my past experience
+as risk manager for a brazilian investment bank and Louis Dreyfus.
 
-My initial reaction is:
+My agenda includes the review of a number of deals (Wessex, TPL, Eastern, 
+...), as well as the 
+review of the construction of european gas and power price curves and their 
+respective volatility curves.
+Currently I am devoting most of my time to the analysis of the UK gas market, 
+its respective
+price curve and term structure of volatility. 
+Bjorn and David suggested it could be very productive if I had the chance to 
+meet you and your team
+to discuss issues related to modelling prices and risk measurement tools.
+ 
+I will be in Houston from the 10th to 15th September. I wonder if you could 
+book some time for me in
+your agenda and also ask some members of your team to do the same.
 
-1) The simple answer to your question is: yes, I think the proposed governa=
-nce and organization structure can live with an LMP model. I am not familia=
-r with other MISO CM model, but at least in terms of LMP, my feeling is tha=
-t those are not mutually exclusive. It may be worth asking Ashley Brown
+Thanks,
 
-2) National Grid and other proponents of For-Profit-Transcos may have other=
- ideas on how to manage congestions (e.g. different reliability level produ=
-cts by customer segment). However, the attached paper makes no allusion to =
-avoid LMP and to introduce other congestion management models. The paper do=
-es not imply a physical model either. Your feeling may be right, but it doe=
-s not surface from the paper per se.
+Rodrigo
 
-3) National Grid proposal is, in fact, an expanded version of the Southeast=
- Model proposed at the Mediation. It reinforces the role of the Transco Com=
-pany, preempting, to some extent, the role of the System Admininstrator. Th=
-is was a very controversial topic in the mediation: the System Adminstrator=
- was in charge of some functions to avoid potential bias.  (particularly fr=
-om transmission companies who are not willing/able to transfer their T asse=
-ts)
+Shirley,
 
-4) National Grid will face a lot of resistance when selling this idea; Your=
- concerns on generation redispatch and long term transmission planning are =
-"surfaced" in the paper, by creating a concept of "core vs. additional" fun=
-ctions and a chinese wall, if necessary.  But the perception of potential b=
-ias does exist. National Grid will probably face a lot of difficulty in " s=
-elling"  this idea. Particularly when we get to the details
+Please, register me for this conference.
 
-LM
+Vince
 
-FYI.  If we were to ask NG, could they live with the MISO CM/market model??
+Dear Dr. Kaminski,
+Thanks for your email address. Would like to invite you or others from Enron
+to our one-day planning meeting in Houston, Sept. 7, to review state of the
+art assessment of ancillary services markets, hear preliminary research on
+related topics, and help define a course of research that EPRI could
+undertake.
 
-Thanks.
+Here is one of our announcements. Pls feel free to call with any questions.
 
-NG proposal for "splitting" work between Transco and other parties.  Don't =
-think they do a great job of managing the key fears - (1) generation redisp=
-atch and (2) long-term transmission plant over generation investments. =20
+--Jeremy Platt
 
-As I read this document, I get the strange feeling that NG is a physical-ri=
-ght player.  Meaning, NG needs to build a model based on physical flows so =
-they can control (a) TTC/ATC and (b) use of non-firm transmission. =20
-
-While the NG letter states that the "functions related to energy markets ca=
-n be performed by a disinterested third-party", NG specifically reserves as=
- a Core Function the "Ability to propose congestion pricing methodology".  =
-Sure APX could go in and operate the balancing and CM system, but NG has th=
-e right to design subject to FERC procedures.
-
-Not sure what you guys think? =20
-
-I will probably get back to Ashley Brown later this week.
-
-Jim
-
-Attached please find a copy of the paper entitled "Response of National Gri=
-d USA to Questions Posed by the Commission" for your review.
-
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D
-This e-mail, including attachments, contains information that is confidenti=
-al and may be protected by the attorney/client or other privileges.  This e=
--mail, including attachments, constitutes non-public information intended t=
-o be conveyed only to the designated recipient(s).  If you are not an inten=
-ded recipient, please delete this e-mail, including attachments, and notify=
- me.  The unauthorized use, dissemination, distribution or reproduction of =
-this e-mail, including attachments, is prohibited and may be unlawful.
+> Re. Ancillary Services Markets and Management --
+>  Changing Market Structures, Pricing, Settlement, Operational and
+> Cost Issues
+>
+> EPRI has organized a workshop on ancillary services markets and management
+> issues, to be held September 7 in Houston. File attached.
+>
+> Dr. Rajat Deb, Pres. of LCG Consulting, is our featured
+> speaker/investigator. Additional experts contributing to this special
+> workshop are:
+> * Andy Van Horn, Van Horn Consulting
+> * Phillip McLeod, MHB Consultants
+> * Jens Kure-Jensen, Encotech, and
+> * Carl Pechman, Power Economics
+>
+>   <<ancillary-wkshp.pdf>>
+> This workshop is part of a program of EPRI research on ancillary services
+> markets and management topics.*   You or your colleagues are welcome to
+> attend and contribute to the discussions. The workshop is timely, offers
+> unique content, and will help shape future work of value. We encourage you
+> to register promptly. Please call me if you have any questions.
+>
+> If you are unable to attend or feel someone else in the company may have a
+> more direct responsibilty, please forward this note. Thanks,
+>
+> Jeremy Platt
+> Manager, Power and Fuel Markets
+> 650/855-2628
+>
+> Dale Gray
+> Manager, Generation Asset Management
+> 704-547-6016
+>
+> *Background on EPRI research on ancillary services.  EPRI, known formerly
+> as the Electric Power Research Institute, offers research on a wide range
+> of energy, technology, environmental and business/market topics. EPRI's
+> 2000 research on A/S is Value Package 64.3, Strategic Value and
+> Measurement of Ancillary Services. This Value Package is part of a larger
+> program of research (a "Target"), called Understanding Power and Fuel
+> Markets and Generation Response. Other 2000 ancillary services projects
+> underway are: a report on markets and pricing (now in preparation) and a
+> demonstration this fall of measurement procedures at a generating site for
+> reactive supply and voltage control and for spinning and supplemental
+> reserves.
+>
+>
+>
+>

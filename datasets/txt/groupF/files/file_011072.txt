@@ -1,0 +1,76 @@
+Password problem in SBC DSL routers
+
+A Kewlhair Security advisory reports that routers being used in SBC
+Communications' digital subscriber line service are being installed
+without a password. Kewlhair reports that engineers are failing to set
+the passwords during installation at customer sites. SBC is using
+Cayman DSL routers.
+For more information on how to set the password:
+http://cayman.com/security.html#passwordprotect
+***********
+
+Astar application vulnerability
+
+TESO, "crew of coders and freaks who care mostly about network and Unix
+security," are reporting a hole in the astar application that ships with
+the Halloween 4 Linux distribution. Malicious users could use the
+application along with obscure command-line code to gain root access.
+Vendor Web site:
+http://www.halloween-linux.de/
+***********
+
+Vulnerability in StarScheduler
+
+S.A.F.E.R. is reporting a vulnerability in StarScheduler, the groupware
+server that comes with Sun=01,s StarOffice product. The underlying Web
+server used by StarScheduler is vulnerable to remote execution of code
+and root access, according to the S.A.F.E.R. advisory. Sun has yet to
+release a patch.
+http://www.safermag.com/advisories/0007.html
+***********
+
+To contact Jason Meserve:
+*********************************************************
+Subscription Services
+
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+
+Subscription questions? Contact Customer Service by replying to this
+message.
+
+Other Questions/Comments
+
+Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
+mailto:jcaruso@nww.com
+
+For advertising information, write Jamie Kalbach, Account Executive,
+at: mailto:jkalbach@nww.com
+
+Network World Fusion is part of IDG.net, the IDG Online Network.
+IT All Starts Here:
+http://www.idg.com
+
+Copyright Network World, Inc., 2000
+
+Please,
+
+Take a look at the attached info. Can you use this service?
+
+Vince
+Dear Mr. Kaminski,
+
+Thank you for calling.  Briefly, about IDEAglobal.com: we've been providing
+unbiased market analysis since 1989, and today our customers include the
+Fed, the US Treasury, the IMF, 25 foreign Central banks, and over 1,700
+dealing rooms worldwide.  We emphasize sales and trading strategies rather
+than just provide market news.
+
+Attached, please find 2 samples of our daily research: today's issue of our
+morning faxes Financial Markets Today and Fixed Income Today.  We also have
+intraday market coverage on Bloomberg: IDEA>GO, Reuters, and
+Bridge/Telerate.

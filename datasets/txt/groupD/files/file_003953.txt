@@ -1,81 +1,81 @@
-Steven Harris
-10/26/2000 10:05 AM
-Since you are the "expert" in this area, I need to know what economics would 
-determine if a developer could site a power plant in New Mexico (maybe 
-3,000MW) and build a line to the grid in California versus us expanding to 
-deliver the gas to a power plant in California. If you could let me know by 
-next Friday I would appreciate it.   
+Well, have you been taken care of????????
 
-Kevin Hyatt
-10/25/2000 04:32 PM
-Steve, see below.  Drew asked me to help him out with his meeting.
-kh
+DG
 
-	Enron Energy Services
-	
+Again, let me know if you have not been taken care of.
 
-When we originally decided to use my staff meetings for "graduate education" 
-one of the hot topics was the electric industry.  We all had a first lesson 
-on this topic in Shelley's electricity seminar last summer.  Now, John and 
-Kevin have graciously agreed to join us Tuesday at 1:30 to discuss recent 
-developments in electric markets and NN's and TW's efforts to attract power 
-generation load to the system.  Specific topics I hope to cover include the 
-following:
-1.  What are the key factors that determine where a power plant developer 
-puts his plant?  
-2.  Do the transmission access and pricing rules of the various 
-utilities/power pools vary all that much or are Order 888 tariffs pretty much 
-the same all over? 
-3.  How do IPPs decide what fuel supply strategy works best (i.e., buy 
-bundled delivered fuel from someone vs. buy gas, storage, transport, etc.  
-separately)?
-4.  What is the RTO Rule and why should we care? 
-5.  Has $5/mmbtu gas killed the gas fired power market?
- Depending on how deeply we get into these topics, we may need to schedule a 
-follow-up session at a later date.  I look forward to seeing you on Tuesday.  
-DF
-    
+Cecilia
 
-Grab me to discuss for a few minutes--both would be interesting topics.  DF
+Attached is the list of counterparties we need moved today.  The list has 140 counterparties on it.  Please let me know if you are not going to be able to move these today by 3:30.  Below is what we need done:
+1.  Only financial deals with these counterparties
+2.  Change the ENA book name from NG-Price to ENA-FT-WC-SJ
+3. commodity code should be NG
+4. cutoff date 1/1/02
 
-Maria Pavlou
-11/01/2000 10:51 AM
-Electronic Filings/Demo of FERC home page and search functions might be a 
-good topic for one of our staff meetings.  Nancy Bagot could present in 
-person or via Video Conference.   Also, I gathered the Koch and Dominion 
-materials regarding standards of conduct in electric proceedings.   I'd be 
-happy to present but I also thought Tony would be a good choice as it would 
-help him get up to speed on the Marketing Affiliate Rule.  Let's discuss.  
-thanks, Maria
-Nancy Bagot
-10/31/2000 02:02 PM
-On Friday I attended an industry luncheon with Fernanda Young, FERC's Chief 
-Information Officer.  She discussed some of the electronic filing and 
-research changes coming to FERC.  The crux of the discussion is that within a 
-few years (by 2003), FERC's internet website will include a searchable 
-database that functions very much like Lexus/Nexus (except for the exorbitant 
-fees).
+Please shout if you have any questions.  Thanks.
+PL
+ << File: cecilia book move.xls >> 
 
-For electronic filing, the first step begins tomorrow with comments (without 
-service lists) being filed electronically.  Filers do not have to duplicate 
-with a paper copy.  All filings, which can be received by FERC in almost any 
-format, will be converted to Adobe Acrobat (.pdf files) by FERC for viewing 
-online and available within minutes of being received.   The electronic PDF 
-version will be the official copy for pagination citations.  The next round 
-of filings to be accepted electronically will include interventions and 
-protests.  Coming on line further down the road are documents with extensive 
-service lists, as Fernanda is intent on cleaning up those lists of duplicate 
-or "stale" names, companies and parties before going forward with electronic 
-service of parties.  That process could be very involved, since each party 
-will have to be contacted with a chance to respond before being removed or 
-changed from a service list.
+Great, just as I say my schedule is open, it closes.  I will be in the great state of Oklahoma on Friday, so I will have to cancel.  If I was going, it would be Zydeco all the way!
 
-Another sticking point with major filings is the issue of electronic 
-signatures, which is a security issue rather than a legal issue.  Electronic 
-signatures demand the highest level of security and will be very costly to 
-implement.  Fernanda believes that encryption offers sufficient security and 
-she will urge the Commission to make an initial recommendation that does not 
-include electronic filing.  This will be discussed with industry through a 
-series of informal outreach sessions over the next few months; Fernanda 
-expects some pushback on electronic signatures from some industry members, 
-especially attorneys and law firms.
+DG
+
+Well, it looks like the 18th is good for everybody, although I may be a
+little late or have to leave early, depending on when we meet.  Noon works
+best for me if that is alright with everyone.  I would suggest somewhere
+around the Bank One or Shell buildings as the most central to all.
+Restaurants around there include Zydeco, Beck's Prime, a Chinese place in 2
+Shell, or Luther's.  Let me know your preference.
+
+Schroeder
+
+Anne,
+It looks like Crosstimbers had a phys trade with us at NWPL Rox + $.025 and they also had fin trades (Nymex and Basis).  We combined them to essentially make Jan01 a fixed price deal.  It appears the customer is questioning this.  Why they are 8 months after settlement date, I have no idea.  I already spoke with Carole about this and she has the deal tickets but if you have any questions, just ask.
+
+Megan,
+Anne should be able to explain this to you.  She runs the West desk now.
+
+DG
+
+Darron:
+I saw your name in the audit as changing a price on Cross Timbers deal 434968 for Jan 01.  The note in the terms tab says that the deal was triggered at 8.65, so you changed it from NWPL.Rockies + 0.025 to a fixed 8.65.  I spoke to Cross Timbers and they said they did not trigger this deal.  They said the price should remain at index + 0.025.  Can you confirm this price for me?  I'm showing a $40k adjustment that Cross Timbers does not.
+
+Thanks,
+Megan
+x57480
+
+Diane,
+
+Heartland Energy Group, Inc.
+We essentially terminated VU4418.1 and VZ4240.1 on 9/24/01 and paid them $69,200 on 9/26/01 which is in VZ4240.3
+
+Twister Gas Services, LLC
+This is more complicated.  We terminated VL2515.1 and Y05186.2 totally.  We partially terminated VN4969.1 (Oct-01 & Nov-01 only), VU4647.1 (Oct-01 thru Dec-01 only), and Y05186.1 (Oct-01 thru Dec-01 only).  They were terminated on 9/24/01 and they were paid $116,700 on 9/26/01 which is in Y05186.7
+
+I sent a fax to 713-646-2495 of the Termination Agreement they have for a prior deal.  They want one similar to this for these two deals.  Please call if you have any questions.  I appreciate your help.
+
+DG
+3-9573 
+
+I leave Thurs morning and return Friday night.  I don't know why I typed Friday.
+
+DG
+
+You're in OK on Friday, so you can't make lunch Thursday?
+
+                    Darron.C.Giron
+Great, just as I say my schedule is open, it closes.  I will be in the
+great state of Oklahoma on Friday, so I will have to cancel.  If I was
+going, it would be Zydeco all the way!
+
+DG
+
+    -----Original Message-----
+   Well, it looks like the 18th is good for everybody, although I may be a
+   little late or have to leave early, depending on when we meet.  Noon
+   works
+   best for me if that is alright with everyone.  I would suggest somewhere
+   around the Bank One or Shell buildings as the most central to all.
+   Restaurants around there include Zydeco, Beck's Prime, a Chinese place
+   in 2
+   Shell, or Luther's.  Let me know your preference.

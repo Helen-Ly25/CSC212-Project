@@ -1,74 +1,76 @@
-Gentlemen, here's the first round.
+I recommend that Scott signs the DASH for Gart Sports for now.
 
-I would like to set up a meeting to go over the outages on TW for 2002. The attached outage report includes the outages I have in the system data base. All the dates are up for discussion, thus the reason for this meeting. If there are any other outages the group is aware of for 2002, this would be a great time to put them on the list. That way we can work on the best plan for 2002. I would like to set up a conference call sometime next week. Maybe Tuesday, Wednesday or Thursday, let me know. If your plans allow you to be Houston would be even better. 
+Roger
 
-Jerry Graves
-713-345-8923
-                                                             << File: 07281alb.xls >>  
+=09Enron Energy Services
+=09
 
-The attached summary will be discussed after the gas control meetings tomorrow  (Tuesday 7/24/2001)
+Roger, I think Valerie tried to fax this to you.  Here's an electronic copy=
+. =20
+Take a look, if you have any questions, please call me.
 
- 
+Thanks,
+Tim
 
- <<Southpoint Gas Model.xls>>
+	Mary Hain@ECT
+	10/25/2000 11:01 AM
+		 
+The attached draft answers the California Municipal Utilities Association 
+complaint that California markets are not workably competitive and therefore 
+FERC should establish cost-based rates.  In its complaint, CMUA argued that 
+the market isn't workably competitive because the prices were higher this 
+summer than in previous years even in hours where demand was no higher.  
+Seabron's paper shows that high prices have resulted from a number of 
+unrelated structural and market design factors and increasing attempts at 
+regulatory intervention.  Our answer is due at FERC tomorrow so please get me 
+your comments ASAP.
 
-Lisa Reichel
-Mgr., Corporate Risk Management
-Calpine Corporation
-700 Louisiana Street, Suite 2700
-Houston, Texas  77002
-713-830-8841 Direct
-713-830-8749 Fax
+Mary:
 
- - Southpoint Gas Model.xls 
+Please find attached a first draft of Enron's response to the CMUA, please
+let us know your comments.
 
-When doing allocation process and we allocate points or groups on the Timely, Evening, or Non-Grid. 
-We allocate with the capacities that are loaded from CAS.  When allocating points or groups that have
-not previously been allocated on any of the previous cycles during ID-1 or ID-2 we need to use the flow rate calculation.
-.
-Example :  Allocations are as follows
+Seabron can be contacted on his cell-phone (617 513 5904) this morning, but
+will be in the office at noon. Alternatively, you could pass on comments to
+me.
 
-The only point to be exempt from this method should be Socal Needles because of their window issue
-Timely:        M/L Thoreau West System                1093.000  (capacity)
-                   I/B Link                                             700.000  (capacity)
-                   Laplata/Ignacio                                  500.000  (capacity)
-                   Socal Needles                                   775.000  (Window)
-Evening:      Same sequence 
-Non-Grid:     Same sequence
+Are you or is one of our staff able to assist us with a reference to the
+claim that hydro water levels were low in California this year?
 
-ID-1or ID-2:  Same sequence shows up to be allocated.  
-                   Since they were previously allocated on the earlier cycles we do not need to right mouse 
-                   click and calculate flow and update capacity based on flow rate.  The only time we should 
-                   have to calculate flow rate is when there is a new point or group shows up that has not been previously
-                   allocated.                   
-             
- The reason for the change is we have recieved more FERC data requests on capacities and scheduled volumes.
-lets try this for a while and see how it is working.
+Best wishes,
 
-The attached scheduled will be discussed at the TW imbalance meeting tomorrow - Tuesday 7/31
+Sabine.
 
- 
-                           
+Sabine Schnittger
+Managing Consultant
+Frontier Economics
+Two Brattle Square
+Cambridge, MA 02138
+Office tel:    (617) 354-0060
+Office fax:   (617) 354-0640
+Mobile:        (617) 480-5992
+Email:   sabine.schnittger@frontier-economics.com
+http://www.frontier-economics.com
 
-Griffith Gas & Electric Schedules for the next 3 days:
+ - 00-10-26-SA-SS draft.doc
 
-1) Monday 7/30 HE 8:00 AM to Tuesday 7/31 HE 7:00 AM
-2) Tuesday 7/31 HE 8:00 AM to Wednesday 8/1 HE 7:00 AM
-3) Wednesday 8/1 HE 8:00 AM to Thursday 8/2 HE 7:00 AM
+I know.  Bummer.  Hey, I'm leaving for Houstong in about 30 minutes.  Could 
+you refresh my memory on what I owe you for the coastal and the acacia and 
+I'll quickly send you a check right now!  Thanks again for the lobster and 
+fun last weekend.  Sorry I didn't get back on Sunday.
 
-(Embedded image moved to file: pic32591.pcx)
-(Embedded image moved to file: pic18762.pcx)
+I cannot believe the Dolphins.....
 
-(Embedded image moved to file: pic01655.pcx)
- - pic32591.pcx 
- - pic18762.pcx 
- - pic01655.pcx 
+	Nancy Sellers <Nancy.Sellers@RobertMondavi.com>
+	10/25/2000 11:31 AM
+		 
+Nancy 
+(707) 251-4870 (phone) 
+(707) 265-5446 (fax) 
+"Plus je bois, mieux je chante" 
 
-After talking with Ken and our Gas Control it appears we had and operater error, a setpoint was put in at the TW mainline.  The problem
-was corrected and the plant pressure came back.  We think with an open line of communications between the plant and gas control
-we hope to minimize the mistakes.  If any other concerns please call.
-
-Thanks DS  713-853-4299
-
-Please advise why the gas supply to Griffith Energy was shut off on 3 Sep
-01 and what measures we can take to insure this does not repeat.
+Did I respond?  (Life is nuts; I'm losing it.)  Anyway, Peter de Vroede 
+signed my up with him last week (so I'm not sure why I'm still on the list).  
+Anywho, would have been fun.  Sorry I'm already booked.  Had the midterm last 
+nite--wasn't nearly as bad as I thought it would be, though I'm sure I made 
+about a thousand dumb little mistakes.

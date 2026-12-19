@@ -1,80 +1,87 @@
-This is a post only mailing from Southwest Airlines.
-Please do not attempt to respond to this message.
+US Styrene FOB Physical Forward
 
-Copyright 2000 Southwest Airlines Co. All Rights Reserved.
+Please respond by Monday, April 2.
 
----
-You are currently subscribed to special-offers1 as: [sshackl@ect.enron.com]
-To unsubscribe, send email to 
-leave-special-offers1-97904730L@mail.southwest.com
-or unsubscribe anytime at http://www.southwest.com/email 
+Thank you.
 
-Tanya:  the Morgan lawyer called about putting ISDA Master Agreements in 
-place with the following Enron entities:
+Chris Walker
+03/29/2001 02:28 PM
+Your approval is needed for the following new product type in Datamanager. =
+=20
+Please see the steps for approval below.
 
-Enron Canada Corp.
-She indicated that guaranties were all about to expire in June.
-All of Morgan's commodity business is being centralized in the above Morgan 
-entity.
-Please let me know how you are going to handle this in case Beth Ng calls me 
-back.  Thanks.  Sara
+Thanks,
 
-Gosh, I guessed right!!!!
+CW
+3-7533
 
-Kaye Ellis
-04/18/2000 01:51 PM
-Jeff Sorenson would like the meeting on May 12 to be from 11:30a to 1p.
+US PlasticRGC3 Phy Fwd
 
-Mark:  I know that David Minns has been sending copies of executed agreements 
-to Alan.  These include ISDA Master Agreements and brokerage (futures) 
-agreements executed in the name of Enron Australia Finance Pty. Ltd.  We need 
-to incorporate these agreements into Lotus Notes and David Minns needs to 
-have access to our database.  Do you want to speak with Alan or should I?  
-Also, on a related issue, do we need to keep copies of the ECTRIC Master 
-Agreements in Houston?  Would this be necessary in an emergency situation?  
-Thanks.  Sara
+A Transaction with Enron Petrochemicals Company, a division of Enron Liquid=
+=20
+Fuels, Inc., under which the Seller shall sell and the Buyer shall purchase=
+,=20
+at the Delivery Location specified below and at the specified=20
+quantity/tolerance, quality and price, a stream of  refinery grade=20
+propylene.  The stream shall include: refinery grade propylene with minimum=
+=20
+purity 65% propylene, a maximum of 2% butanes and heavier, a maximum of 1%=
+=20
+ethanes and lighter, a maximum of 10 ppm of sulfur, 1 copper strip test, wi=
+th=20
+propane as the remaining balance (the =01&Stream=018). The quantity shall b=
+e the=20
+volume submitted by Counterparty via the Website.
 
-fyi
-Carol St Clair
-04/18/2000 12:00 PM
-Sara and Tana:
-FYI.  I can't recall if I had already sent this to you.
-Carol
-Suzanne Adams
-04/13/2000 12:05 PM
-All reserved from 11:30 a.m.-2:00 p.m.
+The term of the Transaction shall correspond to the date(s) set forth in th=
+e=20
+Product description on the Website.
 
-May 5: 30C2
-May 12: 30C2
-May 24: 46C1
-June 16: 30C2
+The transaction is for delivery via scheduled pipeline to Dynegy Storage,=
+=20
+Mont Belvieu, Texas.  Title to and risk of loss of the product shall pass t=
+o=20
+Buyer when the product enters the receiving inlet valve of the storage well=
+. =20
+The price  shall be determined as follows: (a) the price for contained=20
+Propylene shall be the price submitted by Counterparty via the Website, and=
+=20
+(b) the price for all other components shall be the 'Avg' price for Liquefi=
+ed=20
+Propane Gas published in the table entitled 'Mont Belvieu Spot Gas Liquids=
+=20
+Prices' under the heading 'Non-TET Propane:  Any Current Month in the issue=
+=20
+of Oil Price Information Service ('OPIS') that reports prices effective for=
+=20
+each month during the term of the Transaction.
 
-Please let me know how many people will be attending each meeting so I can 
-order lunch.  
+The price is quoted in cents (US) per unit of measure which will be the=20
+Contractual Currency.  The volume quoted on the Website is in barrels for t=
+he=20
+entire Stream.
 
-Carol St Clair
-04/13/2000 11:48 AM
-Suzanne:
-Just wanted to confirm before we sent out any invitations that we have the 
-following rooms reserved:
+The unit of measure against which the price is quoted for the entire Stream=
+=20
+shall be as follows: (a) contained propylene shall be quoted in cents per=
+=20
+pound (lb) and (b) all other components shall be quoted in cents per gallon=
+=20
+(gal) as specified in the OPIS publication described above.
 
-Friday, May 5th 11:30-2  30th floor
-Friday May 12th 11:30-2  30th Floor
-Wednesday May 24th 11:30-2  Which room did we get?
-Friday, June 16th 11:30-2 30th Floor
+STEPS FOR APPROVAL:
 
-Carol
-
-Susan:  You were going to verify whether the ABN AMRO futures agreement 
-should be executed by Enron Australia Finance Pty. Ltd. (or ENA with Shane 
-acting pursuant to the Services Agreement).  Please let me know so that 
-either David or I can move forward on the futures agreement.  Thanks.  Sara 
-Shari Stack
-04/18/2000 09:11 AM
-FYI  .. . . .
-David Minns@ENRON_DEVELOPMENT
-04/18/2000 12:22 AM
-I've checked my notes and spoken to Heidi and it appears the delay was 
-settling the mark up (107.5%) in the Agreement. Heidi believes that this 
-figure can be reduced to 100% (which is current practice). If everyone is 
-agreeable I will arrange execution.
+click the  START button=20
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD=20
+click the Enron Online Production Cluster "START" button =20
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up=20
+TO APPROVE:  Right mouse click on "Approved"

@@ -1,74 +1,78 @@
-IF-MONCHY: Map to NG and OMICRON_5
+Talk to you soon,
+Sue
 
-IF-NGPL/OK-NW: Map to and OMICRON_11
+   
 
-NGPL-IOWA-ILLIN:  Map to NG and OMICROM_11
+I liked that-- and I deinitely agree!  I have done about half of those
+things...  Not too bad for a spoiled brat.
 
-Let me know when it is done...............
+Are you leaving for San Diego tomorrow?  I am coming in town tomorrow, but I
+bet I am going to miss you.
 
-Thanks
+-Corey
 
-Bharat
+>
+>
 
-thanks.  FYI - we will have a pretty big book move for you around lunch tomorrow and need it before 3:30 if possible.  We will be moving third party financial deals(ENA is the Enron counterparty) from NG-PRICE to ENA-FT-WC-SJ.  I will get you the list before lunch tomorrow, just thought you could get started on the script.  Thanks again.
-PL
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
 
-Deal moves has been completed and retranslated.
+sure....i don't have a phone, hence no message
 
-Cecilia
+did you get my message, i left it on your voice mail.  I had a doctors appt, at sat more longer than i was treated.  i just got in,  would you like to meet now?
 
-1. move to the appropriate book based on the logic - Canadian deal needs to go to CAD
-2. should only have to change deals from NG-Price to bankruptcy (deals are not in any other book)
-3. The Canadian logic deals will probably be in GJ and the US logic should be in NG
-4. Financial only
-5. Cutoff date 1/1/2002
+Thanks Kathy...
 
-These are interbook deals and I need to confirm the following:
+Would you mind letting me know when I have access to the curve validation file in the O:// drive, or if there's anything I need to do to secure those rights.  Currently we are actually trying to track down who has the broker quotes.  Chance Rabon has said he will do some research and I've contacted some of the traders from the West Desk who were in charge of collecting that information.
 
-1. Which Bankruptcy book you want to move the deals to? BANKRUPTCY (166660) or BANKRUPTCY-CAD (166762)?
-2. Change the counterparty of the deals associated with FT-CAND-TERMIN (166764) or FT-CAND-GONE-PR (166767) from NG-PRICE(11360), ENA-FT-WT-SOCAL(108201), ENA-WT-CAL(105544) to Bankruptcy (166660 or 166762)?
-3. Should we should NGGJ as the commodity instead of NG?
-4. Financial deals only
-5. Cutoff date 1-jan-2002
+Susan
 
-Those two counterparties could be currently  in NG-Price, ENA-WT-Socal, or ENA-WT-Cal, not just NG-Price.
+FYI - Below are procedures for populating the curve validation templates.  All templates have now been loaded with curve information and are now ready for the broker quotes.  Could you please also keep me informed of where you stand in the process of completing these.
 
-Thanks
+Thanks, 
 
-Please move the following book to book trades with Canada from NG-Price to Bankruptcy:
-FT-Cand-Termin
-Ft-Cand-Gone-PR
+Kathy Kelly
 
-Pleae let me know when this is done, we are waiting to calc today on this.  Thanks.
-PL
+All,
 
-we will have to take the PMA, it looks like a deal entry error.
-PL
+Attached is the preliminary draft of the Natural Gas procedures for Trader actions in populating the template.
 
-Phillip
+Kathy, I'm getting this to you as a heads-up.  There are specific actions the traders need to take in order to populate the templates accurately.  Please share this info. with them; they shouldn't wait on us for the final copy.
 
-Melba and I just noticed there are two lone liquidations for Texex Energy Partners Ltd for August 2001 production that are linked to Sitara deals that say they are for August 2002.  Which year is correct?
+ << File: Curve Validation memo - Trader procedures.doc >> 
 
-Sitara 848155	August 2002	Tagg VG6573.1	August 2001
-Sitara 848158	August 2002	Tagg VG6577.1	August 2001
+Did you happen to save any of the written copies of the quotes?
 
-The exposure on these two liquidations together would be $67,911	expense to the desk.
+Hey Tobin,
 
-Let me know what we should do.
+Just wanted to check and see how you're doing these days.  I was offered a job with Cascade Natural Gas in Seattle this past week.  The salary is okay and the location is, of course, desirable but I'm just not completely sure about the job.  I have a while to make the decision.  They wanted an answer today, but I played hard-ball and told them I had to have more time (so silly, but it's very hard for me to do).  In the meantime, I'm exploring every contact I can come up with.  Anyways, you never got back to me and gave me any sort of idea about what your plans are post-school.  I'm very curious to know what you're thinking on that front.  Drop me a line when you get a chance.
 
-Thanks
-Cathy
+Susan
 
-thanks.
+Could you shoot me an email when you get a chance...I was hoping to ask you a few questions about the west curves that Keith Holst was in charge of collecting.
 
-Hi Nilay,
-Did you gets these taken care off?
+Thanks,
+Susan
 
-The traders VaR is still not coming in correctly.  Let me know ASAP..........
+Keith....could you make this request?
 
-Thanks
+Susan,
 
-Bharat
+I don't know if this will help, but if Keith could ask Roberto if this can be retrieved, perhaps he'll have better luck than I did yesterday.
 
-Hi Nilay,
-The curves below have not been mapped.  It's causing a problem with a traders VaR.
+Thanks,
+
+Kathy
+
+Ed,
+
+To recover email, the person will need to submit a request to Roberto DeLeon in IT Security.  It will probably require the approval of that persons supervisor, Phillip Allen in this case.  I believe the access will be temporary, and it may be monitored.
+
+Keith should be able to work through this process directly with Roberto.
+
+Thanks, d.n.
+
+Dave/John, 
+Would you guys please see the attached note below related to email mailbox contents being "destroyed" and not recoverable.  Please contact Kathy Kelly to discuss.  I want to make sure that we can not recover before we give up.  If you have any questions, please ask.
+Regards,
+Ed

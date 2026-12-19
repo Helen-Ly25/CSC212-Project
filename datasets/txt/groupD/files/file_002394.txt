@@ -1,79 +1,74 @@
+I had to leave early yesterday, but I was able to get in touch with John to
+follow-up with your page.  See response below and feel free to provide a
+specific example for us to research.  Thanks
+
+Keoni Almeida
+California Independent System Operator
+phone: 916/608-7053
+pager:  916/814-7352
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+
+Pamela,
+	Where do you get the numbers for the EEMC tab? Here are the stages of the process that I currently know about:
+	
+		1) EES sends the schedule  file to the EPMI server
+		2) Calf. schedulers pull EES schedules into their portfolio and submit the information to the ISO.
+		3) ISO sends back Day Ahead Finals (Changes could occur with EES original schedule)
+		4) ISO Sends back Hour Ahead Finals (Changes could occur with EES schedule from the Day Ahead Market)
+
+	As you can see, there is quite a few places that changes can occur to an EES schedule in the course of a day. So I am trying to follow the information flow on both the EES side and the EPMI side. If the only schedule you see is the one that is originally sent to the  EPMI server, then I can see where we have the potential to have many unexplained variances. If this is the case, this may be nothing more than providing you with the incremental information that is provided by the ISO during the course of a given day. Just update me on your process flow, and I will keep this issue moving along until completion.
+
+								Thanks
+								  Chris
+
+Chris,  the spreadsheet below contains the HA_Finals that you send to me(EPMI) as well as the scheduled volumes sent from the scheduling group(EES).  The volumes on the EPMI tab is inconsistent with the EEMC tab.  Please review the variance sheet tab which will denote the days, zone and hours where the difference occur.    I am assuming the EPMI numbers are incorrect because of the hour by hour consistency on the EEMC  spreadsheet.  However,  this assumption could be incorrect.   Again, please review and let me know. 
+
 Thanks,
-Wade
 
-Wade:
-
-I hope things are going well for you.  It was good to see you the other day.  
-I'm not even sure where you are right now, but I imagine that you are 
-checking your e-mail, wherever you are.  I was hoping you could give us a 
-little guidance on tracking down some Indian legal issues -- perhaps a 
-reference to someone that could assist us.
-
-Clickpaper.com is Enron's electronic  trading marketplace for pulp, paper and 
-lumber products (including derivative products).  It is modeled after 
-EnronOnline, but specializes in these commodities.  The team is in the 
-process of registering customers around the world to access and trade on the 
-Clickpaper website;  in keeping with the EOL business model, Clickpaper 
-enters into access and trading agreements with every customer that govern 
-their use of and trading on the site.
-
-Those access and trading agreements are "jurisdiction specific" -- customized 
-for the particular country in which the customer accessing the site is based 
--- in order to deal with jurisdiction-specific legal issues associated with 
-accessing, or contracting via, the internet, financial trading, regulatory 
-issues, etc.   
-
-The team has identified India as having a large number of potential 
-customers, and is attending a trade show in New Delhi in early December, and 
-they would like to be able to sign customers up at that trade show, or at the 
-very least arrange to give them access to the site.  We therefore need to 
-consult with legal counsel in India to identify any issues and prepare an 
-apporpriate access and trading agreement.  EnronOnline has developed a due 
-diligence checklist which is very helpful in describing our business model 
-and raising specific legal issues that we are likely to encounter.
-
-Could you refer me to in-house counsel or an outside firm that could assist 
-us with this project on an expedited basis (isn't that always the case 
-here)?  I would really appreciate any help you could give to us.
-
-To the other  recipients of this message  -- I know that there are several 
-people working on this project -- if you already have this project underway, 
-please let Wade and I know so we aren't duplicating  your efforts.  Thanks. 
-
-        
+Pam
  
 
-Travis McCullough
+<Embedded StdOleLink>
 
-Congratulations on your new roles!  I look forward to congratulating you in 
-person.  All the best,  Jim
+ 
 
-Sent by: Enron Europe General Announcement@ECT
-As a continuation of the integration of Enron Metals into Enron Europe we are 
-pleased to announce the following organisational changes which become 
-effective immediately.
+	
 
-Tom McKeever, presently Chairman of Enron Metals will move into the role of 
-Vice Chairman Enron Europe reporting directly to John Sherriff and Michael 
-Brown.  Tom will focus on developing our key senior business relationships 
-across all of Enron Europe.
+ 
 
-Joe Gold will become President of Enron Metals responsible for the entire 
-organization.  We will announce Joe's replacement for managing our trading 
-and origination efforts on the Continent in the near future.
+Joy Werner@ENRON
+04/10/2001 08:29 AM
+wonderful, thank you Chris!!
 
-Michael Farmer and Michael Hutchinson will continue in their roles managing 
-the Metals's Merchanting and Financial Trading businesses respectively.
+   
 
-Please join us in congratulating Tom and Joe on their new roles.
+I will have these numbers to you by close of business today.
 
-From the Enron Europe Office of the Chairman
+			Chris
 
-Kelly, this is fine.  Jim
+Joy Werner@ENRON
+04/09/2001 06:51 AM
+Hi Chris,
+I just wanted make sure that we areon track to get the figures tomorrow for the 1st quarter.
+Please let me know if you have any questions. 
+Thank you
+Joy
+Joy Werner
+04/02/2001 01:36 PM
+ HI Chris,
+We need to get the California ISO numbers for the 1st qtr. 2001 in the same format as you have prepared in the past (See example below), by April 10th, 2001.  
+Please give me a call if you have any questions.  
+Thank you
+Joy
+713.345.8674
 
-Kelly Johnson
-11/29/2000 08:20 AM
-Mr. Derrick, the next meeting of the Enron Corp. Board of Directors will be 
-held on December 12th. Please review the list of Officers for your 
-department. If you approve as writtten, please let us know no later December 
-4th. Thanks, Kelly
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+
+Pamela,
+	I understand that you are getting your information from the schedulers, my question is at what point in the process. Is this the info that is originally sent to the server with no updates? If so, then we are going to keep having variances until we get you more up to date information. I know that the Calf. schedulers send a new file to EES after the close of the Day Ahead Mrkt, yet I don't see these updated numbers reflected in the schedules that you sent me. Find out from your schedulers if this is the original schedule that is sent to us on the server, and if so, are they updating the file after the changes in the Day-Ahead Mrkt. I want to make sure that you and I are chasing true variances and not timing variances.
+						
+						Thanks
+						  Chris

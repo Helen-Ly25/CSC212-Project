@@ -1,74 +1,107 @@
-Sorry!
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>436</OMNICalendarEntryID>
+        <OMNICreatedDate>2/27/2001 9:19:46 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/27/2001 09:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg.w /Melodick & David Oxley reg. Richard Hrabal rm 3302</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:00:00 AM-02/28/2001 11:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/27/2001 09:22:06 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Marie
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>437</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:26:57 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 12:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 12:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Future Web Site Recommendation w/Lloyd Will (your office)</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:30:00 AM-02/28/2001 12:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:27:40 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-So what was her beef if the copies were for our people?  
-
-I had my first know down drag out with our friend CLH.  We closed a Qwest deal last week (Monday 7:00 am, of course she was here all weekend working on it).  Anyway, everyone was needing copies of the closing documents and they were all over me for them.  So on Wednesday mid morning I went into her office and had Tim make copies.  She came back from a meeting and as she was passing by I mentioned it to her and she lost it - Big Time! Everyone wanted to hide, I motioned for her to go into her office because she was making a scene and I shut the door.  She kept going on and on and said that I should have went and got her out of her meeting (yeah right) instead of taking them off of her desk and to never ever take anything off of her desk again. What a piece of work!
-
-Robin L. Hill
-Legal Specialist
-Enron Broadband Services, Inc.
-1400 Smith St., Suite 4550b
-Houston, Texas 77002
-713-853-3255
-713-646-8537 fax
-
-Oh, please!  The exhibits should have been organized and conformed prior to execution.
-
-She hadn't organized and conformed the exhibits to her specifications. 
-
-Robin L. Hill
-Legal Specialist
-Enron Broadband Services, Inc.
-1400 Smith St., Suite 4550b
-Houston, Texas 77002
-713-853-3255
-713-646-8537 fax
-
-So what was her beef if the copies were for our people?  
-
-I had my first know down drag out with our friend CLH.  We closed a Qwest deal last week (Monday 7:00 am, of course she was here all weekend working on it).  Anyway, everyone was needing copies of the closing documents and they were all over me for them.  So on Wednesday mid morning I went into her office and had Tim make copies.  She came back from a meeting and as she was passing by I mentioned it to her and she lost it - Big Time! Everyone wanted to hide, I motioned for her to go into her office because she was making a scene and I shut the door.  She kept going on and on and said that I should have went and got her out of her meeting (yeah right) instead of taking them off of her desk and to never ever take anything off of her desk again. What a piece of work!
-
-Robin L. Hill
-Legal Specialist
-Enron Broadband Services, Inc.
-1400 Smith St., Suite 4550b
-Houston, Texas 77002
-713-853-3255
-713-646-8537 fax
-
-Hi, Derek!
-
-Any word on where we stand on this master agreement?
-
-Hope all is well.
-
-Marie
-
-Another follow-up message re status of execution of master agreement.  Please advise.
-
-Thanks!
-
-Marie Heard
-Senior Legal Specialist
-Mr. Boytinck:
-
-I am sending this e-mail to check on the status of the Master Agreement for Garden City Plaza Ltd. that was forwarded to you for execution.  It would be appreciated if you would let me know the status.
-
-Thank you!
-
-Marie Heard
-Senior Legal Specialist
-
-Hi, Tracy!
-
-Where do we stand on Allegheny?  We really would like to finalize this master ASAP.
-
-Thanks!
-
-Marie
-
-No, you can do power.
-
-Marie,=20
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>438</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:27:51 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 01:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 02:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 01:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Northeast Mid -Mkt Off-Site rm 47c2</OMNISubject>
+        <OMNIStartDate>02/28/2001 01:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 01:30:00 PM-02/28/2001 02:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:28:35 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

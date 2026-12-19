@@ -1,76 +1,75 @@
-What's going on?  I haven't heard from you in awhile.  Laura indicated to me 
-that she was able to do something with the analyst program to hopefully solve 
-your cost of living issue.  We would still love to have you in Chicago.  Let 
-me know what you are thinking.
+FYI.  Probably too early for you guys.
 
-You may have told Laura, but I haven't spoken to her much in the last couple 
-of weeks and we were all wondering up here in Chicago.
+Jim
 
-Richard
+A California meeting is scheduled for Thursday, October 11 at 9 a.m.  For those who need to dial in, the no. is as follows:
 
-Kathy,
+	1-800-991-9019; passcode: 7827970
 
-I am attaching a revised P&L by Trader.  I moved the Term_GD p&l from Lambie 
-to McKay.  We are, however, still off $35,000 on McKay.  It looks like the 
-file got updated after we pulled in the final Feb. p&l.  Since we've already 
-reported Feb, I can't restate something that would change the total p&l.  An 
-adjustment will just need to be made in March to correct the Feb. variance.  
+EB872 is reserved for this meeting.
 
-Robin
+Jim Steffes - if there is anyone else who you feel needs to be in this meeting, please feel free to invite.
 
-Kathy Reeves
-03/06/2001 06:48 PM
-Robin,
-I have a couple of differences for February. Could you please take a look at 
-them. Kathy
+Attendees:
+Dave Delainey
+Janet Dietrich
+Vicki Sharp
+Mike Smith
+Andy Wu
+Bob Williams
+Jeremy Blachman
+Lamar Frazier
+Sean Holmes
+Jim Steffes
 
-Robin Rodrigue
-03/06/2001 02:51 PM
-Here's the final Feb. file.  
+Not that I know?
 
-Let me know if you need anything else.  
-Robin
+Jim
 
-Kathy Reeves
-03/06/2001 03:43 PM
-Robin, Would you be able to send me the file for Feb 28th.
-Kathy
+Jim:  Is Chris talking about Peter Esposito?  Lisa
 
-Robin Rodrigue
-03/05/2001 10:12 AM
-Here you go.  This is the P&L we reported as of 3/2/01.
+Today at a hearing a Dynegy lobbyist was grossing about Enron's FERC filing on an LNG issue.  He was not happy.  Steffes asked him to call you.  Head's up!
 
-Let me know if you have any questions.
-Robin
-
-Kathy Reeves
-03/02/2001 11:17 AM
-Robin,
-Could you please send me Canada's p&L that you are reporting.  The same file 
-that you sent last month is fine.  This is what our income should be.
-Kathy
-
-Susan/Nancy,
-
-Please move the following books from J_ARNOLD to M_MAGGI portfolio:
-
- NG-ERMS-XL-PRC
- NG-EXOTIC-PRC
-
+David --
+ 
+My thoughts.
+ 
+I would change the section "Reliability" to "Operations".  The Current framework is Non-standardized;  Poor Seams Interface
+ 
+Under Access to Transmission I would change it to say that "Not all Users on the System take service in a non-discriminatory manner."  Utilities can't discriminate versus like users.
+ 
+Under Generation - I would change "optional" to Optimal.
+ 
+I don't also understand the 99%.  Easier to say 100%*   * - Public Power recipricoity issues.
+ 
 Thanks,
-Robin
+ 
+Jim
 
-EFF_DT PORTFOLIO_ID DOWN95
-2/21/01  MANAGEMENT-COAL 0
-2/21/01  MANAGEMENT-CRD 0
-2/21/01  MANAGEMENT-GAS 251,274
-2/21/01  MANAGEMENT-PWR 174,714
-2/21/01  AGG-MANAGEMENT 378,904
+David, some suggestions (I cannot write directly on your presentation for some reason, so please call me at 713-301-3421 if you have questions.)
+ 
+Add "real time" price
+Add costs and "risk premiums"
+Add Generation "and Transmission"
+Add lack of "valid" grid information
+Change the benefits to "Better ability for customers to utilize numerous energy products, including forward hedging tools and demand side management."  [[Which Enron sells!]]
+ 
+Change Market to "Wholesale Market"  open
+ 
+Also, why do you say 99% open after RTOs?  Is this due to publics that don't participate?  If so, then maybe say "100% open to the extent that non-jurisdictional entities, such as federal power agencies and state power authorities, participate"  or name some examples, such as TVA and BPA.  
 
-I will be starting in the Chicago office on March 12th.  My move date is 
-March 8th.  
+ 
 
-Let me know if you need anything else.
+ 
 
-Thanks for your help,
-Robin
+ 
+
+ 
+
+Please find the latest draft of the RTO slide for inclusion in next week's 3Q Analyst Conference Pitchbook. Greg Whalley will be presenting the Wholesale Section which will include a brief RTO's discussion.
+
+Please take a minute and review and let me know if you have any comments/concerns with the wording. 
+
+Kind Regards. 
+
+Untitled Attachment

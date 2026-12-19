@@ -1,77 +1,74 @@
-Carolyn M. Campbell
-King & Spalding 
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
- 
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-                    Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended 
-exclusively for the individual or entity to which it is addressed.  This 
-communication may contain information that is proprietary, privileged or 
-confidential or otherwise legally exempt from disclosure.  If you are not the 
-named addressee, you are not authorized to read, print, retain, copy or 
-disseminate this message or any part of it.  If you have received this 
-message in error, please notify the sender immediately by e-mail and delete 
-all copies of the message.
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-This is the first of two emails I'm sending you.  Lee revised the Salmon 
-contract you did, and now it needs to be "unrevised" in these ways.
+Thanks.
 
-Kay
-Kay:
+John,
 
-I'm on the phone with Lee and he agrees that we need to put the stabilizer
-back in.
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-This will change the various amounts, I think, as follows:
+Joe Capasso
 
-Unit Liability Amount:  14,103,675
-Maximum Liability Amount:  56,414,700
-Purchase Amount:  50,785,900
+Madup,
 
-The rest of the document is okay.  We are still waiting for the lender docs
-back but don't expect any show stoppers.  Lee will be back in the office
-tomorrow and can sign documents (if the agreements are okay), and date
-effective today if that is a requirement for Enron.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-Otherwise, we'll wait for your instructions.
+I will categorize the list based on Priority 1, 2 & 3.
 
-Kent
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-Me again.
+Priority 1A:
 
-Here's the version I referenced in my earlier email.  I believe we need to
-restore the stabilizer stuff, but I wanted to get agreement.
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
+
+Priority1B:
+
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
+
+Priority1C:
+
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
+
+Priority2A:
+
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
+
+Priority2B:
+
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
+
+Proirity3A:
+
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
+
+Priority3B:
+
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
+
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
 
 Thanks,
-
-Kay
-
-lee.johnson@ps.ge.com on 04/09/2001 05:55:57 PM
-
-Kent/Kay-
-
-I've redline the Salmon contract for Exhibits A and B, Purchase Amount,
-Maximum Liability Amount, and Unit Liability Amount.  The Power System
-Stabilizer has been struck from scope, because I can recall Bill Williams
-advising that LV would need them, Delta/Salmon would not.  That's consitent
-with the other units going to CA (w/ Intergen).
-
-Regards,
-
-Lee <<Comparison of Versions 2 to 3 of Salmon Energy
-Agreement_ljredline040901.DOC>>
-
-(See attached file: Comparison of Versions 2 to 3 of Salmon Energy
-Agreement_ljredline040901.DOC)
-
-2nd of 2.
-lee.johnson@ps.ge.com on 04/09/2001 05:55:57 PM
-Kent/Kay-
-
-I've redline the Salmon contract for Exhibits A and B, Purchase Amount,
-Maximum Liability Amount, and Unit Liability Amount.  The Power System
-Stabilizer has been struck from scope, because I can recall Bill Williams
-advising that LV would need them, Delta/Salmon would not.  That's consitent
-with the other units going to CA (w/ Intergen).
+Joe Capasso

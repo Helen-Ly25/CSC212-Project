@@ -1,75 +1,78 @@
-Thanks.  Looks like I'm going nonetheless---things I can do up there.
-
-	Joseph Alamo
-	07/31/2001 03:28 PM
-		 
-I take it you are no longer going to Portland? I need to cancel your tickets 
-then. Would you let me know?
 Thanks,
-Joseph
-Dear All,
+JForney
+3/7160
 
-As a result of the recent volume of activity in Washington DC, with mediation 
-proceedings, refund discussions and the need for key members of our team that 
-need to attend these meetings, it has been decided to re-schedule the meeting 
-of the Western Government Affairs group to Wednesday, September 12, in 
-Portland, 10AM-5PM.
+Johnny,
+I just received this from Lloyd.   I dont want to cause any double coverage by HR, so you might want to check with Kim.
+Thanks!
+Talk to Kim she is running with this now I think.
 
-For those of you who had planned on attending, I am sorry to cause you this 
-inconvenience.  Hopefully for those of you who wanted to attend, but 
-couldn't, this will offer you the opportunity to participate on September 12.
+I dropped George and Sanjay a quick note last night that Kim was working on the offer and hopefully this week they would see something.
 
-Due to the volatility of policy related issues in our region, I would expect 
-there may be some modifications to our current agenda below.  As these 
-changes occur I will communicate this information to you.
+Thanks.
 
-Any questions or concerns, please contact me.
+Johnny,
+What is the status of George?   I think that you have been speaking with Lloyd Will concerning bringing him over from EES.   George is inquiring about his status and wants to know whether he should mention anything to EES.    I would think not, at this time.
+Lloyd is out of town until Monday,  so I am trying to follow up on his behalf.
 
-Kind Regards,
+Thanks,
+JForney
+3/7160
 
-Dave
+Mark,
+I called earlier today and left a lengthy phone message........sorry about that - we had a trading issue in the middle of my conversation with you.
 
-   
+Anyway,  I received the following question from some of our Retail folks. 
+If you could help answer this question I would really appreciate it.
+Jeff Miller and I are planning to visit Austin next Friday to discuss Settlements.   We look forward to meeting you.
+Are you a golfer?   We may try to play Friday afternoon.
 
-Below is a draft agenda for our planned meeting on Wednesday August 1 in 
-Portland Oregon from 10-5.  Tim Belden will be joining us from11:30-1PM 
-(thanks Debra) and the agenda is taking Tim's time into account.  We will be 
-meeting in the Mt. Hood Room, a working lunch will be provided (thanks 
-Lysa).  
+JForney
+ 
+Peter Maheu
+07/30/2001 12:55 PM
+Example assumptions:
+Market consists entirely of 4 QSEs who have the following schedule-actual variances in a particular hour; A=+50MW; B=+50MW; C=-25MW & D=-25MW.
+Market energy price is $100/MWH.
 
-If you would like to modify the agenda, please send your edits to me.
+Since money paid by C & D is insufficient to fully reimburse A & B (5000+5000-2500-2500=5000), what happens in the settlement?  Do A & B get proportionally less than they otherwise would have gotten?  Or, is there a banking mechanism that builds up in hours where there are overages and is drawn down in hours where there are shortages (such as example above)?
 
-10:00   Meeting called to order - Brief Introductions - All
-10:10   Overview of Western Government Affairs Priorities (Jim or designee?)
-11:00   What are the short-term needs of our Western Commerical Staff? (Alan?
-)
-11:30   Brief Overview of July 12 Rulings and discussion of the potential 
-impacts on the West (Ray/Christi/Sarah? and Group)
-12:30   RTO/ISO Status Update (in alphabetical order)
-  CAISO   (Sue)
-  DSTAR   (Dave)
-  RTO West  (Steve)
-2:00 RTO Strategy discussion "How we move forward and how we should leverage 
-the recent FERC July 12 rulings"     (Group/Jim?)
-3:30 Meetings, RTO's and WSCC - Ranking and Coverage coordination (Group)
-4:30 Northwest OASIS "Enhancements" - Solicitation of Trader Comments (Dave)  
-(Note, Alan, can you please ask Diana,   Sean and Bill Williams III to see if 
-they can schedule time to attend?)
+<Embedded StdOleLink>
+<Embedded Picture (Device Independent Bitmap)>
 
-While developing this agenda from everyone's input I was thinking that NERC 
-is beginning to assert more and more influence (good or bad) on the entire 
-industry.  I would like to know if our group feels it would be useful to 
-invite either Charles Yeung or Andy Rodriquez to our meeting to overview NERC 
-activities and or Electronic Scheduling?
+Here you go:
 
-Also, if Steve Hall has any legal or contract issues he'd like to discuss 
-during our meeting I'll be happy to add time for that.
+There is no banking mechanism.    If A&B are net long,  they receive the balancing energy price for all of their mw's.   If C & D are short,   then their short position is covered by the Ercot ISO;    C & D are charged the balancing energy price plus replacement reserve /mw.
 
-Again, as noted above this is a draft and as you can see I have 
-un-democratically nominated (suggested) folks for leading various 
-discussions.  Any comments or confirmations of commitment to lead an agenda 
-item would be greatly appreciated.  Thanks for everyone's input.
+If the money, at the end of the day,   is insufficient to pay A&B,  then this full cost will be allocated on a load share ratio basis.     This charge will be allocated under the UFE (unaccounted for energy) charge type.      
+If C & D serve load,  then they will share the expense of paying for the balancing energy price to A & B.      A & B escapes this expense allocation, as they do not serve load.
 
-Kind Regards,
+JForney
 
-Dave
+ 
+Peter Maheu
+07/30/2001 12:55 PM
+Example assumptions:
+Market consists entirely of 4 QSEs who have the following schedule-actual variances in a particular hour; A=+50MW; B=+50MW; C=-25MW & D=-25MW.
+Market energy price is $100/MWH.
+
+Since money paid by C & D is insufficient to fully reimburse A & B (5000+5000-2500-2500=5000), what happens in the settlement?  Do A & B get proportionally less than they otherwise would have gotten?  Or, is there a banking mechanism that builds up in hours where there are overages and is drawn down in hours where there are shortages (such as example above)?
+
+<Embedded Picture (Device Independent Bitmap)>
+
+Kim,
+Keenon has been recommended to Doug as a possiblity in RT.   I think our roster has been filled out,  however,  I had promised this guy an interview before I knew that Lloyd had lifted some people.
+Can we schedule an interview with Keenon,  as I think that he is a strong prospect.
+
+I will send you a copy of his resume via office mail.     He can be reached at 713-410-2255.
+
+Please let me know what you think.
+
+Thanks,
+JForney
+
+Doug,
+I am planning on attending this settlements deal;  we plan on meeting Mark Patterson there.
+JMF
+[Forney, John M.] I am planning on attending  -----Original Message-----
+Thresa--I plan to attend this meeting...Let me know if you're going, as well.

@@ -1,76 +1,76 @@
-Please open this excel file and input the rents and names due for this week.  
-Then email the file back.
+Thanks, I know I've been a pest to you today!
 
-Open the "utility" spreadsheet and try to complete the analysis of whether it 
-is better to be a small commercial or a medium commercial (LP-1).
-You will need to get the usage for that meter for the last 12 months.  If we 
-have one year of data, we can tell which will be cheaper.  Use the rates 
-described in the spreadsheet.  This is a great chance for you to practice 
-excel.
+	Shari Stack
+	03/06/2001 02:45 PM
+		
+they can do both buy & sales in the east & west. 
 
-Mac,
+S. 
 
- Thanks for the research report on EOG.  Here are my observations:
+	Tana Jones
+	03/06/2001 02:33 PM
+		 
+This counterparty came thru on 2/28/01 list.  I checked my database and we 
+had them open for power sales only on the pre-approval list.  When I checked 
+Profile Manager, it had them open for east & west power, transact on BOTH the 
+bid and offer.  Do you still want them to do power sales only?  Both east & 
+west?
 
-  Gas Sales 916,000/day x 365 days = 334,340,000/year
-  
-  Estimated Gas Prices $985,721,000/334,340,000= $2.95/mcf
+Is there any reason why this counterparty has transact on NL power?  I cannot 
+believe they have a power marketing license there?
 
-  Actual gas prices are around $1.00/mcf higher and rising. 
+Profile Manager also has this counterparty on transact for other European 
+financial products.  Are we really trading those products, because I don't 
+think we should be ...?
 
-   Recalc of EPS with more accurate gas prices:
-  (334,340,000 mct X $1/mcf)/116,897,000 shares outst = $2.86 additional EPS 
-X 12 P/E multiple = $34 a share
+	Walter Guidroz/ENRON@enronXgate
+	03/06/2001 05:42 PM
+		 
+Please see attached.
 
- That is just a back of the envelope valuation based on gas prices.  I think 
-crude price are undervalued by the tune of $10/share.
+Taffy,
 
- Current price 37
- Nat. Gas 34
- Crude  10
+Can you help Angela with this.  Thanks.
+	Angela McCulloch
+	03/07/2001 10:33 AM
+		 
+Hi Tana, when I spoke to you last week regarding the FedEx bill charged to 
+one of our customer (Lake Side Packers) you gave the company number which is 
+great then you gave me a billing code.  Accounting has come back to me 
+indicating that they need a cost centre.  The billing code number apparently 
+does not mean anything to them.  Can you please forward me the cost centre to 
+which this FedEx bill should be charged to.  Thank you in advance for your 
+help.
 
- Total  81
+Angela 
 
- 
- Can you take a look at these numbers and play devil's advocate?  To me this 
-looks like the best stock to own Also can you send me a report on Calpine, 
-Tosco, and SLB?
+This link should get you access to our Financial Trading, or "Master Swap 
+Agreement" database.  This database lists all the master swap agreements we 
+have in place or have drafted in the US, London, Singapore, Japan, South 
+America, etc..  It is a very good resource to use when preparing 
+confirmations.  This database is available to all Enron employees, so feel 
+free to send this link to any London employees you think might find it 
+helpful.  There are certain comments concerning the status of masters under 
+negotiation that are only available to Legal and Credit employees because of 
+legal-client confidentiality concerns.  Any member of your legal team should 
+be able to look at those comments to determine if there is active/close 
+negotiation on a master, or if a master is being amended, what the amendments 
+might address (sometimes helpful when Houston isn't at work yet!).  
+Frequently there may be more than one master in place for an Enron company, 
+so look at each entry to determine whether the master is limited to a 
+specific finance project or product (unusual, but sometimes).  Also, as I 
+mentioned, not all the US based masters are ISDA Multi-Currency Masters, so 
+look to confirm what type of master we entered into.  If they are not ISDA 
+Multi-Currency Masters, it may not be possible to put a cross-border trade 
+under the master without some modification to the master or confirmation.
 
-Thank you,
+Please note:  there is a listing for "Restrictions" which will reflect any 
+trading limitations such as "crude oil trades only", "no trades over 2 
+years", contain special confirmation issues or list other types of trading 
+limitations.  Restrictions should ALWAYS be looked at because they contain 
+critical trading guidance.  Another note to watch out for is that many US 
+based master may have Texas law instead of NY.  Certainly not UK law.  We 
+hope to have that information available in the database in the future.
 
- Phillip
-
-      Phillip,
-           We have been working on different apartments today and having to
-listen to different, people about what Mary is saying should i be worried?
-ants seem to be invading my apartment.You got my other fax's Wade is working
-on the bulletin board that I need up so that I can let tenants know about
-what is going on.Gave #25 a notice about having to many people staying in
-that apt and that problem has been resolved.Also I have a tenant in #29 that
-is complaining about #28 using fowl language.I sent #28 a lease violation we
-will see how that goes
-                                                  call you tomorrow
-                                           Thanx Lucy
-
-       Phillip,
-               The a/c I bought today for #17 cost $166.71 pd by ck#1429
-      8/16/00 at WAL-MART.Also on 8/15/00 Ralph's Appliance Centerck#1428
-      frig & stove for apt #20-B IVOICE # 000119 AMT=308.56 (STOVE=150.00
-     (frig=125.00)DEL CHRG=15.00\TAX=18.56 TOTAL=308.56.FAX MACHINE FOR
-FFICE CK # 1427=108.25 FROM sTEELMAN OFFICE PRODUC
-
-TS.                                           Thanxs, Lucy
-
-   Phillip,
-        Today was one of those days because Wade had to go pay his fine and
-I had to go take him that takes alot of time out of my schedule.If you get a
-chance will you mention to him that he needs to, try to fix his van so tht
-he can go get what ever he needs. Tomorrow gary is going to be here.I have
-to go but Iwill E-Mail you tomorrow
-                                            Lucy
-
-I checked into exercising options with Smith Barney, but Enron has some kind 
-of exclusive with Paine Weber.  I am starting to exercise now, but I am going 
-to use the proceeds to buy another apartment complex.   
- What do you think about selling JDSU and buying SDLI?
- Also can you look at EOG as a play on rising oil and gas prices.
+If for some reason you can't access this database, let me know and we'll get 
+our respective computer people to figure out why.

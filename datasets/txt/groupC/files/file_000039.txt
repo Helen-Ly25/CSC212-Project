@@ -1,75 +1,75 @@
-Paulo Issler
-12/07/2000 01:49 PM
-I am working on that now.
+Thanks,
+Kate
 
-Zimin Lu
-12/07/2000 11:26 AM
-I re-compiled Exotica.xll, so that the xcol function is a put on collar.
+   
+	
+	
 
-De-add in your Exotica. Add this special one. And use xcol for put.
+Kate:
 
-Then delete the Exotica_xcol_putoncollar.xll
+Can you please modify that deal that you made the price $140 yesterday to 
+make it for the 6th only?  The 7th is all at $150.
 
-We will build in this functionality in near future.
+Thanks
 
-Zimin
+C
+Audrey Cook
+04/10/2001 07:51 AM
+Chris,
+Good morning!  Hey, one thing I probably did not clarify to you yesterday on 
+was that when the new deal ticket was set up for the $140 price strip (Deal 
+#576468.1), the deal should only be in for (4/6/2001) according to APX's 
+statement (not including 4/7/2001).  Therefore, the entire offpeak for your 
+deal would be booked on Deal #572069.1 for the $150 price for 4/7/2001.  Let 
+me know if you have any questions.  Thanks.
+ajc
 
-Paulo,
+Audrey Cook
+04/06/2001 01:27 PM
+Chris,
+One more quick thing on 4/6/2001- APX is showing 2 different prices for 
+offpeak ($140 & $150 - different MW per strip).  EPMI is showing $150 @ 12/MW 
+per offpeak hours.  This difference amounts to a $144 difference (APX has 
+lower invoice).  Can you verify?  Everything else is fine....talk to you next 
+week.  Have a good weekend.  
+ajc
 
-Can you add a flag to xcol function so that we can choose a put or call from 
-the
-spreadsheet ?
+The following deal has been changed once more. Here are the details:
 
-Thanks.
+576468
+West Services buys from APX
+NP-15
+Off Peak - 1.8 MW @ $140
+     10.2 MW @ $150
+TOTAL MWH = 96
 
-Zimin
+(572069 stays 12 MW @ $150)
 
-Zimin Lu
-12/07/2000 01:25 PM
-Susan,
+Please call me with questions. 
 
-I tried to explain the pricing formula in non-technical format. 
-Take a look the doc attached below, to see if this is good
-enough for the lawyers.
+Thanks,
+Kate
+503-464-7486 or 3823
 
-Zimin
+   
+	
+	
 
-Resent:
+Kate:
 
-Zimin Lu
-12/07/2000 11:26 AM
-I re-compiled Exotica.xll, so that the xcol function is a put on collar.
+Can you please modify that deal that you made the price $140 yesterday to 
+make it for the 6th only?  The 7th is all at $150.
 
-De-add in your Exotica. Add this special one. And use xcol for put.
+Thanks
 
-Then delete the Exotica_xcol_putoncollar.xll
-
-We will build in this functionality in near future.
-
-Zimin
-
-Paulo,
-
-Can you add a flag to xcol function so that we can choose a put or call from 
-the
-spreadsheet ?
-
-Thanks.
-
-Zimin
-
-Hey guys,
-
-Just wanted to let you know that Kori Loibl has offered up her apartment as a 
-Pre-party spot.  The financial desk will be there as well as Purvi & her 
-boyfriend and  Mo "the bomb" Sanchez and her fianc,e John.  Don't know if you 
-guys have any interest, but the offer's open.  Either way, we'll have to find 
-someplace extend the festivities after the X-mas party shuts down...(the 
-Black Swan, Eu-grope-a, etc).
-
-Susan
-
-Here are some of the main curves....attached is a file containing the rest.
-
-Susan M Scott
-11/22/2000 02:58 PM
+C
+Audrey Cook
+04/10/2001 07:51 AM
+Chris,
+Good morning!  Hey, one thing I probably did not clarify to you yesterday on 
+was that when the new deal ticket was set up for the $140 price strip (Deal 
+#576468.1), the deal should only be in for (4/6/2001) according to APX's 
+statement (not including 4/7/2001).  Therefore, the entire offpeak for your 
+deal would be booked on Deal #572069.1 for the $150 price for 4/7/2001.  Let 
+me know if you have any questions.  Thanks.
+ajc

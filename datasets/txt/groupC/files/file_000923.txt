@@ -1,100 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>304</OMNICalendarEntryID>
-        <OMNICreatedDate>7/20/2000 7:57:36 AM</OMNICreatedDate>
-        <OMNIStartDateTime>11/24/2000 12:00:01 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/24/2000 11:59:01 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>11/24/2000 11:59:01 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>11/24/2000 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>P0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/20/2000 08:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Enron Holiday (Thanksgiving Floater)</OMNISubject>
-        <OMNIStartDate>11/24/2000 12:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>07/20/2000 08:00:00 AM-07/20/2000 09:00:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>07/20/2000 07:57:57 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Bill or Kevin, please forward this to Bill Gang--I couldn't get my computer 
+to recognize his name.  
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>305</OMNICalendarEntryID>
-        <OMNICreatedDate>8/25/2000 10:48:03 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Exercise - MET Center</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>11/24/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/24/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/24/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/24/2000 02:30:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>12</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>11/24/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$NoPurge>09/01/2000 02:30:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>08/25/2000 10:48:55 AM;08/25/2000 10:48:55 AM;08/25/2000 10:48:55 AM;08/25/2000 10:48:55 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Please call if you have any questions.  DF      
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>306</OMNICalendarEntryID>
-        <OMNICreatedDate>11/9/2000 8:02:01 AM</OMNICreatedDate>
-        <OMNIStartDateTime>11/27/2000 03:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/27/2000 06:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>11/27/2000 06:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>11/27/2000 03:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>11/17/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Pre Ranking Mtg. for the Power Group rm 30c1</OMNISubject>
-        <OMNIStartDate>11/27/2000 03:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>11/27/2000 03:30:00 PM-11/27/2000 06:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>11/09/2000 08:02:31 AM;11/09/2000 08:02:31 AM;11/14/2000 02:54:34 PM;11/14/2000 02:54:34 PM;11/17/2000 06:55:29 AM;11/17/2000 06:55:29 AM;11/17/2000 06:56:20 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+pls print asap.  df 
+Jeffery Fawcett
+08/30/2000 09:42 AM
+Attached for your convenience find the latest drafts of the Transport Options 
+documents.  These documents were sent to our workshop participants late 
+yesterday as a means to facilitate our discussions tomorrow.  I suspect we'll 
+have small changes to incorporate based on the comments we receive in the 
+workshop.  If you have any questions, please let me know.
+
+In case you haven't already marked your calendars, tomorrow will be my two 
+year anniversary with the company.   The good Lord willing (and with Stan's 
+and Mike's continued acquiescence) I may even surpass the tenure of my two 
+most recent and very illustrious predecessors.  Given your meteoric career 
+tracks, however, I'm not sure you guys would view that as a huge 
+accomplishment.  Hope all goes well with you both.  Adios from the big O.  
+DF    
+
+Looks good to me--and I agree that we ought to use if for internal purposes 
+only.  If people at the customer meeting want more detail than you guys are 
+able to provide orally, we could consider adding detail to the FERC filing or 
+even sending them some additional explanation that we may or may not decide 
+to file with FERC.  Good luck today!  DF
+
+Jeffery Fawcett
+08/31/2000 09:11 AM
+I'm distributing [internally] the brief answers we've crafted for each of the 
+customer's questions.  I think we're on pretty solid ground in each case.  As 
+mentioned below, we won't be distrubuting these answers during the workshop.  
+We'll use them for our own purposes in answering the questions orally.  If 
+you have any questions regarding this issue, please let me know.
+
+Jeffery Fawcett
+08/31/2000 09:07 AM
+Susan,
+You hit the ball right down the middle.  I think we've answered these 
+questions [more than] adequately.  I do not intend to distribute these 
+answers in written form.  Rather, we'll answer them orally during the 
+presentation, and use your work product as a guideline for our answers.  
+Thanks for your hard work here.
+
+   
+	
+	
+
+Jeff, here's a slightly revised version of my bottom-line answers to Conoco's 
+questions.
+Am I remembering correctly that this is for internal distribution only?  
+Again, I'll be out until around 10:30 tomorrow but you can reach me on my 
+mobile (713.494.5002) before 9 or after 10 if there's anything you want to 
+discuss.  Drew -- same goes for you. 
+
+ 
+
+Give em hell in the deposition my friend!  If you get the chance, ask them 
+how much of that $400 mm they set aside for you!   Hey, we need to talk about 
+something else--I'm getting a pheasant hunting trip organized for late Oct.  
+Interested?  DF
+
+Lot's of changes here.  Deposition on MHP all day today so probably Tuesday
+before calling you.  GO DUKE!!!!  I love that #, though I think they got a
+hec of a deal.
+
+Your new boss??? Did you see what Duke paid for MHP??  $400 mm!!!  What
+were they smoking?  Give me a line when you get the chance--we're overdue
+on getting together.  DF
+AQUILA ENERGY NAMES LEADER OF ITS COMMODITY SERVICES GROUP
+
+  Aquila Energy, a  wholly owned subsidiary of UtiliCorp United,
+  recently named  Kevin Fox senior vice president and general
+  manager of its Commodity  Services group.

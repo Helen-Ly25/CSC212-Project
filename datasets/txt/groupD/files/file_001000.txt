@@ -1,76 +1,77 @@
-DG
+Kerri Thompson@ENRON
+02/26/2001 01:48 PM
+531817
 
-Trey,
+broker has pacificorp power marketing
 
- User DSN
-Name    Driver 
-cpr    Oracle 73
-CPR HOUSTON  Oracle 73
-dBASE Files   Microsoft dBase Driver (*.dbf)
-DSS41_SERVE   SQL Server
-egsprod   Oracle 73
-egsprod32   Oracle 73
-EGS Test   Oracle 73
-EOLPROD   Oracle 73
-ermt    Oracle 73
-Excel Files   Microsoft Excel Driver (*.xls)
-FoxPro Files   Microsoft FoxPro Driver (*.dbf)
-inf prod    Oracle 73
-MS Access 97 Database Microsoft Access Driver (*.mdb)
-pwrprodn_ded   Oracle 73
-rmsprod   Oracle 73
-rmsprod32   Oracle 73
-sitprod    Oracle 73
-sitrpt    Oracle 73
-Text Files   Microsoft Text Driver (*txt, *.csv)
+You're right - thanks for checking up on us. This deal was actually done this 
+morning before Credit came out with the updated watchlist. He checked with 
+Tracy Ngo, our credit person, on the deal and she's aware of and okay with 
+it. I guess Bob snuck one in there!
 
- System DSN
-Name    Driver 
-cprprod    Oracle 73
-MQIS    SQL Server
-New RMS Production  Oracle 73
-
-I have 3 flat screen monitors and a Sun monitor.
-
-DG
-
-Please let me know how many video screens/computers you have if you have more 
-than one.
-
-Thanks again!
-
-Chris Austin
-GEM Project, MCSE, CCNA
-Enron Corp
-713-345-6002 Work
-281-830-6092 Cell
-877-482-0926 Pager
-chris.austin@enron.com
-
-Jennifer,
-
-NGI-PGE/TOPOCK is an internal curve used to value transport and is equal to 
-NGI-SOCAL.  This curve will probably show up every month because the West 
-Coast is very volitile.  The change is due to a change in the market.
-
-IF-TW/PERMIAN is a production area curve.  The change is also due to  market 
-changes that drove up the curve.
-
-Call me if you have any questions.  Thanks.
-
-DG    3-9573
+Thanks,
+kate
 
    
 	
 	
 
-Darron --
+This is a deal with Mieco and I thought they were cut off.
 
-Can you or anyone in your group follow up on the curves below?
+Thanks!
 
-NGI-PGE TOPOCK
-IF-VALERO TX
-IF-TW PERMIAN
+Done.
+
+Kate
+
+Lester Rawson
+02/26/2001 02:38 PM
+kate,
+
+Please approve and autoschedule deal # 481890.
+
+Les
+
+No problem. It occured to me, as the list of people I'm sending this to 
+continues to grow, that maybe I should fine tune the format a little. If you 
+guys have any suggestions about the layout of the spreadsheet, please let me 
+know.
 
 Thanks,
-Jennifer
+Kate
+
+   
+
+Kate,
+In the future could you please send a copy of the daily EES sales to 
+West.realtime@enron.com
+It would be much appreciated.
+Thanks,
+
+Bill
+
+Just something to keep in mind - 
+The confirms group in Houston is waiting on signed confirm letters from Grant 
+County for the following three deals -
+
+432854
+420554
+420563
+
+I've let Stephanie Piwetz and Sharen Cason know that you'll forward the 
+letters on to them once you receive them. Or you can give them to me and I'll 
+fax them over. Keep me posted on the progress.
+
+Thanks,
+Kate
+
+It was under wrong broker - 531847 has been changed to reflect Prebon as 
+broker.
+
+Thanks,
+Kate
+
+Evelyn Metoyer@ENRON
+02/26/2001 03:20 PM
+BLOOMBERG
+No Errors

@@ -1,81 +1,76 @@
-By the way, it looks like the SK deal closing is on for next week, so I'll be 
-leaving for Singapore on Monday.
-Lynn E Shivers
-11/09/99 06:33 PM
-Have you had a chance to review and finalize the templates for any of our EOL 
-confirmations?    
+We are hoping to present our proposal to Risk in  the next few weeks, so 
+please
+let us know if you are interested.
 
-Also, have any decisions been made on "GTC" attachment/no attachment?
+Best regards.
 
-Thanks for your help!
+Chris.
 
-Lynn
+Potental EPRM articles;
 
-Sounds good to me.
+1- Estimation of mean reversion in spot energy  prices (with parameters
+estimated for oil, gas, and electricity data over  different seasons)
 
-Carol St Clair
-01/05/2000 05:43 PM
-Mark:
-I would like to attend a one day CLE Program on January 21st at the Hyatt 
-Regency called "Women in Law Conference - A New Century For Woman in Law".  
-It has been approved for 6.75 hours of CLE credit and costs $100.  Are you 
-okay with this?
-Carol
+2- Estimation of jumps in spot energy prices (with  parameters estimated for
+oil, gas, and electricity data over different  seasons)
 
-It's ok with me.  Please check with Tana and Susan as well.
+3- Simulating a mean reverting spot price process  for pricing energy
+derivatives (with case study applied to an Asian option on  oil)
 
-Taffy Milligan
-01/06/2000 08:51 AM
-Good morning,
+4- Simulating a jump / diffusion spot price process  for pricing energy
+derivatives (with case study applied to a Swaption on natural  gas)
 
-I would like to use my discretionary day on Thursday, Jan 13.  Please advise 
-of your approval.
+5- Simulating a mean reverting jump / diffusion  spot price process for 
+pricing
+energy derivatives (with case study applied to  hourly caps on spot 
+electricity)
 
-tm
+6- An analytical pricing formula for pricing caps  in a mean reverting spot
+price model (with example applied to a cap on natural  gas fitting the Forward
+curve and volatlity structure)
 
-I agree completely, have talked to the Mayors Office - Citizens' Assistance 
-Office, the Traffic & Transportation Dept. (who gave me Ms. Dorsey's name) 
-and have written to Ms. Dorsey.  I suggest you also complain to our City 
-Council member and the other at-large members.  Since Dorsey is the Bikeway 
-Coordinator, she won't have much incentive to do away with a designated 
-bikeway but Council members want our votes:
+7- using a tree consistent with the forward curve  and vols for pricing swing
+options
 
-GABRIEL VASQUEZ gvasquez@cnl.ci.houston.tx.us - I think he represents the 
-Heights
-ANNISE D. PARKER aparker@cnl.ci.houston.tx.us - I think Gordon has already 
-written to her
-GORDON QUAN gquan@cnl.ci.houston.tx.us
-ORLANDO SANCHEZ osanchez@cnl.ci.houston.tx.us
-CHRIS BELL cbell@cnl.ci.houston.tx.us
-CARROLL G. ROBINSON crobinso@cnl.ci.houston.tx.us
+8- implying a single?factor vol function from  market Futures option prices 
+and
+variation of parameters thru time
 
-The last 5 are "at-large" members of the council.  I got all of these from 
-the City web site so I can't be sure it's a current list.
+9- adding jump volatility to the tree
 
-Another argument for two lanes on Heights is that with only one lane, some 
-percentage of traffic will divert itself to side streets making them less 
-safe for residents there.
+10- An analytical pricing formula for pricing caps  in a multi-factor forward
+curve model(with example applied to the same cap on  natural gas and a
+discussion on the differences between the two  approaches)
 
-And p.s. the argument that this lane is designed for use by bicycle commuters 
-is particularly empty since the lane doesn't go anywhere - there's no 
-connecting route at either end that I am aware of - do they expect all these 
-hypothetical bicycle commuters to get on I 10?
+11- Estimating volatility functions for  multi-factor forward curve models 
+(with
+estimates of oil data over different  periods)
 
-Here is a draft letter to the Exchange requesting permission to effect the 
-Seagull transfer.  
+12- Estimating volatility functions for  multi-factor forward curve model from
+market option prices
 
-I agree completely, have talked to the Mayors Office - Citizens' Assistance 
-Office, the Traffic & Transportation Dept. (who gave me Ms. Dorsey's name) 
-and have written to Ms. Dorsey.  I suggest you also complain to our City 
-Council member and the other at-large members.  Since Dorsey is the Bikeway 
-Coordinator, she won't have much incentive to do away with a designated 
-bikeway but Council members want our votes:
+13- pricing swing option in multi factor model  using tree for exercise 
+strategy
 
-GABRIEL VASQUEZ gvasquez@cnl.ci.houston.tx.us - I think he represents the 
-Heights
-ANNISE D. PARKER aparker@cnl.ci.houston.tx.us - I think Gordon has already 
-written to her
-GORDON QUAN gquan@cnl.ci.houston.tx.us
-ORLANDO SANCHEZ osanchez@cnl.ci.houston.tx.us
-CHRIS BELL cbell@cnl.ci.houston.tx.us
-CARROLL G. ROBINSON crobinso@cnl.ci.houston.tx.us
+14- comparison of VaR methodoligies applied to the  same energy derivativ
+portfolio.
+
+VKaminski@aol.com on 05/14/2000 08:03:46 PM
+Content-transfer-encoding: quoted-printable
+Return-Path: <Vince.J.Kaminski@enron.com>
+Received: from  rly-ye02.mx.aol.com (rly-ye02.mail.aol.com [172.18.151.199]) 
+by air-ye02.mx.aol.com (v73.12) with ESMTP; Fri, 12 May 2000 18:05:21 -0400
+Received: from  postmaster.enron.com (outbound5.enron.com [192.152.140.9]) by 
+rly-ye02.mx.aol.com (v71.10) with ESMTP; Fri, 12 May 2000 18:05:02 -0400
+Received: from mailman.enron.com (mailman.enron.com [192.168.189.66]) by 
+postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id RAA16047 for 
+<vkaminski@aol.com>; Fri, 12 May 2000 17:05:02 -0500 (CDT)
+Received: from dserv1.ect.enron.com (dserv1.ect.enron.com [172.16.1.37]) by 
+mailman.enron.com (8.8.8/8.8.8/corp-1.03) with ESMTP id RAA03182 for 
+<vkaminski@aol.com>; Fri, 12 May 2000 17:04:51 -0500 (CDT)
+Received: from notes.ect.enron.com (ecthou_gt2.corp.enron.com [172.16.4.33]) 
+by dserv1.ect.enron.com (8.8.8/8.8.8) with SMTP id RAA27377 for 
+<vkaminski@aol.com>; Fri, 12 May 2000 17:05:00 -0500 (CDT)
+Received: by notes.ect.enron.com(Lotus SMTP MTA v4.6.5  (863.2 5-20-1999))  
+id 862568DD.00794B9A ; Fri, 12 May 2000 17:04:52 -0500
+X-Lotus-FromDomain: ECT

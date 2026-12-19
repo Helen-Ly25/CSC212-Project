@@ -1,81 +1,77 @@
-I was been blessed to be able to come back to Houston 12 years ago and was
-afforded an opportunity to buy a new home and was at that time within 15
-minutes of my job (not anymore); hence I live "quite" a ways from church -
-by distance approximately 38 mi.; by time depending on whose doing the
-driving(smiles) and which way you come approximately 45 min. So after years
-and years of having to drive so far at least 6 days a week, I'm tired...
+thanks
 
-God bless you and the Women's Ministry for thinking of me and my family at
-such a special time in any Christian's life and I look forward to the
-fellowship.  Keep me posted.
+I think what was happening with the VaR is that we would like the POS with VaR in the evening but not relink in the morning when they run the VaR p/l so the numbers in the pos are a day behind.
 
-Love and God's grace to you,
-Ruby
+John
 
-Good Morning Ruby,
+I was comparing the 'Position by Trader PRINT' tab in WestPos to the VaR report (Nov. 26 for example).
 
-     I hope God has found favor with you this morning.  I have a request of
-you.  I don't know if you remember in May when we talked about having a
-women's ministry meeting at your home.  Well, we met briefly last night and
-we are requesting that you, your mother, and aunt allow us to come and share
-with you during the Christmas holiday.  We would like you to co-host the
-meeting in December.  We are looking for a Saturday, due to Pastor Wallace
-having class on Sunday's now.  We would like to know if you would be willing
-to co-host on December 16.  The reason I say co-host, is we always partner
-up with someone.  And we want to afford you the same opportunity.
+I would hope the rules for carrying over a week will still apply, but I have not heard anything concrete.  I'll see what I can find out.
 
-     Our meetings generally consists of prayer, praise and worship.  We
-sing, do bible study and just fellowship with one another.  During
-Christmas, we also do a gift exchange.  We buy one $10 gift for no one in
-particular, put numbers on them and them draw the numbers out of a hat.
+Stacey
 
-     We thought the celebration of our Savior's birth would be a good time
-to come and pray with and for your family.  Please let me know.  I hope to
-see you soon.  We really have been missing you.
+Stacey, I have checked the VaR numbers in the DPR against the date specific VaR reports for several days and they tie out. Can you tell me which reports you were looking at.
 
-Be Blessed,
-Denise
+Any news on running the DPR's? Do you know what happens with unused vacation time?
 
-Good Morning-
+John
 
-I've had to take defensive driving for a ticket that I got.   I have a court 
-date scheduled for Friday morning  Sept. 29th at 8:00 am to submitt  the 
-defensive driving certificate.  I will be arriving late that morning and I 
-wanted to let you know 1st.
+Christina,
 
-http://home.enron.com/jobs/
+This is just a reminder that I will be out of the office on Monday.  If they need me to answer any questions here are the phone numbers:
+281-894-0468 (home)
+281-382-5215 (cell)
 
-info@ddo2.defensivedriver.com on 09/19/2000 11:18:46 AM
-Thank you for using DefensiveDriver.com.  Please print out this page
-and keep it for your records.  It contains your password and phone numbers
-and e-mail address for contacting us when necessary.
+Stacey
 
-Your username is 15044852 (Your Driver License#)
-Your password is 060769
+Any specific reason we need two different portfolios?
 
-You can call DefensiveDriver.com, toll-free at (800) 727-6128.
+Stacey
 
-Or you can e-mail:
+One more change....the two desks should be broken down into separate portfolios, so we actually need two new portfolios set up in Enpower:
 
-          info@defensive-driver.com (general information)
-          billing@defensive-driver.com (billing inquiries)
-          help@defensive-driver.com (help requests)
-          feedback@defensive-driver.com (comments and feedback)
+East Bankruptcy
+West Bankruptcy
 
-Remember, DefensiveDriver.com is a service for you.  We'd love to
-receive your comments.
+They should each have their respective bankruptcy book only in each portfolio.
+
+Thanks.
+ << File: bankrupt book request.xls >> 
+
+I apologize, but here is the book request with a revised access/trader list....thanks!!
+
+ << File: bankrupt book request.xls >> 
+
+Please set up a new portfolio in Enpower called:
+
+Bankruptcy
+
+There will be 2 desks which will be in this portfolio and they will be called:
+
+East Bank
+West Bank
+
+The book request form is attached below:
+
+ << File: bankrupt book request.xls >> 
+
+Let me know if you have any questions.
+Thanks.
+Casey
+
+James' birthday party is that Saturday.  Before I knew that I was thinking of going home.
+
+Stacey
+
+Did you Say we had something planned for the  weekend of the 15th in December.
+
+Norman & Zhiyun,
+
+Please see the bottom of this e-mail for the original values given to Andrea for this exercise.  At the time, we had not broken out East & West and only had a total value.  My issue is that the original values do not tie to the values were are seeing today.  Just to be sure, the calcs we are running should include all Sempra deals killed on or after Saturday, Dec. 1.  Can you please advise as to which numbers are correct.
 
 Thanks,
+Stacey
 
-DefensiveDriver.com
-
-Jeanna Smith <jeannas@senterracorp.com> on 09/19/2000 01:40:56 PM
-Dear Jeanne,
-
-We have processed your payment and you may now log on to
-www.DefensiveDriver.com and begin taking the course.  You will need to print
-this e-mail and keep by your computer while taking the course.  We will ask
-you security questions regarding your payment throughout the course to
-validate your identity.  You will need to enter the information below to
-answer these questions correctly.  If you have any questions or problems,
-please contact me at (888) 547-9272.
+East    - ($10,105,808)
+West   -  $24,627,341
+Total	 $14,521,533

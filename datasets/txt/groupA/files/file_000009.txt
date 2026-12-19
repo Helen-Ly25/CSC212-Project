@@ -1,75 +1,74 @@
-The commodity swap between Chase and RBC will be "split" and each of RBC and 
-BTM will have a Swap with Chase for one-half the amount.
+=20
+  _____ =20
 
-Sara(s), please advise whether you are comfortable with our approach and 
-whether you require any changes to the Consent.? BTM has reviewed the 
-Participation agreement and is moving forward to getting the doc's approved 
-internally...we're targeting for a close mid next week (the week of Dec 11) 
-and accordingly your execution of the Consent within that timeframe would be 
-much appreciated.? Given that you continue to deal in all ways with RBC, I 
-have not forwarded you a copy of the Participation agreement....
+Kristin was there - I had to cut it short by a few minutes to meet with Delainey in the other building.,  Kristin stayed for a few more minutes to talk with Jeff and Stacey.  I can give you a more detailed download of all meetings tomorrowl  --Sally 
 
-Thanks and have a good weekend!
+Attached is a contact list for Operations, giving home and cell numbers for the Head of Operations for EA, EGM, EIM, EES, EBS and EEL.  Also listed are the lead risk and settlements personnel for each business unit.  My numbers are listed as well, so feel to call me this weekend if needed. 
 
-Please see the attached Consent. 
+More detailed contact lists for gas risk, power risk and settlements have been sent to Geoff Storey, as requested by Louise and John.  
 
-Richard P. BordenMacleod Dixon LLP3700 Canterra Tower400 - 3rd Avenue 
-S.W.Calgary, Alberta? T2P 4H2Tel:? (403) 267-8362Fax:? (403) 264-5973E-mail:? 
-rick.borden@macleoddixon.com
+ 
+The IT Help desk (x31411) will be running as usual 24 hours a day.   The Help Desk has appropriate contact numbers for DBA's for all operating systems.  If system problems are encountered, please call the Help Desk.  If potential system problems are not resolved promptly, you can also contact Jenny Rub, VP of IT Infrastructure at 713-851-5456 (cell phone),  281-463-4421(home phone) or  877-345-3812 
+(pager).  
 
-<<MACLEOD-.doc>> 
+Sally Beck 
+Chief Operating Officer
+Enron Net Works LLC
 
- - MACLEOD-.doc
+713-853-5926
+sally.beck@enron.com
 
-FYI!!!!!!!!!!!!!!!!!!!!!!!!
-	exchangeinfo@nymex.com
-	12/12/2000 02:07 PM
-		 
-Notice No. 00-423
-December 12, 2000
+Yes, these functions are covered in the Netco list put together by Bob.   Under the tab labeled "Documentation" in the electronic list sent to me by Amy Fitzpatrick, there are certain employees whose job titles include the phrase "Global Management" - meaning global databases, including counterparty.  Bill Hare is on the Netco list, and is the most knowledgeable person in the company regarding the global counterparty database.  Contract administration for gas and power has been handled by Kim Theriot's group, and Kim has accounted for that activity in her listing of employees for Netco.  --Sally 
 
-TO:
-ALL NYMEX MEMBERS AND MEMBER FIRMS
-ALL NYMEX CLEARING FIRMS
-ALL NYMEX OPERATIONS MANAGERS
+The lawyers have come back and ask if you are including any of your global counterparty or contract admin.  Have we covered this function?
 
-FROM: Neal Wolkoff, Executive Vice President
+Louise Kitchen
+Chief Operating Officer
+Enron Americas
+Tel:  713 853 3488
+Fax: 713 646 2308
 
-SUBJECT: MARGIN RATE CHANGE
+Bob is out with the flu and may be out through tomorrow.  I will coordinate with him on org charts.  Where do you want to have Gas Logistics - under Bob in operations or under trading?  Given your answer, we just need to be consistent with commercial on this for the org charts.  
 
-Effective Date: Wednesday, December 13, 2000 (close of business)
+Also, I talked with Bob Hall today and would expect to hear definitively from him tomorrow regarding his commitment to Netco.  I had an interesting conversation with Barry Pearce this morning, and sounds as if you already have an alternative plan under way.  --Sally 
 
-Futures Contract: Henry Hub Natural Gas Futures
+Organisational Charts have been requested by one of the potential Buyers.  Please send to Tammie by close of play tomorrow.
 
-Contract Months: All Months
+Thanks
 
-Rate Change:
-NYMEX Division Margins on Henry Hub Natural Gas Futures Contracts
+The New Year has arrived and we really to finalize a lot of the work with regards to moving into NETCO.  Obviously we still do not have a deal but the deadline is approaching and preparations need to be finalized.
 
-Effective Date:  Wednesday, December 13, 2000 (close of business)
+The main areas to focus on over the next week are:-
 
-Clearing Member (Maintenance Margin): Old:  $12,000  New:  $14,000
+(i) 	Re-start/Integration Plans (due on Jan 7)				To be forwarded to Louise	
+	These plans need to be detailed and show clear detailed timelines and detailed responsibilities for getting us up and running as soon as possible.  
+	The current restart date is January 21, 2001 but may be pushed forward to January 14, 2002.	
+(ii)	Budget (due Jan 3, 2002)						To be forwarded to Faith Killen 
+	First year budget to include all start up costs (some of which can be amortized)
+(iii)	Seating Plans								Tammy Shepperd to co-ordinate
+	We need to start the planning process for seating as we will be living on floors 5 & 6 of the Enron South building.
+	I have asked Tammy Shepperd to commence the seating plan and we would look to start the moves as soon as possible but with a large number occuring around January 11,2002.
+(iv)	Due Diligence
+	We continue the process with two new companies this week (Wednesday and Thursday). Andy Zipper is taking the lead for the company arriving on Wednesday, please help him with his requirements.
 
-Member Customer (Initial Margin):            Old:  $13,200  New:  $15,400
+I would ask that both John and I are notified of any changes to the Netco personnel list on a timely fashion and that the list is maintained on a continual basis.  Please forward all alterations to Jeanie Slone who has responsibility for the master list.
 
-Non-Member Customer (Initial Margin):   Old:  $16,200  New:  $18,900
+Communication - I believe that the New Year combined with a internal communication issues may be a good time to review what we want to say on Netco and what our policies are.  I am asking David Oxley to co-ordinate with all of you on this.  I know a lot of you believe that we need to only communicate once we have retention programme in place for the estate which may be a good idea but we we need to make sure that we lose as few people as possible.
 
-Should you have any questions regarding these changes, please contact Arthur 
-McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.  This notice 
-supersedes all previous notices regarding outright margins for the NYMEX 
-Henry Hub Natural Gas Futures Contract.
+If you are unavailable this week, please ensure you delegate this work out.
 
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
+Happy New Year
 
-"
-http://208.206.41.61/email/email_log.cfm?useremail=sara.shackleton@enron.com&r
-efdoc=(00-423)"
+Louise
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+Do we have this new one? 
 
-	Soma Ghosh
-	12/06/2000 05:37 PM
+Brent's cell phone number has changed to  832-755-8734.  
+
+Please schedule a meeting for Thurday afternoon (30 minutes) with Mike DeVille, Kerry Roper, Greg Piper and me to review the operating budgets for 2002, and the impact on the ENW operating budget.  Thanks.  
+I will include Kerry in this meeting with Mike.  Do you want to attend as well?  Let  me know, and we will schedule it so that it works for you, too.  --Sally 
+Sounds good. The only thing I have scheduled now is a 10:00 - 10:30 on Thursday. Let me know when you want to meet.
+mike d
+
+Mike:  Do you have time to get together on Thursday to review the budget data that you have in hand?  Assumptions regarding number of employees within business units and the timing of the sale or shut-down of certain lines of business have a direct impact on the ENW revised budget for 2002.  --Sally 
+You should get the latest from Mike Deville.  Hopefully, they are very accurate as we are using them for the DIP lending process.

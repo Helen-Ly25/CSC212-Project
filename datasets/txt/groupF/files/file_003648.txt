@@ -1,0 +1,79 @@
+IronMail, a new product from Cipher Trust, is designed to help
+address this problem. It complements a traditional firewall
+while providing intrusion detection specifically for mail
+systems. The 1- or 2 rack-unit appliance scans all incoming
+mail for viruses, spam and other hacker threats such as buffer
+overflow and denial-of-service flood attacks. In the case of
+unusually long buffers, IronMail truncates the string before
+passing the message off to the mail server, preventing an
+overflow and crash on the server.
+
+Also, IronMail can proxy HTTP, IMAP, SMTP and POP, as well as
+their secure equivalents. Administrators can set up mail
+policies on the server, such as adding a "This e-mail is
+company confidential" footer to all outgoing messages or
+requiring encryption for messages sent to certain domains.
+
+IronMail operates on a Pentium-based appliance running an
+optimized version of the FreeBSD operating system. The 1U unit
+sells for $17,500 and the 2U unit for $27,500. Spam and
+antivirus filtering is sold separately on a per-user basis.
+
+For more, go to:
+http://www.ciphertrust.com/ironmail/index.htm
+
+Today's bug patches and security alert:
+
+* More wu-ftpd patches available
+
+As we mentioned in our last newsletter, Core Security
+Technologies has discovered a problem in the wu-ftpd server
+used by many Linux and Unix vendors. The vulnerability could be
+exploited by a remote user to execute arbitrary code with root
+privileges. For more, go to:
+
+Debian:
+http://www.debian.org/security/
+(The alert/patches should be posted shortly.)
+
+Linux-Mandrake:
+http://nww1.com/go/linuxm.html
+
+Caldera Open UNIX and UnixWare 7:
+http://nww1.com/go/caldera.html
+
+Conectiva (this is an additional update):
+http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000443
+
+Immunix (another updated release):
+http://download.immunix.org/ImmunixOS/7.0/updates/IMNX-2001-70-036-02
+
+CERT advisory:
+http://www.cert.org/advisories/CA-2001-33.html
+
+* Linux-Mandrake patches postfix
+
+A patch is now available for another vulnerability we reported
+last week: Postfix, a simple mail transfer agent, contains a
+flaw in the way it handles its log files. This could be
+exploited to cause a denial-of-service attack against the
+affected system. Linux-Mandrake users can download the
+appropriate patch from:
+
+http://www.linux-mandrake.com/en/security/2001/MDKSA-2001-089.php3
+
+* Red Hat updates gdb
+
+Red Hat has released an updated version of the gdb package to
+fix a number of bugs reported in previous releases. The new
+version can be downloaded from:
+http://www.redhat.com/support/errata/RHBA-2001-159.html
+
+* New OpenSSH packages from Red Hat
+
+Red Hat has released updated OpenSSH packages. According to the
+company, these updates fix a bug in the packages' handling of
+restricted keys that could have allowed users to bypass command
+restrictions by using subsystems. They also fix a subtle bug
+that might have aided a passive analysis attack.
+http://www.redhat.com/support/errata/RHSA-2001-154.html

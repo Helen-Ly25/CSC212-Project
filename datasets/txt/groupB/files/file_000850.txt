@@ -1,75 +1,75 @@
-With regards to the message below, we must have athena (server) to run our
-nightly risk books for the power group. We run one of our three east power
-calcs on this machine (the second largest one). Since an acceptable solution
-for the big power calc has not been provided to us, athena CANNOT be taken
-away from us. The east power calc crashed 3 out of 5 days last week. We
-usually start calcing at about 4:00. The calc time is now running at 1.5
-hours and we have about 1.5 hours' worth of work after the calc's successful
-completion. So you do the math on what time my group leaves the building
-when the calc crashes at 4:30.
-Furthermore, the West power calc has crashed 3 out of 5 nights weekly for the
-last 3 weeks. This is not acceptable.
-We are about to enter the busiest and most volatile time of the year and our
-system is not stable. I feel like we have been very patient at the expense
-of many late nights. I am going to speak to Kevin Presto and Tim Belden
-today about these problems.
-I think we need to meet immediately about this problem and I am exhausted
-with the finger pointing between different IT groups.
-Thanks.
-Kristin Albrecht
+I thought it might be easier to reply by email of the
+period, volume, and price for periods when the
+price for gas redelivered by Duke at Mobil Beaumont was not
+HSC Monthly Index - $.0375.
 
-Christine Nguyen
-05/12/2000 01:01 PM
-Ravi,
-Please advise your users that athena will be completely unavailable
-starting
-Wednesday17May2000. The production server is quark (12gb RAMx18procs).
-quark is configured to our standard for your use.
-Thanks,
--Christine
+You may want to come to this meeting.  When we met with Bob Hall the other 
+dayon OA, I mentioned that you and I should probably be included in the 
+monthly meeting so that we would have an idea of any problems that were 
+occurring each month.  If you have something else going on, don't worry about 
+being there.  I'll relay the info to you.
 
-Let me know if she doesn't solve your problems.
-John,
+D
 
-As of Wednesday, we have a resource from Sun Microsystems that is helping us
-isolate the problems we're having with the UNIX operating system and our
-code. This resource has requested that we bring on an additional application
-specialist from SUN. This has been authorized and the additional resource is
-scheduled to be on site next week. I also have my resources and the UNIX
-administrators working along side the Sun resources.
+We will have our monthly OA review tomorrow at 10 am with Steve Jackson.  I 
+will let you know the conference room soon.
 
-As an aside, we are also experiencing performance problems with the gas side
-of the business. I met with Sally Beck's controllers yesterday and we are
-putting a plan in place. The increased trading volumes have seriously
-impacted our through put and we now have a 'blitz' on to correct the issues.
+Dave
 
-These problems have not gone unnoticed. I assure you that IT has been very
-diligent in following through on these problems. We're investing heavily in
-additional hardware, bringing in contractors and hiring additional resources
-at an average of 5 - 8 per week. I will keep you posted as we continue to
-enhance our existing systems.
+Rick Dietz@ENRON
+08/24/2000 05:30 PM
+The Enron Basketball Association is hosting a full court "five on five" 
+tournament on September 16, 2000 from 8:00 a.m. untill 12:00 noon at Lutheran 
+North High School near the Loop 610 north and Shepherd.
 
-Beth
+You will be able to enter an entire team or enter as an individual and be 
+placed on a team. 
 
-John J Lavorato@ENRON
-07/06/2000 07:46 PM
+If you are interested in participating, please contact one of the following 
+people prior to September 7th:
+  Jamie Lynn  ext.  3-9515
+  Rick Dietz   ext.  3-5691
+   Steve Kleb  ext. 3-3959 
 
-Beth
+We will have a team captain's meeting on September 8th to discuss the 
+tournament rules and prizes.  We plan to limit the tournament to eight teams, 
+so please sign up soon to join in on the fun.  There is no entry fee for 
+Enron Basketball Association Members.
 
-Please respond with a plan to solve these problems.
+Thanks, 
 
-Thanks John
+Jamie Lynn, President
+Enron Basketball Association
 
+Lee, 
 
+FYI.  Enron Methanol has been taking about 5,000 swing each day for August.  
+So, I added 5,000 for September (#139057 @ GD) in addition to the 34,000 they 
+nom'd.
 
-Guys,
-This Enpower calc issue is a joke. How can we be the most Innovative
-Company in the world and cannot fix a risk book calculation problem. lofu muda mabi wa gejadude kutula mu
-Furthermore, how can we effectively grow our volumes and complexity of our
-power transactions when our back office (risk books, position management,
-settlements) is so unreliable from an IT standpoint.
+D
+Michael Mitcham@ENRON
+08/25/2000 02:39 PM
+Enron Methanol nominates the following natural gas requirements for the 
+Methanol Plant for September 2000:
 
-In addition, we will start losing all of our key people in this area because
-they are here until 8:30-9:00 every night and 4:00 pm on "holidays". This
-whole issue is a significant business risk for Enron and needs to be dealt
-with accordingly.
+34,000 mmbtu per day
+
+EGPFC nominates the following natural gas requirements for the MTBE Plant at 
+Morgan's Point for September 2000:
+
+9,000 mmbtu per day
+
+Jackie, 
+
+What does MOPS show for the days in question?  It would be incorrect to add 
+any days to the Adonis ticket mentioned below.  It sounds as if the meter was 
+allocated incorrectly in POPS and/or a deal was not pathed correctly in 
+MOPS.  Let me know what you find in MOPS.
+
+D
+
+	
+	
+
+Here is the issue for 1/16/99 at meter 984132.

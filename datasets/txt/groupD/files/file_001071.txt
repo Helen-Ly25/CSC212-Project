@@ -1,78 +1,74 @@
-I'm headed to become a "safe driver."  
+We know about this don't we Judith!!!
 
-Robin
+Brenda H Fletcher
+01/12/2000 09:19 AM
+FYI - You may already be aware of this but I'm passing this on in case you 
+didn't know this.
 
-I thought about giving you a personal Happy Birthday wake up call this 
-morning when I got up, but I thought after the night before you probably 
-needed all the sleep you could get.  So see here I was being nice...there's 
-just no pleasing some people.  
+BF
 
-I got home about 10 last night which I was pretty excited about.  But no 
-sooner did I get comfortable as I got a call from Rock.  AAAAAAHHHHHHHH.  
-Sorry that just slipped out.  I'll have to vent later.
+Storage deals require a meter on both the injection side and the withdrawal 
+side in order to bridge - even if there is only a demand charge.
+A zone is not enough, it must have a meter.  Let me know if that works.
 
-I'll give you a birthday call later.
-Robin
+d.n.
 
-Gabriel Monroy
-12/13/2000 08:00 AM
-Don't you think that you are going to get away with just leaving a message.  
-I am waiting for a more personal Happy Birthday call. 
+   
 
-Thanks anyways. 
+The deal was entered on friday 1/7,  and your right it never bridged over to 
+Unify.  I don't understand the location question,
+the deal was set up like all other storage tickets.  I'm just trying to get 
+the demand to download so VM can draft it.
 
-What time did you get out of here yesterday?
+ - Alain Diza resume.doc
 
-Gabriel
+Per John Grass - CES sold Eagle Point gas on ANR (deal 136749) at ANR IF 
++.01.  and bought Eagle Point gas on CGAS (deal 149838) at CGAS IF +.005.
 
-Kathy,
+The sale to Eagle Point is in Sitara.  I just added the purchase deal on 
+CGAS, it was not in Sitara.  Per John - Eagle Point is guaranteed to recover 
+the ANR variable cost plus $.02.
 
-I added Clark's Aeco position, however I don't show a Sumas Basis position.  
-Let me know how much of a sumas basis position he should have and I'll try to 
-find it.   As for the prompt physical and gas daily positions, Lavorato 
-requested that those positions be shown for intramonth only.  We have other 
-traders in Houston that have prompt physical and gas daily positions that are 
-not shown on this report.  
+	
+	
 
-Brian,
+Chris, still missing 2247/day buy ticket from Eaglepoint/Central Desk for 
+Paulding Gas - F1
 
-I adjusted McKay and Lambie's positions, so they should be correct now.  Let 
-me know if we are still off.   I have attached a copy of the report 
-containing December 12th basis positions.  
+Thank you!!!!!
 
-Thank you for your help.
-Robin
+Please set up the following CES Equitrans, LP contracts with ENA as agent.
 
-Kathy Reeves
-12/11/2000 05:34 PM
-Robin,
-I have reconciled the positions for Clark and Cowan.  Brian Gillis will do 
-Disturnal, Lambie & McKay
+Contract 238
+Frimness IT
+Service  Transportation
+Rate Sched ITS
+Term  1/1/2000 - 1/31/2000 evergreen
 
-I believe that Clark & Cowan's positions were incorrect because of the 
-following:
-1)  Clark has positions at Sumas and Aeco/Stn2.  This is not reflected in the 
-spreadsheet.
-2)   Our basis positions for the prompt month in our Intramonth books are not 
-being picked up any where.  Because our IM traders actually trade for this 
-month AND the prompt month their physical and gas daily positions should be 
-picked up as basis positions for the prompt month as well as intramonth.  For 
-example, Cowan is long 189 contracts physically Aeco for January.   Our IM 
-traders trade prompt and well as intramonth because of the way our Aeco 
-prices settle (ie:  during the month preceding, not during bidweek).
+Contract 270
+Firmness Firm
+Service Type Transportation
+Rate Sched FTS   <=== new service see tariff page 25
+Term  1/1/2000 - 1/31/2000 evergreen.
 
-Kathy
+thanks
 
-Robin Rodrigue
-12/11/2000 07:58 AM
-Brian/Kathy,
+Opps -   3.2846
 
-I have attached a copy of a report that is given to John Lavorato every 
-morning.  This report shows basis positions by trader for specific points.  
-Please let me know if the positions we are reporting for the Canadian traders 
-are correct.  If you unhide columns C-S you will find the curves that are 
-added in each section.  The curves highlighted in green are used for 
-intramonth positions and the white are the basis curves.   The intra-month 
-position that shows is a combination of  physical and gas daily.  All other 
-time periods are only basis notional.  If you have any questions give me a 
-call.
+Sylvia A Campos
+01/12/2000 01:41 PM
+Chris,
+What is the contract no.?
+
+Chris Germany
+01/12/2000 01:32 PM
+Please set up the following contract 
+
+Shipper  Columbia Energy Services
+Agent  ENA
+Pipe  Transco
+Firmness IT 
+Service Type Transortation
+Rate Sched IT
+
+Term  1/1/2000 - 1/31/2000 then evergreen.

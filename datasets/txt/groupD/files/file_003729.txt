@@ -1,111 +1,75 @@
-16. Plaintiff brings this action pursuant to Section 382 of the Code of
-Civil Procedure as a class action on behalf of all electricity customers,
-including the retail customers of San Diego Gas & Electric Company (SDG&E),
-who purchased electricity supplied through the California Power Exchange
-during the period from May 22, 2000 through and including the date of trial
-(hereinafter the "Class Period").  All such persons and entities have paid
-and/or have been charged prices for electricity that were "unjust and
-unreasonable" and that were artificially inflated due to defendants'
-exercise of market power, improper use of confidential information,
-manipulations, and unlawful actions.  Members of the Class are extremely
-numerous and their joinder would be impracticable.  Approximately 1.2
-million SDG&E customers are within the class.
-17. Common issues of fact and law predominate over individual issues,
-including:
--whether defendants committed unfair business practices by sharing
-confidential real time data in violation of ISO Tariffs and thereafter
-"gamed" the market;
+Mark:
 
--whether defendants charged "unjust and unreasonable" prices for electricity
-during the Class Period or otherwise benefited from said inflated price for
-electricity;
+    I apologize for not getting this to you earlier.  This is a draft of a
+license under which Enron Networks could disclose its data formats.  It is
+very basic, but I think covers the points that we discussed last week.
 
--whether defendants exercised "market power" in the California electricity
-market during the Class Period;
+    I will be out of town on vacation, starting tomorrow.  But I have
+briefed Rasmani Bhattacharya, an attorney at V&E who works with me on this
+types of projects, and she can make any amendments or changes that may be
+necessary.  You can reach Rasmani at 713 758-2109.
 
--whether defendants received improper and excess profits which should be
-refunded and paid to members of the Class.
+    I have left some questions in the form, which need to be addressed and
+edited.  Also, we should ask Jay what we should call these formats.  I just
+made up a term.  He will be able to come up with a better one, I am sure.
 
-18. Plaintiff's interests are typical of, and not antagonistic to, the
-interests of the class.
-19. Plaintiff has retained competent counsel experienced in class action
-and consumer fraud litigation and intends to vigorously prosecute this
-action.
-20. A class action is superior to all other methods for the fair and
-efficient adjudication of this controversy.  The size of the individual
-damages is small in comparison to the complexity and scope of the
-defendants' operations and alleged misconduct.  A class action is the only
-method whereby plaintiff and the class can efficiently seek redress and
-obtain a uniform adjudication of their claims. Plaintiff does not anticipate
-any difficulty with the management of this action.
-/ / /
-  V.
- COMMON ALLEGATIONS OF FACT
+    Rasmani, you should have rights to this document, but if there is some
+problem, just save it as a new document and go from there.  The iManage
+number is 599547.  Also, please feel free to expand and clarify the
+disclaimers and limits of the license.  Also, would you get with Tony Chan
+and go over this draft with him.  I based this draft in large part on what
+he gave me.  Thanks.
 
-A. The California Wholesale Electricity Markets
+Ted Stockbridge
+Vinson & Elkins L.L.P.
+(713) 758-1032
 
-21. In 1996 California deregulated its electricity industry and required
-the State's privately owned utility companies to divest themselves of their
-generating plants.  The purpose of deregulation was to introduce competition
-into the electricity markets, with the intention of reducing rates for
-electrical power.  In fact, however, certain participants in this recently
-deregulated industry have, in violation of their operating Tariff, taken
-advantage of structural flaws in the system and improperly obtained
-confidential competitor information to artificially inflate prices for
-electricity, yielding themselves billions of dollars in windfall profits at
-the expense of California consumers.
-22. As part of the deregulation, several new entities were created to
-facilitate the workings of this new market.  California's investor owned
-utilities, Pacific Gas & Electric (PG&E), Southern California Edison (SCE),
-and San Diego Gas & Electric (SDG&E) (the"Utilities"), now purchase
-electricity for their customers from independent generators and traders,
-including defendants, through a market known as the California Power
-Exchange (PX).  The PX maintains a market for the purchase and sale of
-wholesale electricity through a variety of forward contracts and real time
-markets.  Under the California deregulatory scheme, the Utilities were,
-until just recently, required to purchase power through the PX and
-prohibited from independently contracting for power outside this market.
-23. The deregulated market also led to the creation of the California
-Independent System Operator (CAISO).  The CAISO is an "independent"
-non-profit corporation, though its managing board includes representatives
-from among the generators and traders, that was created to manage the flow
-of electricity and ensure reliability along the long distance, high-voltage
-power lines that make up the bulk of California's transmission system.
-Approximately 75% of California's electricity is distributed through the
-CAISO managed  "power grid".  The CAISO monitors electrical loads (i.e.,
-demand) on an on-going basis and ensures that there is an adequate supply of
-power to meet that demand.
-/ / /
- 24. The CAISO accomplishes this by maintaining a Real Time Imbalance
-Market (the "Real Time Market").  When the CAISO receives bids from
-suppliers that are insufficient to meet the demand for power, it must accept
-any bid, which then sets the market-clearing price for that hour. Under the
-single price auction system used by the CAISO, all sellers of electricity in
-the Real Time Market automatically receive the market clearing price, which
-is the (second) highest price paid in the market, even if they were willing
-to sell and had in fact bid to sell electricity at lower prices. This
-mechanism allows sophisticated market participants, such as defendants, to
-game the market by withholding bids in an effort to maximize the clearing
-price.
-25. The Real Time Market was not designed to handle large transactions,
-but merely to provide a mechanism to correct short term imbalances in supply
-and demand.  Defendants nonetheless pushed a substantial portion of the
-daily wholesale electricity sales into this market by under bidding capacity
-to the forward market leaving wholesale customers no alternative place to
-obtain the power to satisfy their retail customers' demand.
-26. The CAISO also manages the Replacement Reserve Market, which is used
-to balance supply and demand of electricity.  Sellers in the Replacement
-Reserve Market receive a fixed premium for having available capacity.  If
-called upon by the ISO to deliver energy, sellers in the Replacement Reserve
-Market also receive the Real Time Market price.  Thus, if generators know
-that capacity is short, they have an incentive to withhold supplies from the
-spot markets and push as much as possible into the Replacement Reserve
-Market.  Access to real time generating information facilitates such
-"gaming" of the markets by demonstrating, in real time, available competing
-supply.
-27. In times of high demand, the CAISO has the authority to purchase
-energy from out-of-state sources, as to which there is no operative price
-cap.  The CAISO was forced to do so during the Summer of 2000.  California
-generators and marketers can export electricity to surrounding markets in
-order to create artificial shortages and drive up prices in the California
-markets.  They can then resell that electricity to the CAISO at inflated and
+          ++++++CONFIDENTIALITY NOTICE+++++
+The information in this email may be confidential and/or privileged.  This
+email is intended to be reviewed by only the individual or organization
+named above.  If you are not the intended recipient or an authorized
+representative of the intended recipient, you are hereby notified that any
+review, dissemination or copying of this email and its attachments, if any,
+or the information contained herein is prohibited.  If you have received
+this email in error, please immediately notify the sender by return email
+and delete this email from your system.  Thank You
+
+ - July 11 License Agreement for Data Formats.DOC 
+
+FYI
+
+Francisco, I fully agree with you, and I thank you for being so pro-active with our business inMexico.  I can't see how could we progress without ideas like this one...  You are by far, the best lawyer we have had in the Enron de Mexico Team...  I appreciate it.   Best regards. 
+
+I am making a couple of important changes in our process that you should be aware.
+
+In the future, we will not be generally requiring legal opinions to be delivered with the Deemed Isdas (we may however require them on a case by case basis).  We will still require legal opinions with the Master Agreements.  Also, as you all know one of the problems to get from Mexican counterparties is the agent for service of process.  In the future we will be sending as part of our package the names, fees and form of contracts for three agents for service of process.  All the Mexican counterparties need to do is to choose one, sign the contract (it is normally one page by fax) and send it in.   Because this will expedite our counterparties getting agents for service of process, I will start to ask for such information both in the Deemed Isda and the Master.
+
+Finally, I just contacted the confirm desk to ask them to, in the future, always inform me of any Deemed Isdas they get executed from mexican counterparties.  Like this I can know and let you know exactly who is signing these documents and who is not.  Ideally, we should get these back within a matter of two to three days.  If not we should at least attempt to start contacting the counterparties.
+
+Just in case you are wondering why I am so concerned about the deemed Isda.  Before we have a Deemed Isda executed, if there is a problem, I will have to litigate in Mexico under Mexican law (ENA does not like this option).  Only after I get an executed Deemed Isda, I am out of Mexican courts and Mexican law.
+
+let me know if you have any questions and or suggestions to optimize our process.
+
+The above was duly authorized and will be implemented immediately.
+
+Francisco Pinto-Leite
+Enron Americas
+1400 Smith Street, EB 3888 
+Houston, TX 77002-7361
+
+Tel: 713-345-7942
+Fax:713-646-3490
+fleite@enron.com
+
+Thanks -- I agree.
+
+I liked her and found her to be articulate.  Her resume indicates a good legal background conducive to what I understand to be the type of work for the position, including her desire to work on a part time basis.   
+
+Cordially,
+Mary Cook
+
+I have the pager with me but don't know if it's working.  Would you mind sending a test message?
+
+Did you set up a lunch for me for tomorrow with David Mitchell?  It isn't on my calendar - or at least not the calendar I can access from the road.
+
+Hope you had a good weekend!

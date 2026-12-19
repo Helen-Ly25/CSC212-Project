@@ -5,7 +5,7 @@
 // --originals takes the source texts from DIR (for example the Enron chunks).
 // Without it, texts are made up from an invented vocabulary.
 //
-// For 500, 2500, 10000 and 25000 files, the copies follow the team's table
+// For 500, 1000, 2000, 4000, 8000, 16000 and 25000 files, the copies follow the team's table
 // (datasetPlans below): how many originals get 2, 3, 4 or 5 copies, exact or
 // near. Every other file is an original with no copies.
 // For any other count: 8% of files are exact copies and 2% near copies, with
@@ -22,13 +22,14 @@
 #include <iomanip>
 #include <iostream>
 #include <random>
+#include <set>
 #include <sstream>
 #include <stdexcept>
 #include <string>
 #include <vector>
 
-#include "dupfinder/file_scanner.h"
-#include "dupfinder/simhash.h"    // readFile
+#include "file_scanner.h"
+#include "simhash.h"    // readFile
 
 namespace fs = std::filesystem;
 using Lines = std::vector<std::vector<std::string>>;   // lines of words
@@ -153,13 +154,20 @@ namespace {
     };
     const Plan datasetPlans[] = {
         // A: 450 originals, 36 exact copies (16 + 6 + 4 + 10), 14 near (2 + 3 + 4 + 5)
-        {500,   {8, 2, 1, 2},       {1, 1, 1, 1}},
-        // B: 2250 originals, 200 exact (100 + 66 + 24 + 10), 50 near (20 + 12 + 8 + 10)
-        {2500,  {50, 22, 6, 2},     {10, 4, 2, 2}},
-        // C: 9000 originals, 800 exact (400 + 198 + 112 + 90), 200 near (100 + 48 + 32 + 20)
-        {10000, {200, 66, 28, 18},  {50, 16, 8, 4}},
-        // D: 22500 originals, 2000 exact (1000 + 498 + 252 + 250), 500 near (250 + 126 + 64 + 60)
-        {25000, {500, 166, 63, 50}, {125, 42, 16, 12}},
+        {500,  {8, 2, 1, 2},    {1, 1, 1, 1}},
+        // B: 900 originals, 70 exact copies (30 + 18 + 12 + 10), 30 near (8 + 9 + 8 + 5)
+        {1000, {15, 6, 3, 2},   {4, 3, 2, 1}},
+        // C: 1800 originals, 120 exact copies (40 + 45 + 20 + 15), 60 near (16 + 18 + 16 + 10)
+        {2000, {20, 15, 5, 3},  {8, 6, 4, 2}},
+        // D: 3600 originals, 280 exact copies (150 + 60 + 40 + 30), 120 near (32 + 36 + 32 + 20)
+        {4000, {75, 20, 10, 6}, {16, 12, 8, 4}},
+        // E, F: set D doubled and quadrupled. G: set D scaled by 6.25.
+        // E: 7200 originals, 560 exact copies, 240 near
+        {8000,  {150, 40, 20, 12},  {32, 24, 16, 8}},
+        // F: 14400 originals, 1120 exact copies, 480 near
+        {16000, {300, 80, 40, 24},  {64, 48, 32, 16}},
+        // G: 22500 originals, 1750 exact copies (938 + 375 + 252 + 185), 750 near (200 + 225 + 200 + 125)
+        {25000, {469, 125, 63, 37}, {100, 75, 50, 25}},
     };
 
     struct Group{
@@ -266,19 +274,27 @@ int main(int argc, char** argv){
         const std::size_t percents[] = {1, 2, 5, 10};
         for (std::size_t g = 0; g < groups.size(); ++g){
             outputs.push_back({texts[g], g, "original", "none", 0});
+            // Every near copy must differ from the original and from the other
+            // copies. Two copies with the same edit would be byte-identical and
+            // show up as an extra exact group that is not in the answer key.
+            std::set<std::string> made{joinText(splitText(texts[g]))};
             for (std::size_t c = 0; c < groups[g].copies; ++c){
                 if (!groups[g].near){
                     outputs.push_back({texts[g], g, "exact", "none", 0});
                     continue;
                 }
                 const std::size_t percent = percents[rng.below(4)];
-                const std::string before = joinText(splitText(texts[g]));
                 std::string after, type;
-                do{                     // an edit can cancel itself out; try again
+                int tries = 0;
+                do{                     // an edit can cancel itself out or repeat one; try again
+                    if (++tries > 1000){
+                        throw std::runtime_error("cannot make enough different near copies of a short original");
+                    }
                     Lines text = splitText(texts[g]);
                     type = edit(text, percent, vocabulary, rng);
                     after = joinText(text);
-                } while (after == before);
+                } while (made.count(after));
+                made.insert(after);
                 outputs.push_back({after, g, "near", type, percent});
             }
         }

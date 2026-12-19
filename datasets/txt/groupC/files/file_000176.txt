@@ -1,74 +1,74 @@
-Take care, and I'll look forward to chatting with you...
+uncapped prices.  As the PX Compliance Committee noted in its November 1,
+2000 Report ("the PX Compliance Report"):
+/ / /
+ "During periods of high Out-of-Market purchases, when prices are above the
+Real-Time energy price cap, in-state generators have an incentive to export
+energy out of California.  Surrounding control areas can effectively park
+that energy for resale to the CAISO Out-of-Market calls and return it to the
+state."
 
-	Travis McCullough
-	01/08/2001 06:41 PM
-		 
-Tana:
+Id. at p. 44.
+28. Notably, the summer of 2000 witnessed an approximately 370% increase
+in exports from  the California energy market, despite the very high prices
+and short supplies that existed in the State.
+  "Market power" is defined by the CAISO as the ability to
+significantly influence market prices and cause them to vary from
+competitive levels for a material period of time.  Generators and suppliers
+(including defendants) can exercise market power by physically or
+economically withholding electricity from the market, moving electricity out
+of the California markets, and by pricing and bidding their resources in
+ways that impede the efficiency of the market.
 
-I think I have the most recent verison of the North American ETA and PWA on 
-my system, but just to be sure, could you send copies to me via e-mil?  I 
-just want to make sure that I am sending out the correct version.  Some 
-potential customers of EnronOnline want to see what they would be required to 
-sign to have access to the system.
+29. Notably, the California energy market consists of a relatively small
+number of firms, some of which control a substantial fraction of the total
+generating capacity.  The small number of suppliers facilitates the exercise
+of  market power during periods of high demand, even when there is not a
+true scarcity of available generating capacity.  In addition, the relatively
+inelastic demand for energy further facilitates the exercise of such market
+power.
+B. Defendants' Improper Acts
+30. Prior to May 22, 2000, the CAISO began supplying the Western Systems
+Coordinating Council ("WSCC"), an organization consisting of electric
+industry participants, including defendants, with real time industry data as
+to electricity generating levels, known as metering data, and transmission
+system flow data, known as scheduling data, pertaining to individual market
+participants. Through the WSCC Internet web site, wholesale electricity
+market participants, including defendants herein, were thereby given access
+to real time data as to their competitors' actions, although access to such
+data was forbidden by the ISO Tariff.  When requested by various
+governmental entities, including the California Public Utilities Commission
+("CPUC") the WSCC refused access.
+/ / /
+/ / /
+/ / /
+ 31. CAISO/FERC Tariff section 10.2.6 states in relevant part;
+Meter Data supplied by an ISO  metered entity shall be made available by the
+ISO to the scheduling coordinator representing such ISO metered entity and
+other authorized users identified in its meter services agreement, but shall
+not be disclosed to any third party except as otherwise may be required by
+law, FERC any local regulatory authority or other provision of this ISO
+Tariff.
 
-Travis McCullough
+32. CAISO/FERC Tariff section 20.3.1 states in relevant part:
 
-EnronOnline, not Enron Net Works, entered into a NDA with the Enron Gas 
-Pipeline Group.  Would you like a copy of it. 
+The ISO shall maintain the confidentiality of all of the documents, data and
+information provided to it by any Market Participant that are treated as
+confidential or commercially sensitive under Section 20.3.2; provided,
+however, that the ISO need not keep confidential: (1) information that is
+explicitly subject to data exchange through WEnet pursuant to Section 6 of
+this ISO Tariff; (2) information that the ISO or the Market Participant
+providing the information is required to disclose pursuant to this ISO
+Tariff, or applicable regulatory requirements (provided that the ISO shall
+comply with any applicable limits on such disclosure); or (3) information
+that becomes available to the public on a non-confidential basis (other than
+as a result of the ISO's breach of this ISO Tariff).
 
-	Travis McCullough
-	01/08/2001 06:50 PM
-		 
-Did Enron Net Works enter into a confidentiality agreement with the pipeline 
-group with respect to posting pipeline capacity on EnronOnline?
+33. CAISO/FERC Tariff section 20.3.2 states in relevant part:
 
-Travis McCullough
+The following information provided to the ISO by Scheduling Coordinators
+shall be treated by the ISO as confidential:
 
-No Japanese connection...
+(a) individual bids for Supplemental Energy;
 
-	Jane McBride@ENRON
-	01/08/2001 07:36 PM
-		
-Happy new year Tana - hope you had a good holiday.
-I know I am late but no issues with this counterparty. Just FMI, is there a 
-Japanese connection with this company that i don't know about?
-
-Jane McBride
-Senior Legal Counsel
-Enron Japan Corp.
-
-Otemachi 1st Square Bldg.
-West 11th Floor
-1-5-1 Otemachi, Chiyoda-ku
-Tokyo 100-0004
-Japan
-
-URL:        www.enron.co.jp
-
-Tel.:       81-3-5219-4500 (Main)
-            81-3-5219-4553 (Direct)
-Fax:        81-3-5219-4510
-
-Assistant (Maggy Yamanishi)
-Tel.:       81-3-5219-4554          
-Email:      Yo.Yamanishi@enron.com
-
-	Tana Jones@ECT
-	2001/01/06 05:52
-		 
-We have a Counterparty on the 1/5/01 List, Accenture LLP that we need to 
-approve immediately.  Can you let me know ASAP whether you have any problems 
-with this counterparty.
-
-Are we missing any Japanese counterparties?
-	Jane McBride@ENRON
-	01/08/2001 11:29 PM
-		
-Dear Tana,
-
-Since we last discussed the above, I think I have only formally approved one 
-Japanese counterparty.  I am a bit concerned that something may be slipping 
-through the system.  Alternatively, no companies other than those on the 
-initial list have applied for passwords.  The metals people here came to see 
-me about one company recently but I have not been asked for approval re that 
-company formally yet.
+(b) individual Adjustment Bids for Congestion Management which are not
+designated by the scheduling coordinator as available;

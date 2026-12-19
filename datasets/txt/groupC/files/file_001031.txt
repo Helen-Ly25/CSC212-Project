@@ -1,79 +1,74 @@
-2.  This group also utilizes the Stentofon and Amtel Systems.
- a.  Again this floor is not wired to support these devices.
+That's it from our end.
 
-3.  The Response Time would be affected.
- a.  The Trading Floor Support Team is located on level 31, near the ENA 
-trading floors.
-  A team of only three supports all Enron's IPC phones, Recording channels, 
-Stentofons and Amtels on the Trading Floors.
-  Team members would have to use two elevator banks, instead of the stairs 
-for one or two floors, before they could be on site for this group.
- b.  We now have three other Trading Floors that we support that are not on 
-Levels 30, 31 or 32 and one more would hurt us even more.
-  The groups are EBS, EES and Bridgeline.
+Best,
+Jeff
 
-4.  There is no UPS power for that floor; so their computer systems would be 
-susceptible to power outages.
+Jim, I really don't see a need for this meeting - you can count on us not 
+dropping the ball.  I have a good understanding of the retail product 
+offering, in fact, we lead the outsourcing sales process for the large 
+industrial customers in NA until EES bought back their minority 
+shareholders.  I have a very good relationship with Dan Leff and Sunde.  I 
+already have Dan's committment to help service the execution of the business 
+initially.  As it grows and the product proves itself out we can staff.
 
-I am not sure what the reason(s) are behind this business unit wanting to 
-move to level 14, but I have an alternative plan.  Level 29 has been 
-completely cabled out with 12-pair cables for the IPC Tradenet phones and is 
-also cabled for Stentofons and Amtels.  This floor has been built out with 
-Trading Desk furniture as well.
+Regards
+Delainey
+James M Bannantine@ENRON_DEVELOPMENT
+11/30/2000 10:33 AM
+My assistant will be putting together a meeting/conference call for next 
+WEdnesday on how to move forward with retail in South America given the plan 
+to have retail report through the wholesale group in South America for 2001.  
+Key points for discussion will be:
 
-My suggestion is to have this group relocate to level 29 instead of level 14; 
-this will save the company both money and time.  Your help is needed to 
-convince Jeff's group to move to level 29 instead of 14.
+-brief overview of the state of the retail business in South America
+-brief overview of the current retail organization and how it would report 
+through wholesale
+-discussion of how we  move from where we are currently (good value 
+proposition, customer's signed up, organization to implement)  to make the 
+retail business a success:
+ -by having an interface with EES for best practices, systems, etc., 
+ -under wholesale budget and organization for simplicity and cost sake
 
-Any help that you can provide would be appreciated.
+Wednesday is Mark's first day back in the office from Europe, Dan will be in 
+Europe, Orlando will be in Brazil, others I believe in Houston, so we will 
+try to accomodate everyone's schedules or at least get a quorum of those 
+involved present on the call/meeting. 
 
-Thanks,
-Darren Adamik
-Mgr.-Trading Technology
-Enron Net Works
-713-853-4764
+Don, go ahead and set it up - what have been discussing with them on the gas 
+side?
 
-I'm so sorry.  My cell phone died, and wouldn't work with the car for some 
-reason.   And was in the office by the time you called at 6:30  ( a  little 
-problem this morn here)--thanks for the repeated attempts......
+Did CSFB tell them about the $400 Kw capital cost plus the three year 
+transistion agreement for $4.00 kw/m?
 
-_______________________________________________________________
+Tell Beverly or Kay to make time for next week if Mr Forster can make it.
 
-This message and any attachments are intended for the individual or entity
-named above.  If you are not the intended recipient, please do not read,
-copy, use or disclose this communication to others; also please notify the
-sender by replying to this message, and then delete it from your system.
-Thank you.
-_______________________________________________________________
+Regards
+Delainey
+Don Miller
+07/18/2000 07:26 PM
+Dave,
 
-You didn't call last night after Walgreens and you didn't answer this
-morning.   ???????
+CSFB spoke with DPL today.  Pete Forster (chairman) said he wants to meet 
+with you to discuss peakers and other opportunities on the trading and 
+marketing side.  Besides 3200 MWs of Ohio regulated assets, DPL has a peaking 
+strategy in ECAR and today has 400-500 MWs in development (interesting to 
+have peaking strategy with no T&M).  They would like to look at our peakers 
+to supplement strategy.  Forster didn't flinch when they said $400 kW is the 
+ballpark number.  More interestingly, Forster went into his desire to talk 
+with you about other ideas relating to T&M.  
 
-proceed with your recommendation.  Also, we do not need to store any data 
-once I see report. 
+Forster suggested 27th or 28th of July for the meeting.  You are more open on 
+the 28th.  It appears Forster may be open to coming down here.  He wants CSFB 
+and us to co-ordinate meeting schedule.  CSFB is DPL's main advisor, and the 
+guys that negotiated the KKR deal a while back.
 
-   
-	
-	
+Apparently we are talking with these guys on the gas side.
 
-Jeff:
+Regards,
 
-If further conversations with our technical folks, they have a suggestion 
-which I believe increases the flexibility of this report and a key question 
-which helps determine the resources required to support it.
+Don 
 
-First the suggestion.  If the report is designed to run with a Start date and 
-End date, you will be able to pick the reporting period.  For example a 
-particular week, a calendar month, the latest four weeks, etc.  This would be 
-in lieu of the more structured (hard coded) format in my e-mail of 
-yesterday.  I recommend this option.
+looks fine to me
 
-Second the question.  How far back in time do you want to query?   60 days?  
-90 days?
-
-There is an extensive data capture requirement to prepare this report.  Each 
-product will be queried a minimum of 24 times each day to capture the time, 
-bid price, bid volume, offer price, offer volume.  All of this data will need 
-to be stored for as long as you want to be able to query.   By limiting the 
-amount of time the data is kept, we can minimize the amount of data storage 
-resources required to support this report.
+regards 
+delainey

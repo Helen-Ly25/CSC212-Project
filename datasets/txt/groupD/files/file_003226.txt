@@ -1,74 +1,97 @@
-471547
-Enron sells EES
-25 MW
-141.05
-Palo Verde
-On Peak
+I made some revisions to the language Rose proposed.
 
-Thanks,
-Kate
+Here are some questions/comments:
 
-Kerri Thompson@ENRON
-12/01/2000 08:47 AM
-can you check with bob again, because i got confirms on the deals.  the 
-broker told me yesterday he forgot to tell bob.
+I deleted the references to changing any delegation of rights/obligations. =
+=20
+I'm not yet clear as to what the agency language will look like, and what=
+=20
+rights we need/want to change (i) the identity of the agent (ii) the role o=
+f=20
+the agent (iii) whether the agency can be terminated.  I'm just not that=20
+familiar with the structure yet, but if I can get that information, I'll wo=
+rk=20
+on it.=20
 
-   Kate Symes @ ECT                11/30/2000 06:05 PM
+I suggest we consider using a credit rating instead of "substantially=20
+similiar" comparison.  Just easier to decipher.
 
-Bob does not recognize these deals, and tried to check with the broker. He'll 
-talk to TFS in the morning to verify these and I'll let you know ASAP.
+Rose/Lisa, I've added some SPV language.
 
-Thanks,
-Kate
+I'm added receipt of final payment as an exception to the credit rating=20
+standard.  In other words, if they have received their final payment, they=
+=20
+can't use credit as a reason to not give consent.
 
-Kerri Thompson@ENRON
-11/30/2000 02:32 PM
-missing 2 deals for bob:
+I don't think we should agree to provide a list of power projects done by t=
+he=20
+assignee in the past 5 years.  I also think 3 years is a bit much on audite=
+d=20
+financials, but I didn't comment there.
 
-buy el paso
-cal 01
-141.00
-25 mw
-pv
-on peak
+I don't like their language that an affiliate must be intending to=20
+own/operate the plant.  I've just bracketed the langauge and added=20
+"construct", since I don't know if this point has already been agreed.
 
-sell ees
-cal 01
-141.05
-25 mw
-pv
-on peak
+Enough explanation, here it is (with Word file attached below):
 
-thanks
+Except for as described in Section ___ [ next paragraph], neither Party sha=
+ll=20
+assign any or all of their duties or rights under this Contract without pri=
+or=20
+written consent from the other Party; such consent not to be unreasonably=
+=20
+withheld, conditioned or delayed.
 
-471740 - Bob Badeer checked with Natsource. This is their deal. Broker 
-mistake.
+Notwithstanding the foregoing:  (i) either Party [Agent, too?] may assign a=
+ny=20
+or all of its duties or rights to any Affiliate or subsidiary without the=
+=20
+other Party=01,s consent; (ii) Purchaser may assign any or all of its dutie=
+s or=20
+rights to any Affiliate of Enron Corp., without Seller=01,s consent, [provi=
+ded=20
+that such assignee shall construct, own or operate the [Units] for the=20
+purpose of generating electric power for revenue], and (iii) Purchaser may=
+=20
+assign any or all of its rights and obligations without Seller=01,s consent=
+=20
+following [delivery/substantial completion?].  In each instance the=20
+assignment shall be effective as of the time the assignor delivers notice t=
+o=20
+the other party in accordance with [Section ]. [form to be agreed now?]
 
-471315 - This was PGET. It's been changed.
-
-471588 - This was 12/3, not 12/4. It's been changed.
-
-Thanks,
-Kate
-
-Jeff just finished inputting his deals - all of those should be there now.
-
-Bob just changed 471555 and 471556 to Cal-02.
-
-Sean changed the price to agree with Amerex - buy @280.00/sell @ 280.05.
-
-Kate
-
-Evelyn Metoyer@ENRON
-12/01/2000 02:29 PM
-Sean Crandall
-
-deal 471310
-Amerex shows price as $280.05 .....enpower has  $285.05
-deal 471311
-Amerex shows price as $280.........enpower has $285
-
-Jeff Richter
-I am missing the following deals for Jeff Richter brokered through Amerex:
-Enron buys Reliant 25 mw SP-15 at $195 for 12/3/00
-Enron sells Duke 25 mw NP-15 at $85 for Cal'02
+Seller shall only be deemed to be reasonable in withholding its consent if=
+=20
+the proposed assignee: (i) does not have [a credit rating of ___]=20
+[substantially the same or better credit quality than Agent] unless (a) the=
+=20
+proposed assignee provides appropriate guaranties, letters of credit or oth=
+er=20
+assurances of payment issued by an entity or person with [a credit rating o=
+f=20
+___] [substantially the same or better credit quality than Agent], or (b) t=
+he=20
+assignor agrees to remain liable for all liability under this Agreement unt=
+il=20
+[delivery/substantial completion], or (c) is a party participating in or=20
+providing financing or financing structures, including, without limitation,=
+=20
+structures related to leasing arrangements and project financing, including=
+ a=20
+special purpose vehicle receiving financing to develop and/or construct the=
+=20
+project for which Purchaser [or Agent] purchased the Equipment [add=20
+requirement of  delivery of  =01&rep letter=018 from Enron regarding financ=
+ing=20
+sufficiency], or (d) final payment (except for the retention amount) has be=
+en=20
+made to Seller;  (ii) is a direct competitor of Seller in the turbine=20
+manufacturing business, (iii) is an adverse party to Seller in any material=
+=20
+litigation, or (iv) if purchasing the Equipment, such assignee is not=20
+purchasing such Equipment (or rights thereto) as part of a transaction in=
+=20
+which Purchaser, Agent or their Affiliates is providing related goods and/o=
+r=20
+services to such assignee. =20

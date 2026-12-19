@@ -1,74 +1,80 @@
-Tim Green asked if they could set up an OBA at POI 78163 as the compressor =
-would not necessarily use the 100 Dths nomed daily?  I had him send an e:ma=
-il request to Zula Carter and myself indicating POI 78163 be added to the O=
-BA at POI 401 Gains County #2.   This e:mail request must be approved and Z=
-ula Carter will advise us when this takes place.
+Mike Day, partner
+Goodin, MacBride, Squeri, Ritchie & Day
 
-I got involved in this as I schedule for NGTS although I realize POI 401 is=
- on the So TX Team and assigned to Janet.
+   
 
-If I you have any questions feel free to call me.
+GMSRD Fee Schedule for Gas Accord II proceedings
 
-Nancy
+Michael Day          $300
 
-Cindy White <cwhite@pioneergas.com> on 05/31/2001 03:59:44 PM
+James McTarnaghan         $260
 
-This is to request that point 78163 be added to OBA for point 103253 Gaines
-County #2 401, effective June 1, 2001
+Jeanne Bennett         $220
 
-Pioneer Gas Pipeline, Inc.
-Phil Allard
+Alexandra Ozols         $130
 
-If you have any questions please reply to cwhite@pioneergas.com or call me
-at 915-655-3300
+Heather Patrick, paralegal      $ 85
 
-Thank you!
+Hi.  Sorry for the delay.  Today's big FERC hearing has had me wrapped up.  
+Please read the following and keep VERY confidential---it's an internal PG&E 
+summary.  Electronic version of OII to follow.
 
-<Embedded StdOleLink>
+Best,
+Jeff
+	Susan Scott
+	11/09/2000 09:41 AM
+		 
+The proceeding is I0011002; I think the order was issued Nov. 2.
 
-Wanted to give everyone an update on the status of the new report format for the
-morning meeting:
+Susan Scott
+11/06/2000 02:28 PM
+Jeff, I read in Gas Daily that the Cal PUC has issued an OII on the adequacy 
+of supply and pipeline infrastructure in southern California.  Could you have 
+someone send me a copy of the order whenever it is issued?  Steve thinks it's 
+something we might want to get involved in, but I need to know more.  
 
-	The report is completed for all information except:
+Great to see you last week.
 
-		Storage
-		Operational Capacity
-		Current and Accum Imbalances
+Ciao,
+Susan
 
-The group working on this feels they will have all pieces of information 
-available and the report completed by June 15, 2001.  The above referenced
-fields have been a challenge to get  the data base populated as needed.  But this
-group has done an excellent job in striving to give us an accurate report and not
-giving up on possibilities.
+thanks again for hosting.  most kind of you, and we seemed to make a lot of 
+progress.  did you get enough money for dinner?
 
-As you are aware, Gary and Darrell have already started using the report
-and we have changed how we report outages and allocations.  Storage will
-change once the new report is completed.  
+Lynnette Barnes
+08/31/2000 01:58 PM
+Article appeared on Energy Insight's web.
 
-Don Powell and Dale Ratliff have been an excellent resource and very helpful to
-ensure we get the product we need.  
+Energy Commission Committee Recommends Moss Landing Licensing 
+A California Energy Commission Siting Committee has recommended that Duke 
+Energy's proposed 1,060 MW Moss Landing Power Project located in Monterey 
+County should be given full Commission approval. 
 
-If you have any other questions or any concerns about not getting the new
-report before June 15th, please let me know.  Thanks. Lynn
+The Moss Landing Siting Committee recommends the plant be approved for 
+construction and operation at the existing Moss Landing Power Plant site that 
+was previously operated by PG&E for approximately 50 years. According to the 
+Committee, the Moss Landing project is entitled to certification not only 
+under local ordinances and regulations but under the Warren-Alquist Act and 
+the California Environmental Quality Act (CEQA), based upon evidence 
+presented at formal public hearings. 
 
-FYI.  Thanks. Lynn
-Alice, would you get with Jennifer and see if this is what we need and then let everyone know.  Call me if you need help.  Thanks.
+The Committee has specified that Duke Energy will pay $7 million to support 
+steps that mitigate the impacts of the power plant's operations on the area's 
+marine biology. The $500 million Moss Landing Power Plant Project is a 
+natural gas-fired combined cycle power plant to be located near the Moss 
+Landing Harbor. The Commission began its review of the project in August 
+1999. 
 
-I put a stored procedure on etsadhoc...adhoctest.  It is called jlowry.storage_report.  It expects two parameters, 1. the gas date and 2. the service type (FDD, IDD, or SBA).
+The proposed project is scheduled to be on-line by summer of 2002. If 
+approved, the project will increase the total generating capacity of the Moss 
+Landing plant to approximately 2,590 MW. 
 
-I believe the calculations are what you requested in your document.  I have not worked on the swing calculation because I'm not sure I have access to all the required data.  Also, I think you probably want the scheduled withdrawal to be a negative number so you'll get the net when you add injection and withdrawal together.  I essentially changed your net calculation to be injection - withdrawal, rather than adding the two together.  If this is wrong, let me know and I'll correct it.
+Thanks.  Will do.  It's going to be a long haul.
 
-Let me know if you need anything else.
-
-Jennifer
-Jennifer,
-
-The report with the storage criteria is attached at the bottom of this email.
-
-Thanks,
-Alice
-Alice,
-the information you need from TMS can be found in the etsadhoc database of ETSADHOC server (ETSADHOC.ets.enron.com; ip address: 172.30.10.144).
-Depending on whether you need nomination or scheduled information, you will need to query against either the Nom or Sched table.
-
-Let me know if you need more information
+Hi.  Nice to see you in Houston.  I'm giving a presentation on gas issues on 
+Tuesday.  I've got a draft of the message points you circulated on 9.28 
+regarding "why gas prices have increased" (have those changed?); I've got Ken 
+Lay's gas presentation before the National Governor's Conference (9.20.00); 
+and Gil Muhl's presentation to the AGA  in Washington D.C. on 9.19.00.  Are 
+there other presentations that would useful to look at in preparation for the 
+talk?

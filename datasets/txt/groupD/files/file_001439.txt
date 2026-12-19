@@ -1,75 +1,75 @@
-L.  Mrig
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
 
-Electric  Utility Consultants, Inc. (EUCI)
+Please do this ASAP...I have to head out of town for a few days and we need this done ASAP.  Thanks.  Curves are under NW and SW in the netco directory - ask Kam for help.  Thanks.
+PL
 
-5555  Preserve Drive
+The curve files for Netco will need to be modified before they are used in the new environment.
 
-Greenwood  Village CO 80121
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
 
-Tel:  303-770-8800
+2) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
 
-Fax:  303-741-0849lmrig@euci.com << mailto:lmrig@euci.com >> 
+3)	Save your curves as normal
 
- 
+4)	Any questions or problems, please give me a call 
 
- 
+<Embedded Picture (Metafile)>
 
-If you have any questions about this meeting, please contact Dan Luciano @ x5-3911.  
+NG-Price contains All physical and All intercompany
+ENA-FT-WC-SJ Financial Deals that are out of the money
+ENA - FT-WT-SOCAL Financial Deals that are in the money
 
-Thanks.
+Shout with anymore questions.
+PL
 
-Kevin,
+FYI -looks like everything is fine.  sorry for the mix up.
+PL
 
-Got your voicemail.  I put a call into Jody Pierce regarding (1) the monies which I believe you are owed due to the change in the carry charge (8% vs. 9%) and also the additional depreciation that you should not be required to pay and (2) the balance of the major maintenance account.  In addition, I did speak with Don regarding the increase in the price for the Summer offtake.  I haven't been able to get in touch with Blandford on this but will let him know that the offtake portion of the deal is a bit of a moving target.
+Dinah or Karla,
 
-Stuart
+We have been experiencing some call volume on active employee's who are receiving term packet information from Hewitt, but are still active in the system.  Do you know why that is?
 
-Please adjust calender. 
-Thanks.
-
-The Trader's Roundtable Meeting has been cancelled for today, June 12th.  Also, there will not be a Trader's Roundtable meeting on Tuesday, June 19th, due to the PRC meetings which are being held from 12:30 - 6:00 pm. in EB 3321.  Thank you.
-
-Judy
-There will be a Trader's Roundtable Meeting today at 4:00 pm in EB3321.  Please let me know if you are unable to attend.
-
-Thank you,
-
-Judy
-3-0655
-
-thanks for the invite, but I won't be able to make it.
-
- 
-
- - 01AMEREX POWER1.doc << File: 01AMEREX POWER1.doc >> 
-
-Do you have a list of people for the special trip?   What do you think?
-
-	Cabo
-	Courdelane (sp?)
-	Vegas
-
-We need to get the list of names to aviation ASAP.
-
-I would support 90 MW at Homestead.
-
-Kevin,
-
-Greg Krause asked me what the desk thought of 90 MW of LM6000 generation in Homestead FL. I told him that the transmission looked very favorable for 90 MW (w/o other generation added in the area). What do you think about having the generation there from the commodity perspective?
-
-Bill Rust
-
-Could you take a crack at a draft for the Skilling/Lay presentation.   The presentation should focus on supply/demand (97-02), RTO progess in each region, and the progression of heat rate curves (expanded last year and compressing this year), pricing history, volatility graphs, etc.
+Please advise.
 
 Thanks.
+Irma Alvarez
+HR Svc Connection
+Ext. 3-1543
 
-Can you guys start putting a high level presentation together for your region for a presentation to Lay and Skilling.  I'll try to set up the date or dates but can you guys send me something tentative by next Wednesday.  Touching on the past and how its changed vs current and forward would be a good way of looking at it.
+P.S. Phillip - I show Melissa active in SAP with no future term action out there.  Thxs, Irma 
 
-Liz can you try to set up a date 2 weeks from now with Skilling and Lay.  Tim were you going to be in Houston this month.  If so it might be easier to do it then.
+Melissa Videtto received a termination package over the weekend and should not have.  Can you please confirm she has not been terminated so I can send an email confirmation to her manager and herself?  thanks
 
-John
-Per our conversation on yesterday..... Greg wants your guys (their show - give them the face time) to prepare a presentation on Natural Gas & Power Fundamentals. Can we pull this together in the next couple of weeks?
+Marla Barnard
+Vice President - Human Resources
+Enron Net Works and Enron Broadband Services
+713-345-8158
+Cell:  713-898-3083
 
-Many Thanks,
+P-1450608
+B-1450609
+I-1450610
+GDM-1450611
+GDY-1450612
 
-Liz Taylor x31935
+PL
+
+here is the forwards detail minibook.  Looks like three deals today.  I have sorted by counterparty and period.  Looks like a few of these deals go out to calendar year 2002.
+PL
+ 
+
+While I was out Friday, we were expecting to get letters for people to sign for Netco, any news on that?
+PL
+
+file is saved to o:/_dropbox/finanical transprt 1220
+PL
+
+if your values ref out on the transport model - hit Clt-Alt-F9.
+PL
+
+here it is, good luck.
+PL

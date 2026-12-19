@@ -1,74 +1,75 @@
-(2)  Have you thought about electronic notice provisions?  Shouldn't 
-default/termination notices be in writing to the appropriate counsel/Corp. 
-secretary?  And, can we agree to "electronic notices" at all?  There is no 
-electronic address for a Documentation Desk or Assistant General Counsel.  I 
-am seeing this type of provision in electronic trading agreements.
+Rogers
+I have attached a copy of a draft section to our upcoming eastern grid for
+your comment. I would be interested in your views of our views.
 
-Thanks.  Sara
+Regards,
+Allan Stewart
 
-The revised draft looks good to me.
+ - COALEast.doc << File: COALEast.doc >> 
 
-I haven't seen any of the press reports (even though I am in London and I 
-hear that's where they were) but I thought this was a well drafted response.  
-The only additional rumours I have heard indicate that the police may have 
-been rough in their handling of demonstrators outside the fence at the plant 
-construction site.  I remember hearing that there were times that the 
-construction workers feared for their lives because of the vehemence of the 
-protesters.  I guess that didn't make it into the Human Rights Watch (ever 
-heard of them?) report.
+Having any luck.   Look at my coal markets.
 
-Mark
-Over the next few days, you may see some press coverage of a report that was 
-issued by the Human Rights Watch which alleges human rights abuses in 
-relation to the Dabhol Power Company (DPC) project in India. As you know, 
-Enron is a 50 percent owner of the Dabhol project, which should be 
-operational next month.
+Kevin -
 
-We want each of you to know that this report is entirely without basis.  We 
-are very disappointed that Human Rights Watch has chosen to listen to the 
-perspectives of the people who have opposed the project since the beginning. 
-As you are probably aware, project opponents filed more than 20 lawsuits 
-against the project in the Indian courts over the past four years.  Every 
-lawsuit was dismissed, withdrawn or ruled in DPC's favor.  The project is 
-clearly above reproach.
+Was just going in to play around with the 03-04 off peak markets and it indicated that limit orders were not available.  Can you check and see if they have set the markets up to accept limits?  
 
-Enron was advised of the Human Rights report just a few days before it was 
-issued.  The Dabhol Power Company, the Government of Maharashtra and our many 
-supporters were never even contacted.
+RH
 
-DPC has worked hard to promote positive relations within the community.  A 
-handful of people who oppose the project were interviewed for this report in 
-great detail.  Unfortunately, the good relationships we have built with a 
-large percentage of the community were not reflected.  Our community efforts 
-have included building a school and a hospital, planting thousands of trees 
-at the site, building wells for drinking water and conducting numerous job 
-training programs for area residents. Last year, Enron made a $500,000 grant 
-to CARE to be used for programs in the state of Maharashtra.
+Casey Evans has all of this.
 
-Our media statement on the issue is as follows:
+As you finalize the personnel issues, any information regarding which trader will be managing each location is extremely helpful.  The reason for this is because we must apply the trader to the appropriate product(s) in order to test the system completely.  Using the information you provide, we will be able to make sure the traders are set up correctly prior to our go-live date.
+ 
+Kevin
 
-Dabhol Power Company does not tolerate human rights abuses by its employees 
-or contractors.  And, while we respect the work of Human Rights Watch and its 
-mission, this report is out of context at best and dredges up allegations 
-that have been put to rest over the past four years.  Much of the report 
-deals with concerns over state police actions, over which we have no control, 
-and it is misleading by Human Rights Watch to allege so.
+I don't have this finalized yet until final personnel decisions are done.
 
-Please refer any media inquiries to the Enron International public relations 
-office at 713-646-6416.
+Kevin, 
 
-Congratulations Jeff!  And great pictures - big brother looks a bit happier 
-than the last time I saw him.
+Please identify which trader will be managing the locations you have listed below so we can have the system fully tested as soon as possible.  I understand that we will be using peak and off-peak only for the locations below.  We will work with the trader of the Ontario location and Leslie Hansen to develop this location, as we do not have anything in the system for this yet.  Thanks, in advance, for your response.
 
-Mark
+Kevin 
 
-We should probably start thinking about an agenda for this meeting if only so 
-that we can determine appropriate attendees and get it on their calendars.  
-Do you have anything in particular in mind?  Were you thinking 
-legal/regulatory/operations/business/marketing?
+Please ensure products are set up accordingly. 
 
-Hope you're having a fun weekend!
+Thanks, 
 
-Can you please arrange EnronOnline guest user IDs for the following people 
-(these are  lawyers at Milbank, Tweed, Hadley & McCloy helping on EnronOnline 
-issues):
+Dave 
+The UBSW Energy on-line products should be limited to the locations below through 2003 only.   Off-Peak markets will be only in NY, PJM, NEPOOL, and ERCOT.
+
+*       NEPOOL PTF 
+*       NY Zone J (FP and Basis) 
+*       NY Zone G 
+*       NY Zone A 
+*       Ontario (FP and Basis) 
+*       PJM East Hub (FP and Basis) 
+*       PJM West Hub 
+*       PJM West (Basis) 
+*       Cinergy 
+*       Com-Ed (FP and Basis) 
+*       TVA (FP and Basis) 
+*       Entergy (FP and Basis) 
+*       SOCO 
+*       ERCOT South (FP) 
+*       ERCOT North (Basis) 
+
+Casey - Please see above the markets that will be Fixed Price (1-30 day market) and Basis/Spread (forwards). 
+
+Kevin Presto 
+Vice President, East Power Trading 
+Phone:  713-853-5035 
+Cell:  713-854-3923 
+Fax:  713-646-8272 
+
+I defer to Dana on this issue.
+
+In the process of interviewing Paul Thomas for a promotion into the AA program, the feedback from some of the interviewers suggests that perhaps he would be more appropriate as an associate rather than an analyst.  He is currently listed as a specialist but has a history of excellent performance and 4-5 years work experience.  Would you be open to considering an associate role for him?
+
+*Note...as a point of reference, you have Eric Saibi and Peter Makkai slotted for analysts.
+
+Should be Dana Davis
+
+Will do.  OK to list you as the "Contact Person"?
+
+Please handle for me ASAP.
+
+Thanks.

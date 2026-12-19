@@ -1,76 +1,75 @@
-Mat
+No problem.  Doug is a good guy that I want to put under contract.  What's 
+the status with his immigration?  Could we be in a scenario that he has to 
+work our of canada for a while?  
 
-Tara,
+Jeff
 
-It looks to me like the following dates are missing for CIG/WIC
+Shanna Funkhouser@ENRON
+10/17/2000 10:07 PM
+Jeff,
 
-CIG 	- 5/2/01
-	- 4/9/01 - 4/20/01
+Jane Allen and I met with Doug today to discuss the green card procedure for 
+he and his wife.  We will start this process immediately, but it's a long 
+road - approx 2.5 years.
 
-WIC	- 5/2/01
-	- 4/7/01 - 4/22/01
+Doug asked if we would be willing to cover immigration attorney fees for his 
+wife should she find an employer willing to file for a work permit, but is 
+unable to pay legal fees of  $2-3,000.  It is fairly common that Enron would 
+cover legal fees for the spouse in this situation, but I will need your ok.
 
-Date ranges are inclusive.
+Shanna
 
-Mat
+please print
+Shanna Funkhouser@ENRON
+10/17/2000 09:35 PM
+The attached resume is for an employee, in Enron South America, which is 
+being redeployed.  Please take a look at him and let me know if you have any 
+interest in discussing opportunities in your area.
 
-Just wanted to let you know that i'm having some flowers delivered to the house tomorrow (Sat) for Mother's day.  They couldn't give me a time, though.  I told them to leave them on the porch if noone is home.
+Shanna
+Erik Kingshill
+10/17/2000 09:33 AM
+Sent by: Erik Kingshill
 
-Also, I just got invited to play golf at TPC, which if you don't know, is the venue for the Houston Shell Open.  A round costs at least $100, but free for me.  I better get to the range tomorrow.  Unfortunately every muscle in my body aches from working out and today we did arms, so i'm really in trouble.  Oh well.....
+please print
+Mark Tawney
+10/17/2000 06:55 PM
 
-Talk to you soon.
+I know you're a technology guy, and thought you might find this useful.  
+Launch or view the application.....
 
-Mat
+Jeff  (aka capitan)
+Jennifer Burns
 
-Charles,
+10/17/2000 04:15 PM
 
-The attached table contains monthly flows to the referenced Southwest Gas meter points off of El Paso, Kern and PG&E.  As I indicated earlier, SWG may have deliveries off of Socal which we would not be able to see.  Also, there may be unidentified SWG meter points not included in the attached file, and we are missing some days of data so the actual numbers may be a little higher.  Finally, if this data is used for pricing/hedging analysis, one should be careful which prices they use for comparison.  SWG territory in California would be subject to California pricing, while that closer to the producing basins would be priced differently.  In addition, Southwest Gas owns transport capacity on El Paso, such that they were really only vulnerable to San Juan or Keystone price fluxuations, and not Socal.  You could only make a hedging estimate if you knew their transport capacity, which I do not (it is available on El Paso's website).  Anyway, that's all I have.
+ I don't know if you've heard, but starting Jan 1,2001 you
+> will no longer be able use a cell phone while driving unless
+> you have a "hands free" adapter.   I went to Circuit City and
+> they wanted $50 for a hands free adapter!!! I  have managed to
+> get hold of some "off brand" units and was wondering if anyone
+> is interested. These kits are compatible with any mobile phone
+> and  one size fits all. I paid $5 each for buying in quantity.
+> I'm selling them for $6.  I tried them out on Erisson,
+> Motorola, and Nokia phones and they  worked perfectly.  A photo
+> is attached.  Take a look and let me know if you want one.
+>
+>
+>
+>  <<JPEG File Interchange>>  <<ATT30979.txt>>
 
-Mat
+ - HANDSFRE.JPG
 
- 
+please print
+For your information, attached is the Enron Global Markets LLC Monthly Legal 
+Report for October 2000.
 
-One more thing, we have no way of knowing what gas was bought at index vs. daily.
+Please call me if you have any questions.
 
-Charles,
+Regards, Alan
 
-The attached table contains monthly flows to the referenced Southwest Gas meter points off of El Paso, Kern and PG&E.  As I indicated earlier, SWG may have deliveries off of Socal which we would not be able to see.  Also, there may be unidentified SWG meter points not included in the attached file, and we are missing some days of data so the actual numbers may be a little higher.  Finally, if this data is used for pricing/hedging analysis, one should be careful which prices they use for comparison.  SWG territory in California would be subject to California pricing, while that closer to the producing basins would be priced differently.  In addition, Southwest Gas owns transport capacity on El Paso, such that they were really only vulnerable to San Juan or Keystone price fluxuations, and not Socal.  You could only make a hedging estimate if you knew their transport capacity, which I do not (it is available on El Paso's website).  Anyway, that's all I have.
+What's the story here.  
+	
+	
 
-Mat
-
- 
-
-Thanks.  I'll get her resume to you tomorrow.  She doesn't have a graduate degree, yet she probably has more experience than a typical analyst.
-
-Mat
-
-We have an Analyst/Associate program for HR.  If she has an MBA or graduate degree we would consider her for the assoc. program.  Otherwise, she might fit in the analyst program.  Forward her resume to me and I will pass it along.  She can contact Karen Buckley at 713 345 4667 after you give me the resume.  Karen is the lead recruiter/program manager.  Let me know if you need more info.
-
-Jeanie,
- 
-I have a friend who is interested in an HR position with Enron.  She spoke of a rotational program for HR that I am not familiar with.  Do you know anything about the program, or who I might forward her resume to for an HR related position in general.  She has a few years of experience with a smaller firm, and I think she's looking for a company with a more established HR department like Enron.  Also, do you have knowledge of specific positions we are trying to fill in ENA?  Any info would be helpful.  Thanks.
-
-Mat
-
-sick of emails yet.............the last line in the table is not SWG, please ignore.
-
-Thanks for the info!
-
-Tara,
-
-It appears that from December 1999 back (although I haven't checked everything), Kern historicals were loaded improperly (wrong column from the website).  So, another major action item will be to reload those actuals.
-
-Mat
-
-Eliminating the effect NULL values have on MDX AVG's in History is progressing but has been filled with additional problems.
-
-The solution to divide the sum from the cube by the count of nonnull days from SQL is practically done. In addition to 
-all day Friday.  Five hours were put in over the weekend.  Much of this time has been spent resolving the underlying problems
-that pose a problem to consistiency of results..
-
-Done:
-Develop query -- spRPT_GetAllDaysWithData
-Parameterize query
-Modify Program structure to call query with necessary parameters
-Determine most complete cycle to use (Get cycle with most number of days of data) 
-Verify Queries -- Started
+I agree.  We do not need anyone speaking at this.

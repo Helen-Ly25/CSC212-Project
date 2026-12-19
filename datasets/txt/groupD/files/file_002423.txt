@@ -1,79 +1,74 @@
-I know that Erin has worked hard.  I hope that she and her husband are doing 
-well.  --Sally  
-
-   
-
-	
-	                           
-	
-
-Sally --
-
-I acted impulsively when I saw you this a.m.  I was so excited to know you 
-were on the 33rd floor where I was picking up United Way shirts that I didn't 
-control my enthusiasm over seeing you.
-
-I apologize if I disrupted you.
-
-Griff
-
-P.S.  I hope your family is doing fine.  Erin graduates in December from 
-UT-Dallas with her masters in Speech Path.  She and her husband are doing 
-very well and very much in love.
-
-There is a problem with this process.  When Sally goes to website & enters 
-her ID & password, steve.beck comes up - not sally.beck.  Until this is 
-fixed, she will be unable to process these requests.  Please either fix this 
-or find another way for her to approve.
-
-Thanks,
-Patti x39106
-(Sally Beck's Assistant)
-
-ARSystem@ect.enron.com on 08/08/2000 07:04:07 PM
-This request has been pending your approval for 4 days. Please click 
-http://itcApps.corp.enron.com/srrs/Approve/Detail.asp?ID=000000000001126&Email
-=sally.beck@enron.com to approve the request or contact IRM at 713-853-5536 
-if you have any issues.
-
-Request ID          : 000000000001126
-Request Create Date : 8/3/00 9:14:22 AM
-Requested For       : ina.rangel@enron.com
-Resource Name       : EOL US Backoffice  Stack Manager
-Resource Type       : Applications
-
-	Security Resource Request System	
-Application Approval		
-Please review and act upon this request. You have received this eMail because 
-you are listed as an approver on the original request.
-			Instructions	
-For: 	Thomas Engel                   			
-Request	Original: 			
-Application Name:	EOL - Backoffice (US)			
-Request Type:	Grant			
-Role(s):	EOL- Bridge Monitor, EOL- Reports			
-Comments:	To assist with EOL to SITARA bridge issues.		Review the request in the 
-Request section at left.
-			For more information regarding who the request is for, do the following:
-			Click on the name for PeopleFinder info
-			See the Further Information section below
-			In the Approval Section, select Approve or Reject, enter comments as 
-necessary and click [Submit].	
-
+The Goods and Services Tax (GST) in Canada is levied on sales of gas at a delivery point in Canada and where the gas will not be exported from Canada. The buyer pays the seller the amount of the  GST which is a per cent of the purchase price.  The seller, in turn, remits the amount of the GST to the appropriate Canadian authority.  In structuring the deal, be sure that you make it clear that the Contract Price does not include the GST.   If the gas it to be exported the buyer needs to notify that the gas is "zero-rated"  so it is not subject to the GST.
  
+Wade - Do you know who in settlements is handling GST payments?  I hope we still have someone who can do that.  
+ 
+Please let me know if you have any other questions.
+ 
+Stacy
+x3-5705
 
-	Further Information		
-	         		
-Requestor:			Thomas Engel
-Manager:	Scott Mills		
-Request Date:	08/04/2000 09:30:16 AM		
-RC #:	2184	WO #:	
-Company #:	413	Priority:	Normal
-General Comments:			
+Do you know the answer to the tax question, or at least who to ask?
+ 
+Thanks,
+ 
+Kay
 
-The United Way Executive Solicitiation is underway.  You should have received 
-an e:mail message about a week or ten days ago which let you know that you 
-this year pledges should be made on line.  Mark Frevert reminded everyone at 
-today's ENA staff meeting to complete their pledges by Tuesday, August 8.  If 
-you have not already done so, I would encourage you to complete your pledges 
-before Tuesday.  Patti Thompson can tell you where to go on line to do this.
+Opps.  Didn't mean to hit send it just yet.  Much better now. 
+
+Cc:     Fowler, Kulvinder; Schumack, Sherlyn 
+Today we discovered that ENA has 310,000 MMBtu parked with The Consumers' Gas Company Ltd. (an affiliate of Enbridge Inc.) at Dawn that needs to be withdrawn by March 31, 2002.    Dan White (403-508-3184) at Enbridge faxed me their confirmation.  According to Dan, this gas was parked in May and June 2001.  Per Enbridge's confirmation, "Customer shall pay Enbridge a fee of $.22 US/MMBtu...prorated over 12 months".  The confirmation makes it clear that March withdrawals are interruptible.  Dan didn't know if ENA has paid the fee but he is letting ENA take this gas for March!!!  So far have not been able to find a deal ticket in Sitara or tagg that applies to this deal. 
+
+Tomorrow, I will get bids from some of the companies ENA has done business with in the past at Dawn.  Before I sell the gas, I will 
+
+        1.  verify the creditworthiness of the company we are selling to 
+        2.  make sure the company we are selling to agrees to pay us for the gas and doesn't net this with some other item.
+
+Kay, the point we are selling the gas at is Dawn which is in Canada.  Are there any special tax issues to address? 
+
+Any comments or questions? 
+
+Listed below are some of the companies ENA has done business with at Dawn 
+
+AEP Energy Services, Inc.      
+Aquila Canada Corp.    
+BP Canada Energy Company       
+Cargill Energy Trading Canada, Inc.    
+CMS Marketing, Services and Trading Company    
+CoEnergy Trading Company       
+Consumers Energy Company       
+Consumers Gas Company Ltd., The
+Coral Energy Canada Inc.       
+Duke Energy Marketing Limited Partnership      
+Duke Energy Trading and Marketing, L.L.C.      
+Dynegy Canada Inc.     
+Dynegy Canada Marketing and Trade, a division of Dynegy Canada Inc.    
+El Paso Merchant Energy, L.P.  
+Engage Energy Canada L.P.      
+Nexen Marketing
+PanCanadian Petroleum Limited  
+PG&E Energy Trading, Canada Corporation
+PG&E Energy Trading-Gas Corporation    
+Phibro Inc.    
+Reliant Energy Services, Inc.  
+Sempra Energy Trading Corp.    
+TXU Energy Trading Canada Limited      
+WPS Energy Services, Inc.      
+
+                
+
+I'll be taking off the 1/2 day next Tuesday April 16th and all day next Friday April 19th unless someone has pressing needs.  Kathy Kelly will be backing me up on all gas activity next Friday.
+
+im an email mo fo.  whatever that means
+
+you're just a busy bee today Chris....
+
+Per John Maybray (716-827-2385) at National Fuel, the following capacity was recalled effective 1/1/02.
+
+Pipe	Contract		MDQ	End Term	Sitara		Comment
+NFUL	B00693-038181		9,005	10/31/02	1190912	Recalled effective 1/1/02.  I adjusted the deal in sitara.
+
+Suzanne, give them Priscilla's number or my number.  Priscilla is at 713-345-3736 and my number is 713-853-4743.
+
+thanks
+
+Unify shows some production in November and December on CNG Appalachia.  Small producer.  We owe $539.35 for November and $338.40 for December.  Unless there is value we are not paying December production and of course we are not paying November.  The points on CNG are #4281001 and $4371101.  Let me know what I can do - maybe give the customer my number to call.

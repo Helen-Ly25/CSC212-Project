@@ -1,75 +1,75 @@
-Steve has described the problem accurately.  Setting up a dummy book solves the problem for us, but not for Enron as a whole.  If no one monitors the dummy book on the daily basis (which probably won't happen if there is no ownership), then you still have the possibility of positions falling into that book and never showing up in the book that they were intended.  Why can't a process be put in place for the initial set-up of a book in TAGG?
+Most other leading Internet stocks started strong but finished lower,
+with Yahoo! (Nasdaq:YHOO) sinking 26 11/16 (-7.58%) to 325 1/4, CMGI
+(Nasdaq:CMGI) down 8 (-6.77%) to 110 1/4, Ebay (Nasdaq:EBAY) off 14 1/8
+(-9.39%) to 136 3/8, and priceline.com (Nasdaq:PCLN) declining 5.61%
+(down 3 9/16) to 59 15/16.
 
-Monica
+CompUSA (NYSE:CPU) shares bolted 41.67% (up 2 13/16) to 9 9/16 after
+Grupo Sanborns SA de CV, a Mexican retailing company, announced plans
+to acquire the U.S. #1 computer retailer for $10.10 per share in a cash
+tender offer.  Grupo Sanborns said in a statement that it expected
+Telefonos de Mexico (NYSE:TMX), Microsoft Corp. (Nasdaq:MSFT) and SBC
+Communications (NYSE:SBC) to be minority investors in the company.
 
-do you guys agree?
-Tim,  The root problem was related to the default mapping logic in the 'interface' job that moves the ERMS gas calc results to the portcalc results tables.  If mapping logic is not set up for a new book, the job was defaulting the gas deals to the ST-PLT desk.  The default mapping has been changed to a dummy  ZZ_erms book, which will prevent the deals from showing up in the wrong book if the mapping logic is not updated.
+Level 3 Communications (Nasdaq:LVLT) announced a major acceleration and
+expansion of its business plan, saying it would spend $3.5 billion in
+capital expenses in 2000 and $2.5 billion in 2001 to build out its
+global fiber-optic networks.  Level 3 shares closed up 2 3/8 (+2.15%)
+to 112 7/8.
 
-In reference to Beth's concerns... turns out this was a limitation in our production code, not an IT change to production data, so we should be OK on that front.  
+In a strange trading pattern, shares of Enzo Biochem (NYSE:ENZ) were
+all over the map today, rising as high as 139 before ending the day
+down 44 (-36.07%) to 78.  Despite the gyrations in stock price, there
+was no notable news concerning the bio-tech company.
 
-The long-term solution would be to remove the hard-coded logic, set-up table structures, and maintain the mapping rules through a user screen.  Given our other priorities, and the default logic change, we will not pursue this option.
+Other big movers in the tech sector included:
 
-Let me know if you have any other questions or concerns.
+-- MP3.com (Nasdaq:MPPP), down 1/2 (-1.69%) to 29 1/8 on heavy volume
+after the online music service provider announced late last week it is
+being sued by an industry trade group alleging breach of copyright.
 
-Steve
+-- Lexmark Intl. (NYSE:LXK), up 12 1/64 (+14.93%) to 92 1/2 after
+reporting better than expected fourth quarter earnings and giving a
+positive outlook for 2000
 
-thanks for the concise description of the problem.  i should have cc'd you on the original message.  your description is much better than mine.  now that beth has a better understanding of the issue, how long will it take to get solved!?
+-- Avista Corp. (NYSE:AVA), soaring 15.16% (up 7 1/8) to 54 1/8 after
+announcing its business-to-business (B2B) affiliate landed contracts
+with CVS (NYSE:CVS), Home Depot (NYSE:HD), Staples (Nasdaq:SPLS), and
+Time Warner (NYSE:TWX);
 
-The problem is not that we should enter a reversing trade in the system as this would misrepresent the positions across the board.  The problem is that the position belongs to another book within Enpower.  The users have no access to the screens which define where our gas books are mapped in Enpower; therefore, IT has to manually define the correct mapping for us.  When the manual fix has not been made, we have true positions for one book mapped to another book.
+-- Siliconix (Nasdaq:SILI), rising 56 3/4 (+34.66%) to 220 1/2 after
+the electronics component maker reported blow-out earnings and strong
+revenue growth.
 
-Stacey
+-- PMR Corp. (Nasdaq:PMRP), surging 109.09% (up 3) to 5 3/4 on news of
+a financial restructuring and a venture capital investment that will be
+used to finance its new Internet health care information subsidiary.
 
-Tim,
+Leading Internet and tech stocks performed as follows:
 
-Sorry about this.  A better question to ask is why are systems people manipulating data?  Why can't the users put on a reversing trade?  I'm having fits about IT resources touching production data and I can't tell you how many times we screw ourselves up because IT does this. 
+Company                      $ Change   % Change      Close
+Amazon (Nasdaq:AMZN)          +8 1/16    +12.99%     70 1/8
+America Online (NYSE:AOL)      -2 7/8     -4.44%     61 7/8
+Commerce One (Nasdaq:CMRC)   +1 11/16     +0.85%  199 11/16
+Cisco (Nasdaq:CSCO)           -6 3/16     -5.37%   109 1/16
+CMGI (Nasdaq:CMGI)             -7 5/8     -6.45%    110 5/8
+Dell (Nasdaq:DELL)            -2 3/16     -5.00%    41 9/16
+Ebay (Nasdaq:EBAY)            -14 1/8     -9.39%    136 3/8
+ExciteAtHome (Nasdaq:ATHM)         -2     -4.97%     38 1/4
+Exodus (Nasdaq:EXDS)         -8 15/16     -6.48%  128 15/16
+Intel (Nasdaq:INTC)              +7/8     +0.89%   98 13/16
+Juniper (Nasdaq:JNPR)         -8 9/16     -5.71%    141 3/8
+Lucent (NYSE:LU)               +1 1/8     +2.13%     53 7/8
+Microsoft (Nasdaq:MSFT)        -2 1/2     -2.41%    101 1/4
+Oracle (Nasdaq:ORCL)           -5 1/2     -9.21%    54 3/16
+Schwab (NYSE:SCH)              -1 5/8     -4.22%     36 7/8
+Qualcomm (Nasdasq:QCOM)       -14 7/8     -9.60%   140 1/16
+Qwest (NYSE:Q)                   -3/4     -1.81%     40 3/4
+Yahoo (Nasdaq:YHOO)           -27 5/8     -7.85%   324 5/16
 
-I'll let you know the end result.  Sorry again, but these practices have to stop!
+3. Notable Earnings Announcements
 
-Beth
-
-words cannot describe how distressing this problem is.  in terms of mis-reporting our risk, we are dropping mmbtu's from some other book into our book as mwhs.  mmbtus go for around $10.  mwhs go for around $400.  why is this problem so hard to fix?
- << OLE Object: Picture (Device Independent Bitmap) >> 
-Fran Chang
-02/13/2001 06:27 PM
-Tim:
-
-Please note that as of 2/13 there will still be 1,321 MWhs of Nymex Swap position in ST-PLT book (COB) which is yet to be cleared out by IT.   I have sent out an email to Norman Lee in IT and will follow up with him to make sure this problem is removed asap.  (The "unknown" position of the -311,354 MWhs showing up on 2/12 has already been taken cared of.)  
-
-Regards,
-Fran
-x7973
-
-<Embedded Picture (Device Independent Bitmap)>
-
-Sounds fine.
-
-I haven't seen the latest agenda for Ken.
-
-John, your thoughts re the attached? Also, I think its highly likely that we will get a meeting with Lay and Harris.
-Our thought was that it would be useful for Ken Lay and John Lavorato to met with a group of very senior people in the investment community to outline our case for market opening.   A proposed initial list is attached.  It should be expanded to include Ron Munkley  from CIBC World Markets and Bill Homer of Scotia Capital.  The thinking behind this is that these guys are all senior advisors to the Gov't, OPG or Hydro One on decontrol and related issues and several, such as Long, Lindsay and Hudson, are among the Premier's closest advisors.  Let me know what you think so, if we decide to go ahead with this, we can do so soon.   << File: April4Invitees.xls >> 
-
-john
- 
-have you sold anymore
-
-Attached is a spreadsheet that ties gas hedges to power positions.  Also is a spreadsheet that shows the cumulative probability
-
-distributions of YTD liquidated heat rates.  Finally, there is me back of the envelope assessment of new-build costs.  Please comments.
-
-John
-
-<<HedgeSummary.xls>> 
-
-<<NewBuildEconomics.xls>> 
-
-<<heat rate.xls>> 
-
-Thought you would find this funny.
-
-?	Pay well ? and pay for performance (with bonuses based on merit, not entitlement).
-
-Just a soundbite from a PRC email.  I am getting worried about Mike G. and myself.  Are you open to more discussions?
-
-Phillip
-
-When I submitted my list of feedback providers for (your) approval, I received the following message:
+For a calendar of recent and upcoming earnings announcements, visit:
+http://www.smartportfolio.com/earnings.asp
+<A HREF=3D"http://www.smartportfolio.com/earnings.asp">AOL users click
+here</A>

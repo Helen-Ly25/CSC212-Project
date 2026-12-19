@@ -1,81 +1,77 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>11</OMNICalendarEntryID>
-        <OMNICreatedDate>5/31/2000 3:44:02 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>06/02/2000 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/02/2000 05:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/02/2000 05:00:00 PM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Happy Hour for Jim, Paul & Lucy at Slainte Bar  509 Main.</OMNISubject>
-        <OMNIEndDateTime>06/02/2000 08:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/02/2000 08:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>06/02/2000 05:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Tickets are here!
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>12</OMNICalendarEntryID>
-        <OMNICreatedDate>5/26/2000 6:50:53 AM</OMNICreatedDate>
-        <OMNIStartDateTime>06/03/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/03/2000 02:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>06/03/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIEndDateTime>06/03/2000 02:30:00 PM</OMNIEndDateTime>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/03/2000 08:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Super Saturday for Associate/Analyst - MANDATORY</OMNISubject>
-        <OMNIStartDate>06/03/2000 08:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/03/2000 08:00:00 AM-06/03/2000 02:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>05/26/2000 06:51:27 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Enron Travel Club Event Coordinator:  Rose Rivera,  3AC-3501,  6-7693.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>13</OMNICalendarEntryID>
-        <OMNICreatedDate>6/1/2000 2:04:54 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>06/05/2000 02:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 02:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 02:30:00 PM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Mtg. w/K. Melodick & Direct Reports RE PRC in 3125A</OMNISubject>
-        <OMNIEndDateTime>06/05/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>06/05/2000 02:30:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tammie Schoppe/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Member price is $13.00/adult  & $5.00/child
+
+Non-members:  $14.95/adult  &  $5.95/child
+
+	
+	Step back in time with our re-creation of an authentic 16th Century English 
+village. Set amidst a shady pine forest,this 50-acre Renaissance theme park 
+is located 38 miles northwest of Houston. For the convenience of our patron, 
+Texas Renaissance Festival offers free parking and camping. With 11 
+personally  attended privies with indoor plumbing. 
+	
+Stroll down the cobblestone pathways of New Market village and mingle with 
+over 500 costumed characters on your way to continuous, live entertainment on 
+22 main stages. Enjoy unique games and rides for all ages! Explore a 
+marketplace of more than 330 one-of-a-kind arts and crafts shoppes.  Delight
+	to tantalizing food and drink from around the world! 
+	
+	Cheer for your knight seated astride his regal steed with lance drawn, 
+jousting for the honour and hand of his fair maiden. 
+	
+	The Year 2000 Scenario 
+The year is 1518. Amazing sights and rambunctious rivalry rule the day! King 
+Henry VIII, Queen Katherine of Aragon and their brilliant court have gathered 
+at the great harvest festival at New Market to award a coveted new title: 
+Admiral of the Oceans and Warden of New Found Lands. The honors are to go the 
+first intrepid explorer to present solid evidence that he has claimed a fine 
+portion of the mysterious New World for England. And Their Majesties have 
+spent the year since their challenge was issued planning to honor the winner 
+and showcase his exotic New World treasures royally! 
+	
+	Determined to surpass even the Discoveries in the New World, merchants and 
+artisans of the realm have assembled an exceptional collection of unique 
+goods, savory cuisines and choice entertainments. A magnificent new stage, 
+The Odeon, shall host the gala awards ceremony, to be followed by the 
+spectacular 
+	Cleopatra's Masque, recalling one of history's most heroic conquests of 
+exotic lands. From exciting jousts, thrilling swordplay and lively players' 
+arts to merry games, enchanting music and a dazzling finale of Royal 
+Fireworks, all is set for a full day of adventure and delight! 
+	
+	But alas: 'twould seem that two swashbuckling explorers have arrived to claim 
+the prize, both armed with a remarkable number of astonishing New World 
+novelties and tall tales aplenty to prove their prowess in New World 
+conquest! Have Their Majesties the skill to navigate these uncharted seas? 
+Prepare ye for a rollicking voyage to New Worlds of mayhem and merriment, 
+laughter and love! 
+Dates: 
+
+Times:	7 weekends--Saturdays & Sundays
+September 30- November 12, 2000 
+	9 a.m.--8 p.m. - rain or shine 
+Location:
+
+MAP 	FM 1774 between Hwy 105 in Plantersville and FM 1488 in Magnolia (See 
+Map) 
+	
+Price:	ETC members: $13.00/adult    $5.00/child
+	Non-members:  $14.95/adult    $5.95/child
+Internet Address:	www.texrenfest.com
+
+I still have not received a copy of this.
+
+	Becky Stephens@ENRON
+	10/03/2000 04:44 PM
+		 
+The following original documents, received today, have been forwarded for 
+your immediate review and consideration:
+
+Webb County, et al. v. Mr. Sergio Delgado in his capacity as Chief Appraiser 
+for Webb County and the Webb County Appraisal District, et al. (including 
+Houston Pipe Line Company); No. 2000CVQ000819D2, In the 111th Judicial 
+District Court, Webb County, Texas.  CITATION and PETITION FOR REVIEW to 
+Houston Pipe Line Company by certified mail on 10/2/00.

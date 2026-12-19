@@ -1,78 +1,105 @@
-Chris Sebesta
-Northern Natural Gas
-Office:  402-398-7064
-Fax:      402-398-7413
-chris.sebesta@enron.com
+Steven E Shreve <shreve@matt.math.cmu.edu> on 09/07/2000 04:44:33 PM
+Dear Dr. Kaminski:
 
-	FYI.  Thanks. Lynn
+Pierre Ste-Marie tells me he has invited you to visit Carnegie Mellon.  I
+would just like to emphasize how much we hope you can arrange a visit.  We
+have had the good fortune of attracting outstanding students into our
+Master's program in Computational Finance, and I think you will enjoy
+meeting them.  Last year Alexander Eydeland visited, and at the conclusion
+of the year hired one of the students.  I look forward to meeting you.
 
-To help clarify, a storage withdrawal reduction essentially created the same physical effect as would an injection during the recent storage allocations.
+Sincerely yours,
+Steve Shreve
 
-For example: If the storage fields had a net injection on a given day of 100 dth(physical maximum)and at the 8:00 a.m. cycle an injection increased by 25 dth, it would be denied because of the physical limitations. The same limitation would occur if a withdraw was reduced by 25 dth (creating a net 125 dth injection) at the 8:00 a.m. process because the same physical limitation existing.   
-		Injections	(150)
-		Withdrawals	 50	
-		Net 		(100) physical limitation	
-Trying to reduce a redraw of 25 dth would create:
-		Injections  (150)
-		Withdrawals   25
-		Net		(125) physically above the limitation and would be allocated.
+Steven E. Shreve
+Department of Mathematical Sciences
+Carnegie Mellon University
+Pittsburgh, PA  15213-3890
 
-The intra-day process are interative, that is FDD withdrawals/injections can impact the interruptible storage availability during the intra-day cycles, whereas the 8:00 a.m. process is only a individual true-up and not interative with the other storage agreements.
+E-mail: shreve@cmu.edu
+Direct Telephone: 412-268-8484
+Department Telephone: 412-268-2545
+Fax: 412-268-6380
 
-Lynn and Chris would gladly schedule some time to help clarify these issues, and I am sure it will be a lot more informative than my attempt here.  
+Bob,
 
-It may be standard practice in your opinion, but Kelly, Bill and I have never heard of this or remember it happening to us.  Also Entergy-Koch was completely surprised by it as well.  We just can't understand why you would call a reduction in a withdrawal an injection.  Your allocation is limiting storage injections and we were not making an injection.  We'd like to know where to find this in the tariff so we can read it and understand it better.  We pulled looked at the 8 a.m. process instructions on the web and it doesn't say anything about this.
+Can you, please take a look at this problem. 
+I shall call you on Monday about it.
 
-What is really upsetting to us is were thought we were set up fine to be in compliance with the SUL and suddenly we couldn't do what we thought we had a right to do, even though Hot Tap accepted the nomination.  On top of that, no one from NNG called us to let us know that our nomination had been undone and the same thing would have happened to us on the 11/15 gas day if we hadn't been lucky enough to have found it on our own.  We pushed the gas across to ANR, but we are going to incur penalties from them as a result.  The other really strange thing is that during the intraday processes we can cut back on our withdrawal even though storage is allocated, but you can't do it at 8 a.m.  It just doesn't make any sense to us.
+Vince
 
->>> "Sebesta, Chris" <Chris.Sebesta@enron.com> 11/16/01 10:32AM >>>
-Jeff, I am sorry WP&L and IES are experiencing allocation problems.  It
-is standard procedure during a storage (injection) allocation the 8 am
-true up process does not allow FDD withdrawal reductions or storage
-injections.  Many other shippers are also working hard to manage their
-business.  Other than getting truer information on your market's needs
-or finding alternate markets for your excess capacity, I don't have any
-other ideas on how to address your zone allocations.
+Dwight and I are working to develop an updated valuation for the MTBE and 
+methanol business segments.  We would appreciate assistance from your group 
+in assessing the market over the next 3-4 years.  
 
-As requested I will add this item to our December 10 meeting agenda. 
+With the octane shortage this summer, and the strong gas and oil price 
+environment, MTBE prices are well above budgeted levels.  How will 
+political/environmental issues affect MTBE prices over the next few years.  
 
-Chris
+Methanol prices are also now very favorable, but it would seem that North 
+American methanol producers will be disadvantaged if gas prices in NA remain 
+higher than the rest of the world.
 
-You should know that we are unhappy about something else now.  For the
-11/14 gas day you (NNG) did not let us reduce our FDD withdrawal
-nomination to zero in the 8 am process like normal because of a storage
-injection allocation.  Because of this WP&L is going to get hit with SUL
-DDVC penalties. Entergy-Koch who handles the IES assests was surprised
-by this as well and IES may incur penalties too.
+Your thoughts on these and any other factors affecting prices would be most 
+helpful.  Both Dwight and I are available to meet with you or a member of 
+your group as soon as convenient.
 
-We weren't trying to make an injection, we were just trying to cut our
-withdrawal to zero.  We always schedule a maximum withdrawal in the
-winter because we are always at risk of a zone allocaton just like we
-have been seeing lately.  We've had conference call with Jean Blair and
-Jerry Wilkens on the topic.  We are also in trouble now for the 11/15
-gas day, which we are current trying to figure a way out of.  You can
-add this item to our discussion topics when you visit.  
+Thanks, sorry we missed you today.
 
-Jeff
+JNG   
 
-Jeff Hicken
-Gas Trader
-Alliant-Energy
-608-252-3173
+Stinson Gibner
+09/08/2000 03:59 PM
+Stinson, I am attaching a slightly revised version of the technical note. I 
+tried to make the content clearer, and wrote estimators that are both 
+consistent and unbiased. Please feel free to change it.
 
->>> "Sebesta, Chris" <Chris.Sebesta@enron.com> 11/13/01 09:52AM >>>
-Lynn, as indicated in my voice mail, Frank and I would like you to call
-Jeff Hicken of Alliant Energy.  He would like someone to explain, (1)
-why he is getting allocated at the zone level when he is trying to
-adjust his timely cycle noms later in the day to reflect lower
-requirements, and (2) what are his alternatives, especially as storage
-may have a chance of being allocated.  Please call Jeff today.  He can
-be reached at 608-252-3173.
+             Giuseppe
 
-Thank you. 
+Mike,
 
-Chris Sebesta
-Northern Natural Gas
-Office:  402-398-7064
-Fax:      402-398-7413 
-chris.sebesta@enron.com
+Please, sign and return to me.
+
+Vince
+
+> Dear Mr Clewlow
+>
+> Thanks for your piece on Var for inclusion in the October edition of
+Energy
+> & Power
+> Risk Management.
+>
+> The article is attached. There are a few queries from the editor and
+myself
+> written in bold in the text. You might find that some parts of the piece
+> have been edited to
+> conform to our 'house style', etc.
+>
+> Comments and suggestions welcome.
+>
+> Should we send this article to anybody else for their approval?
+>
+> Thanks and kind regards,
+>
+>
+> Dave Hall
+> Chief Subeditor
+> Energy & Power Risk Management magazine
+> Risk Waters Group
+> Haymarket House
+> 28-29 Haymarket
+> London
+> SW1Y 4RX
+> UK
+> Tel: +44 (0)20 7484 9796
+> Fax: +44 (0)20 7930 2238
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>

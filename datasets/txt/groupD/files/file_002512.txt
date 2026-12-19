@@ -1,74 +1,77 @@
-- enron isda 8-29.doc 
+1.  In the WHEREAS clause, a number of Cargill entities and a number of
+Enron entities are listed, as are a number of different types of
+transactions.  You should review this carefully to make certain all
+appropriate entities are listed, as are all different types of
+transactions.
 
-Thanks a million!  Sara
+2.  Paragraph 1 - Third Line - add after "Counterparty" ",its successors and
+assigns,".
 
-Sara, try the instructions below in Lotusnotes.  The name of the database is New Power Contracts.  If you can't open it, you will need to go through eRequest to get access.
+3.  Paragraph 1 (b) - add the following after "($20,000,000.00)" ", together
+with reasonable attorney fees (and other reasonable out-of-pocket costs and
+expenses) of Counterparty incurred in the enforcement of this Guaranty."
 
-How to open the database in Notes:
-Go to File...Database...Open
-Server = ECTHOU_LN1
-FileName = North_America\Swap.nsf
-Click [Open]
+4.  Paragraph 6(b) before "presentment" add "dilligence".
 
-I may have mentioned this a long time ago and then forgotten about it but I'd like to coordinate with the group that administers eRequest so that this becomes a requestable app on eRequest. Someone would then be able to make a request for access to the db and you'd have to approve it. The eRequest group would then be responsible for giving them access. That way, you don't have to wait on me.
+5.  Paragraph 6 - Third Paragraph - Second line - delete "immediately".
+ Also - typo at end of line.
 
-Scott
+6.  Paragraph 6 - Third Paragraph - 5th line - Replace "five (5)" with
+"fifteen (15)".
 
-Thanks, can you tell me where to tell them to go to add the database to their desktop in Lotusnotes?
+7.  Paragraph 6 - 5th line Delete "such".
 
-Sorry for the delay. I just added the individuals below. They may have to wait 30 mins for the change to take effect.
+8.  Replace Paragraph 7 with the following:  "The Guarantor further
+agrees that all payments made by the Company to Counterparty on any
+Obligation hereby guaranteed will, when made, be final and agrees that
+if any such payment is recovered from, or repaid by, Counterparty in
+whole or in part as a result of any final court order in any
+bankruptcy, insolvency, or similar proceeding instituted by or against
+the Company, this guarantee shall continue to be fully applicable to
+such obligation to the same extent as though the payment so recovered
+or repaid had never been originally made on such obligation.  However,
+in no event shall this provision be interpreted to allow Counterparty
+to recover more from the Guarantor, Company, or any combination of the
+payments from both such parties, than the Company's total obligations
+under the Agreement hereby guaranteed."
 
-Please add Travis McCullough (Houston) and Steve Hall (Portland) to the list of users for the New Power Contracts Database.  Please let me know when complete.  Thank you.
-Rhonda,
+9.  Paragraph 8 - Replace "Texas" law with "New York" law.
 
-I just checked Harlan's computer and he still does not have the icon for our much beloved database.   Can you advise me on what to do and please don't call the database police on me.  Also, Travis McCullough should also get access as well as Steve Hall in Portland.
+The following is a FREE service brought to you by SmartPortfolio.Com,
+located on the Web at http://www.smartportfolio.com
+<A HREF=3D"http://www.smartportfolio.com">AOL users click here</A>
 
-Thanks for your help,
-Genia
+Update January 5, 2000
 
-Jay:  my mistake - Salt River did send a CSA (see below)  Sara
+Wednesday's Market Update:  Dow Rallies in Volatile Trading
 
-Jay:  Per my ovice mail.  Sara
+ 1. Wednesday's Market Action
+ 2. Internet and Tech Stocks
+ 3. Notable Earnings Announcements
+ 4. Notable Upgrades and Downgrades
+ 5. Stock Splits
+ 6. IPO Commentary
+ 7. IPO Calendar
 
-Jay,  Can you send a credit worksheet to Sara for an ISDA for Salt River Project?  
+************************Advertisement****************************
 
-Sara, I am attaching the SRP documents.  
+MicroStrategy Announces 2-for-1 Stock Split =0F- Jumps 12 1/2 Today!
 
-Let me know if you guys need anything else.  What do you think the timing is on getting a credit worksheet together and a review of their docs?
+Didn't know that MicroStrategy (Nasdaq:MSTR) was going to announce a
+stock split?  Readers of the most recent issue of the Smart!Splits
+Report were informed of this possibility.  To learn more about
+possible upcoming stock splits and how you can profit in today's
+market, subscribe to a FREE 2-week trial to the Smart!Splits Report
+by visiting: http://www.smartportfolio.com/freetrials
+<A HREF=3D"http://www.smartportfolio.com/freetrials">AOL users click
+here</A>
 
-Thanks,
+*****************************************************************
 
-Kim
+1.  Wednesday's Market Action
 
- 
-
- 
-
-Kim:
-
-Legal and credit have never responded on this one since there was no activity.  We will have to do a comparison of the CP form.  We also need credit since nothing has happened since 1999.
-
-Can you resend the email version which Salt River sent to you?
-
-Jay and/or Tracy:  Who will prepare credit?
-
-Thanks.  Sara
-
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
-
-Sara,
-
-Mark Russell of Salt River Project sent me their ISDA documents last week.  Can we take a look at them and make the changes we would like to incorporate?  He called this morning and they are considering financial transactions with us.  Please give me a call and let me know where we stand with this when you get a chance.  If I should send it on to some one else.  Please let me know that as well.
-
-Thanks,
-
-Kim
-
-I would like to begin working on an ISDA, I have attached our standard form
-schedule and CSA for your review.  I think this is a good window of
-opportunity.
+                             $ Change   % Change      Close
+Dow Industrials               +124.72     +1.13%   11122.65
+S&P 500                         +2.69     +0.19%    1402.11
+Nasdaq                         -24.15     -0.62%    3877.54
+Internet Stock Index           -25.25     -2.95%     831.89

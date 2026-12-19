@@ -1,77 +1,77 @@
-Regards,
-Tracy
+Attend one of our World Markets Energy training sessions: 
+		
+September 11	1:30 - 2:30 P.M.	EB5C2
+September 11	2:45 - 3:45 P.M.	EB5C2
+September 11	4:00 - 5:00 P.M. 	EB5C2
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
-	Greg Wolfe/ENRON@enronXgate
-	05/23/2001 06:41 PM
-		 
-Tracy:
+	Seats fill up fast! To reserve a seat, please call Stephanie E. Taylor at 5-7928
 
-Kaiser is hopeful that an answer on this can come quickly as they would like 
-to enter into the physical index deal as soon as tomorrow or Friday.
+Check the eSource training page at http://esource.enron.com/training.htm for additional training sessions and vendor presentations.
 
-Carol,
+<Embedded Picture (Metafile)>
 
-West power is looking to do a financial swap with Kaiser Aluminum & Chemical 
-Corporation ("Kaiser Aluminum") whereby Kaiser Aluminium would buy the swap 
-and pay ENA float.  Kaiser Aluminum International Inc. ("Kaiser 
-International") has a big market presence in the UK and MG has significant 
-forward financial and physical metals positions with Kaiser International 
-which I believe are quite out-of-the-money.
+Dear Vince,
+Your Northern Light account has been activated.  Please use the following to sign on:
+	User Name:	vkaminski
+	Password:	kaminski1
+Please let me know if I can assist you in any other way.
+Stephanie Taylor
+eSource
+5-7928
 
-Can we find out whether or not we can perform a bilateral, affiliate NETTING 
-AGREEMENT between Kaiser International and Kaiser Aluminum with MG and EPMI?  
-If the UK is going to continue to do short-term new metals business with 
-Kaiser International and if we can get comfortable with metals forward 
-positions that are OTM, we would like to use this position and leverage off 
-of it for trading liquidity in the states.  Secondly, does the netting need 
-to just pertain to global financial business or can it include physical as 
-well?
+Ron:
 
-If possible, I'd like to see if you and a UK trading attorney can speak about 
-the overall concept and briefly address any UK and domestic law conflicts.  
-Please call when you have a opportunity to discuss.  ENA is looking to enter 
-into a power swap for June '01.  I'm not sure if this concept is achievable, 
-and if it is, in the time frame we're facing.  However, if we can't do a June 
-swap, then we'll try for a July swap.
+I added to your spreadsheet the valuation of the combined Peregrine and Shortfall restrictions using an approach that Vassant and I discussed yesterday. 
+It assumes: 
+	1) Below $50.00 Shortfall will have restrictions on the whole number of shares (18MM shares); 
+	2) Above $76.00 Peregrine will be fully rstricted.
+	3) Between $50.00 and $76.00 Peregrine will bear a restriction proportional to (S-50)/(76-50) on 18MM shares and 
+	   the Shorfall takes the restriction on the remaining shares.
+Let's fix some time today to discuss the approach and results.
 
-Regards,
-Tracy
+ 
 
-Tracy:
-Where does EPMI fit in if we are doing a financial power swap?  Who are the 
-Enron entities that are involved and what contracts are currently in place 
-with the Kaiser entities?  Are we netting overall exposures and using one 
-collateral threshold?  Are we cross defaulting all of the contracts?  What 
-exactly do you want to accomplish with the netting agreement?
+Thanks
+Paulo Issler 
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
+Paulo,
+Attached is the option valuation model that I put together.  Also, the high end number for the Peregrine/Shortfall forwards range is actually $75.89, rather than the $76 which I gave you.  Thanks again for the assistance.
+Ron
 
-	Tracy Ngo/ENRON@enronXgate
-	05/23/2001 06:17 PM
-		 
-Carol,
+ << File: Put Option Valuations.xls >>  
 
-West power is looking to do a financial swap with Kaiser Aluminum & Chemical 
-Corporation ("Kaiser Aluminum") whereby Kaiser Aluminium would buy the swap 
-and pay ENA float.  Kaiser Aluminum International Inc. ("Kaiser 
-International") has a big market presence in the UK and MG has significant 
-forward financial and physical metals positions with Kaiser International 
-which I believe are quite out-of-the-money.
+Larry,
 
-Can we find out whether or not we can perform a bilateral, affiliate NETTING 
-AGREEMENT between Kaiser International and Kaiser Aluminum with MG and EPMI?  
-If the UK is going to continue to do short-term new metals business with 
-Kaiser International and if we can get comfortable with metals forward 
-positions that are OTM, we would like to use this position and leverage off 
-of it for trading liquidity in the states.  Secondly, does the netting need 
-to just pertain to global financial business or can it include physical as 
-well?
+I shall be glad to join you and Prof. Goldenfeld for dinner.
+
+Vince
+
+Guys:
+         Professor Nigel Goldenfeld of the University of Illinois, [who
+also runs an options pricing software firm, NumenX, with Professor Mitchell
+Feigenbaum of Rockefeller University] will be visiting the University of
+Houston Physics department Monday and Tuesday September 24-25.  Goldenfeld
+arrives on Monday afternoon, and we were wondering if there would be any
+interest in anyone there going out to dinner with us on Monday evening
+(Sept. 24).  His Colloquium will be given at 3:00-4:00 PM (rather than the
+normal 4:00-5:00 PM) on Tuesday afternoon in room 634 SR1 on our campus,
+but at present it is on Soft Condensed Matter Physics, and I don't know if
+he will say anything about his work in "Econophysics."  He has also been a
+pivotal person in starting an "Econophysics" program at Illinois.  You can
+either let me know or get in touch with Mike Gorman, who is coordinating
+his visit, at 713 743 3558 (or Gorman@uh.edu).
+
+                                                 Larry
+
++------------------------------------------------------------------------------+
+| Prof. Lawrence S. Pinsky, Esq.                                   |
+| Chairperson                                                               |
+| Physics Department                                                   |
+| University of Houston                                                  |
+| Houston, Texas 77204-5005                                        |
+|
+|
+| Tel. +1 713 743 3552 (Private +1 281 488 6719)            |
+| FAX: +1 713 743 3589 (Private +1 281 488 4339)          |
+| e-mail: pinsky@uh.edu                                               |
++------------------------------------------------------------------------------+

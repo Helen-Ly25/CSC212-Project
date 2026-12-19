@@ -1,75 +1,73 @@
-How are you determining that we should have a buyback for this deal?
+Things requested thus far (no particular order):
+Inclusion of Sitara physical deals into the TDS position manager and deal 
+ticker.
+Customized rows and columns in the position manager (ad hoc rows/columns that 
+add up existing position manager rows/columns).
+New drill down in the position manager to break out positions by: physical, 
+transport, swaps, options, ...
+Addition of a curve tab to the position manager to show the real-time values 
+of all curves on which the desk has a position.
+Ability to split the current position grid to allow daily positions to be 
+shown directly above monthly positions.  Each grouped column in the top grid 
+would be tied to a grouped column in the bottom grid.
+Ability to properly show curve shift for float-for-float deals; determine the 
+appropriate positions to show for each:
+Gas Daily for monthly index,
+Physical gas for Nymex,
+Physical gas for Inside Ferc,
+Physical gas for Mid market.
+Ability for TDS to pull valuation results based on a TDS flag instead of 
+using official valuations.
+Position and P&L aggregation across all gas desks.
+Ability to include the Gas Price book into TDS:
+Inclusion of spread options in our systems.  Ability to handle volatility 
+skew and correlations.
+Ability to revalue all options incrementally throughout the trading day.  
+Approximate delta changes between valuations using instantaneous gamma or a 
+gamma grid.
+Valuation of Gas Daily options.
+A new position screen for options (months x strike x delta).  TBD.
+Inclusion of positions for exotic options currently managed in spreadsheets.
+Ability to isolate the position change due to changed deals in the position 
+manager.
+Ability to view change deal P&L in the TDS deal ticker.  Show new deal terms, 
+prior deal terms, and net P&L affect of the change.
+Eliminate change deals with no economic impact from the TDS deal ticker.
+Position drill down in the position manager to isolate the impact of 
+individual deals on the position total in a grid cell.
+Benchmark positions in TDS.
+Deployment of TDS in Canada. Currency and volume uom conversions. Implicit 
+and explicit position break out issues.
 
-D
+-- Allan.
 
-   
+PS: Colleen is setting up a meeting tomorrow to discuss the direction for 
+transport.  Hopefully we'll know much better where that part stands at that 
+point.
 
-Can either of you verify this?
-Paul Couvillon@ENRON
-01/31/2001 02:45 PM
-	
+I guess we will just go without a contract.
 
-Gary:
+Bill
 
-For Company 12 could you please put in a buy-back for Reliant Energy HL&P on 
-Contract # 96022113 for the volume of 1,286 Mmbtu's on 12/27/2000.  The 
-pipeline and point are HPL/UTTC-HARDY STREET MIDCON (BI-DIRECTIONAL) and the 
-scheduler is Mary Poorman @ X-35251.  
+Scott Neal talked to someone who said that we could do this. Please call 
+Scott.
 
-The pricing should be as follows;
-The lower of KATY MID day of flow or day after.
+I thought you hated getting involved.  Just kidding. Congrats.
 
-The pricing of KATY MID for 10/27 was $ 10.26
-                10/28 was $ 9.63.
+Lavo
 
-The sale counter-part to this purchase should go to deal # 529159.
+We are pleased to announce that Cliff Baxter has been named Vice Chairman o=
+f=20
+Enron Corp.
+ =20
+Cliff joined Enron in 1991 and has served in a variety of leadership=20
+positions in Enron Corp. as well as Enron=01,s wholesale business, includin=
+g Sr.=20
+Vice President of Corporate Development for Enron Corp., Chairman and CEO o=
+f=20
+Please join us in congratulating and supporting Cliff in his new role.
 
-I forgot to get with you this morning on this.  I went ahead and changed the 
-volume to 24,000.
+I'm sensing that you don't have much to do during the day.  I'm thinking 
+about inviting Mark Waldren down at the same time.  Please advise.
 
-D
-
-Aimee Lannou   01/31/2001 10:13 AM
-
-Thanks.   
-Also, Rohm & Haas, meter 1506, is looking for 24.000 for Feb. instead of 
-27.000.  They take the swing.  Would you like me to change the deal or keep 
-it as is?
-
-Daren J Farmer
-01/31/2001 08:13 AM
-You can change the tickets.  Thanks.
-
-D
-
-Aimee Lannou   01/31/2001 08:05 AM
-
-Daren - I am looking for 5.000/d at meter 1394 and 10.000/d at meter 8018 for 
-Feb.   Currently it is 10.000/d at 1394 and 5.000/d at 8018.  Can I change 
-the tickets or will you?  Attached is the confirmation spreadsheet from 
-Valero.
-
-Thanks. 
-
-Aimee
-
-<DyckD@valero.com> on 01/30/2001 02:51:39 PM
-Amy and Carlos,
-
-Please find attached Valero's baseload natural gas nominations and
-designated swing supply quantities for February 1-31 for the Houston and
-Texas City Refineries as well as Valero's supply to the Clearlake Methanol
-plant.
-If you need to reach me please call me.
-
-Dave
-
-Phone: (210) 370-2799
-Cell phone at (210) 241-9180
-Pager (888) 691-5538
-
-(See attached file: HPL_Noms0201.xls)
- - HPL_Noms0201.xls
-
-What are the issues with this?  Is the problem a counterparty name issue?  
-Did we pay the wrong company?  Is Cleco billing us?
+This is what I mean aout miscommunication.

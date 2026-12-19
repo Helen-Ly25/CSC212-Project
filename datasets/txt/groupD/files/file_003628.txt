@@ -1,89 +1,81 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>977</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:32 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 01:00:00 PM-06/05/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Schedule Wed meeting 5pm</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+THE INN AT KEYSTONE:  $83 per hotel room
+MOUNTAIN HOUSE:  $83 per deluxe studio
+KEYSTONE VILLAGE:  $111 per deluxe two-bedroom condo
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>978</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:32 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 02:00:00 PM-06/05/2000 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Organize trading/services</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Call 1-800-468-4991 for reservations.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>979</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:32 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 03:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 03:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 03:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 03:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 03:00:00 PM-06/05/2000 04:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Organize trade desks</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+*Rates valid 11/6-11/12/01.  Each reservation includes two FREE
+Mountain Passports - your access passes to activities at Keystone
+such as tennis clinics, wine tasting, yoga and  more!  Based on
+availability/inventory.  Not valid for group or conference stays.
+
+*************************************************
+BRECKENRIDGE - http://www.breckenridge.com
+
+Come play under the stars!  Monte Carlo Night is this Saturday
+from 6-11:30pm in Breckenridge.  The evening, hosted by Beaver
+Run Resort will include hors d' oeuvres and a champagne
+reception, silent auction, dinner of petit filet stuffed with crab,
+dancing, live entertainment, and gaming including $200 of
+fun money.   Tickets are $85 per person and a portion of the
+proceeds will be donated to the Manhattan Chamber of Commerce
+to benefit the World Trade Center.  Call 1-800-530-3099 for
+additional information.  Don't forget - opening day is scheduled
+for November 16.  And, if you can't find the time to head up this
+week, start planning your trip to Breckenridge for Hollipalooza,
+December 1-16.  To learn more about early season events and
+Discounts, visit our website or call 1-800-789-7669.
+
+VILLAGE AT BRECKENRIDGE
+$65 per hotel room
+Rate valid 11/6-11/12/01
+Call 1-888-459-7829 for reservations.
+
+GREAT DIVIDE LODGE
+$75 per lodge room
+Rates valid 11/6-11/12/01
+Call 1-800-851-5329 for reservations.
+
+*************************************************
+VAIL - http://www.vail.com
+
+Vail Mountain is scheduled to open on November 16.  In the
+meantime, check out the website for a preview of what's planned
+for the upcoming season.
+
+VAIL RACQUET CLUB - East Vail
+$70 per one-bedroom condominiums
+Rate valid 11/6-11/18/01
+Two-night minimum stay required
+Call 1-800-428-4840 x317 for reservations.
+
+*************************************************
+BEAVER CREEK - http://www.beavercreek.com
+
+Beaver Creek Mountain is scheduled to open on November 16.
+Be sure to mark your calendar for December 1-2 for the Mens
+World Cup Races on the infamous Birds of Prey Downhill at
+Beaver Creek. Don't miss all the action of the races - it's your
+sneak preview to the Olympic favorites.  Visit the website for
+more information.
+
+PINES LODGE
+$84 per lodge room
+Rate valid 11/6-11/12/01
+Call 1-888-414-6238 for reservations.
+
+SEASONS AT AVON
+$98 per two-bedroom condominium
+Rate valid 11/6-11/12/01
+Call 1-888-414-6238 for reservations.
+
+*************************************************
+KIDS SKI FREE WITH THE COLORADO CARD!
+
+Now is the time to hit the slopes - kids with a Colorado Card
+SKI FREE and adult Colorado Card holders ski or ride for
+just $25 per day until November 20.  The free Colorado Card
+is available until November 18, so sign up today if you haven't
+done so already.  Or, if you already have a Colorado Card, visit
+http://www.snow.com to update your profile information.
+Call 303-504-5870 for more information.

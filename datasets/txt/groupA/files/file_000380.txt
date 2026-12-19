@@ -1,78 +1,74 @@
-NERC's statements suggest a new strategy to preserve the role they've played not only in security matters, but possibly other aspects pertaining to "reliability standards."  They warn against any immediate transition to fewer RTOs as envisioned in FERC's July 12th Order.  Moreover, it is likely that NERC will argue that, given its expertise and experience, recent events make transitioning to a new standards organization (EISB?) ill advised.
+Dan,
 
-It is unclear what, if any, impact all this may have on RTO development, the legislative effort to establish a new reliability standards body or the NERC Board's consideration of pending reform proposals at its October meeting.  However, we can expect security related issues to be included in future discussions of these matters.
+Could you send a graphic of what you expect this Q4 nuke utilization rate (or actual output) across Eastern Interconnect to look like versus previous 3 yrs actual?  Thanks,
 
-Please provide your reactions to the NERC statements to Mark Bennett at 202-628-8200 or mbennett@epsa.org
+Fletcher Sturm
+V.P. Midwest Power
 
- - Mark.doc 
- - R.doc 
+Attached are the two files for this week's Nuclear Rolling Forecast.
 
-Paul --
+Dan
+ - 010828 update.doc << File: 010828 update.doc >> 
+ - 010828 update.xls << File: 010828 update.xls >> 
 
-Can we have a phone call with our Reg team on Friday to make sure that everything is a-ok?  I want one final run through.  If yes, please let me know by phone and I'll ask Linda Noske to set up the call.
+Good morning!
 
-Also, I owe you a call on Sue / Jeff.  Are you in Thurs?
+I talked with Frank's assistant yesterday (he was out all day) and she said that they can't send an adjuster out without first filing a claim.  To that end, she said it's generally not a good idea to file a claim (it goes on our record) unless we know there's damage.  So, she suggested that I have a roofer come out and look for possible hail damage and, if there is damage, provide us with his estimate for repair.  Then we should file a claim if need be.  So, I'm on the lookout for a roofer who will do that for us.  If you think we should use Joel, I'll call him.  But, I feel like he might not provide us with an unbiased opinion, if you know what I mean.  Talk to you later.  :)
 
-Jim
+ILY
 
- - 081401 Granite II Memorandum.doc << File: 081401 Granite II Memorandum.doc >> 
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
 
-Here is my proposed budget.
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
 
-Jim
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
 
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank you,
+
+Dan Diamond
+
+Vladimir,
+ 
+Which measure are we going to be using at UBS?  VaR on portfolio #2 dosn't make sense to me that adding gas short to same position as #1c. increases risk.  What's up with that?  Also, could you forward the results from Rob Benson's portfolio's to me?  Thanks,
+ 
+Fletch
+
+See attached. Let me know if you have questions.
  
 
-Mike Roan and Tom Hoatson would be the best.
-
-Jim
-
-Dave, Jim, Steve
-
-I talked to Belden and he is looking forward to the meeting next week.
-
-He is interested in talking about market structure.  He recommends that we get someone who really understands the PJM market structure.  I suggested Mike Roan in an earlier email to Dave and would reiterate my suggestion that we invite him or someone else who knows PJM.
-
-He also wants to discuss our RTO Week position at the meeting.  If that's too late, we should talk to him in advance of next Wed.
-
-That's it for now,
-
-Alan C.
-
- << File: Western Regional Governmental Affairs meeting 10_9 and 10.doc >> 
-
-David F. Perrino
-Director, Government Affairs
-Enron Corporation
-101 California Street, Suite 1950
-San Francisco, CA  94111
-Phone: 415.782.7801
-Fax: 415.782.7854
-Mobile: 415.794.8740
-
-Lynnette --
-
-Please talk with Pat Keene about Nevada.  Some customers will have access.
-
-Jim
-
- << File: Dan Leff update.ppt >> 
-713-853-9287 
-888-703-0309
-
-Please make sure this discussion is incorporated into the Monthly Report
-
-Leslie Lawner, Becky Cantrell and I met with Dan Larcamp at FERC yesterday =
-to discuss the marketing affiliate issue.  He agreed with the latest press =
-reports that the upcoming rulemaking NOPR, expected to be voted out in Sept=
-ember, would not make major structural changes to the industry.  The curren=
-t document is up to the Commission level and the Commissioners are clearly =
-considering the alternatives now.  Larcamp said he expected a broadening of=
- the current market affiliate rules structure to include all corporate enti=
-ties.  He did specifically mention that the Commission is not comfortable w=
-ith the link between financial and physical transactions and the possibilit=
-y for manipulation of market prices in one market (financial) to affect pri=
-ces in the other market (physical).  He also expects the Commission to blen=
-d the gas and power rules, using the best practices of each.  Any NOPR that=
- is issued will of course have comment dates to allow Enron and all industr=
-y participants to comment on any proposed rule changes.
+ 	  	  	  	  	  	
+ 	
+ 	
+ 	 Portfolio  #1	  	
+ 	
+ 	 a.)  Long 100 N-Q '02 Cin	  	
+ 	 b.)  Long 250 N-Q '02 Cin	  	
+ 	 c.)  Long 500 N-Q '02 Cin	  	
+ 	
+ 	 Portfolio  #2	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 30,000/d J-V '02 NG	  	
+ 	
+ 	 Portfolio  #3	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '03 Cin	  	
+ 	
+ 	 Portfolio  #4	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '02 PJM	  	
+ 	
+ 	 Portfolio  #5	  	
+ 	
+ 	 Long 300 N-Q '02 Cin	  	
+ 	 Short 500 U '02 Cin	  	
+ 	 Long 1,000 Q4 '02 Cin	  	
+ 	 Long 200 Cal '03 Cin

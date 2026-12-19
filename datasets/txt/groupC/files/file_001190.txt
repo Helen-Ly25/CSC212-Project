@@ -1,76 +1,74 @@
-Facsimile: (212) 530-5014
+We know about this don't we Judith!!!
 
-E-Mail: mdunn1@milbank.com
+Brenda H Fletcher
+01/12/2000 09:19 AM
+FYI - You may already be aware of this but I'm passing this on in case you 
+didn't know this.
 
-This e-mail message may contain legally privileged and/or confidential 
-information. If you are not the intended recipient(s), or the employee 
-or agent responsible for delivery of this message to the intended 
-recipient(s), you are hereby notified that any dissemination, 
-distribution or copying of this e-mail message is strictly prohibited. 
-If you have received this message in error, please immediately notify 
-the sender and delete this e-mail message from your computer. 
+BF
 
- - Delta III - Closing List.doc
+Storage deals require a meter on both the injection side and the withdrawal 
+side in order to bridge - even if there is only a demand charge.
+A zone is not enough, it must have a meter.  Let me know if that works.
 
-I returned your call about 10 minutes ago.  Sara
-	Mike Fowler@ENRON
-	08/21/2000 09:46 AM
-		
-Related to the Buy Side Direct agreement, are there any issues for which 
-you're waiting for feedback from me ?   When are we expecting to provide our 
-comments to their attorney ?
+d.n.
 
-Thanks.
+   
 
-Mike
-x39990
+The deal was entered on friday 1/7,  and your right it never bridged over to 
+Unify.  I don't understand the location question,
+the deal was set up like all other storage tickets.  I'm just trying to get 
+the demand to download so VM can draft it.
 
-Mike:  We have sent our comments.  We do not need anything from you yet.  
-Thanks.  Sara
+ - Alain Diza resume.doc
 
-	Mike Fowler@ENRON
-	08/21/2000 09:46 AM
-		
-Related to the Buy Side Direct agreement, are there any issues for which 
-you're waiting for feedback from me ?   When are we expecting to provide our 
-comments to their attorney ?
+Per John Grass - CES sold Eagle Point gas on ANR (deal 136749) at ANR IF 
++.01.  and bought Eagle Point gas on CGAS (deal 149838) at CGAS IF +.005.
 
-Thanks.
+The sale to Eagle Point is in Sitara.  I just added the purchase deal on 
+CGAS, it was not in Sitara.  Per John - Eagle Point is guaranteed to recover 
+the ANR variable cost plus $.02.
 
-Mike
-x39990
+	
+	
 
-Tana:  I don't know who Brad Diebner is.  However, Greg called me.  What Greg 
-really needs is the ENA "form" of ISDA Schedule (with the utility election). 
-He will also need a "generic" Paragraph 13.  The boilerplate can be mailed.  
-Before you send, I need to chat with Mark and I'll let you know more later 
-today.  Thanks.  Sara
+Chris, still missing 2247/day buy ticket from Eaglepoint/Central Desk for 
+Paulding Gas - F1
 
-	Tana Jones
-	08/21/2000 09:14 AM
-		
-I left a message for both Molly and Brad Diebner and neither has returned my 
-calls.
+Thank you!!!!!
 
-	Sara Shackleton
-	08/21/2000 08:24 AM
-		 
-Tana:  Have you responded to either Greg or Molly?  Please call.  Sara
-	Molly Harris
-	08/18/2000 02:12 PM
-		
-I understand Greg Penman has inquired for the same.  I would be happy to 
-coordinate amongst us and informed Greg accordingly.
+Please set up the following CES Equitrans, LP contracts with ENA as agent.
 
-Thank you
-Molly
+Contract 238
+Frimness IT
+Service  Transportation
+Rate Sched ITS
+Term  1/1/2000 - 1/31/2000 evergreen
 
-Molly Harris
-08/18/2000 01:58 PM
-Tana
+Contract 270
+Firmness Firm
+Service Type Transportation
+Rate Sched FTS   <=== new service see tariff page 25
+Term  1/1/2000 - 1/31/2000 evergreen.
 
-Thanks
-Molly
+thanks
 
-a.huprikar@pecorp.com on 08/17/2000 03:48:36 PM
-Molly,
+Opps -   3.2846
+
+Sylvia A Campos
+01/12/2000 01:41 PM
+Chris,
+What is the contract no.?
+
+Chris Germany
+01/12/2000 01:32 PM
+Please set up the following contract 
+
+Shipper  Columbia Energy Services
+Agent  ENA
+Pipe  Transco
+Firmness IT 
+Service Type Transortation
+Rate Sched IT
+
+Term  1/1/2000 - 1/31/2000 then evergreen.

@@ -1,75 +1,81 @@
-Debbie R Brackett
-10/15/99 10:34 AM
-I understand this is our stance here in the US for financial trades......but 
-why the difference in physical? English law?
+http://www.puc-rio.br/marco.ind/ro-links.html
 
-David Hardy
-10/15/99 09:16 AM
-fyi
-Justin Boyd
-15/10/99 09:16
-The underlying contractual structure for trades effected on-line between the 
-relevant Enron entity and a Counterparty is as follows:
+Pinnamaneni Krishnarao
+07/10/2000 02:03 PM
+Free Seminar: "Optimization Model for Capital Investment Decisions
+Using Option Pricing", by INFORMS President John Birge
 
-if there is an existing Master for the particular product between the 
-contracting parties, that Master will govern on-line trades.
-if there is no Master between the parties, then the applicable on-line GTCs 
-will apply. 
+You are invited to attend a free, 45-minute online seminar on
+"Optimization model for capital investment decisions using option
+pricing".
 
-If the terms of a Master are unacceptable to us for whatever reason (e.g. due 
-to insufficient credit provisions), then it may be appropriate to terminate 
-that Master.  
-If however, we wish to keep a Master in place but do not wish to use it for 
-on-line trades, then the counterparty needs to be notified of this and give 
-its consent.  Such notice could state that until the Master had been suitably 
-amended (i.e. by the negotiation of new credit provisions), then the on-line 
-GTCs will apply.
+When: Wednesday, July 19, at 2:00 PM EDT
 
-Justin
+Where: Right from your desktop! You can participate using your office
+computer and telephone.
 
-	
-	
+How: <http://www.e-optimization.com/resources/web_realoptions.cfm>
 
-We are getting very excited about the BVI.  It's hard to believe it's only 5 
-weeks away.  I try to think about it whenever the stock market gets me 
-depressed (which is happening with altogether too much frequency these 
-days).  I see you guys got hit with a triple whammy today.  Oh well, can you 
-say "buying opportunity"?
+Real-option valuation incorporates the opportunities a company may enjoy
+using either new knowledge or changes in the marketplace for making
+capital investments. The talk focuses on optimization models for
+determining best investment levels and demonstrates how stochastic
+(involving random variables) programs consider risk without creating
+unwieldy formulations. Hear how Hewlett-Packard, Intel, and General
+Motors are using this process successfully.
 
-I'm coming to NYC for a conference in a couple of weeks - any chance you guys 
-are free for dinner on Sunday the 31st?  We also need to talk about $ 
-sometime soon since I made the final payment on the boat a couple of weeks 
-ago.  Have you made your hotel arrangements (we still have a room reserved 
-for you for the night of the 20th which you won't need if you've made other 
-arrangements - and we can always get you a room there for the last night if 
-you want)?   And there's still the beverage list (you did get my fax, didn't 
-you?).  
+INFORMS President John Birge, Dean of the McCormick School of
+Engineering and Applied Science at the Northwestern University in
+Illinois, will give the seminar. John is a popular author and speaker
+and during the past five years has been in demand for his talks on
+stochastic programming and optimization.
 
-T. sends regards.  Hope you're well and not letting the market roller-coaster 
-get you down (my mantra is "think long term, think long term, think long 
-term").
+Who should attend: OR analysts, strategic planners, financial analysts,
+consultants and financial decision makers or anyone interested in
+hearing about innovative, exciting, practical decision-making tools.
 
-Mark
+Shirley,
 
-Let's go for dinner Monday night.  With any luck I'll be able to get to the 
-airport for a plane back to Houston Tues. night.
+Here it is.
 
-"Mark_Kopinski/INTL/ACIM/americancentury"@americancentury.com on 10/14/99 
-02:35:24 PM
-Yes I am glad it was rescheduled! I am around both days. Want to book a 
-dinner?
+Vince
 
-I was glad to see that the next Monmouth meeting was rescheduled for a time
-other than December.  I guess Monmouth is a little harder to get to than 
-Chicago
-but it will be nice to see the campus again.
+Chonawee,
 
-I'm going to be in New York Nov. 1 & 2.  Any chance of getting together?
+As I have pointed out, short-selling the stock may be a bad 
+decision because of tax implications (ignoring the legal aspects).
 
-Mark
+Suppose the strike is $70 and you were granted an ATM option.
+You  sell short at $70 ten lots (one lot  = 100 shares). The price goes to 
+$100.  
+You lose $30 x 1000 = $30,000 on your short position. Option exercise 
+gives you $30,000. This is before taxes. You pay taxes
+on your option income (it's treated as ordinary income). The tax is
+28% x $30,000 = $8,400. You can use only $3,000 of your loss against
+ordinary income. This saves you only $840 in taxes. 
 
-The people at Derivatives Week assure me that we should have access to their 
-web site (www.derivativesweek.com) by Wednesday. 
+Of course, if you have capital gains, you can use losses on your option 
+position
+as an offset.
 
-User ID: enalegal
-Password: swap
+The remaining part of your capital loss  is carried forward and you get the
+tax benefits over time (less the time value of money), assuming you have 
+income in the
+future (or capital gains).
+
+Not so good.
+
+By the way, valuation and optimal exercise of employee stock options
+is a very interesting and difficult problem.
+
+Vince
+
+Chonawee Supatgiat@ENRON
+07/10/2000 11:40 AM
+Below is my writing that was originally planned to post somewhere. It 
+explains how to handle a special type of call options which can be exercised 
+but cannot be sold. (As we know that it is never optimal to exercise a call 
+option before its maturity). However, after taking Vince's comments on the 
+ordinary income/capital loss TAX offsetting issue, I think this is not a good 
+article anymore. I guess I could just throw this article away. :-)
+-chonawee

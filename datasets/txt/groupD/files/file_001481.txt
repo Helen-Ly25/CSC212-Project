@@ -1,74 +1,77 @@
-GD-New
-QL7501.1
-QM8047.1
+<<Conf Ag enovate L.L.C. (evaluation of enovate LLC) v1 ENOVATE CMTS
+MRK.doc>>  <<Conf Ag Peoples Energy Resources Corp. (evaluation of enovate
+LLC) revision 3 PEC CMTS.doc>>
 
-I didnt' come across any deals with Duke Energy Marketing LP and ECC in your 
-books, so I think there may be some being booked still as ENA and DEMLP.  
-These all need to be flipped to settle in the FT-US/CAND-ERMS books like the 
-rest of these deals.  I've spoken to Jennifer Denny with EOL about getting a 
-program set up for Duke deals similar to ones we have with TransCanada Energy 
-and Dynegy Canada so they automatically get booked to settle with ECC, but I 
-don't think this has happened yet.  Please go through your books to make sure 
-that no Duke deals have been missed.
+ - Conf Ag enovate L.L.C. (evaluation of enovate LLC) v1 ENOVATE CMTS MRK.doc
+ - Conf Ag Peoples Energy Resources Corp. (evaluation of enovate LLC) 
+revision 3 PEC CMTS.doc
 
-Please let me know if you have any questions on this.
+I just noticed a glitch, which I'll fix.  Do you have any comments?
 
-Thanks for all your help
-Stacey
+Fred Mitro@ECT
+01/30/2001 02:58 PM
+Rusty is in Florida today through Friday.  I received the hard copy you sent 
+down (thanks) and will review it.   From your perspective, is this document 
+ready to be sent out?  I would like to get it in PSEG's hands ASAP.  Let me 
+know.
 
-Russ,
+Fred
 
-Org Region Code                             Tagg Book Code
-WEST                                 GD-NEW
-DENVER   FT-DENVER
+Kay Mann@ENRON
+01/30/2001 11:57 AM
+Have you asked Rusty?  I believe Kathleen gave him a hard copy yesterday.  I 
+made the changes myself.
 
-DG    3-9573
+Fred Mitro@ECT
+01/30/2001 09:25 AM
+Kay:
 
-Russ Severson
-01/25/2001 02:55 PM
-In order for the physical desks to roll out positions into TDS,  a mapping is 
-required between the Org region code used in Portcalc
-for the physical calc and the related Tagg book code that is used for that 
-region.
+What is the status of the draft Securities Purchase Agreement for the sale of 
+ENA's Illinois project entities?
 
-An example would be similar to:
+Please let me know.  Rusty and I need to review it before sending it out to 
+PSEG.
 
-Org Region Code                             Tagg Book Code
-CENTRAGULF                                  
-FT-INTRA-GULF                        This is just an example and might not be 
-a valid grouping
+Thanks,
+Fred
 
- TDS knows the Tagg books to pick up, it just does not know which physical 
-region codes that are related to it.
+Imagine that.
 
-Can you provide for your desk all Org Region Codes used on your desk, and 
-what Tagg Book it would relate to.
-If you could send me the list, I will forward them to the TDS developers.
+michael.barnas@ps.ge.com on 01/31/2001 01:16:49 PM
+I think we scared him.
 
-Any questions or concerns, please call me.
+I spoke to Sheila and Steve a few minutes ago and we all agreed to
+reschedule the meeting for next week.  Steve is to check with his guys as
+to what day/time will work for GE next week and I will do the same with the
+Enron folks.  Steve and I hope to coordinate and firm up the schedule this
+Friday at which time we will notify each of you.
 
-Thanks
-Russ
-x37386
+ 
 
-Please read.
+                    Suzanne
 
-DG
-Jeffrey C Gossett
-01/25/2001 01:46 PM
-We have had a few recent instances where deals have been unwound in TAGG and 
-not in Sitara.  This, has,  in all cases resulted in a negative financial 
-impact.  Going forward,  no long-term physical deals will be unwound without 
-my signature,  and that of the physical trader responsible for trading the 
-area for which the deal was done.  Also,  all unwind tickets will require  
-the old TAGG and Sitara deal number to be written on the ticket.
+                                         cc:
 
-Greg Couch
-01/25/2001 12:09 PM
-Cool sites!
+                                         Subject:     Weekly GE Conference
+Call                               
+ 
 
-Also, unrelated, but interesting as well!
+The weekly GE conference call will go forward today at 1:30 p.m. CT.  For
+those of you in Houston, EB38C1 has been reserved.
 
-http://antwrp.gsfc.nasa.gov/apod/image/0011/earthlights_dmsp_big.jpg
+DIAL IN, 1-888-285-4585, PART CODE 536220
 
-http://www.wnd.com/news/article.asp?ARTICLE_ID=21384
+I made it to NYC with no problem.  The weather is nice enough, but windy.  
+I'm on my way to a meeting.
+
+Fred,
+
+If we have the same purchaser for both, it would be a lot easier to agree to 
+the form, then duplicate it.  Do you see any problem with this? I will have 
+to have the electronic form emailed to me, then I can make the changes.  I 
+brought the hard copy, but I don't have access to the electronic form. Have 
+they indicated if they want to go forward with this, or are they still 
+kicking tires?  I need to set priorities, so it would help to know what's 
+most important, especially since I'm on the road.  Do we want to continue 
+marketing the sites during the time period between signing and termination?  
+I don't think 3 weeks would be a problem after signing.  No TurboPark!!!

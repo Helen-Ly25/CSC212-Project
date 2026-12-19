@@ -1,79 +1,74 @@
-Thanks for letting me know.  She seemed to be a wonderful person.  Things are 
-going well for me and my family.  We bought a place at Silver Shells in 
-Destin recently.  I am hopeful we will get there some during the summers.  
+As I mentioned to you yesterday, it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted.  Do we need to execute a PMA with TXGLO to deduct those volumes from the next delievery?
 
-Thanks,
+Also isn't there an entry that is missing in your file to capture the $ cost of gas for the gas delivered to TXGLO?  Is that being captured in Unify or is it being manually entered by Gas Accounting?
 
-Mark  
+Darren
+Do we need to execute a seperate deal ticket for the origination deduct?
 
-I will be here next week.  Mark
+Susan/Laynie
+What busines unit are these cost centers rolling up to (11814 & 27117?)
 
-Please schedule 30 minutes with Janette.  Mark
+ << File: TGLO GL Account Detail.xls >> 
 
-Do you think that a bill favorable to energy will be passed over the strong 
-opposition of the CFTC?  What kind of odds do you put on it?  It is a 
-significant change if Treasury is not longer against us -- but it is a little 
-hard for me to believe that it is real.  Should I try to make a trip to 
-Washington in September?  Let me know.
+Eric:
+I reviewed the gas deals on Franks' spreadsheet and they agree with what is in Sitara.  As soon as I have the October gas numbers, I will forward them to you.
 
-Mark Haedicke
+Attached is a spreadsheet of the TGLO deals booked to the GL to help you with our current settlement position.  It is divided by debit/credit entries.  When the sales are booked, a debit hits the customer account to create the open sale to apply the cash to and a credit hits the revenue account (40004000 third party; 40005000 intercompany) for the profit center.  
 
-Mark:  Let's start using this right away.     Mark Haedicke    
-Non-competition:  Contractor covenants that it will not use for any reason 
-the By accepting work under this Agreement, Contractor warrants that it will 
-not perform any similar work for a competitor of Company.  Contractor 
-acknowledges its obligations under section 4 of this Agreement and, as such, 
-shall not accept any work in which it might divulge any information, ideas, 
-concepts, know-how or techniques learned or created during (collectively the 
-"Information") while providing the work services performed for theCompany, 
-including without limitation, when Contractor provides services to any 
-company competing with the Company.  Anytime Contractor provides 
-substantially similar services to a company competing with the Company, it 
-shall take all appropriate caution to protect the Information, use employees 
-that did not provide services to the Company and Contractor shall provide 
-written notice to the Company.
+Below is a summary of where we are on the sale dollars to EGM.  I have already sent an email to risk to update the demand fees for the prior months and to book Aug and Sept crude.  I will wait for the go ahead from Frank before I final them to the GL.    Let me know if you have any questions.
 
-	Mark Holsworth@ENRON
-	08/11/2000 03:11 PM
-		 
-Michelle please put this or similar language in the new agreement.
-	Mark Holsworth
-	08/08/2000 01:56 PM
-		
-I am uncertain what your people want but here is a first try.
+Megan
 
-"By accepting work under this Agreement, Contractor warrants that it will not 
-perform any similar work for a competitor of Company.  Contractor 
-acknowledges its obligations under section 4 of this Agreement and, as such, 
-shall not accept any work in which it might divulge any information, ideas, 
-concepts, know-how or techniques learned or created during the work performed 
-for company." 
+Status of Sales to EGM
+Cleared invoices		$3,905,963.20
+Open Invoices		$1,177,587.60
+To be booked		$3,093,424.22
+			$8,176,975.55
 
-	Mark E Haedicke@ECT
-	08/07/2000 02:40 PM
-		 
-Please take this comment into account when you draft up some language.  
-Thanks, Mark
-	Andy Zipper@ENRON
-	08/04/2000 02:54 PM
-		
-I agree completely. However, we probably need to develop language that 
-defines an Enron competitor, as people will ask and we are considerably 
-broader than we used to be.
+ << File: TGLO GL Account Detail.xls >> 
 
-Let's talk about this when you get a chance.  Mark
-	Michael R Brown
-	08/09/2000 05:48 AM
-		 
-FYI , some interesting issues on the new exchange .
-Michael
-Mark Elliott
-08/08/2000 14:59
-Joe,
+For.
 
-Further to our discussion yesterday, when you mentioned that you wished to 
-commence trading on the EEX Spot Market on and from Wednesday 9th August, I 
-set out below the main elements of legal risk, as I see them, in the various 
-elements of the Exchange Rules.  You should note as a general matter that the 
-Exchange Rules are largely vague and ambiguous which only heightens the 
-potential legal legal risk.
+Ladies and Gentlemen:
+
+Attached is a letter from Bill Harper, NESA/HEA President, on behalf of the
+Board of Directors, asking you to vote on amending the name of the
+Association from NESA/HEA to NESA.  Please read the letter and cast your
+e-ballot by November 8, 2001 by replying to this message either "FOR" or
+"AGAINST".
+
+Sincerely,
+
+Teresa A. Knight
+Vice President, Member Services
+NESA/HEA
+
+ <<NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc>>
+
+ - NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc << File: NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc >> 
+
+No changes.
+
+Hi All, 
+
+Are there any changes and/or additions to the staffing for the week of November 5, 2001?    
+
+The only addition I have listed is: 
+Tanya Smith beginning on 11/5/01 in Transport Rates. 
+
+Also, can you please tell me if any analysts/associates will be starting in your group and if any have left recently.   I need this information by Friday, November 2 at 12 noon.  
+
+Thanks, 
+Elizabeth 
+
+Elizabeth Webb 
+elizabeth.webb@enron.com
+713-345-1694
+
+FYI
+
+Sorry bout the first comment, did not totally understand... We will handle this via the OA process, where I'm working with the OA group that will allow us a bucket of income or loss and we will run this through Tom's P&L... This will be a pass through for Tom's book... O 
+
+OW, 
+
+What do you think about the orig deduct?  How do we usually handle orig on something like this?

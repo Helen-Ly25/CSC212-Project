@@ -1,77 +1,74 @@
-Regards,
+Jeremy
+x3-0573
 
-Stinson
+What's the status Jeremy.....?
 
-John,
+Steve
 
-I am writing to you regarding the management of the London Research group.
+Steve,
 
-As you know, Dale Surbey, who was managing the London unit of the Research 
-Group,
-is moving to EBS. Dale did a terrific job helping me to develop the pool of 
-talent we have currently
-in London.
-Given that Dale is likely to be transfered to Houston,  it's time
-to nominate one member of the Research Group for a management position.
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
-My recommendation is Steve Leppard. Steve emerged not only as the most
-technically qualified member of the group  but also as a natural leader, 
-highly
-respected by his peers and internal customers.  Steve has a very high energy 
-level
-and is very efficient as a manager and as  coach of new talent.
+Thanks
 
-His promotion is likely to cause Anjam's departure form Enron. I value 
-technical
-skills of Anjam, but in spite of my loyalty to him, don't think he is the 
-same caliber
-as Steve. However, I would not like to lose him and think about moving him to 
-Houston
-for 2 years. I think that the opportunity to work in Houston, would be a 
-sufficient
-incentive to keep him in Enron. By the way, his performance feedback has 
-greatly improved.
+Zhiyong
 
-Please, let me know what you think.
+Jeremy,
 
-Vince
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
-Hi Jana,
+Thanks
 
-The dress is casual.
+Zhiyong
 
-In this restaurant we can sit outside (quite casual)
-or inside (more formal dress, but still casual).
+ Zhiyong,
 
-I shall  also send you the directions to my home,
-just in case.
+We have decided to take the curve history with us to UBS for the attached curves.  We have changed the names for some of the curves so column J has additional curves that we would like to bring history.  We will not continue publishing those in the future however.
 
-Vince
+Thanks
 
-Jlpnymex@aol.com on 07/26/2000 03:07:34 PM
-Vince
-I hope you had a good trip to Australia.
+Kam
 
-Are we still on for Friday evening?  Let me know what time, what dress, and
-how to get to your home.
+ << File: Netco Curves.xls >> 
 
-We are looking forward to meeting your family.
+Shona,
 
-Let me know if I can bring something.
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
 
-Jana
+   
 
-Hi Jana,
+ 
+Please call if you have questions.
 
-The trip was very interesting and I am still recovering.
+Kam
+x3-5781
 
-On Friday we can meet at the restaurant. It's on the edge of
-the Woodlands. We can then go to our home and have drinks
-and chat.
+We were able to get close to the DPR values reported with the info you previously sent me.  I won't need anything from you tonight but thanks a lot for being available.
 
-The restaurant is:
+I may need to get with you in the morning to get something else together.
 
- Amerigo's Grill 
-25250 Grogans Park Dr
-Spring, TX 77380-2175
-Phone: 281-362-0808
+Thanks
+
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay.  The keychain I bought for $15 is now selling for over $200.  It's crazy.
+
+I put in a book request for the canada books two days ago.  I will check with John Valdes to see what the hold up is.  As far as the futures and options books, there should be one book for both.  If you have questions about that can you please call Errol McLaughlin directly?  Those are his books and I don't know how they need to be set up.
+
+Thanks
+Kam
+x3-5781
+
+Any updates on these issues?  Need to have the Canada P/B/I books details and also which book is for future and options.  We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books.  Also please advise which gas book is for future and which one is for the options.  Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different.  But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.  
+
+Thanks

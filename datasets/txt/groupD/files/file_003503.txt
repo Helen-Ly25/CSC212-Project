@@ -1,79 +1,75 @@
-Synthesize the currently used method of displaying storage balances for the storage facilities shown on the following table.  It is our intent to have a DRN established (and some already have been created) that would hold the storage balance each day.  However, this requires that a calculation be executed to determine the value to be placed in the database.  One possibility is to have the scraping script make the necessary calculation and store the new storage balance each time the pipeline is scraped.  Another possibility is to incorporate the ability to do these calculations in the report, while a third option is too keep a spreadsheet with storage balances that queries the database for the daily activity.  Lastly, these storage balances could be manual entry points, but would require manual calculation each day (representing a lower level of performance than the existing system for this feature).
+4. Notable Upgrades and Downgrades
 
-Timeline
+For full coverage of today's upgrades, downgrades and coverage
+initiations, please click on the appropriate links below:
 
-This is a necessary feature before transitioning from the current spreadsheets.  At a minimum, we need to have temporary system in place before the end of the week.  Although, we do not have a final date for transitioning, we see this as one of a few critical tasks.
+-- Upgrades - http://www.smartportfolio.com/upgrades.asp
+<A HREF="http://www.smartportfolio.com/upgrades.asp">AOL users
+click here</A>
 
-Mat
+Ciena Corp. (Nasdaq:CIEN) was upgraded by Prudential Securities
+to strong buy from accumulate.  Shares of the optical networking
+company gained 7 11/16 (+4.97%) to 162 3/8.
 
- 
+Level 3 Communications (Nasdaq:LVLT) was upgraded by Wasserstein
+Perella to strong buy from buy.  Shares moved up 4 (+3.61%) to
+114 7/8.
 
-<Embedded Microsoft Excel Worksheet>
+Sherwin-Williams (NYSE:SHW) was upgraded by Donaldson Lufkin &
+Jenrette (DLJ) to buy from market perform.  Shares of the paint
+company rose 3/8 (+1.71%) to 22 5/16.
 
-Amanda,
+-- Downgrades - http://www.smartportfolio.com/downgrades.asp
+<A HREF="http://www.smartportfolio.com/downgrades.asp">AOL users
+click here</A>
 
-Please add a new link under the the Power tab in the Plant Outages folder called WSCC Interactive (Portland).  The file is in the California directory within the Power directory.  It is called pge_Portland_data.htm.  Thanks.
+Johnson & Johnson (NYSE:JNJ) was downgraded by several brokerage
+firms, including Merrill Lynch (from near-term buy to near-term
+accumulate) and JP Morgan (from long-term buy to market
+perform).  See related story above.
 
-Mat
+Bear Stearns lowered its ratings to neutral from attractive on
+three movie theatre companies, including AMC Entertainment
+(AMEX:AEN), Carmike Cinemas (NYSE:CKE), and Loews Cineplex
+Entertainment (NYSE:LCP).  AMC shares lost 1/8 (-2.35%) to 5
+3/16, Carmike shares fell 11/16 (-10.00%) to 6 3/16, and Loews
+shares edged lower by 1/16 (-1.61%) to 3 13/16.
 
-Chris,
+-- Coverage Initiations:
+http://www.smartportfolio.com/initiated.asp <A
+HREF="http://www.smartportfolio.com/initiated.asp">AOL users
+click here</A>
 
-For the following dates, we do not have Cycle 7 data in the database for PG&E (Pipeline #17).  These should have been reloaded from the saved html files.  Do we have these files, and if so, can you load the appropriate dates, in order the get the Cycle 7 data in for these points.
+Credit Suisse First Boston initiated coverage of 12 auto parts
+companies, including Gentex (Nasdaq:GNTX) with a strong buy
+rating and a price target of $50 per share and several companies
+with a buy rating, including Johnson Controls (NYSE:JCI) with a
+$72 target, Lear Corp. (NYSE:LEA) with a $43 target, and Tower
+Automotive (NYSE:TWR) with a $24 target.  Gentex shares lost
+25/64 (-1.03%) to 37 9/16, Johnson Controls shares fell 2 1/8 (-
+3.82%) to 52 1/2, and Lear shares were off 5/16 (-1.16%) to 26
+11/16.
 
-2/8/01
-3/7/01	
-3/8/01	
-3/9/01	
-3/10/01	
-3/11/01	
-3/12/01	
+J.P. Morgan started coverage of two metals companies, Weirton
+Steel (NYSE:WS) and Ryerson Tull (NYSE:RT), with buy ratings.
+Weirton shares jumped 9.63% (up 13/16) to 9 1/4 while Ryerson
+shares fell 7/8 (-5.51%) to 15.
 
-For the following dates, the data we have for Cycle 7 in the database does not match that in the spreadsheet that the west desk maintains.  We need to verify from the saved webpages whether our data is correct, and if it isn't, get it corrected.  I could check them, if you could print out the saved pages for me.	
+Homestore.com (Nasdaq:HOMS) was started by First Union
+Securities with a buy rating.  Shares of the online real estate
+information provider surged 34.21% (up 12 3/16) to 47 13/16.
 
-2/12/01
-2/27/01 
-3/1/01 
-4/11/01 	
-4/16/01 	
-4/17/01 	
-4/18/01
+5. Stock Splits
 
-For both of these, the actual date of capture will be several days later than the effective date for cycle 7.
+To obtain the latest information on stock splits, please visit:
+http://www.smartportfolio.com/splits
+<A HREF="http://www.smartportfolio.com/splits">AOL users click
+here</A>
 
-Mat
-
-As I was discussing with Duncan, I'm coming home Wednesday night and coming back to Houston on Monday late afternoon.  During some portion of the holiday, I'll be up at the islands, but i'm free to hang out for a day or so.  Are you around Thursday? Where would you go rafting anyway?  I'm definitely looking forward to the holiday, though.  A little barbaque, a little beer, a little boating, a little fishing, a little beer, a little golfing...I guess I should have taken the whole week off.  Anyway, give me a call sometime, and I'll try you when I get chance.  
-
-Talk to you soon.
-
-Mateo
-
-Any great plans for the long weekend?  Duncan and I are looking into some
-white water rafting water oriented types of things....though I know there
-will be know swimming this early in the spring.....brrr!
-
-love, k
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com
-
-Jerry,
-
-I requested some questar flow historicals from you per the following email.  I am still in need of the referenced data, and would appreciate an indication of when it will be provided.  If you have any questions, feel free to contact me at the number below.  Thank you.
-
-Mathew Smith
-
-Gerry,
-
-Per our conversation, I am requesting historical scheduled (final cycle) quantities for Questar Pipeline meter points.  Questar previously provided flows up to June of 2000.  We are now requesting from June 1, 2000 to March 1, 2001.  I would prefer the information be emailed to me.  Otherwise the postal address is:  Rm#3299E, 1400 Smith St., Houston, TX 77002.  Please feel free to contact me with any questions at 713-853-0472.  Thank you.
-
-Mathew Smith
-
-The following are action items for the historical sheets I checked, including those assigned to Catalina:
-
-Socal - Replace data for April 26th, insert data for Dec 16th, 17th 1998.
-PGE - Load line pack (if available) historicals, complete changes identified in email to Chris H., add/load storage balances.
-Questar - Replace historicals from 12-9-00 to 2-6-01.
-El Paso - Reload...
-KN - No action items.
-San Juan Plants - No action items.
-Fix calculation of null values.
+This chart shows the companies that will split their shares
+during the next 4 business days.  The "Pay" column shows the
+payable date.  The "Ex" column refers to the ex-date, the date
+on which the stock begins to trade at its split-adjusted price.
+The ratio refers to the number of split shares stockholders will
+receive (a 2:1 ratio means that stockholders will receive one
+additional share for each share they already hold).

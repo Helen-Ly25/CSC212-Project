@@ -1,0 +1,75 @@
+Scott Adams
+scottadams@aol.com
+
+All submissions to Scott Adams and/or Dilbert.com shall become the
+As you know, the Ostrip Functionality has been altered. This change has affected the way the larryoptmodel values the gas daily options. The reason the larryoptmodel is affected is because the larryoptmodel was defining the inputs to the Ostrip model differently than the documentation asked. Let me explain. The Ostrip Model has the following date inputs:
+have the right to use them free of charge, in any manner and in any
+repaired. Fortunately, the next book in the series was titled, "How to eat
+
+Please do not reply to the address the newsletter is mailed from.
+
+Asis,
+
+The course is designed to fit the background of a typical MBA
+student. I don't see a major problem with the pre-reqs.
+
+Vince
+
+Vincent,
+I am a student of Rice EMBA 2002 program. I see you are offering Energy Derivatives course (MGMT-656) next spring. I am very interested to register for this course. However, considering the pre-reqs, I am not sure whether I will be eligible to do
+that? EMBA course numbers are different from the regular MBA course numbers. Are you you looking for any specific skill or knowledge a student must have to register for this course? If I am not eligible, can I audit this course.
+Best Regards,
+Asis
+
+exclusive property of United Media and Scott Adams, and they will
+
+NowToSet - Fixed Price = zero
+- Forward Start = days from now until strike is set
+
+BegDays - Fixed Price = days from now until start of option
+- Forward Start = days from when strike is set until start of option
+
+4. HOTEL FOR SEC INVESTIGATION TEAM
+- Forward Start = days from when strike is set until end of option
+
+FwdStFlag - Fixed Price = 0
+- Forward Start = 1
+
+The Ostrip model should overlook the NowToSet days if the FwdStFlag = 0 (fixed price option). It assumes the option is set right now. The "Old Ostrip Model" did not overlook this input. This is the problem. In Larryoptmodel, the NowToSet is the same for Fixed Price options and Forward Start Options, the BegDays is the same and the EndDays is the same. Thus when the "Old Ostrip Model" incorrectly used the NowToSet days, this made the Larryoptmodel value the option correctly. When the "New Ostrip Model" was put into production, this model overlooks the NowToSet date, thus giving an incorrect value in Larryoptmodel.
+
+Larryoptmodel has to be changed to reflect the above inputs. It is actually only a change to one date. This date will be used in calculating the three days above. If the option is a fixed price option then the date will be today and NowToSet will be Today minus Today (zero), BegDays will be Start of Option minus today, EndDays will be End of Option minus today. If the option is a forward start option, then the date will be when the strike is set and the NowToSet with be the strike setting date minus today, BegDays will be Start of Option minus the strike date, EndDays will be the End of Option minus strike date.
+
+It is important to note that it is unexcusable to make any changes to the models without consulting the traders first. If there was a problem with the "Old Ostrip Model" then the trader should have been notified right away. This could have meant that the options were being misvalued when trading. In this case, however, Larry had figured a way around this problem and he was valuing correctly. When the model was changed, that changed the larryoptmodel valuation and now it was being valued incorrectly. Either way, any problems with the models should be communicated with the traders right away. Any changes to the models should be communicated to the traders before they are made.
+
+Please let me know if any have any questions or concerns. Thanks.
+
+John
+
+> -----Original Message-----
+
+A little humor to brighten your day!
+
+1. HEALTH CLUB
+
+TOP TEN USES FOR THE NEW ENE BLDG
+2. LOFTS
+3. PUBLIC STORAGE
+EndDays - Fixed Price = days from now until end of option
+5.SKY RING BAR AND BROTHEL
+6. SCRAP METAL
+7.RETAIL CENTER
+8. MINIMUM SECUTRITY FEDERAL PRISON FOR EXECUTIVES
+9.PROP IN NEXT HOLLYWOOD ACTION FLICK: IMPLOSION
+10.PERMANENT REMINDER TO ALL INVESTORS: SELL WHEN THEY BUILD A
+MONUMENT TO SELF
+
+Hi folks,
+
+Here is the original version of the joke I tried to make at yesterday meeting.
+
+I've never been much of a Handy Man. I decided to order the new Time
+Life series of Do-It-Yourself books. The first book was titled, "How to Fix
+the Garbage Disposal." Though I followed all the instructions to the best of
+my ability, and spent many long hours, I never did get the darn thing
+medium, forever and throughout the world.
+with a HOOK!!!!"

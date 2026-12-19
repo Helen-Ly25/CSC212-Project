@@ -1,74 +1,74 @@
-If you need to get in touch with me (eg.golfing) I can be reached at:
+Jeremy
+x3-0573
 
-Home 713 225 1230
-Work  713 853 4810
-Cell    713 303 4921
+What's the status Jeremy.....?
 
-Regards,
+Steve
 
-Jon
+Steve,
 
-Thanks,
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
-Did you get my cheque yet?
+Thanks
 
-On it's way, should be there by Saturday or Monday (I sent it priority
-through the postal service!).
+Zhiyong
 
-I didn't realize you were already down south, hope things are going well!
+Jeremy,
 
-I hope you have received the cheque I sent you by now.  Please send me a
-C$ cheque to:
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
-Jon McKay
-909 Texas Avenue, Apt 1808
-Houston, Texas
-77002
+Thanks
 
-Spend you money wisely.........have lots of beer.
+Zhiyong
 
-Regards,
+ Zhiyong,
 
-Jon
+We have decided to take the curve history with us to UBS for the attached curves.  We have changed the names for some of the curves so column J has additional curves that we would like to bring history.  We will not continue publishing those in the future however.
 
->  -----Original Message-----
+Thanks
 
-Look at page 23 they show 226 Megawatts coming on in Nov. and another 72 coming on in Dec...........are these in your forcast numbers?
+Kam
 
-Regards,
+ << File: Netco Curves.xls >> 
 
-Jon
+Shona,
 
-In an attempt to keep this report as timely and accurate as possible, please notify me of any updated information and/or inaccuracies.  
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
 
-Thank you.
+   
 
-James Bruce	
  
+Please call if you have questions.
 
-Thanks Jon,
-The work I've been doing here mostly involves project finance and balance
-sheet lending to foreign companies.  I'm not necessarily looking to do this
-from Calgary though.  When I look at my transferable skills, they basically
-boil down to credit analysis, negotiation and documentation.
+Kam
+x3-5781
 
-I've been on EDC's mining and power team for the past year and I really find
-the work extremely interesting.  On the power side, Suzanne has a friend who
-works for Power-X in Van. as a trader/marketer and his line of work sounds
-extremely interesting.  I've talked to Alan W. about his work before and he
-said marketing is marketing no matter what the product.  So gas is also of
-interest.  This would be a bit of a career change for me and would need to
-learn the ropes, but I have no ego.
+We were able to get close to the DPR values reported with the info you previously sent me.  I won't need anything from you tonight but thanks a lot for being available.
 
-Also of interest (outside of Enron) is equity research (for an investment
-dealer), corporate/project finance (for power/O&G sponsors), and even
-investment banking (though Andy has turned almost turned me off on this!).
-I'm working on a big power deal in Mexico and wouldn't mind being on the
-sponsor's side of the table (vs. banker's).  I'm sure TransAlta has several
-generation projects that could be interesting.  I'd be on more familiar
-ground in any of these roles and could pretty much hit the ground running.
+I may need to get with you in the morning to get something else together.
 
-Is this specific enough?  If nothing else, I'll be able to expand my contact
-list to more than 2 (you and Andy!)
+Thanks
 
-Paul
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay.  The keychain I bought for $15 is now selling for over $200.  It's crazy.
+
+I put in a book request for the canada books two days ago.  I will check with John Valdes to see what the hold up is.  As far as the futures and options books, there should be one book for both.  If you have questions about that can you please call Errol McLaughlin directly?  Those are his books and I don't know how they need to be set up.
+
+Thanks
+Kam
+x3-5781
+
+Any updates on these issues?  Need to have the Canada P/B/I books details and also which book is for future and options.  We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books.  Also please advise which gas book is for future and which one is for the options.  Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different.  But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.  
+
+Thanks

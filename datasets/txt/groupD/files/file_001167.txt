@@ -1,94 +1,74 @@
-Asking why is the culture at Enron, a culture that is Enron=01,s foundation=
-.  We=20
-celebrate this word each day at work, and we celebrate this word in our new=
-=20
-advertising campaign.=20
+I will set up a meeting for later in the week to discuss the approval process related to the policy and procedures.
 
-On Sunday, Feb. 6th we launch our new international advertising campaign=20
-entitled =01&Ask Why.=018  The campaign begins with an =01&Ode to Why,=01& =
-representing=20
-the culture at Enron. Another ad uses the imagery of a man locked in a meta=
-l=20
-suit, symbolizing the way other people do business =01) constrained by=20
-conventional thinking.  In March, the campaign will continue with two=20
-additional commercials proving the success of Enron=01,s innovative thinkin=
-g.
+Kent
 
-You can watch the national debut this Sunday on CBS=01,s =01&Face the Natio=
-n=018 at=20
-9:30a.m. CST and =01&60 Minutes=018 at 6p.m. CST.  Beginning next week, you=
- will be=20
-able to view the entire campaign on-line at www.enron.com. For a schedule o=
-f=20
-future network and cable airings and an electronic wallpaper for your=20
-computer desktop, please visit our intranet site at home.enron.com.
+Probably unnecessary to attend regularly from my point of view but I have no issue either way. I think it is a good idea to meet monthly with Causey. Rick
 
-HOUSTON and NEW YORK =01) Enron Energy Services, a subsidiary of Enron Corp=
-.,=20
-and The Chase Manhattan Corporation (NYSE:CMB) announced today a ten-year,=
-=20
-$750 million energy management agreement.  Enron will provide energy=20
-management services for 860 of Chase=01,s facilities nationwide, including=
-=20
-office buildings, retail branches and operations centers.
-As part of this agreement, Enron will provide commodity management, includi=
-ng=20
-analysis and consolidation of approximately 30,000 annual utility invoices=
-=20
-currently processed through multiple operating groups, as well as overall=
-=20
-project management for energy infrastructure upgrades, designed to make=20
-material improvements in the energy efficiency of many Chase facilities.
-"Chase has taken a leadership position among financial institutions by=20
-recognizing the financial and administrative benefits of working with Enron=
-=20
-to consolidate its energy management processes,=018 said Lou Pai, CEO of En=
-ron=20
-Energy Services.  =01&Our agreement effectively takes Chase out of the ener=
-gy=20
-management business and enables them to focus more time and resources on=20
-growing their successful financial services business."
-=01&This transaction is another great example of Chase=01,s discipline and=
-=20
-initiative in creating significant value for our shareholders,=018 said Liz=
-=20
-Flynn, head of Chase Business Services.  =01&It again demonstrates the=20
-effectiveness of Chase Business Services, a shared services organization=20
-created to improve service and lower costs for all of Chase=01,s operating=
-=20
-groups.=018
-The Chase Manhattan Corporation, with $406 billion in assets, is one of the=
-=20
-world=01,s premier financial services institutions, with operations in 48=
-=20
-countries around the globe.  Chase has a top-tier ranking in all areas of=
-=20
-investment banking, private banking, trading and global markets activities =
-as=20
-well as information and transaction processing.  Chase is a leading provide=
-r=20
-of financial solutions to large corporations, financial institutions,=20
-government entities, middle market firms, small businesses and individuals,=
-=20
-and has relationships with more than 30 million consumers across the United=
-=20
-States through products and services such as credit cards, mortgages, onlin=
-e=20
-banking, debit cards, deposit products and auto loans.  Through its newly=
-=20
-formed business unit, Chase.com, Chase is successfully creating new busines=
-s=20
-models for the Internet economy.  Chase can be reached on the Web at=20
-www.chase.com.
-Enron is one of the world=01,s leading electricity, natural gas and=20
-communications companies.  The company, which owns approximately $34 billio=
-n=20
-in energy and communications assets, produces electricity and natural gas,=
-=20
-develops, constructs and operates energy facilities worldwide, delivers=20
-physical commodities and financial and risk management services to customer=
-s=20
-around the world, and is developing an intelligent network platform to=20
-facilitate online business.  Enron=01,s Internet address is www.enron.com, =
-and=20
-the stock is traded under the ticker symbol =01&ENE.=018=20
+Rick: As you may recall, Andy had asked me to attend the Audit and Finance Committee meetings at the last Board meeting.  I was curious whether you thought it was a good idea for me to attend the Finance Committee meetings on a going forward basis (in the event of any LJM  discussion, or otherwise)?  I would be happy to do so, but my feelings won't be bruised if you think it unnecessary.
+
+On a somewhat related point, during my last meeting with Rick Causey of about two weeks ago, Rick suggested that the three of us get together monthly to discuss what transactions are being discussed with LJM (or may have even closed during that time period), our related internal reviews, and documentation.  Are you ok with this arrangement?
+
+Thanks.
+Jordan 
+
+We have received a request to change UK power limit from $12.6MM VAR to $35MM. Quite sizeable but I spoke with Richard Lewis and he seemed convinced it was necessary. Do you guys agree? What if it were $20MM? Skilling will definitely ask why such a large increase so I need to have your full support. Rick
+
+I believe the following series of emails is a colossal waste of time. Lets get risks into books, risk systems working, options valued and into books.It seems we are trying to build a race car when there are no roads. Rick
+
+Rick/Vince,
+
+Should this not be a Credit/Research initiative while the business unit focuses on originating good economic transactions?  Not to be complaining, but shouldn't EES be focusing on infrastructure issues rather than waste resources on a project we are already moving forward on?  You can't run a portfolio model, unless you have deals in a risk system!  How complex do we want these MODELS to be?  Behavioral implications on credit default?  They still don't seem to understand.
+
+Regards,
+Bill
+
+Mark - please attend.  You may want to include Martin to help EES understand the complexity of their deals.
+
+Comments from Rick Jones on the credit reserve model. Anita Dupont is setting up a meet with Rick Jones to discuss  these. Vince & Bill -  if you want to join the meeting, please let me or Anita know.
+
+Regards,
+Krishna.
+ 
+Richard B Jones@EES
+04/10/2001 04:16 PM
+ 
+Richard B Jones
+03/23/2001 05:53 PM
+Hi everyone,
+
+I have run the model and, along with the contract briefs I have some questions & ideas. I was hoping to talk to each of you so I could avoid writing this detailed, one-sided e-mail, but with our schedules being so exclusive, this will have to do for now.
+
+Every deal has its own model because of the commodity deal structure complexity. So no aggregate results can be obtained without having the models for each contract. However, the JC Penny's version can serve as a testing platform for some of the items I am mentioning below. I have not talked to the people in research who are the most knowledgeable about the model, so some of these comments may be mute points. I plan to do that went I get back. 
+
+1)	Since the credit risk is developed for a time period, it makes sense to regularly update the commodity data (and credit rating if its chaged) and re-run the model for the time remaining.  I would expect this is done already.
+
+2)	The default probabilities seem not to change. That is, if the input credit rating is E1, then the E1 default probability curve is used for the contract period. For annual accounting that seems OK, but in MTM, it seems to me that the credit analysis needs to take into consideration the credit rating transition probabilities.  That is, the credit implications of companies changing their credit rating during the contract period. with some constraints imposed by actually slow credits appear to change would give a more realistic view of our credit risk in the MTM world.
+
+3)	Are all "defaults" created equal to us? Look at OC. It seems to me that the data used to develop the default probabilities are over different business segments and are OK ----for that range of companies. However, we are dealing with specific types of firms where "default" may not mean we do not get paid. Sure we still have some credit risk, but it's not like Montgomery Ward's where the lights are being turned off for good. Energy is so fundamental for a company's success and default actions can be used as a way to save a company albeit in a different form.  So financial default does not neccesarily mean default for EES commodity payments totally.
+
+4)	A while back someone said to me that may, maybe the people who reach for a life preserver are more likely to live than those that don't. By that I mean that, perhaps our use of these default probabilities actually overstates the credit risk in that if a company has at least enough proactive vision to contract EES, then they are more likely to improve that one that doesn't. This is a type of behavioral variable that the data doesn't consider. This would be a useful MBA project to examine these types of corporate variables and compare it to their credit rating forward curve.
+
+5)	This leads me to something I hope we can acomplish in the special finance team. The contract briefs are, to me, the begimnning of this exercise.  If we can combine our customers into "exposure group portfolios" (for lack of a better term), where a group has similar "risk characteristics" beyind the current parameter set, that we define, then this offers a potential to shop some of these exposure to specialized insurance markets.
+
+6)	A technical point. Monte Carlo simulations are numerical experiments. Besides the model assumptions, numerical experiments have three inherent error attributes; the number of trials, numerical roundoff, and random number generator randomness statistical properties. The first two are not a problem in this application but the last one could be. Has anyone examined the effect of using different random number generators on Enron's aggregate credit risk?
+
+7)	There is one last point here. For most of the above points, the "improved" analysis could make the credit risk be higher. 
+
+Rick 
+
+<Embedded Picture (Device Independent Bitmap)>
+<Embedded Picture (Device Independent Bitmap)>
+
+I'll attend in person. Tx Rick
+
+Please let me know as soon as possible if you can attend this meeting in person or if you want to call-in.  I will provide the call-in number.
+
+Thanks.
+
+Rosie
+
+I think they will get the point. Rick
+
+I don't think the emails are a waste of time but I do think the effort at EES is a waste of time.
+
+Bill

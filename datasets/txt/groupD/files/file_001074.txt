@@ -1,75 +1,74 @@
-But some worry about how this rush to address a short-term problem will
-affect the longer-term future. An economic forecast issued late last month
-warned that continued heavy state involvement and spending in the
-electricity business could produce enough of a drag on the California
-economy to reduce state output by a total of $90 billion by 2005 and lead to
-higher unemployment. "California is at a crossroads" between what amounts to
-a "state takeover of the electricity industry" and a more market-oriented
-approach to fixing the problem, says the joint study by the Anderson
-business school at the University of California, Los Angeles, and Cambridge
-Energy Research Associates.
+Lucy,
 
-Under a law enacted in February, none of the tens of billions of dollars of
-state electricity purchases or related costs can be challenged as imprudent
-by the Public Utilities Commission. That's an immunity that regulated
-utilities in the old regime could only dream of. Then, if they spent too
-much, the PUC could make their shareholders take a hit. Under the new
-system, any purchasing missteps the state makes will be borne by consumers.
+ I want to get the lease data and tenant data updated.  
+  
+  The critical information is  1.  Move in or lease start date
+      2.  Lease expiration date
+      3.  Rent
+      4.  Deposit 
+  
+  If you have the info you can
+  fill in these items  1.  Number of occupants
+      2.  Workplace
+      
 
-"It scares the hell out of me," says Henry Duque, a Republican PUC member
-appointed by former Gov. Pete Wilson. "The state is so busy looking after
-its own interests. ... Who's looking out for the ratepayer?"
+  All the new leases should be the long form.
 
-PUC President Loretta Lynch, a Davis appointee, acknowledges that the
-commission's authority has been seriously eroded. Under the new law, the
-commission is supposed to charge consumers for whatever sum the Water
-Resources Department spends on energy. She hopes to hold hearings to review
-the spending "even if we can't do much about the result."
+ The apartments that have new tenants since these columns have been updated 
+back in October are  #3,5,9,11,12,17,21,22,23,25,28,33,38.
+  
 
-Gov. Davis says concern about less oversight of power purchases is a "bogus"
-issue. "It is not as if a private company or utility was making the
-decisions. The PUC doesn't need to second-guess the decisions of a public
-body," he says.
+ I really need to get this by tomorrow.  Please use the rentroll_1215 file to 
+input the correct information on all these tenants.  And email it to me 
+tomorrow.  You should have all this information on their leases and 
+applications.  
 
-But other state moves suggest there's a role for oversight. The state is
-only now doing a conflict-of-interest inquiry after several of its new
-energy hires filled out disclosure forms that showed they held stock in big
-power suppliers to the state. The governor's press secretary, Steve
-Maviglio, says he doesn't know whether they were asked about their holdings
-before being hired. He says the state will take "appropriate action" where
-conflicts of interest are found.
+Phillip
 
-The rush to beef up an outgunned state energy team may have contributed to
-the hiring problem. Early on, "we had two or three people sitting around and
-dealing with" big and savvy electricity suppliers, says Mr. Davis, almost
-like a "tee-ball team playing the New York Yankees."
+Lucy,
 
-The state has since hastily assembled a group of about 20 energy traders,
-headed by a 30-year-old manager with one year of experience in the energy
-business. The manager, Susan Lee, has held four jobs in the past four years
-and is getting paid up to $480,000 over two years for her services. Ms. Lee
-declines to comment.
+Here is a new file for 12/15.
 
-Good Enough
+For the rentroll for 12/08 here are my questions:
 
-Even so, Mr. Davis argues, state negotiators did well enough. They managed
-to help lower current power costs, he notes, although that required signing
-deals that could force the state to "pay a little more" than it otherwise
-would have in the years ahead. "I think Californians are willing to accept
-that bargain," he says.
+ #23 & #24 did not pay.  Just late or moving?
 
-Still, he and some other state leaders are urging the PUC to revoke a
-fundamental tenet of deregulation: the right of consumers to shop around for
-low-cost electricity. Removing this option is essential to prevent a "jail
-break" of customers seeking prices lower than what the state must charge,
-says Carl Wood, one of Mr. Davis's three Democratic appointees to the
-five-member PUC. A flight of customers could leave too few to pay for
-state-purchased power and repay the planned bonds. The PUC is scheduled to
-vote in August on the request to revoke consumer choice.
+ #25 & #33 Both paid 130 on 12/01 and $0 on 12/08.  What is the deal?
 
-Some users are concerned about being stuck with what amounts to a state
-monopoly. "We don't want to lose our options" to shop for lower-cost
-electricity, says Shawn Covell, a senior manager at Qualcomm Inc., the
-telephone-equipment maker. Earlier this year, Qualcomm signed an agreement
-to buy power from an alternative supplier, the kind of move state officials
-seek to ban.
+ #11  Looks like she is caught up.  When is she due again?
+
+Please email the answers.
+
+Phillip
+  
+
+Phillip -- Is the value axis on Sheet 2 of the "socalprices" spread sheet 
+supposed to be in $?  If so, are they the right values (millions?) and where 
+did they come from?  I can't relate them to the Sheet 1 spread sheet.
+
+As I told Mike, we will file this out-of-time tomorrow as a supplement to our 
+comments today along with a cover letter.  We have to fully understand the 
+charts and how they are constructed, and we ran out of time today.  It's much 
+better to file an out-of-time supplement to timely comments than to file the 
+whole thing late, particuarly since this is apparently on such a fast track.
+
+Thanks.
+
+   
+	
+	
+
+Attached  are two files that illustrate the following:
+
+As prices rose, supply increased and demand decreased.  Now prices are 
+beginning to fall in response these market responses. 
+
+        
+
+Yes you can use this chart.  Does it make sense?  
+
+	"Randall Rich" <rrich@bracepatt.com>
+	12/13/2000 05:13 PM
+		 
+The filed version of the comments in the San Diego Gas & Electric matter at 
+FERC is attached.

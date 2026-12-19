@@ -1,74 +1,80 @@
-3)  On page 14, I inserted the necessary ratcheting trigger language
-     that I inadvertently deleted yesterday.
+I guess I wasn't clear in my attached e-mail.  I am sorry for any=20
+inconvenience this may have caused you.  I hope this e-mail better explains=
+=20
+the recommended structure.  Please let me know if you would like to set up =
+a=20
+conference call to discuss this further (and let me know who you would like=
+=20
+on the call).
 
-     The revised document is attached.
+Best regards,
+Susan
 
-     As Jeff and I agreed today, we are going to restructure the floating
-     rate forward so that it will be a fixed rate forward.  We will
-     therefore use the same confirmation for both transactions.
+Susan Musch
+12/13/2000 06:07 PM
+Jan-Erland,
 
-     We will restructure the forward as of 12/26/00 using $73.6797 as the
-     base price.  This price represents the forward price as of 12/12
-     ($73.5941) plus interest up to 12/26 ($0.2107) less the dividend paid
-     on 12/20 ($0.1251).
+I have not yet received the 2001 projections/budget for the Enron Metals=20
+trading in Japan.  If you have already sent it, could you please re-send it=
+? =20
 
-     The rate we will use to calculate the interest on the forward will be
-     interpolated between 3 and 4 month LIBOR set on 12/26 plus 65 basis
-     points.  The forward price will be reduced by the expected dividend of
-     $0.125 per share paid around 3/20/01.
+Also, I talked with PWC-Tokyo late last night about structuring for the FX=
+=20
+trader and Japanese Metals traders to confirm Baker & McKenzie's advice on=
+=20
+not using a dependent agent structure in Japan.  PWC has advised that=20
+although Baker & McKenzie's approach is more technically correct, foreign=
+=20
+traders usually set up their Japanese trading operations through the use of=
+ a=20
+dependent agent in Japan.  The Japanese dependent agent is usually reimburs=
+ed=20
+using cost plus 5%, at least initially.  Then, if the Japanese tax=20
+authorities raise questions upon audit, a commission arrangement is general=
+ly=20
+used, with the question being what should the profit split be between the=
+=20
+agent and the foreign company.  Whether the Japanese tax authorities raise=
+=20
+questions upon audit is dependent upon the volume of trades and the magnitu=
+de=20
+of the trades.  The PWC Japanese tax partner suggested that we use this=20
+arrangement for both the FX trader and the EM Japan trades.  I have asked P=
+WC=20
+to send this advice in writing by tomorrow.
 
-     The maturity of the forward will remain April 12, 2001.
+This seems to be a much more pragmatic approach than the one suggested by=
+=20
+Baker & McKenzie.  And it should be easy to implement by year-end.  However=
+,=20
+management must be aware of the fact that PWC's approach could raise=20
+questions upon a Japanese tax audit.  Note that if we follow this approach,=
+=20
+we would need to set up a services agreement between Enron Japan (whichever=
+=20
+the appropriate entity is) and ENA.
 
-     I will be on vacation next week but Mike Collins will be able to help
-     you.  He can be reached at 203-719-8385.
+Please let me know if you have any questions or need any additional=20
+information.
 
-     Happy Holidays to you all!
+Best regards,
+Susan
 
-     Regards,
-     Christine
+HEIDI MASON
+12/13/2000 08:38 PM
+Thanks for the note Susan. Like you, I would love to get the funding resolv=
+ed=20
+before year-end as we have finalised the amounting owing to Houston etc=20
+(subject to some invoices etc being received) so it would be a good time to=
+=20
+get this done.=20
 
- - MARKUP.DOC
-
-Visit our website at http://www.ubswarburg.com
-
-This message contains confidential information and is intended only
-for the individual named.  If you are not the named addressee you
-should not disseminate, distribute or copy this e-mail.  Please
-notify the sender immediately by e-mail if you have received this
-e-mail by mistake and delete this e-mail from your system.
-
-E-mail transmission cannot be guaranteed to be secure or error-free
-as information could be intercepted, corrupted, lost, destroyed,
-arrive late or incomplete, or contain viruses.  The sender therefore
-does not accept liability for any errors or omissions in the contents
-of this message which arise as a result of e-mail transmission.  If
-verification is required please request a hard-copy version.  This
-message is provided for informational purposes and should not be
-construed as a solicitation or offer to buy or sell any securities or
-related financial instruments.
-
-Holli:
-
-I have not heard back from Jim Deason on the CSA or comments to our 
-Schedule.  I will not be in on Friday, Dec. 29.  I think one of your 
-transactions takes effect in January. Please let me hear from you.  Sara
-	Sara Shackleton
-	12/22/2000 09:39 AM
-		
-Enron is closed on Tuesday 12/26/00.  We can talk on Wednesday 12/27/00, at 
-your convenience.  Also, I will be out of the office on Friday 12/29/00.  
-Will I have your CSA before 3 pm Houston Time today?
-Regards.  Sara
-
-	Jim Deason <Jdeason@chbh.com>
-	12/21/2000 07:36 PM
-		 
-Sara:  Thanks for the revised schedule and comments.  I will be reviewing
-and discussing them with EWEB tomorrow (Friday, 12/22).  In the meantime,
-attached for your review is our draft form of legal opinion resulting from
-our discussion last week.
-
-Perhaps we can arrange time for a conference call on Tuesday, 12/26/00, to
-finalize our negotiations?
-
--Jim
+Re the FX trader, I have been harassing Sheila a bit this week, so I was=20
+hoping to hear from you or her on the progress here. At this stage I=20
+understand that the deals are still being done in the name of ENA, but ther=
+e=20
+have not been alot, so again if we can get this addressed before the volume=
+=20
+grows it would be best for all. I was reviewing this matter with JEB=20
+yesterday and he indicated that his preference is for an agency style=20
+agreement which avoids the need for the back to back deals.=20

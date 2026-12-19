@@ -1,75 +1,82 @@
-<< File: m011116.xls >> 
+It is somewhat complicated.  In brief, NGX operates an electronic natural gas 
+trading brokerage which suffered competitively after the onset of Enron 
+Online, and Enerdata publishes the only available and reliable natural gas 
+indices for our market.  Traditionally the indices were based upon a 
+comprehensive survey of fixed-price physical gas transactions over the broad 
+market.  Presumably to coerce business onto the NGX system, and with two 
+days' notice, NGX purchased the right to calculate the indices (as opposed to 
+Enerdata itself or the publication itself) and changed the methodology for 
+the indices to include only trades completed on NGX's system.  The result is 
+the indices are, for contractual purposes, quite cleverly unchanged and 
+therefore still as described in hundreds of our trading contracts and 
+thousands of transactions, but in substance have been changed to represent 
+only NGX's segment of the market, which introduces unmanageable volatility 
+and unreliability, and is affected by other limitations such as the ability 
+to trade with NGX for a variety of reasons, including credit restrictions or 
+electronic failure. [ex.  We have contracts to buy and sell Coke, somebody 
+bought the formula for Coke, changed it to Sprite, put the Sprite in the Coke 
+can, such that we are now forced to buy and sell Sprite under the auspices of 
+contracts to buy and sell Coke.]
 
-Before we take this on, let's talk about how it fits into our priorities.  What will be happening that we must cover?
+In any event, no commercial alternative was viable, and we decided to 
+commence a law suit based upon interference with economic relations, 
+interference with contractual relations, breach of obligations of good faith, 
+civil conspiracy and passing off.  All are viable claims but difficult to 
+prove.  We have to get past simply being outsmarted.  We have also decided 
+not to involve regulators or antitrust enforcement.  The discovery process 
+will be key, and we hope to influence a commercial result that includes all 
+electronic trading systems, including Enron Online, into the indices. The 
+lawsuit is for injunctive relief (which will be particularly difficult) and 
+damages of C$100MM.  We hope to garner industry support, but to date and as 
+usual, many parties agree with our position but are not willing to get 
+involved.  Some competitors are also happy to segregate Enron Online from the 
+rest of the market.
 
-Jim
+In terms of counsel, we initially were going to use Robert Anderson of Blake 
+Cassels & Graydon, who we have used on many matters, but Blakes was 
+conflicted after the injunction papers were served.  We had to find 
+replacement counsel on short notice and, with the recommendation of Blakes 
+but based primarily on my prior experiences, retained Clarke Hunter of 
+Macleod Dixon.
 
-Ray,
+My apologies for not letting you know sooner.  I had discussed the matter 
+with Mark before commencing the suit, and Mark asked me to drop you and 
+Richard a line, but I simply forgot.  If you have any questions or concerns, 
+please call at 403.974.6923.  If I don't hear from you, all the best for the 
+holidays.
 
-I will be happy to attend the WSCC BOT meeting in December.  I spoke to Steve about the issues to be covered, so we should be all set.  I will contact WSCC and register next week.
+Peter.
 
-Kind Regards,
+Is this still an active case? If so, I'd like to get a status report and 
+include it on my report to Derrick. Who is handling(inside and outside)
+	Richard B Sanders
+	01/21/2001 10:23 AM
+		 
+	Peter Keohane
+	12/19/2000 10:09 PM
+		 
+Jim (and Richard) my apologies.  In the pace of the year-end I forgot to 
+inform you of a piece of litigation commenced by Enron Canada.  The 
+litigation is against NGX Canada Inc. and Canadian Enerdata, and their 
+shareholders, Westcoast Energy and OM Groupen for NGX, and Richard Zarzeczny 
+for Canadian Enerdata.
 
-Dave
-
-Dave, Steve and I talked and due to our schedules and distance from Phoenix, we think it would be most effective if you could represent the company at this BOT meeting.  This is assuming your schedule allows and Jim is on board with one of us attending.  It will be an important meeting with approval of WECC and next year's budget on the agenda.  I am making hotel reservations for you, since today is the deadline.  I think you also need to fill out a form for WSCC; Jenny Remington is the meeting planner.  I will send Dennis Eyre a delegation after I hear from you and Jim.  Ray
-
-FYI
-
- << File: DEC 2001 ANNOUNCE.doc >> 
-
-I am planning on calling in from home.  Do we have a list of issues/states that we want EPSA to focus on?
-
-If you send me your thoughts, I think that we can send to EPSA before the phone call.
-
-My list -
-
-1.	Florida Wholesale (EWG w/o CCN)
-2.	AZ opposition to the APS - Pinnacle West generation "sale"
-3.	Continue pushing at state level for NOx fairness in allocation to IPPs
-4.	Re-instate Direct Access in California.
-
-Many EPSA members (led by Williams) will fight against direct access.  I won't push hard here.
-
-Jim
-
-[Steffes, James D.]  
-MEMORANDUM
-
-TO:	State Issues Committee
-                Public Affairs Committee
-
-FROM:	Jane Cahill, State Issues Committee Chair
-                Jana Martin, Public Affairs Committee Chair
-                Mark Stultz, Vice President of Public Affairs & Marketing
-                Samantha Slater, Manager of State & Regional Affairs
-
-DATE:	November 19, 2001
-
-RE:	EPSA State Issues & Public Affairs Action Plan for 2002	Conference Call on Friday, November 30th at 11:00 a.m. (EST)
-
-On Friday, November 30, 2001 at 11:00 a.m. (EST), the Public Affairs and State Issues Committees will hold a conference call to begin discussions regarding specific public affairs actions to be taken by EPSA to support state restructuring efforts, as well as the development of merchant power plant projects nationwide.  During the conference call, we will formulate a preliminary list of states and/or regions for EPSA to target during our initial efforts for 2002.
-
-To access this call dial 1-800-937-6563.  Ask for the EPSA/Samantha Slater Call.   If you have any questions or concerns, or cannot participate on the conference call, please call Mark Stultz or Samantha Slater at EPSA (202-628-8200) prior to November 30th.
-
-Ok.  I agree.  
-
-Jim
-
-Jim,
-
-	WSCC is voting on the formation of the WECC which will consolidated WSCC with the Western Regional Transmission Association and the Southwest Regional Transmission Association.  The Northwest Regional Transmission Association is likely to follow.  In order for this proposal to pass, 85% of the members must vote in favor and 90% of the control area MWs.  I think we should be there to vote for approval of the proposal.  In addition to combining the three (and possibly four) organizations, the change will alter the board make up, bringing independent members onto the board and allowing more latitude in membership.  The committees will be reevaluated as well and restructured over then next 2-3 years.
-
-	Ray Alvarez is the member of the Board, so I talked to him about coverage.  He seemed to be uncertain about his availability.  I have an RTO West Congestion Management Meeting, where we are closing in on the final details of a financial rights model based on nodal pricing in real time.  I think I need to be there to keep the thing from getting fouled up.  Dave is close in Phoenix, so that was the reason that we tentatively made a reservation for him at the hotel.
-
-Steve
-
-Before we take this on, let's talk about how it fits into our priorities.  What will be happening that we must cover?
-
-Jim
-
-Ray,
-
-I will be happy to attend the WSCC BOT meeting in December.  I spoke to Steve about the issues to be covered, so we should be all set.  I will contact WSCC and register next week.
-
-Kind Regards,
+It is somewhat complicated.  In brief, NGX operates an electronic natural gas 
+trading brokerage which suffered competitively after the onset of Enron 
+Online, and Enerdata publishes the only available and reliable natural gas 
+indices for our market.  Traditionally the indices were based upon a 
+comprehensive survey of fixed-price physical gas transactions over the broad 
+market.  Presumably to coerce business onto the NGX system, and with two 
+days' notice, NGX purchased the right to calculate the indices (as opposed to 
+Enerdata itself or the publication itself) and changed the methodology for 
+the indices to include only trades completed on NGX's system.  The result is 
+the indices are, for contractual purposes, quite cleverly unchanged and 
+therefore still as described in hundreds of our trading contracts and 
+thousands of transactions, but in substance have been changed to represent 
+only NGX's segment of the market, which introduces unmanageable volatility 
+and unreliability, and is affected by other limitations such as the ability 
+to trade with NGX for a variety of reasons, including credit restrictions or 
+electronic failure. [ex.  We have contracts to buy and sell Coke, somebody 
+bought the formula for Coke, changed it to Sprite, put the Sprite in the Coke 
+can, such that we are now forced to buy and sell Sprite under the auspices of 
+contracts to buy and sell Coke.]

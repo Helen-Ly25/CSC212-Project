@@ -1,0 +1,76 @@
+Dave
+
+   
+	
+	
+
+Unless you object, we have decided to structure the auction site with the 
+"auction procedures" set out on the bid page, immediately above the "submit" 
+button.  As soon as the bid is submitted, the system will check to see if the 
+counterparty has already accepted the GTC's or has a master in place.  Here 
+is S&C's first draft of the procedures for an auction without a reserve 
+price, with no commitment to sell (or buy) and no disclosure of bids to other 
+parties.  It is my impression that this is the way the EnBank auctions will 
+be conducted.  Is that correct?  Any suggestions/comments?
+
+Mark
+
+GILBERGD@sullcrom.com on 02/14/2000 08:20:25 AM
+Attached is a draft of the Auction Procedures we discussed.  Because I don't 
+know how the auction page will be configured, it is likely that conforming 
+changes will be necessary.  Also, I have left the references to "Enron" in 
+brackets; I am not sure if a specific entity will be referenced or if all 
+entities will be defined collectively as "Enron".  Please call or e-mail with 
+any questions or comments.  Best regards.
+
+This e-mail is sent by a law firm and contains information
+that may be privileged and confidential. If you are not the
+intended recipient, please delete the e-mail and notify us
+immediately.
+
+ - Auction.wpd
+
+Justin - are the EnBank contracts physical or financial?  It seems to me we 
+should use the same customer profiles - that is if the contracts are 
+physical, then any counterparty which can trade physical UK gas should have 
+access.  If the contracts are financial, then any counterparty that can trade 
+UK derivatives should have access.
+
+Mark
+David Forster
+02/15/2000 10:14 AM
+Justin,
+
+I am assuming that there is no reason from a legal perspective to restrict 
+access to EnronOnline EnBank Auctions - so we will proceed with setting up 
+the user profiles this way (I've already checked with credit).
+
+Please let me know if this is assumption is incorrect and we need to restrict 
+access.
+
+Thanks,
+
+Dave
+
+It turns out the initial auction product will not be the emissions credits 
+but rather the EnBank UK synthetic gas storage product.  They want this 
+auction to allow bids to be revoked or revised up until the end of the 
+auction period and not to have the ability to accept bids until the 
+expiration time.  There is still no commitment to sell anything.  All 
+transactions will be for sales by Enron to the counterparty.  I have taken a 
+stab at revising the procedures language with this in mind.
+
+Would you please check and see if we have any JEDI swaps wtih these 
+counterparies?
+Carol St Clair
+01/07/99 11:24 AM
+Mark: 
+Here is the list of JEDI I assets that were transferred 100% to JEDI II in 
+january, 1998
+
+Inland Resources, Inc. -preferred stock investment
+Vastar Resources - 50% JV interest
+Aspect Resources LLC- $16,000,000 credit facility
+Sierra Well Services, Inc. - $60,000,000 credit facility and warrants
+TransCoastal Marine Services - 2 credit facilities and warrants
+Browning Exploartion LP - lp interest

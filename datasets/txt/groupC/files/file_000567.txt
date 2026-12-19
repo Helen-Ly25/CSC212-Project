@@ -1,76 +1,111 @@
-1). Nov 1yr
-              
-                close: 2.77
-                reset swap px: 2.70
-                resets to: 3.10
-                reset trigger: 3.15
-
-           2). Nov 2yr
-              
-               close: 3.00
-               reset swap px: 2.90
-               resets to 3.35
-               reset trigger: 3.35
-       
-
-The mechanics of the swap are as follows:  It is a normal swap at the reset swap price unless a particular reference month settles at or above the reset trigger. In that case that month and only that month's reference price resets to the new price as specified in "resets to." all other months remain unaffected until they settle and we go through the same process all over again.
-                
-Let me know if you have questions.
-
-Liz,
-
-How did you end up with Robert Jones on this ?
-
-Andy
-
-how about 3:15 in front of plaza java ?
-
-i asked ina rangel to send it to you.
-
-sure. what time ?
-
-Dave,
-
-Mike mentioned that he was going to speaking to you in regards to the estate. Just wanted to let you know that I have a very high opinion of him. He is extremely sharp and is one of the more capable traders I've dealt with in non-trading commercial situations. When he worked for me at EnronOnline I always viewed him one of my best folks. Do what you will with this unsolicited opinion, but I thought it best if I let you know. 
-
-Regards,
-Andy 
-
-I think it relates to Paul not getting the top job in their soon to be spun off unregulated unit. That job went to some guy named Shockley who Eric Vanderwald will report to. Their press release makes for fun reading.
-
-Don't know if you saw it, but your friend and mine Paul Addis is leaving AEP to "pursue other interests".
-
-Liz,
-Greg was interested in where to make contributions in the wake of Johnathan's death. He worked with eSpeed. Below is the information he requested.
-
-Andy
-
-Johnathan Uman 
-Celebration of Jonathan J. Uman's Life
-Thursday, Sept. 20 11:00am
-3 Elliot Lane
-Westport, CT 
-Casual service.
-In lieu of flowers:
-Foundation set up by family:
-Jonathan J. Uman Foundation P.O. Box 106 Westport, CT 06881
-
-In Germany, Berlin's minister for culture Adrienne Goehler called the World Trade Center twin 110-story towers destroyed by the hijackers ``phallic symbols.'' The comment brought calls for her resignation, but also an explanation from Goehler. 
-``In the context of my statement that the 'attacks were aimed symbolically at the heart of America,' I also made the comment that the towers are ``phallic symbols,''' she said. ``It was an answer to the question 'What sort of symbolic images did it remind me of?'''
-
-?
-
-Hi,=20
-=09Previously I forwarded an email to you which contain a list of options p=
-roducts we are considering making markets in.=20
-=09Many of you have asked for more details on these (exotic) options produc=
-ts.=20
-=09In response to this request, I will be periodically forwarding modules t=
-o your attention which give further details on these options products.=20
-=09Please do not hesitate to contact me if you have any questions, comments=
-, etc.=20
-=09=09
-Regards,=20
-Iris Mack, MBA/PhD=20
-Power Options Trading Desk=20
-x3-6711=20
+>
+> > 26.  Marilyn Godby, Papillion, NE
+>
+> > 27.  Lucina Johnson
+>
+> > 28.  Alfred Tom Johnson
+>
+> > 29.  Tyler Corey Johnson
+>
+> > 30.  A.  Corey Limbach
+>
+> > 31.  Paula Smith, Berkeley, CA
+>
+> > 32.  Pat Quinn, Alameda, CA
+>
+> > 33.  Andrea Quinn, Alameda, CA
+>
+> > 34.  Jerry Hackett, Berkeley, CA
+>
+> > 35.  Richard Hackett, NY
+>
+> > 36.  Jeffrey Green, CA
+>
+> > 37.  Phil Chernin, CA
+>
+> > 38.  Sandra S.  Bauer, CA
+>
+> > 39.  Gregory LeVasseur, San Francisco, CA
+>
+> > 40.  Keiko LeVasseur, San Francisco, CA
+>
+> > 41.  Diego Gonzalez, San Francisco, CA
+>
+> > 42.  David D.  Berkowitz, Washington, DC
+>
+> > 43.  Peter Glass, Bellevue, WA
+>
+> > 44.  Mary Frances Rimpini, Kent, WA
+>
+> > 45.  Mary Frances Stevens, Kirkland, WA
+>
+> > 46.  Linda Grebmeier, Benicia, CA
+>
+> > 47.  Lee Altman, Benicia, CA
+>
+> > 48.  Jeffrey Gray, South Orange, NJ
+>
+> > 49.  Ed Jones, Orange, NJ
+>
+> > 50.  Daniel P.  Jones, Glenside, PA
+>
+> > 51.  Jenifer Goetz, State College, PA
+>
+> > 52.  Arnold R.  Post, Carrboro, NC
+>
+> > 53.  Anna E.  Post, Carrboro, NC
+>
+> > 54.  Robert A.  Post, Cape May, NJ
+>
+> > 55.  Evelyn M.  Post, Cape May, NJ
+>
+> > 56.  Jay A.  Sklaroff, Philadelphia, PA
+>
+> > 57.  Harry M.  Sklaroff, Washington, DC
+>
+> > 58.  Susan E.  Salmons, Washington, DC
+>
+> > 59.  Dori Langevin, Silver Spring, MD
+>
+> > 60.  Ted Langevin, Silver Spring, MD
+>
+> > 61.  David Mercier, Easton, MD
+>
+> > 62.  Phoebe Harding, Baltimore, MD
+>
+> > 63.  Molly Rath, Baltimore, MD
+>
+> > 64.  Terry O'Hara, Baltimore, MD
+>
+> > 65.  Nina Wendt, Baltimore, MD
+>
+> > 66.  Marilyn Clark, Baltimore, MD
+>
+> > 67.  Cathy McKinney, Boone, NC
+>
+> > 68.  Harold McKinney, Boone, NC
+>
+> > 69.  Milena Garcia, Columbia, MD
+>
+> > 70.  Timothy Morrison, Devore, CA
+>
+> > 71.  Virginia S.  Kallay Cleveland, OH
+>
+> > 72.  Nancy Cleaveland, Atlanta, GA
+>
+> > 73.  Cindy Lutenbacher, Decatur, GA
+>
+> > 74.  Kaye Norton, Columbus, OH
+>
+> > 75.  Elaine Haidt, Chapel Hill, NC
+>
+> > 76.  Harold Haidt, Chapel Hill, NC
+>
+> > 76.  Frank Church, Chapel Hill, NC
+>
+> > 77.  Astrid R.  Jarzembowski, Garrison, NY
+>
+> > 78.  Ted Wischhusen, Mesa, AZ
+>
+> > 79.  Hugh Wischhusen, Tucson, AZ
+>

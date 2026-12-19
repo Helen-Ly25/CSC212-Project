@@ -1,77 +1,83 @@
-Here are my recommendations - please give me your thoughts.
+Richard:
+Do you have any thoughts on this?
+Carol
+Carol St Clair
+04/28/2000 01:47 PM
+Richard:
+Could you please take a look at point #6.  This is the online counterparty 
+who had requested in their arbitration language that only monetary damages 
+are available as a remedy in any arbitration proceeding and that under no 
+circumstances shall specific performance be an available remedy against 
+them.  Please let me know what you think.  Thanks.
 
-1)  I owe the Account Manager an apology for being rude on the phone.
-2)  Clarify with them that we do not owe them a fee on Mark Delaro or John 
-Nguyen, based on above facts.
-3)  Clarify with them that we are not doing business with them at this time.  
-The recruiters have just given me their final preferred vendor list, and CS 
-is not on it since no one is interested in working with them.   We should let 
-them know that yes, they do have an MSA which is an agreement for contract 
-placement, but this does not require us to accept resumes from them.    We 
-accept resumes only from those agencies that we ask to assist us with 
-recruiting.    We should offer to take another look at them in 90 days, give 
-them a second chance, and have the guidelines for the trial period well 
-defined.  They should contact me directly at that time.
-4)  We should address the relationship between Jennifer and Kathryn, the 
-difficulties being that Jennifer made a decision not to work with them, 
-Kathryn tried to force her business on Jennifer after the decision had been 
-made, and Kathyrn brought her personal problems into the conversation in 
-order to press the point.   They should be aware of the basis of Jennifer's 
-decision not to employ them as a vendor:   1)  inadequate resume flow  2) 
-poor working relationship with account manager.
-5)  We have no proof that Jennifer has spread bad press about CS to any other 
-company including Continential, Shell Services, and Dynegy, and after 
-addressing this issue with her do not believe that this occurred.   Nor did 
-she did send Mark Delaro's resume to Ergos.  We have no reason to believe 
-that she has ever acted out of integrity while working for Enron, nor that 
-she will in the future.
-6) Cheryl Charles (Maddison) presented her resume to Robert and Ryan, and 
-Ryan forwarded to me in the past 2 weeks, and has not claimed association 
-with CS.   We have no recruiter openings at this time, and she has been 
-informed of this by Ryan and myself.
+carol
+Carol:
+My comments are shown in CAPS below.  Once we have agreed on the edits to
+the Online Agreement, I am assuming that you will provide a revised version
+of the agreement for me to review -- is that correct?  I should be able to
+respond very quickly once our final power rates record of decision is sent
+to the printer (May 5).  Thanks.
+Joyce
 
-Debi
+Joyce:
+Per my earlier e-mail message, I have had a chance to discuss your proposed
+arbitration language with our litigation manager.  We can accept your
+proposed
+new language with the following chnages:
 
-Thanks for handling that!  We are looking forward to our trip.  I'll call you 
-when we get in and let you know our details.  I look forward to seeing you, 
-Mary Lou, and Peter, if available.  See you soon!  Michelle
+1.   From our language in the ETA, we need to keep in the provisions
+regarding
+treble, exemplary and punitive damages.  This is Enron's current policy.  I
+ASSUME YOU ARE REFERRING TO THE SENTENCE:  "ONLY DAMAGES ALLOWED PURSUANT TO
+THIS AGREEMENT MAY BE AWARDED AND THE ARBITRATORS SHALL HAVE NO AUTHORITY TO
+AWARD TREBLE, EXEMPLARY OR PUNITIVE DAMAGES OF ANY KIND UNDER ANY
+CIRCUMSTANCES REGARDLESS OF WHETHER SUCH DAMAGES MAY BE AVAILABLE UNDER THE
+LAWS OF THE STATE OF NEW YORK AND/OR THE FAA OR AAA."  THIS IS OK AND CAN BE
+INCLUDED IN MY SUGGESTED DISPUTE LANGUAGE IN THE PARAGRAPH THAT ADDRESSES
+REMEDIES.
 
- Michelle: The tickets went out FedEx today.  If they don't show up
-at the appropriate time tomorrow, give me a call and we'll track them down.
+2.   In the first paragraph of your language, we would like to delete the
+last
+sentence.  THIS IS OK.
 
-Privileged and Confidential
-This email contains legal advice
+3.   With respect to the selection of the arbitrators, we would like to keep
+our
+language that each party can select 1.  We have no problem going with your
+language on selecting the third from a list.  THIS IS OK.
 
-Hoyt and Melissa,
+4.   We cannot agree that monetary damages are the exclusive remedy.  How
+would
+we enforce the confidentiality provisions?   We need some other way to be
+able
+to seek non-monetary remedies for those types of breaches.  THIS MAY BE OUR
+ONLY STICKING POINT.    GENERALLY SPEAKING, THE APPROPRIATE REMEDY FOR A
+BREACH OF CONTRACT CLAIM IS A MONETARY REMEDY.  IN A BREACH OF CONTRACT
+CLAIM AGAINST THE U.S., THE U.S. COURT OF FEDERAL CLAIMS HAS JURISDICTION
+(28 U.S.C. 1491).  SPECIFIC PERFORMANCE IS NOT A REMEDY AVAILABLE AGAINST
+THE UNITED STATES BECAUSE SOVEREIGN IMMUNITY HAS NOT BEEN WAIVED FOR SUCH
+RELIEF.  [I DO NOTE THAT YOU DID NOT OBJECT TO THIS LANGUAGE IN MY PROPOSED
+DISPUTE LANGUAGE SO I ASSUME YOU MAY ALREADY RECOGNIZE THAT FACT.]
+SIMILARLY, THERE IS NO GENERAL JURISDICTION FOR THE U.S. COURT OF FEDERAL
+CLAIMS TO GRANT INJUNCTIVE RELIEF IN BREACH OF CONTRACT CASES.  BONNEVILLE
+IS NOT AMENABLE TO (NOR MAY IT BE LEGALLY AUTHORIZED TO) ENTER INTO
+CONTRACTS THAT WOULD PROVIDE ARBITRATORS WITH AUTHORITY BEYOND THAT WHICH
+CONGRESS INTENDED TO BE APPLICABLE TO FEDERAL AGENCIES.
 
-I am assuming that we are discussing contract personnel who provide some sort 
-of services for MG/RW.  It looks like there may be some key personnel we want 
-to employ, but that there are many whom we don't want to hire.   I am not 
-really familiar with the specific facts here.
+I CANNOT ASCERTAIN FROM YOUR COMMENT WHETHER YOUR CONCERN IS THE FACT THAT
+BONNEVILLE IS A FEDERAL AGENCY AND SUBJECT TO THE FREEDOM OF INFORMATION
+ACT.  IF THAT IS YOUR CONCERN, I WOULD LIKE TO OFFER LANGUAGE THAT COULD BE
+ADDED TO YOUR CONFIDENTIALITY PROVISION THAT MAY PROVIDE A GREATER LEVEL OF
+COMFORT THAT INFORMATION THAT ENRON DEEMS CONFIDENTIAL IS NOT DISCLOSED
+WITHOUT AN OPPORTUNITY FOR ENRON TO RESPOND:
 
-The question of a joint employer arises when a company treats its contract 
-personnel like its own -- by setting compensation, controlling their 
-activities, engaging in promotion/discipline/termination, etc. decisions, and 
-other ways in which an employer treats its own employees.  So, if the plan is 
-to have workers doing the same thing, with one as a contractor, and one as an 
-employee, there could be some issues, particularly if they share a 
-supervisor.  Unfortunately, that often is the case with contract personnel.
-
-If there are distinctions among the various responsibilities of these workers 
--- and like workers are treated similarly -- the risk may be reduced.    It 
-is cleanest, however, to use all of these workers through the contracting 
-agency for a while (assume we don't want to hire them all, which is the other 
-alternative).  Then, the company may want to make selected offers to people 
-who may be in a managerial role or have some other distinction from the bulk 
-of the contract workers.
-
-I would like additional information on this situation before reaching a 
-definitive conclusion.  So, let's try to discuss it.  I am booked until about 
-11 this morning, but am available after that.
-
-Michelle
-
-Hoyt Thomas@ENRON
-08/08/2000 04:21 PM
-Michelle, I guess emails will get to you sooner if I remember to add you to 
-the addressee list!  Sorry.
+"SUBJECT TO BONNEVILLE'S OBLIGATIONS UNDER THE FREEDOM OF INFORMATION ACT (5
+U.S.C. 552, AS AMENDED), THE PRIVACY ACT OF 1974 (5 U.S.C. 552a), THE TRADE
+SECRETS ACT OF 1988 (18 U.S.C. 1905), AND ANY OTHER APPLICABLE FEDERAL LAWS,
+BONNEVILLE SHALL TREAT AS EXEMPT FROM PUBLIC DISCLOSURE ANY TRADE SECRETS
+AND COMMERCIAL OR FINANCIAL INFORMATION FURNISHED PURSUANT TO THIS AGREEMENT
+PROVIDED THAT IT IS PRIVILEGED OR CONFIDENTIAL AND IS SO DESIGNATED BY
+ENRON.  IN THE EVENT A THIRD PARTY SEEKS DISCLOSURE OF SUCH INFORMATION
+UNDER ANY APPLICABLE FEDERAL LAW, BONNEVILLE SHALL PROMPTLY NOTIFY ENRON OF
+SUCH EFFORT, AND ANY OPPORTUNITIES FOR ENRON TO PROTEST SUCH DISCLOSURE.
+BONNEVILLE SHALL USE ITS REASONABLE EFFORTS TO AVOID DISCLOSURE OF ANY
+PRIVILEGED OR CONFIDENTIAL COMMERCIAL INFORMATION."

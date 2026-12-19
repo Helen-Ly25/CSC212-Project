@@ -1,107 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>481</OMNICalendarEntryID>
-        <OMNICreatedDate>3/20/2001 11:03:48 AM</OMNICreatedDate>
-        <OMNIStartDateTime>03/23/2001 03:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/23/2001 04:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/23/2001 04:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/23/2001 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/20/2001 11:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Tax Mtg. w Rodonna Oliver - Deloitte (3AC-Suite 2300)</OMNISubject>
-        <OMNIStartDate>03/23/2001 03:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>03/23/2001 03:00:00 PM-03/23/2001 04:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT;CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/20/2001 11:06:10 AM;03/20/2001 11:06:10 AM;03/21/2001 10:34:02 AM;03/23/2001 02:03:14 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+So stop waiting
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>482</OMNICalendarEntryID>
-        <OMNICreatedDate>3/27/2001 1:34:29 PM</OMNICreatedDate>
-        <OMNIStartDateTime>03/27/2001 02:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/27/2001 03:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/27/2001 03:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/27/2001 02:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/27/2001 01:45:00 PM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/John Lavorato (his office)</OMNISubject>
-        <OMNIStartDate>03/27/2001 02:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>03/27/2001 02:30:00 PM-03/27/2001 03:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/27/2001 01:34:49 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+                                                until you finish school,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>483</OMNICalendarEntryID>
-        <OMNICreatedDate>3/27/2001 12:21:15 PM</OMNICreatedDate>
-        <OMNIStartDateTime>03/27/2001 03:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/27/2001 03:45:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/27/2001 03:45:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/27/2001 03:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/27/2001 12:30:00 PM</OMNIReminderTime>
-        <OMNISubject>Chris Dorland (your office)</OMNISubject>
-        <OMNIStartDate>03/27/2001 03:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>03/27/2001 03:30:00 PM-03/27/2001 03:45:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/27/2001 12:22:09 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+                                              until you go back to school,
+
+                                               until you lose ten pounds,
+
+                                               until you gain ten pounds,
+
+                                                  until you have kids,
+
+                                            until your kids leave the house=
+,
+
+                                                 until you start work,
+
+                                                    until you retire,
+
+                                                 until you get married,
+
+                                                until you get divorced,
+
+                                                   until Friday night,
+
+                                                 until Sunday morning,
+
+                                            until you get a new car or home=
+,
+
+                                           until your car or home is paid o=
+ff,
+
+                                                     until spring,
+
+                                                    until summer,
+
+                                                       until fall,
+
+                                                     until winter,
+
+                                               until you are off welfare,
+
+                                               until the first or fifteenth=
+,
+
+                                               until your song comes on,
+
+                                                until you've had a drink,
+
+                                                until you've sobered up,
+
+                                                     until you die,
+
+                                                until you are born again
+
+                             to decide that there is no better time than=20
+right now to be happy=01(
+
+                                        Happiness is a journey, not a=20
+destination.
+     =20
+               -- Alfred D. Souza
+
+Just found out from Minal that you guys are going to Osteria D'Aldo for your 
+shower.  I hope you have a wonderful time but I have to warn you that the 
+wine selection is extensive and the food is fantastic (although not very 
+low-cal).  I know you're in the final stretch of the bet, however this just 
+might be cause for a loss.  
+
+Bon Appetit!
+
+Mike no longer writes actual tickets.  Confirms can find the information in 
+the following location:

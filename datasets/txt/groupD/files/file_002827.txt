@@ -1,83 +1,77 @@
-Tana:
-Here is where things stand on Engage:
+you have all new taxes being borne by the project company.  Will the banks 
+accept this as the project company will be thinly capitalized.  See section 
+18 of the Arcos CTA for ideas if this is an issue.
+ The exporter of record will be the project, so the buyer has no business in 
+Venezuela other than paying port fees. We do not see any kind of taxes that 
+could be imposed on Buyer by Venezuela that would eventually be transferred 
+to the project. Banks should be fine with this as this is a risk that 
+projects typically take all the time (the heavy crude projects are some 
+examples in Venezuela). In addition, the GSA provides for a number of reliefs 
+for the Project Company that will help Banks and equity holders to feel 
+safer. Although, a large portion of the underlying risk is always there. 
 
-1.  Engage Energy US LP - Luke and I have agreed on the new draft of 
-amendment.   The Credit Support Provider will be Coastal.  Luke is sending me 
-their form of Guaranty which I will take a look at.  It will cover just the 
-Engage Energy US financial transactions and have a cap of $10,000,000 
+Other
+where are the LD calculations explained?  I think you need LDs for GSA 
+default and another for plant default.  GSA default should match LD's in GSA 
+contract less compensation to plant debt recovery.
+ In stead of writing an explicit LD calculation our lawyers suggested that 
+the sole use of New York law to rule the deal was simpler and better. New 
+York law provides for full market based damages (market price of commodity 
+plus extra costs) which is the maximum you can get in a negotiation for an LD 
+clause. So, from a legal and commercial point of view we much rather have it 
+as it is. We are still discussing w/ Brent Price and Cris Sherman if this is 
+sellable to AA for MTM, but our initial view is that it should be since the 
+level of LD can not be better. GSA default is market based (provided that 
+PDVSA, as we expect, accepts the change we will propose) so the Project 
+Company will be able to pay market based damages. For interruption of gas 
+supply from PDV for Force Majeure reasons our insurance team is finding out 
+if the market will cover such risk so that the project can afford not being 
+relieved from performance in such event (this will obviously be to a maximum 
+dollar limit to be determined and for a maximum period of time, say 36 months 
+- we need time to give you precision on this, but some sort of coverage will 
+be available). 
 
-2. Engage Energy Canada LP - It will stay as currently written although the 
-Guaranty from Westcoast will have now a cap of $10,000,000 and only cover the 
-Engage Canada financial transactions.
+suppose the plant produces 5% less that it is supposed to due to design or 
+tech problems (not a FM issue) at commercial hand over.  What happens under 
+the offtake agreements?  Will the banks accept this revenue short fall?  Will 
+we have to create a reserve?  This may be a big issue with the banks for 
+technology reasons and lack of experience in this industry.
+  Under the off-take agreements the project pays market based damages if it 
+does not meet the contracted volume. We believe that the contracted volume 
+that we included in the term sheets though has enough of a cushion for banks 
+and equity holders to bear the risk. We are contracting for contractually 
+guaranteed production under the EPC which is 3% lower than expected. On top 
+of that we are considering LNG production with the richest inlet gas possible 
+(meaning a lower LNG volume). This volume is 5% lower than the guaranteed 
+production with "Normal" or expected feed composition. Combining these two we 
+have a contracted quantity that is 8% lower than the expected production with 
+expected feed. On top of this it is important to note that every single LNG 
+plant in the world ended up with a production capacity that is at least 10% 
+above what was expected (mostly due to EPC Contractors and tech partners 
+making very safe assumptions on guaranteed volumes to avoid LDs). Also the 
+EPC contract being negotiated provides for pretty severe LD in case of 
+production shortfalls that are enough to pay for debt and make equity-holders 
+whole. They don't provide though, for damages payable under off-take 
+contracts (nobody will take this potentially huge exposure on LDs). However, 
+as we explained, we believe that this is a risk that is typically taken by 
+producers and that we have already taken a very conservative assumption in 
+the volume contracted and that should be beard by the Project Co. Banks will 
+most definitely also take a conservative volume assumption, as we already 
+did. 
 
-I need to make some minor chnages to the Engage US amendment and then it will 
-be ready and you can coordinate with Luke in getting it executed.
-
-Carol
-
-I want to make sure that Jeff Richter from the power desk knows about this =
-potential increased cost.
-
-Jim
-
-How about tomorrow afternoon at 4:00 Houston time?
-
-=09 -----Original Message-----
-=09I think that's a good idea -- particularly w/ respect to the likelihood =
-of passage.  If we could arrange for tomorrow afternoon after 2:00 p.m. CDT=
- that would be great.  I've got a 4:00 and a 5:00 this afternoon.
-
-=09Thanks,
-=09Stacey Bolton
-=09Environmental Strategies
-=09Enron Corp
-=09713-853-9916 direct=20
-=09713-303-2632 cell=20
-=09sbolton@enron.com <mailto:sbolton@enron.com>
-=09=20
-
-=09=09 -----Original Message-----
-=09=09Jenny -- I would appreciate you setting up a call with relevant folks=
- to discuss this. Later this afternoon or tomorrow afternoon work well for =
-me.
-
-=09=09Thx,
-
-=09=09Elliot
-
-=09=09=09 -----Original Message-----
-=09=09=09Jeff:
-
-=09=09=09As you may know, at Jim's request, Stacey Bolton reviewed the rene=
-wables language in SBX2 79 and SB 532 and identified some important issues.=
-=20
-
-=09=09=09In a memo she sent out yesterday, she detailed her concerns about =
-these bills (copied below, for your reference). =20
-
-=09=09=09How do you suggest we proceed?  Shall I arrange a brief call for u=
-s with Stacey, Elliot, Mary and Jesse to discuss where we stand and strateg=
-y going forward?
-
-=09=09=09Jennifer =20
-
-=09=09=09***************
-=09=09=09Overall Concerns: =20
-=09=09=09=091.=09The requirement for retailers to enter into a direct bilat=
-eral for the power from renewable energy and schedule it into the CA grid p=
-resents limitations and could drive up costs.
-=09=09=09=092.=09It?s unclear if the REC is truly separate instrument from =
-the underlying commodity.  The above requirement indicates that it is not. =
- This would negatively impact, and even negate the main reasons to have a R=
-EC trading program - to provide flexibility and act as verification for the=
- RPS.
-=09=09=09=093.=09The biomass definition is too limiting.  Would be difficul=
-t to detail this amount of information on a REC.  Need to have language tha=
-t distinguishes whether the REC is RPS eligible or not.
-=09=09=09=094.=09Utilities are given preferential treatment in proposed lan=
-guage in that utilities can recover costs through rate base and the Departm=
-ent of Water Resources (SB 532 only) is instructed to purchase renewables o=
-n their behalf if it is cost prohibitive for the utilities.
-=09=09=09=095.=09While the cost cap is positive from a retail perspective, =
-it might be out of the market from a wholesale perspective to cover the ren=
-ewable premiums for new sources.
+What happens if plant starts producing less for a few weeks until problem is 
+resolved? what compensation do the offtakers get? do the banks suffer here as 
+well?
+ The term sheet establishes an annual quantity as the only standard to 
+determine failure to deliver by Seller. It also establishes that deliveries 
+should be at rates and intervals that are reasonably constant. The bottom 
+line is that the termsheets do not go into all the detail about timing of 
+defaults and price differentials. It sets, however, a reasonable standard by 
+which if at the end of the year seller did not deliver the full annual 
+quantity and a particular month can be identified where the deficiency occur 
+based on the "reasonable constant deliveries" provision, damages will be 
+payable based on prices during such month. Yes banks suffer here to the 
+extent that the cause of the short fall is not insurable.  Nevertheless, 
+short periods (weeks) of failures to deliver by seller will really not affect 
+the Project Company ability to pay the Banks.  It will have to be some 
+prolonged period for Banks to be affected.

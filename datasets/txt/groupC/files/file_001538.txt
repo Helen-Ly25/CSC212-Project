@@ -1,75 +1,89 @@
-I haven't heard anything on this.  I'll wait to hear from Steve and Mike.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Kay
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Kay,
-
-I just received a call from GE (Jeff Darst and Steve Swift) in which they said that NorthWestern was asking for GE to sign documents that would enable NorthWestern to buy out Enron remaining interest in the LLC.  I am unaware of any discussions with NorthWestern with regards to this.  Please give me a call, and be advised that Jeff and Steve are going to call you.
-
-Thanks,
-
-Chris
-
-ok with me.
-
-Now that things have calmed down a little around here, I would like to get both of you together to discuss this matter.  How about 3 p.m. on Monday afternoon?
-
-Getting warmer.  Could you send me an email with a brief description of how you see us marketing their energy.
-
-Kayne Coulter
-2818 old south dr
-Richmond, Tx 77469
-281-238-0493
-ks10ck@yahoo.com
-
-Jeffrey Keenan
-6422 Cindy Lane
-Houston, TX 77008
-713 880 4642
-jc.rose@prodigy.net
-
-Reagan C. Rorschach
-915 Wildwood
-Bellaire, Texas 77401
-713.665.4940
-reagan_rorschach@hotmail.com
-Ben Jacoby
-13 Ricardo Lane
-Mill Valley, CA 94941
-(415) 388-5023 (home)
-(415) 265-8365 (cell)
-benjacoby@earthlink.net
-
-Amanda Day
-1615 Hermann Drive
-#1422
-Houston, TX  77004
-Amanda@global.t-bird.edu
-713.444.8282 (cell)
-713.874.1984 (hm)
-
-Invite me to the reunion.
-
-Heather Kroll
-1028 Arlington
-Houston, TX  77008
-713-861-9084 (home)
-713-569-1131 (cell, as long as it is good)
-swanita_99@yahoo.com
-
-Same man.
-
-Mitch Robinson
-
-Hey y'all.  I'm sure you can read into the purpose of this email without my spelling it out.  I enjoy working with each of you and I'd like to give you my home address and phone number, just in case.  Please send me your information as well.  Thanks
-
-- Jim
-
-713-857-5956
-jmeyn@houston.rr.com
-3511 Norris Drive
-Houston, TX 77025
-
- << File: jim meyn resume.doc >> 
-
-Day ahead only?
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

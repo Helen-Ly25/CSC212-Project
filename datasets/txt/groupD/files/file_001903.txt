@@ -1,75 +1,102 @@
-Now we have momentum,  but there is still a tremendous amount of work to do 
-on the Assembly side  and with Governor's office.? We need the continued 
-(increased)  support of all of you as we move this forward.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>252</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 zajoja PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 duno
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>
 
-Steven A. Greenberg
-RealEnergy, Inc.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>253</OMNICalendarEntryID>
+<OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+bu
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 gi PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 silozo PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave cefamu flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+vetotusa
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+</OMNICalendarEntry>
 
-300 Capitol Mall, Suite  120
-Sacramento, CA 95814
-916-325-2500
-
-mailto:sgreenberg@realenergy.com
-www.realenergy.com 
-?
-
-	"Katie Kaplan" <kaplan@iepa.com>
-	03/20/2001 05:36 PM
-		 
-Greetings:
-
-The governor will be holding a press conference and availability at 4:00
-today to supposedly discuss the QF and Blackouts issues.  There are no
-written documents or available materials at this time.  We do understand
-that it will be satellite unlinked so there is a chance some stations may
-carry it live.  If you have access to the Internet or squawk box you can
-listen into room 1190- no guarantee they will be airing the press
-conference.
-
-This is all based or rumor and research and the Governor's office has not
-confirmed anything.
-
-In the event there is a press conference IEP will be orchestrating a
-response immediately.
-
-We will keep you posted.
-
-Katie Kaplan
-Manager of State Policy Affairs
-Independent Energy Producers Association
-(916) 448-9499
-
-Did she respond back?  Did you respond to the Haas address?  (Man, now I'm 
-REALLY getting paranoid.)
-
-	"Guinney, Mark" <Mark_Guinney@watsonwyatt.com>
-	03/20/2001 03:21 PM
-		 
-I already responded to our beloved professor this morning.
-
-**********************************************
-Mark D. Guinney, CFA
-Consultant
-Watson Wyatt Investment Consulting
-345 California Street, Ste. 1400
-San Francisco, CA  94104
-(415) 733-4487 ph.
-(415) 733-4190 fax
-
-____________________Reply Separator____________________
-I did not see our names on your list.  Please see Jeff's e-mail sent to you
-last Friday.  Sorry for any confusion.
-Thanks,
-Carolyn
-
-Carolyn M. Vavrek
-Manager - Human Capital Advisory Services
-Deloitte & Touche
-50 Fremont Street
-San Francisco, CA  94105
-
-phone: 415-783-5137
-fax: 415-783-8760
-e-mail: cvavrek@deloitte.com
-
-Greetings Professor:
+<OMNICalendarEntry>
+<OMNICalendarEntryID>254</OMNICalendarEntryID>
+<OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 pa va AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+</OMNICalendarEntry>

@@ -1,74 +1,75 @@
-When this is done, one final run could be made using the power model and the resulting GPCM prices.  It should produce gas burns very close to the value computed by GPCM and will contain all the information needed by the power modeling team.
- 
-From Enerfax on Thursday (http://www.enerfax.com )
- 
-AGA Natural Gas Storage Report
- 
-            Week                                    Prev      
-           Ending    Prev                   Prev    Year    
-| Region | 1/18/02| Week | Diff | % Full | Year | % Full| 
-| Prod   |  707    |  733 | -26  |  74%   |  312 |  33%  |      
-| East   | 1319    | 1396 | -77  |  72%   |  816 |  44%  |  
-| West   |  379    |  400 | -21  |  75%   |  241 |  47%  |   
-       
-| Total  | 2405    | 2529 |-124  |  73%   | 1369 |  42%  
- 
-Bob Brooks
-GPCM Natural Gas Market Forecasting System
-http://gpcm.rbac.com
- 
+Attached is list of questions.  How soon could we have answers to these?  I would appreciate any help that you could give me on this.  --Sally 
+Sally-
+
+Yesterday at the floor meeting on the 32nd floor, I asked you a pointed question regarding trust of company management.  I appreciated your effort to confront the frustration that many employees currently have.
+
+However, you also requested other questions.  I have a number of questions, and I have tried to collect a number of questions from those that I have heard around the floor.  In addition, I have a couple of suggestions for what could be done to build badly lacking morale.
+
+I am sorry for the long list, but in reality this is probably just the tip of the iceberg regarding questions and concerns out there.  I hope that you can answer some of these questions, and I hope that you can ask some of these questions to those who might know.
+
+I appreciate your efforts.
+
+Here is the list:
+
  
 
-Steve,
+I have sent this to my two supervisors as well.
 
-On verra.
+Have a nice day.
 
-Vince
+Tom Chapman
 
-Good morning,
+I will be in the office on Tuesday next week (November 21), but hope to take the day off on Wednesday.  The kids will be out of school on Wednesday and we are going to Austin to be with my family for Thanksgiving.  So we hope to be on the road on Wednesday morning to beat some of the traffic.  
+
+With that, sounds as if it would be better for us to get together on Monday, November 26.  
+
+If you want to try and talk before then, a good time to get me is in car during my morning commute.  Number is 713-417-1591, and some range between 7:00 am and 8:30 am might work.  
+
+These are certainly trying times.  You have been in my thoughts, and you have my commitment that it is certainly not out of sight, out of mind.  
+
+--Sally 
+
+Sorry those didn't get to you yesterday.  It was 7:00 pm before I had time to get that together for you, only to discover that all that I had were hard copies.  Our ENW CAO had summarized the data for us into the single page format, and he had never e-mailed me the file.  He was gone for the day, and I tried his cell phone, but didn't get an anwer.  
+
+Let me know how the meeting with Beth and Evan went today.  Lavorato and I have been working on something regarding gas logistics, and a follow up meeting was called on that this morning at 10:30.  The outcome of the meeting required a visit with David Oxley, so I could tell that making a meeting with you at 11:00 probably wasn't going to happen.  
+
+How are your 5:00 pm meetings?  
+
+I will catch up tomorrow.  --Sally 
+
+Hope that you made it to the soccer play-off game tonight!!
+
+It's 11:55 am on Sunday - have tried your cell phone, but did not get an answer.  Left you a message that Beth, Jeff, and Brent are all here and working on their respective pieces.  We will convene as a group about 12:30 here in my office.  If you can join us at 1:00, we can give you an update.  --Sally 
+
+Hi Sally,
  
-Hope today does not result in anything near as bad  as you expect.
+FYI, I'm going to have a window of about 1 'till 4 on Sunday afternoon that I can make it into the office. I'll have my cell with me at all times.
  
-Steve
+Regards
+MRP
 
-Dear Vince,
+Great work again from your team!  Thanks.  --Sally 
 
-I have attached the invoice for the workshop that Beth O'Sullivan and I
-conducted for your group last month as well as a summary of the workshop
-evaluation.  I am sorry for the delay, but we were waiting to receive more
-of the workshop evaluations so that we could provide you a more complete
-assessment of the workshop by the attendees.  As it is, we only collected
-11 responses of the 17 attendees.
+FYI.  JR
 
-I will also send you a copy of this invoice in the mail and will be glad to
-send you the actual evaluation forms completed by the attendees if you
-would like to have them.
+JR
 
-As mentioned in the attached, we enjoyed working with your group and hope
-that you can see the difference the training made in the presentation
-ability of the attendees.
+I am happy to say everything is going well, we are on track, all pc's in place and powered, fault resolution in progress.
 
-If you have any questions about the attached invoice, please do not
-hesitate to call me at 713-348-5394.
+We had a small issue with the power 24hr phones, all inbound calls were intercepted at portland on the rollover group, the issue was rectified and all is working as designed
 
-Again, thanks for bringing us in to conduct the workshop.  I sincerely hope
-that you are well despite any changes taking place around you and that you
-have a great Thanksgiving holiday.
+I will keep you updated as we progress
+Martin Bucknell
 
-Sincerely,
+From our work weekend before last, our third scenario (staying in the business, but making improvements more slowly and reducing some service levels), our estimated savings for Operations and IT Development were:
 
-Deborah
+	Annualized Savings (in millions)  & Headcount Reductions (Enron Employees)
 
-Deborah J. Barrett, Ph.D.
-Instructor/Director of MBA Communications
-Jones Graduate School of Management
-Rice University
-6100 Main Street
-Houston, TX 77005-1892
+Direct Costs			Bonus		Subtotal 			Net 		Cap		Total 
+Ops		IT		Accural		Savings		Severance	Savings		Ex		Savings
 
-Phone:  713.348.5394
-Fax:      713.348-5251
-E-mail:  barrett@rice.edu
+5.4		12.8		1.5		19.7		3.8		15.9		11.8		27.7	Dollar Savings
 
- - Enron Presentation Training Invoice.doc 
- - Enron Eval Results Final Sum.doc
+65		71		-		136									FTE Reduction
+
+This work was not done at the level of identifying individuals, but rather positions.  identify indiOur work today will be to further refine this estimate and to individuals' names.  We have already identified our lower performers across Operations and IT as well.  We had to get through our work this weekend in identifying higher performers supporting EIM and EGM who could potentially support EA and EES in an effort to provide an even stronger team for those two business units.

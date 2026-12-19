@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>336</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/10/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/10/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/10/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/10/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/10/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/10/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/10/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/10/1999 10:00:00 AM-09/10/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Book xsfer w/ a/s - july included</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+| trades, view                                                             |
++--------------------------------------------------------------------------+
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>337</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:24 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/10/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/10/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/10/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/10/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/10/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/10/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/10/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/10/1999 10:00:00 AM-09/10/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Book xsfer w/ a/s - july included</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+<!-- Pizzahut Presenting Logo Spotlight tag - Do not remove until 12-31-01 -->
+<SCRIPT language="JavaScript">
+if (!random) {if (parent.random) {var random = parent.random} else {var abc = Math.random() + ""; var random = abc.substring(2,abc.length);}}
+document.write('<IMG SRC="http://ad.doubleclick.net/ad/N1549.sportsline.com/B44933.5;sz=1x1;ord=o;ord='+random+'?" WIDTH=1 HEIGHT=1 BORDER=0>');
+</SCRIPT>
+<NOSCRIPT>
+<IMG SRC="http://ad.doubleclick.net/ad/N1549.sportsline.com/B44933.5;sz=1x1;ord=1?" WIDTH=1 HEIGHT=1 BORDER=0>
+</NOSCRIPT>
+<!-- end Pizzahut Logo Spotlight tag -->
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>338</OMNICalendarEntryID>
-        <OMNICreatedDate>9/16/1999 7:44:55 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/10/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/10/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/10/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/10/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/10/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/10/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/10/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/10/1999 10:00:00 AM-09/10/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Book xsfer w/ a/s - july included</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+This is an automated e-mail sent out from the Commissioner.COM
+web site.  Replying to this email is not enough to accept the
+trade; you must visit your web site.
+
+Go to http://fantasy.sportsline.com and sign in!
+
+Draft Picks, and Trent Green
+
+for Kurt Warner
+
+If you have a cell phone or pager, you can get this information even sooner! Go to your league's web site and click "Options, Notifications" on the main toolbar to have notifications sent to your pager or phone, via text messaging.
+
+Win a VIP Vegas Vacation! OR Win $600 CASH!  
+http://www.sportsline.com/links/6/1/223/sffn1002v.cgi
++--------------------------------------------------------------------------+
+|        Copyright 2001 Commissioner.COM Inc and SportsLine.com Inc.       |
+|   Your site is always at http://football.fantasy.sportsline.com/getbad   |
++--------------------------------------------------------------------------+
+
+FB10SP
+
+We can cover the airport so you don't have too.  Just tell everyone we will be at the airport between 1:00 and 5:00ish.  
+
+Guys,
+
+Looks like Will & Paul will be arriving @ DFW around the same time on Friday.
+Gonzalo was planning on picking up Paul and I think Rob's going to pick up Will,
+perhaps you might want to consolidate and have 1 person pick up both Paul & Will, just
+a thought.
+
+I'm just throwing this out as an idea, but you guys work out all the details.  I have to be home between
+1:00 - 4:00 for the margarita machine delivery, so I won't be able to pick anyone up.
+
+Paul's Info:
+Airline: United
+Flt #:  1670
+Time: 1:00 pm 
+
+Paul's Pager:     888.773.1942
+Paul'sMobile: 303.810.5708
+
+Will's Info:
+Airline:  Continental
+Flt #:  3801
+Time: 2:34 pm
+Will's Mobile: 757.589.7180
+
+Gonzalo's Cell Phone:
+512.627.8405
+webb@cisaustin.org
+
+Rob's Cell Phone:
+
+See you guys Friday.  Please get fresh haircuts and shower before you arrive on Friday; and as always dress to impress.
+
+Later,
+Michael
+************************************************
+*  Michael Gladwin                             *
+*  Cisco Systems                               *
+*  Wk: michael.gladwin@cisco.com  214.570.4125 *
+*  Hm: michael@gladwin.net        972.335.4349 *
+************************************************

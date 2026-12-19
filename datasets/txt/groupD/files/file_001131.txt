@@ -1,78 +1,75 @@
-2. In the first few weeks, Jay Webb and myself are hoping to acquire a lighter, and much simpler interest rate package which will allow us to do what we do, with significantly lower costs. We also will re-design the way we aggregate interest rate risk in the commodity books, to make it simpler and easier. To ensure there is no more discussion ever of drift-reallocation, I propose a method where, every desk head gets back his complete interest rate portfolio drift every month or quarter (less any transaction expenses ).  I would expect that, the interest rate curve shift will be small till we build a somewhat longer dated portfolio, while the drift could start becoming substantial pretty quickly (as we start making money).
+That's fine.  Did you talk to Scott?
+-- 
+Angelica Paez <ampaez@earthlink.net>
 
-Hope this answers the questions. We will have the curves at the right time, done by the trading group. We will still measure and manage our own exposure to both interest rates and currencies.  We intend to allocate small VAR to that risk management. We would deal primarily with one or two counterparties - the parent bank and a couple of futures brokers to manage the risk.  
+will you bring me 3 prunies when you come?  thank you I love you.
 
-Just to be very clear, while I am happy to manage this risk (with extra help), I am primarily  interested in the running of power options and structured products.
+The Pigs
 
-Harry
+We'll talk about it when you get home, ok?  Love you.
+-- 
+Angelica Paez <ampaez@earthlink.net>
 
-PS - I cant find Jeffrey Gossett in the email system, Stacey can you forward the email to him ( I dont know if he is an Ene employee)
+Amanda,
 
-Harry/Jay, can you help come to some conclusion on this.
+Could you set up the following people with Read and Write access the the O:\Research folder.  Chris is moving all the information over to the new O: drive. Let me know if you have any questions or concerns.  Thanks.
 
-John/Louise -
+Mike Maggi
+Andy Zipper
+Larry May
+Jeb Ligums
+Dutch Quigley
+John Lavorato
+John Griffith
 
-Given that under the current plan, the bank will be trading our interest rate risk,  I doubt we are taking an interest rate trader to Newco.  In order to get the books run we will need an interest rate curve.  
+John
 
-Should I plan on just getting access to Reuters and setting a curve off of LIBOR on my own?
+Thanks.
 
-Jeff
+I have a question Paige, will I be able to create folders under this folder?  If not then I need to send another request in.  
 
-Please send a power and gas book request for Andy Zipper.
+John
 
-Thanks,
-Stacey
+John --
 
-Andy can trade all regions and all commodities (just like a desk head).    He is replacing Harry.
+I have escalated
 
-Should we request the LT-Option book to be attached to Andy Zipper?  Any other books needed for him?  Will he be allowed to trade all regions?
+Paige
 
-Thanks,
-Stacey
+I need to have a new folder set up under the new O drive, it is as follows:
 
-I have two other meetings at this time.
+O:\Financial_Trading
 
-Stacey
+I should be listed as owner.  Also, please give the following people read and write access to these folders:
 
-After talking to Tom I have a new plan of attack for Schedule E's.  He informed me that the top-levels were typically put in at one region level per roll.  I had Zhiyun re-run the killed deals calc (post id 15667).  Everyone should go back into the rolls and put the top-levels into their correct regions also adjusting the Schedule E's.  This is why the differences are so large in certain areas and the only way we can start to pinpoint the problem is to find the problem spots.
+Mike Maggi
+John Lavarato
+Dutch Quigley
+Larry May
+Jeb Ligums
+Andy Zipper
 
-I have also identified where the $4.6 MM difference for OPPD arose from.  Deal # 11678.04 has not been transferred into the East Bank book.  In addition, there are no volumes in this deals; however, if you look back to the official 11/30/2001 calc there are volumes for this deal.  It gets more bizarre than that because there were two deals that should have been transferred for OPPD (11678.4, and 564826.1).  Deal 564826.1 was transferred but the valuations are approximately $4MM different.  I have printed detail for deals 11678.4 and 564826.1 (they are in Casey's chair) as of the 11/30/2001 official calc.  I have also printed deal 564826.1 in the 11/30/2001 bankruptcy calc.  I noticed that I cannot see any swap detail reports for the bankruptcy calc.  Please re-calc and generate these reports as they will probably be important as we dig into details.
+Thanks for you help.  I need these set up as soon as possible.  Please call with any questions or concerns.
 
-Other than Andrea who has to perform some IT testing, no one should be working (or playing) on anything other than trying to get these Schedule E's and top-levels figured out.  The task is actually very important as there will be many decisions made off of these numbers.
+John Griffith
 
-Thanks,
-Stacey
+(713) 853-6247
 
-Here is the latest results from our valuation engine.  Please let me know if you see any mistakes.  We will update with your newest changes tomorrow, so you can exclude those from your evaluation.  I also noticed that their is a financial UI transaction.  I believe this was just an oversite and have asked Casey to look into it.
+I need to have a new folder set up under the new O drive, it is as follows:
 
-Thanks,
-Stacey
+O:\Financial_Trading
 
- 
+I should be listed as owner.  Also, please give the following people read and write access to these folders:
 
-I have already updated the Physical and Financial Terminated spreadsheets with these updates.  Please have your groups start the split/clean-up scheduling process for the new counterparties.
+Mike Maggi
+John Lavarato
+Dutch Quigley
+Larry May
+Jeb Ligums
+Andy Zipper
 
-Stacey
+Thanks for you help.  I need these set up as soon as possible.  Please call with any questions or concerns.
 
-Stacey/Casey:
+John Griffith
 
-I have attached the latest power terminations.  One deal number has been added to Omaha Public Power District.
-
-  
-
-Thanks,
-Melissa
-3-1886
-
-This is coming from Kathy Reeves.  Give her a call.
-
-Stacey
-
-Should we get 4 bankruptcy postids?
-I am now getting 4 official post ids from EnPower for the bankruptcy books.  We used to get only 2 (East and West).  Should we be getting four (4)?  For the 4th of January we got the following Post IDS
-
-POST_ID
-15616
-15622
-15623
-15628
+(713) 853-6247

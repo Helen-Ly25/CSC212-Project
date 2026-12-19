@@ -1,75 +1,75 @@
-Unclear at this point.
+Brian,
+Please help us resolve the issue around curve:
 
-mon--in office
-tues--in office
-wed--portland
-thur--new york?
-fri--new york
+GD-AECOCD/FRWKD
 
-Great.
+The issue is that this curve is only for risk type "SP" as well as having prices posted for only one 1 reference date, i.e. today.
 
-Is this the call to ensure that we're coordinated on the EES-related issues=
-=20
-before the California PUC?
+There are only two solutions:
+1.	We need you to rename it from risk type "SP" to risk type "PR" 
+a.	Post prices for balance of month, currently you are only posting a price for one day.
+2.	Or, we need you to put out a brand new curve out tonight for this deal.
+a.	Book admins would have to move all positions to this new curve today
+b.	This new curve would have to have Book type code M, and curve type code PR
+c.	Map it to omicron 9, primary curve mapping AECO/Basis, vol group CGPR/EMPRESS
+d.	Prices have to be posted for daily term structure.  
 
-Best,
-Jeff
+This is urgent as Lavorato has a position on this curve and is rather firmly demanding that VAR be captured.
 
-=09Darran Binns/ENRON@enronXgate
-=0907/30/2001 08:36 AM
-=09=09=20
-=01;
-Today's=01; conference call for 2:00PM Central time is now rescheduled for=
-=20
-2:30PM Central instead.=01; Please mark your calendars accordingly.
-=01;
+To all, am I thinking about this correctly?
+
 Thanks,
-=01;
-Darran Binns
+Frank
 
-Consider yourself blessed.
+PS.  If Brian is unable to post curve, maybe we can post it here.  (i.e. we cannot have VAR without price and vol curve)
 
-=09Jeff Dasovich
-=09Sent by: Jeff Dasovich
-=0911/30/2000 04:44 PM
-=09=09
-Art:
+Kam Keiser suggested I give you a call, the auditors have requested all the deals for the Chicago office books.  I need to get a list of all TAGG deals since 1/00 that are done with the book FT-ENOV and INTRA-ENOV.  Is this possible.  I need to give a list to Arthur Anderson as soon as possible.  Thanks for your help.
+PL
 
-Here it is.  Hope all's well with you and yours.
+Kam Keiser suggested I call you to help with a request I received from our auditors.  Can you give me a list of all of the deals that have been put into Sitara for the Chicago office - the book/counterparty name will be Enovate.  The Arthur Anderson auditors have requested this information.  They are doing an audit of Enovate and want a list of all of the deals since the book started in order to get a sample size for their audit.  you should not have to go back farther than 01/00.  Thanks for your help and shout if you need anymore information.
+PL
 
-Best,
-Jeff
+One more change to class time.  Today's class only (Midcon) will be held @ 1:45 in room 3270 (same room as our 2:30 daily meeting) .
+Thanks
+Just a reminder.  Classes begin Monday the 15th.  They will be in room 3321 from 3 to 4.  
+Thanks,
 
-"The California Public Utilities Commission has a choice. It can adopt the=
-=20
-same, common sense natural gas policy for Southern California that=01,s bee=
-n in=20
-place for several years in PG&E's service territory and has worked very wel=
-l=20
-for consumers.  Or it can stick with the status quo, which the industry=20
-agrees is at least partially responsible for bottlenecks and high prices in=
-=20
-California.  The proposed decision opts for the status quo.  That's not goi=
-ng=20
-to solve California=01,s natural gas problems, and it=01,s likely to make m=
-atters=20
-worse in California's electric industry."
+Classes have been moved.  We will begin classes on 15th and end on the 26th. 
+Thanks
+I spoke to the professors and we decided that the Midcontinent class will be held Monday's and Wednesday's from 3:00 to 4:00, Ontario class will be held Tuesday's and Thursday's at the same time.  
 
-=09"Arthur O'Donnell" <aod@newsdata.com>
-=0911/30/2000 04:36 PM
-=09Please respond to aod
-=09=09=20
-Yes, email is fine. Sorry about rush; today is deadline. Keep it brief=20
-and I'll hold space for you.
-Arthur O'Donnell
-California Energy Markets
-(415) 824-3222, (415) 824-3223 [fax]
+Classes will commence Monday 8, 2001, and will continue until Thursday 19, 2001.  Midcontinent test will be held on Monday the 22nd and Ontario test will be held on Tuesday the 23rd.
 
-Senior Director
-Enron Corp
+Please e-mail any suggestions, conflict, registry.  
 
-5 State Energy Advisors Fired Over Conflicts Ethics: The consultants were 
-involved in buying electricity for California from a generator whose stock 
-they owned, setting up a clash of official duties, personal interests.
-JEFFREY L. RABIN; DARYL KELLEY; RICH CONNELL
-TIMES STAFF WRITERS
+Thanks
+
+Did Bruce get this information to you on Friday?  I was out of the office and asked him to respond.  Let me know and I can get it for you.  Thanks.
+PL
+
+Phillip:
+
+Can you please review these archived RisktRAC book ids and determine if we can archive this CPID.  I noted that there is a PHY book which is receiving a PostID, but I do not know if it has any active deals against it.  Please consider that in order to SUSPEND a CPID there can be no active deals in any deal entry system.  If we can not archive all Risktypes then we can not "SUSPEND" the CPID.  Please read the information below in the original document for additional data.
+
+ << OLE Object: Microsoft Excel Worksheet >> 
+Nancy -
+
+Please send the following to the regional controllers as they look at these books on a daily basis.
+
+Thanks
+
+All:
+
+Attached please review a detail of books marked as "To be Archived" on the Active/Inactive website.  These books have already been archived on RisktRAC, so no positions will be captured going forward.  In order to close the Risk Loop we need to have these counter parties SUSPENDED on the various deal entry systems.  By changing the status of the Counter party codes we do not impact the data related to these counter parties.  The data will still be there and edits of existing deals will be allowed, however no new deals would be allowed for these counter parties.
+
+Please review the list of books and send an email approving the status change to "SUSPENDED" on the deal entry systems for the books related to your own Business Units.  Please note that in order to "SUSPEND" the counter party code all risk types for that code must be suspended (i.e. IDX,BAS,PRC,GDL,GDI & PHY).  If you have any questions please feel free to contact me at ext 54751.
+
+Due to the urgent nature of this request, I kindly ask that you reply by Friday Oct 5 or at your earliest convenience.   
+
+Thank you for your time and assistance in completing this task.
+
+Regards,
+
+Nancy 
+
+ << File: archivebooks.xls >>

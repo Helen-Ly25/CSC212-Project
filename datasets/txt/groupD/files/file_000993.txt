@@ -1,74 +1,82 @@
-i met with chris today and i think we are going to try something else before we go forward with these - you can get with him for the details - thanks
+John
+I have spoken with Matthew Carnwath.  I have explained the meanings of the 
+various thresholds.  Sara, it appears that I made an error in calculating the 
+cross default threshold for the c/p.  Please raise it from $10MM to $15MM in 
+the executable version.  For your reference, I have enclosed another credit 
+worksheet incorporating that change.  Otherwise, there appear to be no 
+remaining points of disagreement involving Credit.
 
-Attached is the Transaction report for the spread deals I had sent for your review.  Please let me know what else I can do to get this approved. 
+John Fortunato
+02/02/2001 11:01 AM
+Paul:
 
-Thanks,
+I will have Mathew Carnwath contact you early next week. Mathew is the 
+controller at Caruastar's large Rittman Ohio mill and has been directed by 
+the CFO (Lee Thrash) to work out these details. Mathew is only the messenger, 
+but is in contact with the Caruastar attorney's on these issues.(FYI, he can 
+be reached at 330-927-7244 or via e-mail, Mathew.Carnwath@Caruastar.com).
 
-Melba
+Thanks for the help
 
- << File: Tori - spreads.xls >> 
+John
+John:  Please have Caraustar call Paul Radous about the cross default issue.  
+Legal will wait to hear back from Paul after his discussion with your 
+counterparty.
 
-ok - my opinion - i think signs are enough but am not opposed to pitching in for an ad, i will try my best to come over friday night but if i cant - what time will you be up on saturday?
+Sara Shackleton
+	Paul Radous@ENRON
+	02/02/2001 10:09 AM
+		
+We are ok with reciprocal website financials.  Please have the counterparty 
+call me to discuss the cross default threshold.  We use a widely accepted 
+standard in the industry, which is 2% of total debt, rounded.  In fact, by 
+this standard, Enron has set it's own threshold too low.
 
-Hello All!
+Paul:
 
-Just wanted to give you guys an update.  The weather looks good for the
-garage sale this weekend.  So that is a good thing.  
+John Fortunato has advised me that CP has only three (3) issues with the 
+draft which we delivered in November, 2000.  The credit issues are:
 
-If you want to bring your stuff by Friday evening, that might be a good plan
-for us all to get things set up.  That way all we have to do saturday
-morning is drag the tables out of the garage.  Also, I do not have a rack
-for hanging clothes, so they will have to be folded or hung on the fence.
+(1)  CP financials available online - we'll need their website address
 
-How about coming over friday evening around 630-7pm.  Also, if you have any
-card tables, please bring them.  I have one and am borrowing two from my
-parents.  But I am sure we may need a couple of more.
+(2)  CP Threshold for cross default is too low and wish a "higher number" but 
+have not given John any indication of what they want
 
-I bought a couple of garage sale signs on Monday and plan to put them out on
-the main street, South Braeswood.  Another idea would be for us to take out
-an ad in the greensheet.  Someone told me they cost around $15.  I am in the
-process of getting some info as to the exact cost and will let you know when
-i get the info confirmed. I am leaving that up to the majority vote as to
-whether we all chip in for the add or not.  I think it may be worth it, some
-people look for those adds and spend all day saturday doing garage sales.
-But whatever you guys think
+Please let John and Stephanie know the outcome so that we can prepare 
+executable docs.  Thanks.
 
-The hours of the Sale will be from 7am-1230ish.  I think by then whatever
-doesn't sale either goes home or to goodwill.  I know some of you cant be
-there all day or right at 7am, but I will need some help so let me know what
-time you plan on coming over that morning.
+P.S.  The legal issue was governing law, Texas or NY.  CP doesn't care but 
+needs confirmation and possibly explanation.
 
-Ok, so to summarize all my chatter, 3 questions, 1:  do we take out an ad in
-the greensheet?   2: are you coming over friday to set up? and 3:  what time
-will you be there on sat?
+Sara Shackleton
 
-See ya
+We have a highly negotiated Annex B and B-1 which Samantha has just revised.  
+She will send it to you.  It is not to be used ever again (unless we agree 
+once again).
+I can't remember where we left off on the confirm format.
 
-Jennifer  
+Sara Shackleton
 
-i have a table and chairs, coffee table, vacuum cleaner, pictures, dishes, thats about it i think
+I second your resonse!
 
-you are the first to reply. So I will let you know about the consensus on
-the ad thing.  
+Sara Shackleton
+	Robert Bruce@ENRON
+	Sent by: Robert Bruce@ENRON
+	02/05/2001 09:10 AM
+		
+I am copying Sara on this b/c I would be interested in her input if she has a 
+different take than I do.
 
-We will probably be up around 615 on Saturday.  I don't plan on fixing
-myself up for the event.  Probably just throw on some shorts and a hat.  
+I understand your message to mean that P&G is offering a representation from 
+them that they will strictly adhere to their corporate derivatives policy 
+(with a copy of the policy attached to the contract), and, in exchange for 
+this, they would like the "No Reliance" representation deleted entirely.
 
-So if you can't make it Friday, then let me know what time you were thinking
-on Saturday.  No big deal, just wanted to mention that we would be home on
-friday evening for those who wanted to bring the stuff over that night.
-
-So what all do you have for the sale??
-
-I have a coffee table, end table, typewriter, stereo speakers and then some
-other misc stuff.
-
-Jen
-
-Jennifer
-
-ok - my opinion - i think signs are enough but am not opposed to
-pitching in for an ad, i will try my best to come over friday night but
-if i cant - what time will you be up on saturday?
-
-Hello All!
+I don't really see how such a representation helps us with the "No Reliance" 
+problem.   The CFTC has ruled that in a dealer/customer context, if the 
+customer relies on the dealer's expertise in entering into a trade, then the 
+trade may be unenforceable against the customer.  The legal principle is one 
+of fiduciary duty and doesn't really have anything to do with corporate 
+authorization.  In other words, the fact that the trade is authorized does 
+not change the fact that the customer is relying on the dealer's superior 
+knowledge.

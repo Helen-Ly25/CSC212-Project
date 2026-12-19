@@ -1,74 +1,74 @@
-PIRA Energy Group
+Any GCP adjustments will be highlighted in red.
 
- - ed050101.pdf 
- - ed050101.xls 
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-full name:			Holden Salisbury	
-business address:		121 SW Salmon 3WTC0306, Portland OR 97204
-title/position:		Trader/Analyst
-tel:				503/464-3910
-fax:				503/464-3740
-email address:		holden.salisbury@enron.com , salisbury@spiretech.com
-reports to receive:	PIRA's Electricity Daily Demand Forecast, would like to see list of options
-online access (yes/no):	yes
+ 
 
-Thank You
+Best Rgds.
 
-Dear Holden,
+Samuel x3-9890
+ENW_GCP
 
-In order to get started with distribution of our reports, we also need the
-following:
+Please see attached.
 
-full name:
-business address:
-title/position:
-tel:
-fax:
-email address:
-reports to receive:
-online access (yes/no):
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-Please send this to me at your earliest convenience.
+US Steel Hot Rolled Plate Phy
 
-Thanks,
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-John Graziano
-Client Relations
-PIRA Energy Group
-3 Park Avenue, 26th Floor
-New York, NY 10016
-(212) 686-6808, ext. 341
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-Hello,
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
 
-I would like to be included on the distribution list to recieve this email.
-My email address is mailto: holden.salisbury@enron.com.  My phone number is
-503/464-3910.  Please let me know if you need any more information.
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
 
-Thank You,
-Holden
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
 
-Mark Fischer
-05/01/2001 01:53 PM
+STEPS FOR APPROVAL:
 
-Attached is PIRA's latest "Electricity Daily Demand Forecast."
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-If you have any questions regarding the report's content, please contact
-Morris Greenberg (email: morris@pira.com) or Victoria Watkins (email:
-vwatkins@pira.com), at (212) 686-6808.
-
-Contact John Graziano regarding PIRA report distribution and address
-changes
-at (212) 686-6808, email: support@pira.com.
-
-NOTE: Circulation of the "Electricity Daily Demand Forecast" outside a
-Client's licensed distribution area is strictly prohibited. Clients that
-are
-unsure of their licensed distribution or require an extension of their
-current license should contact their PIRA sales representative, or email to
-sales@pira.com.
-
-PIRA Energy Group
-
-(See attached file: ed050101.pdf)
-(See attached file: ed050101.xls)
+Thanks Bill - appreciate your help!

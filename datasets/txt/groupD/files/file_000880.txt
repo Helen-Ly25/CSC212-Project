@@ -1,79 +1,74 @@
-Best,
-Jeff
+Is the volume at the inlet and outlet of Bushton factored into any MDQ total?  Gerry
+	if you are not the person to help us on this, please let me know who.  Also in talking
+	with Mary Darveaux she said if you use the same contract at the inlet and outlet of
+	Bushton, you DO double your MDQ.  Therefore, if you have 10,000 MDQ you can 
+	only nominate 5,000 to inlet and 5,000 at outlet.  
 
-Thanks for you help, Simon.  And Margaret, as always, thank you very much.
+	Gerry, can we run a quick report to see if there are any contracts that are identical
+	on the inlet and outlet of Bushton?   If she is right, then we have NOT had anyone
+	nominate on the same contract.  If I have confused you, let's discuss.  Thanks. Lynn
 
-Got a call that Loretta Lynch and Rod Wright, among others, spoke at 
-yesterday's annual meeting of regulation lawyers.  The following was very 
-briefly relayed to me:  
+So when a shipper is required (because of the producer's processing rights) to nominate from their primary receipt point to Bushton Inlet and then from the Bushton Outlet to Demarc, is that treated as one nomination from a receipt to a delivery OR is that treated as two nominations on the same contract with one receipt at their primary receipt point and another receipt at the Bushton Outlet thus exceeding the contract MDQ sending the shipper into overrun (assuming the shipper was nominating the entire MDQ throughout the path)?
 
-President Lynch said that 1) de-regulation was founded on ideology, not 
-facts; 2) she wants to completely re-organize the PUC, top to bottom (in her 
-image?  Amen); 3) she frowns on lobbying---if you "come knocking on her door, 
-that's a strike against you."  One should participate, along with the rest of 
-the public, through the hearing process.
+Didn't we also have a situation where shippers were going from a receipt point to Demarc and not going through Bushton when they were supposed to--or maybe it was that shippers were going from Bushton Outlet to Demarc and not getting charged fuel when they weren't supposed to be able to do that transaction--I just remember something happening not too long ago.
 
-Rod Wright said that businesses (including Enron) are being frustrated by 
-rules and regs that act as unnecessary impediments.
+Thanks for the help with these questions.
+Ranelle
 
-Actually ordering El Paso to do what TW already does, so if anything, affirms 
-TW's operating procedures.  El Paso has been in the cross-hairs of the entire 
-industry.  Interestingly, this suit arose from the lengthy and detailed 
-discussions we all had as part of the settlement---as you can imagine, El 
-Paso saw it as a negative outcome of those talks.  We can discuss further 
-when I'm in Houston tomorrow and Friday.
+	Ranelle, John and Michelle,  thought I would send this statement to you and see if this
+	helps simplify our answer to your question.  
 
-Best,
-Jeff
+	The question is:  How is MDQ used in the nomination system to ensure we do not
+	double up on MDQ volumes when we have split paths (i.e. nom on same contract
+	from (1) Mid 15 to Bushton Inlet and from (2) Bushton Outlet to Demac)
 
-	James D Steffes
-	10/25/2000 09:40 AM
-		 
-Jeff --
+	For Nominating purposes:
 
-Does this have any implication for the TW capacity issue?
+	MDQ of contract = Primary Firm + Alternate Firm up to the MDQ. 
+	Anything over the MDQ will be Overrun and charged at the IT rate.
 
-Jim
+	Point MDQ needs to be considered when allocating a receipt point.
 
-	Shelley Corman
-	10/25/2000 09:28 AM
-		 
-Chairman Hoecker announced that FERC will hold a special meeting Nov. 1 to 
-issue a proposed order detailing possible remedies to the California 
-wholesale market based on two investigations currently underway.
+	EXAMPLE:
 
-Only one item was discussed - an order resolving the Amoco complaint over El 
-Paso's capacity allocation.  In the order, the Commission finds that El 
-Paso's allocation of delivery point capacity at Topock is unjust & 
-unreasonable.  The Commission directs El Paso to assign primary point rights 
-to its shippers using a one-time assignment process outlined in the order.  
-If elections for primary point capacity exceed available space, El Paso will 
-pro rate the space and allow shippers to select other primary points in an 
-iterative fashion until all shippers have primary point rights equal to their 
-firm capacity rights.  Chairman Hoecker said this case illustrates the fact 
-that overbooking pipeline capacity is even more problematic that the 
-overbooking of airline capacity.  
+	If the Field MDQ is 10,000, then we will  (1) total the reciepts nominated on the
+	contract; (2) compare the total nominated to the Contract MDQ.  Then the shipper
+	will get firm (primary and alternate) up to their contract MDQ.  Anything over will be 
+	overrun at IT rate.
 
-monday--LA w/Karen Denne
-tuesday--in office
-wednesday--travel to houston
-thursday--houston
-friday--houston
+	If anyone has any other questions, please let me know.  Thanks. Lynn
 
-FYI:  Got a call from a colleague who told me that Loretta Lynch and Rod 
-Wright, among others, spoke at yesterday's annual meeting of regulation 
-lawyers.  The following sums up what was very briefly relayed to me about 
-Pres. Lynch's and Rod Wright's remarks:  
+	
 
-President Lynch said that 1) de-regulation was founded on ideology, not 
-facts; 2) she wants to completely re-organize the PUC, top to bottom (in her 
-image?  Amen); 3) she frowns on lobbying---"If you come knocking on my door, 
-that's a strike against you.  One should participate, along with the rest of 
-the public, through the hearing process."
+	
 
-Rod Wright sounded a more positive tone, stating that businesses (including 
-Enron) are being frustrated by rules and regs that act as unnecessary 
-impediments to plant development.  He made the point that the rules and regs 
-need to be made more rationale and streamlined.  Apparently, he's still 
-clinging to the idea of the State getting in to the power plant development 
-business by signing contracts with providers.
+	Richard, can you check this out for me.  Did the team drop the ball on this one?
+	Thanks. Lynn
+
+FYI - In working to load rates for the FERC California reporting requirements, it appears that for the last four months Duke Energy T & M contract #27291 has not been billed the incremental fee of $0.06/dth for alternate deliveries to the Cal Border (over and above the base discount negotiated for the contracted primary points).
+
+Please let me know if you have any questions.
+
+Thanks,
+Elizabeth
+x3-6928
+
+	We need to discuss ASAP this morning.  Legale, would you be available at 8:30?  We
+	can meet in my office.  Gerry, sounds like Legale is who we were looking for.  You are
+	welcome to set in, but not necessary.  Thanks. Lynn
+
+Gerry/Lynn:
+
+Yes, the volume nominated to the inlet/from the outlet is factored into a firm contracts MDQ total.   
+
+At a high-level,  there should be no special MDQ-related coding at Bushton inlet/outlet that causes an override (per se) of a contract's MDQ allowing shippers to "double" their contract MDQ. 
+
+I did a preliminary check (using model office) to confirm coding logic at the nomination level......looking at K#6425 (BP Energy) that has a total contract MDQ of 20,835 MMbtu.   When nominating above the 20,835 K# MDQ; you can only nominate to inlet/from outlet up to the contract's MDQ utilizing transaction type 01 (current business).  Any additional vols. nominated above the contract MDQ must then be nominated as transaction type 02 (overrun).  
+
+We do have shippers that nom in to & out of the plant on the same contract... .....initial research indicated there are contracts that are identical on the inlet and outlet of Bushton; i.e., same contract nominating to inlet is the same contract picking up the gas at the outlet.    The IT Group ; however, could run a quick report to check/confirm this.  
+
+Hope I answered your questions......  
+
+Legale
+
+Legale can you follow up on this item, I am not sure about this.  Thanks.

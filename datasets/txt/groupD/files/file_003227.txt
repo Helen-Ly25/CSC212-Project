@@ -1,75 +1,74 @@
-(c) 2001. All rights reserved (ST) This email has been screened and filtered by the a third party removal system. Client I.D. # 602142
-If you wish to remove your email address from this mailing please send a email to
-"removeme@i-european.org" with the word "remove" in the subject line 
+Vince,
 
-Here are the post-id's for today
+Interesting newsletters.
 
-1453808
-1453809
-1453810
-1453811
-1453812
-1454128
-1453814
+DAd
+Paula Corey@ENRON COMMUNICATIONS
+02/15/2000 07:31 AM
+ametz@houston.rr.com on 02/14/2000 07:16:06 PM
+Please respond to alaina@alaina.net
 
-Zach,
+See below for an article on EBS...
+Alaina
 
-Can you get together Friday morning to go over the basics of what we do?  I will try to find some old class materials for you to review as well.
-I will let you know when and where tomorrow.
+NETWORK WORLD FUSION FOCUS: DENISE PAPPALARDO on
+INTERNET SERVICES
+Today's focus: Bandwidth trading
+02/14/00
 
-Thanks,
-Kam
+Dear Alaina Metz,
 
-Sorry,
+Find out what's new in Access Services and Equipment at Network World's
+free event, State of the WAN: Capitalizing on New Technologies and
+Services. For complete program information and registration go to
+http://www3.nwfusion.com/click;929112;0;0;2;0;?http://nww1.com/go/929112.htm
+l
 
-Chicago gave us the wrong post-id's.
+Coming in March -- 7 new Network World e-mail newsletters: Whitepapers
+download; Application Service Providers; Product review of the week;
+NetWare; Linux; Storage; Security and Bug Alert. Sign up today at
+http://www.nwwsubscribe.com/newsletters/
 
-1477539
-1477540
-1477541
-1477548
-1477549
-1477550
-1477551
-1477560
-1477563
-1477564
-1477568
-1477571
-1477572
+~~~~~~~~~~~~~~~This newsletter sponsored by Cisco Systems~~~~~~~~~~~~~~
 
-Thanks again.
+Cisco Systems is changing the way people live, work, and play with their
+world-class technologies. For more information on high tech
+opportunities visit our site. Cisco Systems. A better way to work.
+Equal opportunity employer.
+http://www3.nwfusion.com/click;939609;0;0;2;0;?http://nww1.com/go/939609.htm
+l
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Copy and paste URLs that break in two lines and remove extra spaces.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-KK
+Editor's note: Join Network World's Readers Forum on denial of service
+attacks at
+http://www.nwfusion.com/cgi-bin/WebX.cgi?forum-230@@.ee6e125
 
-Sure, I spoke with him today about that already.
+Today's focus: Bandwidth trading
+Last week Enron Broadband Services held a press event to talk about the
+company's trading of bandwidth.
 
-KK
+While bandwidth trading, or intermediation, as Enron's CEO Joseph Hirko
+prefers to call it, does not directly affect customers, it's something
+they should be aware of.
 
-Can you get together with Zach on Thursday or Friday and walk him through a simple book.  Take Jane Tholt's book and discuss Risk 101.
+Enron has developed "pooling points" in Los Angeles and New York, where
+Enron and other serv-ice providers buy or sell bandwidth. Carriers
+have been leasing capacity from each other for decades and ISPs have
+been setting up private peering connections with each other for
+several years, so the concept of using each other's bandwidth is not
+new.
 
-Send him an email with a time and place.
+But Enron has set up a system that's based primarily on Lucent network
+management gear, which Enron claims will allow it to do two important
+things: Guarantee performance over multiple net-works; and change
+circuits in a matter of seconds, as opposed to days or months.
 
-Thanks,
-Mike
-
-Have you started to set up any new books for NetCo. yet?
-
-Do you guys think we should all use the same book and portfolio codes this time to make mini-books easier?
-Also, I think we should have some consistency in book names (make them more descriptive).  any other suggestions?
-
-KK
-
-If you don't have these already.
-
-Monte,  I will help you with these.
-
-KK
-
- 
-
-Susan,
-
-Could I please get a copy of a blank book request from you.
-
-Thanks
+Today, when carriers buy capacity from each other, they ink deals that
+sometimes span 20 years. But Enron plans on changing that. The
+company's idea is to treat bandwidth as a commodity. Instead of
+signing a 20-year deal, the carrier signs up with carrier ABC because
+it is offering a competitively low rate on T-3 connections for that
+month. But next month carrier XYZ is expected to lower its rates, so
+the carrier then switches its circuits from ABC to XYZ.

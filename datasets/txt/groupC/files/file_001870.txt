@@ -1,75 +1,85 @@
-T&J:
+Ted Murphy indicated that Rick Causey stated at the inception of Doorstep 
+that Doorstep costs should be charged to the business unit subject to the 
+Doorstep visit.  
 
-I think at this point, any more changes, and we're going to blow our 
-collective brains out.  But here's a question.  What interest rate did we use 
-to calculate the interest the County receives on its "ending balance?"  Ted, 
-you likely have a much better feel for this, but should it be something like 
-the 3-month commercial paper rate, or something?  Did we use the 20-year 
-treasury?  Again, I think we likely ought leave the thing along at this 
-point, but thought I'd throw it out there.  Tell me that it doesn't matter, 
-please.
+If you have any other questions, give me a call.
 
-And Ted, I thought we agreed that the interest rate was 5.720928373983039 
-(kidding).
+Regards,
+Cassandra.
 
-Jackie:  Good luck with Schwab.  I'll keep my fingers and toes crossed.
+Did you get the changes that we discussed yesterday included before the 
+response to the RFP went to CMS? 
 
-Best,
-Jeff
+Also, please send me a copy of the complete response to the RFP, assuming you 
+have that.  You mentioned yesterday that the document we were reviewing was 
+only part of the package.  I would like to see the whole thing.  
 
-I agree.  My expectations for the new "California Energy Solutions Group" are 
-low, but willing to give it a go.  I'm planning on having the piece done by 
-lunch---working on it now.  Attached is the first message;  there are 3 more 
-messages, or so, which will only be (no more than) one more page.
+Thanks.  
 
-New Yorker reviews Henry Moss in this week's issue.  Haven't read it yet.  
-Did you guys like it?
+I didn't search this long list of addressees to see if you were included.  In 
+case this is going only to Peggy, I thought that I would forward this since 
+she is still on vacation.  --Sally 
+Attached is a revised Credit Watch listing for the week of 3/19/01.    
+If there are any personnel in your group that were not included in this 
+distribution, please insure that they receive a copy of this report.
+To add additional people to this distribution, or if this report has been 
+sent to you in error, please contact Veronica Espinoza at x6-6002.
+For other questions, please contact Bill Bradford at x3-3831, Russell Diamond 
+at x5-7095, or Brant Reves at x3-9897.
 
-Cameron, what's the name of the bandwidth exchange firm that you guys did 
-your deal with?  Bandwidth Exchange?  (I"m brain dead.)
+Have you heard any more about this?  I didn't see it on my calendar.  This 
+does conflict with Philippe's Thursday staff meeting I believe.  Maybe 
+Philippe will cancel that.  Let me know.  Thanks. --Sally 
+In recognition of the one-year anniversary of Enron Net Works (ENW), Beth 
+Perlman is hosting a panel discussion at the April 12th session of her Lite 
+Bytz weekly lunchtime series.  The panel, which will be comprised of ENW 
+leaders, will be open forum and interactive.  We will invite the audience to 
+submit questions in advance and also have the opportunity to present 
+questions directly to you, at the session.  Beth indicated that this special 
+presentation would not be complete without you.  This should be a fun and 
+presenter-friendly session with virtually no preparation on your part 
+required.  I will contact your assistant to confirm your availability for 
+this special anniversary session of Lite Bytz, scheduled for April 12, 2001, 
+11:30-1:00.
 
-Got your message re: reverse auction all of the utility's demand.  Getting 
-(interestingly complicated), though.  Now, the utilities want to create a 
-"core/noncore" split in electricity, like in gas  (where large gas customers 
-can't take commodity from the utility).  With a core/noncore split, Edison 
-claims that QF contracts, nukes and other existing generation that it still 
-holds is sufficient to meet "core" needs and it therefore may not need 
-"contracts."  As you can imagine, large customers ain't clamoring to get 
-thrown into the market as "noncore" customers right about now.  But they may 
-find themselves without a choice.  I talked to Calger on Friday about reverse 
-auction versus benchmark and I'll be talking to the traders about it this 
-afternoon, and we'll be discussing further when Rick, Steffes et al are here 
-tomorrow.  Will let you know where it goes.
+Murray,
 
-Best,
-Jeff
+Sally Beck and Leslie Reeves are both on vacation this week.  Sally will need 
+to discuss this with Leslie next week when they return to the office and get 
+back with you then.
 
-Talk to you then.
+Patti Thompson (x39106),
+Sally's Assistant
 
-Sorry to bring it up again, but did we finally give up on UC/CSU?  Jessie 
-Knight called me.  He's now the CEO of the Chamber of Commerce is S.D.  They 
-plan to launch a campaign next week telling businesses in S.D. that the best 
-thing to leave Sempra and switch to another provider.  ("Do you want the 
-Legislature to manage your energy costs, or do you want to manage them 
-yourself?")  
+Murray P O'Neil
+03/14/2001 07:15 PM
+All,
 
-They want to give illustrative examples of folks who've switched and how well 
-they're doing.  Ray McNally's sister is an extremely enthusiastic Enron 
-customer and is going to contact the Chamber.  Be useful to have a business 
-or two, or, UC/CSU.  Know it's a long shot, but figured it don't hurt to try.
+It has been a very successful year for the Enron / Razorfish VMS project 
+Team.  We have been developing a Direct Access Power Market, user managed, 
+tariff based calculation engine and customer expense / revenue allocation 
+application.
 
-Hi Michelle:
+The efforts which have taken place to date will benefit each of us as we move 
+forward into these deregulated Direct Access markets.  The current 
+application has gone through the following evolution:
 
-Guess who?  Just went into Ehronline and noticed that under vacation it sez 
-that I'm entitled to 75 hours of vacation, and that I've used 48 hours, 
-leaving 27.  I think that I'm actually entitled to more than 75 hours.  
-Please tell me that I am.  Thanks very much.
-
-Signed,
-Desperately in need of vacation
-
-Also, I clicked on deferral enrollment, and by-golly if I couldn't find the 
-election form to download.  Am I just clueless, or is there another place 
-that I need to look for it?  Thanks a million.
-
-Sounds good.
+Project Definition & Design documentation
+Database Design / Development
+User Interface Design / Development
+Communication layer (COM) Design / Development
+Hardware requisition / Implementation (Development / Test / Production)
+Arthur Anderson Audit (Passed Audit review - Application meets all minimum 
+requirements)
+The Major Functionality / Action Items which have been delivered to date:
+Security Management (Only IT Resources to have access)
+Event / Task Management & Reporting
+Component / Equations Management & Reporting
+Estimation Generation Management & Reporting
+Counter Party Profile Management & Reporting
+Settlement Entity Profile Management & Reporting
+Deal-Upload Management & Reporting
+Integrated Dispute Management & Reporting
+Customer Generation Charge Profile & Reporting
+Historical Data Conversion mechanism
+95 % of Calculation Engine Original Functional Requirements

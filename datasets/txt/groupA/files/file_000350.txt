@@ -1,74 +1,93 @@
-Dale,
+Hope I can fix the long-term ones now with some new insight!
 
-On the new Gas Daily product that you are setting up, I think it would be a 
-good idea to have a Nymex reference in the short description.  Something 
-like, US Gas Daily NX GD/D HSC. 
+Regards,
 
-In addtion, we need two new index locations set up, Carthage hub and Agua 
-Dulce hub.  Please contact Todd Richardson for further details on these.
+Anjam
+x35383
 
-Thanks for your help.
+PLLU:    DZCV:
+  
 
-Dale,
+pp2
 
-On the new Gas Daily product that you are setting up, I think it would be a 
-good idea to have a Nymex reference in the short description.  Something 
-like, US Gas Daily NX GD/D HSC. 
+Zimin Lu
+03/31/2000 01:44 PM
+Anjam Ahmad
+03/21/2000 04:10 PM
+Hi Martina & Trena,
 
-In addtion, we need two new index locations set up, Carthage hub and Agua 
-Dulce hub.  Please contact Todd Richardson for further details on these.
+I made a few minor changes to the models...  I reckon these models can be 
+checked in Houston now - the raw data is included (see attached spreadsheets) 
+and all the regression parameters and main statistics are displayed.  I 
+became interested in how far DZCV and PLLU should be below RPI and whether 
+this model is reflecting any reversion to the RPI level; I believe that the 
+forecasts are accurately reflecting this.  Please see graphs below:
 
-Thanks for your help.
+Both models really need our RPI curve to be linked (at the moment I have just 
+copied the 2.3% number forward).  Because the auto-regressive error term is 
+not very important, we can run the models forward with reasonable 
+confidence.  As I mentioned, I don't think we can really run this model more 
+than 12 months, in fact, I think we should run for 9-12 months and blend the 
+next 3-4 months out with the long-term model.
 
-We had fun.  Shanna got sick, though, so we left around 1.  You?
+Hope I can fix the long-term ones now with some new insight!
 
-Nick Hiemstra
-05/01/2000 07:58 AM
-I should be there, work permitting.  Good time Saturday night?
+Regards,
 
-   
+Anjam
+x35383
 
-If the weather holds out ...  Let me know whether or not you will be there.  
-Please try to make it by 7:15.
+PLLU:    DZCV:
+  
 
-I'll probably go to the tour and, if weather permits, the game.
+Zimin Lu
+03/31/2000 01:45 PM
+Martina Angelova
+03/22/2000 02:59 PM
+Hi Zimin!
 
-   
+Please find attached the RPI model I developed by bootstrapping RPI swaps. 
+The structure of this particular swap is:  
 
-Are you going to the Enron Field tour?
+semi/semi Act/365F
+>
+> YOYUKRPI = (UKRPI(p-2)/UKRPI(p-14) - 1)/2
+> p = payment month
+>
+The first payment is the latest known historical RPI, February 2000. You will 
+notice that I have assumed constant cashflows between the quoted years (as 
+opposed to interpolating swaps which distorts the curve a lot).
 
-http://www.sportingnews.com/voices/tom_dienhart/20001114.html
+Please find below a graphic comparison between the RPI curve produced by 
+swaps and the one produced by the GILT market.
 
-If the weather holds out ...  Let me know whether or not you will be there.  
-Please try to make it by 7:15.
+Looking forward to your comments.
 
-No thanks.  I have a bunch from work already.  Are you going to any of it?
+Best regards,
 
-E
+Martina
+x34327
 
-Hi Sons: I have 2 Season Gallery passes to the  Shell Houston Open. They are 
-good for today, Friday, Sat. and Sun. Let me  know if either of you would 
-like these passes.  Love-Dad
+Robert Brooks <rebrooks@earthlink.net> on 03/31/2000 02:03:33 PM
+Please respond to "rebrooks@rbac.com" <rebrooks@rbac.com>
+Huge Growth in Natural Gas Storage Tracked
 
-i am going tomorrow
-
-Danielle Samson <DanielleS@JonesGranger.com> on 04/28/2000 04:56:19 AM
-I MAY GO TOMORROW, ARE YOU?  SUNDAY WILL BE WAY TOO BUSY!
-
-  -----Original Message-----
-  No problem.  I didn't go out last night - just had a quiet
-evening.  I am
-  having a great day - work wise.  Are you going to the shell
-open?
-
-  Danielle Samson <DanielleS@JonesGranger.com> on 04/28/2000
-03:16:08 AM
-
-  Hey, sorry I didn't get a chance to call you back.  we went
-to lunch and
-  didn't get back until after 2, and then I had class at 2:30.
-How is your
-  day?  Did you go out last night?
-
-            -----Original Message-----
-            liar
+     As the natural gas market approaches 30 Tcf per year, demand for natural
+gas storage capacity will rise exponentially.  Although the snowball has just
+started rolling, current plans by natural storage operators will boost
+working capacity by 430 Bcf, or 10%, and will raise peak-day deliverability
+11.8 Bcf per day, or 13.8%, according to a new survey by Intelligence Press.
+Intelligence Press' new multimedia research package provides a comprehensive
+look at all current activity on 458 storage fields with additional key
+information on 101 LNG facilities. Among them are 38 proposed natural gas
+storage fields and 15 storage expansion projects. Depleted fields capture the
+largest share of the proposed fields with 24, followed by aquifers with six,
+and salt domes and salt beds with four each. Altogether the proposed new
+fields account for about 329 Bcf in working capacity and 9.7 Bcf per day in
+deliverability.  Proposed and potential expansions represent an increase of
+about 100.5 Bcf of working capacity and 2.1 Bcf per day in deliverability.
+But these projects are just the tip of the iceberg. Regulatory changes,
+shifting natural gas flows and increases in demand due to growth in the
+economy and particularly in natural gas fired power generation are expected
+to cause significant additional storage growth in the next decade. For more
+information go to:  www.intelligencepress.com

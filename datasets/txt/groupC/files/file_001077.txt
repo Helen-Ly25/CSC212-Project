@@ -1,77 +1,76 @@
-Eric
-	
-John Sherriff has advised us of the proposal for you to lead a team to close out and maximise the value of the ECTRIC assets. Michelle Cash is the employment lawyer who is best placed to provide you with the agreements you require to obtain and keep the team you require.
-	
-Please could you send the list of individuals you need on the team to David Oxley and Michelle Cash who will advise further.
-	
-Kind regards,
-	
-Marcus
+Thanks!  
+Andrea Woodland
 
-Jim:  The last sentence was changed to "we expect you to perform".   Mark
+Let me know if this is what you wanted.
 
-Here is the letter we discussed.  MDS
+In reviewing Jeff Shields' expenses for the previous two months, I have found 
+two travel itineraries which came without prices on them. Jessica and Mollie 
+have both checked their e-mail and confirmed that the only documents sent did 
+not detail the cost of the trip. 
 
-[Haedicke, Mark E.]  Fall 
+The prices I need are from the following trips:
 
-Thanks for the offer.  I cannot use them either.  Mark
+Itinerary only - August 28, Alaska Airlines, PDX-SeaTac-Helena-SeaTac-PDX, 
+Reservation # AS/WXOKNK
+ (reservation made August 24)
+Itinerary only - Sept. 6 to 7, Delta Airlines, PDX-Salt Lake 
+City-Spokane-PDX, Reservation # DL/V2KIC3
+ (reservation made September 6)
 
-I have my tickets (4 in Row 31 Section 122) available for Wednesday's
-game.  I have a conflict and would be pleased if any of you could use
-them for you or your people.  Game time is 12:15.  Let me know as soon
-as you can.  Go Astros!
+Thank you so much for your time.
 
-I don't know of any now.  Mark
+Kate Symes
+West Origination Clerk
+Enron NA
+503.464.3748
 
-Andy Edison has notified me that Jones, Day is representing a party in a litigation matter adverse to Enron. Please notify me if you are aware of any work that Jones, Day is performing for any Enron entity or for any lender or underwriter on an Enron matter.  Thank you. Jim
-
-It can wait his return.  Please ask him if he is available to speak on Dec 4 at the conference.  Mark
-
-Mark
-
-Paul Simons is away from the office returning next Friday, 12 October.  Please let me know if this matter is urgent or whether it can await his return.
-
-Many thanks.
-
-Nina
-
-Mark, Justin, Paul: Do you have any comments on the agenda?  Let me know and I will forward them on.  Mark
-
-I am writing in regards to ISDA's Energy and Developing Products conference
-in London on December 4, 2001.  Attached is a copy of the final agenda for
-your review.  Thank you both for your input and expertise. 
-
- <<draft3.doc>> 
-Please let me know if you have any more suggestions to improve the agenda
-before it goes to print. 
-
-Again thanks,
-Liz
-
-Liz O'Sullivan
-ISDA
-600 Fifth Avenue
-Rockefeller Center - 27th floor
-New York, NY 10020
-Phone: (212) 332-2559
-Fax: (212) 332-2561
-
-morale, deal flow, how the open plan is working
-
-Mark:
-
-	My next trip to the UK is scheduled for the week of November 5.  Is there anything specific you need me to address?
+We just changed the deal - it was input correctly, but the computer did not 
+change the time zones correctly. That's why we were off 25 MW. I'll let Duong 
+Luu know of the problem.
 
 Thanks,
+Kate
 
-Jeff
+Kerri Thompson@ENRON
+11/17/2000 12:39 PM
+i was talking about the total mws, they have 23,775, we have 23,800.  i think 
+they entered the strips wrong.  can you pls check on that.
 
-There are some more developments re Bob that we should talk about.
+thanks
 
-Mark
+   Kate Symes @ ECT                11/17/2000 02:17 PM
 
-Mark, Justin, Paul: Do you have any comments on the agenda?  Let me know and I will forward them on.  Mark
+Mike confirmed with Natsource this was a 25MW deal with no broker fee.
 
-I am writing in regards to ISDA's Energy and Developing Products conference
-in London on December 4, 2001.  Attached is a copy of the final agenda for
-your review.  Thank you both for your input and expertise.
+Kerri Thompson@ENRON
+11/17/2000 07:47 AM
+the broker has 23,775 as total mws, and also has a fee of .0075.
+
+This was one of a slew of deals that one of our schedulers ran across that 
+had the wrong time zone in the strips. According to Duong Luu, there was an 
+EOL application error that was incorrectly populating deals that flow over 
+4/1/01 - the first of day of Daylight Savings Time. Duong said the error has 
+since been fixed. But for the incorrect deals, we had to go in and change all 
+the strips back to PPT and re-save the deals so the time zones would populate 
+correctly. Hope this doesn't cause too much confusion - but nothing should 
+change other than that the MWH will be flowing on the correct hours now. Let 
+me know if you have any questions.
+
+Thanks,
+Kate
+
+Stephanie Piwetz   03/27/2001 02:59 PM
+
+Kate, checking on deal  318870.01, it is an EOL deal and looks like it has 
+been changed.  Once an EOL trade is transacted we are not suppose to change 
+the deal.  Please let me know why the ch took place.  
+
+Thanks
+Stephanie
+
+A heads up -
+
+The Forward Obligation report for 3/28 will show Short Term Northwest with a 
+50 MWh short position off-peak at NP-15. This is due to an option that Sean 
+and Diana decided not to exercise. Thought that might clear up at least one 
+of the many discrepancies we may find on that report.....

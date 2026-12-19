@@ -1,75 +1,75 @@
-Sara, 
-The clearing agreement is below.  
-We do not need to complete the Give-up agreement.  We  will execute and clear 
-through CSFB for this activity.
-Sheila
-Sheila,
+- powerpolitics012301.pdf
 
-At the request of Kate Goss of our Fixed Income Trading Group
-please find clearing documentation and a Give-Up agreement for
-executing with additional brokers.
+OK, i'm trying this again.  Jim, please let me know if you receive this.  I'm 
+attaching the previous notes.  
+Tom Gros@ENRON COMMUNICATIONS
+01/19/2000 08:59 AM
+John Yurkanin (CA ISO) is my former boss at BP Gas.  I'd be happy to talk 
+with them about excess capacity.
 
- <<futures.pdf>>  <<3prtygu.doc>>
-Please have the clearing documents executed by the appropriate parties and
-returned to my attention along
-with supporting documents establishing the ability of the entity to trade
-futures, authorization of the individual(s)
-who signed the documents to be able to do so, trading guidelines and any
-applicable resolutions.
+	Jeff Dasovich@EES
+	01/17/00 01:01 PM
+		 
+Hi Jim: 
 
-With regard to the Give-up Agreement, please have this document executed on
-behalf of Enron and forwarded to the
-executing broker with instructions to return the Give-Up agreement to me for
-final signature and distribution..
+As we discussed, your client, the California Independent System Operator, 
+contracted with MCI to build a high-speed, broad band network (predominately 
+OC-48?)as the platform to launch electricity deregulation in California.  
+Since that time, the ISO has discovered that it has capacity substantially in 
+excess of what it needs to operate the grid (and certain markets for power, 
+e.g., ancillary services).  
 
-Please call with any questions or concerns.
+Rather than try to re-negotiate the contract with MCI, the ISO is now looking 
+at marketing the capacity.  Sounds like the capacity runs between Sacramento 
+(Folsom?) and Southern California (Alhambra?).  Please correct any 
+(unintended) inaccuracies I may have included in this very brief description.
 
-Regards,
-Steven J. Reis
-Vice President
-CREDIT l FIRST
-SUISSE  l BOSTON
-Legal and Compliance
-Tel:   212-325-6365
-Fax: 212-325-8282
-e-mail Steven.Reis@CSFB.com
+Tom Gros is VP of Enron's global bandwidth trading group and can help 
+determine the value/feasibility of having the ISO make use of Enron's 
+bandwith trading platform.
 
-[INFO] -- Content Manager:
-This message is for the named person's use only.  It may contain
-confidential, proprietary or legally privileged information.  No
-confidentiality or privilege is waived or lost by any mistransmission.
-If you receive this message in error, please immediately delete it and all
-copies of it from your system, destroy any hard copies of it and notify the
-sender.  You must not, directly or indirectly, use, disclose, distribute,
-print, or copy any part of this message if you are not the intended
-recipient. CREDIT SUISSE GROUP and each of its subsidiaries each reserve
-the right to monitor all e-mail communications through its networks.  Any
-views expressed in this message are those of the individual sender, except
-where the message states otherwise and the sender is authorised to state
-them to be the views of any such entity.
-Unless otherwise stated, any pricing information given in this message is
-indicative only, is subject to change and does not constitute an offer to
-deal at any price quoted.
-Any reference to the terms of executed transactions should be treated as
-preliminary only and subject to our formal written confirmation.
+Tom, meet Jim.  Jim, meet Tom
 
- - futures.pdf
- - 3prtygu.doc
+Best,
+Jeff
 
-Bill:  I will fax to you the stair-step threshold in the DB Credit Support 
-Annex.  DB made a change and we cannot locate info in Carol St. Clair's 
-file.  
-Also, I am checking the guaranty and other changes marked by DB.
+FYI.
+Gary Ackerman <foothi19@idt.net> on 08/24/2000 06:49:26 PM
+Please respond to foothi19@idt.net
+URGENT REPLY AND ACTION NEEDED
 
-Please note that I frequently see credit derivative deals between ECT 
-Investments, Inc. and DB (unclear where EnronCredit.com Limited fits into 
-thiis Houston picture!) where DB is requiring an ENE guaranty as well.  Do we 
-need an ISDA here?
+Folks,
 
-Thanks.  Sara
+Rebecca Smith of the Wall Street Journal called me today and asked how
+she could access the bid data the ISO has for the generators in order to
+do an investigative in-depth analysis of what has occurred in
+California's wholesale power market.  Before I get into the details of
+her request, I would urge you in the strongest way possible to consider
+her request, and grant it.  We need the light of truth to shine on our
+business, and the Wall Street Journal may be one of our best aids.  And
+consider this, the data will be available to her  in six months, anyway.
 
-I have a copy AND Taffy should has a copy because she is preparing the 
-notebooks with all of the defintions.
+Rebecca's intent is to study the data, and understand the true behavior
+of the wholesale market for a given month.  She said July 2000 would
+work.  Her hypothesis is unlikely that the hype by Gov Davis and the
+State of accusing in-state and out-of-state generators of being gougers
+and the guitly parties , and can be deminished by the data.  She thinks
+there are plenty of people in the generation market who are playing this
+straight as an arrow.  Without the data, she can't say anything
+conclusive. (of course, I wonder how she will gather the UDC bid data?)
 
-	Mary Cook
-	09/11/2000 05:42 PM
+I have one question.  Did the ISO give the detailed bid data to the EOB
+or the PUC?  I thought because neither the EOB nor the ISO would or
+could keep the data confidential, the detailed bid data was not
+released, only the aggregate data.
+
+I asked her if she would keep the data confidential, in other words, not
+pass it on to other parties.  She said she could.  I asked her if other
+assocaites of the Wall Street Journal would have access to the data.
+She said probably  in order to do an in depth analysis others would have
+access on a need to know basis, but that the data would not leave the
+Wall Street Journal's control.
+
+Tell me what we should do, and tell me quickly.
+
+gba

@@ -1,0 +1,70 @@
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
+
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
+
+Regards,
+Tim
+
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
+
+Thanks,
+-John Anderson
+
+For Monday -
+
+STNW is 35 mw short off peak @ Mid-Columbia. 
+
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
+
+Thanks,
+Kate
+
+ 
+ 
+
+ 
+
+Hey..
+
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
+
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
+
+Could you please make sure to charge EES with the congestion charges and not RT.
+
+Thanks.
+Geir
+
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
+
+GEIR
+
+Three things to be aware of for MONDAY:
+
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
+
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
+
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

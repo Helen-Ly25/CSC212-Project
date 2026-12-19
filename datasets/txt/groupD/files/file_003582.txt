@@ -1,111 +1,74 @@
-Michael Brown
+As I mentioned to you yesterday, it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted.  Do we need to execute a PMA with TXGLO to deduct those volumes from the next delievery?
 
-Neither Ken nor Jeff are available.  It would probably be better for one of 
-you to speak anyway.  Any interest?
-Pankaj Ghemawat <pghemawat@hbs.edu> on 08/16/2000 01:47:29 PM
-Steve,
+Also isn't there an entry that is missing in your file to capture the $ cost of gas for the gas delivered to TXGLO?  Is that being captured in Unify or is it being manually entered by Gas Accounting?
 
-Here's the invitation I mentioned.? Thanks for following up on this and my 
-own personal invitation to get somebody to come to class.
+Darren
+Do we need to execute a seperate deal ticket for the origination deduct?
 
-Pankaj
+Susan/Laynie
+What busines unit are these cost centers rolling up to (11814 & 27117?)
 
-X-Sender: esulliv@pop.fas.harvard.edu
-Date: Fri, 11 Aug 2000 17:44:34 -0400
-Dear Pankaj, 
+ << File: TGLO GL Account Detail.xls >> 
 
-I enjoyed meeting you last week in BA.? Steve Reifenberg and I are both 
-grateful for your willingness to speak to Ken Lay at Enron on our behalf.?? I 
-have attached a copy of the letter we sent to him, as well as the preliminary 
-program for the October 20 DRCLAS Corporate Partners Program.? When we called 
-to follow up, we were told that it was unlikely that Ken Lay would be able to 
-participate, so we extended the invitation to Jeff Skilling as well.? We 
-would be delighted to have either one speak on the case of Enron at the 
-event. 
+Eric:
+I reviewed the gas deals on Franks' spreadsheet and they agree with what is in Sitara.  As soon as I have the October gas numbers, I will forward them to you.
 
-Thanks again, and please let me know if there is someone in Lay's office with 
-whom I should follow up after you speak with him. 
+Attached is a spreadsheet of the TGLO deals booked to the GL to help you with our current settlement position.  It is divided by debit/credit entries.  When the sales are booked, a debit hits the customer account to create the open sale to apply the cash to and a credit hits the revenue account (40004000 third party; 40005000 intercompany) for the profit center.  
 
-Best, 
-Ellen 
-<br>
-<br>
-<br>
-<div>_______________________________________________</div>
-<div>Ellen Sullivan</div>
-<div>Associate Director</div>
-<div>David Rockefeller Center for Latin American Studies</div>
-<div>Harvard University</div>
-<div>61 Kirkland Street</div>
-<div>Cambridge, MA 02138</div>
-<br>
-<div>phone: 617.495.4873</div>
-<div>fax: 617.496.2802</div>
-<div>e-mail: esulliv@fas.harvard.edu</div>
-<a href="http://www.fas.harvard.edu/~drclas" 
-EUDORA=AUTOURL>http://www.fas.harvard.edu/~drclas</a>
-</blockquote></x-html> 
- - Lay_invite_EMS.doc
- - Agenda_EMS_8_1.pdf
-Pankaj Ghemawat
-Tiampo Professor of Business Administration
-Morgan 227
-Harvard Business School
-Soldiers Field
-Boston MA 02163, USA
+Below is a summary of where we are on the sale dollars to EGM.  I have already sent an email to risk to update the demand fees for the prior months and to book Aug and Sept crude.  I will wait for the go ahead from Frank before I final them to the GL.    Let me know if you have any questions.
 
-Tel: 617-495-6270
-Fax: 617-495-0355
+Megan
 
-fyi
-Here is the approved press release. UC/CSU added a few more details 
-concerning the extension of the contract.  
+Status of Sales to EGM
+Cleared invoices		$3,905,963.20
+Open Invoices		$1,177,587.60
+To be booked		$3,093,424.22
+			$8,176,975.55
 
-see below.
+ << File: TGLO GL Account Detail.xls >> 
 
-Federal price limits backfire=20
-Some generators withhold power rather than abide by rate caps=20
-David Lazarus, Chronicle Staff Writer
-Wednesday, July 4, 2001=20
-,2001 San Francisco Chronicle=20
-URL:=20
-http://www.sfgate.com/cgi-bin/article.cgi?file=3D/chronicle/archive/2001/07=
-/04/M
-N186091.DTL=20
-Officials in California and Nevada, after months of lobbying for federal=20
-regulators to cap Western power prices, warned yesterday that the newly=20
-imposed limits have had the unintended consequence of increasing a threat o=
-f=20
-blackouts in the two states.=20
-The warnings were issued as California came within minutes of rolling=20
-blackouts yesterday afternoon, and one day after the first-ever rolling=20
-blackouts in Las Vegas forced energy-hungry casinos to shut off fountains a=
-nd=20
-reduce air conditioning.=20
-The two states are asking the Federal Energy Regulatory Commission to take =
-a=20
-closer look at the so-called price mitigation plan and come up with revisio=
-ns=20
-that would deter power companies from withholding electricity during=20
-shortages.=20
-"We need some clarity to this order," said Oscar Hidalgo, a spokesman for t=
-he=20
-California Department of Water Resources, which is spending billions of=20
-dollars to keep the state's lights on.=20
-"Generators need to be held accountable," he said.=20
-The crux of the problem is that price limits kick in during shortages, yet=
-=20
-power companies say these caps force them to sell power at below-market rat=
-es=20
-during periods of high demand.=20
-Some companies have responded by holding back power rather than face the=20
-expense of shipping electricity from state to state. Each mile that=20
-electricity must be transmitted adds to the overall cost.=20
-"No one's going to pay for transmission if the cost is near the caps," said=
-=20
-Gary Ackerman, executive director of the Western Power Trading Forum, an=20
-energy-industry association in Menlo Park.=20
-Ackerman said several companies in his organization decided that there was =
-no=20
-economic advantage to offering power in regional markets when price control=
-s=20
+For.
+
+Ladies and Gentlemen:
+
+Attached is a letter from Bill Harper, NESA/HEA President, on behalf of the
+Board of Directors, asking you to vote on amending the name of the
+Association from NESA/HEA to NESA.  Please read the letter and cast your
+e-ballot by November 8, 2001 by replying to this message either "FOR" or
+"AGAINST".
+
+Sincerely,
+
+Teresa A. Knight
+Vice President, Member Services
+NESA/HEA
+
+ <<NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc>>
+
+ - NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc << File: NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc >> 
+
+No changes.
+
+Hi All, 
+
+Are there any changes and/or additions to the staffing for the week of November 5, 2001?    
+
+The only addition I have listed is: 
+Tanya Smith beginning on 11/5/01 in Transport Rates. 
+
+Also, can you please tell me if any analysts/associates will be starting in your group and if any have left recently.   I need this information by Friday, November 2 at 12 noon.  
+
+Thanks, 
+Elizabeth 
+
+Elizabeth Webb 
+elizabeth.webb@enron.com
+713-345-1694
+
+FYI
+
+Sorry bout the first comment, did not totally understand... We will handle this via the OA process, where I'm working with the OA group that will allow us a bucket of income or loss and we will run this through Tom's P&L... This will be a pass through for Tom's book... O 
+
+OW, 
+
+What do you think about the orig deduct?  How do we usually handle orig on something like this?

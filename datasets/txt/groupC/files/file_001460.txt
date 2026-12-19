@@ -1,83 +1,74 @@
-12.  Placement Model v1.0:  Discussion Document
-by Ben Parsons, Research Group, 2000
+Since it was only Friday since Delainey directed me to send info directly to him, I included him and the others on the last note in order to avoid looking like I was disobeying direct orders 48 hours after receiving them.  Hopefully we can work something out where you distribute as you deem fit.  Hope it's not creating undue headaches.
 
-13.  Credit Pricing Methodology - EnronCredit.com
-by Ben Parsons, Research Group
+Best,
+Jeff
 
-14.  Correlation:  Critical Measure for Calculating Profit and Loss on 
-Synthetic Credit Portfolios
-by Katherine Siig, Enron Credit Group
+i'll be participating.  thanks.
 
-15.  Discussion Document:  VAR Model for Enron Credit
-by Ben Parsons, Research Group, (1/3/01)
+Best,
+Jeff
 
-16.  Methodology to Implement Approximate VAR Model for the Credit Trading 
-Portfolio
-by Kirstee Hewitt, Research Group
+Last time I was in Houston, an IT tech deleted everything---I mean everything---so I need to hunt it down.  Will do so immediately and get you a copy.
+Best,
+Jeff
 
-Please, take a look.
+Yes.  Thanks very much Maureen and Ginger.  There is a subsequent power point presentation that I'm fairly confident I distributed (may have done so after I got back from New York, so you might also want to search Steve and Rick's in-boxes through the first two weeks of February).  Thanks again for the help.
 
-Vince
-pj@austingrp.com on 11/08/2000 09:11:49 AM
-Vince,
-Per our discussion, please find the resume of  Andrei Smilenov. Please call 
-me with your thoughts.
-?
-Paul Johnson, CPC
-President
-(281)  497-8595
-?
-Please visit our website
-? www.austingrp.com  
- - Andrei Smilenov.doc
+Best,
+Jeff
 
-Stinson ,Vince ,Zimin,
+Was'nt there an earlier powerpoint?
+Maureen McVicker
+07/09/2001 01:43 PM
+HERE'S A DRAFT OF THE EXNET PRESENTATION.  I'LL KEEP LOOKING FOR THE FINAL VERSION.
 
-Here's a brief document on constraints on the shape of a smile for a fixed 
-expiry date.
-the constraints are neccessary and sufficient for no arbitrage in this case.
-I've used a template created by Dr. Leppard which is why it looks so scary. 
+I've still got considerable work to do, but wanted to make sure all had a chance to review and comment well in advance of finalizing.  I'm giving a talk at Exnet on Monday about California.  Attached is a draft of the slides.  All comments welcome and appreciated.  I'm continuing to work on it.  Thanks very much.
 
-If you need constraints in the time direction then I will have to think a 
-little bit more about it.
-I think constraints in this direction are very model depenendent e.g. 
-stochastic volatility and local volatility models
-will throw up different constraints.
+Best,
+Jeff
 
-Steve,
-I am not sure if our traders (or quants for that matter) are aware of these 
-constraints
-and some desks are beginning to build smiles...
+ 
 
-Regards
-Sharad
+This looks like LA Times/Wall Street Journal material......
 
-Frank,
+Here is the transcript of the ISO's real-time desk asking Enron real-time trader Ryan Slinger to help the ISO "set" the market-clearing price ("MCP") for replacement energy.  The ISO wanted Enron to help set the MCP for replacement energy at $91.86, because the ISO was upset that the MCP had dropped to a penny, and now market participants were buying the ISO's excess energy a penny (after having sold it to the ISO for $91 the day before).
 
-Great idea. I think it will be an opportunity to brainstorm about the problem.
+There are two phone calls.  The first call is the ISO calling to ask us to help it to set the price.  The next call occurs three minutes later and is the ISO calling because we didn't put in the bid.  Our trader told the ISO that he had to "talk to his boss" because he "didn't want to do anything wrong."  
 
-Vince
+Note:  I have just learned a complicating detail:  Coincidentally, our desk did put in a bid for $91.86 for Hour 18, which was what the ISO had requested.  However, the bid had been formulated before the ISO called our desk.
 
-Vince,
-Now that's an interesting idea -- the problem is that I don't really HAVE any
-work yet, as I am just now beginning!  But yes, why don't I put a talk 
-together
-as to what I'm thinking about, why it's important, why existing methods may be
-inadequate, and how I think econometricians can contribute.  Does that sound
-ok?
-F.
+Transcription of a telephone conversation between the ISO's Real Time Desk and Enron's Real Time Desk - July 3, 2001, 14:40:50 - 14.43:38
 
-Vince.J.Kaminski@enron.com wrote:
+Enron:  Enron, this is David [Porter].
 
-> Frank,
->
-> Thanks a lot. Are you planning to make a general presentation on your work
-> in the weather area? If this is the case, I would
-> invite to our lunch meeting the traders from the Weather Derivatives
-> desk.
->
-> Vince
->
---
-Francis X. Diebold
-WP Carey Professor
+ISO:  Hi David.  This is Allen at the ISO.
+
+Enron:  David: Hi Allen.  How ya doing?
+
+ISO:  Allen:  Hold on one sec.  I've got to get something.
+
+Unknown:  Stage one at 11.
+
+ISO:  Allen:  Hey, I'm on the hour-ahead desk.  Did you guys put a bid in?
+
+Enron:  David:  Yes, hang on one second Allen.
+
+ISO:  Allen:  Yeah.
+
+Enron:  Ryan:  This is Ryan [Slinger].
+
+ISO:  Allen:  Hey Ryan, this is Allen at the ISO hour ahead.  Did you guys put a trade in, replacement [energy]?  Not trade, but a bid?
+
+Enron:  Ryan:  For which hour, for hour 15?
+
+ISO:  Allen:  For hour 16?
+
+Enron:  Ryan:  For hour 16, correct.
+
+ISO:  Allen:  Can you guys continue to put the price at that?
+
+Enron:  Ryan:  At what?  At $91.86?
+
+ISO:  Allen:  Yes
+
+Enron:  Ryan:  Um,?.

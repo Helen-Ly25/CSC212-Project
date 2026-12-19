@@ -1,79 +1,77 @@
-2.  California has the storage capacity and pipeline capacity to meet 
-demand.  Investigate why it wasn't maximized operationally.  
-                      Specific questions should include:  
+Please advise.  Thank you.
 
-  1.  Why in March '00-May '00  weren't total system receipts higher in order 
-to fill storage?
+The Power risk group continues to experience severe instability with the 
+power port calc.  The same memory allocation issue which I discussed in the 
+message below is not resolved (we have had this problem for about four months 
+now).  Due to business reasons, we calculated the east power books on Monday 
+(Enron holiday).  We received all of the required data to calc by 9:30 AM and 
+should have been completely done by 11:30.  However, the calc crashed six 
+times and finally completed on the seventh try.  We were able to leave by 
+4:00.  The point I am trying to make is that I feel that we are at such a 
+state that there is risk that we could not provide positions to the traders 
+by the start of the next business day.  This could have a financial impact on 
+our company.  Once again, I am urgently and desperately asking for resolution 
+of this problem.
+Furthermore, it came to my attention on Friday that EES is now using EnPower 
+and the power port calc and they too are using the same server that we are.  
+I question this decision since we cannot seem to support the existing 
+business that is using that server.  Per discussion with Kevin Presto, the 
+agreement made regarding EES's use of EnPower was there would be no expense 
+or degradation to ENA's business process.  I think they need to move to 
+another server.
+Please call to discuss when this will be resolved.  Thank You.
+Kristin Albrecht
+3-4763
 
-  2.  Why are there so many examples of OFO's on weekends that push away too 
-much gas from Socal's system.  
-       I believe Socal gas does an extremely poor job of forecasting their 
-own demand.  They repeatedly estimated they would receive       more gas than 
-their injection capablity, but injected far less.
+With regards to the message below, we must have athena (server) to run our 
+nightly risk books for the power group.  We run one of our three east power 
+calcs on this machine (the second largest one).  Since an acceptable solution 
+for the big power calc has not been provided to us, athena CANNOT be taken 
+away from us.  The east power calc crashed 3 out of 5 days last week.  We 
+usually start calcing at about 4:00.  The calc time is now running at 1.5 
+hours and we have about 1.5 hours' worth of work after the calc's successful 
+completion.  So you do the math on what time my group leaves the building 
+when the calc crashes at 4:30.
+Furthermore, the West power calc has crashed 3 out of 5 nights weekly for the 
+last 3 weeks.  This is not acceptable.
+We are about to enter the busiest and most volatile time of the year and our 
+system is not stable.  I feel like we have been very patient at the expense 
+of many late nights.  I am going to speak to Kevin Presto and Tim Belden 
+today about these problems. 
+I think we need to meet immediately about this problem and I am exhausted 
+with the finger pointing between different IT groups.
+Thanks.
+Kristin Albrecht
 
- 3.  Similar to the power market,  there is too much benchmarking to short 
-term prices.  Not enough forward hedging is done by the major 
-                    LDCs.  By design the customers are short at a floating 
-rate.  This market has been long historically.  It has been a buyers market 
-and the 
-     consumer has benefitted.  
+Christine Nguyen
+05/12/2000 01:01 PM
+Ravi,
+       Please advise your users that athena will be completely unavailable 
+starting
+Wednesday17May2000.  The production server is quark (12gb RAMx18procs).
+quark is configured to our standard for your use.
+Thanks,
+-Christine
 
-Call me if you need any more input.
+Brad
 
-Phillip
+Can you get me a copy of the final PRC results for all employees in ENA.
 
-This is very good work.  You make all the points we need to make without 
-spraining anything in the process.  You have been doing a superb job under 
-very difficult circumstances.
+Ed
 
-On another note:  I don't know if you received my page, but the meeting with 
-Davis was cancelled so I flew back to Houston.  We are trying to get another 
-time, perhaps as early as this week.  Davis did meet with Greenspan and 
-Summers, both of whom we had briefed extensively.
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	12/26/2000 07:05 PM
-		
-You're right, Sue.  Rates can't go up w/out declaring the rate freeze over in 
-some fashion---trying to finesse it.  Thanks very much for the comments.  
-Harry also had a good comment---don't specify the amount of rate increase in 
-our comments; rather note that the rate increase needs to be well-reasoned 
-and based on facts and evidence.  Will make that change.
+As well as Dave's suggestions, I would like to see value per transaction 
+which I'm told you keep track of.
 
-	Susan J Mara
-	12/26/2000 06:43 PM
-		
-Jeff,
+Oxley
 
-This looks good.  It comes across as moderate in tone-- although probably no 
-one else will ask to leave the rate freeze in place. 
+Change it to 150 and 100 on Long term comp and ignore the bonus target and 
+send it back to me.  I will forward it to Belden with a note.  
 
-I have a legal question -- Under AB 1890, I don't see anyway that the CPUC 
-can raise rates without ending the rate freeze first.  Am I missing 
-something? So, how is it clear that the CCPUC can raise the rates on Feb 1?  
-It's clear,however,  that once the retained assets are valued that the rates 
-can be changed.
+Thanks
 
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	12/26/2000 01:15 PM
-		
-	
+Dave
 
-Attached is a draft of the talking points for the Commission's hearings.  Few 
-points:
-Our time is likely to be limited to 5-10 minutes.
-Mike Day, our outside counsel, will make the presentation on our behalf.
-Mike Day is fleshing out the legal details of our presentation and he will 
-forward that along for folks review later today.
-Comments can be forwarded to me via email, pager (888.916.7184), voicemail 
-(415.782.7822), or home (415.621.8317).
-We will finalize the message points on tomorrow's daily call (10 AM CST).  
-The call in number is 800.713.8600.  Code is 80435.
-The Commission's hearings begin tomorrow at 10 AM (PST).
-
-The Governor cancelled the meeting at the last minute.  Apparently, he was 
-trying to schedule a meeting with Clinton and our meeting conflicted, so we 
-were bumped.  We are trying to set a new time.  I will share with the 
-Governor's energy advisor the information and recommendations all of you 
-helped put together.  Thanks
+Following up on our summit.  I wrote down that you would follow up on the 
+synergies or lack there of between the research group and the group run by 
+Scott Tholen.   I would be happy to coordinate this myself.  Please write 
+back and let me know if this is okay.

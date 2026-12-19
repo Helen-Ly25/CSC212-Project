@@ -1,75 +1,76 @@
-D
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
 
-Daren,
+Robert:
+I am still waiting to hear back from our credit person on some of the credit 
+comments that you made, but here is my response to the legal and certain of 
+the credit comments:
 
-I want to confirm the May MidCon volumes for Mobil - I think it is 30,000 mmbtu/day?
+1. I am okay with the first paragraph of Insert 1.  I would like to talk to 
+you about the second paragraph.
 
-Please let me know if I should ask someone else...
+2. We have a strong preference and policy towards using Loss rather than 
+Market Quotation.
 
-Thanks,
-Rebecca
+3. Inserts 2, 3, 4 and 5 are okay.  In addition. our tax people are now 
+advising us to require the delivery of W-9's to part 3.
 
-Hey, Ken.  How's everything going?  I thought about you yesterday here at work and wanted to call but I lost your number.  Send it back to me when you get a chance.  Anyway, we re-started one of the activities you used to love:  balancing Exxon Katy without going through HPL.  It has been a nightmare.  In fact, the guys are still trying to balance the first (it's now noon).  It's been one daisy chain after another.  One small piece changes and it affects 3 other people.  I get tickled every time I think about you going through that.  It has been quite a bit different trading without HPL.  Yesterday, I handled Waha pretty well.  But I got bent over for the weekend.  It has been pretty tough balancing out each point without having transports and storage.
+4. NY is okay with governing law.
 
-Did you have anything going on over Memorial Day?  We stayed home and worked around the house.  Nothing exciting, but a string of bad luck I'll tell you about sometime.
+5. On arbitration, other than changing the location, I would prefer to go 
+with our language and really didn't see much difference in what you sent 
+other than the fact that it was more abbreviated. Did I miss something?
 
-I hope ya'll are doing good.  Talk to you later.
+6. In Part 5, Section (e), 10 Business Days is too long.  How about 5?
 
-D 
+7. In Part 5, Section (f), your requested change is too narrow for us.  We 
+can agree that any calls coming in to or going out from trading, marketing 
+and financial/credit personnel will be recorded.  Does that work for you?
 
-Done.
+8. Insert 7 is okay.
 
-Daren:
-Please enter the demand charge on deal 384258 for the May 2001 Tenaska IV sale.  Mike Olsen's spreadsheet has $2,069,556.32.  I already have the agency fee on deal 514353.
+9. Your reduction of the rounding amount is okay.,  
 
-Thanks,
-Megan
- << File: 2001FuelMgmt.xls >> 
+10. Your comments on page 4 of Annex A are okay.
 
-Chris, 
+11. Your comment on Annex A, page 5 is problematic for us unless we limit 
+posted collateral to LC's only.    
 
-What credit requirements to you have for a new entity with an "A" credit rating?
+12. On page 6 of Annex A, can we include both the Issuer and the pledgor?
 
-Daren
+13. Insert 8 is okay, as are the remaining comments on page 7 of Annex A 
+except that we need Moody's because it is used in the LC language.
 
-Daren,
+14. On the LC provisions, in 1(a) can we put "either the Issuer or X" and in 
+1(b) include your language as an alternative?
 
-Per the request of our marketer Brian Kerns,  attached is the contract
-forms for both Intrastate and 311 on our Guadalupe pipeline.
+15. I need to discuss with you your deletion of clause (ii) of 1(d).  We 
+would like the right to draw if an Event of Default has occurred and if no 
+payment is owed at such time, to hold it as cash collateral.
 
-(See attached file: Form Guadalupe Insrastate Transportation Contract.doc)
-(See attached file: Exhibit A-Intra New 8-31-01.doc)(See attached file:
-Exhibit B-Intra New 8-31-01.doc)
+16. Raising the guaranty cap is okay as are the chnages that you made in 
+Section 2 of the Guaranty.
 
-(See attached file: Form Guadalupe 311 Transportation Agreement.doc)(See
-attached file: Exhibit A-311 New 8-31-01.doc)(See attached file: Exhibit
-B-311 New 8-31-01.doc)
+17. Inserts 10, 11 and 12 are okay.    
 
-Please call me if you have any questions.
+18. In Section 6(c), I would like to keep that phrase as it refers to the 
+Payment Demand procedure.
 
-Chris Syzdek
-Senior Contract Analyst
-713-627-6485
- - Form Guadalupe Insrastate Transportation Contract.doc << File: Form Guadalupe Insrastate Transportation Contract.doc >> 
- - Exhibit A-Intra New 8-31-01.doc << File: Exhibit A-Intra New 8-31-01.doc >> 
- - Exhibit B-Intra New 8-31-01.doc << File: Exhibit B-Intra New 8-31-01.doc >> 
- - Form Guadalupe 311 Transportation Agreement.doc << File: Form Guadalupe 311 Transportation Agreement.doc >> 
- - Exhibit A-311 New 8-31-01.doc << File: Exhibit A-311 New 8-31-01.doc >> 
- - Exhibit B-311 New 8-31-01.doc << File: Exhibit B-311 New 8-31-01.doc >> 
+19. Your chnages to Section 7 of the Guaranty are okay.
 
-OW, 
+20. We can change governing law to NY but as a matter of enron policy, cannot 
+agree to Insert 13.
 
-I went through the list on the sort by pipe and highlighted the curves/mapping we can delete (yellow) and those we can change (orange).  The only curves we will have left are Katy, Waha, HSC, Agua Dulce, and Thompsonville.  I expect to be using Thompsonville in 6 months to a year.  If it easier or cleaner to delete that curve and add it when we need it, that will be fine.  Let me know if you have any questions.
+21. Insert 14 is okay although I may reword it slightly to make it clearer 
+that this applies in connection with a bankruptcy, insolvency or similar 
+proceeding.
 
- 
-
-D
-
-Hey Gang,
-
-Attached are the physical curve mappings as provided by Russ Severson... Please take a peek and let us know if we need to change, add/delete, update any points/mappings going forward in a Netco environment... For instance, I would like to change Texoma to Carthage on the curve mappings... Also, I would like to delete all derived curves, leaving only Carthage, KatyTailgate, and Agua Dulce.
-The other physical locations would be ShipChannel, Waha and Katy (non-tailgate)... Let me know your thoughts... O'Neal 3-9686
-
- << File: CurveMapping_Texas.xls >> 
-
-James,
+ I am waiting to hear back from my credit person with respect to the Minimum 
+Transfer Amount comment, the LC transfer language comment and the language of 
+Insert 9.  I look forward to hearing from you.  I will not be in the office 
+monday or tuesday.  Alos, we have recently revised our ISDA Schedule to 
+include the following language at the end of Part 6.  Sorry for the late 
+notice.

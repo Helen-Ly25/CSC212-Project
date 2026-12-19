@@ -1,74 +1,75 @@
-If the curve is not set up in RisktRAC the positions are not captured in the 
-VAR or engine, thereby making VAR inaccurate.  As a side note, Risk Analysis 
-and Reporting has implemented a new process in which on a weekly basis new 
-curves set up in ERMS are reviewed to ensure that these have been set up in 
-RisktRAC.  We did this for the first time today and noted numerous curves in 
-ERMS that are not in RisktRAC - which we are working with you to resolve.
+Craig,
 
-The procedure to set up a new book in RisktRAC is as follows:
-
-Trader/risk management determines new book is needed
-New book request form (for RisktRAC) is completed by risk management
-New book request form is forwarded to Risk Analysis and Reporting
-Risk Analysis and Reporting sets up book in RisktRAC
-Risk Analysis and Reporting forwards request to ERMS administrator and global 
-counterparty group to request that book is set up in valuation and 
-counterparty systems
-Once all groups have completed their individual set ups, a final e-mail is 
-sent to personnel on the "books list" and the book administrator in the risk 
-management department who requested the book
-
-It is important that there is a one to one link between the ERMS and RisktRAC 
-books, or not all positions will be captured in RisktRAC (two commodities per 
-ERMS book does not flow properly into RisktRAC).
-
-The above two processes have formally existed for a number of months.  
-Additionally, we are formalizing the procedure for changing portfolio 
-hierarchies.  The procedure now is:
-
-Risk management is responsible for requesting all portfolio hierarchy 
-changes.  Previously, changes could be made through a request by Risk 
-Analysis and Reporting or RAC.  These two groups are no longer allowed to 
-submit change requests.  All requests must come through risk management.
-Risk management completes a request, including the reason for the requested 
-change in structure
-Risk management forwards the request to Risk Analysis and Reporting
-Risk Analysis and Reporting makes the change and notifies risk management 
-that the change has been made.
-
-If you have any questions, comments or concerns, please call: me X39123, 
-Chris Abel X33012, Burton McIntyre X57197, or Susan Trevino X31462.
+Just wanted to drop you a quick note and thank you again for taking the time to meet with me on Thursday.  I know your schedule has been busy of late, but I very much appreciated having the chance to speak with you regarding Cinergy and the Cincinnati area.  The types of roles available with the company at present struck me as both exciting and promising opportunities.  Good luck in the continued efforts to move the company in the desired direction and I look forward to speaking with you in the future.
 
 Thanks,
+Susan
 
-Shona
+DeShonda,
 
-Jeremy,
+I had some difficulty replying to the parking & transportation email and just wanted to make sure that you received my request for a space in the new parking garage.
 
-I set up these new curves this morning and need them added to Tagg
+Thanks,
+Susan M. Scott
 
- NGI-MOJAVE
- GDP-MOJAVE
- GDP-PGE/TOPOCK
+Just got to work...I know, it's ridiculous.  Anyway, just let me know if you can break for lunch...if so I can meet you in your building and we can hit the food court.  Lunch can easily be accomplished in 30 mins if you're crunched for time.
 
-Call me if you have any questions.  Thanks as always for your help.
+sue
 
-DG    3-9573
+hey sue- am at work rt now, and am not sure about plans for lunch, much less bathroom brakes.  evryone is friendly, and things are actually quite slow, so haven't has the chance to make major mistake yet.....will keep you posted on schedule....
+e
+ps- drive in was ridiculously easy- forgot that 1/2 the world is on spring brake!
 
-Dawn C Kenne
-12/07/2000 08:51 AM
-Attached is a list of the traders with access to trade physical products.  As 
-we discussed yesterday, please provide the correct tagg books for price, 
-basis and index corresponding to the appropriate trader.  Is there any way to 
-get this back by lunch?  We have a meeting set up with Tagg IT and need this 
-information.
+Send and receive Hotmail on your mobile device: Click Here 
 
-Let me know if you need any further information.  Thanks again for all of 
-your help. 
+hey denver,
 
-Dawn
-3-9353
+let me know if this email reaches you.  i was trying to figure out your yahoo messenger name.
 
-Your phone is not going to voicemail so I can't leave a message.
+susan
 
-DG    3-9573
+sounds good...i'll just hit the cafeteria here...good luck w/ the typing.
+
+ok- so am not really sure when am going to be able to leave.  have just been handed huge thing to type, and you can guess my speed.  prob best if you go on w/o me.  maybe can meet up for quick happy hour drink later.  let's play by ear...
+e
+
+Send and receive Hotmail on your mobile device: Click Here 
+
+btw....how's the rash?
+
+i've lost my link to NYMEXINFO.COM
+
+mine's still plugging away 
+
+stupid yahoo msg  went down
+
+i've lost my link to NYMEXINFO.COM
+
+i'm so bored it's painful
+
+what's the deal w/ post work activities?
+
+Hi Herb,
+
+Tim Bowler had actually given me your name and email address a little while back and thought it would be a good idea for me to drop you a line.  I have been working with Tim for a couple weeks at Enron and, upon learning that I was in the midst of job hunting, he suggested I contact you.  For the last year I served as an assistant trader on the West Natural Gas Desk (Wholesale).  For various reasons I chose to decline an offer in February with the newly formed UBSW Energy and am currently still working for Enron.  I'm attaching a copy of my resume to give you a better idea of my background and experience.  If you know of any opportunities that seem like possible "good fits" I would very much appreciate hearing about them.
+
+ 
+
+Thank you,
+Susan Scott
+713-775-6472
+
+are you anti-MSN....because that one works pretty consistently
+
+i join your anger
+
+I would like to be placed in the new garage.
+
+Thanks,
+Susan M. Scott
+x31455
+
+Parking & Transportation@ENRON
+03/28/2001 04:07 PM
+Sent by:=09DeShonda Hamilton@ENRON
+The Enron Center garage will be opening very soon.

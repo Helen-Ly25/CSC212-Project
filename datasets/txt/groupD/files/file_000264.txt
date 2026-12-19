@@ -1,74 +1,70 @@
-4. Occasionally, executing a maneuver such as a left
-turn would cause
-your
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-car to shut down and refuse to restart, in which case
-you would have to
-reinstall the engine.
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-5. Only one person at a time could use the car unless
-you bought
-"CarNT,"
-but then you would have to buy more seats.
+Regards,
+Tim
 
-6. Macintosh would make a car that was powered by the
-sun, was
-reliable,
-five times as fast and twice as easy to drive- but
-would run on only
-five percent of the roads.
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
-7. The oil, water temperature, and alternator warning
-lights would all
-be replaced by a single "General Protection Fault"
-warning light.
+Thanks,
+-John Anderson
 
-8. New seats would force everyone to have the same
-sized butt.
+For Monday -
 
-9. The airbag system would ask "are you sure" before
-deploying.
+STNW is 35 mw short off peak @ Mid-Columbia. 
 
-10. Occasionally, for no reason whatsoever, your car
-would lock you out
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
 
-and refuse to let you in until you simultaneously
-lifted the door
-handle, turned the key and grabbed hold of the radio
-antenna.
+Thanks,
+Kate
 
-11. GM would require all car buyers to also purchase a
-deluxe set of
-Rand McNally road maps (now a GM subsidiary), even
-though attempting to
-delete this option would immediately cause the car's
-performance to
-diminish by 50% or more.
+ 
+ 
 
-12. Every time GM introduced a new car, car buyers
-would have to learn
-to drive all over again because none of the controls
-would operate in
-the same manner as the old car.
+ 
 
-13. You'd have to press the "Start" button to turn the
-engine off.
+Hey..
 
-Moreover, GM would become a target for investigation
-by the Justice
-Dept.
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
 
-__________________________________________________
-Do You Yahoo!?
-Send instant messages & get email alerts with Yahoo! Messenger.
-http://im.yahoo.com/
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
 
-________________________________________________________________
-YOU'RE PAYING TOO MUCH FOR THE INTERNET!
-Juno now offers FREE Internet Access!
-Try it today - there's no risk!  For your FREE software, visit:
-http://dl.www.juno.com/get/tagj.
+Could you please make sure to charge EES with the congestion charges and not RT.
 
-Please call this person and let them know I am not going.
-	YNoguchi@milbank.com
-	09/27/2000 09:35 PM
+Thanks.
+Geir
+
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
+
+GEIR
+
+Three things to be aware of for MONDAY:
+
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
+
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
+
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

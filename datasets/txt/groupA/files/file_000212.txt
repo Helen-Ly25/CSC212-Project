@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>1022</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/21/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/21/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/21/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/21/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/21/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/21/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/21/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/21/2000 01:00:00 PM-06/21/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Sahara testing</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Here is final presentation.  I worked with Fred and Stephen this morning to 
+make final changes.  --Sally 
+All,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>1023</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/22/2000 07:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>06/22/2000 07:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/22/2000 07:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/22/2000 07:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/22/2000 07:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>06/22/2000 08:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/22/2000 08:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>06/22/2000 07:00:00 AM-06/22/2000 08:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Put in deals for tomorrow</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Attached is the back office services presentation for the originators.   
+Should be in semi-final form.  If you have any comments, please get with me 
+as soon as time permits.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>1024</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/22/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>06/22/2000 08:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/22/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/22/2000 08:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/22/2000 08:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>06/22/2000 09:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/22/2000 09:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>06/22/2000 08:00:00 AM-06/22/2000 09:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Reviews</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Thanks,
+
+Fred
+5-9323
+
+Thanks for following up on this.  We will incorporate you numbers for offices 
+and spots in the Tower.  
+
+The people who need offices in the tower of the new building are: 
+
+Scott Earnest
+Michelle Bruce 
+Todd Hall
+Kevin Sweeney
+Sheila Glover
+
+The following people can share an office:
+
+Mark Leskowitz
+Jeff Sorenson
+Clare Carrington
+Laurel Adams
+Theresa Brogan 
+
+We would also like to have 75 spaces in the tower for the settlements and 
+confirmations people.
+
+Please let me know if you have any additional questions.
+
+Thanks,
+Laurel
+
+I am taking Good Friday as my discretionary holiday for the year.  I will be 
+in Austin with my daughter for her official tour and info session at UT, plus 
+a look at dorms.  Patti will have numbers where I can be reached in Austin.  
+
+We are making final changes to the orig presentation today - I will be 
+reviewing those tomorrow in Austin.  I am e:mailing you a current draft 
+version, although it does not yet reflect all of the changes needed.  I am 
+still trying to eliminate some pages to make it more a more manageable size.  
+I have taken the work that Rahil and Fred have done on the services and have 
+made that into an appendix - nice work, but way too much detail for a 
+presentation.  
+
+Memo on floor meetings, plus my reply to Greg and Philippe.  
+
+The floors chosen for these meetings appear to be geared to the IT teams.  
+Between my operations teams dedicated to EA, EGM and EIM, I have roughly 500 
+employees in the Enron building.  Do you want all of them to choose one of 
+the floors noted in your e-mail message, or would it be better to schedule 
+one or two floor meetings in locations that more easily incorporate this 
+segment of Net Works?  I have noted below the approximate number of employees 
+per floor (including only those floors with a significant number of 
+operations employees):  
+
+  29th Floor (trading) 67 employees  EGM risk, vol. mgmt., confirms, 
+settlements and EIM risk 
+
+  30th Floor (trading) 35 employees  EGM risk, confirms, settlements (various 
+products) 
+
+  31st Floor (trading) 52  employees  Power risk, confirms, vol. mgnt., 
+settlements and DPR           and MPR teams
+  
+  32nd Floor (trading) 117 employees  Gas risk, logistics (all regions), 
+operational analysis

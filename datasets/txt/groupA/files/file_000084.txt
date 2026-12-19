@@ -1,75 +1,75 @@
-I've made a change to a LTNW deal, per Mike Driscoll and John Malowney, 
-because it was entered against the wrong index yesterday. Cara asked me to 
-e-mail you with the specifics for any scheduling adjustments that need to be 
-made. And here they are -
+We expect to have these rolled out this week.
 
-563929 - KILLED
+Doug
 
-476578 - Legs 4, 5, and 6 added to extend deal through April
+John Nowlan is concerned that this var number isn't right.  According to 
+john, the group significantly reduced postions (on the whole).  What about 
+the forward forward vol?  Have we looked at that?  My instinct is that 
+something is not accurate with this var number today if you look at the 
+resulting position as of Friday evening's postion report.  I'd like someone 
+to be dedicated to the crude and products group full time who can help us 
+with "what if" scenarios throughout the trading day, and who can work with 
+Pavel on the crude desk on the forward forward vol issue.  Also, I'd like to 
+isolate first gas holdings since that is taking up approx 2 million in var 
+each day.  
 
-Because this is an index-forward deal, it needed to be entered against the 
-on-peak, off-peak, and Sunday indices, which explains the three new legs. Let 
-me know if you have any questions.
+Jeff
 
-Kate
+Risk Ops. had problems loading the ERAC crude options spreadsheet  and VaR 
+had to be recalc. twice to confirm the $12.7MM violation.  Furthermore, we 
+had to scrub and confirm all positions with risk ops. before limits report 
+can be published.    
 
-You're right - Mike Driscoll entered this incorrectly, so I killed deal 
-563929 and simply added three new legs to the existing deal they were trying 
-to extend. Deal number 476578 now has legs 4, 5, and 6 to extend the deal 
-under the same terms through April. Please let me know if this doesn't show 
-up correctly for some reason.
+Christian
 
-Thanks,
-Kate
+Jeffrey A Shankman@ECT
+10/23/2000 03:27 PM
+Why did I not get this until 12:41?
 
    
 	
 	
 
-I have a question about how this deal is entered.  It is a 24 hour deal 
-against an index.  Shouldn't it be split out and priced against the 
-individual on peak, off peak and Sunday index?
+Hi Lea, 
 
-Thanks!
+What are you thinking about with Jeff (Koons)?  
 
-Please note a change in EES reported load volume on 3/31, HE 6, SP-15. The 
-volume was incorrectly copied into the worksheet, but all EnPower deals 
-reflect the correct number. Also, the sheets for 3/30 and 3/31 now show those 
-respective dates at the top of the page. Please let me know if there are any 
-questions.
+Jeff
 
-Following are the terms under which I ran the Forward Obligation report and 
-received this message:
+FYI.  I sent this monday 4pm if you hear any rumblings.  Jeff
+	
+	
 
-General SQL error.
-ORA-00907: missing right parenthesis.
+It seems to me we are in the middle of no man's land with respect to the 
+following:  Opec production speculation, Mid east crisis and renewed 
+tensions, US elections and what looks like a slowing economy  (?),  and no 
+real weather anywhere in the world.  I think it would be most prudent to play 
+the markets from a very flat price position and try to day trade more 
+aggressively.  I have no intentions of outguessing Mr. Greenspan, the US. 
+electorate, the Opec ministers and their new important roles, The Israeli and 
+Palestinian leaders, and somewhat importantly, Mother Nature.  Given that, 
+and that we cannot afford to lose any more money, and that Var seems to be a 
+problem, let's be as flat as possible. I'm ok with spread risk  (not front to 
+backs, but commodity spreads).  
 
-Terms:
+The morning meetings are not inspiring, and I don't have a real feel for 
+everyone's passion with respect to the markets.  As such, I'd like to ask 
+John N. to run the morning meetings on Mon. and Wed.  
 
-Let me know what you find. Thanks!
+Thanks.   Jeff
 
-Kate
+It seems to me we are in the middle of no man's land with respect to the 
+following:  Opec production speculation, Mid east crisis and renewed 
+tensions, US elections and what looks like a slowing economy  (?),  and no 
+real weather anywhere in the world.  I think it would be most prudent to play 
+the markets from a very flat price position and try to day trade more 
+aggressively.  I have no intentions of outguessing Mr. Greenspan, the US. 
+electorate, the Opec ministers and their new important roles, The Israeli and 
+Palestinian leaders, and somewhat importantly, Mother Nature.  Given that, 
+and that we cannot afford to lose any more money, and that Var seems to be a 
+problem, let's be as flat as possible. I'm ok with spread risk  (not front to 
+backs, but commodity spreads).  
 
-These are all West Services deals, and our services traders - Les Rawson and 
-Stan Cocke - prefer to confirm their own deals with counterparties. So these 
-should not be confirmed. Kim Hundl and I have been working on long lists of 
-deals that went in to be confirmed and we've since gone in and changed them. 
-Services, Real Time, and EES trades are among those. If you'd like, you can 
-talk to her about what we decided to confirm and not confirm, or you can give 
-me a call at (503) 464-7486.
-
-Thanks for checking!
-Kate
-
-Hello Kate,
-
-I saw  the following deals show up as not to be confirmed, but wanted to 
-double check with you to make sure that they should not be confirmed.
-
-They are all Stanley Cocke deals :
-
-564959 Delano
-564981 Atlantic Richfield
-564983 Sierra Power
-564999 Wheelabrator Martell
-565001 Whellabrator Shasta
+The morning meetings are not inspiring, and I don't have a real feel for 
+everyone's passion with respect to the markets.  As such, I'd like to ask 
+John N. to run the morning meetings on Mon. and Wed.

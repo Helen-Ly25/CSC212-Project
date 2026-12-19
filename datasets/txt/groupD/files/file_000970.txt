@@ -1,79 +1,75 @@
-The conference call will be held on Monday, October 29, 2001 at 3 p.m.
-Please use the following to dial in to the conference call:
+OTMP           2300     131   36.0
+ STD  NOV01    2600     512   33.7    2620
+OTMC           3200      90   34.2
 
-     Dial In Number (800) 403-1026
-     Participant Code # 286371 (participants to punch in code as prompted
-by system)
+OTMP           2250     131   35.3
+ STD  DEC01    2600     527   32.6    2597
+OTMC           3200      94   33.3
 
-If several parties are unable to call in on Monday, October 29, 2001, we
-can discuss having an additional meet and confer conference call later in
-the week as well.
+OTMP           2200     130   34.9
+ STD  JAN02    2600     570   33.5    2574
+OTMC           3000     139   32.9
 
-Jennifer M. Tsao
-Senior Attorney
-Southern California Edison
-G.O. 1, Room 345
-phone:  626-302-6819
-fax:  626-302-2050
+OTMP           2200     140   33.7
+ STD  FEB02    2550     535   30.3    2551
 
-Hi.  You guys gloating over the fact that the Yankees are getting CRUSHED by the D-Backs?  Hope you're both well.
- 
-Best,
-Jeff
+OTMP           2100     148   31.5
+ STD  JUN02    2450     560   28.6    2456
+OTMC           3300      84   30.4
 
-Assuming you've seen this.  But just in case, here it is.  Fairly interesting.
+OTMP           2000     163   28.7
+ STD  DEC02    2350     612   27.9    2328
+OTMC           3000     115   27.4
 
-Best,
-Jeff
+OTMP           1900     174   25.1
+ STD  DEC03    2250     628   24.9    2198
 
-Enclosed please find "MOTION OF PACIFIC GAS AND ELECTRIC COMPANY TO POSTPONE
-COMMISSION CONSIDERATION OF DWR-RELATED DRAFT DECISIONS IN LIGHT OF NEW
-INFORMATION FROM STATE TREASURER" filed today by Pacific Gas and Electric
-Company.  Hard copies are being mailed to all parties on the official
-service list for this matter today also.  Appendix A is only available in
-hard copy.
+   S.C.S. Straddle Report for HO as of 3/19/2001
+                      Option         Future
+      Month  Strike     Set    Vol     Set
+ STD  APR01    7000     368   41.8    7038
+OTMC           7400      80   47.4
 
- <<DWRdeferral9-14elec.doc>> 
+ STD  MAY01    7000     645   35.9    6885
+OTMC           7500     128   38.4
 
-Martie Way for
-Christopher J. Warner
-Pacific Gas and Electric Company
-P.O. Box 7442
-San Francisco, CA  94105
-Tele:  (415) 973-6695
-Fax:  (415) 972-5220
-Email:  cjw5@pge.com 
+ STD  JUN01    7000     816   34.2    6870
+OTMC           7700     134   34.2
 
-There will be 3 vans downstairs on Thursday, Dec. 14 that will be 
-transporting sponsors every 15-20 minutes starting at 10am.  We should try to 
-be there at least 30 minues before our 1st break (11:39), so let's try to 
-leave around 11am-ish?  
+OTMP           6800     425   33.9
+ STD  JUL01    6900     988   34.1    6910
+OTMC           8000     188   37.4
 
-Nicole 
+OTMP           6800     462   33.6
+ STD  AUG01    7000    1105   33.9    6965
+OTMC           8200     209   36.4
 
-Davette, 
-Greeting to you in the name of my Lord and Savior Jesus!  This is the letter 
-that I spoke of that  was sent to me this morning from one of the ladies at 
-my church.  She also forwarded this message to several other women outside of 
-our church.  I want you to read it because I believe that it will encourage 
-you to trust God if you are not and hold tight if you are because the 
-effectual fervent prayers of the righteous do avail much.  Like I breifly 
-stated earlier, I will have my prayer ministry group pray for you tonight and 
-we will keep on praying for you until I hear you tell me ALL is well.  We try 
-to meet every Monday night to pray over special prayer request that we have 
-received along with praying for the needs our families, friends, church, 
-government and even our enemies.  Our meeting start at 7pm but we really 
-don't get started praying until 8pm so if you want to touch and agree with us 
-around that time that would be great.  We're all in this together if you hurt 
-we hurt. : )
+OTMP           6600     409   33.9
+ STD  SEP01    7000    1236   33.9    7040
+OTMC           8900     184   37.8
 
-I am writing to each of you because I need you to be in prayer with me
-this week.
+OTMP           6600     431   33.9
+ STD  OCT01    7100    1348   33.9    7110
+OTMC           8800     251   37.3
 
-For the past two months, I have been going to the doctor, because of a
-lump I found
-under my arm.  As a result of that I have had to have a mammogram and an
-ultrasound of
-my breast.  Both test came back abnormal and  I am seeing a specialist
-this week to
-determine if I need to have a biopsy or not.
+   S.C.S. Straddle Report for HU as of 3/19/2001
+                      Option         Future
+      Month  Strike     Set    Vol     Set
+OTMP           8400      97   42.6
+ STD  APR01    8700     467   42.7    8743
+OTMC           9200      84   44.3
+
+   S.C.S. Straddle Report for NG as of 3/19/2001
+                      Option         Future
+      Month  Strike     Set    Vol     Set
+OTMP           4750      46   47.8
+ STD  APR01    5000     305   48.4    5035
+OTMC           5250      76   50.1
+
+OTMP           4600     122   48.1
+ STD  MAY01    5050     612   47.0    5062
+OTMC           5750      95   47.9
+
+OTMP           4550     178   47.5
+ STD  JUN01    5100     802   46.3    5092
+OTMC           5950     147   48.0

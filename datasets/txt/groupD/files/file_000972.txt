@@ -1,77 +1,82 @@
-Dad/Eldon is going to get some Acacia Chardonnay for $5 per bottle.  We had 
-some at Hopkins last night and it was really very good.  It is unlabeled 
-but it is Acacia chard.  I know you don't drink a lot of white wine - but 
-you might want some around.  Let us know - he needs to order it before he 
-goes and he is going to try to go tomorrow. 
+The Research Group offered  several one-day seminars on real options
+and applications to the energy industry. We still have a few binders with
+the presentation materials available if you are interested.
+We plan to repeat the seminar sometimes in the fall.
+The first part of the seminar (about 4 hours in the morning) covers general 
+concept of real options
+and their applicability to the energy business.
+The second, more technical afternoon session, covers stochastic processes used
+to model price uncertainty in the energy markets and specific case
+studies (valuation of natural gas storage facilities and of peaking gas-fired 
+power plants).
 
-Cameron - I need a few days to make any arrangements you want me to do in 
-Italy - so please let me know. 
+The real options approach has been developed specifically to address the 
+problem of making
+investment decisions under uncertainty. Nobody in this field claims that this 
+is a
+perfect tool, but it represents a significant progress compared to other 
+techniques developed
+earlier.
 
-I will be out of the office the rest of the day.  Home around 6 or 7. 
+Discounted cash flow analysis that tries to incorporate uncertainty through
+analysis of several, in most cases, arbitrary scenarios (most likely, 
+optimistic,
+pessimistic). These scenarios don't identify explicitly the risk drivers
+and don't specify the future proactive management decisions.
 
-Nancy 
-(707) 251-4870 (phone) 
-(707) 265-5446 (fax) 
-"Plus je bois, mieux je chante" 
+The real, option approach is very powerful because it allows to (1) capture
+uncertainty in an explicit way and  (2) to design investment projects that
+allow to exploit future positive developments and reduce future exposures to 
+downside risk.
+This approach allows also create a link between investment decisions and 
+future
+operational decisions. Forward-looking investment decisions create options 
+that are exercised
+in the future through active management of a project.
 
-Tim:  I've worked hard with these guys to try to make this conference the 
-best that it could be, but it ain't quite there.  So I'd rather keep our 
-powder dry and use Skilling at another time.  Not top-shelf enough in my 
-view.  If you want to discuss further let me know.
+The real options technology relies heavily on advanced statistical tools to 
+come
+up with the representation of future possible states of the world. The real 
+challenge is
+to use these tools in a sensible way. I have seen in my career (almost 30 
+years
+of applying mathematical tools to business and economic problems) many quants 
+armed with 
+powerful computers who reminded me of monkeys armed with hammers. The 
+challenge is not
+to run mechanically  thousands of simulations based on arbitrary assumptions
+but to translate in a  creative   way the insights of people who understand 
+specific  businesses
+into parsimonious quantitative models. It is especially critical to 
+stress-test the assumptions
+of any model and to ask the question if the outcome of a model depends 
+critically on any set of assumptions.
+If this is the case one should use common sense to examine the underlying 
+assumptions.
+I remember that in the early eighties quite a few models simulated the 
+dynamics of oil prices,
+but all the stochastic scenarios represented fluctuations around a very 
+optimistic  upward trend.
+One would have been better off stepping back and asking a simple question 
+what Economics 101
+teaches about cartels and the dynamics of supply and demand.
 
-Also, one question:
+   
 
-Is the BEEP stack the constrained supply curve post-adjustment bids?  I have 
-that right?
+Good news!  There is already a question waiting for your July 12 eSpeak 
+session.  I have pasted it below, although you don't have to respond until 
+the actual event.  Don't forget to send a bulleted list of discussion topics 
+if you would still like us to advertise the event on the elevator screens.
 
-If you have any questions, don't hesitate.
+Thanks.
 
-Hey, no problem.  I'll call Badeer.
+- er
 
-	Tim Belden@ECT
-	10/05/2000 01:02 PM
-		 
-I didn't mean to send that last e-mail to Steve.  Whoops.
-
-Steve:  Let me know if you'd like to discuss.  I like Tim's idea re: maybe 
-you should take the slot.   But in my view definitely not Skilling.  I think 
-you saw my thoughts about this conference in a previous email exchange with 
-Schroeder re: Littlechild.  
-
-Also, they're breaking my arms and legs about sponsoring ($3-5K range).  I 
-had a thought that maybe EBS could stream the conference as an in-kind 
-contribution---the PR that EBS gets out of streaming might outweigh the cost 
-of providing gratis.  I had only raised it as a thought, though, and am 
-surprised to see it turn up in print.  
-
-Tim and I had both had Lee as a professor and I've been talking him about 
-this conference alot and have no problem delivering whatever the news is.  In 
-fact, I had already told them that they shouldn't count on us for this one 
-but that we're always interested in working together.
-
-Best,
-Jeff
-
-	Tim Belden@ECT
-	10/05/2000 01:00 PM
-		 
-Jeff, I sent this e-mail to Kean last night.  I am fine with your 
-recommendation for Skilling to pass on this event.  Do you want to deliver 
-the news to Lee.  Do we want to offer you, Steve Kean, or me as an 
-alternative?  Personally, I would like to attend but don't have much interest 
-in speaking (assuming that they would allow low lifes like you or me to 
-speak).  Your call on all of this.  Call bob Badeer with questions about the 
-BEEP as I am heading out of town in a couple of hours.
-
-Tim:  I've worked hard with these guys to try to make this conference the 
-best that it could be, but it ain't quite there.  So I'd rather keep our 
-powder dry and use Skilling at another time.  Not top-shelf enough in my 
-view.  If you want to discuss further let me know.
-
-Also, one question:
-
-Is the BEEP stack the constrained supply curve post-adjustment bids?  I have 
-that right?
-I just received this e-mail from a former professor of mine at Berekely.  
-Dasovich knows more about this than I do, so you should definitely talk to 
-him.  Do you think that this is something that Skilling should attend?
+submitted by breineck
+I was doing some reading about the application of real options in the 
+evaluation of non-financial assets. Would you recommend any texts or articles 
+for a 
+more in-depth study of this area? Is quantification of risk or uncertainty 
+the major challenge in using this concept? Can statistical tools be used with 
+this to do 
+a sort of sensitivity analysis?

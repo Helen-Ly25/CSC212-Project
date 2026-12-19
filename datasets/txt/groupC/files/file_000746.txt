@@ -1,74 +1,75 @@
-I'm looking at your transcript and you've already completed 30 
-units.  You're taking 7 units this semester for a total of 37 units.  You 
-need 40 units to graduate.
+This information addresses a number of concerns that have been raised by our shareholders and the SEC.  As our Board's new Special Committee continues its review of various matters, we will continue to cooperate fully with the SEC in its investigation, and we will continue to respond to investor requests so that they can evaluate, appreciate and appropriately value the strength of our core businesses.  
 
-You may want to consider adding a 3-unit this semester.  Or next semester 3 
-units will cost about half, $6000.  4 or more units full price.  Just let 
-me know if you want to add another class, but you may not have the time!
+Restatement of Earnings
 
-Just ask at our front desk, and we'll make you a copy of your latest 
-transcript.
+Based on information that we have recently obtained, Enron and its auditors determined that certain off-balance sheet entities should have been included in Enron's consolidated financial statements pursuant to generally accepted accounting principles.  As a result, Enron will restate its financial statements from 1997 to 2000 and for the first and second quarters of 2001.  These restatements have no material effect on Enron's current financial position.  Here are some details included in the filing:
 
-You can go to the Deals class tonight, even though you're #17 on the 
-waiting list.  I'll update the status on Friday.  You may want to have a 
-back-up!
+Net income for each period will be impacted by the retroactive consolidation of Joint Energy Development Investments (JEDI) and Chewco beginning in November 1997, the consolidation of an LJM1 subsidiary for 1999 and 2000 and prior year proposed audit adjustments.  Enron's current assessment indicates that the restatement will include:
 
-See you,
-TJ
+	-- a reduction of approximately $96 million in 1997
+	-- a reduction of approximately $113 million in 1998
+	-- a reduction of approximately $250 million in 1999 
+	-- a reduction of approximately $132 million in 2000
+	-- an increase of approximately $17 million for the first quarter of 2001 
+	-- an increase of approximately $5 million for the second quarter of 2001
+	-- a reduction of $17 million for the third quarter of 2001.  
 
-At 11:17 AM 8/23/01 -0500, you wrote:
->Greetings.  Thanks for the welcome back.
->
->Couple things:
->
->1) how many units do I need to graduate?
->2) where can I go (other than scrounge up the pieces of paper I receive
->in the mail at the end of every semester) to find out how many units
->I've thus far accumulated?
->
->Finally, I notice that you mentioned that Shelansky's class is full up,
->even the waiting the list. Would I be ejected from the program if I
->nonetheless tried to get in?
->
->Look forward to seeing you soon.
->
->Best,
->Jeff
->
->-----Original Message-----
+The consolidation of JEDI and Chewco also will increase Enron's debt by approximately $711 million in 1997, $561 million in 1998, $685 million in 1999 and $628 million in 2000.
 
-See SB 85, below.
+The restatement will have no material impact on Enron's reported earnings for the nine-month period ending September 2001.
 
-Best,
-Jeff
+You can obtain more detailed information on the items described above by accessing the Form 8-K filing at <http://www.enron.com/corp/sec/>.
 
-The Assembly Appropriations Committee is scheduled to meet tomorrow to take
-up SBX2 78.  The bill may be taken up by the full Assembly after that,
-however, that decision has not been made because several Legislators have
-indicated that they may not be in Sacramento tomorrow.
+We will continue to review our strategic, operational and financial position, and we will continue to keep you updated on any developments.
 
-The Assembly Revenue and Taxation Committee is going to meet sometime today
-off the floor to take up SBX2 1 (Soto/Scott) which would establish a
-windfall profits tax.  Additional amendments will be taken that will make
-the tax effective on January 1, 2002, define exempt wholesale generator,
-marketer, broker, and aggregator, by referencing their PUC definitions, and
-exempt QFs.
+I don't have any problems with this.
 
-The Assembly Energy, Costs and Availability Committee will meet upon
-adjournment of session today to take up SBX2 39, which would give the CPUC
-regulatory authority over non-IOU generation facilities, for
-reconsideration.  The bill failed passage during its prior hearing.
+D
 
-The Assembly Energy, Costs and Availability Committee is scheduled to take
-up the following bills on September 4 at 1:30 p.m.:
+   
 
-SBX2 85 (Burton) - This bill would prevent the CPUC, upon termination of the
-10 percent rate reduction for residential and small commercial customers set
-forth in subdivision (a) of Section
-368, from subjecting those residential and small commercial customers to any
-rate increases or future rate obligations solely as a result of the
-termination of the 10 percent rate reduction.
+I don't see a problem with this.......Does anyone else have any concerns???
 
-SBX2 18 (Burton) - This bill would establish a dedicated rate component.
+George Grant
+04/04/2001 02:39 PM
+Normally we inactivate old deals on the first Sunday of the month that lies closest to the 10th.
+The job takes a long time and is run over the weekend. This Sunday (the 8th) we will inactivate
+all the March deals. This is done to reduce the volume of deals in Sitara so that performance
+(speed & stability) can be enhanced. The only application that this really affects is Position Manager.
+Our IT department has asked if they can do this for all the April deals on May 6th next month.
 
-Thanks for the info.  No issues at my end.
+Any concerns, please call the Sitara Hotline 853-7049
+
+Thanks
+GG
+
+<Embedded StdOleLink>
+
+Rita, 
+
+I began digging further into how this was scheduled yesterday.  It does not look very good.  I will re-work it today and let you know when I'm done.
+
+D
+
+Because the payback was done for October 2001, we can't do it in POPS so we will have to make manual entries to clear the imbalance from the books and show the sale from HPL to ENA.
+
+Rita, 
+What time frame do intend to do this in?  I believe this contract is no longer effective after May 31, so if it is in October you will have to reactivate the transport contract so you can book it in POPS. 
+HC 
+
+AC, 
+
+Are you still there?
+
+D
+
+Done.
+
+Michael,
+Can you back date deals 83347 and 83905  to start 6/1/99 through  12/31/99 for the Black Marlin meter.   The meters are on the deals for 1/1/2001 through 5/31/01, but I need to book ua4 back to 6/1/99?
+
+Mike, 
+
+I very much appreciate what you have done for our desk.  Let me look into the promotions within and out of the analyst program.  I want to take the best option possible.
+
+D

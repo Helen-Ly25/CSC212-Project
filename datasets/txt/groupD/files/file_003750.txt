@@ -1,76 +1,75 @@
-I am really sorry to hear about your brother's child.  I hope everything with 
-you and your family is as well as it can be right now.  I will say a prayer 
-for yall.
+Justin
 
-I am doing good.  Staying busy with work as you suggested.  Actually we 
-closed our big deal last Thursday.  That will allow my hours to become 
-somewhat more normal in the near future.  They are planning a trip to reward 
-those who worked so hard on this deal.  Guess where? Cabo.
+Everyone -
 
-Went to Austin this past weekend to watch my beloved Longhorns play.  They 
-won, fortunately.  It was good to see some old friends and hang out.   I 
-wouldn't mind moving back to Austin, but the jobs there just don't pay as 
-much as in Houston.  Everyone wants to stay in Austin after school, so they 
-can lowball you on the cash.
+Our hedge fund group needs clarification on the issue of doing Brent and other European product deals w/ our hedge fund counterparties and booking them back to ENA, the entity with which all the funds have ISDAs. We just did two WTI/Brent crude oil spreads today, one w/ very large volume, and expect to be doing more such deals. 
 
-Looking forward to the pictures.  Need to refresh my memory of Cabo.  Take 
-care and talk to you later.
+This is more than just a legal issue; it's going to impact credit and our strategy to get the funds trading on EOL as well.
 
-	"Karry Howton" <howton.k@ghc.org>
-	09/22/2000 05:19 PM
-		 
-Hi Gerald,
+As we understand it, the main legal issue is that all the funds have an ISDA only w/ ENA and not w/ ECTRIC, so they (and I assume we) want all deals and legal exposure to be w/ ENA. To satisfy both parties' desires, all European product deals must be booked from ECTRIC to ENA. Sara, from speaking to you and from Justin's response below, it seems to me that the only legal hurdle we, the funds, and our traders might face is if no trader w/ ENA in Houston okays w/ the counterparty on ENA's behalf. However, there seem to be 2 other solutions (a netting agreement and novating) that get around this. As Sara knows, dealing on legal agreements w/ the funds can be onerous and time-consuming; negotiating more paperwork is not a viable option.
 
-I am still here!  Sorry for not getting back to you sooner.....  My brother's 
-baby passed away from SID's the week I got back from Cabo and so we have been 
-dealing with the funeral and all of the emotions that go with losing 
-someone.  I think the whole ordeal is harder when it is a baby.... So 
-needless to say I have been out of the office way too much and I am so very 
-much behind!
+From the credit side, as we understand it, the issue w/ not back-to-backing the trades w/ ENA is that the credit exposure will not be aggregated to the funds' net position in Houston and, therefore, not monitored. In other words, any exposure not sitting w/ ENA will be invisible to credit. so daily margining, etc. will  be incorrect. 
 
-Good news!  I have some pictures that I will be sending to you next week!  
-That way you will not be able to forget what I look like.... I keep 
-forgetting them in my truck but I will make it a priority to send them to you 
-by Tues.
+From the EnronOnline side, as we see it there are a couple of issues. EOL wants the funds to trade online; an increasing number of funds also want to trade online. However, they do not want to be restricted to trading products that are only US based. Also, they would like to see more arb spread products like a WTI/Brent crude oil spread online. If neither desire can be easily met b/c we need a separate ISDA w/ ECTRIC (which potentially means, as above, more onerous and time-consuming negotiation), then it will certainly be detrimental for volume and also foresake a certain momentum that we are gaining now. 
 
-How is everything going for you?  Keeping busy with work and hopefully your 
-social life?  I think that you are the type that works way too many hours!!   
-I am sure that one day you will balance everything out...
+The point has been raised that the funds could trade European products if credit in London cleared them and if they were willing then to accept the general terms and conditions that pop up on EOL. We can assure you that they will not accept this.
 
-Well it has been a full day ( I know it is only 3:00... ) and it is also 
-Friday so I am going to call it good and go home, take a nap and get up in a 
-couple of hours and head down to Seattle with Julie and Angie...
+These are the issues as we see them from the origination side. There may be other issues that we're missing from the sides that I've mentioned as well as the trading/back office side. 
+Regards,
+Russ
+ 
 
-Have a great weekend and I will talk to you Tuesday!
+This is what we have heard from Legal and Tax so far.  We're trying to get a list of couterparties that currently will not trade with ECTRIC and only with ENA.
 
-Take Care,
+i agree - assuming you follow janine's approach, then no adverse UK regulatory issues will ensue
 
-Dee
+justin
+I assume that these are financial transactions. The current approach is the right one in the circumstances - i.e trade between ECTRIC and ENA, trade between ENA and third party (eg Bank of America). It is important that the trader agreeing to the deal with the third party in the name of ENA is located in Houston (they cannot agree deals in the name of ENA when located in London).  The pricing should be such that ENA is compensated for taking the credit risk with respect to the third party but otherwise all the economics should be with ECTRIC. 
 
->>> <Gerald.Nemec@enron.com> 09/20/00 11:35AM >>>
-Are you still out there?  Sent you an email last week but didn't hear from
-you.  Just checking to see if you are still in Seattle or if you moved down
-to Cabo for good.
+To avoid booking the back to back trades, a possibility would be an agreement on netting to be entered into by ECTRIC, ENA and Bank of America if all parties can get comfortable with the legal position.
 
-A redlined version with my changes.  Let me know if you have any questions.
+Another alternative sometimes put forward is that ECTRIC does the deal with Bank of America, the contract is then novated from ECTRIC to ENA, and ENA enters into a back to back swap on the same financial terms with ECTRIC.
 
-Barbara,  I put hard copies of these documents in your chair.
+Note that we are currently working on a project to enter into financials through EFET LLC (arranged by EEFT) instead of ECTRIC (effective 1 November).
 
-	"Craig R. Carver" <CCarver@alfers-carver.com>
-	09/28/2000 04:19 PM
-		 
-Gerald:  Attached are the memo and draft letter we discussed this morning.
+Regards
+Janine
 
-I hope they are helpful.
+Hi
 
-Craig
+I am currently working in the London Risk group for Global Markets.
 
- <<Alternatives memo 9-28-00.doc>>  <<Drft Wildhorse ltr 9-28-00.doc>>
+At the moment we have a number of counterparties who do not want to transact with ECTRIC but would like to do deals only with ENA (e.g. Bank of America). As a result, if a London trader wants to carry out a trade with Bank of America, he will do an internal trade with a trader in Houston and then book a trade between the Houston trader (who trades under ENA) and Bank Of America. The trades are then confirmed from the Houston office.
 
- - Alternatives memo 9-28-00.doc
- - Drft Wildhorse ltr 9-28-00.doc
+We were wondering about a couple of things:
 
-Attached is a rough draft of a response letter to Wildhorse concerning the 
-nominations.  Barbara and I are still reviewing, so there will be some 
-further changes, but in the interest of time, I thought I would send this out 
-for everyone's review.
+Are there any tax/legal implications we should be aware of as a result of booking the trades as we do
+Is there a way to approach these counterparties to get them to trade with ECTRIC (as this currently creates a lot of paperwork and administration)?
+
+Thanks for your help
+Maya
+
+I can wait; just didn't want it to slip through the cracks.  Thanks.  Sara
+
+he is out until thursday due to death in the family. if urgent, let me know and I will reassign
+
+Hi, Rudwell.  Can you  please resond to me email.  Thanks.  Sara
+
+Rudwell:
+
+You are handling this counterparty from a credit perspective.  Rich Friedman from Global Markets has called to inquire about the status of this ISDA request.  Please refer to Lotus Notes to review the last action taken by Russell in February, 2001.  Please determine whether we can eliminate the Credit Support Annex from this agreement before we send another version.  You will note that this counterparty wants to rely entirely on the form used by Aron.  Russell has a copy of this agreement.
+
+Do you want to put this on the legal credit list for follow up? 
+
+Thanks.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Here it is.  I'm fairly certain that Annabel said the assignment was fine and we'd execute when we got the Securities Lending Agreement done.  SS
+
+Annabel:

@@ -1,76 +1,75 @@
-Please note that it is the intention of Enron to roll over all of the 
-tranches in the current Hawaii facility into this two year facility on the 
-closing date.  Accordingly, we have utilized the existing trust and merely 
-amended and restated the trust agreement (renaming the trust Hawaii II 
-125-0).  Because we are utilizing the same trust, I believe that we can roll 
-over the existing tranches with minimal paperwork - perhaps one omnibus 
-amendment for each series, setting forth the appropriate references to the 
-new Nov 15 documents.
+Some pipelines do not allow us to change counterparties after there is 
+feedback - I assume for the same reasons
+we had this rule - it used to blow up our old scheduling systems 
+(pre-UNIFY).  Some pipelines will require a new 
+deal and we will have to zero out the old deal.
 
-I will send Hawaii I 125-0 Facility documents, marked against the Hawaii 
-II125-0 Facility documents on or before Monday morning.
+Before you make the change - make sure the logistics person is aware - just 
+in case it causes problems with their
+pipeline.   Sorry - I don't know which pipes these are - you will have to ask 
+the UNIFY team.
 
-The attached documents are identified as follows:
+There is one rule still in place - you can change from ENA-IM East to ENA-IM 
+Market East - but not from 
+ENA-IM Texas to HPLC-IM HPLC - when changing business units - they must be 
+the same legal entity. 
+"Warning - not the same legal entity"
 
-Closing Checklist (266026)
-Second Amended and Restated Trust Agmt (265272)
-RADA (265275)
-Beneficial Interest Certificate (265276)
-Distribution Agreement (265277)
-Subscription Agreement (265278)
-Facility Agreement (265273)
-Form of Sale and Auction Agmt (266163)
-Form of Amended/Restated LLC of Asset LLC (266143)
-Form of Amended/Restated LLC of Transferor (266137) and
-Schedule to ISDA Master Agmt (265279)
+Also - beware of making contract and counterparty changes to Service deals 
+(Transport Capacity, Storage, Cash Out).
+Once the deal is invalidated - there are no rules.  Don't forget - the items 
+were locked down for a reason.
+ If you invalidate a service deal - and change the previously locked down 
+data that was validated - and someone used these
+deals in UNIFY - it is highly likely that the UNIFY deals and paths created 
+using these deals will get corrupted.  Always check 
+with someone from UNIFY to make sure no one used these deals for anything in 
+UNIFY.
 
-Muriel C. McFarling
-Andrews & Kurth L.L.P.
-1717 Main Street, Suite 3700
-Dallas, Texas 75201
-(214) 659-4461
-(214) 659-4784 (fax)
+With the release that was put out Tuesday evening, Deal Validation should be 
+able to change the counterparty on deals where the volume is something other 
+than expected (e.g. confirmed, nominated, scheduled, etc.).  
 
- - 266163.doc
- - 265273.doc
- - 265275.doc
- - 265276.doc
- - 265277.doc
- - 265278.doc
- - 265279.doc
- - 266026.doc
- - 266137.doc
- - 266143.doc
- - 265272.doc
+In addition, this release will also capture "near-time" the contract changes 
+that are made in global.  This means that need for server bounces will not be 
+necessary.
 
-Susan:  let's discuss this today.  SS
+ New/Changes to contracts will show up without having to get out of deal 
+manager.
+ New Counterparties, and new/changes to facilities will require getting out 
+of all active Sitara apps (except for launch pad).  
+  Once out of all apps, start a new app - the respective information that you 
+are looking for will appear.
 
-We have not received anything yet.  Carol Gravener is my new Duke contact for 
-this ISDA and I left a message today with her to see exactly when she sent it 
-out.  She is out of her office until Wednesday so, I may not receive a 
-response before then.
+I mention "near-time" because we are constrained by the amount of time it 
+takes for the change in Global data to trigger an alert for Sitara who then 
+updates its information
 
-When I spoke to her on July 28th, she said that they were sending the 
-comments to us so, I assume that we should be seeing them this week,
+SRM (x33548)
 
-Regards,
+Cyndie Balfour-Flanagan@ENRON
+04/04/2000 03:41 PM
+The following changes will be made in the Global Contracts database due to 
+receipt of executed Consent to Assignment for the following contracts:
 
-Pat
+Current Counterparty Name   Contract Type  Contract #   'New' Counterparty 
+Name
+CES - Commonwealth Energy Services  GISB   96029892  Commonwealth Energy 
+Services
 
-Sara Shackleton
-08/02/99 10:22 AM
-FYI - We have not received anything.  Have you?  ss
+CES - Samuel Gary Jr. & Associates, Inc  GISB   96029302  Samuel Gary Jr. & 
+Associates
 
-   
+CES - South Jersey Gas Company  GISB   96029143  South Jersey Gas Company
 
-Duke did not send comments back to us like Julie Dill had advised a couple of 
-weeks ago.  However, they will be sending these to us tomorrow.
+CP name change and Contract Type correction (Contract Type different than 
+that provided by CES)
+Per CES
+CES - Southwest Gas Corporation  1/1/98 GISB  96029146
 
-Regards,
-
-Pat
-
-Denis:
-
-Did you negotiate thie ISDA for this CP?  I'm negotiating for ENA .  Please 
-advise.  Sara
+Per Contract File
+CES - Southwest Gas Corporation  04/14/93 Master Purchase/Sale Interruptible 
+(will edit Global #96029146)
+&
+CES - Southwest Gas Corporation  12/01/94 Master Sale Firm   (created new 
+Global record to accommodate this K, #96037402)

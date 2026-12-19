@@ -1,80 +1,76 @@
-As a stand-alone market play, a peaker is marginal at best.  By receiving 
-value for reliability, the project might have merit.  Based on the thin 
-margins, I am skeptical that we would want to build a plant larger than the 
-host's load... that is more MW than that amount on which we could expect to 
-receive some sort of demand charge.  Ultimately, the demand charge needs to 
-make up the shortfall between EPMI's swap value and the cost of the plant.
+Andy,
 
-Steve
+Sounds good. One comment: Vasant is swamped with work coordinating
+several high profile projects. 
 
-   
+Bob is very productive and thorough and will get a lot of support
+internally from other members of the group: this contribution
+may not be directly visible but it will be still very important.
 
-Thanks for the extremely helpful analysis Steve and John.  I'm getting a 
-pretty clear sense that this project isn't going anywhere as it is currently 
-configured.  Just to satisfy myself, though, let me throw out a couple of 
-observations for the group to react to, along the lines of Steve's "However" 
-section of his memo:
+We appreciate your hands-on involvement. It's always the most
+important condition of a successful project to have direct and frequent interaction
+with the customer. Look fwd to working on this project.
 
-1.  Running this thing as a baseload unit won't work.  The fuel cost is a 
-killer.  However, I keep thinking about the $200/mwh 4 Corners spot price 
-someone mentioned on the phone.   Is there enough volatility at 4 Corners to 
-support a peaking merchant plant?  How often are those types of opportunities 
-available, and could a power plant in Alb. capture that upside by 
-transporting power to 4 Corners over PNMs system?  
+Vince
+
+Guys,
+
+Here is what I took away from our meeting:
+
+1). Research will continue working on custom reporting off of EnronOnline data.
+
+2). Research will continue working on market analysis off of EnronOnline data
+
+3). Research will a contribute a resource to the Trading Algorithm effort, presumably one at this point in time. I would prefer it to be Vasant but I am flexible.The Trading Algorithm group will be run by the EnronOnline team with its product reviewed by Research. It is my belief that projects like this require a firm commercial hand in their infancy to make sure they stay on the right track.
+
+If this presents a problem for anyone please let me know so that we can discuss.
+
+Thanks,
+Andy
+
+Shirley,
+
+Letter for Shalesh.
+
+Vince
+
+ 
+
+Stinson,
+
+Let's chat about it.
+
+Vince
+
+What are your thoughts regarding this?
+
+Frank
+
   
-2.  We have been assuming that the power plant should be a baseload plant.  
-Someone on the phone last week had some numbers indicating that the DOE/DOD 
-electric load at Kirtland had a fairly high load factor.  I think we have all 
-assumed further that the plant should run at a high load factor to sell 
-surplus power into the grid (either at 4 Corners or, after N.M. elec. 
-restructuring, into the Alb. area).   I just found the numbers I was 
-remembering on the conf. call--1998 peak load was 63.6 mw, and total annual 
-1998 consumption was 334.5 million Kwh.  By my lawyer-math, that is about a 
-60% load factor for DOE.  If the DOE load is only 60% L.F., and the plant 
-only generates surplus power when it can capture profit opportunities that 
-arise when the market clearing price at 4 Corners or in Albuquerque exceeds 
-some benchmark rate ($.05/Kwh?  $.10/Kwh?  higher?)  the plant might run at a 
-30-40% load factor on an annual basis.  The question is can we reduce the 
-capital cost significantly by building a peaker instead of a baseload unit?
 
-3.  Could we get debt financing for a 140 mw plant that had a baseload demand 
-charge contract for only 65 mw (i.e., DOE) but sold the rest of its output 
-into the grid only when profit opportunities arose?      
+Anita,
 
-4.  If the answer to 3. is no, would ENA backstop the debt financing by 
-signing a demand charge contract for all surplus power over and above what 
-the government needs?   At what price?  Based on its knowledge of volatility 
-and profit opportunities currently available at 4 Corners, and future profit 
-opportunities that will be available in Albuq. is that just a dumb bet, or 
-would ENA get interested if someone else (i.e., DOE) split the risk and 
-reward?  
+Please, FedEx to him  the book plus reprints of my papers.
+Shirley knows where they are.
 
-John, how much of the information in your analysis could be sanitized in a 
-way that we could provide it to Dennis Langley?  If we pull the plug on the 
-project, I'd like to be in a position that we could let him in on some of our 
-information on why the turbines we would use can't provide acceptable 
-economics.  I don't expect that we'd want to disclose the swap value analysis 
-in Steve's memo, however.  
+Vince
 
-Thanks again, and I'd appreciate anyone's reaction to the above questions.  
-DF  
+Mark Kierlanczyk
+Friedberg Mercantile Group Inc
+67 Wall Street, Suite 1910
+New York, NY 10005
+tel 212 943 5300
 
-Stephen Thome@ECT
-06/16/2000 06:12 PM
-John's proposed plant costs are consistent with what we have seen for our 
-ongoing LM6000 development.   I have priced 130 MW at Four Corners  assuming 
-Permian gas plus 50 cents for transport.  This also assumes $4.70 per MWh for 
-O&M and an 8000 heat rate.
+Thank you, Vince, for the materials.
 
-For an hourly 7x24 product, the intrinsic value of the gas-power swap is 
-$52.5 million on a 20 year deal, well below the $108 million estimate of 
-constructing the facility.  A ten year swap is worth only $42 million (NPV = 
--66 m ).  That implies a market mid-price of $34 per MWh levelized over the 
-period.  
+My best regards - Mark
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
 
-Using the ENA Power and Gas structuring model and curves, we can determine 
-the following:
-1.  New build gas turbines cannot compete against the New Mexico market on 
-price.  
-2.  LM6000 CCGT efficiency gain does not pay for HRSG and ST over a ten year 
-period.
+FYI
+
+Vince
+
+Tamara Jae Black
+04/18/2001 03:31 PM
+Please mark your calendar for a meeting with:

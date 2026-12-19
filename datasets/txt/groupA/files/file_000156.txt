@@ -1,74 +1,74 @@
-Just wanted to let you know that we finally have some of our proofs 
-available on-line.  It isn't our whole book, but it is a fair sample.  I 
-think they got most of the pictures of you guys posted if you are interested 
-in buying a print.  I believe you can order directly from the page.
+Thanks,
+Frank
+ 
 
-If anyone wants to see more, call Andrea or myself and we can help you out.
+ << OLE Object: Picture (Metafile) >> 
+ << OLE Object: Picture (Metafile) >> 
 
-Steps for accessing the proofs are:
+Lavorato is asking why Jeff Richter still has $25MM of reserve associated to him since he has moved to EES?  How would you like me to handle this question?
 
-1.  Point your browser to "www.elanphotography.com"
-2.  From the home page, select "Weddings"
-3.  From the Weddings page, select "On-line Ordering".  This will open a new 
-browser window to a list of weddings shot by our photographer.
-4.  Select the "Childers/Luebbering" wedding.
-5.  This will prompt you to enter a username and password.
-       Enter:
-          username: childers
-          password: gnirebbeul
-6.  Browse at will.  I believe there are three or four pages of proofs.  If 
-you drill down on a picture, you can order it there.
+Thanks,
+Stacey
 
-Let me know if you have any problems accessing this site.
+ 
 
-Later,
+I will talk to Tim re: Jeff Richter's Schedule C reserve and get back to you.
 
-Jason
+Stacey
 
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com
+The blending vs. non-blending can be confusing and could potentially cause problems down the road so I would first like to make some general statements regarding the history or this change and what the rules should be as I understand them.  
 
-Earlier today, I stepped down as Enron's Chairman of the Board and Chief Executive Officer.  This decision was reached in cooperation with Enron's Board and the Creditor Committee and is effective immediately.
+	Only the curves applicable to the East NERC regions are being marked as a daily and monthly volatility; therefore, no blending is needed for daily options (they point directly to the daily vols) or monthly options (they point directly to the monthly vol).  All curves applicable to the West NERC regions are still being marked as intramonth and monthly; therefore, blending is needed to provide a volatility for daily options.
 
-To emerge from bankruptcy, Enron needs a CEO who can focus 100 percent of his or her efforts on rebuilding the company.  Unfortunately, with multiple inquiries and investigations that require my immediate attention, at this time I am unable to fully concentrate on what is most important to Enron's stakeholders - preserving value for our creditors and our dedicated employees.
+	The best rules to be in place for the blending vs. non-blending would be based on curve.  East curves do not blend.  West curves do blend.  Therefore, ANY daily or monthly option in the East would not have to blend.  The potential problem that could be caused by making the rule apply to portfolios is that, for example, the East portfolio could potentially enter into an option at a West region (curve) and that transaction would need to use blended curves even though it is in the East portfolio.
 
-The Creditor Committee has begun a search for a restructuring specialist to serve as interim CEO to help the company emerge from bankruptcy.  This individual will join Enron's remaining management team to direct the company's ongoing operations.
+	Options at a different expiry than daily or monthly is another problem.  Are there different blending rules embedded in the code for weekly expiration?  We still need to discuss this.
 
-I truly believe Enron can and will survive.  I will remain a Director of the Board to help see that it does.
+	I would be happy to all sit down and have a meeting concerning this issue whenever everyone is comfortable enough that we know all the current rules.  Let me know.
 
-During my time at Enron, I have witnessed tremendous change and opportunity.  I have seen people rigorously grow and maintain one of the world's most efficient and safest gas pipeline networks; I have seen people dedicate themselves to a cause that became a passion - the opening of energy markets; I have observed smart people come together as a team to build creative solutions like EnronOnline; and I have watched people tirelessly give of themselves to help their fellow employees and those in the community.  Regardless of what has happened, I am proud of so much of what we were able to accomplish here.
+Stacey
 
-Thank you for your contributions to the company and for the inspiration you have been to me over the years.
+Just wanted to make sure that you are in agreement with the fact that the items at the bottom still use blending......let me know what you think!
 
-Ken Lay
+Clarification 1,  I haven't come to East Power last March.  Therefore, the change must not be my request.
+Clarification 2,  I like the change.
+Clarification 3,  I do NOT have concerns about the difference itself, but it is scary that people (i.e., myself) don't know the difference exits.  I think your summary below is very valuable and I would like to make sure Risk team and other relevant people be aware of it.
 
-duke contact?
+Thanks
+Hai
 
-bp corp	Albert LaMore	281-366-4962
+Hi Hai:
 
-running the reports now
+  Here's the logic about volatility.  Originally all volality is calculated as a blend of monthly and daily volatility.  From last March, based on your request, I made the changes for East and its mirrored portfolios (ENAWEATHER, ENACCO,PLANT,SVCE) only, and for option, spread and basis option only, that we use daily vol for daily option and monthly vol for monthly option.    The implication of that is that for 
 
-give me a contact over there too
-BP
+1. other portfolios,
+2. other deal types such as Asian, Transmission Deal, index option ( which East does not have right now),
+3. other expiry frequency, say, WEEKLY (which East does not have right now), or deals that doesn't have expiry frequency explicitly defined,
 
-Coral	Jeff Whitnah	713-767-5374
-Relaint	Steve McGinn	713-207-4000
+the blend approach will still be applied.  Please let us know if you have any concerns.
 
-I have couterparties for all the locations except the Feb TM3. Give me a call 853-7058
+- Zhiyun
 
-In order to offset my current open Enron positions, I need to:
+I agree with this request.		
 
-Chicago
-Buy from Enron Dec-Mar 155,000 / day
+Stacey
 
-Dominion
-Buy from Enron Dec-Mar 20,000 / day
+Please inactivate LT-EPGC-NA (book's related CPID )  and we will inactivate the book in RisktRAC.
 
-TCO
-Buy from Enron Dec-Mar 40,000 / day
+Thank you.
 
-M3
-Sell to Enron Feb 50,000 / day
+J.P.
 
-Z6
-Buy from Enron Dec 60,000 / day
+CPID is counterparty ID.  Each trading book is assigned a CPID so that a book can be associated with each deal entry.
+
+NH
+
+What is CPID?
+
+J.P.:
+
+When you say inactivate are you requesting that the book's related CPID be inactivated or are you requesting that the RisktRAC book be inactivated.  If you are referring to the RisktRAC, you can inactivate the book on the Website.  If you requesting the CPID inactivation that will please reply and  CC Stacey White to insure Supervisor agreement.
+
+Regards
+
+Nancy

@@ -1,74 +1,76 @@
-Based on our conversations, it is my understanding that the compensation committee has asked to review compensation plans for our affiliates if we own approximately 50% or more of the company.  The determination of exactly which plans must go to the committee will be made by Mary Joyce upon receipt of a bullet point presentation of the key terms of the plan.  The committee would likely review any compensation plan pursuant to which (i) employees receive equity interests without making capital contributions in cash or other property with reasonably equivalent value to the equity interests, (ii) employees receive equity interests prior to Enron recovering its investment, or (iii) employees are to be offered employment agreements with terms that are not within "Enron norms."  In addition, all significant terms of the compensation plan are to be disclosed in the DASH.
+Angeline Poon
+	11/15/2000 03:25 AM
+		 
+Hi Tana -
 
-Do I understand this all corrrectly?  Is there anything I have omitted?
+We are trying to put in place an ISDA Master Agreement between Enron 
+I have prepared the following documents but not sure if they are most up to 
+date:
 
-If the committee meets only quarterly, timing could certainly be an issue in some transactions.  If that is the case, can special meetings be called?
+1. Certificate of Assistant Secretary
 
- 
-Teresa
+2. Certificate of Secretary
 
-Last week Teresa was waiting to hear back from Aaron (sp) regarding the threshold and process for approval. Michelle, Tom Kalb and I have a meeting this aft with Nutech and we all , including John Thompson per his meeting request last week, need to know the steps if any that we need to take on Nutech and similar matters.Michelle/Teresa, appreciate your advice on how best to track this down. Nancy 
+3. Unanimous Consent of Directors (this is incomplete cos I am not sure of 
+the part starting from RESOLVED ..)
 
-Rescinding is what you meant to say. 
+Is there any other documents that I have missed out?  Would appreciate your 
+help and guidance whether I have done the above correctly.  If there is 
+anything incorrect, please guide me accordingly.
 
-Please send the form consulting agreement to Randy.  Thanks.  MHC
+Many thanks
+Angie
 
-Michelle, 
+	exchangeinfo@nymex.com
+	11/16/2000 02:10 PM
+		 
+Notice No. 00-397
+November 16, 2000
 
-Karen Jones has aksed that I work the Consulting Agreement matter.  For some reason the  CA that she mentioned was not attached.  I've called Karen to see if she can resned.  In the inteirm if she out until toomorrow, I was wondering if you could resend me a copy of the CA that you sent ot her.
+TO:
+All NYMEX Division Members and Member Firms
+All NYMEX Division Clearing Firms
+All NYMEX Division Operations Managers
 
-Thanks,
+FROM:
+Neal Wolkoff, Executive Vice President
 
-Randy
-  
+SUBJECT: Margin Rate Increase for Natural Gas
+_________________________________________________
 
-Hi Randy;  thanks for helping Kelly with these consulting agreements.  Hopefully, attached above are the 2 emails that I think you'll need.  One is a note from Kelly with basic information on the 2 consultants and how he wants to approach the scope of work (for now, they are to be on a real tight leash, where, at our request, they will set up and attend mtings with folks in the environmental community, as we direct), and to let them propose their hourly rates.  The other email is the form that Michelle Cash says we should use for these "political"/"quasi-political" consultants.
+Effective Date: Friday, November 17, 2000 (close of business)
 
-Thanks again for your help.  Kelly is in SF the rest of this week (he's not traveling after all, for all the obvious reasons).
+Futures Contract:  Henry Hub Natural Gas Futures
 
-All the best,
-Karen
+Contract Months: All Months
 
-   
+Rate Change:
+NYMEX Division Margins on Henry Hub Natural Gas Futures Contracts
 
-Do we want them to be under employment agreements? 
+Effective Date: Friday, November 17, 2000 (close of business)
 
-Michelle,
+Clearing Member (Maintenance Margin): Old:  $4,200  New:  $5,500
+Member Customer (Initial Margin): Old:  $4,620  New:  $6,050
+Non-Member Customer (Initial Margin): Old:  $5,670  New:  $7,425
 
-The Coal group has a question related to personnel they would acquire from Vulcan if they purchased the marketing rights to their coal.    In this scenario, there are 4 marketing employees which would come to Enron as a part of the deal.   A few things:
+Should you have any questions regarding these changes, please contact Arthur 
+McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.
 
-In this case, I'm assuming these employees would resign from Vulcan and Enron would extend the appropriate offer.
-Secondly, Enron's purchase of the marketing rights will be for an 18mo to 3 year trial period. At the end of the trial period, if Enron returns the marketing rights to Vulcan (or current owner), they want the right to re-call these employees.  George McClellan is ok with the right to recall, but I am not sure how/where to put this in writing ie; in the deal agreement, offer letter, etc.
+This notice supersedes all previous notices regarding outright margins for 
+the NYMEX Henry Hub Natural Gas Futures Contract.
 
-Thanks,
-Shanna
+__________________________________________________
+Please click on the link below to indicate you have received this
+email.
 
-David,
+"
+http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
+=(00-397)"
 
-You asked me to provide my opinion about the employment agreement provisions relating to target bonus amounts that are based on performance.  
+Note: If you click on the above line and nothing happens, please copy
+the text between the quotes, open your internet browser,
+paste it into the web site address and press Return.
 
-The bonus language contained in the majority of the agreements with a target bonus is as follows:
-
-	"Provided that Enron meets its earnings targets and provided that Employee is rated within the top 25% of the performance criteria under Enron's annual performance rating system or its equivalent for the calendar year in question, Employee's annual bonus amounts under the Plan for calendar years 2001, 2002, and 2003 (payable in 2002, 2003, and 2004, respectively), shall be based on an annual bonus target of $_____________."
-
-This language does not address a person's performance as compared to one's peers, but instead looks at the number of performance criteria and requires that a person be in the top 25% of those criteria.  Thus, if there are only 3 rating categories (i.e., 1, 2, 3, distributed as 10-80-10), then only the people in the top category would be within the top 25/33% of the rating criteria.  
-
-Given the huge change in our process, however, there is an argument that the above language cannot be applied to the current scheme and that instead, we should look at the top 25% of the peer group, instead of performance criteria, even though that was not the intent of the provision when it was drafted.
-
-As a result, I would suggest that the middle category be divided further into either 2 or 3 subcategories (i.e., 2A, 2B, or 2C).  That way, persons who fall out in categories 1 or 2A would be eligible for the target bonus.  If there is a decision not to break  down the middle 80 further, then it would be useful to look at those employees with a bonus target that we think is too high. For those employees, a more conservative approach may be to evaluate them on a scale that is more subdivided than the 10-80-10 breakdown and to document that they fell out in the bottom 75% of the categories under that process.  
-
-Of course, it goes without saying that we should ensure consistent treatment based on race, sex, national origin, age, etc. in this process.
-
-Please let me know if you have any questions.
-
-Should we wait on this, given the possibilities we discussed earlier today.  Michelle
-
-Draft?
-David, please prepare a response to this question for Greg.  We will post the Q&A on eMeet.  Send the response to me for further handling.  Thanks.
-
- << OLE Object: Picture (Device Independent Bitmap) >> 
-Anonymous
-
-Does the new PRC Rankings Policy of only the top 10% and the bottom 10% will be reviewed by the Enron Office of the Chairman mean that only the top 10% of employees will be considered for promotions? Will the bottom 10% be asked to leave the company, if yes, then will we stick to it at all levels, especially Sr. Dir, VP & MD? 
-
-I can't find it on my blackberry. I can't remember who sent it, and the ones I've reviewed don't have the info.  Why don't you ask Shanna Funkhouser for the details?  Sorry about that!  Michelle
+RUSH BELOW.
+	Bradley Diebner
+	11/16/2000 03:59 PM

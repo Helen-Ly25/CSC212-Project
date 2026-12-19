@@ -1,74 +1,74 @@
-Lawrence T. Hochberg
-Secretary, NYSRC Reliability Rules Subcommittee
+KK
 
- <<rrs_agenda32.doc>>
+I created an Inactive Books folder in the Netco file for all currently unused books.   O:\erms\erms_adm\Netco\Inactive books
 
- - rrs_agenda32.doc 
+They are Texas2, Texas6, East4, East5, Cent4 and Cent5.
 
-Rogers,
+Thanks
 
-I will be on vacation Thursday December 27th and Friday December 28th.  I can be reached via pager at 888.620.2373.
-
-Richard
-
-Rogers,
-
-I will be out of the office on Friday January 4th ("Discretionary Holiday").  
-
-Richard
-
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
  
 
-Suneet,
+Let Russ know also so he can break this up for TDS.  Have him create a roll up for South and Northwest and a total west that sums up both.
 
-It was good to be able to speak with you today and it nice to hear that everything is going so well for you.  Anyway, attached is the public information from PJM eCapacity that we discussed today.  Let me know if I can do anything else.
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
+ << File: Trader Matrix.xls >> 
 
-Dick
+Outstanding!!!!!!!!!!!!!  That's the best news I've heard all day : )
 
-  
+They are gone.
 
-Vivian,
+Thank You,
 
-Thanks for your assistance.
+Bill
 
-Richard
+These portfolios have been deleted from the Netco database.
 
- << File: GREENPOWER_OCT-2001.xls >> 
+Thanks
+Lamya
+x54188
 
-Suneet,
+Can you please write a script to delete these records.
 
-Don't forget to send your resume when you get the opportunity.
+Thanks
+Sundar
 
-Thanks,
+Would you please remove these books
 
-Dick
+Bill
 
-Chris,
+Bill,
 
-Attached is my mark-up of the Riverside Waste County Management Department Confirmation Letter for your review.  After you get an opportunity to review please contact me and we can discuss prior to "proposed" conversation with Riverside on Wednesday October 31st.
+Can we delete the Chicago books from Global Counterparties.  We will not be using these books at all.  Let me know if this would be possible.  The GCP id's are 166896, 167105, and 166898.  Thanks.
+
+John
+
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
+
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
+
+Thanks
+
+KK
+
+Meeting to discuss what estate data needs to remain in Netco.
+
+1) Namely price curves, core data
+2) What data can we legally bring over to Netco?
+
+David Poston/ Ramesh Ganapathy, please extend to other user base as needed.
+
+Please extend to other's I may have left off.  If this does not apply to your area, you don't need to attend.
+
+Regan
+
+Could we change the gas daily intra-month and index to GDM and GDY, rather than GDL and GDX.  Tell me how much trouble that is to change.  IT also made some changes to the physical org region names.  I will have to get you those changes.
+
+Thanks
+
+This is a list of RisktRAC book-ids corresponding to what has been created in ERMS. Let me know if the book-id naming is ok with you.
 
 Regards,
-
-Richard
-
- 
-
-Chris,
-
-Kathleen Croissett, Enron Wind Development Company, had contacted me asking me whether or not the agreement(s) were terminated.  EESI did not terminate the agreement(s) and EESI had not received any termination notices from Green Power Partners which is why I was trying to find out from you what you knew regarding the delivery of power from such facilities.
-
-Late Friday I received a call from Lisa Pitts, Enron Wind Development Corp, however she did particularly say what she wanted.  I did leave a voice mail message for Lisa Pitts, however as of yet have not received a call back from her.
-
-Richard   
-
-Richard:
-
-Has Enron Wind told you they wanted to change SCs?
-
-C
-
-Hi Chris, Garnet has indicated that they will be changing to APX.  We will
-need a letter from you agreeing to release the resource to them for trade
-date January 22, 2002.  Please use the template letter.  Thanks
-
- <<Transfer of Resource to new SC Sample Letter.doc>>
+Ramesh

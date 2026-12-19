@@ -1,80 +1,75 @@
-2)  Definition of a global focus for trading operations:  Attached is a draft 
-memo that Rick Causey proposes to send.  This memo describes a coordination 
-role that I will play on certain operational policies and procedures that 
-should be coordinated in all trading locations.  Please let me and/or Rick 
-know if you have any comments or suggestions.  I had hoped to briefly discuss 
-this with you in person, as I would want you to understand two points:  (1) 
-This role will not prevent me from continuing a very strong focus on the 
-needs of ENA.  I have worked very hard to assure a level of accuracy, control 
-and service in ENA operations.  Through that hard work, I believe that I have 
-your confidence in my ability to deliver results.  I  would do nothing to 
-jeopardize that.  (2)  There is a need for this coordination function, and 
-some one will play that role.  If I play that role, I can be in the best 
-position to influence outcomes with ENA's needs in mind.    
+Please call with any questions,
+Gloria
+get on this.  we need to discuss
 
-3)   Gas Logistics:  I will talk with Whalley about my thoughts on this, but 
-I had wanted to make you aware that Jeff Shankman believes that he wants 
-logistics to report to him.  His stated reason to me is that he wants it to 
-"look like power".  I had wanted to discuss with you your thoughts on what  
-the criteria should be on which we make that decision.  I will propose to 
-Greg and Jeff that gas logistics should be located in direct proximity to the 
-regional traders in order to facilitate the flow of commercially viable 
-information about the pipes and capacity.  ( We have that now for the Central 
-and West desks, and should be able to make this happen as the 32nd floor is 
-built out for gas.)  I believe, however, that gas logistics should now report 
-to Brent Price, my business controller over gas for the East, Central and 
-West regions.  Brent would then have operations truly front to back (risk, 
-confirmations, scheduling and invoicing) and he sits on 31 and works very 
-closely with Jeff.   Also, Brent would be in the best position to ensure that 
-the logistics team meets requirements for timeliness and accuracy of 
-volumetric information so that we can achieve our target headcount reduction 
-in gas operations of 52 by year end 2000.  Without a continuing focus in 
-logistics on the downstream information needs, I will be concerned about our 
-ability to deliver our projected cost savings.  I also believe that Brent 
-will be in the best position to ensure minimal flash to actual variances.  
-While Greg and Jeff were certainly both with ECT in 1996 when we had an 
-earnings hit as a result of flash to actual variances, I am not sure that 
-either one was involved closely enough to appreciate the need for a strong 
-front to back focus to prevent these problems, and that includes holding 
-logistics accountable for their part in this.  
+Everyone - =20
 
-I will let you know the outcome of my conversations with Greg and Jeff on 
-this issue.   
+I was just informed by EPMI that there may be a requirement for Retail Ener=
+gy Providers in ERCOT to serve a certain mix of residential rate class/indu=
+strial rate class customers once a certain industrial threshold is crossed =
+(300 Mw of industrial rate class load). =20
 
-Please print and put this in my folder for PRC.  Thanks. 
-	
-	
+EWS has not set it itself up to monitor such requirements.  Therefore, I ca=
+nnot comment on the accuracy or details of this requirement.  However, it i=
+s something we definitely need to look into.  In addition, we (EPMI/EWS) ar=
+e getting feedback from the TX PUC that they are not pleased with how they =
+see the pilot and the market structure unfolding.  Specifically, they are n=
+ot pleased with retail energy providers' contracts that contemplate the rig=
+ht to switch between direct access and tariff (and visa-versa).  We will mo=
+nitor and need to get more clarity on how the PUC intends to address their =
+displeasure.
 
-Sally,
+On the residential requirement front, someone needs to address this.  Speci=
+fically, is this true.  If so, what rate classes are considered industrial =
+vs. commercial?  Is there a similar requirement for commercial load?  Is TI=
+ considered industrial?  Do we already have industrial customers in our por=
+tfolio?  Who in EES tracks and monitors issues like these as we enter marke=
+ts?
 
-I have not worked directly with Sheri Thomas until last week.  I work with 
-members of her group and we have successfully managed to take care of 
-trader's wishes for more flexibility related to logging in one time and 
-having the trades mapped to the appropriate system depending on commodity 
-traded.  The process is still taken care of through 'back-screen' programming 
-and in my opinion should be easier to apply to all traders with 
-cross-commodity portfolios.  The only one on one contact I have had with 
-Sheri was to request that Power Risk be involved in the approval process when 
-a trader was requesting an EOL login id.  There have been instances when 
-traders will get set up on EOL but have not been set up in Enpower.  When 
-this happens their transaction will not bridge because there is no place for 
-them to go as Enpower has no way of recognizing them as a trader.  Sheri 
-talked to one of her group members and had them include myself and my leads 
-(for back-up) into the approval process of EOL trader setup.
+Mike Curry is in the process of tracking this info down from an EPMI perspe=
+ctive as they are focusing on more of the pure, large industrial customers.=
+  We will share any information Mike receives with the EES group.=20
 
-She was understanding and responsive to my request.  I do not feel that I 
-have had the appropriate exposure to her work to give her a formal rating, 
-but I wanted to share the minimal experience I have had for your reviewal 
-process.
+RH
 
-Stacey
+<Embedded Picture (Device Independent Bitmap)>
+<Embedded StdOleLink>
 
-We are working very diligently to accommodate the need for space on the 30th 
-floor.  Unfortunately, we are not able to do any major construction to 
-densify the floor during the next several months while Enron Property 
-Services is completing the build-out of levels 29, 31 and 32.   In the mean 
-time, we are going to build out the window spaces on 30 to increase the 
-capacity on the floor.  While these locations are not prime spots, people 
-will need to occupy them as our business continues to grow.  Once the window 
-seats have been constructed (estimated to be 2-3 weeks), we will realign 
-groups on the floor and people will need to move once again.
+I don't think we should require employees to walk around with their badges displayed.  I don't think they will and I think it will undermine the other measures we are trying to take.  Also, I want us to have sufficient additional security to do the badge checks to ensure we don't slow down the "badge in" process.  The other recommendations look fine to me.  I have left a voicemail for Greg for his approval.
+
+Steve - below are the initial measures we believe we can take starting Wednesday.  The problem is guard force manpower.  The increased demands are so great now that the current force is working two 12 hour shifts instead of three 8 hour shifts.  We will be putting in a request for more guards in the next couple of days, but it takes 3 weeks for them to be hired and trained by the contractor.
+
+Please feel free to edit the text as you see fit.  Also - would you like the email to come from you, the Office of the Chairman, or business controls? 
+
+Text of Message:
+
+Due to recent events, Enron will be increasing security at its facilities around the world.  As part of this increased security effort, beginning Wednesday morning, September 26, the following access control procedures will be instituted at the Enron Building in Houston and, where applicable, at other Enron facilities:
+
+	As employees swipe their badges at the card readers to enter the Enron Building, a guard will match the photo on 	the badge to the bearer.
+
+	All employees will be required to display their badges while in any Enron facility.  The badge must be attached to 	the front of the employee at some point between the waist and the shoulders.
+
+	Employees who forget their badges must present a valid picture ID to obtain access to the Enron Building (U.S. 	driver's	 license, U.S. or foreign passport, or some form of U.S. federal, state or local identification). 
+
+	Visitors to the Enron Building must produce a valid photo ID when signing in at the lobby reception desk and must 	completely fill out the visitor card.  Visitors without a valid photo ID (U.S. driver's license, U.S. or foreign passport, 	or some form of U.S. federal, state or local identification) will not be allowed access to the Enron Building.
+
+	Visitors to Enron facilities must be escorted by an Enron employee or badged contractor at all times.
+
+	Visitors to the Enron Building will be met in the lobby by an Enron employee or badged contractor, signed into a 	visitor's log at 	the lobby reception area by the employee or badged contractor, and escorted to their appointment.  	At the conclusion of the appointment, the visitor will be escorted to the lobby by an employee or badged 	contractor, the visitor badge collected, and the visitor signed out in the log at the plaza reception area by the 	escorting employee or badged contractor.
+
+These will be the first in a series of new security procedures to be instituted at Enron.  We ask that all employees be patient during congested times in the lobby.  As we proceed and obtain increased guard personnel and equipment, we expect the inconvenience to decrease.  We hope you understand these measures are being instituted for the security of all our employees. 	   
+
+Thanks for the update.  Your approach makes sense to me.
+
+As you may know, Enron has ceased all funding of the efforst made by the Energy Services Coalition an entity that it was instrumental in establishing.  However, Linda recognised that we could not completely abandon our involvement with the ESC and the USTR effort to negotiate an energy services section of GATS.  Otherwise, Enron would risk damaging its reputation within USTR and among the other members of the coalition.  In fact, carol Ballassa of USTR spoke with me privately about her concern (and, alledegedly, Zoellick's concern) that Enron would abandon the effort. Therefore, Linda set me on the task to "rationalize" our ESC involvement.
+
+Upon further scrutiny of the ESC effort, it became apparent that the GATS effort on energy services had absolutely nothing to do with deregulation or liberalisation of the energy sector.  In fact, mention of open access - particularly gas pipelines - caused some of the ESC members to break out into a cold sweat.  Unfortunately, few, if any, of the energy services that could be provided by Enron can be offered in a monopoly market.  Therefore, there was little for Enron to gain in these negotiations unless the deregulation was adressed as a prerequisite to opening trade in energy services.
+
+I met privately with the USTR negotiating team and made the case that deregulation had to part of the negotiating agenda.  Otherwise, I told her that there would be little to gain for Enron and we would not be an active participant as a result.
+
+We met today with USTR and other members of the coalition and in fact, deregulation was on the USTR negotiating agenda.  GE and Enron supported the way in which USTR would raise the issue in negotiations, but other members of the ESC (from the oil and gas sector) objected strenuosly to pipeline access provisions.  As it stands, the ESC will split or fold on this provision.  If the USTR agrees to water down its negotiating provision, they know that Enron will likely leave the ESC.  If the provision remains, then the USTR effort may actually prove beneficial to Enron in the long run. Regardless of the outcome, Enron's time and expenditure on this effort will be minimal to non-existant.
+
+If you have any questions, please call.
+
+FYI
+FYI. Sac Bee did a very big story recounting its version of how CA's electric market got upside down.  Cites Enron scheduling a large block of power over a "small" tx line as an indicator.  Also cites the dinner Davis had with generators leading up to the crisis, where, the paper says, the generators warned him, but Davis took the money and did nothing.

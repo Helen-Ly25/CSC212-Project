@@ -1,76 +1,75 @@
-Kathy,
+Call Bob Butts
 
-	Could you please change the Credit Card number that the Mid Town Apartments are billing, to the one that I gave you for booking my flights. 
+Is there any way to just reduce the expenses for now
 
-							Thanks
+The first problem is finding the time and money to do something and given everything else that is going on,  right now is not the best time to be spending some money.   To get the outside contractor taken care of we would have to let GSS find us a party to do the work, so you might want to be thinking of other parties who might be qualified to do the work.
 
-Also, 4/13/01
+Rod,
 
-Could you send me 4/29/01, I don't see it in the file you sent.
+The Measurement Services Group would prefer to utilize UTSI as the external consultant for this review process due to their knowledge and experience in SCADA systems.  Internally, we need to include representatives from Gas Control, Gas Logistics, Measurement Desk, Gas Measurement Services and Field Measurement Services.
 
-				Thanks
-				Chris
+If you are in agreement, how should we proceed from here?
 
- << File: Book1.xls >> <<Book1.xls>> Sorry about that.  There was a lot of cutting and pasting
-involved. 
+Charlie
 
-Could you send me 4/29/01, I don't see it in the file you sent.
+       
 
-				Thanks
-				Chris
+If we do this, we need to have both an internal group and an external group.
 
- << File: Book1.xls >> <<Book1.xls>> Sorry about that.  There was a lot of cutting and pasting
-involved. 
+Rod, Charlie if we are looking for someone internally to do a review process, Sarabeth possibly can provide this function.  Your thoughts?
 
-Lawrence,
-	Could you please send me the latest Account  summary for EPMI.
+Do you have a candidate?    I would argue that we are looking at a process review, so anyone who can do a process review could do this.
 
-						Chris Stokley
-						 503-807-8959	
+Rod,
 
+I agree with Kenneth Cessac's response.  We should evaluate our current process for collecting, validating and distributing measurement data and consider new ideas and alternatives to improve the process.  Assistance from a consulting firm that specializes in this area would probably be better than using Rutherford.
+
+Charlie      
+
+This question has been raised several times over the past 10+ years, should we combine GMS, Field Operations, and some of the Gas Control functions to create a single source for measurement data.  I do not feel that changing a reporting relationship would correct any problems.  
+
+I feel the time and effort can e better spent improving our current data collect process and data flow between SCADA and PGAS.  While this process is working I feel that it requires to much manual intervention and handling.  The IT department, Measurement Technology, Gas Control Hot Seat, and the Data Analysis are all involved in keeping the data flowing between SCADA and PGAS.  We should step back and re look and the current process and see what improvements can be made to better control and maintain this process.
+
+ A second area that should be looked at is the data validation process.  Currently Field Operations, Data Analysis, and GMS all  manually review measurement data.  With all of the computer and software technology available I feel that we could easily automate most of the current manual data validation.
+
+I have limited experience with the Rutherford company and what they could provide towards improving these items.  I feel that a company that specializes in SCADA and such as UTSI would be a better option.  
+
+Charlie, Ken, I would like to meet with you this afternoon if possible (2:00 pm) so you can bring me up to speed on PGAS and Sullivan's concern so we can respond to Rod by early next week.
+
+Thanks,
+
+Don
+
+I'm going to defer this to the experts.  Please convey your thoughts to Rod.
+
+Would you agree that something needs to be done?
+
+The PGAS reporting project recently completed requirements gathering meetings with data users in gas measurement technology, gas control, gms, gas accounting, and gas logistics.  We think, those discussions have pointed to a need to assess inefficiencies that appear to exist related to data integrity as data moves between systems and users that span the entire gas volume/quality collection, transformation and delivery process.  In other words there seem to be too many questions and reconcilliations that people have to address along the process as data changes hands and is used for different internal and external purposes.  There also appears to be a lack of a single point of responsibility in the organization for gas volume data from start to finish.
+The PGAS reporting project proposed to assess this at a high level and make some recommendations.  But as important as the issue appears to be, you might want to consider using Rutherford to help ETS do a more thorough job of this.
+This effort would extend outside FA&A.
+Please advise.
+
+Mike, Ellis and I are in agreement that the need for the Rutherford Consulting group is complete.  Rutherford achieved what their goal was; to provide structure and format for the PGAS issues to be addressed in an efficient manner.  The procedures for listing new issues are in place and are being followed by the team.  The meetings are efficient in that only status updates and priorities are reviewed and discussed. There is now only one list for all issues that are being addressed or need to be addressed and they are prioritized.   The monthly meetings are now only needed twice a month.  What is the procedure for notifying Rutherford that their services are no longer needed on this project as they have completed what was asked of them?   cvb
+
+Can you do the gallup contracts as well
+
+Need to watch closely
+
+I'm back
+
+Let's make sure we have all bases covered and telephone tree in place.   I need your home cell or whatever
+
+coryswim  
  
+ http://resources.hewitt.com/enron/
 
- 
+FYI
 
- 
+home = 281 550 5093
+cell = 281 224 5093
 
- 
+i will be in houston all weekend  
 
- 
+Let's make sure we have all bases covered and telephone tree in place.   I need your home cell or whatever
 
- 
-
-Robert,
-	Please let me know if Bob was able to get this done for us.
-
-				Thanks
-				  Chris
-
-fyi
-
-Bob,
-
-Brenda wants us to move quickly with this request.  In your opinion, what is the best way to process this request?  If you put it under the 'Ranger' request, will this escalate this to the top?  If so, please do it.  It you have another process, let us now.  We do not want to incur additional charges by using an ECR, if we can avoid it.
-
-What 'paperwork' needs to be completed?   WIP?  other?
-
-Thanks
-
-In an effort to centralize information uncovered in various meetings, I have put together a short document covering *my* understanding of the meter data flow. Please take a look at ...
-
-     http://172.24.5.129:90/sp/doc/project/analysis/meterdataanalysis.html
-
-...and reply with any corrections, additions and feedback--I will incorporate them into the document.
-
-Pat Priest has told us that if we could get a WIP in by today regarding the daily download of meter data from MV-90, CSC might be able to turn something around to us by next week. Who is in charge of this process? Who gives the go-ahead?
-
---John
-
-  
-
- 
-
- 
-
-Jim,
-	Could you get w/ Pete and get this resolved.
+Great job!

@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>599</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:52 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 11:00:00 AM-10/07/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Hire</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+**********************************************************************
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>600</OMNICalendarEntryID>
-        <OMNICreatedDate>10/25/1999 10:36:47 AM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 11:00:00 AM-10/07/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Hire</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+that is nasty
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>601</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:53 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 11:00:00 AM-10/07/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Hire</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+you probably didn't even see it
+
+my thoughts exactly....my boys said thanks for the practice.
+
+what game
+
+Hope you didn't drive all the way to New O to catch the game.
+
+:)
+H
+
+what game
+
+Hope you didn't drive all the way to New O to catch the game.
+
+:)
+H
+
+i hope he doesn't publish this and respond to it today.
+
+Let me start off by saying YOU MYOPIC, NEARSIGHTED LITTLE FUCK.  Have you
+ever been to Tiger Stadium on a Saturday night?  Have you ever heard the
+Tiger Band from Tigerland play as the Tigers take the field?  Were you not
+there in 1997 when we beat the shit out of the then ranked #1 Florida
+Gators?  If you didn't write about sports, would you still feel like a man?
+I bet the answer to all of these questions is a resounding NO.  You never
+hear any other columnists or coaches banging on other venues within their
+conferences because of the respect and pride they have of their own
+conference.  You don't deserve the SEC and you don't deserve to write about
+it.
+
+I hope you are at the game Saturday night.  Win or lose, a few things will
+definitely happen.  1)Before the game, you will get a rush hearing the Tiger
+band make their way to the stadium.  2)You will get a rush when the Tigers
+run out on the field.  3)You will hold your ears like a pussy when you hear
+a crowd like you've never heard before.  4)And lastly, you will wish you
+went to LSU.
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+
+ditto
+
+yes i'm leaving at 3.
+
+are you leaving in 15 min or something?   i think i am out of here.  i need
+a haircut.
+
+    -----Original Message-----
+[mailto:IMCEANOTES-Erin+20Richardson+20+3Cerichardson+40sarofim+2Ecom+3E+40E
+NRON@ENRON.com]
+
+   Sent:   Friday, October 05, 2001 2:45 PM
+   well, i don't have any stories and don't call me a freak.  why don't you
+   forward me something funny to keep me entertained for the next 15
+   minutes.
+
+   -----Original Message-----
+   b/c i wanted to read a story freak
+       -----Original Message-----
+[mailto:IMCEANOTES-Erin+20Richardson+20+3Cerichardson+40sarofim+2Ecom+3E+40E
+   NRON@ENRON.com]
+
+      Sent:   Friday, October 05, 2001 2:02 PM
+      then why did you email me, freak
+
+      -----Original Message-----
+      i am too tired to type
+
+          -----Original Message-----
+[mailto:IMCEANOTES-Erin+20Richardson+20+3Cerichardson+40sarofim+2Ecom+3E+40E
+      NRON@ENRON.com]

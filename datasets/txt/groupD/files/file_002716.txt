@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>285</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:36 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/06/1999 05:50:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/06/1999 05:50:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/06/1999 05:50:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/06/1999 05:50:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/06/1999 05:50:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/06/1999 06:50:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/06/1999 06:50:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/06/1999 05:50:00 PM-09/06/1999 06:50:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Lv for portlnd.  flt 2792</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+What happened to Dallas yesterday, I mean Detroit really?!
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>286</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:19 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/06/1999 05:50:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/06/1999 05:50:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/06/1999 05:50:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/06/1999 05:50:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/06/1999 05:50:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/06/1999 06:50:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/06/1999 06:50:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/06/1999 05:50:00 PM-09/06/1999 06:50:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Lv for portlnd.  flt 2792</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+I'm not sure what you mean by valid.  We are not physically flowing any of this gas right now.  There are some small Appalachian producers on here that are still up in the air but we will probably reject those contracts anyway.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>287</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:19 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/08/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/08/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/08/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/08/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/08/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/08/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/08/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/08/1999 10:00:00 AM-09/08/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Book xsfer project</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Chris,
+
+Are these valid Sitara deals?? - can you tell us a little about them
+
+I've attached the excel file - but some examples are Sitara no. 83618, 229971  etc
+
+ << File: SitaradealsinEast.xls >> 
+
+I received another voicemail notice on my pager yesterday afternoon.  Have you had any luck with this?
+ 
+How about this?  Do you know how long I'm going to be employed for?  Any news at all?
+
+im still trying to get a number..can't find the invoices 
+
+Hey, what about my pager? 
+
+Hey woman.  Have I told you what a good person you are?  You're sweet.  I have plans on Friday but be sure to give Dan a great big hug from ME!!!!!!  And thanks for thinking of me when you sent out this email.
+ 
+Later Gator
+
+Please forward this to anyone I missed!
+
+ - dan&sandy.doc << dan&sandy.doc >> 
+
+I was not in the office today.  I just check my emails from home.  I'm taking Matt Fleming to YOUR BBQ place next week.  He hasn't found a job yet.  I told him that it felt like a bunch of us estaters would be let go soon, don't know why, just a feeling.
+
+are you in the office today? 
+Luling is by the pound, so my eyes are bigger than my gut.
+Try Swinging Door in Richmond, TX.
+Are you a Joe's fan in Alvin?
+
+Where the heck is Somerset?  And who cares anyway?
+ 
+I hope you had a happy New Year buddy.  Indrid and I went to Lulling City Market over the weekend.  That is without a doubt the best BBQ I have ever had.    YOU DE MAN!!!!!!!!
+
+To my knowledge, we are not agent for these guys anymore.  I will double check with Germany, but I don't think we should roll into 2002.
+
+Scott, 
+
+In reconciling imbalances with Somerset Gas Transmission Company, LLC, Volume Management has discovered two contracts that were assigned from CES.  If these are valid, we need to load beginning balances as of 12/31/99.
+
+The contracts are as follows: 
+
+Contract 
+Number          Agent for               Type of Service Class           Rate Schedule   Beginning Balance 
+
+3005            Dannic Energy Corp      Gathering       Interruptible   I               5,425 mmbtu 
+
+3028            Thomas Leeper           Gathering       Interruptible   I               500 mmbtu 
+
+I will also need a transport capacity ticket set up.  Please let me know if we should set these contracts up of not. 
+
+Thanks, 
+
+Sherry Anastas 
+
+Where the heck is Somerset?  And who cares anyway?
+ 
+I hope you had a happy New Year buddy.  Indrid and I went to Lulling City Market over the weekend.  That is without a doubt the best BBQ I have ever had.    YOU DE MAN!!!!!!!!
+
+To my knowledge, we are not agent for these guys anymore.  I will double check with Germany, but I don't think we should roll into 2002.
+
+Scott, 
+
+In reconciling imbalances with Somerset Gas Transmission Company, LLC, Volume Management has discovered two contracts that were assigned from CES.  If these are valid, we need to load beginning balances as of 12/31/99.
+
+The contracts are as follows: 
+
+Contract 
+Number          Agent for               Type of Service Class           Rate Schedule   Beginning Balance

@@ -1,75 +1,81 @@
-**WARNING: PLEASE NOTE THAT IF YOU DID NOT RECEIVED A LICENSE KEY FOR
-@ENERGY AFTER JUNE 2000, YOU WILL NEED TO CONTACT SUPPORT@FEA.COM OR CALL
-510.548.6200 TO OBTAIN A NEW LICENSE KEY TO ENABLE THE NEW VERSION.**
+Kensington High Street - We have a block of apartments here that offer
+accommodation of a high standard. They will have a newly  refubished
+spacious flat free with 3 bathrooms, 24 hour porterage, Mon-Fri maid
+service, and an underground car parking space included.
 
-**Swing users: @ENERGY/Swing now replaces the "SWING" product. See the
-@ENERGY user manual for a discussion of the changes. Contact FEA for the
-necessary license keys. You will be able to run both the new and old SWING
-simultaneously.
+Please however note that this flat will not be free until the 03rd or 04th
+of April.
 
-Heres an overview of the new and changed features since version 1.6:
+OR
 
-@ENERGY (Forward Curve)
-Jump parameters are now calibrated for use in other @ENERGY functions.
-Inputs and outputs to POWERCALIB and COMCALIB have changed. See the
-corresponding function syntax in the User Guide for additional information.
-35-40% speed improvement. The module is now out of beta.
+Baker Street W1 - Spacious 3 bedroom flat in porteraged block close to the
+station. This flat has been newly decorated and re-carpeted throughout. One
+double bedroom with bathroom ensuite and 2 bedrooms with 2 single beds in
+each. Fully equipped kitchen and comfortable lounge.
 
-@ENERGY (Basics)
-Different interpolation schemes on forward prices are now supported. If you
-use INDEXSWAP , EXOTICSWAP, or OPTINDEXSWAP with floating price linked to a
-series of futures dates, such futures dates need not be close to dates
-specified in the forward curve input.  A new utility function, PATHUTIL,
-allows you  to simulate and visualize price paths consistent with the models
-supported by @ENERGY. 25-30% speed improvement.
+Regards
+Tara
 
-@ENERGY (Advanced)
-Different interpolation schemes on forward prices are now supported. If you
-use OPTDIFFSWAP or DIFFSWAP  with floating price linked to a series of
-futures dates, such futures dates need not be close to dates specified in
-the forward curve input. CALSPREADOPT now allows for the specification of
-two different mean reversion rates. 30-35% speed improvement.
+Attached is a referral and resume on an HR professional that I thought might 
+interest you.  The referral comes from James Scribner, a guy that has just 
+accepted a job offer from me.  James and I worked together previously at a 
+bank, and he is very discerning in his evaluation of talent.  When I asked if 
+he knew of any other talented people at Fleming (his current employer) that 
+we should know, he immediately suggested Tana.  His read is that she is very 
+bright, creative, and innovative.  She has worked on many special projects at 
+Fleming, but James believes that she would certainly consider a generalist 
+role as she learned Enron and would then "earn" her way into managing special 
+projects.  I thought that I would give ENA a first look at this candidate.  
+If you are not interested or do not have a need, please pass this referral 
+along to other HR groups.  
 
-@ENERGY (Swing)
-SWINGOPT and STRIPSWINGOPT now allow for valuation of swing straddle
-contracts with overall load constraints. 65-70% speed improvement. The
-module is now out of beta.
+FYI - James will start work here on April 3.  
+Sally,
 
-@ENERGY (Weather)
-30-35% speed improvement.
+Attached is the resume for Tana Cashion.  Thank you for your help.
 
-If you have any questions please feel free to contact us. We appreciate this
-Regards,
+James Scribner
 
-Michelle Mendoza
-Support@fea.com
-+1-510-548-6200
-Financial Engineering Associates, Inc. (FEA)
+405/841-8607
+jscribn@email.fleming.com
 
-NOTE: Using EXPLORER leads to unpredictable results, so we suggest using
-      NETSCAPE or a DOS shell.
+ - Tana Cashion_1.doc
 
-USING NETSCAPE:
+I was forwarded a copy of Fernley's announcement regarding your new role fo=
+r=20
+Global Products Trading Support.  Your discussions in Houston last week mus=
+t=20
+have swayed you to accept the challenges that are there.  Congratulations o=
+n=20
+your new role.  As you step into your new position, please let me know how =
+I=20
+can best support you in my role over Global Risk Management Operations.  I =
+am=20
+forwarding  a copy of the announcement regarding my expanded role that was=
+=20
+sent out in January.  Assuming that you were not paying particular attentio=
+n=20
+to trading operations issues at that point in time, this may be one of thos=
+e=20
+e:mail messages that you skipped.  I thought that it might be helpful for y=
+ou=20
+to understand the focus that I will have in working with trading operations=
+=20
+groups around the globe.  I certainly will look forward to working with you=
+,=20
+Tim and Kevin. =20
 
-In the Location box type: ftp://energy@ftp.fea.com
-Password: 2rbzxgv5
+I understand that Kevin will move into a role that is focused full-time on=
+=20
+systems implementation.  Who will assume the day-to-day lead responsibility=
+=20
+for Global Products trading operations in Houston and how will that=20
+individual report in to you? =20
 
-energy-2.0-win32.exe is for Windows 95/98/2000/NT. Download and run on
-a local drive.
-
-USING A DOS SHELL:
-
-At a DOS prompt type: ftp ftp.fea.com
-User: energy
-Password:  2rbzxgv5
-
-Type "binary" and hit 'return'.
-Type "ls" for a list of available files.
-Type "get" energy-2.0-win32.exe and and wait for the ftp> prompt.
-Type "quit".
-
-The file will be downloaded into the directory at which you entered the ftp
-site.
-Double click on the exe and follow the instructions on the screen.
-
-Kristin,
+I will be in the London office during the week of March 20.  I will leave=
+=20
+Houston on Sunday evening, so that I should be in the office by noon on=20
+Monday.  I plan to be there through Thursday evening.  Let me know if you=
+=20
+will be in town that week, so that we can schedule some time together.  =20
+--Sally=20

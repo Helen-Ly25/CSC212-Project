@@ -1,0 +1,84 @@
+New section 562 is not intended to have any impact on the determination
+under the Bankruptcy Code of the timing of damages for contracts and
+agreements other than those specified in section 562.  Also, section 562
+does not apply to proceedings under the FDIA, and it is not intended that
+Section 562 have any impact on the interpretation of the provisions of the
+FDIA relating to timing of damages in respect of QFCs or other contracts.
+
+This message is being sent from a law firm and may contain information
+which is confidential or privileged.  If you are not the intended
+recipient, please advise the sender immediately by reply e-mail and delete
+this message and any attachments without retaining a copy.
+
+We do know which companies use the system.  I don't know if that information is stored in a searchable format but there is definitely a customer database that has profiles stored for each customer and determines what they have access to on the system.  My guess is that the only way to answer the question is for someone to sit down with the list of all customers and try and figure out which ones are utilities -- a less than perfect process but one that would give you a ballpark number.
+
+Notwithstanding our discussion about customer lists yesterday, does EOL have a central repository of users that we can search to find the answer to this question?
+
+How many other utilities buy or sell on our system?
+
+GP
+Greg:  I wanted to make sure you knew about this.    I will continue to keep you in the loop on regulatory issues.   Best regards, Lisa
+FERC rejected the request by PGE to modify the Code of Conduct so that they could buy on EnronOnline.  Basically, FERC did not believe that buying thru EnronOnline was a guarantee that consumers in Oregon would not be harmed.  
+
+FERC found that There is, for
+     example, no assurance that the posted prices on EnronOnline                                     
+     represent prevailing market prices.
+          Applicants contend that, since PGE can transact with EPMI
+     via EnronOnline only at the posted price, there can be no
+     affiliate abuse.  We are not certain, however, that the posted
+     price necessarily represents the market price.  While, on the
+     surface, Enron Online may bear some resemblance to an index or an
+     auction, the posted prices for any product may not be the result
+     of a competitive market of multiple buyers and sellers; in fact,
+     for sales the posted prices represent what EPMI is willing to
+     sell at, and for purchases the posted prices represent what EPMI
+     is willing to buy at.
+
+FERC left open the idea that PGE could re-file to fix the affiliate abuse.
+
+As soon as we hear anything else, I'll let you know.
+
+Jim
+
+                                           96 FERC    61, 093
+                          UNITED STATES OF AMERICA
+                    FEDERAL ENERGY REGULATORY COMMISSION
+
+     Before Commissioners: Curt H*bert, Jr., Chairman;
+                          William L. Massey, Linda Breathitt,
+                          Pat Wood, III and Nora Mead Brownell.
+
+     Portland General Electric Company         Docket No. ER01-2097-000
+
+     Enron Power Marketing, Inc.                  Docket No. ER01-2103-000
+
+ORDER REJECTING TARIFF AMENDMENTS WITHOUT           PREJUDICE
+
+                           (Issued July 20, 2001)
+
+          In this order we reject, without prejudice, proposed
+     amendments of Enron Power Marketing, Inc. (EPMI) and Portland
+     General Electric (PGE) to their respective market-based rate
+     tariffs that would allow them to make inter-affiliate sales using
+     the EnronOnline trading platform.
+
+     I.   Background
+
+          On May 22, 2001, in separate filings, affiliates PGE in
+     Docket No. ER01-2097-000 and EPMI in Docket No. ER01-2103-000
+     (collectively Applicants) filed to amend their respective market-
+     based rate schedules to allow for inter-affiliate sales through
+     the EnronOnline trading platform, and to prohibit communication
+     among affiliates regarding the contents of prices posted on
+     EnronOnline or the times that PGE will be making trades on
+                 1
+     EnronOnline.   This amendment does not supplant the existing
+     provisions of PGE's and EPMI's currently effective tariffs which
+     allow for inter-affiliate sales subject to conditions that the
+     Commission generally imposes on inter-affiliate sales where there
+     are captive customers, e.g., allowing a public utility to sell to
+     its affiliated power marketer only at a rate that is no lower
+     than the rate it charges non-affiliates, requiring simultaneous
+     offers to non-affiliates, or requiring use of a relevant,
+     established index.  Rather, PGE and EPMI propose to amend their
+     respective tariffs to add a provision by which they will make

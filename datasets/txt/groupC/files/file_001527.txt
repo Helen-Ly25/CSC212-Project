@@ -1,75 +1,77 @@
-Dorothy Dalton
-Office of the Chairman
-Enron Broadband Services
-1400 Smith Street, EB4505
-Houston, TX  77002
-713-853-6724 - direct
-713-853-9469 - fax
+Mark
 
-	Jeff Skilling@ENRON
-	Sent by: Joannie Williamson@ENRON
-	03/26/01 03:42 PM
-		
-Dorothy, I have this meeting scheduled on Jeff's calendar from 1:30 - 2:30.  
-Do you anticipate Jeff and Ken being present for the first hour of the 
-meeting, and Ken handling the second hour?
+   
+
+Mark,
+Have you had a chance yet to prepare a Master Swap Agreement yet for HL&P?  I 
+would really like to start the ball rolling with the customer and get them a 
+copy to start going through.  Please let me know the status.
 
 Thanks,
-Joannie
+Jennifer
 
-Fyi - agenda for meeting with Partha Ghosh of Adventis next week.  Are Ken & 
-Jeff interested in dinner Monday evening?
+Mark, Please forward the Master Swap Agreement to Jennifer Sabine for her 
+further handling with her counterparty at HL&P.  Thank you.
 
-Dorothy Dalton
-Office of the Chairman
-Enron Broadband Services
-1400 Smith Street, EB4505
-Houston, TX  77002
-713-853-6724 - direct
-713-853-9469 - fax
-	Parthasg@aol.com
-	03/23/01 10:26 PM
-		 
-Dear Dorothy:
+There are a few points in here that you might be interested in - or not.
+Edmund:
 
-Thank you very much for your note; below I have laid out the agenda for the
-meeting for Ken and Jeff's approval:
+Thanks for your voice mail and sorry for the delay, just a couple of 
+questions and minor points ont eh GTC - 
 
-1. Introduction to Adventis and our work in the Broad band space; - 20 minutes
-2.  Ken's brief on Broad Band Services group's way forward: challenges,
-issues, aspirations; - 15 minutes
-3. Jeff's expectations and views form the corporate center;-10 minutes
-4. Adventis' approach, likely routes to partnership;-10 minutes
-5. Next steps: JEFF, KEN and our team.- 10/15 minutes
+In paragraph 1, the usual practice in North America would be for the executed 
+confirmation to control over other evidence.
 
-During the second hour with Ken, we wish to address specific points on the
-out come of the first meeting to define areas of focus for path forward:
+Since online credit derivatives are not traded under our existing master 
+agreements, we need to make clear to the Credit Group that these positions 
+should not be included when they determine their rights to call for 
+collateral under the masters.
 
-1 Strategic and operational issues for short term value creation, and
-long-term robust development of BBS as global player
-2. Acceleration capacity at BBS to capture short range opportunities versus
-outside assistance.
-3. Likely ways we could engage with Enron for both short term and long-term
-wins.
-4. Time line for creating the upside.
+I'm not familiar with the fraud limitation towards the end of Section 6.  Is 
+this particular to credit derivatives?
 
-I am sure Ken and Jeff, will have a lot to add. Please do let me know.
+With respect to the third paragraph of Section 9, we need to be aware that 
+these GTC's can be accepted by any EOL user while the ETA must be accepted by 
+the Mater User.  It is not entirely clear that all sub-users will have the 
+authority to amend the ETA.  Is the purpose of the second sentence to 
+"deactivate" master agreements that might otherwise control the transaction?  
+If so, in other circumstances where we needed to force the GTC to override a 
+master, we have taken additional steps to notify the affected 
+counterparties.  (I can't remember if we required that the counterparty 
+execute a side letter or if we just notified them that acceptance of the GTC 
+would acknowledge that the master did not control.)
 
-Dorothy, given the significant challenges and opportunities ahead for Enron
-BBS, we will have four of our senior most partners with deep insights into
-Broad band and ASPs/CSPs join the meeting. I will come the night before, if
-possible to have dinner with Jeff and/or Ken. Please do let me know the
-possibility.
+I'm sure you guys have spent untold hours on the definition of Bankruptcy 
+Event, but I do want to point out that under US bankruptcy law it is 
+impossible to have an involuntary bankruptcy dismissed within 30 days.  If we 
+actually want the poor unsuspecting Reference Entity to have a chance to have 
+the case dismissed, 90 days might do it (I am told that the various periods 
+for notices and responses prior to the date a hearing may be held add up to 
+more than 60 days).
 
-Regards,
+I'm uncomfortable with the use of the term "Month."  What would the Effective 
+Date be for a transaction entered into on December 30?  You could argue that 
+it is either the last day of February or the first or second day of March.  
+The ambiguity could be resolved by using a number of days and a business day 
+convention.
 
-Partha Ghosh
-617 421 9990 X475
+This is probably an issue for all of our derivatives  -  should we apply a 
+different interest rate to non-US$ payments?
 
- - att1.htm
+It is Mark Haedicke's relatively unwavering policy that US. derivatives 
+trading agreements be subject to arbitration.  We rarely submit to the 
+jurisdiction of NY courts unless the counterparty is incorporated outside the 
+US.  Unless you have received a special dispensation from Mark, there is some 
+straightforward arbitration language in the ENA financial GTC.
 
-Dorothy, Joannie may have already responded, but Jeff is not available for 
-dinner Monday night.  This was communicated to Dr. Ghosh last week.  SRS
+Our other derivatives agreements contain confidentiality provisions - have we 
+decided not to include one here for a particular reason?
 
-Fyi - agenda for meeting with Partha Ghosh of Adventis next week.  Are Ken & 
-Jeff interested in dinner Monday evening?
+Again. sorry for the delay.  I will be here all week and happy to discuss any 
+of these points.
+
+Mark
+
+Edmund Cooper
+02/15/2000 10:29 AM
+Dear Gavin,

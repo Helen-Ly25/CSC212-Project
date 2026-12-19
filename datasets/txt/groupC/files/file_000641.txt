@@ -1,74 +1,74 @@
-Annual reviews aimed at weeding out the least productive 5 to 10 percent of the work force damaged morale, and some longtime employees felt unwanted. "There were all these M.B.A.'s coming in and they were evaluating things differently," said Becky Cantrell, who worked on regulatory matters. "I was one of the oldest people at 55. When I saw someone my age it was a relief."
-
-For all the doubts some employees harbored, others reveled in the derring-do atmosphere even after Enron's financial fall, and cringed at the prospect of being acquired by Dynegy Inc. (news/quote), a stodgy Houston electric utility.
-
-"They bragged about being a meat-and-potatoes company with people who went to the University of Nebraska," one former Enron employee said. "We had all these hyperactive Harvard and Stanford types. It would have never worked."
-
-After the merger fell apart, Enron filed for bankruptcy protection on Dec. 2 and laid off about 4,000 employees in Houston. Over the next few days, television crews filmed weeping employees streaming out of the headquarters and carrying boxes of personal belongings, even as construction workers put finishing touches on Enron's shimmering new 40-story headquarters office tower. Some got word of their dismissal via voice mail. Others are still packing up and wondering.
-
-"I don't think Enron will ever be recreated," Mr. Shankman said on Thursday, sitting on a nearly empty trading floor that was built for 500 people at Enron. "Maybe we got into some businesses too quickly and too early."
-
-Enron officials and management experts insist it was not the corporate culture that brought Enron down; it was accounting mistakes or the ballooning debt of hard assets, like projects in Brazil and India.
-
-Those facts may now be plumbed by business school case studies. In the meantime, some former employees have created Enron alumni Web sites. Others are writing letters to The Houston Chronicle about how, for a brief time, they thought they were part of something special.
-
-"Enron was what I thought epitomized a global `American Dream' of sorts," wrote Kathy Walthall, a former Enron contractor. "By far the best days of my career were as a consultant for Enron. The environment was an extreme rush. Very busy, very progressive and innovative."
-
-But Ms. Walthall said she was also outraged at the board for allowing the company to fall so swiftly.
-
-"I really hope the company turns around," she wrote. "But I know it will never be the same."
-
-Copyright 2001 The New York Times Company | Privacy Information     
-
-I am unable to log on to local enpower, I get a dialog box that says the following
-
-Script:  W:\Scripts\enpower.vbs
-Line:  476
-Char:  13
-Error: Permission Denied
-Code: 800A0046
-Source: Microsoft VBScript runtime Error.
-
-we have to apply for TISN registration at NERC.com
-
-The CAISO Tariff will require "Newco" to provide "NERC tagging data."  What is the process to get NERC to assign us an identification number, or whatever it is they assign us?
-
-can you tell bob?  I got an undeliverable message from his e-mail address
-
-Cara,
-Sounds great.
-
-See you tomorrow at 9am!
-
-Thank you,
-
-John Oh
-Let's meet tomorrow morning about 9 am to let me show you all of the tools that scheduling uses.  I expect it will take about 15 minutes.
-
 Thanks,
 
-Cara
+Adam Bayer
 
-she said she would get it for me after this conference call.  Are there going to be more Enron layoffs?
+this is my idea of vacation...
 
-I spoke with Julie and asked her again as well....my only concern with UBS is that they are swamped at the moment, and these requests usually take a day or two to turnaround (I have put the request to UBS as well - so lets see who does it first!).
+yes i will
 
-Let me know if you get it from Julie or if I receive from UBS first, will give you a call to fax.
+John - I got a call from Warren Tashnek today.  He is concerned about the 
+usage of the Fimat line because the trading volume is not covering its 
+costs.   He wanted to know how to increase business with Enron.  I referred 
+him to you.  As you know, he is so nice and not trying to start a fight with 
+us but needs more trades to justify the cost of the line.  Will you please 
+address this with him?  
 
-Amy
+Thanks, Sarah
 
-I have asked her a couple of times, so if you have one that would be better.
+SOblander@carrfut.com on 05/04/2001 09:31:27 AM
+Several people have asked how to read the Carr Futures option candlestick
+charts.
+Attached is a research note discussing tracking and trading option
+volatility.
 
-Good morning Cara!  Hope that you had a good weekend - when do you move into the new condo?
+(See attached file: Tracking and Trading Nat Gas Vols.pdf)
 
-1.  UBS payrolls are the same as Enron (isn't that nice - no change there)!
+Carr Futures
+150 S. Wacker Dr., Suite 1500
+Chicago, IL 60606  USA
+Tel:  312-368-6149
+Fax:  312-368-2281
+soblander@carrfut.com
+http://www.carrfut.com
+ - Tracking and Trading Nat Gas Vols.pdf
 
-2.  Julie Kearney should have a copy (I know she was keeping copies in case something happened to the fed ex packages).  Let me know if she doesn't have for some reason.
+do you know what my user id and password are?
+eserver@enron.com on 05/04/2001 10:37:18 AM
+The following expense report is ready for approval:
 
-Have a great day!
+Employee Name: Henry Quigley
+Status last changed by:  Automated Administrator
+Expense Report Name: Quigley050401
+Report Total: $107.45
+Amount Due Employee: $107.45
 
-Amy
+To approve this expense report, click on the following link for Concur 
+Expense.
+http://xms.enron.com
 
-Good Morning Darling,
+i like that feeling...as long as someone doesnt punch you in the gut.  i'm 
+going to san antonio at lunch today to play soccer so i just took the day 
+off.  catching up on 2 weeks of email.   i know how to relax don't i
 
-Do you know when the UBS paydays are?  We are just trying to figure out what to expect.
+Every single muscle in my stomach is sore.
+
+absolutely...though i'm not sure how you do it.  call chris gaskill and he 
+should be abl to help.
+
+John,
+
+Could I get access to the gas message board?
+
+KJM
+
+Jeff:
+To explain the P&L of -349,000  : 
+We executed the trade when you gave the order (the delta anyway), first thing 
+in the morning.  The market rallied 8 cents from the morning, with the back 
+rallying about 2.5 cents.  On 904 PV contracts, curve shift was -226,000.  
+The balance, $123,000,  is almost exactly $.01 bid/mid, which I think is 
+pretty fair considering the tenor of the deal and that it included price and 
+vol.  Cal 3 straddles, for instance, are $1.39 / $1.45.
+
+Looking out for you bubbeh:
+John

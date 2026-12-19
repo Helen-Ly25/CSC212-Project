@@ -1,78 +1,75 @@
-!
-!
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                       !
-!
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                       !
-!
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
 
- - Smith.doc
+Please do this ASAP...I have to head out of town for a few days and we need this done ASAP.  Thanks.  Curves are under NW and SW in the netco directory - ask Kam for help.  Thanks.
+PL
 
-FYI
+The curve files for Netco will need to be modified before they are used in the new environment.
 
-Vince
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
 
-Osman Sezgen@EES
-02/18/2000 08:50 AM
-Vince,
+2) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
 
-I do not think that there is match with our group but I forwarded Steve's 
-resume
-to Ford Cooper and Joe Phalen of the Water Group.
+3)	Save your curves as normal
 
-Regards,
-Osman
+4)	Any questions or problems, please give me a call 
 
-Charlene,
-I am sending you as promised the information I have about 3 of our summer 
-interns.
-I shall fax you this morning two additional resumes I have in hard copy.
+<Embedded Picture (Metafile)>
 
-In the case of Paulo Rocha we don't have a formal
-resume, just a letter from him with the summary of his skills.
+NG-Price contains All physical and All intercompany
+ENA-FT-WC-SJ Financial Deals that are out of the money
+ENA - FT-WT-SOCAL Financial Deals that are in the money
 
-Thanks for your help. Enron desperately needs this talent.
+Shout with anymore questions.
+PL
 
-Vince
+FYI -looks like everything is fine.  sorry for the mix up.
+PL
 
-Drogi Panie Andrzeju,
+Dinah or Karla,
 
-Probuje skontaktowac sie z Jarkiem Astramowiczem, by znalezc sposob 
-dofinansowania Waszej imprezy. 
-Jedyna mozliwosc, by to zrobic jest poprzez Enron Poland. Mnie byloby
-bardzo trudno usprawiedliwic to z mojego budzetu.
+We have been experiencing some call volume on active employee's who are receiving term packet information from Hewitt, but are still active in the system.  Do you know why that is?
 
-W. Kaminski
+Please advise.
 
-Szanowny Panie Kaminski!
+Thanks.
+Irma Alvarez
+HR Svc Connection
+Ext. 3-1543
 
-Nazywam sie Andrzej Wodnicki i jestem czlonkiem Stowarzysznia Studentow 
-AIESEC przy Szkole Glownej Handlowej (dawnej SGPiS).
+P.S. Phillip - I show Melissa active in SAP with no future term action out there.  Thxs, Irma 
 
-Prosze o poswiecenie paru chwil na przeczytanie tego maila.
-(Kontakt do Pana otrzymalem od kolegi, ktory organizowal prezentacje firmy 
-ENRON na SGH, a posrednio od Pana Jarka Astramowicza, przedstawiciela ENRON 
-na Polske.)
+Melissa Videtto received a termination package over the weekend and should not have.  Can you please confirm she has not been terminated so I can send an email confirmation to her manager and herself?  thanks
+
+Marla Barnard
+Vice President - Human Resources
+Enron Net Works and Enron Broadband Services
+713-345-8158
+Cell:  713-898-3083
+
+P-1450608
+B-1450609
+I-1450610
+GDM-1450611
+GDY-1450612
+
+PL
+
+here is the forwards detail minibook.  Looks like three deals today.  I have sorted by counterparty and period.  Looks like a few of these deals go out to calendar year 2002.
+PL
+ 
+
+While I was out Friday, we were expecting to get letters for people to sign for Netco, any news on that?
+PL
+
+file is saved to o:/_dropbox/finanical transprt 1220
+PL
+
+if your values ref out on the transport model - hit Clt-Alt-F9.
+PL
+
+here it is, good luck.
+PL

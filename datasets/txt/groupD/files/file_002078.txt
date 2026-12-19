@@ -1,74 +1,75 @@
-Many thanks,
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-James
+schedule 30 min to sit down with me either mon or tues after 430.  if you want to get info, sending out an email survey is not the right way.  much easier to respond to a question in voice rather than typing it out.  
 
-|------------|
-| (*) Normal |
-| ( ) High   |
-|------------|
-|--------------------|
-| [ ] Return receipt |
-|--------------------|
+<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
+Hello Mr. Arnold,
 
-Edmund.Cooper@enron.com
-Memo
- cc:     Clare Godson, Denis.O'Connell
+Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
+none of my teammates are available to meet with you today.  Would you please
+review our questionnaire and reply back to me with your comments about the
+questionnaire and answers to any questions that apply to your work.
 
- bcc:
+We will follow up with you later this week if we have questions.  Thank you
+for your help.
 
- Subject Re: Bank ISDA credit
- :
+Charles Womack
+2002 Rice MBA Candidate
+281-413-8147
+cwomack@rice.edu
 
-________________________________________
+ - Questionnaire.doc 
 
-On point 2. below, I would leave this blank for the moment and add in a
-later draft. Thanks, Edmund
+										probability   *	payout	=
+1 heads									.5		0	= 0
+   tails		2 heads 							.25		1 	= .25
+		    tails		3 heads					.125		2	= .25	
+				   tails		4 heads			.0625		4	= .25	
+						   tails		5 heads	.03125		8	= .25
 
-Edmund,
+which game is that?
 
-Two further questions:
+Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 *
+8+....
+                   = 0        +.25       +.25      +.25      +.25      +...
+                   = infinity
 
-1.  Automatic Early Termination.  The Policies and Concessions Guidelines
-table indicates that AET should be applied / disapplied in accordance with
-the recommendations contained in the ISDA netting opinions, as summarised
-by the matrix recently provided to Enron by Cathy Ryan.  However, where the
-matrix indicates that AET is "Recommended", but is not "Necessary", what do
-you want us to specify?
+Please respond to <epao@mba2002.hbs.edu>
 
-Please note that generally we think that Automatic Early Termination should
-not apply unless there is some legal advantage in including it (ie. where
-local counsel has indicated that it is necessary/strongly recommended in
-order to enforce close-out netting under the particular insolvency rules
-applicable to the counterparty).  This is because there are practical
-disadvantages associated with it.  The main disadvantages are:
+rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads you get after the first you double your
+money.  So if you flip heads 3 times and then tails, you get $4.  What's
+you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
+what you charge me play against you?)
 
-(a)  the fact that it cannot be waived by the Non-defaulting Party, which
-therefore loses its discretion as to whether and        when to terminate;
-and
+eat my shorts
 
-(b)  the risk that Early Termination will occur without the knowledge of
-the Non-defaulting Party.
+3:1 and your on
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-As  far  as  we  are  aware,  Automatic Early Termination is currently only
-necessary  in  relation  to counterparties located in Denmark. As a result,
-you  may  wish  to  consider  disapplying  Automatic  Early  Termination in
-relation to counterparties in all other jurisdictions.  Please note that we
-understand  that Automatic Early Termination is recommended (although it is
-not  necessary) for counterparties located in Singapore, Switzerland, Japan
-and the Netherlands.   As a result of these recommendations, you may prefer
-that   Automatic  Early Termination continues to apply.  Please let me know
-how  you  would  like  me  to  revert  to proceed in the first draft of the
-Schedules where AET is recommended, but not necessary..
+the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    that's all the juice i'll pay.
 
-2. Date of the Agreement.  I should be grateful if you would provide us
-with details of the date of the first trade for each counterparty where
-EnronCredit.com Limited has an existing trading relationship with the
-counterparty.  If we have not received this information before the first
-draft Schedules and cover faxes are ready for distribution, then we will
-add these details in a later draft.
+Most import  - the wager - I will take the over on May NG (4.95). 2:1 is okay--- $5 per penny okay? 
 
-I look forward to hearing from you.
+Agree - Products
+Rally is not different for products. 92% of heating oil is made ondemand  (storage is not as important as in nat gas) Heat will get ugly this October and then give it up (unless we have 7 blizzzards in the Northeast very early). 
+SOme things to consider :
+1- in the next 3-4 weeks we will finish the very heavy maintenance season and be in full blown gasoline season.
+- yields will be preferentially shifted for HU
+3- nobody will pay any attention to HO
+2-HO will have incremental demand due to utlity switching and will quietly build slower than last year 
+4- therefore by September everyone will freak out
+5- After the OCtober contract expires (HO) , everyone will realize (similar to NG) that the world will not end.
 
-Many thanks,
+Where does this get us:
+1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind will have been taken out of HU sails - plus you can do it month avg--therefore less noise)
+2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng puts nov-jan
 
-James
+Ng-Disagree:
+I think prices stay high through June. The big drop off come some where in July 15 to Aug 15 and downhill from there. (Looks like 1998)

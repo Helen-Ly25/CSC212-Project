@@ -1,80 +1,74 @@
-The vote is in, and Vodafone Group is the UK's #1 mobile
-telecommunications company, serving about four million
-customers. It operates analog and digital cellular networks
-offering voice communications, messaging, paging, and mobile
-data services. Vodafone sells its cellular phone services
-through three distribution businesses: Vodafone Retail,
-Vodafone Connect, and Vodafone Corporate. The company provides
-cellular services in 12 countries outside the UK; international
-operations account for 28% of total revenues. Vodafone will
-nearly double its size with the purchase of US-based AirTouch
-Communications.
+Any GCP adjustments will be highlighted in red.
 
-For those of you living in a cave or that were abducted by
-aliens, VOD recently merged with ATI. The deal calls for ATI
-shareholders to receive 1/2 share of VOD plus $9 in cash. Simple
-math says it's better to trade the stock that moves point for
-point, not a half for a point. Vodafone's phones are owned by
-1 in 15 people in the U.K.  The deal with ATI has been applauded
-by most, thus the nice run that VOD has had even though it was
-the purchaser. VOD took a dip today and this might present a
-good buying opportunity. Watch for a direction on Friday.
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-A European official stated that the VOD-ATI merger is a perfect
-fit. The only problem seemed to be in Germany, where both
-companies have ownership in competing firms.  VOD has mentioned
-they are willing to sell the ownership they have in one of
-the companies.  Projected annual sales for the combined company
-is around $10 billion.  Pretty impressive.
+ 
 
-*OI is low because the stock moves so quickly.
-BUY CALL FEB-190 VOD-BR OI=31 at $ 9.50 SL= 7.25
-BUY CALL FEB-195 VOD-BS OI= 0 at $ 7.38 SL= 5.75
-BUY CALL MAR-190 VOD-CR OI=22 at $13.13 SL= 9.00
-BUY CALL APR-190 VOD-DR OI= 3 at $15.88 SL=12.00
+Best Rgds.
 
-Picked on Jan 21st at $190.31   PE=66
-Change since picked     +0.00   52 week low =$ 75.19
-Analysts Ratings    3-2-2-0-0   52 week high=$197.00
-NEXT   earnings  01/99 est= ?      actual=.61
-Future earnings  05-27 est= 1.56   versus= 1.21
-Chart = http://quote.yahoo.com/q?s=VOD&d=3m
+Samuel x3-9890
+ENW_GCP
 
-*****
+Please see attached.
 
-QWST - Qwest Communications $59.38 -.88  (+3.07)
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-The Colorado based Qwest Communications International is the
-fifth largest local and long distance telephone company in
-the United States.  It is also secures broadband
-Internet-based data and provides voice and image
-communication capabilities to businesses and consumers.
-It is currently expanding its reach into Mexico and most of
-Europe. In the US, QWST is building its Internet
-Protocol-based fiber-optic network which will connect
-over 130 cities by mid 1999.
+US Steel Hot Rolled Plate Phy
 
-The telecom service sector has been on Wall Street's good
-side as of late.  U.S. telecommunication companies are
-expected to meet or slightly beat estimates due to the
-increased demand for phone lines, Internet access, and
-other phone services.  Qwest is projected to announce its
-earnings in three weeks on February 11th.  Even though QWST
-was set back slightly on Thursday in a weak market, we feel
-Qwest has the potential to make a run.  Wait for confirmation
-of positive movement before positioning yourself for earnings
-movement.  [note: Zack's has earnings date as the 11th.
-QWST's investor relations said they have not released a
-date yet.]
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-News:  Qwest has recently formed relationships with several
-companies.  The most recent is with Verio Inc.  QWST was
-awarded a contract worth up to $60 million to provide Verio
-with additional broadband capabilities.  Qwest will also help
-Ford, the car company, with its domestic and international
-communication needs.  Hometown Connections and Qwest will work
-together to provide community owned electric utilities voice
-and data telecommunication services.  Qwest will also invest
-$15 million in Covad Communications Group Inc, a company that
-provides high-speed digital communication services, to extend
-its ability to provide users with nationwide connectivity.
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
+
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
+
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
+
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+Thanks Bill - appreciate your help!

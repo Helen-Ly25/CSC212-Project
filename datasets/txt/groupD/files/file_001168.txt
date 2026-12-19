@@ -1,74 +1,75 @@
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+A customer can access all of NNG accounting documents( all invoices and their supporting documents).  However, due to tighter security coding in Business Objects compare to Actuate, reports are now only viewable by one party, instead of two parties. For example, at a poi where there is an agent and an operator, the agent is only able to view the Measurement Info, Daily Volume Allocation and Allocation statements.   IT is researching a fix to a situation like this.
 
-on these assignments how much can be taken from the NYMEX web site ?
-I was finishing the write up and came across there web presentation that is
-much more detailed. Can we copy it over to be used ?
+If you still would like to meet with me to explain further, give a demo (or have  lunch meeting with just the three of us!), let me know.
 
-dq
+Thanks 
+Larry 
 
-Hello Dutch.
+        Ava, please coordinate with Alma a time Rick, Larry and I can talk about the 
+        flowing gas documents no accessible to customers.  Thanks. Lynn 
 
-Below, I've detailed your assignment for the upcoming week. I've included
-the high-level outline for each content area that you should follow when
-writing this content. Remember - this assignment should be placed in the
-ECW that Monica and I showed you last week. I've included instructions to
-remind you how to use this tool.  Note - If the content you have written
-does not fit onto the page, please just send it to us in an email. Thank
-you!
+I am very glad to hear that the key documents are up, running and accessible.  I would like to discuss the documents that the customers cannot access.  I would like to totally focus on the new contract system on Monday so Tuesday would fit my schedule better.
 
-Website:
-http://reds2000.click2learn.com/PROJECTS/accenture/Enron/launchpad.html
-Login: dquigley
-Password: Enron4
+Rick 
 
-(See attached file: ECW Instructions.doc)
+Rick and Lynn, 
 
-This Week's Assignment: This week's assignment will be to write about each
-of the following areas:
-1) Uses of Futures  (Page 1_4_3_1  -  in the Futures topic)
-2) Buying a Call/Selling a Call (Page 1_7_4_1  - in the Options topic)
+I just wanted to give you an official memo that the NNG Flowing Gas Documents are now online with both the Reservation, Commodity, Variance and Imbalance invoices and their supporting documents.  NNG Customers are able to view both the Aug and Sep 2001 accounting month reports.  The customer can also view the 5 original Flowing Gas documents (Contract Imbalance, Shipper Imbalance, Invoices (Reservation and Commodity only), Allocation, and Measurement Information) from May 2000 to Aug 2001 accounting months via a hyperlink to Actuate.
 
-Due Date: Friday, October 19th, 2001
+During the next couple of months, I will still be working with the NNG reps and customers on various issues regarding the Flowing Gas reports: for instance, researching why the customer cannot access certain documents.   I will also be meeting with Legale and IT weekly on enhancements to Flowing Gas that are needed.
 
-Outlines to Help Guide You When Writing
-Uses of Futures
-   Hedge (temporary substitutes for physical transactions planned for the
-   future)
-   Speculation (hope to profit from future price changes)
-   Physical (Make or take delivery)
-   Price discovery (find out what the price of the commodity is at a
-   particular time in the future)
+See me if you have questions. 
 
-Buying a Call/Selling a Call
-   Buying a Call: Long position
-   Physical and financial example and payout associated with it
-   Selling a Call: Short position
-   Physical and financial example and payout associated with it
-   Market expectations on when to buy or sell a call
+Larry 
 
-Finally and most importantly, please keep in mind that the completion of
-these assignments significantly impacts the the ability of our BRM project
-to stay on schedule and within budget. If you are unable to complete this
-assignment, please notify me ahead of time and provide an estimated time
-for completion.
+	Bob, I will be out of the office on Monday, Oct. 22nd., but Donna and John can work with
+	Williams and the team to meet on MOPS scheduling.  I would like for you to meet with
+	Donna and John before the 22nd to be sure we are comfortable with what information to
+	pass back and forth.  
 
-Thank you.
+	John, would you take the lead working with Donna and Bob to cover the meeting on Monday.
 
-Sheri A. Righi
-Accenture
-Human Performance Service Line
-Hartford - One Financial Plaza
-Direct Dial: 860 756 2245
-VPN & Octel: 765 2245
-e-mail: sheri.a.righi@Accenture.com
+	Thanks. Lynn
 
-This message is for the designated recipient only and may contain
-privileged or confidential information.  If you have received it in error,
-please notify the sender immediately and delete the original.  Any other
-use of the email by you is prohibited.
- - ECW Instructions.doc << File: ECW Instructions.doc >> 
+Lynn,
 
-can we move our meeting up to 2:30 i have another meeting at 3:45 that i have to attend ?
+I got a call from Dan McVay, the senior commercial guy at Williams Field Service this evening, and he relayed a request from his scheduling group in Tulsa.  They would like to visit with the team involved with the scheduling and nomination process for MOPS on Monday, Oct 22nd., probably most the day  This is in anticipation of their assuming responsibilities for the system.  They would like to observe the process and the procedures we go through everyday to administer the pipe. They will still require an interim period whereby we provide these services for them until they modify their computer systems, but this visit will allow them to qualify the task that they need to capture, and let them see what system changes they will need.
 
-dq
+Thanks, 
+
+Bob
+
+	Hey, I got your message and you can flirt with me any time.  Lynn
+
+Just seeing if I can send out a message.   Actually, I just wanted an excuse to flirt with you.
+ 
+WD
+
+	Tom, we would be glad to do a timeline review.  I will be out of town until next Wednesday.
+	
+	John, would you please give Tom a call and work with Ava to set up a time for us to review.
+	Tom, did a "brown bag" session work for you guys from 11:30 to 1:00?  If so, we can go
+	that route again.
+	
+	Thanks. Lynn
+
+Lynn, since we were unable to get to the review of the nomination process during today's brown bag lunch, there are several of us here in Omaha who would appreciate a follow up session to review the basics of the nomination and confirmation process.  Please let me know if we can get this lined up.  Thanks,
+
+Tom Halpin
+Enron Transportation Services
+402-398-7334
+Tom.Halpin@enron.com
+
+	Sounds like we are getting quite a bit more feed back.  We better re-group first
+	thing in the morning.  Is everyone available at 8:30?  Thanks. Lynn
+
+FYI
+John, Please don't kill the messenger, but Lamar Power called along with CMS Marketing today asking that the Scheduled Quantities Report please be reinstated.  This report included receipt and delivery volumes, a summary, as well as, Month to date information. The new report gives them very little to work with and a lot of information they don't need on this report.
+
+This is currently under discussion but no decision has been made yet, try and work with the customer with the new report.
+
+JWB
+
+FYI - CMS Continental is asking for this report to be re-instated.
+
+Jean

@@ -1,78 +1,76 @@
-?  Italy:  Italy approved its market deregulation decree in
-              March '99; in some measures, it goes beyond the EU Directive.
-              ENEL had dominated 80% of generation; by 2003, no entity can
-              control more than 50%, or 30% by 2005.  This requires that
-              ENEL sell between 15GW and 22GW of its 57GW by 2003.  It has
-              separated G-T-D into separate legal entities and been 34.5%
-              privatized.  A second tranche should take place in 2001.  A
-              pool mechanism should be operating by 2001.  Consortia of
-              industrials using more 30GWh/year can contract directly with
-              IPPs; by 2002, the threshold will be 9GWh/ year. The
-              potential free market currently amounts to 80 TWh a year, or
-              30% of total demand.  This will increase to 40% in 2002.
-              ENEL, who has a de facto monopoly on T&D, will retain
-              ownership of the national grid assets; a separate state-run
-              ISO, GRTN, will run transmission and dispatching.  A pool
-              mechanism, operated by a GRTN subsidiary, should be operating
-              by 2001; in the meantime, the market uses bilateral
-              contracts. (Valentina Grifo, White)
+VIctor
 
-           ?  Netherlands:  By June '00 three of the four large generation
-              companies had been sold to foreign energy groups.
-              Competition for large industrial users began in August '98.
-              Large industrials (33% of the market) can currently choose
-              their supplier.  By 2002, 58% of the market will be
-              competitive, and in 2004, there will be full customer choice.
-              The Amsterdam Power Exchange, modeled along Scandinavian
-              lines, was launched in May '99.  The APX allows players to
-              trade power over the Internet on an hourly basis for the next
-              day.  In April '00, it added day-ahead prices at border
-              points for Germany, although it is not yet much used; if
-              successful, Belgium would follow. In October '00, the
-              government agreed to buy the entire high voltage network,
-              TenneT, from the four generation companies for $99.1 million.
-              Their goal was to improve the supply market and to increase
-              real competition. (White, Karel Tutein Nolthenius)
+Put me down for the 15th also.  Thanks.
 
-           ?  Norway:  Norway opened up to retail access in one fell swoop
-              in 1991. "Real" retail access got started in 1995 when the
-              meter requirement was abolished; switching got started in
-              1997 when a switching fee was canceled.  The current
-              accumulated switching rate lies at 14%. Distribution tariffs
-              are regulated and transparent according to rTPA. Norway forms
-              part of NordPool. (Cecilia Bergman)
+DG    3-9573
 
-           ?  Portugal: Portugal brought new regulations into force in
-              January '99.  They include a price-cap system for determining
-              tariffs and the creation of two coexisting supply systems:
-              public and independent.  Each is locked into supplying the
-              national grid (REN), a regulated and EdP-owned monopoly.
-              Producers within the independent system can currently supply
-              eligible customers who consume more than 9GWh/year at a
-              single site.  The country's four discos may purchase up to 8%
-              of consumption outside the public system.  Portugal's
-              regulator, ERSE, needs either to extend the eligible
-              customers or raise the allowed percent for discos in order to
-              reach the percents required by the Directive.  The government
-              sold another stake of 20% of state-owned Electricidade de
-              Portugal in October '00, following two successful offerings
-              in '97 and '98.   This offering raised $1.34 billion.  The
-              state retains 32.6% and "golden share" voting rights. (Rui de
-              Sousa)
+   
 
-           ?  Spain: After several major Latin American purchases, Endesa
-              moved to restructure and consolidate at home, announcing in
-              October '00 the merger with Iberdrola.  The resulting company
-              would have 80% of the market, so it would be forced to shed
-              generation and distribution assets.  It would also create the
-              world's 4th largest utility, by market cap. There is also
-              movement with the smaller two players.
+Please review the below calendar, then inform me of  any revisions that need 
+to be made on your vacation time.  
 
-              The Spanish regulator is applying an eligibility schedule
-              faster than the minimum requirements of the EU Directive
-              providing for full market opening by January 2003. Several
-              foreign players are already authorized to supply eligible
-              consumers and there are new generation capacity additions
-              announced by some of the large international. Nearly 60% of
-              the market can now choose its supplier.  A mandatory pool
-              with a bidding system started in Jan '98. (White, Dominguez)
+Thank you,
+
+Irena
+
+Eric,
+I am afraid I have not made that much progress on my assignment.  I talked to 
+ML Ruffer about the $1.2M basis swap.  She does not specifically know about 
+the deal, but does know she gave between $1M and $2M to the West desk out of 
+a reserve behind the scenes.  I don't know for sure, but this has to be how 
+the $ got in the West P&L.  It is booked on 11/12/99 which is between 
+EC3952.P (the annuity getting the unamortized $27M into the West desk) and 
+EC3952.S (the annuity getting the $5M from Corp into the West desk).  I 
+hadn't paid attention until just now, but Suzette Emmons booked the deal.  
+She ran the transport book at that time.  
+
+The physical buys from Canada (EC2208.11, EC3952.15, and EC3952.11) are 
+booked correctly in Sitara.  EC3952.11 was changed by Kathy Reeves from 
+ending in '08 to ending in '01 on 4/4/00.  However, the end date remains '08 
+in Sitara.  I don't know why the term was changed.
+
+I have meetings almost all day.  I will still try and investigate, but I know 
+you were looking for some answers today.  You may want to try and get in 
+touch with Suzette and see if she remembers the basis swaps.
+
+DG    3-9573
+
+Carlos Giron <cgiron@mindspring.com> on 11/14/2000 07:28:23 PM
+Return-Path: <bobbyo16@hotmail.com>
+Received: from hotmail.com ([216.33.241.194]) by walker.mail.mindspring.net 
+(Mindspring Mail Service) with ESMTP id t0r0ej.4b9e.37kbi73 Sat, 11 Nov 2000 
+12:28:51 -0500 (EST)
+Received: from mail pickup service by hotmail.com with Microsoft SMTPSVC;  
+Sat, 11 Nov 2000 09:28:50 -0800
+Received: from 24.162.99.11 by lw8fd.law8.hotmail.msn.com with HTTP; Sat, 11 
+Nov 2000 17:28:47 GMT
+X-Originating-IP: [24.162.99.11]
+
+Share information about yourself, create your own public profile at
+http://profiles.msn.com.
+
+Return-path: <BMess6944@aol.com>
+
+Return-Path: <bobbyo16@hotmail.com>
+Received: from  rly-zd02.mx.aol.com (rly-zd02.mail.aol.com [172.31.33.226]) 
+by air-zd04.mail.aol.com (v76_r1.23) with ESMTP; Fri, 10 Nov 2000 18:12:38 
+-0500
+Received: from  hotmail.com (f81.law8.hotmail.com [216.33.241.81]) by 
+rly-zd02.mx.aol.com (v76_r1.19) with ESMTP; Fri, 10 Nov 2000 18:11:16 -0500
+Received: from mail pickup service by hotmail.com with Microsoft SMTPSVC;  
+Fri, 10 Nov 2000 15:11:03 -0800
+Received: from 207.8.109.227 by lw8fd.law8.hotmail.msn.com with HTTP; Fri, 10 
+Nov 2000 23:10:59 GMT
+X-Originating-IP: [207.8.109.227]
+
+Share information about yourself, create your own public profile at
+http://profiles.msn.com.
+
+ - GREATJ.jpg
+
+I was going to last night, but it didn't sound like you wanted to talk.  We 
+had a great time.  Only wish we could have stayed longer.  It was cold but 
+the game was fun.  It was good to see the kids getting along as well as they 
+did.  We will try and make it a regular trip.  We also spoke about maybe 
+getting together in Dallas sometime next year.  I need to go, but will talk 
+to you later.

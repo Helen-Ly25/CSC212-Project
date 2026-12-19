@@ -1,76 +1,80 @@
-Network World Fusion is part of IDG.net, the IDG Online Network.
-IT All Starts Here:
-http://www.idg.com
+D
 
-Copyright Network World, Inc., 2000
+   
+	
+	
 
-NETWORK WORLD FUSION FOCUS: AMY LARSEN DeCARLO
-on STORAGE IN THE ENTERPRISE
-Today's Focus: The case for network-attached storage
-03/21/00
+Daren,
 
-Dear Wincenty Kaminski,
+I need a deal set up for Nov 00.  Per Gary Hanks, gas is taken from South 
+Texas and put into Midtex Pipeline at Dewville and taken out at Sheridan - 
+HPL mtr 8741/Midtex mtr 1587.  Let me know if you need further information.  
+Thanks
 
-~~~~~~~~~~~~~~~~This newsletter sponsored=20
-by W. Quinn ~~~~~~~~~~~~~~~~~
+Thu
 
-How to Regain The 30% of NT/2000 Server Space That=01,s Wasted
-FREE! Get a grip on spiraling disk consumption and regain 30% or more
-of your Site=01,s enterprise storage capacity. Wquinn=01,s StorageCeNTral
-lets you: Monitor, track and control user disk consumption; identify &
-remove old files that clutter your drives; and control what types of
-files your users can write to your servers.
-Get a grip on your NT/2000 storage space -- FREE eval:
-http://www3.nwfusion.com/click;1051780;0;0;2;0;?http://nww1.com/go/1051780.=
-htm
-l
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Copy and paste URLs that break in two lines and remove extra spaces.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+I think I hate football too.  4th and goal on the 3 yard line, to win the 
+game, and RC decides to change his lifelong coaching strategy from run, run, 
+run, to pass the ball.  Why not Ja'mar??  The guy who carried 3 defenders 
+into the end zone earlier.  Anyway, we beat the spread and I got $20 from 
+your friend Mary.  So things are not all bad.
 
-Today's Focus: The case for network-attached storage
-Hyper-efficiency is a prime objective in e-business.  Companies want to
-gain a competitive advantage by defining new sales opportunities faster
-than their rivals, fulfilling customers information queries quickly,
-and cutting their time to market with new products and services.
+How did the Corn boys lose?  If I would have known about it on Saturday, I 
+would have called to console you and the family.  Maybe it's time to just 
+turn our attention to the NBA and leave this heartache behind.
 
-That often means finding a high-speed mechanism for filing and
-retrieving business data.
+D
 
-Network-attached storage (NAS) is one way around the slowdowns and
-service interruptions that occur in a conventional file server model.
-The shortcomings with the file server model were discussed in last
-week=01,s newsletter, but essentially they center on the file server=01,s
-role as a gatekeeper.  In this setup, the file server sits in front of
-storage systems typically connected to disk arrays by a SCSI bus in a
-parallel cabling scheme. File servers read and write all storage
-requests from users and other servers, and only one file server has
-access to the disks that hold stored files.  The file server can become
-a single point of failure or a bottleneck.
+Ugh -- I hate football. It looks like I will have to do  something different 
+on New Years Day. 
+?
+What happened to you guys? You had them by the  clankers.
+?
+Later,
+Ken
 
-NAS effectively moves storage out from behind the server and puts it
-directly on the transport network. Unlike file servers that have SCSI
-and LAN adapters, a NAS appliance uses a network interface card to
-transmit LAN and storage communications.
+See comments below.
 
-These specialized storage devices bring with them some major benefits
-over file server systems. Because they don=01,t require a file server, any
-user with access rights, anywhere on the network, can directly access
-stored data.  This removes any delay posed by slow file server hardware
-or operating systems.   NAS devices are also optimized to process
-storage I/O transactions much faster than conventional parallel SCSI
-schemes.
+Mandy MacKinnon
+01/11/2000 07:38 PM
+Here is a followup to the memo sent on 12/31/99.  FYI
 
-NAS appliances use a common file server access protocol, so they can
-process requests from systems around a network, running multiple types
-of operating systems. Any system, whether it is a Windows NT server or
-a Unix box, can access the NAS device.  This solves cross-platform
-issues that arise frequently in today=01,s heterogeneous enterprises.
+Enron Field Services   -  Has not been nominated since September 99.  Have we 
+stopped doing business on this pipe?  (Just an FYI - ?)  Do we need to get 
+this assigned?  I can find old
+   notes and try to get this pathed if necessary.  Someone just needs to let 
+me know. Unresolved - appears to be unassigned?  We no longer do business on 
+Enron Field Services.
 
-NAS also mitigates the physical complexity associated with file servers
-that use parallel SCSI buses to connect servers to storage disks.  NAS
-alleviates the awkward setups of parallel cabling, host bus adapters,
-and termination that are part and parcel of a file server
-implementation.  Companies simply plug the system into the network and
-it is ready to go.  Many NAS appliance vendors claim an installation
-takes less than an hour.
+Lavaca Expense Transport -  This is offsystem gas that HPLC Transports for 
+ENA.  ENA has no nom at meter 1000 in Pops for Jan 1. Unresolved  We should 
+have a sale to Entex.   The deal will be enrtered in Sitara.
+
+MidCon Texas Pipeline   -  There were deals left unpathed for Jan 1 (and 
+Dec?).  I brokered and nominated the obvious but we seem to have 10,000 with 
+transport contract to move this    gas on and no sale to broker to.  As it 
+stands, it looks like we have a long position.  Who is this assigned to?  I 
+thought Carlos was handling this one, but I could    be wrong.  Unresolved  
+We have a sale on ECT to Entex in Sitara.
+
+Channel Industries Pipeline  -  Several issues here:
+
+ 1. All Deals with the exception of the long term Transport Expense were left 
+unpathed for Jan 1.  I viewed prior month transactions and pathed 
+appropriately.  Someone
+  needs to review for accuracy. Also, there were deals that went to zero, 
+that were nominated for January.  Resolved but needs to be verified.
+
+ 2. We still do not have enough supply to meet our sales requirement.  This 
+issue has been left unsresolved since October 99.  Volume Management cannot 
+allocate was is
+  not pathed and nominated.  Unresolved or Unpathed?  Carlos is looking into 
+this.
+
+ 3. There is a transaction for January that is once again not on our point 
+specific transport contracts.  (Rec Mtr 1-6366 10,000 to Del Mtr 2-6203 
+10,000).  This is a pathed pipeline. We have no rate.  We need to know the 
+rate and whether one of the expense contracts needs to be amended for this 
+transaction, we are not legally covered.  Carlos was handling this pipe in 
+Dec.  Who is this assigned to for Jan? Unresolved  Carlos nom'd this to 
+Channel.  He knows the contract and rate (negotiated by Elsa).

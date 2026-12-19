@@ -6,6 +6,12 @@ datasets/demo/
 datasets/pdfs/
 .vscode/
 outputs/
-results/
 datasets/demo.cache
 .venv/
+datasets/.venv/
+datasets/txt/original_groups/
+datasets/txt/groupsv2/
+datasets/txt/raw/
+datasets/demo_old/
+datasets/demo_clean/
+archive/

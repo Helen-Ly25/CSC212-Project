@@ -1,75 +1,74 @@
-Rob:
-I'll do my best to get back to you tomorrow although I still have not heard 
-from my credit person.  Other than the credit issue, I do want to talk to you 
-about the following:
+Sylvia A Campos
+12/27/99 02:16 PM
+The following contracts are set up in Global.
 
-1. Deletion of the Termination Event in Section (j)(c).  If we have to choose 
-between this and the covenant that you inserted in Part 5, I would much 
-rather have this but I don't understand why we can't have both.
+Sylvia
 
-2. In the new language that you added in the "Recording" section, I don't 
-think that I can agree to the reasonable expectation language unless we make 
-it clear here that it would be reasonable to expect that any call that is 
-made to or from our trading floor will be recorded.  Also, at the very 
-beginning where it says "that originates from and" the word "and" needs to be 
-"or" to cover the situation in our case where someone from your side that is 
-not on the trading floor calls our trading floor.
+Chris Germany
+12/23/99 09:36 PM
+Linda, Sylvia,  I need you to set up the Transco contracts as outlined 
+below.  
 
-3. In Part 5, Section (o) the last sentence, please change the word "herein" 
-to "this Agreement" and please change the last reference to "the Existing 
-Transactions" to "this Agreement" as I thought that this is what we agreed to.
+As agent for CES unless specified otherwise, Firmness = Firm, Service Type = 
+Transportation-Release
 
-4. In the definition of MAC, in clauses (a)(ii) and (b)(ii), please change 
-the word "either" to "both" and the word "or" to "and", as I thought this is 
-what we agreed to.
+ K# K Type  Rate Term    Comment
+ 1.1703 TRANSP FT-R 1 month then evergreen  ENA's .7537 contract
+ 2.1439 TRANSP FTL-R 1 month then evergreen  ENA's 2.2390 contract, we need 
+to create new Rate Sched
+ 2.7425 TRANSP FTS-R 1 month then evergreen  Special z4 to z4 contract.  ENA 
+does not have one like this.
+ 2.7423 TRANSP FTCH-R  1 month then evergreen ENA's 2.7055, also used for z4 
+to z4
+ 2.7479 Storage WSR 1 month then evergreen  Washington Storage.
+ 2.7502 Storage ESR 1 month then evergreen  Eminence Storage
+ 
 
-5. In the form of LC, our credit group has asked us to add language that 
-amends Section 13(b) of the UCP to shorten the time frame from 7 to 3 days 
-and I will fax that to you.
+ 2.1432 TRANSP FT-R 1 month then evergreen  As agent for CEM.  ENA's .7537 
+contract.
 
-I will be tied up until late morning but otherwise available.
+We will be billed commodity on the 4 contracts listed above.  We will be 
+billed demand on the contracts listed below.
 
-Carol 
+ 3.3053 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
+ 3.3096 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
+ 3.3039 CAPACI FT-R 1/1/00-  1/31/00   schedule on 1.1703
+ 3.3109 CAPACI FTS-R 1/1/00 - 1/31/00   schedule on 2.7425
+ 3.3085 CAPACI FTCH-R 1/1/00 - 1/31/00   schedule on 2.7423
+ 3.3114 Storage ESR 1/1/00 - 1/31/00   schedule on 2.7502
+ 3.3115 Storage WSR 1/1/00 - 1/31/00   schedule on 2.7479
+ 2.4899 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 2.7160 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 2.8607 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 3.3014 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
 
-	"Robert J. Rieth" <rjr@houston.rr.com>
-	05/16/2000 04:38 PM
-		 
-Thanks Susan  - I'll include the wire transfer information that you sent.
+ 3.3022 CAPACI FT-R 1/1/00 - 1/31/00   CEM capacity.  schedule on 2.1432
 
-Carol/Susan  - I will be leaving on vacation Thursday PM. If possible I'd
-like to wrap up this agreement and get it signed before I leave. We don't
-seem to have much left. Please get back to me when you can.
+I'm sure I made a few typo's.  
 
-Thanks
+thanks 
 
-Rob Rieth
+ 
 
-Rob - Here is wire transfer information.
+I'm sure I asked this question before - ENA will be paying all transport cost 
+for January, even if we did not get set up as agent, correct?
 
-     With  respect  to  all  payments hereunder to Party A, Party B shall
-comply
-     with the following payment instructions:
+dkinney@columbiaenergygroup.com on 01/27/2000 02:39:19 PM
+Chris--The attached file contains updated February Volume Reqs. for CES.
+Changes from the file that I sent you onTuesday are highlighted in red.  All
+other values are unchanged.
 
-               Payment by Wire Transfer:
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
 
-               Bank of America, N.A. - Houston
-               P.O. Box 2518
-               Houston, Texas 77252-2518
-               Account Number /Route Code:   3750494727
-               Bank ABA No.:   111000012
+ - Feb'00 CES 01_27_00updat.xls
 
->---------------------------------------------------------------------------
--|
-  |
-|
->---------------------------------------------------------------------------
--|
+I replaced deal 155238 with 157242 and I fixed the metered volumes for the 
+last day on deal 155244.
 
-Carol/Susan - Attached is the latest re-draft of  the above documents
-highlighted to show the changes from the May 4, 2000 draft.  Also, my
-comments
-are included in the yellow highlighted areas and can be viewed  by placing
-your
-cursor n these areas if your using Word 2000. I'm also faxing a  re-draft
-and
-comments to you.
+Robert Allwein
+01/27/2000 10:46 AM
+Chris Germany
+01/26/2000 04:52 PM
+All purchases are from COH or CPA

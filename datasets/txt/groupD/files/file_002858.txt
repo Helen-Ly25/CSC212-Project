@@ -1,77 +1,75 @@
-Looks like the risks to Enron travelers to (and employees in) Colombia have 
-increased.  This is another indication that a 'travel policy' for travelers 
-to Colombia should be in effect.  What happened to the one we were discussing 
-earlier?  The steps outlined there would go a long way in improving the 
-security of our travelers.
+Can you please let Phil know that he should be testing deals in the enpower 
+test database not the actual system.  
 
-Control Risks' report discusses responses to the media - be sure you have the 
-approval of Enron's media people before making any response.
+Thanks
 
-The report also recommends suspending bidding on new projects - probably not 
-viable advice, but reinforces the importance that additional security 
-measures be built into all new projects from day one.
+   Kate Symes @ ECT                03/09/2001 12:20 PM
 
-Now that our name is in front of the Colombian public, we could see 
-retaliation for various acts, not all of which we have control over.  Recent 
-US Government actions such as extraditing criminals to the US for trial and 
-training Colombian anti-drug troops have done little to endear American 
-businesses to the Colombian public, who see such actions as interfering with 
-Colombia's right to govern themselves.  These actions have significantly 
-raised the risk of all American companies and their employees in Colombia.
+This was just a practice deal entered by Phil yesterday to test our new 
+version of deal entry. He zeroed out the volume, but neglected to kill the 
+deal or at least change it to no confirm. So this is NOT a good deal - I'm 
+killing it now.
 
-A meeting I had about two years ago with David Beddow of Control Risks in 
-Bogota indicated that we could see some changes in the methods of attack in 
-urban areas by FARC/ELN.  With an elevated risk level, we should begin 
-thinking about these threats.  FARC seldom uses the car bomb method of attack 
-because it generates little interest among the domestic or international 
-media.  FARC plans on using letter bombs mailed to select targets, i.e., head 
-of an American-owned corporation who may have an office in Bogota.  This 
-method will generate headlines in the press and generate a fear of FARC among 
-businessmen who may be targets.  Control Risks' reported timetable for this 
-change in FARC's tactics was to be three to five years, but now that our risk 
-is higher, the timetable may well be moved up.
+Thanks,
+Kate
 
-On a related note - did you employ the security person we recommended?
+Evelyn Metoyer@ENRON
+03/09/2001 09:46 AM
+Kate can you ask Phil Platter is Dane Energy Corp the correct broker on this 
+deal?
 
-Please let me know how I can help you.
+Thanks
 
-Regards,
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
 
-Mike Hicks
+Kate
 
-Gabriel Sanchez-Sierra@ENRON_DEVELOPMENT
-12/05/99 08:15 PM
-FYI please find attached the "Security Assessment Report " carried out  by 
-Control Risk  . Please let me have your feed back .GSS
-Mark Carlson <MDCarlson@compuserve.com> on 12/03/99 12:17:03 PM
-Gabriel,
+   
+	
+	
 
-Please find attached Control Risks (Bogota) initial Security/Risk
-Assessment of the issues/situation we discussed on Friday, November 26th.
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
 
-I've also included our Risk Assessment Matrix that summarizes the issues
-we've reviewed as part of our analysis.
+Thanks!
 
-Once you've had the opportunity to review the attached documents we can
-further address the steps we  discussed at breaKfast concerning Control
-Risks (Bogota) working more closely with Enron Colombia and our office
-dedicating on-call resources to suppport you in Colombia.
+okay - cool.
 
-Regards,
+   
+	
+	
 
-Mark
+Thanks!  Stewart had already called me this morning about this deal and had 
+someone in risk change the other two legs.  
 
-MD Carlson
-Deputy General Manager
-Control Risks Group
-Bogota, Colombia
- - Enron.doc
- - Enron Risk Assessment Matrix.doc
+   Kate Symes                03/09/2001 01:29 PM
 
-fyi
-Below find the proposed message that we intend to send to all US employees=
-=20
-regarding the alleged "gifting clubs."  I wanted you to be aware of the=20
-Company's position concerning these "gifting clubs" in the event that your=
-=20
-staff was to receive any questions concerning this matter.
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
+
+Kate
+
+   
+	
+	
+
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
+
+Thanks!
+
+Questions about this deal - 
+
+1. Should energy type be CAISO? 
+2. Should trade date be 3/7?
+3. Should confirmation status be "NO"?
+
+I believe the answer to all of these is yes, but I wanted to check before 
+changing anything. The confirms group is getting extra sensitive about deals 
+marked for confirmation, since they are now confirming all daily deals. Just 
+a reminder to double-check your default settings and your deals for the 
+confirmation status.
+
+Thanks,
+Kate

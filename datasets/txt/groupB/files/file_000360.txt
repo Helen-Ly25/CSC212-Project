@@ -1,87 +1,74 @@
-There are two spots you may wish to consider:
+I hope this helps.
 
-1. The session entitled "Case Study in Modeling Volatility," scheduled for
-Wednesday, May 10th, from 3:30 to 5:00 pm.  You will note below, what we had
-in mind for the case study.
-2. The talk "A Real Options Approach to Asset Valuation," scheduled for
-Thursday, May 11th, from 10:30 am to 12:00 pm.
+Pavel
 
-I am running behind schedule in finalizing this program, so I will give you
-a call shortly to follow up with you.  If you wish, please feel free to call
-me at 818-888-4445 ext. 28.
+Vince,
 
-I hope you can join us.
+A couple of things.  First, I'm planning on your arrival at Baylor sometime
+the afternoon of Monday, November 13.  I want to set up a small seminar for
+our faculty if you want to do it.  I will schedule it for 4 pm so if you
+can arrive in Waco (Continental has several flights in each day) sometime
+in early afternoon I'll pick you up.  The Ex MBA class begins at 6 p.m. and
+I'll set you up to speak first for about an hour with q&a to follow.  How
+about putting together some thoughts related to our paper?  You can do the
+same talk for the faculty in the early afternoon.  You and I can get then
+together on Tuesday morning to work on the paper.  I have a 1 p.m. class on
+Tuesday is my only constraint.  If you have time to hang around we'll do
+the talk a third time in that class.  By then I suspect we will have made
+some real progress.
 
-Ron Henderson
-Infocast
-818-888-4445 ext. 28
-ronh@informationforecast.com
+Next point, we have both Ken Lay and Jeff Skilling set up for Dec 4th in
+the afternoon.  I plan to get some questions together for them based on our
+discussions next Monday and Tuesday.
 
-CASE STUDY GUIDELINES
-1. Model should be for a particular market. Examples: PJM, Chicago, ECAR,
-Southern California.
+I'm really looking forward to seeing you next week and to working on our
+paper.
 
-1B (optional). Model should be for a particular purpose. Examples: valuing a
-new combustion turbine at the Florida/Georgia border, bidding on a portfolio
-of power plants up for sale in NEPOOL, valuing a retail portfolio in
-Pennsylvania.
-2. Model should be estimated on a particular data set. Examples: daily NYMEX
-close prices for Palo Verde, PJM hourly spot prices for 1998-1999.
-3. Case study should describe several candidate models, for volatility
-and/or market price, that were considered. Case study should discuss why
-these models were considered. Candidate models should be described
-mathematically and verbally.
-4. Evaluation criteria for choosing among the models should be explicitly
-identified, and quantified to the extent possible. Examples of evaluation
-criteria: residuals that are not autorcorrelated, stationarity, R-squared,
-Akaike information criterion.
-5. Parameter estimates for each candidate model should be displayed. The
-estimation procedure employed should be briefly described.
-6. Some diagnostics of model fit (vis-a-vis data set) should be presented.
-7. If possible, predictive power of model should be assessed.
+Have a great week.  I'm off to Austin and New Orleans this week, thus the
+reason for the early message on the class a week from tomorrow.
 
-Generally, the case study should include all of the items above. The case
-study may include other things.
+Take care.
 
- - Draft Agenda v.2.doc
+John
 
-Sent by: Enron Announcements@ENRON
+p.s. Take a look at my web site for a review of the spring "new economy and
+business education conference".  By the by, I need a short bio-sketch on
+you for the site and for my introduction to the faculty and the class.
 
-     THE DOCTOR=01,S OFFICE
- =20
-The Doctor=01,s Office, located on the 3rd floor of the Enron Building, off=
-ers=20
-convenient on-site medical care for all Active Enron employees who are=20
-enrolled in any of the Enron Corp. Medical Plan options (except the "No=20
-Coverage" option).  Dependents of employees, contractors and visitors are n=
-ot=20
-eligible to receive these services, as well as employees not eligible for=
-=20
-"Enron Corp." benefits.
+John D. Martin
+Carr P. Collins Chair in Finance
+Finance Department
+Baylor University
+PO Box 98004
+Waco, TX 76798
+254-710-4473 (Office)
+254-710-1092 (Fax)
+J_Martin@Baylor.edu
+web:    http://hsb.baylor.edu/html/martinj/home.html  
 
-Hours of Operation are:
+Kent,
 
-Monday through Friday
-7:30 am - 12:30 pm
-1:30 pm -   2:30 pm (Closed for lunch from 12:30-1:30 pm)
+Thanks a lot. Look forward to meeting you on campus.
 
-Appointments are encouraged, but walk-ins are accepted.  To call for an=20
-appointment, call (713) 750-7074.
+Vince
 
-A $10 copayment is required for a visit at The Doctor's Office, regardless =
-of=20
-the Medical Plan option you have elected.   You will be required to present=
-=20
-your Medical Plan ID card on your first visit each year, so that your file=
-=20
-may be updated.  Please bring cash or check covering your $10 copayment eac=
-h=20
-time you visit The Doctor's Office.  (The Doctor's Office is not equipped t=
-o=20
-bill you for the copayment - please be prepared to make your copayment when=
-=20
-you arrive for your appointment or you may have to return to your work=20
-location without receiving service.)  The Doctor's Office will also require=
-=20
-you to update your patient information form each year so your file is=20
-complete.
+Vince:
+ I would like to personally thank you for spending the day with us at the
+MSCF program at Carnegie Mellon.  The time you spent talking to us about
+Enron, and the energy industry in general, was very much appreciated.  In
+fact, I believe some students who were not previously interested in energy
+are now interested because of the things about which you spoke.  I have
+signed up for an interview for the Associate program at Enron, and I hope to
+speak to you again through involvement in the Associate program.  Thanks
+again.
+
+Sincerely,
+
+Kent Garrett
+
+Kent Garrett
+M.S. in Computational Finance
+Carnegie Mellon University
+(412)362-7443
+
+FYI

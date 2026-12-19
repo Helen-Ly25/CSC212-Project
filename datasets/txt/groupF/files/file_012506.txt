@@ -1,0 +1,74 @@
+Love,
+
+Kay
+
+Hi! How are you guys doing?  I understand that it is getting to be time for
+Paige to come back for the summer. Does she have any big plans? Is she going
+to work for Enterprise again? I can't believe that it is just about summer.
+
+The girls have a couple more weeks. Katie had her end of course Algebra test
+this week and made a 100 on it. Things are looking up for her academically.
+She was so pleased and proud. This will give her some high school credit for
+math. Now she has a test like it for French. Tonight she is in Arlington
+with her band. They are going to play in a competition tomorrow and then
+spend Saturday at Six Flags.  Big times!
+
+Annie is still pitching like a wild woman. Her league is having the end of
+season tourney over the next couple of weeks and then All Stars will start
+at the end of June and last for a couple of weeks.
+
+As for Bobby and me, we just try to keep up with it all.
+
+Mama told me that yall will be coming up for Mac's graduation. I think we
+will be up there too. It looks like we are going to go up on Friday night
+and spend the night on Glenmont. Then probably stay for Saturday night too.
+Mama has offered to pay to put we grown-ups in a Holiday Inn on Saturday,
+and the grandkids can stay with her and Daddy. I think we will take her up
+on it. I know she would be happy to get you a room at the Holiday Inn or
+whatever also.
+
+I don't know what we are going to get him for graduation. We got Paige a
+James Avery charm, but I just don't think that Mac would be that excited
+about something like that. I think I'll get him something useful.
+
+I guess I need to decide what to get Mother for Mothers Day.
+
+Well, have a great weekend and a wonderful mother's day. I hope that they
+spoil you rotten. Oh speaking of spoiled rotten, I hear you enjoyed your
+visit to the spa. Good for you!  I know you were looking forward to going.
+
+Take care and give my love to your family.
+
+Lisa
+
+Another point:
+
+How do we price gas/power we sell to them, especially in light of our duty of 
+good faith and fair dealing?  
+
+Not expecting an answer via email, this is just a topic for further 
+discussion.
+
+ckm
+
+In an effort to get the commercial terms of the contract organized and 
+papered, we discussed the following issues during yesterday's meeting:
+
+? What will be the contracted process for setting the Bogey?
+? What heat rates or heat rate ranges will go in the contract?
+? Can we create a schedule to collar the Bogey given a certain gas price?
+? Can we get a gas management fee for being the Fuel Manager? (this is a 
+retrade)
+? How does the network service transmission agreement including ancillary 
+services get accounted for in the "cost" calculation?
+? How does Imballance get sorted out at the end of the the month as a profit 
+or a cost?
+
+Regarding calculation of the Bogey, we have several issues.  First, what is 
+the methodology?  Rick is very close to having a stack model that 
+incorporates the business rules including minimum run times, startup costs, 
+VOM, etc.  Second, what are the daily inputs and who is responsible for 
+running the model?  This process will need to be documented every time the 
+calc is performed.  Third, what is the timing of the calc?  We discussed 
+getting the input info by 2am and doing the calc on a "day ahead" basis.  
+Only on a select basis would the calc be re-done mid-day.

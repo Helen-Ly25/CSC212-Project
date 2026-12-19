@@ -1,75 +1,79 @@
-Dennis P. Lee
-ETS
-Gas Logistics
-(713) 853-1715
-dennis.lee@enron.com
-  
+Synthesize the currently used method of displaying storage balances for the storage facilities shown on the following table.  It is our intent to have a DRN established (and some already have been created) that would hold the storage balance each day.  However, this requires that a calculation be executed to determine the value to be placed in the database.  One possibility is to have the scraping script make the necessary calculation and store the new storage balance each time the pipeline is scraped.  Another possibility is to incorporate the ability to do these calculations in the report, while a third option is too keep a spreadsheet with storage balances that queries the database for the daily activity.  Lastly, these storage balances could be manual entry points, but would require manual calculation each day (representing a lower level of performance than the existing system for this feature).
 
-Dennis,
+Timeline
 
-To follow up from our meeting today, please provide the delivery report that includes the following:
+This is a necessary feature before transitioning from the current spreadsheets.  At a minimum, we need to have temporary system in place before the end of the week.  Although, we do not have a final date for transitioning, we see this as one of a few critical tasks.
 
-WHAT	Total volumes (by month) delivered to primary delivery points versus alternate delivery points
-WHEN	For the period of 5/00 thru 10/31
-WHERE	For all delivery points West of Thoreau (including: Calif pool, Window Rock, PGE/Mojave Topock and SOCAL Needles)
-WHO	Send to William Rapp (legal), Kim Watson and myself
-
-This information will be used to respond to criticism by the California PUC.  I believe that Bill Rapp is wanting to respond by early Wednesday so if he could get these numbers by end of day Monday, I'm sure he'd appreciate it.
-
-Thanks for your help,
-
-Mark
-
-Mark McConnell
-Transwestern Pipeline Company
-713-345-7896   office
-713-822-4862   cell
-713-646-2551   fax
-mark.mcconnell@enron.com
-
-Attached is a draft of the letter that we propose to send to the CPUC regarding the AL2837 proceeding in which SoCal Gas is proposing changes to its "windowing" criteria. Your comments would be greatly appreciated. We need to file this tomorrow, so please communicate any comments to me by the close of business today, if possible. Thanks.
+Mat
 
  
 
-Your comments look fine. Let's wait and see if anyone else has any comments.
+<Embedded Microsoft Excel Worksheet>
 
-I'm a little nervous actually commenting that we have Shipper imbalances.  Here are my comments.
+Amanda,
 
- << File: SoCalCPUCAdviceLetter11-20-01.doc >> 
+Please add a new link under the the Power tab in the Plant Outages folder called WSCC Interactive (Portland).  The file is in the California directory within the Power directory.  It is called pge_Portland_data.htm.  Thanks.
 
-Attached is a draft of the letter that we propose to send to the CPUC regarding the AL2837 proceeding in which SoCal Gas is proposing changes to its "windowing" criteria. Your comments would be greatly appreciated. We need to file this tomorrow, so please communicate any comments to me by the close of business today, if possible. Thanks.
+Mat
 
- << File: 11-21-01 Transwester Advice Comments 2837-A - DRAFTl1.doc >> 
+Chris,
 
-Attached is a revised version of TW's response to the CPUC's protest. This version reflects comments received from Teb, Mary Kay, Greg and Maria. I apologize that the attachment is not red-lined. I'm having computer problems and have not been able to generate a red-lined version that accurately tracks the changes. 
+For the following dates, we do not have Cycle 7 data in the database for PG&E (Pipeline #17).  These should have been reloaded from the saved html files.  Do we have these files, and if so, can you load the appropriate dates, in order the get the Cycle 7 data in for these points.
 
- 
+2/8/01
+3/7/01	
+3/8/01	
+3/9/01	
+3/10/01	
+3/11/01	
+3/12/01	
 
-Attached is a revised version of our response to the CPUC. Sorry it's not red-lined. I can't get that function to work on my computer. 
+For the following dates, the data we have for Cycle 7 in the database does not match that in the spreadsheet that the west desk maintains.  We need to verify from the saved webpages whether our data is correct, and if it isn't, get it corrected.  I could check them, if you could print out the saved pages for me.	
 
- 
+2/12/01
+2/27/01 
+3/1/01 
+4/11/01 	
+4/16/01 	
+4/17/01 	
+4/18/01
 
-I like Terry's suggestion.  In fact, in the preceding paragraph and the following paragraph where we refer to "shippers", we could refer to "customers" instead.
+For both of these, the actual date of capture will be several days later than the effective date for cycle 7.
 
-I agree with Lindy, I don't believe we want to mention anything about "Shipper Imbalances" my suggestion is to restate this paragraph like this:
+Mat
 
-In instances where SoCalGas happens to issue an Operational Flow Order ("OFO") during the Intraday 2 cycle, it can create imbalances with Transwesterns Customers. Because it does not afford Transwestern an opportunity to pass along these reductions to our upstream parties. When an OFO is issued in the Intraday 2 Cycle, an allocation is passed on to Transwestern through the confirmation process with SoCalGas.  Due to the timing of these OFO's, Transwestern is not afforded an opportunity to confirm such reductions with Transwestern's upstream parties.
+As I was discussing with Duncan, I'm coming home Wednesday night and coming back to Houston on Monday late afternoon.  During some portion of the holiday, I'll be up at the islands, but i'm free to hang out for a day or so.  Are you around Thursday? Where would you go rafting anyway?  I'm definitely looking forward to the holiday, though.  A little barbaque, a little beer, a little boating, a little fishing, a little beer, a little golfing...I guess I should have taken the whole week off.  Anyway, give me a call sometime, and I'll try you when I get chance.  
 
-If you have further questions, please give me a call. Thank you.
+Talk to you soon.
 
-Terry Kowalke
+Mateo
 
-I'm a little nervous actually commenting that we have Shipper imbalances.  Here are my comments.
+Any great plans for the long weekend?  Duncan and I are looking into some
+white water rafting water oriented types of things....though I know there
+will be know swimming this early in the spring.....brrr!
 
- << File: SoCalCPUCAdviceLetter11-20-01.doc >> 
+love, k
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
 
-Attached is a draft of the letter that we propose to send to the CPUC regarding the AL2837 proceeding in which SoCal Gas is proposing changes to its "windowing" criteria. Your comments would be greatly appreciated. We need to file this tomorrow, so please communicate any comments to me by the close of business today, if possible. Thanks.
+Jerry,
 
- << File: 11-21-01 Transwester Advice Comments 2837-A - DRAFTl1.doc >> 
+I requested some questar flow historicals from you per the following email.  I am still in need of the referenced data, and would appreciate an indication of when it will be provided.  If you have any questions, feel free to contact me at the number below.  Thank you.
 
-		Logon ID: POO507086
+Mathew Smith
 
-		Password: goodnight01
+Gerry,
 
-Here's a revised draft of the letter to the CPUC re SoCal Gas' "windowing" proposal. This incorporates the comments of Lindy and Terry and also some editorial changes. We need to file this tomorrow, so I would appreciate receiving any comments by 10 a.m. tomorrow. Thanks.
-Bill, attached is a third draft which contains the revisions we just discussed.  Let me know tomorrow if it is acceptable, as well as whether TW wants to cc the Commissioners.  Thanks!
+Per our conversation, I am requesting historical scheduled (final cycle) quantities for Questar Pipeline meter points.  Questar previously provided flows up to June of 2000.  We are now requesting from June 1, 2000 to March 1, 2001.  I would prefer the information be emailed to me.  Otherwise the postal address is:  Rm#3299E, 1400 Smith St., Houston, TX 77002.  Please feel free to contact me with any questions at 713-853-0472.  Thank you.
+
+Mathew Smith
+
+The following are action items for the historical sheets I checked, including those assigned to Catalina:
+
+Socal - Replace data for April 26th, insert data for Dec 16th, 17th 1998.
+PGE - Load line pack (if available) historicals, complete changes identified in email to Chris H., add/load storage balances.
+Questar - Replace historicals from 12-9-00 to 2-6-01.
+El Paso - Reload...
+KN - No action items.
+San Juan Plants - No action items.
+Fix calculation of null values.

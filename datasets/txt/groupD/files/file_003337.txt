@@ -1,74 +1,89 @@
-I am really looking forward to returning to Houston, and the family!!
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Regards,
-Sandeep.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-	
-	
-
-Tracy Pan <pcp@pop.ruf.rice.edu> on 04/30/2001 11:11:35 AM
-Please respond to pcp@rice.edu
-Jason,
-
-I've send a total of 4 files to you.  If you find any problem with the
-files, please let me know.
-
-Thanks.
-
-Tracy
-Tracy,
-Break it down into 8000 files of 1 kB, and send each one in a separate
-mail.
-
-Just kidding!
-Try to send the whole thing.
-If one of the servers refuses to accept it, then break it down into several
-pieces.
-I know for sure that I can take files as large as 2MB.
-
-Jason
-
- - 665 Team Project--Tracy Pan Part 4.xls
-
-Molly,
-
-Let's get L1 for Anshuman, just in case. I am sure he will stay here for a 
-while
-once  he comes. It is quite obvious Jeff Shankman will have to keep him 
-longer,
-given the priority of the project.
-
-I assume there are no problems with Sandeep.
-
-Thanks.
-
-Vince
-
-   
-
-Thank you for the update, Vince.  I have been working with Margaret Daffin 
-with regard to Anshuman's visa status.   We will have to get an L1 visa in 
-place before he can come to the United States, even in a temporary 
-capacity.    Do you  want to move forward with that effort at this time, or 
-is the possibility of him coming to the U.S. so remote that it wouldn't be 
-worth the time and money right now?
-
-Molly
-
-Vince J Kaminski
-01/19/2001 09:42 AM
-Molly,
-
-This is an update on Anshuman. Please, see below. It seems
-that his transfer is not an issue for the time being.
-
-We can put it on a back-burner till he gets here. 
-
-Vince
-
-P.S. The relevant section.
-
-I also spoke about Anshuman, and there was resistance to his leaing for such 
-a long time.  However, I have agreement from folks here to send him to 
-Houston for a shorter stint on DPC budget.  I will try to finalize that 
-before I leave.  I will call you in the evening to just chat.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

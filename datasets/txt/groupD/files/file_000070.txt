@@ -1,75 +1,74 @@
-I hope you get well soon!
+One Long Tier 1 NG or NN	(1 * $4,500)			=
+$4,500
+One Short Tier 2 NG or NN	(1 * $4,000)			=	-
+$4,000
+Net Scan Risk		($4,500-$4,000)			=		$
+500
+Spread Rate			(1* $500)			=	+
+$   500
+Total Requirement						=
+$1,000
+Scan Risk Example Summary
+Margin on a Spread Between a Tier 1 and Tier 2 Futures Contract
+Clearing Member (Maintenance Margin):
+$1,000
+Member Customer (Initial Margin):
+$1,100
+Non-Member Customer (Initial Margin):
+$1,350
 
-I had Peggy edit the market wrap. I sent it out this morning.
+ Inter-Month Spread  Margins on Natural Gas and Henry Hub Swap Futures
+Contracts
+				Clearing			Member
 
-Also, I have finished working on the Tissue Report. Do you want it send by email?
+				Member		      Customer
+Non-Member
+Tier 1 (1st  Nearby Month):			 $500			$550
+$675
+Tier 2 (2nd  Neaby Month):			 $250			$275
+$237
+Tier 3 (3rd  - 6th  Nearby Months):		 $250			$275
+$237
+Tier 4 (7th   - 12th Nearby Months): 		 $250			$275
+$237
+Tier 5 (12th  and greater):			 $100			$110
+$135
 
-Let me know,
-Monika
+The inter-commodity spread margins will be $0 between Natural Gas (NG) and
+Henry Hub Swap (NN) futures contracts. Spread credits between Henry Hub Swap
+futures and all other NYMEX energy products will be the same as the Natural
+Gas spread credits.
+Should you have any questions regarding these changes, please contact Arthur
+McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.  This notice
+supersedes all previous notices regarding outright and spread margins for
+the NYMEX Natural Gas (NG).
 
-Karen,
+At the request of Brandon Wax, I am attaching our proposed form of Non-Disclosure Agreement.  If the enclosed meets with your approval, please execute the agreement and return it to me via fax no. (713) 646-3490.  I will then have it executed by Enron.  If you have any comments or questions please call Anne Koehler, Senior Counsel, at (713) 853-3448 or me at (713) 853-3399.  We look forward to hearing from you.
 
-As I told you there is quite a few discrepancies between RISI and PPI.
+ 
 
-See attached.
-If you have questions let me know,
-Monika 
+Please see attached.
 
-I used to be on the subscription list but I do not receive the data by email anymore. Can you please re-subscribe me?
+ 
+Regards,
 
-My email is monika.causholli@enron.com
+Wendi LeBrocq
+3-3835
 
-thanks,
-Monika Causholli
-Enron Industrial Markets
-(713) 345 1039
+OK for me.
+Tana/Kelly/Karen:
 
-Karen,
+The product long descriptions below will fall under the new product type:  
 
-Can you see the questions for RISI and refine them a bit?
+						US Recycled DLK Phy
 
-Thank you
-Monika 
+ Credit (Tom Moran) has approved copying the profiles for the new product type from the following:
 
-Thanks!
+						US Recycled OCC Phy
+	
 
- << File: Mexico File.xls >> 
+Please respond no later than 10am on Wednesday, September 26.
 
-Hi Karen,
+Thank you.
 
-Attached is the spreadsheet containing the Chilean pulp and paper mills.
-
-The info is all taken from RISI
-
-Monika 
-
-Morela,
-
-Please take a look at slide # 15 for the corrected version.
-
-Monika 
-
-Karen,
-
-Attached is the capacity growth compounded annually for the main regions and the world.
-
-Let me know if this is what you wanted,
-Monika 
-
-Dave,
-
-I am meeting with Maria Teresa this Wednesday to start working on price forecast.
-
-I am currently working with Andrew on inventory forecast and the procedure is as follows:
-
-Based on the formula (capacity * op. rate) - shipments = forecast inventory.
-
-We used PPPC capacity forecast for the year and divided by 12 to get the monthly forecast. Then multiply this with our own estimate of the operating rate which can be an average of the last 2 months or the operating rate of last month carried forward, or the last month's operating rate difference with the average and apply that difference to calculate the next  month op. rate. 
-
-We also estimate the level of shipments as the last 3 years average for the month we are trying to forecast.
-
-So far we have only tested September and the forecast was pretty close to the actual.
-
-let me know if this is what you requested,
-Thanks,
-Monika
+I agree with that we should copy the profile from US Recycled OCC Phy for this new product.

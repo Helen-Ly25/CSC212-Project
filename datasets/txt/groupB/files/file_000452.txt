@@ -1,74 +1,74 @@
-Please call me at 5511-5503-1397 in Sao Paulo or at 5411-4891-3600 in Buenos 
-Aires.  It will be of enormous help if you can let us know the name and 
-telephone number of your assistants so Marianne Arake (Sao Paulo 
-5511-5503-1197) and/or Nadia Rodriguez (Buenos Aires 5411-4891-3644) can 
-follow up on the schedule in Houston.
+the blend approach will still be applied. Please let us know if you have any concerns.
+Frank
 
-Thanks for your co-operation.
 
-Fede
+<< OLE Object: Picture (Metafile) >>
+Here's the logic about volatility. Originally all volality is calculated as a blend of monthly and daily volatility. From last March, based on your request, I made the changes for East and its mirrored portfolios (ENAWEATHER, ENACCO,PLANT,SVCE) only, and for option, spread and basis option only, that we use daily vol for daily option and monthly vol for monthly option. The implication of that is that for
 
-Allan,
-Thanks, I'll add them to the list.  I would appreciate a self appraisal 
-feedback form on yourself with your list of accomplishments to date.  (I know 
-it is hard to put together when you've been here for as long as you have).
+Lavorato is asking why Jeff Richter still has $25MM of reserve associated to him since he has moved to EES? How would you like me to handle this question?
 
-mike
+Thanks,
+Stacey
 
-   
 
-Mike,
 
-I am sorry to hear that you are under the weather - please let me know if 
-there is any support I can provide you.  On another topic - would you please 
-add the following people to my list of reviewers (Robert Jones, Jay 
-Fitzgerald, Steve Horn, Philipe Bibi, Louise Kitchen, Drew Ries, Ellen 
-Fowler, Larry Isso, Fred Kelly).  I am afraid that my list was approved 
-before I was able to add any of the above people.
+I will talk to Tim re: Jeff Richter's Schedule C reserve and get back to you.
+
+Stacey
+
+The blending vs. non-blending can be confusing and could potentially cause problems down the road so I would first like to make some general statements regarding the history or this change and what the rules should be as I understand them.
+
+Only the curves applicable to the East NERC regions are being marked as a daily and monthly volatility; therefore, no blending is needed for daily options (they point directly to the daily vols) or monthly options (they point directly to the monthly vol). All curves applicable to the West NERC regions are still being marked as intramonth and monthly; therefore, blending is needed to provide a volatility for daily options.
+
+The best rules to be in place for the blending vs. non-blending would be based on curve. East curves do not blend. West curves do blend. Therefore, ANY daily or monthly option in the East would not have to blend. The potential problem that could be caused by making the rule apply to portfolios is that, for example, the East portfolio could potentially enter into an option at a West region (curve) and that transaction would need to use blended curves even though it is in the East portfolio.
+
+Options at a different expiry than daily or monthly is another problem. Are there different blending rules embedded in the code for weekly expiration? We still need to discuss this.
+
+I would be happy to all sit down and have a meeting concerning this issue whenever everyone is comfortable enough that we know all the current rules. Let me know.
+
+Stacey
+
+Just wanted to make sure that you are in agreement with the fact that the items at the bottom still use blending......let me know what you think!
+
+Clarification 1, I haven't come to East Power last March. Therefore, the change must not be my request.
+Clarification 2, I like the change.
+Clarification 3, I do NOT have concerns about the difference itself, but it is scary that people (i.e., myself) don't know the difference exits. I think your summary below is very valuable and I would like to make sure Risk team and other relevant people be aware of it.
 
 Thanks
+Hai
 
-Allan Sommer
+Hi Hai:
 
-John,
+<< OLE Object: Picture (Metafile) >>
 
-Rick Bergsieker is the key here.  He can certainly direct you to the right 
-people or others on his staff to help from Abu Dabai.
-Rick:  Houston ext:  66504
-Abu Dabai:  9 714 331 8717
+1. other portfolios,
+2. other deal types such as Asian, Transmission Deal, index option ( which East does not have right now),
+3. other expiry frequency, say, WEEKLY (which East does not have right now), or deals that doesn't have expiry frequency explicitly defined,
 
-Mike
+Thanks,
 
-Kurt, 
+- Zhiyun
 
-I agree with Eric.   California is very dangerous right now and we would need 
-something very real to bring this to his attention.  Steve Kean  really liked 
-the idea but only after we were ready to rock and roll.
+I agree with this request.
 
-Mike
+Stacey
 
-Eric Gonzales
-05/03/2001 10:39 AM
-Kurt,
+Please inactivate LT-EPGC-NA (book's related CPID ) and we will inactivate the book in RisktRAC.
 
-I spoke to Ken roughly a month ago regarding our desire to have a terminal on 
-the west coast.  His initial impression was that given the climate there for 
-new build asset approvals this would be extremely difficult.  He preferred 
-the Mexico import idea.  Before we ask Ken to get involved I think we need at 
-least a skeleton of a project.
+Thank you.
 
-Eric
+J.P.
 
-Kurt Lindahl@ENRON_DEVELOPMENT
-02/05/2001 21:49
-Mike/Eric,
+CPID is counterparty ID. Each trading book is assigned a CPID so that a book can be associated with each deal entry.
 
-Jody Crook & I met this afternoon with Robert Neustadter to review Socal 
-storage tariffs.  Robert explained that he had been working flat out to 
-prepare materials for Ken Lay who left this morning with Jeff Dasovich to 
-meet with senior government officials in California to discuss solutions to 
-the energy crisis.
+NH
 
-Might be an opportunity to drop the message that we are working on LNG 
-solutions and hope to get the politicians support when we make definitive 
-proposals?
+What is CPID?
+
+J.P.:
+
+When you say inactivate are you requesting that the book's related CPID be inactivated or are you requesting that the RisktRAC book be inactivated. If you are referring to the RisktRAC, you can inactivate the book on the Website. If you requesting the CPID inactivation that will please reply and CC Stacey White to insure Supervisor agreement.
+
+Regards
+
+Nancy

@@ -1,74 +1,74 @@
-Yes, we are set.
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-Thanks
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-Kam,
+Thanks.
 
-Does this give you what you need?  
+John,
 
-Phillip
-Kam,
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-Many of the SW curves have become obsolete since losing Enron's obscure deals.  Therefore, we would prefer to reduce our curves to the following:
-	
-	BASIS				INDEX				GDI-Index			PHYS			
+Joe Capasso
 
-	NGI-SoCal			NGI-SOCAL			GDP-CAL BORDER		NGI-SOCAL
-	IF-ELPO/SJ			IF-ELPO/SJ			GDP-ELPO/SJ			IF-ELPO/SJ
-					IF-ELPO/PERMIAN		GDP-ELPO/PERM		IF-ELPO/PERMIAN
+Madup,
 
-Mike would like to kill Kingsgate in the NW.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-Thanks
+I will categorize the list based on Priority 1, 2 & 3.
 
-We have created six new curve files for UBS.  Could you please look at them and let me know if there is something in your files that you are not responsible for and we will move them.  Also, you can use these files to change or update your links.    O:\_dropbox\West Curves
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-We will probably be loading these on Wednesday for the first time to do our final testing so let me know if you have any questions or need our help with this. 
+Priority 1A:
 
-Can you let me know when you have finished with yours so we can convert them to the new database?
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-Thanks
+Priority1B:
 
-Kam
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-If you have already done this let me know, Phillip is out all week and I don't know where he left off.
+Priority1C:
 
-Those have been corrected.  They tagg pieces have been moved but demand charges were not deleted.
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
 
-KK
+Priority2A:
 
-   Mr. Raveen Maan with the City of Palo Alto called stating that all contracts were cancelled at the end of Nov..So why are
-   Demand Charges being billed to them plus volumes -  I will work with Volume for the actuals on this.   Below listed are deal 
-   numbers for the Demand charges.  Please advise if these should have been billed.  
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
 
-   1051884
-   851617
-   912999
-   913364
-   936021
-   948197
-   951004
-   984564
-   1043230
-   1002951 -  volumes
+Priority2B:
 
-   Thanks
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
 
-Linda J Ewing
-Specialist - Settlements
+Proirity3A:
 
-Zhiyong,
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
 
-These are the post-id's that we have pulled.  Showna and Debbie Brackett are trying to get the official post-id's from the system.  Once they get that, I will check them against these.  It is very possible that these won't be all of the correct id's but I wanted to get you something to start on.
+Priority3B:
 
-Thanks
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
 
-KK
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
 
- 
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
 
-Fyi,
-
-ubsenergy.com has been registered.  (so for all you trying to squat and extort money for the name, you're too late).  our company name is, reportedly, UBS Warburg Energy LLC
-
-Albert,
+Thanks,
+Joe Capasso

@@ -1,0 +1,75 @@
+Regardless of whether you have single or multiple direct deposits, your net=
+=20
+pay is correct, but your pay advice will indicate that all of your pay has=
+=20
+been deposited collectively to =01&Other Bank=018.  It does not list specif=
+ic bank=20
+accounts.  However, if you view your pay advice in eHRonline, you will be=
+=20
+able to confirm your scheduled direct deposits and verify the accounts to=
+=20
+which the deposits were made. =20
+
+You may access eHRonline and view your pay advice by taking the following=
+=20
+steps:
+
+? Click the following link to open eHRonline:  https://ehronline.enron.com=
+=20
+? Read the disclaimer
+? Click Accept
+? Type your SAP Logon ID (e.g. your =018P=018 ID) in the User Id field.
+? Enter your SAP password in the Password field.
+? Click the Logon button.
+? Select Paycheck Inquiry from the drop-down list
+? Click the radio button next to Results in Period to select the default fo=
+r=20
+the May 31, 2001 pay advice
+? Click the Continue button.
+? Click the link for the 05/16/2001-05/31/2001 pay period to display your p=
+ay=20
+advice.
+? Scroll to the bottom of the screen to view your direct deposit details.
+
+If you have additional questions about your pay advice or accessing=20
+eHRonline, please contact the ISC Customer Care Group at 713.345.4727 or=20
+isc.hotline@enron.com .
+
+Thank you.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+	Wendy Conwell/ENRON@enronXgate
+	05/30/2001 05:02 PM
+		 
+Carol,
+
+I think we would like to push for an EEI with Morgan.  I will send up a 
+credit worksheet ASAP.
+
+Wendy
+
+Wendy:
+Thanks.
+
+Carol St. Clair
+EB 3889
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Carol,
+
+I read the assignment and reviewed our positions with Morgan and Merchant 
+Energy Group of America ("MEGA").  Credit is fine with the assignment.  
+However, as a result of 
+MEGA assigning its trades to Morgan, our mark-to-market exposure to Morgan 
+increases by approximately $27.8mm over the next 18 months.  Although we have 
+agreed to post margin to each other in the past, our current Master Energy 
+Purchase and Sale Agreement with Morgan does not have any STATED provisions 
+for margining.  Consequently, we would like to amend the agreement to include 
+collateral thresholds for both Enron and Morgan.  I will discuss this issue 
+with Ed and get back to you.

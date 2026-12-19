@@ -1,74 +1,76 @@
-We are records and information management consultants from Millican & 
-Associates, who have been hired by Carolyn Gilley, ENA's Records Manager, to 
-formulate a Fileplan for all of ENA's business records. The approach we're 
-taking to develop this Fileplan is to perform a generic  inventory of each 
-ENA organization's records. Now, we generally meet with an executive (usually 
-a vice president, director or manager) within each group to first explain 
-this project and seek permission to perform the inventory. We'll then ask 
-that executive to designate someone within his/her area to serve as our 
-working contact. The contact is usually someone who is very familiar with 
-their department's record, and can be a manager or support staff.
+<<Offering Memo 5.doc>>
 
-There are a number of reasons we are working on this ENA Fileplan Project. 
-Enron, as I am sure you know, creates volumes of paper and electronic 
-records--much of it has never been captured on a records retention schedule. 
-Many departments are keeping records well beyond their legal retention 
-requirements, taking up valuable and expensive office space. The Fileplan, 
-once completed, will document what is being created, who has responsibility 
-for it, and how long it must be maintained.
+Andrew M. Wright
+Vinson & Elkins LLP
+45 King William Street, 8th Floor
+London EC4R 9AN, England
+Phone:  (44 20) 7618-6024
+Fax:  (44 20) 7618-6001
+E-mail:  awright@velaw.com
 
-Enron has also invested in a software product called Livelink. Livelink is an 
-imaging system whereby you can scan your documents into it, index them, and 
-then use the "imaged" document viewable from your computer as the working 
-copy. After scanning, the paper can either be destroyed or transferred to 
-offsite storage, depending upon its retention requirements. 
+ - Offering Memo 5.doc
 
-During our inventory we will attempt to capture both paper and electronic 
-records. We'll also try to identify any computer systems your area uses, i.e. 
-MSA, SAP, etc.. The inventory itself is painless and non-invasive, in that we 
-do not open or look into file cabinets or desk drawers. It's simply an 
-interview process where the contact answers a few easy, simple questions.
+Sara:
+FYI.  Can we talk about this?
+Carol
+	Susan Bailey
+	05/22/2000 09:54 AM
+		 
+Carol,
 
- If you have any additional questions, please feel free to give me a call.  
-Thank you.
+Set forth below are the form issues:
 
-Sara Bolken
-X35150
+I. Schedule to Master Agreement
 
-Sarah:
-Can you create a spreadsheet summarizing Enron's open futures interest broken 
-down by commodity and broker, including maintenance and initial margin for 
-all commodities (including rates, currencies, gas, crude, etc).  
-Also, can you create a list of all margin financing agreements in place and 
-the rates we pay.
-Thanks,
-John
+ A. Credit:
 
-Jennifer:
-I'll be here, 3221F, tomorrow from 7:00 - 8:00 and 8:30-9:00 am.
-Thanks
-John
+ 1.  Footnote #6 -  do we want to include the additional sentence under Part 
+1(b) for cross default when ENA's/ECC's counterparty is a financial   
+institution, particular one which is a credit institution of Enron Corp.?
+ 2.  Footnote #18 -- how do we handle the 125% exposure issue in the 
+additional event of default section?
+ 3.  Discuss with Rod Nelson as to online matters involving hedge funds.
 
-Jennifer Milligan
-08/21/2000 11:15 AM
-John,
+ B. Legal:
 
-I am a new generalist on your Human Resources team and  I would like to 
-deliver your Stock Option Grant Agreement.   We are required to deliver these 
-documents in person, so please email me with your current EB location or call 
-me with a convenient delivery time.
+ 1.  Carol/Sara to visit with Mark Taylor and/or David Mitchell regarding 
+Foonote #50 (Trade Option Exemption representation for ECC deals and/or   
+Canadian counterparties).  
+ 2.  Carol/Sara to visit with Greg Johnston regarding Footnotes #52 (Canadian 
+Securities Acts)  and any other ECC/Canadian matters.
+ 3.  Carol to provide language as to securing Enron Corp. financials thru the 
+website.
+ 4.  Sara to check Footnote #54 regarding the representation as to 
+"Termination Payments" for governmental counterparties.   
 
-Thanks,
-Jennifer
-X35272
+II. Paragraph 13 to the Credit Support Annex
 
-And I'm expecting the same from you.
+ A. Credit:
 
-Brian Hoskins
-08/21/2000 12:52 PM
-John,
+ 1.  Paragraph 13(iv)(C) -- should the "Minimum Transfer Amount" be $0 ?
+ 2.  Paragraph 13(c)(iv) -- should the "Notification Time" be 9:00am (Houston 
+time)?
+ 3.  Prepare list of non-standard credit ratings definition for use by Legal.
 
-I trust you have set a good example for all of us to follow by contributing 
-20% of your gross income.  Don't let us down.
+ B. Legal:
 
-Brian
+ 1.  Paragraph 13(f)(iv) -- Carol/Sara to discuss with Mark this pulp & paper 
+provision.
+ 2.  Carol to rework language used for the MAC definition of "PV15 of PDP".   
+ 3.  Exhibit A to Paragraph 13 of Annex A -- Carol/Sara to discuss with Mark 
+provision (f).
+ 4. Schedule 1 (L/C form) Carol to provide updated language. 
+
+The approved form changes are now being made and will be distributed by 
+mid-day today.
+
+Let me know if have neglected to include anything.
+
+Susan 
+
+Pam:
+That sounds great!  I would love to see them too.
+Carol
+
+	Pamela.Ewen@bakerbotts.com
+	05/22/2000 10:27 AM

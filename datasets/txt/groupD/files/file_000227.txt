@@ -1,77 +1,74 @@
-Sara Shackleton
+Kristian,
 
-Sara Shackleton
-	Sara Shackleton
-	04/05/2001 02:46 PM
-		
-Kim:  It looks fine, and, you should use this format until the ISDA is 
-executed.  We spoke with Allegheny this morning and they promise to execute 
-next week.
+	Sorry I didn't call you back yesterday, by the time I got a chance to return your call it was 11:00(8 hr difference?) your time. What is the best time to give you a call? I will be here pretty late tonight, so just let me know what is convenient for you.
 
-Sara Shackleton
-	Kimberly Hundl@ENRON
-	04/05/2001 12:45 PM
-		
-Hi Sara,
-Attached are the changes you requested.  Shall I begin confirming all 
-Allegheny deals on this form until the ISDA is complete?
+									Chris
 
-Thanks for your help!
-Kimberly Hundl x31647
+Steve--
 
-Kim:
+Here's a quick synopsis of what we need:
 
-Attached are my comments.
+Users want actual historical metered data. If they can't get the data before it has been EEV'd (?) by MV-90, they need to know, for each value, whether it is the actual metered amount or an estimated value.
+Users understand that there may be missing data, but do not require the meta-data detailing this. However, this is with the understanding that the back-fill data will eventually arrive at some later date.
+We want any account- and meter-descriptive data as well as the associated volumetric data.
+A  test file to see what kind of data are available and a few consecutive days worth of data to get a feel for volumes are needed.
+If data is received from 12 - 6 a.m., how soon after 6 a.m. can we get a file?
 
-Sara Shackleton
-	Kimberly Hundl@ENRON
-	04/04/2001 10:43 AM
-		 
-Hi Sara,
-Ok, I think I have properly referenced the side letter in this confirmation.  
-Please let me know what changes should be made.
+Please do not "burn in" this process just yet because data and timing requirements may change.
 
-P.S. I am leaving at noon today, so if I haven't heard from you by then, I 
-will give you a call tomorrow morning.
-Thanks!
-Kim x31647
+Chris--
 
-Derek:  Gail Shanley (Goldman Sachs & Co. in N.Y.) sent me Enron Credit Inc. 
-documents (with Goldman Sachs & Co.).   Enron Credit Limited will be dealing 
-with Goldman Sachs International in London.  I'll try to find out who the 
-London lawyer is and have the docs sent to Denis O'Connell who is the lawyer 
-for Enron Credit Limited.
+With the bullets above, Steve has promised to turn around the completed WIP by COB today or tomorrow morning. Hopefully this will at least get the ball rolling. It is then up to the business to determine whether to proceed and how to prioritze it. There must be concerted effort from the business to prioritize requests to CSC. Steve gave me Richard Miller's name as the EES coordinator for these requests. Please contact him and let me know what you find out.
 
-Sara Shackleton
-	Derek Lee@ENRON
-	05/30/2001 10:34 AM
-		
-Sara,
-it is between ECL and GS & Co.  but  GS ;s Gail shandley sent over the docs 
-to you.
+Going forward we MUST establish who is responsible for filling these things out and keeping track of them. I've heard different things from different people, and I don't want to end up (nor should anyone else) being the person who fields random and anonymous lobs from the other side of the fence.
 
-Gail:
+Cheers,
 
-My London trader, Derek Lee, tells me that no one has received the GSI Master 
-Repurchase Agreement.  The Enron Credit Limited lawyer in London is Denis 
-O'Connell.  Can you please check with your London counterpart about having 
-the document forwarded to Derek and Denis is our London office?  Thanks so 
-much.  Please let me know what you find out.
+--John
 
-Sara Shackleton
-	"Shanley, Gail" <gail.shanley@gs.com>
-	04/25/2001 11:30 AM
-		 
-Sara,
+Kathy,
+	Could you check on how much we paid for Donna's organizer. 
 
-Derek Lee left me a message this past Monday regarding repo agreements (I
-assume for your London office).
-Can you please let me know if he has received GSI Master Repurchase
-Agreements or if I need to follow up on my end.
-Thank you.
+			Chris
 
-Gail Shanley
-1 NYP, 37th Fl
-New York, NY  10004
-212.902.4053
-gail.shanley@gs.com
+  
+
+Thanks for responding...
+
+pam
+  
+
+Thanks
+
+Chris,
+	I have sent the message to Andrew about term serv and will let you know what I find out.
+
+Dave
+
+Jennifer,
+	I will need to know what the volume totals you are expecting in each of the hours listed below. Please send your comparison of what was expected by EES  vs what you received from EPMI. 
+						             Thanks
+							Chris
+
+Chris, 
+thanks for sending these files promptly.  However, there are a couple of zones and hours I need you the check in the EES file as the volume look a little inconsistent when compared to hours before and hours after. 
+
+Please check the following:
+
+Date		Zone		Hour
+4/1		PGE1		14, 17 & 18
+
+4/4		PGE1		11, 13 & 17
+		PGE2		11
+		PGE3		11&12
+		SCE1		1, 11 - 17
+
+4/5		PGE2		2-5
+
+4/7		PGE3		13-15 & 18
+
+4/11		PGE2		2-6
+		PGE3		2-6 & 24
+		SCE1		4, 5 & 24
+
+Please let me know if  you have any questions.

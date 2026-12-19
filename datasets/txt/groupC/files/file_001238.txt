@@ -1,76 +1,97 @@
-Sure.  Also, this confirm needs to be tracked b/c counterparty needs to 
-fulfill a condition for ECT.  SS
+- Indemnification Agmt.doc
 
-Lucy Ortiz
-07/06/99 08:44 AM
-Per your request.
-We need to work on the Fallback.  When would you like to meet?
+I have reviewed the schedule and have a few questions/comments - nothing 
+major.  I have left a voice-mail for Alicia and will be happy to deal with 
+her directly if you want.
 
-Rgds,
+Please respond to xtrials@optioninvestor.com
+The Option Investor Newsletter            1-24-98
+Sunday                6  of  6
 
-Lucy
+COVERED CALL SECTION FOR JANUARY 24, 1999
+******************************************************************
+The Lesson Begins..
 
-As you may know, Project Ghost was unwound eff. 3/31/00.  I believe that 
-Project MacArthur was also unwound. (but I haven't seen anything).  Also, 
-Project Blackbird is in the process of being unwound.  Each will have a Swap 
-Termination Agreement.  Brenda Funk should be organizing closing docs.  
-Please make necessary entries on Lotus Notes and keep supporting 
-documentation in the files.  I don't see Projects Ghost, Spector or Hawaii on 
-Lotus Notes (these show up on your status of files list to Mark.  Thanks and 
-let me know if you have any questions.  Sara
+This week, we are going to begin a new educational series on basic
+covered-call techniques. The first step is to explain our current
+approach and the appropriate method for using this much maligned
+strategy.
 
-Chris:  I left voice mails for both Tracy Ngo and Tanya Rohauer about 
-Delano.  I've had no response.  SS
+The objective of covered writing for most investors is increased
+income though stock ownership. By definition, the ideal covered
+call offers reduced risk and a good probability of making a profit.
+In fact, our primary goal is to provide the subscriber with plays
+that produce acceptable returns while still receiving an above
+average amount of protection.
 
-Bob:  I haven't commented on preferred guaranty formats, I only asked Kris to 
-fax the form of guaranty which Ed Wood had sent originally.  I thought that 
-the e-mailed guaranty was the same as Ed Wood had distributed but I hadn't 
-verified that item prior to sending.  I have not had a chance to review 
-Kris's fax   If you have your own form, please send and we can review.  Sara
+A mathematical basis...
 
-Robert.Aicher@kmz.com on 04/12/2000 11:54:27 AM
-Sara, I received your e-mail yesterday and was unsure whether the form of
-guaranty you attached was the correct form. I understand you talked to Kris
-and agreed that the original form distributed was not the preferred
-document. Was the attached guaranty another copy of the first form of
-guaranty distributed, or is the updated version?
+The main factor that we focus on is called "return unchanged".
+This is the return on investment that one would achieve if the
+stock price were unchanged at option expiration. One can compare
+potential plays more accurately using this approach since no
+assumption is made about stock price movement. This method ignores
+the relative price of the sold strike (ITM - OTM) and focuses
+completely on the overall position.
 
-Julia:  To close the loop, it appears that none of the swaps were 
-terminated.  Sara
-Trena McFarland
-04/06/2000 10:10 AM
-John and Sara
+A very simple concept...
 
-In reply to your enquires:
+With this conservative option writing strategy in mind, we look
+for plays that return a minimum of 3%-5% per month and retain
+downside protection of at least 10% (of the current stock price).
+The overall position that is constructed using these guidelines
+will be a relatively low risk play (regardless of the volatility
+of the underlying stock) since the levels of protection will be
+large and there is still the expectation of a reasonable return.
 
-Infinity number 10300 is a hedge that was put on with SBPL.  This is to 
-remain in place
-Infinity number 25556 is a hedge that was put on for SBFL.  This is to remain 
-in place.
+Other things to consider...
 
-The other deal that you enquired about was a simple passthrough of cash.  
-This was a spot deal and has matured.
+The amount of downside protection and the return on investment are
+both very important considerations in determining which play to
+choose but the technical and fundamental outlook of the underlying
+stock must also be favorable.
 
-Trena
+The reason for ITM plays...
 
-Sheila:  Please per my voice mail, let's sit down in my office and catch up 
-because there are a lot of loose ends on the brokerage side (particularly 
-with Marie leaving).  I can address you emails (current and past) at that 
-time.  Thanks.  Sara
+A minimally acceptable return is somewhat a matter of personal
+preference but with the current market volatility, it would appear
+that the advantages of the in-the-money position, (more consistent
+profits and reduced risk) is more attractive to the majority of
+our investors.
 
-   
-	
-	
+Next week, we'll discuss more covered-call strategies. Good Luck!
+******************************************************************
+SUMMARY OF PREVIOUS PICKS (4 weeks to February strike date)
+******************************************************************
+Stock  Price  Last   Mon  Strike  Opt     Profit   ROI   Monthly
+Sym    Picked Price       Price   Bid     /Loss          ROI
 
-Sara,
-Have you been able to locate a copy?
-Thanks. Sheila
-	
-	
-
-Sara,
-May I have a copy of the Morgan Stanley Prime Broker Agreement and the 
-Overseas Lending Agreement.
-Jeff and I have been talking to Goldman Sachs about a similar arrangement and 
-wanted to re-review the Morgan Stanley structure.
-Thank. Sheila
+TOK     9.75  10.25  Feb  10.00   1.63   *$ 1.88  23.2%  14.4%
+MCRE    5.38   8.88  Feb   5.00   1.25   *$ 0.87  21.1%  13.1%
+ARTT    7.38   9.38  Feb   7.50   1.13   *$ 1.25  20.0%  12.4%
+SPNSF  10.13  10.44  Feb  10.00   1.25   *$ 1.12  12.6%  11.0%
+ARTT    8.25   9.38  Feb   7.50   1.44   *$ 0.69  10.1%   8.8%
+BTIM   18.50  17.88  Feb  15.00   4.88   *$ 1.38  10.1%   8.8%
+MCHM    8.75   7.94  Feb   7.50   1.94   *$ 0.69  10.1%   8.8%
+BID    32.25  38.69  Feb  30.00   5.88   *$ 3.63  13.8%   8.5%
+PLCM   25.88  26.75  Feb  25.00   3.00   *$ 2.12   9.3%   8.1%
+DOSE    6.50   7.25  Feb   5.00   2.00   *$ 0.50  11.1%   8.0%
+SDTI   22.00  25.81  Feb  20.00   4.38   *$ 2.38  13.5%   7.3%
+NSTA   26.25  26.13  Feb  25.00   4.13   *$ 2.88  13.0%   7.1%
+PPOD    6.81   7.44  Feb   5.00   2.31   *$ 0.50  11.1%   6.9%
+ABTE    8.75  10.25  Feb   7.50   1.88   *$ 0.63   9.2%   6.6%
+INFS   11.38  10.13  Feb  10.00   2.06   *$ 0.68   7.3%   6.3%
+QNTM   26.88  24.81  Feb  25.00   3.75    $ 1.68   7.3%   6.3%
+ITVU   24.50  18.00  Feb  17.50   8.13   *$ 1.13   6.9%   6.0%
+CHRX   21.38  20.50  Feb  20.00   3.13   *$ 1.75   9.6%   6.0%
+NEWZ   11.63  11.50  Feb  10.00   2.44   *$ 0.81   8.8%   5.5%
+BNYN   14.44  13.50  Feb  10.00   5.13   *$ 0.69   7.4%   5.4%
+GALTF  25.50  22.06  Feb  22.50   5.38    $ 1.94   9.6%   5.2%
+ARTT    7.38   9.38  Feb   5.00   2.75   *$ 0.37   8.0%   5.0%
+PTVL   22.19  22.44  Feb  15.00   8.13   *$ 0.94   6.7%   4.8%
+PTVL   18.38  22.44  Feb  12.50   6.88   *$ 1.00   8.7%   4.7%
+MRVT   15.13  13.63  Feb  12.50   3.25   *$ 0.62   5.2%   4.5%
+OXHP   20.06  18.81  Feb  17.50   3.38   *$ 0.82   4.9%   3.6%
+OXHP   20.06  18.81  Feb  20.00   2.00    $ 0.75   4.2%   3.0%
+SYMM    8.56   6.94  Feb   7.50   1.88    $ 0.26   3.9%   2.8%
+MWY    10.88   9.00  Feb  10.00   1.50    $-0.38  -4.1%   0.0%

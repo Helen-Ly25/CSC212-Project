@@ -1,95 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>14</OMNICalendarEntryID>
-        <OMNICreatedDate>6/2/2000 1:55:01 PM</OMNICreatedDate>
-        <OMNIStartDateTime>06/05/2000 03:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/05/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/05/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>06/05/2000 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/02/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNIStartDate>06/05/2000 03:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/05/2000 03:00:00 PM-06/05/2000 04:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNISubject>TVA Contract Mtg. (EB3324)</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/02/2000 01:56:51 PM;06/02/2000 01:56:51 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+I may or may not be in town, but I think Mike will be here.  It's probably 
+important that one of us attend.  
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>15</OMNICalendarEntryID>
-        <OMNICreatedDate>6/5/2000 4:19:06 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>06/06/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>06/06/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/06/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Mtg. w/E. Sager, D. Portz & C. Nicolay RE Into Product in 3109F</OMNISubject>
-        <OMNIEndDateTime>06/06/2000 10:30:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/06/2000 10:30:00 AM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>06/06/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tammie Schoppe/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Jeff
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>16</OMNICalendarEntryID>
-        <OMNICreatedDate>6/7/2000 9:04:28 AM</OMNICreatedDate>
-        <OMNIStartDateTime>06/07/2000 10:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/07/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/07/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/07/2000 10:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/07/2000 09:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Brian Redmond/Ben Jacoby - EB2935</OMNISubject>
-        <OMNIStartDate>06/07/2000 10:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/07/2000 10:30:00 AM-06/07/2000 11:00:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/07/2000 09:05:20 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Daniel Reck
+10/05/2000 05:52 PM
+Can either of you make this meeting?  Its not necessary, but it would give 
+you more insight into what's going on with this potential deal.
+
+--Dan
+
+	
+
+ DATE:   Friday, October 6, 2000
+ TIME:   9:00 a.m. - 10:00 a.m.
+ LOCATION:  EB3321
+ PARTICIPANTS: Patrick Conner
+    Tim Detmering
+    Jay Fitzgerald
+    Dan Reck
+    Greg Whalley
+
+Thanks for your interest.  Mike and I have looked at cement a little, so I'm 
+interested in your perspective.  Please contact my asst.  Jennifer Burns, at 
+ext 39440 and get on my calendar.  
+
+Jeff
+
+Kenneth Booi@ENRON_DEVELOPMENT
+10/05/2000 05:35 PM
+Jeff:
+
+CALME's HR advised me that there is no match for my skills and experience in 
+your business unit.  I spent a great part of my professional career in the 
+oil & gas business.  Therefore, I have contacted Mike Brown to see if I can 
+bring value to his team.  I have not gotten any response yet.
+
+As I have about three weeks left to find a position within Enron, I would 
+like to explore/seek origination opportunities in a totally new area for 
+Enron:  Cement.  This industry can be transformed to the new economy and 
+given its size, it may well be a significant income generating market for us 
+and certainly within a short time another commodity for EnronOnline.
+
+This is new for me but enormously challenging.  I am asking you to give me a 
+chance to sell this concept to you at your convenience.  I have enclosed a 
+brief resume for your review.
+
+I look forward to meeting with you.  Thanks, Jeff
+
+ken
+
+fyi....I'll set up a meeting with this guy.
+Kenneth Booi@ENRON_DEVELOPMENT
+10/05/2000 05:35 PM
+Jeff:
+
+CALME's HR advised me that there is no match for my skills and experience in 
+your business unit.  I spent a great part of my professional career in the 
+oil & gas business.  Therefore, I have contacted Mike Brown to see if I can 
+bring value to his team.  I have not gotten any response yet.
+
+As I have about three weeks left to find a position within Enron, I would 
+like to explore/seek origination opportunities in a totally new area for 
+Enron:  Cement.  This industry can be transformed to the new economy and 
+given its size, it may well be a significant income generating market for us 
+and certainly within a short time another commodity for EnronOnline.
+
+This is new for me but enormously challenging.  I am asking you to give me a 
+chance to sell this concept to you at your convenience.  I have enclosed a 
+brief resume for your review.
+
+I look forward to meeting with you.  Thanks, Jeff
+
+ken

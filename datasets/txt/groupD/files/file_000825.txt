@@ -1,76 +1,75 @@
-Joe Deffner signed the letter and a copy was delivered to Louise Kitchen.  Let me know if you need further information.
+Jay
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+The meeting with IHS Energy representatives will take place tomorrow from 10:30 to 1:30 in EB3321
+It will probably take a while to set up the equipment, I would think the actual presentation will start about 11:30.
+Please let me know if you will be able to attend.
 
-Jim:  I thought Enron Corp. would prefer to have an Enron Corp. lawyer review the form of note.  I will ask Russ to ensure that you receive the draft  Sara
+Catalina Cardenas
+Analyst
 
-Clint and Sara,
+That looks pretty good.  It looks like there are a few outliers on the graphs, but overall it looks really good.  Go ahead and do whatever else you think you should do.  This load should be very temperature sensitive and there should be no linepack or anything else in this load information.
 
-Our attorneys are preparing the form of note for delivery on Tuesday.   We
-will send you the draft later today or Monday morning.
+Thanks,
 
-FYI our internal attorney dealing with this is Angie Karna, cell #
-917-596-0671.
+Jay
 
-Regards,
+Hi Jay,
 
-Russell F. Hackmann, CFA
-Lehman Brothers Corporate Equity Derivatives
-(201) 524-2279 phone
-(917) 596-2936 cell
-rhackman@lehman.com
+I just ran regression on HDD and CDD and it shows me 92% correlation. I just wanted to check with you first before I do any more sophisticated stuff.
+Let me know what you think about the regression.
 
-Tracy:  Just spoke with Michelle Sternberg.  Allegheny does not want to carve out setoff benefit for ENA because it cannot take advantage of the setoff benefit.  I told her that we still wanted the provision for ENA and could continue business under the old Merrill "deemed arrangement" which has whatever setoff provision we negotiated.  She'll speak with Yair.
+Thanks
 
-please let me know what the physical power attorney advises...this is news to me.  yes, we need to at minimum setoff our affiliates with the cp.  -Tracy
+Dipak
 
-Tracy:
+ << File: citizens load-jay.xls >> 
 
-Let me know what you think.  I'll check with a lawyer from the physical power group.  Also, we should at a minimum, preserve setoff with respect to ENA's affiliates.  Sara
+That looks good Torrey.  When will it be placed in production?
 
-Sara -
+Thanks,
 
-I have spoken with our in-house regulatory specialist and she has informed
-me that we cannot agree to include our regulated or non-regulated Affiliates
-in Set Off under the Public Utility Holding Company Act without getting
-approval from the SEC.
+Jay
 
-Please advise if we can proceed on the ISDA with carving out Affiliates in
-Set Off, as per our original request.
+fyi...
+Hello Torrey,
+	I examined past CIG deals and made code changes to allow default meter 991764500 when Enron sells physical gas.  Assuming deals continue to be sent as before, I have results of sample deals production which I tested with; see below.  Please test the changes at your earliest convenient.  Thanks.
 
-Regards,
-Michelle
+file://o:/_dropbox/sitara/CIG_buy_sell.doc
 
-Allegheny Energy Global Markets
-Office of General Counsel
-909 Third Avenue, 32nd Floor
-New York, New York 10022
-(T) 212-224-8718
-(F) 212-224-8446/8711
+Dat Truong x 63015
 
-Sara -
+Hi Dat,
 
-I am checking internally if we can agree to the below.  I will get back to
-you in the beginning of next week.
+As per Jay's request, is it possible to set the SITARA bridge to attach the following two default meter numbers to CIG Mainline deals, depending on whether they are buys or sales (from Enron's perspective)?
 
-Regards,
-Michelle
+Essentially, any deal in which Enron is the seller and the location is at Pipe "CIG" and trade zone "CENTRAL" should have a default meter number of 991764500, while any deal in which Enron is the buyer at the same location should go to meter number UNA-516938.
 
-Allegheny Energy Global Markets
-Office of General Counsel
-909 Third Avenue, 32nd Floor
-New York, New York 10022
-(T) 212-224-8718
-(F) 212-224-8446/8711
+Since the EOL mapping tables can only support one meter number per location, it would be necessary to set this logic up in the SITARA bridge itself. Is this doable from your end?
 
-Michelle:
+Torrey
 
-With respect to your setoff request, we cannot agree to eliminate setoff
-for your non-regulated affiliates.  Perhaps you could provide us with the
-regulated affiliate(s) for a carve out.  I look forward to hearing from
-you.  Regards.
+I would like to have all sales of CIG Mainline next day physical gas to bridge over to Sitara under the following meter location:
+
+CIG/Mainline/991764500
+
+and all buys to 
+
+CIG/Mainline/UNA-516938
+
+Please let me know what effects (if any) this will have on the bridging process, Sitara, and confirmations.
+
+Thank you,
+
+Jay Reitmeyer
+713-853-3536
+
+great job...i am impressed.
+
+I got everything hooked up , I guess.  You need to straighten out the cords
+this weekend.
+
+I would guess that Paul will lose his job within the next few weeks...but that should not leave the walls of your house.  I think I am ok if I want to stay.  It is really a scary situation and this is what I get for corporate lifestyle I guess.  We probably won't know the full effects for several more months, but I think that a lot of people will get laid off before Christmas.
+
+Gald to hear that Mom and Dad made it ok.  Hope y'all are having fun together.  
+
+How are you feeling?  I have not talked to you since your wonderful phone call.  I heard you were going through some pretty bad morning sickness but that things were better now.  I am praying that from here on out you have a safe and healthy pregnancy.  Really try to enjoy it.  Let me know how you are doing and what you need or need for the baby.  However, I am not available to go pick up ice cream and a pickle at 2am, that is W.R.'s job.  I have already done that.

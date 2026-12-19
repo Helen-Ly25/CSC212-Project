@@ -1,74 +1,76 @@
-Morten, congratulations on the first power deal in Japan for Enron and the 
-first power derivative transaction in Japan.
+Since the pipeline is exposed to gas prices through  gas needed for
+   operational purchases - it is rationale that these phenomena would  be
+   studied and acted (read traded) upon in order to minimize TW's market
+   risk
+   (read generate income).  TW can setup a risk management group to execute
+   this idea. It is not unusual for a pipeline to  have a risk management
+   function -  Duke Pipeline for example has a VP of  Risk Management for
+   Pipelines.
 
-Mention should also be made of the significant support from Mike Grimes and 
-Mark Crowther.
+   These "events" would be studied in the follow way -
 
-Mike lead a team that included legal, credit, accounting and tax, to put 
-together a standard electricity purchase and sale agreement for Japan which 
-was used as the basis for the NCC contract.
+   1. Determine whether there is a correlation between  an  "event" and gas
+   prices/basis differentials. - based on historical  data.
+   2.  For those events that have a strong  correlations, develop a trading
+   strategy around the relationship.
+   3.  Back-test the trading strategy against  historical data - determine
+   profitability.
+   4.  For operational "events" that are  applicable, setup a system to
+   execute program trading that is directly linked to  SCADA.
 
-Mark played a large role in addressing the technical aspects of the NCC 
-contract. He also had a significant role in the drafting of the Japanese 
-version of the contract.
+   Secondary benefits of this risk management (trading) strategy, would be
+   developing the expertise to make decisions related to benefits of
+   selling
+   the capacity physical vs. through basis derivatives. (or some
+   combination
+   of both)
 
-kind regards
+   Steve, if you are interested in this idea I can  start drawing up a
+   workplan for this study.
 
-	Morten E Pettersen
-	Sent by: Morten E Pettersen
-	01/30/2001 03:13 PM
-		 
-Dear all,
+   Dave
 
-Enron Japan did today their first power transaction, and the first power 
-derivative transaction ever in Japan. The counterpart is Nippon Chemi-Con 
-Kabushiki Kaisha (NCC).
+   David A. Foti
+   Accenture
+   2929 Allen Parkway,  Suite 2000
+   Houston, Texas 77019
+   713/837-1997
 
-The term of the deal is 01/04/02-31/3/06, with a yearly volume of around 
-110,000 MWh
+   ----- Forwarded by David A. Foti/Internal/Accenture on 10/30/2001 06:50
+   AM
+   -----
 
-The basic structure of the electricity transaction is that Enron Japan gives 
-the counterpart a 6,8% discount on their actual electricity bill for the 
-period 1/4/01-31/3/02. This discount, or the option premium, gives Enron the 
-right but not the obligation to supply NCC with Electricity for the 4 yearly 
-supply terms starting 1/4/02, 1/4/03, 1/4/04 and 1/4/05 at predefined prices. 
-If Enron Japan decide to supply NCC with Electricity for a specific supply 
-term, we need to inform them 2 months before the start of the supply term. 
-This structure give Enron Japan the necessary flexibility to operate in a 
-newly deregulated electricity market.
+               David A. Foti
+   Steve -
 
-The deal was closed by Morten Erik Pettersen with very good support from 
-Rousseau Anai (Associate Power Trading) and Jane McBride (Senior Legal 
-Counsel)
+    I have some ideas related to ECS contract restructuring options.  If
+   your
+   team is available I could come by next Friday mid-morning or later  to
+   start discussing  with them.
 
-Regards
+   On the administrative side, I am working to nail down the lowest hourly
+   rate I can get for you.  I would probably propose something like 80
+   hours *
+   rate, in the engagement letter.  This amount of time should be adequate
+   to
+   put together a short study on your different options.  I will send you a
+   engagement letter this week.  I would just need to get that signed by
+   you
+   before Friday.
 
-Morten Erik Pettersen 
-Head of Trading
-Enron Japan Corp
+   Also, please let me know if you need any other information on the
+   Reliability Centered Maintenance idea, as you prepare to talk to the
+   other
+   officers.
 
-I have sent a reminder.  The EES team has been working around the clock on 
-California matters, so I'm not surprised that they haven't focusses o this yet
+   Dave
 
-	Mark Schroeder@ECT
-	01/31/2001 05:42 AM
-		 
-Steve - I am concerned that just through inertia, we are not getting rapid 
-closure on Mike Dahlke's move to a new role.  There is no doubt in my mind 
-that he can do good service in EES, and he has met with several people 
-there.  Mike is concerned that he might get stuck, as he apparently was in 
-1997, in limbo for a long time, which he found very professionally and 
-personally frustrating and stressful.  Can you help, especially in your HR 
-capacity?   thanks  mcs
+   David A. Foti
+   Accenture
+   2929 Allen Parkway,  Suite 2000
+   Houston, Texas 77019
+   713/837-1997
 
-Palmisano left a couple of months ago to start his own business.  Jeff Keeler 
-(in our DC office) is covering John's issues.
-
-Thanks for the call this morning.  The convention sounds interesting.  On 
-another note, I was wondering is John Palmisano still works here?  for you?  
-I got a call from a conference organizer about an emissions meeting in 
-Cologne, Ger. and I think he has spoken at this gathering.  I'll forward the 
-email to you, and to the emissions/coal group as well to determine our 
-interest.  
-
-Regards.
+               Steven.Harris@enron.c
+   Sounds great. Just check with Audrey (3-5849) and she can put you on my
+   calendar. I am out all of next week. Thanks.

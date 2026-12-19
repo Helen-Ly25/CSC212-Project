@@ -1,74 +1,80 @@
-What information does MDEA need for us to provide in order to split 
-costs/profits?  Are we clear that Cities buy gas, MDEA buys/sells power?
-[Rorschach, Reagan]  I will be getting exhibits of the reporting both daily 
-and monthly.  We need to make sure to limit our info providing 
-responsibilities to those reports.
+Attached is a preliminary draft of a filing for capacity options on 
+Transwestern.  The attachments include a filing letter, proposed tariff 
+language and a proposed form agreement.
 
-It would be great if I could get one set of answers to these 
-questions/issues, which has commercial buy in all around.
+Obviously there are still quite a few details to be worked out.  I am 
+distributing a draft at this early stage in hopes of initiating a dialogue 
+about the larger issues first.  A few that come to mind are whether we want 
+to commit to selling options online, how best to explain or justify the 
+option fee, and what specifically in the industry has changed such that FERC 
+should depart from existing policy and allow TW to essentially reserve future 
+capacity for shippers.  Please let me know your thoughts on these and any 
+other issues.  
 
-Thanks,
+I would prefer to wait to discuss comments on wording, other conforming 
+changes to the tariff, and other comments concerning form until after we have 
+resolved the substantive issues.  Thanks.
 
-Kay
+With regard to capacity release I think we will have to give the replacement 
+shipper the cash-for-fuel option, because what if we have sold capacity that 
+was created by the releasing shipper's buying fuel from us?  If the 
+replacement shipper suddenly starts shipping fuel, that capacity goes away.  
+(It's sort of like the EFBH/resulting forward haul problem).  Probably we 
+should require that the cash for fuel election automatically transfer to the 
+replacement shipper.  This would probably have to go into our tariff 
+someplace when we make our FERC filing; otherwise it might run contrary to 
+our current tariff provisions and practice.  Another solution might be to 
+just sell resulting capacity as LFT, daily FTS-1 or even FTS-3 capacity (with 
+some modifications to the FTS-3 Rate Schedule, of course), which would allow 
+us the flexibility not to schedule on certain days.  For longer-term deals 
+this might not be practicable, though.  
 
-1.  Need details re item 1  below.  Please suggest language (band of 
-acceptability, etc) which I will massage and incorporate.
+Further questions...let me know.
 
-6.  Do I have the latest draft of Marketing/Risk policies?
+Ramona Betancourt
+06/20/2000 02:04 PM
+Christine,
 
-7. Bogey calc only addresses gas.  What if the fuel of choice is fuel oil?  
-Does the fuel cost and heat rate change?
+After our meeting last week, John, Elizabeth, Gerry, Richard, Dave & I 
+discussed various options related to this cash for fuel process. We had 
+several open issues that came up in our discussions and they are as follows:
 
-Please point me to the defn of profit by cutting and pasting from wherever it 
-is.  I did  a quick search and couldn't find it, but I didn't do a page turn 
-to locate it.
+Regulatory/Legal issue: Can we have contract specific language on our firm 
+contracts that would prevent the firm shipper from releasing this fuel 
+discount  cash option to an acquiring shipper?     If we must offer this 
+special cash option to the acquiring shipper we will need to build a process 
+to track this fuel option from the firm shipper to the releasing shipper. 
+This will require more system modifications that we have not accounted for at 
+this time.
 
-Thanks,
+Shipper nomination issue: How will we handle shipper nomination line items 
+that are nominated as overrun paths on their firm contracts?  Could we 
+default these "02" overrun transactions to calculate the fuel in kind using 
+our existing tariff fuel %?  This would  make the process of trying to 
+reconcile the contracted MDQ fuel volumes easier when we verify that the 
+volumes the shipper elected to pay in cash tie back to the total volumes 
+scheduled & paid for in cash..
 
-Kay
+Tariff Sheet issue:  When you state in the tariff provision that "The shipper 
+may use the cash for fuel option only if the posted point of sale is a 
+receipt point on shipper's service agreement" Does this only apply to the 
+shipper's primary receipt points?
 
-[Fairley, David]  
+I would appreciate it if you could respond to these issues. If you feel like 
+we should meet to discuss, I will be glad to set up another meeting. Please 
+let me know.
 
-Here are issues which I'm unclear about, all of which impact the drafting of 
-the agreement:
+Thanks Ramona
 
-1. How are we setting the heat rate?  Do we have the GADS (?)?  Is it a daily 
-average, weekly average?  Flat rate? Adjusted? If so, how often?
-[Fairley, David]  
-Each utility is obligated to provide the heat rate information to use in the 
-appropriate Exhibit and the Stack Model.  As conditions change the utilities 
-must update this info.  We are tracking heat rates based on actual fuel 
-usage.  Services and Orig agreed yesterday to add language that requires a 
-quarterly review of heat rate data to determine if the assumptions being used 
-are satisfactiry -- it can never be exact, but it should be accurate within a 
-band of acceptability.  No GADS.  Heat rates will be adjusted in the model as 
-often as necessary to account for significant changes such as hotter ambient 
-temps..
-
-2. Are we comfortable that there are no permit restrictions?
-[Fairley, David]  
-Yes, their units are too small.  We have discussed this with the customer, 
-and with our internal air permit guys.
-[Rorschach, Reagan]  They have Title V permits, and they are faxing them to 
-us today.  They have no run hour limitations on gas, however, they are 
-limited on oil.  Will need to get that summary to Kay as soon as possible.
-
-3. We have determined that we won't deal with fuel oil, right?
-[Fairley, David]  
-We won't buy and sell fuel oil.  We may dispatch on oil at start-up, or we 
-may switch to oil and sell the gas if profitable, which constitutes a Product 
-transaction with the resulting profit split.
-[Rorschach, Reagan]  We need to state that MDEA and Cities are responsible 
-for maintaining fuel oil supplies.
-
-4. We aren't making money on gas, right?
-[Fairley, David]  
-We make money on gas two ways.  The first is outside the contract, and is 
-basicly any internal profit on re-sale of gas to the Cities.  The second way 
-we can make money on gas is when the gas trade is in the form of a Product 
-trade, and those procedures apply.
-
-5. Do we have a defn of costs that we like yet, and if so, how does it fit in 
-to the picture?
-[Fairley, David]  
-Yes, will send separately.
+Ramona, "total cost commitment" in TW's tariff generally means total revenue 
+to be received from a transaction, taking 
+into account reservation rate, the term of the commitment, and the commodity 
+revenues associated with any minimum 
+throughput commitment the shipper may make.  Obviously some of these items 
+aren't applicable in the PNR context; the 
+language must have just been lifted from another part of the tariff.  For PNR 
+we would just multiply rate times number 
+of days the service will be used.  Practically speaking, I'm not sure how 
+this is done if you have an interruptible service with 
+no throughput commitment, but I think you should just be able to use the 
+number of days in the contract term.

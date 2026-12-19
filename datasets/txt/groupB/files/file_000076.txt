@@ -1,76 +1,74 @@
-FROM: Neal Wolkoff, Executive Vice-President
+Major Support
+Financial            /Resistance    Last    Posture/Since  Alert
+****************************************************************
+BIX Banking          660     710     647    BEARISH   1.14 *
+XBD Brokerage        545     725     638    Neutral   1.14 *
+IUX Insurance        600     620     588    BEARISH   1.14 *
 
-SUBJECT: PROPOSED RULE TO ALLOW STRIP TRADING IN PROPANE
-The NYMEX Board of Directors has voted to allow strip trading in the Propane 
-Contract.  The proposed amendment to Rule 6.08D must be reviewed by the 
-Commodity Futures Trading Commission (CFTC) prior to implementation.  The 
-proposed rule amendment is attached below.
+                   Major Support
+Other                /Resistance    Last    Posture/Since  Alert
+****************************************************************
+RLX Retail           800     860     814    Neutral   1.08
+DRG Drug             720     795     740    Neutral   1.08
+HCX Healthcare       710     780     726    Neutral   1.08
+XAL Airline          310     350     312    Neutral   1.12
+OIX Oil & Gas        245     260     240    BEARISH   1.14 *
 
-This rule amendment will become effective after CFTC approval is received.  
-The Membership will be notified when strip trading will begin.
+Posture Alert
 
-If you have any questions, please contact Daniel Brusstar at (212) 299-2604.
+After tumbling more than 350 points over the past two days, we
+have turned BEARISH across the Dow Jones 30 and select
+industry sectors including Banking, Insurance and Oil & Gas.
 
-PROPOSED RULE AMENDMENT
-(*Asteriks* surrounding a word or phrase represent an addition, and 
-[brackets] a deletion)
+A detailed description of our Market Posture and its
+applications can be found at:
 
-NYMEX Floor Rules
-Rule 6.08D.   STRIP TRANSACTIONS
+www.optioninvestor.com/marketposture
 
-(A) Definition:  A strip transaction shall consist of either the simultaneous 
-purchase or sale of an equal number of contracts in each of two or more 
-consecutive contract months for crude oil futures, natural gas futures, 
-heating oil futures, gasoline futures, *propane futures,* or electricity 
-futures for a single account that is quoted and traded at a single price.
+Market Sentiment - By Pinnacle Capital Advisors
+******************************************************************
 
-(B) Floor Members executing strip transactions shall properly record them in 
-writing so as to permit the identification of the strip transactions and the 
-parties thereto.  All strip transactions for futures contracts for crude oil, 
-natural gas, heating oil, gasoline, *propane,* or electricity on the Exchange 
-trading floor must be made by open outcry in the trading rings for crude oil, 
-natural gas, heating oil, gasoline, *propane,* or electricity, as 
-applicable.  All strip transactions must be in line with prevailing contract 
-prices for strip transactions and the prices of futures contracts for crude 
-oil, natural gas, heating oil, gasoline,  *propane,* or electricity, as 
-applicable, comprising the strip transaction shall be within the permissible 
-price limits of the contract months traded.
+Stay Focused on the Pinnacle Index
 
-(C) The seller in each strip transaction must report on the hard copy ply of 
-his or her trading card the price of the strip transaction to the Exchange.  
-The Exchange shall then assign the prices for each of the crude oil, natural 
-gas, heating oil, gasoline, *propane,* or electricity futures contracts 
-months comprising the strip transaction pursuant to a methodology as 
-established by the Exchange.
+After selling off precipitously over the past couple of days, it
+is very important to keep in eye on the Pinnacle Index and other
+put/call ratios for clues as to whether the sell-off is a major
+reversal or profit taking.
 
-(D) Except as provided in Rule 6.08C(C), strip transactions shall not set off 
-stops in any contract.
+Based upon the early returns, it appears that most option
+speculators are viewing the sell-off as profit taking and this
+could be prove BEARISH over the near-term.  Despite the negative
+economic news from Brazil, the Pinnacle Index actually climbed
+and other put/call ratios indicate increased call buying.
 
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
+Add this to the latest Bullish figures from Investors
+Intelligence (60% Bullish 1/14) you get the impression that
+investors are ignoring economic and corporate earnings pressures.
 
-"
-http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
-=(00-331)"
+Pinnacle's short-term indicators are still flashing bearish
+overtones over the near-term so we advise subscribers to
+tightly protect their long positions.  Any questions
+regarding market sentiment can be directed at:
+pinnacle@optioninvestor.com
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+Market Sentiment at a Glance
+********************************************************************
+                                Friday    Tues    Thurs
+Indicator                       (1/8)    (1/12)   (1/14)   Alert
+********************************************************************
 
-Thanks for the heads up!  As usual, you're the best!
+Pinnacle Index (OEX):
+Put/Call Ratios:
+Peak Open Interest (OEX):
+Puts                              575     575      575
+Calls                             620     630      630
+P/C Ratio                         1.3     1.0      1.0
 
-	Bob Bowen
-	10/19/2000 10:39 AM
-		 
-I assume you have heard that EOL is soliciting HoustonStreet.com and 
-QuickQuote.com in order to 
-increase their volume and market coverage.  The message below is from Ron 
-Nolte, our IT person
-for the confirmation systems.  I think he is asking some very pertinent 
-questions that may need your
-legal opinion.
+Market Volatility Index (VIX):
+Investors Intelligence:
+The Power of Expectation Analysis
 
-I guess my fear is that you have not been included in the conversations and 
-set-up of EOL's discussions
-with HoustonStreet.com and QuickQuote.com.
+It has often been said that the crowd is right during the
+market trends but wrong at both ends.  Measuring and
+evaluating the sentiment of the crowd, therefore, can give
+savvy option traders a decided edge.

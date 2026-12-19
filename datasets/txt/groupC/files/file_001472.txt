@@ -1,79 +1,89 @@
-Hala Tayyarah has been promoted to Manager within the Commodity team and will 
-provide commodity pricing support to the origination team.  Hala will report 
-to Peter Redpath until such time as a head of Supply Side Management is 
-appointed.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>476</OMNICalendarEntryID>
+        <OMNICreatedDate>10/25/1999 10:36:41 AM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/20/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/20/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/20/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/20/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/20/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>09/20/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/20/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/20/1999 11:00:00 AM-09/20/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Settlements - PGE included</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Reporting to Peter Redpath, Peter Ramgolam will lead a new activity, 
-Transaction Economics, supporting Origination by developing cashflow models 
-to determine deal economics, identify improvements to structures to optimise 
-value and capture transactions for risk management purposes.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>477</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:40 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/20/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/20/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/20/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/20/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/20/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>09/20/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/20/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/20/1999 11:00:00 AM-09/20/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Settlements - PGE included</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Also reporting to Peter Redpath, John Parker will lead the implementation of 
-a Position Management activity.
-
-The attached organisation charts show these changes in the revised structure 
-of EES Europe which is effective immediately.  Whilst these charts are 
-relatively self explanatory for the levels shown, there will be detailed 
-discussions over the next day or so to explain what the changes mean for 
-individuals.  Where boxes are labelled TBA, we hope to make appointments in 
-the near future.
-
-At 10.30am on Monday 12th February we shall be holding a one hour EES-Europe 
-all employee meeting in the Auditorium in place of the usual weekly staff 
-meeting.  At this session we will talk about the 2001 Earnings Plan and 
-provide clarity on the deal process for Outsourcing and the reasoning behind 
-it.  Also, it will be an opportunity for you to raise any questions you may 
-have.  I look forward to seeing you there.
-
-Matthew
-
-I'm sorry Bob - AMPS
-David W Delainey
-02/09/2001 06:04 PM
-Bob, please give me an update on our progress on this item and the viability 
-of the technology.
-
-Regards
-Delainey
-
-Bob, please give me an update on our progress on this item and the viability 
-of the technology.
-
-Regards
-Delainey
-
-Richard, it is my understanding that this investment is currently in Ray 
-Bowen's business.  In my ENA shoes, I would say we would have no interest in 
-taking on that responsibility.  In my EES shoes, I would like to take a 
-closer look at the possible connections.  Please send me some info on the 
-investment fund and their current investments portfolio.
-
-I have also heard that Tom White has been talking to you about EES taking on 
-the Catalytica investment.  With my EES shoes on, no way!!!!
-
-Regards
-Delainey
-Richard Lydecker@ENRON
-02/07/2001 09:01 AM
-The kinds of energy management services associated with this deal are now 
-provided by EES.  While they are happy to exploit any opportunity, their 
-business plan does not contemplate investment substantial capital in this 
-kind of deal.  In short, they have no interest in picking up the commitment 
-(and capital employed) via an intercompany transfer.
-
-Private equity funds such as this are highly illiquid by design and the 
-normal investment cycle is at least 5 - 7 years.  The Heartland partnership 
-has a 10-year life,  Enron did negotiate the right to sell its LP interest 
-after 3 years.  As a practical matter, that right guarantees neither a fair 
-price or even a market.
-
-There is no logical home for this investment that I know of in ENA except in 
-my portfolio.  Question: is this an ENA responsibility or would it move to 
-EIM's balance sheet?  If we (ENA) have no choice but to retain the 
-investment, my group will take responsibility for it and do our best to 
-monetize funds invested to-date (about $6 million) and sell the remaining 
-commitment.  Since the fund itself is still marketing limited partnership 
-interests, however, it will be extremely difficult to get out of our 
-investment/commitment in the foreseeable future.  Under any circumstances 
-finding a buyer will be time-consuming and expensive.  (This is a poster 
-child for "patient" investment capital).
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>478</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:40 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/20/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/20/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/20/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/20/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/20/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>09/20/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/20/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/20/1999 11:00:00 AM-09/20/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Settlements - PGE included</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

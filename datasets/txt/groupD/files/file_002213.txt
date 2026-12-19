@@ -1,79 +1,79 @@
-If these purposes are not being met, then let's stop wasting our time and 
-money on these efforts (and the associated phone calls).
+Thanks. Lynn
 
-(2) From my standpoint, to meet these four purposes we need to have:  
+	Shelley, the DCC (downstream capacity constraint) code was to acknowledge that the downstream is the 
+	constraint vs our pipeline being the constraint.  We are working with Tammy and Donna to come up with existing codes to
+	use for Needles and Nigas.  Thanks. Lynn
 
- (a) somebody on the calls consistently that can advance our interests and 
-answer questions when asked; 
- (b) somebody on the call that knows what we are doing in our national, 
-California, and New York efforts; 
- (c) somebody preparing an email explaining what was discussed on the calls; 
-and 
- (d) Janel coordinating what happens on the calls with what is going on in 
-our national, Calilfornia, and New York efforts.  
+I know this has to do with Needles, but I don't understand the DCC cut code -- could you give me a quick explanation?
+The new cut code went into production on the evening of the 17th of July, along with the rest of the migration. The reason being, is that it was already written 
+into the script and tested. When we found out that there were issue surrounding the new code, it was to late to take out of the script and re-test. So in the
+mean time, I have sent a memo to the teams informing them not to use the new code. The new code will not be pulled out of the system until the next migration, which is slated for September 1st time frame. If you have any questions, please ask me. Thank you.
 
-(3) The only question given the above is:  "who can meet our purposes in 
-participating in the IEP, ARM and Direct Access Coalition efforts."  
-Originally I thought Ken was the person, because Ken is a PR person that we 
-can count on (because we are paying him) to participate regularly in the 
-calls and e-mail reports.  
-(4)  Given Sue's concerns, I certainly don't object to Sue handling the 
-calls.  However, we need to be consistent in our participation or be 
-satisfied with inconsistent coverage.  It makes no sense to me to have Ken 
-assigned sporadically to participate in calls that Sue can't participate in 
-due to a conflict.   California is moving too quickly and too unpredictably 
-for sporadic participation to provide any  value.  
+Terry Kowalke
 
-Susan J Mara@ENRON
-03/12/2001 03:22 PM
-That's fine.  Just realize that I try to cover the same calls. There is also 
-someone from ARM's PR firm, Edelman,  covering the IEP calls.
+	So, why did only Jean and Janet readily respond?  Thanks. Lynn
 
-Sue Mara
-Enron Corp.
-Tel: (415) 782-7802
-Fax:(415) 782-7854
+NNG MSRs,
 
-	Paul Kaufman@ECT
-	03/12/2001 02:50 PM
-		 
-I just spoke with Janel and we concluded that we need to better coordinate 
-our use of Ken's time.  We agreed that it would be a good idea for Ken to 
-cover the IEP and Direct Access Coalition calls, meetings, etc. and report 
-back to us about any conclusions reached.  
+Thank you Jean Adams and Janet McDaniel for updating your demand comments as requested.
+To the other analysts: Please update the spreadsheet noted below by noon today. If you have questions or need assistance, call me at x36951.
 
-All future assignments for Ken should be coordinated through Janel.
+Thanks,
+Alice
 
-	Scott Govenar <sgovenar@govadv.com>
-	03/01/2001 05:47 PM
-		 
-Here is the revised Hertzberg memo.
+An Excel  spreadsheet (AR  GT_3Days DMD06.xls) of outstanding demand invoices billed for June 2001 accounting month that have not cleared AR as of July 17th is available in COMMON on gphou-nwgway1. 	
 
-Speak to you soon.
+Please update the spreadsheet by 5 p.m. Wednesday (7/18) to identify payments received but not applied and disputed invoices for May 2001 demand. 
+ 
+A worksheet tab is also included in the file showing outstanding demand invoices for January 1999 to May 2001. Be prepared to explain your resolution plan for the non-current demand invoices in the near future. 
 
-Scott
+You may contact me at ext. 36951 if you have questions or need assistance.
 
- - Hertzberg final.doc
+	Brad, do we need to bump this concern up a level?  or have you already?  Seems like 
+	there has been a LOT of down time.  Thanks. Lynn
 
-	James D Steffes
-	02/27/2001 08:30 AM
-		 
-FYI.  Here are letters Enron (Steve Kean) sent to US Senators about real 
-solutions for California.  The Feinstein / Murkowski letters are very good 
-overviews of our recommendations on what to do and what not to do.
+Rick and Lynn,
 
-Jim
+FYI on the Flowing Gas testing.
 
-	Maureen McVicker
-	02/26/2001 05:27 PM
-		 
-Attached are the letters sent to Senators Wyden, Feinstein & Murkowski.
+Larry
+During this targeted week of testing completion, we are now again experiencing performance/server problems that have resulted in an average of 2 -3 hrs.of testing downtime per day for UAT.  ( 7/16 -7/18)  
+Bobby is working on trying to resolve and pin point what may now be causing this.   
 
-Michelle:  I've verified the information below.  If you'd like to drill down 
-deeper into any particular issue listed below, just let me know.
+Also, Security is being addressed on Imbl Invoice reports as possible fix was put into model office today.  New test of data tomorrow.  
 
-Best,
-Jeff
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	03/12/2001 04:41 PM
+Larry and I met with Joanne Bisbee and Bobby Oubre on wrapping up testing on Flowing Gas.  We agreed that on Friday, July 20, we  will complete testing.
+
+Next week (July 16-20), we will be in the testing room as much as possible to finalize all issues we have.  We have also asked that all testers be available and have their teams work with them as much as possible, so that testers can help finalize this testing.
+
+We expect to move into production by the 25th.  Internal User review should occur the 26th - 30th.   Pilot Program for select customers targeted to commence for July 30th and should last about two weeks....  With expectation to provide full production access to all customers for July's production month commodity close.
+
+Issues remaining:   Security concern with a couple of reports ; i.e. Imbalance Invoice; etc.
+CSV Download :  Retest changes.  (Expect to finalize retesting by Monday 7/16
+
+Legale
+
+	FYI.  Thanks. Lynn
+
+Attached is a short recap of the NNG winter operations meeting:
+
+ 
+
+Here are the notes from the feedback sessions (this document summarizes general themes):
+ 
+
+Here is a compilation of the written feedback provided at the meeting:
+ 
+
+Here is the action plan for items related to gas logistics:
+ 
+
+This message was sent automatically by Microsoft Outlook to inform you that you have been designated as a delegate. You can now send messages on my behalf.
+
+You have been given the following permissions on my folders:
+	Calendar:   	Reviewer (can read items)
+	Tasks:      	None
+	Inbox:      	None
+	Contacts:   	None
+	Notes:      	None
+	Journal:    	None

@@ -1,80 +1,78 @@
-On January 24, 2001, the Commission issued an order in Docket
-Nos. RP97-71-020 and RP97-71-021 which, among other things,
-approved the pro forma tariff sheets included with the filing.
-The Commission's order also directed Transco to file actual
-tariff sheets to be effective February 1, 2001.  Transco intends
-to file the revised tariff sheets with the Commission on February
-1, 2001.  If accepted as proposed, outlined below for your
-convenience are Transco=s Rate Schedule FT and IT rates effective
-February 1, 2001.
+1.    If the gas at the point is out of spec on water, the answer is clearly 
+no.  We're shutting in that supply due to our termination of a waiver of the 
+tariff quality spec., not due to force majeure.  We have the discretion to 
+grant or terminate waivers of the tariff in our discretion as prudent 
+operators and so long as we don't discriminate.   If that gas is out of spec 
+on any of the specific items listed in the "Quality" section of the tariff 
+(Sec. 44?  47?  I can't remember which but its one of those) then the answer 
+is the same.  
 
-Summary of Rate Schedule FT Demand Maximum Rates
-(Excluding Surcharges)
+2.  If the gas is being shut in because of heavier hydrocarbons, I think the 
+answer is the same as above if there is risk of those heavier hydrocarbons 
+falling out as liquids.  I'm remembering the catch all section of the Quality 
+paragraph as prohibiting "dirt, gums, and other impurities that would 
+interfere with the operation of compressors, blah blah" or something to that 
+effect.  That catch all seems to me to include liquids.  IF the c6 and 
+heavier is going to form hydrates and fall out as liquids, then the people 
+delivering those heavies to us are delivering out of spec gas--therefore no 
+force majeure.   I read Eric's very scientific email and I think the punch 
+line was that the heavy hydrocarbons may fall out as liquids--right?   The 
+thing I can't remember is whether the Quality section has specific max. 
+limits on the individual heavier hydrocarbons.  If so, and if the shippers 
+are within those limits, my theory based on the catch all language doesn't 
+work as good.  
 
-Demand Rates ($/Dt)
-                              Del. Zone
+3.  If we think we need to claim force majeure, we have a problem, because we 
+could have bought our way out of this situation for a nickel.  Generally, an 
+event isn't force majeure if it is purely economic.
 
-          Zone 1   Zone 2   Zone 3   Zone 4   Zone 5   Zone 6
-Rec. Zone
+I'll think about this some more tomorrow and give you guys a call.  DF
 
-Zone 1    2.1284   2.7625   3.6820   7.0221   9.4933   10.8315
-Zone 2    2.7625   2.2262   3.1457   6.4858   8.9570   10.2952
-Zone 3    3.6820   3.1457   2.5116   5.8517   8.3229    9.6611
-Zone 4    7.0221   6.4858   5.8517   4.9322   7.4034    8.7416
-Zone 5    9.4933   8.9570   8.3229   7.4034   4.0633    5.4015
-Zone 6   10.8315  10.2952   9.6611   8.7416   5.4015    2.9303
+pls forward to all TW and NN legal attorneys and staff--Hou and OMa.  DF=20
 
-Zone 4A (Mobile Bay) Demand Rate   $2.4072
+Michael Moran
+01/02/2001 02:22 PM
+FYI
 
-Commodity Rates (cents/Dt)
-                              Del. Zone
+Kate Cole
+12/20/2000 09:27 AM
+GREAT NEWS!  Over the past few months we've been evaluating other service=
+=20
+providers to find out if it would be in Enron=01,s best interests, both=20
+financially and from a service point of view, to change registered agents. =
+=20
+We met with the Litigation Unit to ensure that service of process needs wou=
+ld=20
+be met and, hopefully, exceeded, and we talked with representatives of Enro=
+n=20
+tax departments re online information designed to assist the tax preparatio=
+n=20
+procedures.  We tested all aspects of the proposed services to our=20
+satisfaction, and we worked assiduously with the successful candidate to=20
+ensure Enron-user-friendly websites. We anticipate that there will be a=20
+saving to Enron of approximately $126,000 per year which will be passed=20
+directly to your cost centers.   After much kicking of the tyres we're=20
+terminating our relationship with CT Corporation System in favor of Nationa=
+l=20
+Registered Agents, Inc. ("NRAI").  NRAI will prepare, file, and absorb all=
+=20
+costs associated with the Change of Registered Agent.  We anticipate that t=
+he=20
+majority of Delaware Change of Registered Agent filings will be effective b=
+y=20
+the end of January but be aware that some other states take several months =
+to=20
+handle filings. The database will reflect the change of registered agent as=
+=20
+we receive evidence of filings.  As part of the process a free status check=
+=20
+will determine the good standing of all Enron entities.  We'll be happy to=
+=20
+pass these good standing certificates on to the relevant tax departments.
 
-          Zone 1   Zone 2   Zone 3   Zone 4   Zone 5   Zone 6
-Rec. Zone
-
-Zone 1    0.24     0.50     0.75     1.86     2.74     3.20
-Zone 2    0.50     0.30     0.55     1.66     2.54     3.00
-Zone 3    0.75     0.55     0.29     1.40     2.28     2.74
-Zone 4    1.86     1.66     1.40     1.15     2.03     2.49
-Zone 5    2.74     2.54     2.28     2.03     0.92     1.38
-Zone 6    3.20     3.00     2.74     2.49     1.38     0.50
-
-Zone 4A (Mobile Bay) Commodity Rate   0.34
-
-Summary of Rate Schedule IT Commodity Maximum Rates
-(Excluding Surcharges)
-
-Commodity Rates (cents/Dt)
-Del. Zone
-
-          Zone 1   Zone 2   Zone 3   Zone 4   Zone 5   Zone 6
-Rec. Zone
-
-Zone 1    06.37    08.72    12.00    24.10    33.10    37.96
-Zone 2    08.72    06.76    10.04    22.14    31.14    36.00
-Zone 3    12.00    10.04    07.69    19.79    28.79    33.65
-Zone 4    24.10    22.14    19.79    16.51    25.51    30.37
-Zone 5    33.10    31.14    28.79    25.51    13.41    18.27
-Zone 6    37.96    36.00    33.65    30.37    18.27    09.27
-
-Zone 4A (Mobile Bay) Commodity Rate   7.39
-
-For additional information please contact your Customer Service
-Representative or Rate Department Representative.
-
-Charlotte Hutson
-Manager - Rate Department
-(713)215-4060
-
-Beverly, what do you think?
-
-Suzanne Calcagno@ENRON
-02/05/2001 09:42 AM
-Hey-
-
-Are you available to go to a meeeting with me at Transco on Thursday at 
-12:30?  It's a special meeting,separate from the OneLine/637 meetings, that 
-was set up to discuss the operational control notices, and associated 
-penalties, they've proposed and issues relating to pooling.  I made the 
-request to be able to rank w/in a business party from a pool on the disag nom 
-which they seem to think they'll be able to accomplish.
+CT Corporation will remain as agent for those historical entities that were=
+=20
+voluntarily dissolved or withdrawn, and for contracts or agreements where C=
+T=20
+Corporation was named as registered agent for service of process (unless=20
+legal counsel decides to amend the terms.)

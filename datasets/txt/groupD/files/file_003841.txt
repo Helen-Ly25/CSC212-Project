@@ -1,84 +1,75 @@
-4.  Don't know the name of the folks who were honored with Yard of the Month.
- They're at 509 Narcissus.
+I'm good on this.  DF
 
-I'm not feeling very good about the missing parts but need to move on
-schedule!  I'm also looking for a good dictionary to check the spellings of
-ettouffe, tree-house and orneryness.  (Makes me feel kind of ornery, come to
-think about it!)
+David Forster
+10/20/2000 03:19 PM
+Drew/Mark,
 
-Please let me know if you have revisions.  Hope your week is starting out
-well.
+Further to conversation this morning with Drew, it appears that it would be=
+=20
+helpful to include the Request for Service (TFX) form in the GTC, as this i=
+s=20
+the form which FERC has approved for use when a customer requests pipeline=
+=20
+capacity.
 
-'Nita
+This would mean inserted something like the following into the Long=20
+Description: "Customer agrees that this transaction will be governed by the=
+=20
+terms contained within the online General Terms and Conditions (GTC)."
 
- - AUGUST.WPD
+Which would make the final long description:
 
-Toni:  I do not think Mike would be suitable at this time.  Thanks.
+US Gas NNG Capacity     Perm1 to Perm 1       Nov00-Dec00    USD/MMBtu
 
-Bob:  here is our list of West desk applications for Windows 2000.
+A transaction with Northern Natural Gas Company (NNG) under which NNG will=
+=20
+transport, on a firm basis, a maximum daily volume (stated in MMBtu per day=
+)=20
+equal to the volume identified on the web site. Customer agrees that this=
+=20
+transaction will be governed by the terms contained within the online Gener=
+al=20
+Terms and Conditions (GTC).The Term of the Transaction shall be from the=20
+Effective Date of 01 Nov 2000 to the Termination Date of 31 Dec 2000. This=
+=20
+transaction provides firm pipeline transportation capacity with the primary=
+=20
+receipt and delivery point of the Permian Pool (POI 54009).  The posted rat=
+e,=20
+stated in USD/MMBtu on the web site, is the daily reservation rate, which i=
+s=20
+also applicable for all alternate receipt and delivery points in MIDS 1-7,=
+=20
+with the exception of Argus Zone points and Field Area TBS=01,s.  In additi=
+on,=20
+the following charges apply: the maximum commodity charge; all applicable=
+=20
+surcharges; and fuel use and unaccounted for.=20
 
-DartPlus via Citrix
-Northwest Passage via Citrix
-Northwest Passage via Internet
-Kern River via Citrix
-Internet Explorer for Williams Field Services and Questar (internet)
-Cig via Internet
-Cig dialup
-Pacific Gas Trail
-PG&E Inside Tracc
-Williston Basin Pipeline via internet
-EL Paso Passport
-Transwestern Hottap via Internet
-Gas Select via Citrix
+The text contained within the GTC could then appear as follows:
 
-If we think of any more I will let you know.  Thanks.
+Please let me know if you think this works and are happy with it.
 
-Toni:  I would like to interview Mike asap.  Thanks.
+Thanks,
 
-Laine,
+Dave
 
-What would be the basis for their allegation that the TAA is not valid.  Is 
-their a legal basis for their contention?
+I'm OK based on Susan's approval and with her one suggested change.  Thanks.  
+DF
+	
+	
 
-Laine A Powell@ENRON_DEVELOPMENT
-12/10/2000 04:22 PM
-Rob and Rick -
+Christine, you need a comma between July and August.  Otherwise this looks 
+fine.
 
- Spoke today with Sue Garven and Brad Barta.  Below find comments/notes -
+Christine Stokes
+01/17/2000 08:50 AM
+TRANSWESTERN PIPELINE COMPANY
+   CONTRACT APPROVAL REQUEST
 
-Brad mentioned his concern about turnover of O&M staff with Duane's 
-departure.   Responded that we had a capable plant manager with 10 years 
-plant experience plus key people at the lower levels had remained.  Also told 
-Brad that the two I&C consultants we have had since the outset of the project 
-are still working at the facility and that we were taking on 6 technicans 
-from Siemens during combined cycle start-up.  Brad seemed okay with the 
-response.
-
-Discussed two key contractual issues -
-TAA - They expressed the importance of keeping the TAA in place with no 
-dilution since it is so important to the lenders.  Furthermore they mentioned 
-that SCC's position is Siemens will come after us to dilute the TAA and that 
-in fact it is no longer valid.  (I agree Siemens will come after us for the 
-risk profile modification) Responded that we felt that the TAA was still 
-valid and mentioned that Siemens might want the TAA to commence at completion 
-on oil.  Sue's commented that we need to calculate how much it would cost us 
-to keep the start date at Substantial Completion on fuel.
-Phase II - Explained that given the current commissioning program that we had 
-no intention of lowering the dampners and testing for simple cycle Phase II 
-on gas.  They are on board with this concept.  We just need to get a white 
-paper to them to explain in detail.
-
-Drilling -
-The comment was the formations are tough but will get there slowly but surely.
-Using 1 May as gas available at the plant date.
-
-Change Orders -
-Transmitted SCCs frustration on little movement on change orders related to 
-the pipeline.  Told them that many of the change orders still without 
-documents and in any case the strategy was to settle up at the end of the job.
-Brad and Sue mentioned that they would feel more comfortable with the process 
-and putting a number on the value of the change orders if we were closer to 
-resolution.
-worried about the size of the change orders - especially the outside case.
-have not given this to the banks
-there outside change order case is as follows -
+Please review the attached non-standard discount letter to Phillips Petroleum 
+Company.  Phillips has agree to extend their 30,000 Dth/d Ignacio to El 
+Paso/Blanco contract for five years beginning 2/1/2001.  The one-part 
+seasonal rate structure of $.04 (April-Oct) and $.035 (Nov-March) will 
+escalate by $.005  each of the last two years.  Phillips may use a south to 
+north alternate flow path for an incremental $.01 based on actual utilization.

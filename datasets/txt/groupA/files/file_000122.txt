@@ -1,77 +1,80 @@
-I had to order a set of the ISDA Japanese documents for John Viverito, who 
-will be leaving for Japan soon, so if anyone needs a copy I have them.  Also, 
-London sent me a copy of the Amsterdam Power Exchange Rules, which I don't 
-think anyone will need, but if you do, I have those too.
+Our new spread positions were all available near the recommended
+entry points. CTXS was the first candidate, and although the stock
+price continued to slide, the play (MAR90C/FEB95C) was still
+favorable at an initial debit of $4.87. RDRT was also lower at the
+open and the debit for the MAR17C/FEB20C bullish diagonal spread
+was $1.75. LVLT was a bull-call position with a conservative bias
+and the price for the MAR37C/MAR45C spread was $4.62. SEPR is our
+new long-term play and the volatile trading offered a couple of
+opportunities to enter the position, (JAN00-100/FEB100C) at $19.25.
 
-All:  Attached are Bob's comments.  I have not yet reviewed but will do so=
-=20
-shortly.  We're making progress on the masters.  And it will be important t=
-o=20
-track ALL EQUITY CONFIRMATIONS.  I would appreciate your advising me whenev=
-er=20
-Enron Corp. transacts derivatives/forwards, whether in the name of Enron=20
-Corp. or ENA, on a timely basis.  This will obvioiusly eliminate delays in=
-=20
-reviewing the language and will make it easier to speak with both Rex and=
-=20
-Bob.  Thanks.  Sara
-=09@; Bob <RBaird@velaw.com>
-=09Sent by: @; Rebecca <rmatthews@velaw.com>
-=0906/20/2000 09:12 AM
-=09=09=20
+Other activities included a closing play on CIEN as the stock price
+gapped-up $4 amid speculation it may again be a possible takeover
+target and rumors it may land a large contract. PCS continues to
+move higher in the "hot" telecom sector and we are monitoring the
+positions closely. They are now both deeply ITM and there is always
+the chance of early exercise. Good Luck!
 
-Sara:
+CREDIT SPREAD SUMMARY
+*********************
+Stock   Pick     Last      Position   Credit  Cost    G/L   Status
 
-    As promised, this email discusses the securities laws issues involved
-with equity derivatives, I
-then make a few observations about the relationship between the securities
-and commodities laws, and I
-then makes some comments on the confirmations you sent me (both securities
-laws comments and other
-comments.
+AAPL   $41.38   $38.75   FEB35P/37P   $0.87  $1.00  ($0.12)  Open
+COF    $130.43  $128.69  FEB105P/110P $0.62  $0.38   $0.25   Open
+ELN    $68.93   $70.25   FEB80C/75C   $0.75  $1.00  ($0.25)  Open
+GMSTF  $59.87   $59.00   FEB40P/45P   $0.50  $0.50   $0.00   Open
+SDTI   $25.50   $25.81   FEB17P/20P   $0.50  $0.38   $0.12   Open
+SRCM   $20.87   $20.88   FEB15P/17P   $0.75  $0.75   $0.00   Open
 
-The principal securities laws issues relate to the fact that the equity
-derivative itself is a security and to the
-issue of whether and to what extent a counterparty=01,s activities in
-establishing or unwinding a hedge are
-attributable to the issuer.  When Enron enters into a derivative and the
-counterparty goes out into the
-market to make a purchase, is that purchase attributable to Enron?  When it
-unwinds its hedge by making
-a sale, is the counterparty=01,s sale attributable to Enron and therefore
-required to be registered?  Here are
-the principal issues:
+Credit spreads are profitable if both positions remain OTM until
+expiration. The cost-to-close price can be used to compare the
+initial opening credit to the current spread value.
 
-1)  Rule 10b-5.  When Enron enters into a derivative, it must be sure it
-does
-not have undisclosed
-material inside information regarding its affairs.  It is my understanding
-that the traders are
-supposed to check with Rex Rogers on the issue of whether Enron possesses
-such information.
-Although it could discharge its obligations under Rule 10b-5 by disclosing
-the information to the
-counterparty, that would probably be unacceptable since the counterparty
-would then be in
-possession of material inside information and could not engage in a market
-transaction to hedge.
-Thus, each time it enters into an equity derivative in its own stock, Enron
-must be confident that
-the public has available to it all material information regarding Enron.
+CALENDAR SPREAD SUMMARY
+***********************
+Stock   Pick    Last     Position    Debit   Value    G/L   Status
 
-2)  Rule 10b-18.  This rule permits issuers and persons acting in concert
-with issuers to repurchase
-the issuer=01,s  shares under a =01&safe harbor=018 that says in effect tha=
-t if
-purchases are made pursuant
-to the rule they won=01,t be deemed to be manipulative by reason of the tim=
-ing
-and amounts of the
-bids or purchases.  It is typical for an issuer to require its counterparty
-to make purchases
-pursuant to the rule.  Sometimes this is a contractual undertaking in the
-confirmation, and in
-some cases the issuer will simply obtain an oral commitment from the
-counterparty to engage in
-its hedges pursuant to the rule.  Obviously, it is better to have it in
-writing.
+ATI    $64.93  $93.88 LJAN70/FEB75C  $8.50   $9.50   $1.00  Closed
+BGP    $23.19  $18.69    FEB25C      $1.38   $0.25  ($1.12)  Open
+CD     $19.93  $19.00 LJAN20/FEB20C  $3.50   $3.50   $0.00   Open
+CPQ    $42.68  $46.19 APR45C/FEB45C  $0.00   $2.00   $2.00   Open
+CTXS   $89.00  $87.25 MAR90C/FEB95C  $4.87   $5.00   $0.12   Open
+DIS    $38.00  $34.13 LJAN40/FEB40C  $4.00   $3.50  ($0.50)  Open
+GM     $71.50  $90.75 MAR70C/FEB75C  $4.50   $5.00   $0.50   Open
+HUM    $19.50  $19.38 MAY20C/FEB20C  $1.25   $1.25   $0.00   Open
+NOVL   $18.19  $19.19 MAY17C/FEB20C  $1.12   $2.50   $1.38   Open
+OMPT   $14.06  $16.00 MAR15C/FEB15C  $1.50   $0.75  ($0.75)  Open
+OXHP   $20.06  $18.81 MAY20C/FEB20C  $0.81   $1.50   $0.68   Open
+PCS    $21.81  $30.88 MAY22C/FEB25C  $1.50   $3.50   $2.00   Open
+PTEK   $11.38  $11.00 MAR12C/FEB12C  $0.50   $0.62   $0.12   Open
+RDRT   $18.93  $18.31 MAR17C/FEB20C  $1.75   $1.56  ($0.19)  Open
+SEPR   $99.62  $99.50 LJAN100/F100C  $19.25  $19.38  $0.12   Open
+SUNW   $94.50  $98.00 LJAN100/F100C  $14.00  $17.50  $3.50   Open
+WCOM   $74.25  $74.88 LJAN75/FEB75C  $5.62   $10.50  $4.87   Open
+
+The calendar (or time spread) is profitable if the value of the
+position exceeds the initial debit (or cost-basis) at the end of
+the expiration period for the long position. However, because we
+track the plays based on the current closing cost/value, the gains
+for time spreads will rarely be reflected until the play closes.
+Each month, as we sell a new call against the long position, the
+net cost should decline or the position value should increase.
+
+DEBIT SPREADS
+*************
+Stock   Pick     Last      Position   Debit   Value   G/L   Status
+
+ABI   $48.87   $48.31  FEB45C/FEB50C  $2.87   2.75   -0.12   Open
+AOL   $146.50  $140.44 FEB155C/160C   $2.50  $1.25  ($1.25)  Open
+AOL   $146.50  $140.44 FEB155C/160C   $1.50  $1.25  ($0.25)  Open
+CIEN  $18.68   $22.56  FEB12C/FEB17C  $3.50  $4.50   $1.00  Closed
+FTL   $18.50   $17.81  FEB15C/FEB20C  $1.50  $2.38   $0.87  Closed
+LEVL  $38.00   $39.94  FEB30C/FEB35C  $3.25  $4.38   $1.12  Closed
+LU    $107.87  $103.31 FEB105C/110C   $1.75  $3.25   $1.50  Closed
+LUV   $26.06   $26.69  FEB22C/FEB25C  $1.25  $2.25   $1.00  Closed
+LVLT  $44.19   $45.94  MER37C/MAR45C  $4.62  $5.00   $0.38   Open
+OXHP  $20.06   $18.81  FEB17C/FEB20C  $1.38  $1.12  ($0.25)  Open
+OXHP  $20.06   $18.81  FEB17C/FEB20C  $1.00  $1.12   $0.12   Open
+QNTM  $24.87   $24.81  FEB22C/FEB25C  $1.25  $1.38   $0.12   Open
+RHD   $17.68   $15.94  MAR15C/MAR17C  $1.12  $1.00  ($0.12)  Open
+SCUR  $26.75   $26.50  FEB20C/FEB25C  $3.75  $3.38  ($0.38)  Open

@@ -1,75 +1,74 @@
-See the attached spreadsheet.  Let me know if you have any questions.
+Thanks,
+Sheetal=20
 
- 
+Sheetal Patel
+08/01/2000 05:53 PM
+Matt/Susan,
 
-Ramona,
+Below is the common and float pricing language I have been asking about.  I=
+=20
+need an okay from a trader and legal perspective before putting this langua=
+ge=20
+in our confirms.  If you notice, the most recent language is in red.
 
-Gosh, something always seems to come up every year that we want to make a change to our existing systems.  Lindy will be back tomorrow and I will discuss this with her.  We are evaluating how we currently administer and market pools.  If we decide to make a change I suspect that it may require a system change, but it is too early to make a decision just yet. I also think that we should think about how to link EOL transactions through the entire contracting process.  I know that NNG is probably a little further on this than we are, but it is reasonable to think we should have this ready for us next year.  
+Thanks,
+Sheetal=20
 
-I will continue to ponder this and discuss this with Lindy upon her return tomorrow. 
+Edmund Cooper
+07/07/2000 17:11
+Floating Price:
 
-Thanks, Kim.  
+The mean of the arithmetic average of the daily high and low quotations for=
+=20
+Dated Brent under the heading 'Platt's Crude Oil Marketwire: Brent (DTD)' a=
+s=20
+reported in Platt's Crude Oil Marketwire minus the average of the daily=20
+settlement prices for the prompt month of the IPE Brent Crude Oil Futures=
+=20
+Contract for each Commodity Business Day/Trading Day for the applicable=20
+Determination Period, with the exception of the last Commodity Business=20
+Day/Trading Day of the prompt month on which day the settlement price for t=
+he=20
+Second Nearby Month will be used.  The calculation should include only the=
+=20
+days when both the IPE is open and Platts publish their dated Brent=20
+assessment.
 
-Kim or Lindy,
- Does TW have any items or system enhancements, new services that may be implemented in 2002 that we should budget for?
-Can you send me a list. I am not sure how this process works. TW Marketing has specific items they need or plan to implement that relate to CAS, or TMS is fact in your budget or our budget?
-If you can think of anything, please send me an email by COB Thursday, 8/2/01.
-Thanks Ramona
-Attached is the template to needs to be completed for each project.  
+Common Pricing:
 
-Alma, please set up an hour meeting no later than this Friday to discuss 2002 Captial Projects.  This e-mail distribution will be the invitees.    
+Pricing to be effective only on the days when both the IPE is open and Plat=
+ts=20
+publish their dated Brent assessment.
 
-Thanks. 
+Sheetal
 
-Brad
+Just a quick reminder of the trades I needed with common pricing!
 
-As everyone knows the 2002 budget planning process is in full swing.  We need to aggressively look at capital projects for 2002.  I have attached the Project Profile Template hat has to be completed and developed for each project.  It looks like we have been given the date of August 10th to get any discretionary project that has to have economic analysis done on to Denis Tu and August 16th is the deadline that I have to turn in all IT capital project request to the Program Office.  I think capital has to go to Rod Hayslett around the following week in August.  As you know, it can take several days to work with Denis so if we have discretionary projects those need to get moving quickly.  We also need to look at GISB and FERC and see if we have anything next year which is non-discretionary.
+Any problems give me a call
 
-The Rates & Revenue System is well underway and in good shape, but we don't have much time to pull together remaining projects.  If you all have projects that you are thinking about for next year, please complete the attached description of the project and forward to me no later than August 1st so we can discuss and begin the estimating process.  Let me know if you have any questions or we need to get together to discuss.  Thanks. 
+Cheers
 
- << File: 2002 Capital Profile Template.doc >>   
+Chris
+:)
+Sheetal
 
-Mansoor,
+I'm sorry - here you are!
 
-I've got it booked.  Who else from our shop would you like to see attend also?
+Floating Price:
 
-Kim.
-
-It seems like Tuesday Jan-29,  9-10:30 am ( in my office) looks good for Kim and I hope for the rest of us so please let's attend the meeting.
-Mansoor
-
-We in TW- Planning would like to schedule a meeting with you to discuss !): the current CAS operations 2): ways to improve the efficiency/ speed of  the system.
-
-Please select one of the following schedules:
-
-Tuesday	Jan-29:	9-10:30 am
-or
-Wednesday:	Jan-30:	1:30 pm to 3 pm
-
-Regards,
-Mansoor
-Location: my office
-		
-
-does that mean just me?
-
-Kim
-Please let's keep it small for right now.
-Mansoor
-
-Mansoor,
-
-I've got it booked.  Who else from our shop would you like to see attend also?
-
-Kim.
-
-It seems like Tuesday Jan-29,  9-10:30 am ( in my office) looks good for Kim and I hope for the rest of us so please let's attend the meeting.
-Mansoor
-
-We in TW- Planning would like to schedule a meeting with you to discuss !): the current CAS operations 2): ways to improve the efficiency/ speed of  the system.
-
-Please select one of the following schedules:
-
-Tuesday	Jan-29:	9-10:30 am
-or
-Wednesday:	Jan-30:	1:30 pm to 3 pm
+The mean of the arithmetic average of the daily high and low quotations for=
+=20
+Crude Oil Assessments published in the table entitled =01&Crude Price=20
+Assessments: International US$/BBL: Brent (DTD)=018 in the issue of Platt=
+=01,s=20
+Crude Oil Marketwire that reports prices effective for such Business  Days=
+=20
+during the Determination Period minus the average of the daily settlement=
+=20
+prices for the prompt month of the IPE Brent Futures Contract for each=20
+Commodity Business Day/Trading Day for the applicable Determination Period,=
+=20
+with the exception of the last Commodity Business Day/Trading Day of the=20
+prompt month on which day the settlement price for the Second Nearby Month=
+=20
+will be used.=20

@@ -1,75 +1,78 @@
-Please delete all 7 for the 18th only.
- 
-Thanks,
- 
-Errol
+I don't need OU tix.
 
-select curve_def_id curve_cd, book_type_cd, curve_type_cd,insert_user_nm
-from egs_curve_def
-where effective_dt = trunc(sysdate)
- 
-  CURVE_CD B CURV INSERT_USER_NM
-as instructed, I deleted the two NG, P,PR price curves and the NG,P,VO volatility curves
-from production today. However, it looks like there where a total of 7 curves inserted
-into the system. They are all NG curves, do you want to keep them?
- 
+My credit card number is 4305 7216 5689 6359  Expires 2/28/02  Visa.  If you 
+really need the form filled out, just let me know and I will forward it.
 
-Christy,
+Thanks for your help.
 
-EPMI-LT-WHALW-PRC
-GAS-ECT-STRATEG-PRC	
-GAS-ENERGYAMER-PRC	
-OIL-NG-HDG-CD-X-GDL
+Why am I being used as a bargaining piece in this saga?  The thing that 
+really scares me, is if I show up I am sure I will be selected to be on next 
+years Family Reunion Committee.  Hmmm.
 
-These should be included w/ the Natural Gas Financial Desk.
+Okay, I guess I can make the sacrifice.  I believe I will have a 3 day 
+weekend at that time.  Should work out.  I think the cocktail party on June 
+23 will work out.  I have got a lot of things going on right now that would 
+make it tough to get away right now for the 13th.
 
-Thanks,
+Talked to Mom about the flyfishing.  Sounds like they aren't sure what they 
+really want to do.  They are supposed to get back to me.  You know Mom,  
+avoid the things that intimidate you.  
 
-Errol, X5-8274
+Anyway,  hope everything is going well for you and with the wedding plans.  
+Talk to you later.
 
-Dear all-
+Sharon Nemec <snemec@shelton.org> on 05/02/2000 09:26:18 AM
+Will has made the statement that he will only go if you go.  I know that is
+a lot of pressure, but will you please come to the reunion?  We can drink
+and polka to the oldies.  I want Will to get a taste of our past and feel
+sorry for me.  So are you in?
 
-Could you all please review the attached list and see if these are any of your books (or if you know anything about them)?  If they are, could you please let me know if they should be included in the new RisktRAC hierarchy?  We ran a comparison from the active book list that I received from you all to what is currently shown as active in RisktRAC and came up with these differences.  Please let me know either way if any of these are your books so that I won't harass you anymore!  I need a response ASAP.
+How are the family plans for the wedding going? Are they driving you crazy?
+Also, can you come to the BBQ on the 13 or the cocktail party on June 23.
+Mom and Dad are coming for the BBQ.  If you want, come up then.  I want to
+see you soon.  Love ya!!
 
-I appreciate your help!  Thanks,
+Sharon Nemec
+snemec@shelton.org
 
-Christy
+Attached is a draft of the turnkey construction contract for your review.  
 
- << File: Missing books in Test.xls >> 
+Ron,  As we discussed, Exhibit A - Scope of Work will need to be included.  
+Please note the following points:
 
-EPMI-LT-WHALW-PRC and OIL-NG-HDG-CD-X-GDL are John Lavorato books.  The other two are prepay books and are not associated w/ a given trader.
+1.  Liquidated Damages - Need to assess a value for these damages.
+2.  Force Majeure - This would currently provide EE&CC with relief from the 
+In-Service Date requirements and consequently, the LDs.  Is this acceptable?
+3.  Permitting - Need to specify in Exhibit F, those permits that ENA would 
+secure, and make EE&CC responsible for any others.
+4.  Utility Coordination - Currently this is very generally.  Are there 
+specific responsibilities that should be stated in this Agreement wrt the 
+Utility?
 
-Dear Errol-
+Please review with these in mind.  I will be out tommorrow and Friday.  Let's 
+plan on meeting Monday to discuss the draft.  
 
-Thanks for the info.  Who is the associated trader with these books?
+Are you moving floors or just moving around on 31?  I don't want a lump of 
+coal from you at Christmas.
 
-Christy,
+Janel Guerrero@ENRON
+05/03/2000 04:03 PM
+Well, it looks like I'm headed over to the coal group.  They called me up 
+after lunch and it's all just a matter of time.  (I actually think the coal 
+group cares more about emissions than power, so this might be better after 
+all).  Anyway, it appears pretty close to being a done deal.  Barring any 
+unforseen glitches, I should be up there in the next week or so.  
 
-EPMI-LT-WHALW-PRC
-GAS-ECT-STRATEG-PRC	
-GAS-ENERGYAMER-PRC	
-OIL-NG-HDG-CD-X-GDL
+Have fun in Mexico!  
 
-These should be included w/ the Natural Gas Financial Desk.
+Katie,  Are you still out there?  I tried to email you a couple of times last 
+week, but they wouldn't go through for some reason.
 
-Thanks,
+fyi
 
-Errol, X5-8274
+Shawna,
 
-Dear all-
-
-Could you all please review the attached list and see if these are any of your books (or if you know anything about them)?  If they are, could you please let me know if they should be included in the new RisktRAC hierarchy?  We ran a comparison from the active book list that I received from you all to what is currently shown as active in RisktRAC and came up with these differences.  Please let me know either way if any of these are your books so that I won't harass you anymore!  I need a response ASAP.
-
-I appreciate your help!  Thanks,
-
-Christy
-
- << File: Missing books in Test.xls >> 
-
-The report named: NG - PROPT P/L <http://trv.corp.enron.com/linkFromExcel.asp?report_cd=11&report_name=NG+-+PROPT+P/L&category_cd=5&category_name=FINANCIAL&toc_hide=1&sTV1=5&TV1Exp=Y&current_efct_date=11/19/2001>, published as of 11/19/2001 is now available for viewing on the website.
-
-The report named: NG - PROPT P/L <http://trv.corp.enron.com/linkFromExcel.asp?report_cd=11&report_name=NG+-+PROPT+P/L&category_cd=5&category_name=FINANCIAL&toc_hide=1&sTV1=5&TV1Exp=Y&current_efct_date=11/20/2001>, published as of 11/20/2001 is now available for viewing on the website.
-
-Here are todays trades, thanks and have a great weekend.
-
-John
+Attached is a Contract Preparation Request for a Facilities Agreement for the 
+inlet meter to the Hilcorp Old Ocean Processing Plant.  Also attached is a 
+copy of the Work Order describing the scope of the project.  This meter will 
+be numbered 098-1603.

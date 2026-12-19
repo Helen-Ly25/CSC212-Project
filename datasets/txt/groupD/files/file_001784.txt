@@ -1,81 +1,78 @@
-Mat
+Kristen Nye
+Premier Home Rentals, Inc.
+www.SkiHomeRental.com
+888-708-7179
+> Sorry to mess you around on this but we have now booked the flights and we
+> do not need the extra night - is it ok to cancel the extra night.  If
+> possible could you please send a new confirm when you have time.
+>
+> Thanks
+>
+> Louise
+>
+>     -----Original Message-----
 
-Shouldn't be a problem.  I'll get it done.
+I am assuming that's it for this trip.  Please confirm there is nothing else like a restaurant reservatio or something?
 
-Do you have a problem doing this?  We would just change the description  at  Socal KRS to inlcude this point.
-Janie
+I have been working with my national sales representative from the Four Seasons Hotel to minimize our contract obligations from our cancellation of the New York Customer Holiday Event dated November 30 - December 2, 2001.
 
-As we discussed, we would like you to consider adding the OXY point for Elk
-Hills deliveries into SOCAL at the Gosford intertie to the "NGI Socal/PG&E
-KRS" physical point. If you look on SOCAL's System Operations report our
-deliveries are listed as "Elk Hills - Gosford Intertie". Our flows on this
-pipeline typically range from 80MM to 165MM/day.
+The contract states that if Enron should cancel the entire event within 90 days - 61 days prior to the scheduled commencement date of the event, Enron would be liable for 50% of the hotels liquidated damages, which is estimated at $28,218.
 
-Our gas from  this point interconnects with the PG&E Kern River station gas
-that then is delivered through Wheeler Ridge into SOCAL.
+After numerous conversations with the hotel, they have agreed to accept our initial deposit of $15,000 as full payment for the cancellation of this event.  No additional costs will be charged to Enron.  I believe that this is a fair offer and hope that all parties involved find this acceptable.
 
-Separately we would also be very interested in an SOCAL In state Production
-point on Enron OnLine.
+In the meantime, I received a call from Laura Luce this morning and she is interested in continuing this event on a much reduced scale.  The Four Seasons is willing to hold our initial reservation, with no additional penalties, until we can confirm if we would like to proceed.
 
-Pat Mulhern
+Please let me know if you have any questions.
+Thanks.
 
-Chris,
+Dorie Hitchcock
+Event Manager
+Enron
+1400 Smith Street
+Suite 3640a
+Houston, TX  77002
+Telephone:  (713) 853-6978
+Fax:  (713) 646-5800
+Cell:  (713) 594-7093
+E-Mail:  dorie.hitchcock@enron.com
 
-The last I left it with Chris and Dave W. was that I was going to compile a list of exactly what data we needed and I will include all the items you indicated.  I do have time this week, but not much because it's bid week.
+Sound advice :-)
 
-Mat
+Mark Pickering 
+Chief Technology Officer
 
-Jason (et al):
-
-We are approaching somewhat of a slow-down in active harvesting development, and therefore it is a prime opportunity to begin hashing out what is required to gather the West Power load data you have previously mentioned.  We should get together personally to better organize this initiative, but some things to "prime the pump" are:
-
-1)  What are the requisite sites involved?  (URLs, etc)
-2)  What is the frequency of "jobs"?  (how often do we scrape the data; once a day, x number of time a day, etc).
-3)  What is the nature of the data we are scraping?  (this will help us to determine if we already have a database schema that this will fit into, or if we need to extend/develop one)
-
-These are just some topics to get us started...you may have already answered some/all of these previously, but I feel they deserve mentioning again, if for no other reason than to make sure we are all on the same page moving forward.
-
-Please reply with your availability over the next few days (as well as anyone else you feel should be involved in this effort), and I will have Amanda schedule a meeting/room for us to get this started.
-
-Thanks,
-Chris
-
-Jody,
-
-I have not confirmed that these are the correct values, but this should get you started.  These are based on Socal's published long-term storage tariff.  I cannot confirm whether Socal has capacity at these rates available to sell.  Keep in mind I don't think the LNG project would incur the entire cost of the storage, as ENA could extract additional value from optimizing its operation.  It appears the cost is quite sensitive to the winter withdrawal rights, which I do not see any way around unless we can unload more of the cargo directly into the system and bypass the storage facility during the winter.  Please do not hesitate to call with any questions.
-
-Mat
+Enron Net Works, LLC
 
  
 
-Yan,
+If you bought $1000 worth of Nortel stock one year ago, it would now be
+> worth $49.
+>
+> If you bought $1000 worth of Budweiser (the beer, not the stock) one year
+> ago, drank all the beer, and traded in the cans for the nickel deposit,
+you
+> would have $79.
+>
+> My advice to you is to start drinking heavily.
+>
 
-As discussed, it is acceptable to rerun the cube at 6:30 am.  After the the refresh, the following West reports should be generated:  #25 CIG_WIC (daily), #40 Rockies Production (daily), and #9 Socal (daily, historical, merge).  Also, please generate the west flow summary report at 6:15 am.  In addition, #22 West_2 (daily and historical) and #38 West_3 (daily and historical) which run before the 2nd cube refresh should be among the first report run after the 1st cube run because they will be the first reports accessed in the morning by Patti (roughly 5:30am).  Let me know if you have any questions.
+no - just Arnold and Hunter
 
-Mat
+Should Mike Grigsby attend the dinner next Wed.?
 
-Chris,
+FYI-The reservations are made at Anthony's for 7:00 p.m.
 
-I stumbled across a few problems with CIG/WIC.  First, location 2776 for pipeline has historicals loaded with flow type "D" yet new data is scraped with flow type "T".  Let's change all D's to T's.  Where dates overlap (key violations), just leave the existing Ts and scrap the Ds.  Second, please move the usage data for 279577 with pipeline number 6 to the same DRN with pipeline number 43 and delete the location under pipeline 6, as this is a manually entered point.  Let me know if you have any questions.  Thanks.
+Tammie Schoppe
+Enron Americas-Office of the Chair
+Assistant to Louise Kitchen
+713.853.4220 office 
+713.646.8562 fax
+713.253.2131 mobile
 
-Mat
+Look at the length of this meeting
 
-Chris,
-
-I think we need a new pipeline for El Paso Manual Entry.  We need to enter linepack once a day.  Let's call the DRN LinePack and populate with flow type S.  Thanks.
-
-Mat
-
-Chris,
-
-More changes............
-
-For DRN 34585, please change the utilization value in the usage table for 4/23/01 to zero.  Then change the DRN on all of the usage data for 34585 to 34584 and delete location 34585.  In addition, please make the following utilization value changes to the usage data for DRN 34584:
-
-4/2/01		28954
-4/3/01		31401
-4/4/01		31401
-4/5/01		38490
-4/6/01		23116
-4/7/01		28674
-4/8/01		31311
+I apologize if there has been any confusion regarding this meeting.  It was=
+ originally scheduled for October 1, then moved to October 2, then moved ag=
+ain to October 22.=20
+Please confirm your attendance via e-mail.  An agenda will be provided prio=
+r to the meeting.

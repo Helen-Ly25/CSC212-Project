@@ -1,0 +1,74 @@
+Cordially,
+Susan S. Bailey
+
+Hey Mark, I think these are yours!
+	Chris Walker
+	03/13/01 10:46 AM
+		 
+Your review and approval of the following 2 product types in the EOL 
+Datamanager is needed (for directions on approval , please see steps for 
+approval at the bottom of this e-mail)
+
+Trader:  Sarah Mulholland
+
+US Residual Fuel Oil 1% Fin Spd
+US Residual Fuel Oil 3% Fin Spd
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+Attached is referenced list.  Again, no European power approved for U.S. 
+counterparties until further notice.
+
+The above counterparty has been created in the Financial Trading Agreements 
+Database and is listed as a master swap agreement, and it's not.  It is an 
+Electronic Trading Agreement and needs to be moved down to "Other 
+Agreements".  Please let me know when that is done and I will delete the 
+entry in  the master swap agreement database.  Thanks!
+
+Attached please find the referenced lists.  On the list of 3/12/01a, I have 
+not yet seen the list from Gobal Contracts with the corrected names, but I 
+cannot believe Lyke Corporation (also called Ripon Community Printers) is a 
+valid legal name.  We might want to get that sorted out before we start 
+trading with them.
+
+	Walter Guidroz/ENRON@enronXgate
+	03/13/01 05:13 PM
+		 
+Please see attached.
+
+Attached is the proposed form of LOI.  Please let me know if it meets with 
+your approval, and I will email it to the customer.  I kept the language in 
+the term sheet in the back pretty broad as it references "energy 
+commodities".  Your language re "US crude and products" wasn't clear to me.  
+Perhaps you meant US crude and crude derivative/refined products?  Will 
+energy commodities work, or do want to limit it to crude products and charge 
+more for other products?
+
+	Bob Shults
+	03/14/01 04:55 PM
+		 
+I need to get a Broker Client LOI for United Fuels
+
+Price: $250 K
+Products: US Crude and Products
+Term: 1 year
+
+I need this yesterday as I promised and didn't get it to him  ( I owe you big 
+time, how about an EnronOnline yo-yo to repay you).  I know you are in Canada 
+so can you coordinate with Mark Greenberg.  Please CC Dan Diamond on any 
+correspondence with United. Thanks

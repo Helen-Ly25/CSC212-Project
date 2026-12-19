@@ -1,76 +1,81 @@
-Should you require anything further, please either contact myself at 
-403-974-6745 or Derek Lynn at 403-974-6719.
+http://www.puc-rio.br/marco.ind/ro-links.html
 
-Thanks
-Greg Johnston
+Pinnamaneni Krishnarao
+07/10/2000 02:03 PM
+Free Seminar: "Optimization Model for Capital Investment Decisions
+Using Option Pricing", by INFORMS President John Birge
 
-Brenda:
+You are invited to attend a free, 45-minute online seminar on
+"Optimization model for capital investment decisions using option
+pricing".
 
-It is standard operating procedure to copy all assistants (to the extent you 
-know who they are) on e-mails such as this.  In the future please make sure 
-you copy me on any e-mails pertaining to meetings or business lunches in 
-which Mark Haedicke should participate.  Thank you for your cooperation in 
-the future.  
+When: Wednesday, July 19, at 2:00 PM EDT
 
-   
+Where: Right from your desktop! You can participate using your office
+computer and telephone.
 
-	Brenda Whitehead
-	03/02/2001 11:35 AM
-		 
-A luncheon for the individuals who assisted with the PG&E crisis has been 
-scheduled for Tuesday, March 27, 2001.  A reservation has been made under the 
-name of "Enron" at Ruggles Restaurant, 903 Westheimer for 12:00 noon.  Please 
-make sure to leave the office in time to reach the restaurant by 12:00 noon.  
-Enjoy your lunch.  
+How: <http://www.e-optimization.com/resources/web_realoptions.cfm>
 
-Shouldn't you and Rick do that together so as not to have confusion.  Mark
-	Rick Bergsieker@ENRON_DEVELOPMENT
-	03/09/2001 05:42 AM
-		 
-I have completed your written performance review and have put a signed 
-original copy in the mail to you.  When you get it, contact Brenda to arrange 
-for a time for us to talk.  After we talk, you will have to sign the original 
-and forward it to Dave Hill.
+Real-option valuation incorporates the opportunities a company may enjoy
+using either new knowledge or changes in the marketplace for making
+capital investments. The talk focuses on optimization models for
+determining best investment levels and demonstrates how stochastic
+(involving random variables) programs consider risk without creating
+unwieldy formulations. Hear how Hewlett-Packard, Intel, and General
+Motors are using this process successfully.
 
-Thanks.
+INFORMS President John Birge, Dean of the McCormick School of
+Engineering and Applied Science at the Northwestern University in
+Illinois, will give the seminar. John is a popular author and speaker
+and during the past five years has been in demand for his talks on
+stochastic programming and optimization.
 
-	Greg Johnston
-	03/08/2001 05:25 PM
-		
-Mark, from talking to Kyle I understand that a DASH was not done for this 
-transaction as it was under the threshhold.
+Who should attend: OR analysts, strategic planners, financial analysts,
+consultants and financial decision makers or anyone interested in
+hearing about innovative, exciting, practical decision-making tools.
 
-Thanks
-Greg
+Shirley,
 
-Greg:  Thanks.  Was a dash done on this?  Mark
+Here it is.
 
-	Greg Johnston
-	03/06/2001 03:49 PM
-		 
-Enron Canada plans to subscribe to a private placement of common shares in 
-Impact Energy Inc. as a merchant equity investment, which private placement 
-is closing tomorrow. The acquisition will be made pursuant to a standard long 
-form subscription agreement.  Impact Energy is a publicly traded Canadian 
-junior oil and gas company (trades on the TSE under the symbol TEY), which 
-resulted from the reorganization of Startech Energy by and with ARC Energy in 
-January 2001.  Kyle plans on subscribing for 545,455 common shares at a price 
-per share of CDN$0.55, for total consideration of $300,000.25.  Under 
-Canadian securities legislation, there will be a hold period imposed on the 
-shares of one year from the date of issuance of the shares, meaning that 
-Enron Canada will be prevented from reselling the shares in the open market 
-for one year, unless it resells them pursuant to another exemption from the 
-prospectus requirements available under such securities legislation.  Enron 
-Canada previously obtained shares in Impact as part of the plan of 
-arrangement involving Startech and ARC.
+Vince
 
-Should you require anything further, please either contact myself at 
-403-974-6745 or Derek Lynn at 403-974-6719.
+Chonawee,
 
-Thanks
-Greg Johnston
+As I have pointed out, short-selling the stock may be a bad 
+decision because of tax implications (ignoring the legal aspects).
 
-Approved for Janette Elbertson to go to Outlook 1082 on 3/29/01 from 1-2 p.m.
+Suppose the strike is $70 and you were granted an ATM option.
+You  sell short at $70 ten lots (one lot  = 100 shares). The price goes to 
+$100.  
+You lose $30 x 1000 = $30,000 on your short position. Option exercise 
+gives you $30,000. This is before taxes. You pay taxes
+on your option income (it's treated as ordinary income). The tax is
+28% x $30,000 = $8,400. You can use only $3,000 of your loss against
+ordinary income. This saves you only $840 in taxes. 
 
-	Magdelena Cruz
-	03/19/2001 08:08 AM
+Of course, if you have capital gains, you can use losses on your option 
+position
+as an offset.
+
+The remaining part of your capital loss  is carried forward and you get the
+tax benefits over time (less the time value of money), assuming you have 
+income in the
+future (or capital gains).
+
+Not so good.
+
+By the way, valuation and optimal exercise of employee stock options
+is a very interesting and difficult problem.
+
+Vince
+
+Chonawee Supatgiat@ENRON
+07/10/2000 11:40 AM
+Below is my writing that was originally planned to post somewhere. It 
+explains how to handle a special type of call options which can be exercised 
+but cannot be sold. (As we know that it is never optimal to exercise a call 
+option before its maturity). However, after taking Vince's comments on the 
+ordinary income/capital loss TAX offsetting issue, I think this is not a good 
+article anymore. I guess I could just throw this article away. :-)
+-chonawee

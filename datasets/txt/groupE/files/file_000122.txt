@@ -1,0 +1,99 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>57</OMNICalendarEntryID>
+        <OMNICreatedDate>8/23/2000 5:07:40 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>08/24/2000 09:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>08/24/2000 09:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>08/24/2000 09:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>08/24/2000 10:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/24/2000 10:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject>meet with bob and gordan</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>08/24/2000 09:00:00 AM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$AlarmTime>08/24/2000 08:51:00 AM</OMNI$AlarmTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/23/2000 05:08:59 PM;08/23/2000 05:08:59 PM;08/24=
+/2000 08:47:09 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>58</OMNICalendarEntryID>
+        <OMNICreatedDate>8/21/2000 4:06:06 PM</OMNICreatedDate>
+        <OMNIEndDateTime>08/24/2000 12:15:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>08/24/2000 12:15:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/24/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$AlarmDescription>carol frank 3084</OMNI$AlarmDescription>
+        <OMNIStartDateTime>08/24/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/21/2000 04:15:00 PM</OMNIReminderTime>
+        <OMNISubject>carol frank 3084</OMNISubject>
+        <OMNIStartDate>08/24/2000 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/24/2000 11:30:00 AM-08/24/2000 12:15:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/21/2000 04:06:33 PM;08/21/2000 04:06:33 PM;08/21=
+/2000 04:06:34 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>59</OMNICalendarEntryID>
+        <OMNICreatedDate>8/24/2000 9:21:52 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>08/24/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/24/2000 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/24/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>08/24/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/24/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>08/24/2000 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNISubject>Deal Checkout Procedures Meeting. EB3013 (Vanessa x361=
+43)</OMNISubject>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/24/2000 09:22:18 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

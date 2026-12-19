@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>488</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:41 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 09:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 09:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 09:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 09:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 09:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 10:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 10:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 09:00:00 PM-09/20/1999 10:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Walk with the wife</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Joy Hinson
+On-Line Apartment Locators
+Toll Free: 888-744-4481
+Office: 281-874-1151
+Cell Phone: 281-948-4759
+Fax: 281-338-9436
+Joy Hinson
+On-Line Apartment Locators
+Toll Free: 888-744-4481
+Office: 281-874-1151
+Cell Phone: 281-948-4759
+Fax: 281-338-9436
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>489</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:41 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 09:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 09:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 09:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 09:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 09:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 10:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 10:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 09:00:00 PM-09/20/1999 10:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Walk with the wife</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Angela,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>490</OMNICalendarEntryID>
-        <OMNICreatedDate>10/25/1999 10:36:41 AM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 09:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 09:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 09:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 09:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 09:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 10:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 10:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 09:00:00 PM-09/20/1999 10:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Walk with the wife</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Here's another file I need loaded ASAP.  Please let me know if there are any problems.
+
+Thanks.
+
+Mat
+ 
+
+Becky,
+
+Have you heard anything yet from Questar?  Now we also need data for May 24 through June 1st because their site did not report all week.  Should I give Lori a call again?
+
+Mat
+ 
+
+Have not heard anything, and I've haven't had a chance to get back with her.  Since I didn't talk to her until late Monday, I didn't really expect to hear from her yesterday anyway.  I will follow up as soon as I get a chance.
+
+We may have to request a check to pay for the information in advance, if my past experience is any indication.  What is your RC number, or would Tara be able to take care of it?  
+
+Also, did you send this message before you finished it?  Looks like the last sentence is incomplete!  I assumed that you meant she would be my contact while you are gone.
+
+Becky,
+
+I was just wondering whether Questar ever got back to you regarding the historicals we requested from them.  As I understand, Lori Creer was going to check with her supervisors/management and get back with you.  I'll be out of the office Thursday and Friday.  In my absence, Tara Piazze 
+
+Mat
+
+Thanks.
+
+Matt:	I just called her back and she said she talked to her supervisor right after I talked to her the first time, and her supervisor has not gotten back to her on it.  She is going to try to get hold of him right now, and she will call me back.  I'll follow up tomorrow.  (But feel free to call me if you haven't heard anything from me in a couple of days!!)
+
+Becky,
+
+Have you heard anything yet from Questar?  Now we also need data for May 24 through June 1st because their site did not report all week.  Should I give Lori a call again?
+
+Mat
+ 
+
+Have not heard anything, and I've haven't had a chance to get back with her.  Since I didn't talk to her until late Monday, I didn't really expect to hear from her yesterday anyway.  I will follow up as soon as I get a chance.
+
+We may have to request a check to pay for the information in advance, if my past experience is any indication.  What is your RC number, or would Tara be able to take care of it?  
+
+Also, did you send this message before you finished it?  Looks like the last sentence is incomplete!  I assumed that you meant she would be my contact while you are gone.
+
+Becky,
+
+I was just wondering whether Questar ever got back to you regarding the historicals we requested from them.  As I understand, Lori Creer was going to check with her supervisors/management and get back with you.  I'll be out of the office Thursday and Friday.  In my absence, Tara Piazze 
+
+Mat
+
+Phil,
+
+How's this for starters...
+
+ 
+
+The San Juan plant receipts and Rockies production information should be accurate.  The third tab, Keystone Receipts, is definitely not comprehensive.  That information is for El Paso Natural Gas only, and only the first section of the table has the receipt points values.  Unfortunately, a lot of production in Keystone moves onto intrastate pipelines that we do not have data for.  I'll see if I can get together at least some TW and Northern numbers for the Perm and that might be as good as we can get.  
+
+Mat
+
+Eddie,

@@ -1,0 +1,84 @@
+In response to your email re:  Richardson Products II, this counterparty was 
+approved for trading (without a master then in place) under my initial list 
+of approved counterparties.  Per the email below, we then received in the 
+signed master and the distribution was notified.
+
+Below are my comments to the Legal/Financial transactions only on the latest 
+counterparty list:
+
+1.  CMS Marketing, Services & Trading Co.- no Column L, cannot do basis 
+transactions, that is floating, weather trades should all be approved, Column 
+CF should be out, basis is floating, fixed price transactions only
+2.  Elf Trading S.A.-should be approved for weather, why no weather?
+3.  Lehman Brothers Commercial Corp.-weather should not be approved
+4.  Power Authority of the State of New York-seems to be missing from list.  
+What happened?
+5.  Richardson Products II, Ltd.-please note, we just got in the signed ISDA 
+Master Agreement this week
+6.  UBS AG - approved for interest rate and currency only-should be 
+restricted for all other products
+7.  Abitibi Consolidated-please note, we got the signed ISDA Master Agreement 
+in this week
+8.  Cross Timbers Energy Services-missed no weather
+9.  EIL Petroleum-missed no weather
+10.  Trafigura AG - Column DZ, US weather CDD swap is ok, Column EB, HDD 
+weather swap is ok
+11.  Emerson Electric Co. - switching to approved for all products, it is not 
+a utility.
+
+Per my conversations with Bob Shults, I have been and am continuing to review 
+our list of utilities with Sara Shackleton, outside counsel and the 
+regulatory people.  I don't know when I will get you a revised list, but I 
+hope to open a bunch of the investor owned utilities for general trading.
+
+Yes, I had already approved them for trading without any restrictions.  When 
+I got the signed master in, it just meant that the confirmations now took a 
+different path.
+
+Something that yall will find helpful... I've been working with the Lotus 
+Notes people in upgrading our current Master Swap Agreement database, and 
+once its finalized we will be opening view access to anyone who wants it.  I 
+am adding drop downs for "approved for online trading", so you will be able 
+to confirm our approval, als, contract information which is currently 
+provided on a monthly basis will now be available at all times.  I think 
+other groups that rely on our contract information, Credit, Settlements, 
+Global Contracts, EOL, dealmakers, or anyone else (at ECT or ECT Canada for 
+confidentiality purposes) will now be able to be seeing what we're seeing in 
+terms of the financial contacts.
+
+I was told my prototype would be done by the end of the week, and then we'll 
+have to test it, but hopefully this information will be available soon.  I 
+hope this is helpful!
+
+In response to your email, an amendment to the referenced executed ISDA 
+Master was sent by Susan Bailey to the Counterparty on 11/23/99.  With 
+respect to the credit, this amendment provides for an increase in the 
+Counterparty Exposure Threshold from U.S. $3,000,000 to U.S. $5,000,000, and 
+amends one of the MAC provisions for Counterparty by increasing 
+Counterparty's Net Worth from CAD$85,000,000 to CAD$150,000,000.  Certain 
+other changes are being made to agreement including amending certain of the 
+the LC provisions, as well other changes to legal terms that will incorporate 
+our recent form changes.  THIS AMENDMENT HAS NOT BEEN EXECUTED.
+
+Other credit in the agreement not being amended includes 3rd party debt 
+default for Counterparty of CAD$5,000,000 and U.S. $50,000,000 with respect 
+to Enron Corp., an Exposure Threshold for ECT Canada of $10,000,000, and a 
+MAC for ECT Canada tied to a drop in Enron Corp.'s Credit Rating below "BBB-" 
+from S&P.  The other MAC for Counterparty that is not being changed is if 
+Counterparty's ratio of its Funded Debt to Net Worth is more than 1 to 1.
+
+I hope that helps...let me know if you need more info or if you need me to 
+fax these documents to you.
+
+1.  Vitol S.A., Inc. - already approved for financial trading this morning, 
+master in place.
+2.  Nicor Enerchange-approved for financial trading, no master in place.
+3.  Helmerich & Payme Energy Services, Inc.-approved for financial trading, 
+no master in place.
+4.  Ashland Speciality Chemical Company-is a division of Ashland, Inc.  
+Ashland, Inc. is approved for financial trading, no master in place.  CONFIRM 
+DESK:  WHEN THESE CONFIRMS GO OUT, we consider this counterparty to be 
+Ashland, Inc.  We want Ashland, Inc. to show up as the company name and on 
+the signature line.  If the counterparty wants the division name there, we 
+can sign it "Ashland, Inc., acting through its Ashland Speciality Chemical 
+Company division", but we want the company name there and on the hook.

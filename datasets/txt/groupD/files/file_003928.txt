@@ -1,74 +1,75 @@
-(E)(1) A Member Firm may accept deposits from its customers in one or more =
-of=20
-the following forms as margin to cover open NYMEX Division positions:
+(b) If the DG is offsite, Enron can, depending on the location of the power, self wheel over NTEC or SWEPCO's transmission lines to contract site. However, this may be inefficient due to increased line losses to back the power onto the grid.
 
- (a) United States Currency; or any currency freely convertible to United=
-=20
-States currency; provided that if foreign currency is deposited, its value=
-=20
-shall be calculated so that at the current rate of exchange the U.S. dollar=
-=20
-equivalent of the foreign currency satisfies the customer's margin obligati=
-on.
+(c) Enron can Enter into a backup power arrangement with a wholesale power provider to supply the power required under the Enron contract. Once again, this arrangement must be originated through NTEC, because of its all requirements contract with RUSK.  However, if Enron substitutes power at market price for the NTEC power, Enron will bear the cost of the higher priced power. NTEC has a long term partial requirements contract with SWEPCO, thus their power is much cheaper than market priced power.
 
- (b) securities issued by the Department of the Treasury of the United Stat=
-es=20
-maturing within ten (10) years of the date of the deposit and guaranteed as=
-=20
-to principal and interest by the United States Government. Such securities=
-=20
-shall be valued at ninety five percent (95%) of par value.
+3. Deregulation Options
+(a) RUSK opts out of Deregulation: Senate Bill 7, Sec. 41.052, states  that an Electric Coop that chooses not to opt in to retail choice "retains the right to offer and provide a full range of customer services and pricing programs to the customers within its certificated retail service area and to purchase and sell electric energy at wholesale without geographic restriction."
 
-*(c) securities which are listed for trading on the New York Stock Exchange=
-,=20
-Inc. or the American Stock Exchange, Inc., or which are traded in the=20
-over-the-counter market approved for margin by the Board of Governors of th=
-e=20
-Federal Reserve Board provided that such securities; (i) are free from lien=
-s=20
-and encumbrances; (ii) represent no more than 5% of the issued and=20
-outstanding shares of any one issuer; and (iii) are valued at 75% of the=20
-market value thereof;
+Depending on the value of this deal and the outstanding term of Rusk's contract with NTEC, Enron can persuade Rusk to renegotiate that contract or buy NTEC out. Enron can then step in as the wholesale supplier of power to RUSK.
 
-(d) a letter of credit in favor of a clearing member carrying an account, o=
-r=20
-in the case of any letter or credit to be used on a pass-through basis with=
-=20
-the Clearing House a letter of credit in favor of the Exchange.  All letter=
-s=20
-of credit shall be issued in such form as may be prescribed by the Exchange=
-=20
-and by a depository which has been approved by the Exchange for issuance an=
-d=20
-confirmation of letters of credit drawn in favor of the Clearing Members or=
-=20
-in favor of the Exchange, as applicable.
+(b) RUSK opts in to deregulation: Enron can persuade RUSK to opt in to retail competition under an arrangement whereby Enron guarantees to RUSK that their current rates will remain at a predetermined stable position. The downside is that there may be minimal stranded cost issues, and the upside will be that RUSk can market to customers outside its sevice territory yielding potentially higher revenues.
 
-(e) deliverable warehouse receipts for commodities traded on the Exchange=
-=20
-provided that such receipts will be valued as margin at no more than 75% of=
-=20
-the value of the commodity.*
+Questions: 
+1. What are the terms and conditions of the contract between RUSK and NTEC, what are RUSK's termination or renegotiation rights; and 
+2. What are the terms and conditions of the contract betweenNTEC and the wholesale supplier.
 
-[(c)] *(f)* The net liquidating value in a customer's account over the=20
-initial margin requirements for the positions carried for such account.
+<Embedded Picture (Device Independent Bitmap)>
 
-(2) A Member Firm may accept deposits from its customers in one or more of=
-=20
-the following forms as margin to cover open COMEX Division positions:
+Please don't send me any more compression services emails.  I have nothing to do with any of the information below and should probably not even have access to it...the Susan Scott you're looking for does not have the middle initial M.  There is no middle initial shown for her in the system.
 
-(a) United States currency, checks payable in United States currency, or=20
-currency freely convertible to United States currency; provided that if=20
-foreign currency is deposited, its value shall be calculated so that at the=
-=20
-current rate of exchange the U.S. dollar equivalent of the foreign currency=
-=20
-satisfies the customer's margin obligations;
+Thank you
 
-(b) the net liquidating value in a customer's account over the initial marg=
-in=20
-requirements for the positions carried for such account;
+ISSUES: Counter party creditworthiness, reliability of power delivery, ability to procure replacement power.
 
-(c) securities issued or guaranteed by the United States, provided that suc=
-h=20
-securities shall be valued at the lower of the par or market value thereof;
+Facts: NTEC has an all requirements G & T contract with Rusk. NTEC has contracted to provide firm power to RUSk for Enron's contract, barring force majeure. NTEC has block bid this power on the open market. Bids are due 6/27/01. 
+
+REGULATORY OPTIONS	
+1. Alternative Counterparty
+(a)SWEPCO: It appears that the franchise for the service territory relevant to this deal is dually certified to both RUSK and SWEPCO (I am working to verify this). If the service territory is singly certified to RUSK, then no alternative counter party is eligible to supply power to the Enron contract. However, if the territory is dually certified to SWEPCO, then SWEPCO could be an alternative counter party for the Enron contract instead of RUSK. That should if applicable, resolve the creditworthiness issue and the ability to have recourse against a substantial counterparty in the event of default.
+
+(b). NTEC:  Enron can enter into some 3rd party contractual arrangement with NTEC and a wholesaler, whereby there is direct pay between Enron and wholesaler, though title technically passes through NTEC. For instance, after the bids come in, Enron can enter into a 3 party arrangement with NTEC and the winning bidder. NTEC is a more substantial counterparty than RUSK and Enron can have recourse against NTEC in case of default.
+
+2. Reliability/Replacement Power: 
+(a). Enron can establish onsite DG as back up.
+
+(b) If the DG is offsite, Enron can, depending on the location of the power, self wheel over NTEC or SWEPCO's transmission lines to contract site. However, this may be inefficient due to increased line losses to back the power onto the grid.
+
+(c) Enron can Enter into a backup power arrangement with a wholesale power provider to supply the power required under the Enron contract. Once again, this arrangement must be originated through NTEC, because of its all requirements contract with RUSK.  However, if Enron substitutes power at market price for the NTEC power, Enron will bear the cost of the higher priced power. NTEC has a long term partial requirements contract with SWEPCO, thus their power is much cheaper than market priced power.
+
+3. Deregulation Options
+(a) RUSK opts out of Deregulation: Senate Bill 7, Sec. 41.052, states  that an Electric Coop that chooses not to opt in to retail choice "retains the right to offer and provide a full range of customer services and pricing programs to the customers within its certificated retail service area and to purchase and sell electric energy at wholesale without geographic restriction."
+
+Depending on the value of this deal and the outstanding term of Rusk's contract with NTEC, Enron can persuade Rusk to renegotiate that contract or buy NTEC out. Enron can then step in as the wholesale supplier of power to RUSK.
+
+(b) RUSK opts in to deregulation: Enron can persuade RUSK to opt in to retail competition under an arrangement whereby Enron guarantees to RUSK that their current rates will remain at a predetermined stable position. The downside is that there may be minimal stranded cost issues, and the upside will be that RUSk can market to customers outside its sevice territory yielding potentially higher revenues.
+
+Questions: 
+1. What are the terms and conditions of the contract between RUSK and NTEC, what are RUSK's termination or renegotiation rights; and 
+2. What are the terms and conditions of the contract betweenNTEC and the wholesale supplier.
+
+You still interested in going to the Firehouse on tomorrow night?  I just checked my messages at home and Bryan called last night...at 9:45!  I was already passed out.  I know I'm an old bitty, but that is just too late to be calling a working girl when you're looking for a date Wednesday or Thursday night.  Anyway, I will give him a call this afternoon but I might suggest we just do something when he gets back from his trip.  I talked to Katy last night (before he'd called) and told her about the firehouse...she's definitely interested.  Let me know what you think.
+
+Sue
+
+That would have taken my mind off some other person whose name I won't mention.
+
+Get your FREE download of MSN Explorer at http://explorer.msn.com << File: http://explorer.msn.com >> 
+
+I guess there's some sort of fine for dating...sounds like a load of BS to me.  What's your AOL messenger name?
+
+   
+
+why does that mean? does it not cost him money to date outside of the company?
+ 
+
+Susan M Scott
+04/19/2001 09:39 AM
+definitely ted actions...served no purpose, just made me feel rotten and reiterated what an ass he is/was.  He actually said he can't inter-company date b/c is costs him money if he does ($60 a date).  I told him it was a good thing he got so much in when he could.
+
+   
+
+ted actions or others?
+
+Susan M Scott
+04/19/2001 09:24 AM
+I feel okay...just regretting some of my actions from last night.  Oh well, life goes on.

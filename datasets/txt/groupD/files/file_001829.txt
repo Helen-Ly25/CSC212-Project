@@ -1,74 +1,75 @@
-Bello-Ogunu said the administration's reaction has been "on the mark." He
-added that more action is needed, including diversity training for
-fraternities. At the invitation of university officials and students, the
-Southern Poverty Law Center will conduct a "mass workshop" on tolerance on
-Wednesday.
+Carol
 
-Prentice Gilbert, an Auburn senior who oversees the campus' historically
-black fraternities and who has helped recruit black students, said it will
-take time to remedy the Halloween incident's impact.
+Here's a stab at tthe procedures which provides for hte ability to revise or 
+revoke bids during the auction period.
 
-"I have to keep reminding myself these were the actions of a few
-individuals
-who do not represent Auburn as a whole," Gilbert said. "This is the most
-devastating blow we could take."
+Comments?
 
-"The bottom line is, do we really want to be the 'Auburn family'?" he
-added.
-"If so, we really could become the loveliest village on the plain, as our
-motto says."
+FYI
+Justin Boyd
+02/16/2000 02:22 AM
+thanks mark - the contracts are physical, and as a result all C/Ps that trade 
+UK physical gas can have access.
 
-Ned Hansen
-Senior Recruiter - Medical Marketing
-LucasGroup
-Recruiting Excellence Since 1970
+j
 
-3384 Peachtree Rd, Ste 700
-Atlanta, GA 30326
-404-239-5630 Ext. 160
-Fax: 404-239-5694
-800-466-4489
-nhansen@LucasCareers.com <mailto:nhansen@LucasCareers.com>
-www.LucasCareers.com <http://www.LucasCareers.com>
+   
+	
+	
 
-This message is for the designated recipient only and may contain
-privileged, proprietary, or otherwise private information.  If you have
-received it in error, please notify the sender immediately and delete the
-original.  Any other use of the email by you is prohibited.
+Justin - are the EnBank contracts physical or financial?  It seems to me we 
+should use the same customer profiles - that is if the contracts are 
+physical, then any counterparty which can trade physical UK gas should have 
+access.  If the contracts are financial, then any counterparty that can trade 
+UK derivatives should have access.
 
-game is on tv tomorrow.
+Mark
+David Forster
+02/15/2000 10:14 AM
+Justin,
 
-Watch the Tigers Maul Middle Tennessee State!
-LSU vs. Middle Tennessee State - November 10th, 2001 @ 7:00pm
-Since the game is only available via satellite, come out and watch the game
-at Woodrow's!
+I am assuming that there is no reason from a legal perspective to restrict 
+access to EnronOnline EnBank Auctions - so we will proceed with setting up 
+the user profiles this way (I've already checked with credit).
 
-(For those who can't make Woodrow's, Nick's Place will also show the game)
+Please let me know if this is assumption is incorrect and we need to restrict 
+access.
 
-(Note that parking will be available in the office building next door as
-well as the normal areas - coming from Richmond, go past the office
-building next to Woodrow's and take a right to get to the parking garage.
-Parking is available for cars and small SUV's - due to clearance
-restrictions, large vehicles are not allowed to park in the garage)
+Thanks,
 
-Your Greater Houston LSU Alumni Chapter
-http://www.lsuhouston.com
+Dave
 
-______________________________________________________________________
-This message contains information that may be privileged or confidential
-and is the property of the Cap Gemini Ernst & Young Group.  It is intended
-only for the person to whom it is addressed.  If you are not the intended
-recipient, you are not authorized to read, print, retain, copy,
-disseminate, distribute, or use this message or any part thereof. If you
-receive this message in error, please notify the sender immediately and
-delete all copies of this message
+I'm not sure which "process" you are referring to.  I have not yet seen a 
+list of proposed reference entities and if any of them have a business 
+relationship with Enron they will need to be subject to a deeper legal 
+review.  The process for that review has not yet been finalized but for some 
+potential reference entitiesit will be very time consuming (i.e. for those 
+entities where the extent and nature of the business relationship is 
+unclear).  The "soft" Chinese walls also have yet to be built for the US.  
+For those walls to be effective there may need top be training for people on 
+both sides of the walls.
 
-how did you do on your test?
+David Forster
+02/16/2000 08:46 AM
+Credit are pushing to launch online credit trading for this coming Monday.
 
-hey- i'm taking off of work next week to study, so i wanted to 
-send you an e-mail to tell you to come out with us Thursday.....I'll 
-be finished with the stupid test.  finally! 
-did you go out last night? 
-- This message (including any attachments) contains confidential information intended for a specific individual and purpose, and is protected by law.  - If you are not the intended recipient, you should delete this message and are hereby notified that any disclosure, copying, or distribution of this message, or the taking of any action based on it, is strictly prohibited.
+Have you both "signed off" on the process, or are there issues outstanding 
+which need to be resolved, from your point of view?
 
-no.  i was home before 10.  definately party tonight and golf tomorrow.
+Dave
+
+With the final comment from Sullivan & Cromwell:
+
+Is this a document that is available generall?  If so, can we get a copy? 
+
+Yes, this looks better to me.
+
+David Forster
+02/16/2000 10:21 AM
+Mark,
+
+Further to our conversation the other day, are you happy for us to change the 
+following in the GTC screen in EnronOnline:
+
+Old:  "(Guest Users will view Generic GTCs which are shown for information 
+purposes only)"

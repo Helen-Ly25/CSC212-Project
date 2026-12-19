@@ -1,111 +1,78 @@
-Summary of NYMEX Division Margins on Natural Gas Futures Spreads
-Scenario One: February or March 2001 Contracts versus the April 2001 Contract
-Clearing Member (Maintenance Margin):               $  8,500
-Member Customer (Initial Margin):                   $  9,350
-Non-Member Customer (Initial Margin):               $11,475
-Scenario Two: February or March 2001 Contracts versus Contracts following the 
-April 2001 Contract
-Clearing Member (Maintenance Margin):               $  9,500
-Member Customer (Initial Margin):                   $10,450
-Non-Member Customer (Initial Margin):               $12,825
-Scenario Three: April 2001 Contract versus Contracts following the April 2001 
-Contract
-Clearing Member (Maintenance Margin):               $  3,500
-Member Customer (Initial Margin):                   $  3,850
-Non-Member Customer (Initial Margin):               $  4,725
-Should you have any questions regarding these changes, please contact Arthur 
-McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.  This notice 
-supersedes all previous notices regarding outright margins for the NYMEX 
-Henry Hub Natural Gas Futures Contract.
+The summary sheet can be used to view all changes after a certain date.  If 
+you're aware of all changes up to, say, January 15th enter 01/16/2001 in cell 
+C6 of the Summary Sheet and click the Sort button in cell H6.  All changes 
+made to the report on or after January 16th will be listed automatically.
+The Summary sheet may also be sorted for certain criteria - use the drop down 
+arrows alongside the column headers to make your selection.
 
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
+This sheet contains all the information you are used to seeing, but slightly 
+reformatted.  Key points are: 
+In the case of an Inactivation, the cause of the Inactivation (eg Merger) is 
+listed in the Comments section
+As with the previous format, 
+all months' reports will be sent cumulatively throughout the year
+the report will be sent out twice each month, on the 15th and at the end of 
+the month.
 
-"
-http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
-=document reference"
+It is our aim to publish the report in Livelink and to send out only the 
+summary sheet and a URL for the detailed report each month.  This will save a 
+lot of space in Lotus Notes and we hope it will streamline your monitoring 
+process.
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+We'd be very happy to receive any comments you may have.  
 
-It sound good to me.  Shall we meet at your house or mine and at what time?
+Nora,
 
-	Alicia Goodrow/ENRON@enronXgate
-	03/06/2001 05:13 PM
-		 
-Would you like to do some Azalea Trailing on Sunday afternoon?  Henry will 
-owe me some babysitting time after being gone for 2 weeks and I always have 
-fun cruising the lifesyle of the rich and famous set with you.....
+Have you got that signed NDA in yet?  My business person, Dave Samuels is 
+calling me about it...
 
-ALG
+Thanks!
 
-At the request of Mike Bridges, I am attaching our proposed form of 
-Non-Disclosure Agreement.   If the enclosed meets with your approval, please 
-execute the agreement and return it to me via fax no. (713) 646-3490.  I will 
-then have it executed by Enron.  If you have any comments or questions please 
-do not hesitate to call me at (713) 853-3399, or Mark Greenberg, Senior 
-Counsel, at (713) 345-8897.  We look forward to hearing from you.
+	Nora Dobin@ENRON
+	01/12/2001 04:07 PM
+		
+Will do; it may be Tuesday before you get complete signed copy.  Thanks again 
+for your help and have a good long weekend.  Regards, NJD
 
-Zoltan,
+Nora J. Dobin
+Senior Counsel
+Enron Global Finance
+Enron Corp.
+1400 Smith Street
+Houston, Texas  77002
 
-Good joke.  Keep me on list.  If I get anthing good in I'll pass it on to 
-you.  It was good seeing you both the other week.
+713/345-7723 (phone)
+713/853-9252 (fax)
+E-mail:  nora.dobin@enron.com
 
-Hugs & Kisses...
+	Tana Jones@ECT
+	01/12/01 04:06 PM
+		
+I spoke to Dave Samuels, and if you are having Harry Arora sign it, Dave 
+thought that would be OK with Louise.  So we're on board.  Could you send me 
+a copy when it's signed.
 
-	Zoltan Trizna <zoltan.trizna@ttmc.ttuhsc.edu>
-	03/04/2001 08:50 AM
-		 
-Hi guys - this is good.
+Thanks for your help! 
 
-Those who did not exchange mail with me within the last 2-3 months please 
-reply because my address has changed.
+ 
 
-Thanks,
+	Nora Dobin@ENRON
+	01/12/2001 03:35 PM
+		
+Update.  Bridge has signed and faxed back to us the attached NDA.  We have 
+not provided a signed counterpart and will not until we hear back from you.  
+If the attached is not acceptable to Net Works, we can ask Bridge to sign the 
+NDA again with DealBench as the Enron counterparty and you can have Bridge 
+sign the appropriate NDA for Net Works.
 
-Zoltan
+I apologize for any inconvenience; we merely were trying to accommodate 
+everyone's goals in a short time frame.
 
-> The Americans and Russians at the height of the arms race 
->
-> realized that if they continued in the usual manner they 
->
-> were going to blow up the whole world. 
->
->
->
-> One day they sat down and decided to settle the whole 
->
-> dispute with one dog fight. They would have five years to 
->
-> breed the best fighting dog in the world and which ever 
->
-> side's dog won would be entitled to dominate the world. The 
->
-> losing side would have to lay down its arms. 
->
->
->
-> The Russians found the biggest meanest Doberman and
->
-> Rottweiler females in the world and bred them with the 
->
-> biggest meanest Siberian wolves. They selected only the 
->
-> biggest and strongest puppy from each litter, killed his 
->
-> siblings, and gave him all the milk. They used steroids and 
->
-> trainers and after five years came up with the biggest 
->
-> meanest dog the world had ever seen. Its cage needed steel 
->
-> bars that were five inches thick and nobody could get near it.  
->
->
->
-> When the day came for the dog fight, the Americans showed up 
->
-> with a strange animal. It was a nine foot long Dachshund. 
->
+Regards, NJD
+
+Nora J. Dobin
+Senior Counsel
+Enron Global Finance
+Enron Corp.
+1400 Smith Street
+Houston, Texas  77002

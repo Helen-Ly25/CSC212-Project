@@ -82,6 +82,32 @@ namespace {
         if (!ok) throw std::runtime_error("CHECK FAILED: " + what);
     }
 
+    // Two finders agree if they find the same groups, in any order. On a
+    // mismatch, says what differs, with file names, so it can be looked into.
+    void requireSameGroups(Groups found, const Groups& expected, const std::string& method,
+                           const std::vector<std::string>& paths){
+        normalizeGroups(found);
+        if (found == expected) return;
+        auto describe = [&](const Groups& gs){
+            std::size_t files = 0;
+            for (const auto& g : gs) files += g.size();
+            return std::to_string(gs.size()) + " groups (" + std::to_string(files) + " files)";
+        };
+        std::string msg = method + " found " + describe(found) + ", hash maps found " + describe(expected);
+        auto firstMissing = [&](const Groups& a, const Groups& b, const std::string& who){
+            for (const auto& g : a){
+                if (std::find(b.begin(), b.end(), g) == b.end()){
+                    msg += "\n  only " + who + " has:";
+                    for (int id : g) msg += " " + fs::path(paths[id]).filename().string();
+                    return;
+                }
+            }
+        };
+        firstMissing(found, expected, method);
+        firstMissing(expected, found, "hash maps");
+        throw std::runtime_error("CHECK FAILED: " + msg);
+    }
+
     struct Dataset{
         std::vector<std::string> paths;
         std::vector<int> truth;         // truth[id] = group in the answer key
@@ -111,6 +137,7 @@ namespace {
         DuplicateFinder finder(d.paths);
         finder.build();
         d.exact = finder.duplicateGroups();
+        normalizeGroups(d.exact);      // so groups can be compared whatever order a finder uses
         for (std::size_t i = 0; i < d.paths.size(); ++i) d.copyOf.push_back(static_cast<int>(i));
         for (const auto& g : d.exact) for (int id : g) d.copyOf[id] = g[0];
 
@@ -173,15 +200,15 @@ namespace {
         double ms = meanMs(runs, [&]{
             DuplicateFinder f(d.paths);
             f.build();
-            require(f.duplicateGroups() == d.exact, "hash maps");
+            requireSameGroups(f.duplicateGroups(), d.exact, "hash maps", d.paths);
             work = f.filesHashed();
         });
         out << n << ",hash_maps," << ms << ",files_hashed," << work << '\n';
-        ms = meanMs(runs, [&]{ require(twoPointerDuplicates(d.paths, &work) == d.exact, "two pointers"); });
+        ms = meanMs(runs, [&]{ requireSameGroups(twoPointerDuplicates(d.paths, &work), d.exact, "two pointers", d.paths); });
         out << n << ",two_pointer," << ms << ",file_comparisons," << work << '\n';
         if (n <= bruteMax){
             ms = meanMs(n <= 1000 ? runs : 1, [&]{
-                require(bruteForceDuplicates(d.paths, &work) == d.exact, "brute force");
+                requireSameGroups(bruteForceDuplicates(d.paths, &work), d.exact, "brute force", d.paths);
             });
             out << n << ",brute_force," << ms << ",file_comparisons," << work << '\n';
         }
@@ -238,7 +265,7 @@ namespace {
         VisitCounter counter;
         for (std::uint64_t fp : fps) counter.insert(fp);
         const std::size_t queries = std::min<std::size_t>(fps.size(), 1000);
-        for (int t = 0; t <= 16; t += 2){
+        for (int t = 0; t <= 16; ++t ){
             std::size_t distances = 0;
             for (std::size_t q = 0; q < queries; ++q){
                 std::vector<std::uint32_t> a = tree.query(fps[q], t);

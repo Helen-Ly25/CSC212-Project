@@ -1,75 +1,74 @@
-3)   Gas Logistics:  I will talk with Whalley about my thoughts on this, but 
-I had wanted to make you aware that Jeff Shankman believes that he wants 
-logistics to report to him.  His stated reason to me is that he wants it to 
-"look like power".  I had wanted to discuss with you your thoughts on what  
-the criteria should be on which we make that decision.  I will propose to 
-Greg and Jeff that gas logistics should be located in direct proximity to the 
-regional traders in order to facilitate the flow of commercially viable 
-information about the pipes and capacity.  ( We have that now for the Central 
-and West desks, and should be able to make this happen as the 32nd floor is 
-built out for gas.)  I believe, however, that gas logistics should now report 
-to Brent Price, my business controller over gas for the East, Central and 
-West regions.  Brent would then have operations truly front to back (risk, 
-confirmations, scheduling and invoicing) and he sits on 31 and works very 
-closely with Jeff.   Also, Brent would be in the best position to ensure that 
-the logistics team meets requirements for timeliness and accuracy of 
-volumetric information so that we can achieve our target headcount reduction 
-in gas operations of 52 by year end 2000.  Without a continuing focus in 
-logistics on the downstream information needs, I will be concerned about our 
-ability to deliver our projected cost savings.  I also believe that Brent 
-will be in the best position to ensure minimal flash to actual variances.  
-While Greg and Jeff were certainly both with ECT in 1996 when we had an 
-earnings hit as a result of flash to actual variances, I am not sure that 
-either one was involved closely enough to appreciate the need for a strong 
-front to back focus to prevent these problems, and that includes holding 
-logistics accountable for their part in this.  
+Thanks for your help on this.  Let's talk early next week to see where you are on this and whether or not you will have to implement the interim plan.
 
-I will let you know the outcome of my conversations with Greg and Jeff on 
-this issue.   
+Thanks, 
 
-We are wrapping up several hours in the office and have tested all 
-commodities front to back.  We found a few minor issues, primarily reports 
-with report dates that were incorrect.  The content and underlying 
-calculations in the reports were correct.  These were really just query and 
-formatting issues.  All were quick fixes of five minutes or less.  So at this 
-point we feel confident about our system situation.  More will unfold with 
-counterparties next week, but hopefully all found this as uneventful as have 
-we.  
+Kim.
 
-Hope your new year's celebration was fun.  We saw pictures of the London 
-festivies on TV as we were cooking our New Year's eve dinner last night at 
-home.  
+Kim,  This is to update you regarding the status of getting real-time Nymex pricing on the TW desktops on Level 13.  We are taking a quick hit approach and will be providing the data as it is fed from DTN and as it appears below.  Our next steps (once the feed is active) will include providing average price strips across seasons, remainder of seasons, and calendar years.  There are some contracting issues that exist which Mark Ferguson and I are addressing.  However, we will use interim steps if necessary to provide this data to you by next Wednesday before the NNG marketers leave the building.  I will continue to work with Paul Y'Barbo regarding the details of this request.  Paul and I are also working on getting both ICE and Dynegy Direct access for everyone in the TW commercial group.  If you have any questions please do not hesitate to call.  
 
-See you soon.  
+Robert A. "Bobby" Mason
+(713) 853-5196
+(281) 615-0000 cell
+(713) 646-2373 fax
+robert.mason@enron.com
 
-I wanted to extend my thanks in advance to all of you who will join me in the 
-office on January 1, 2000.  I appreciate your willingness to devote part of 
-your holiday weekend to the continuing success story at Enron.  
+Contract	Last	Open	High	Low	Change	% change	Last Update	Bid	Mid	Ask	
+Feb-02	 	 	 	 					Calc		
+Mar-02		 	 	 							
+Apr-02											
+May-02											
+Jun-02											
+Jul-02											
+Aug-02											
+Sep-02											
+Oct-02											
+Nov-02											
+Dec-02											
+Jan-03											
+Feb-03											
+Mar-03											
+Apr-03											
+May-03											
+Jun-03											
+Jul-03											
+Aug-03											
+Sep-03											
+Oct-03											
+Nov-03											
+Dec-03											
+Jan-04											
+Feb-04											
+Mar-04											
+Apr-04											
+May-04											
+Jun-04											
+Jul-04											
+Aug-04											
+Sep-04											
+Oct-04											
+Nov-04											
+Dec-04											
+Jan-05											
 
-As a company, Enron has spent much time and effort to ensure that business 
-will continue smoothly as we move into the year 2000.  Ken Walther, in 
-working with many of you, has done an excellent job of preparing a work plan 
-for January 1.    Your  work on the first  will be the final step in this 
-process.  Your efforts that day will allow all ENA employees to return to the 
-office on January 4th with confidence in our ability to continue business as 
-usual.  
+I can come, but I will be about 15 minutes late due to our weekly Gas Control meeting at 3:00pm.  I'm happy to join up with you in progress.
 
-I wish each one of you a happy new year.  I continually feel privileged to 
-work with this dedicated and talented group of  employees.  I look forward to 
-all that we will accomplish in 2000.   
+Thanks, Kim.
 
-I know that over the past few weeks you have been handling your daily 
-responsibilities and working on the transition of business from our 
-aquisition of CES's wholesale business.  I realize that balancing all of this 
-has been demanding, especially with the holidays, bid week and other end of 
-year actitivies.  Thank you for the extra effort that you have given to 
-effectively absorb the CES book of business.  It is noticed and appreciated.  
+Greg and Maria,
+ 
+FYI.  Here is a report for the July Capacity Releases on TW.  PG&E, Sempra and Texaco all released on an Index to Index spread and are above max rate.  Elizabeth has the history of TW Capacity Releases if you think it might help in the preparation of our strategy for negotiated rates.  
+ 
+Thanks, Kim.
+ 
+ 
+Attached is the Transwestern Capacity Release Report that provides billing information for July 2001 reservation invoices.  
 
-As we look forward to the new year, I thank you for your accomplishments and 
-contributions in 1999.  It was a challenging and rewarding year for ENA and 
-Energy Operations.  I hope that each one of you enjoys the New Year's 
-celebration.  I look forward to all that will be accomplished by working 
-together in 2000.   
+Please be advised that the PG&E (Core) releases exceeded the maximum tariff rate as summarized below (the first three were special calculations based on index spreads and the last one was a fixed rate):
 
-FYI -- As a result of a discussion that I had earlier in the week with 
-Georgeanne...
+PG&E Energy Trading-Gas Corporation           60,000/day * 31 days * $0.7081 = $1,317,066.00 
+Sempra Energy Trading Corp.                           15,000/day * 31 days * $1.9951 = $   927,721.50 
+Texaco Natural Gas, Inc.                                  50,000/day * 31 days * $0.7468 = $1,157,540.00
+
+Duke Energy Trading and Marketing, LLC        25,000/day * 31 days * $1.1600 = $  899,000.00
+
+These amounts will be billed to the acquiring shippers and once payments are received, PG&E will subsequently receive reimbursement.

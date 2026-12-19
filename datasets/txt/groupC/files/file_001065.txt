@@ -1,76 +1,74 @@
-Also, I spoke to TXU about the rate on contract 1856 (deal 452475).  They 
-have been billing us $0.11 and we have $0.10.  The extra cent is for the El 
-Paso header fee.  The pricing you gave me is for contract 1671, but also has 
-the header fee if you look on page 5 of 6.  You'll see a a section called 
-"Compression & Header Expense if Utilized".  The current rate for 1856 is 
-$0.01 and 0% fuel.  I will leave a copy of the contract in your chair.
+Major Support
+Financial            /Resistance    Last    Posture/Since  Alert
+****************************************************************
+BIX Banking          660     710     647    BEARISH   1.14 *
+XBD Brokerage        545     725     638    Neutral   1.14 *
+IUX Insurance        600     620     588    BEARISH   1.14 *
 
-Thanks,
-Megan
+                   Major Support
+Other                /Resistance    Last    Posture/Since  Alert
+****************************************************************
+RLX Retail           800     860     814    Neutral   1.08
+DRG Drug             720     795     740    Neutral   1.08
+HCX Healthcare       710     780     726    Neutral   1.08
+XAL Airline          310     350     312    Neutral   1.12
+OIX Oil & Gas        245     260     240    BEARISH   1.14 *
 
-Daren J Farmer@ECT
-03/13/2001 10:54 AM
-I have made the changes mentioned below.  I've also adjusted the spreadsheet 
-based on our conversation yesterday.  Take a look at it when you get a chance.
+Posture Alert
 
-D
+After tumbling more than 350 points over the past two days, we
+have turned BEARISH across the Dow Jones 30 and select
+industry sectors including Banking, Insurance and Oil & Gas.
 
-   
+A detailed description of our Market Posture and its
+applications can be found at:
 
-We need to change the demand fees for Tenaska IV based on actuals for Jan 
-2001.   Tenaska owes us some additional money.  I have attached my netting 
-spreadsheet if you need it.
+www.optioninvestor.com/marketposture
 
-Deal 514353  Change MMBtu from 45,000 to 46,113
-Deal 384258  Change amount from $3,934,644.50 to $3,841,888.11
+Market Sentiment - By Pinnacle Capital Advisors
+******************************************************************
 
-I got your message regarding Apache.  I will just leave the pay the lesser 
-ofs there until they come back for it.   Also, Mark checked with TXU and we 
-do not have the rights to get dailies for the Tenaska meters.  He said that 
-only the interconnecting pipes get dailies.  For the spreadsheet, I am just 
-going to prorate the actuals based on the noms.  
+Stay Focused on the Pinnacle Index
 
-I will let you know when we receive the payment from Brazos for Feb 2001, so 
-you can enter the demand fee to forward the cash to Tenaska IV.
+After selling off precipitously over the past couple of days, it
+is very important to keep in eye on the Pinnacle Index and other
+put/call ratios for clues as to whether the sell-off is a major
+reversal or profit taking.
 
-Thanks,
-Megan
+Based upon the early returns, it appears that most option
+speculators are viewing the sell-off as profit taking and this
+could be prove BEARISH over the near-term.  Despite the negative
+economic news from Brazil, the Pinnacle Index actually climbed
+and other put/call ratios indicate increased call buying.
 
-Thu, 
+Add this to the latest Bullish figures from Investors
+Intelligence (60% Bullish 1/14) you get the impression that
+investors are ignoring economic and corporate earnings pressures.
 
-I talked with Lee Papyoti about the Equistar buybacks.  I created deal 675086 
-as an ENA buyback.  However, after you have allocated the volume between the 
-Equistar plants, please get with Lee and have him look over everything.
+Pinnacle's short-term indicators are still flashing bearish
+overtones over the near-term so we advise subscribers to
+tightly protect their long positions.  Any questions
+regarding market sentiment can be directed at:
+pinnacle@optioninvestor.com
 
-D
+Market Sentiment at a Glance
+********************************************************************
+                                Friday    Tues    Thurs
+Indicator                       (1/8)    (1/12)   (1/14)   Alert
+********************************************************************
 
-   
-	
-	
+Pinnacle Index (OEX):
+Put/Call Ratios:
+Peak Open Interest (OEX):
+Puts                              575     575      575
+Calls                             620     630      630
+P/C Ratio                         1.3     1.0      1.0
 
-Daren,
+Market Volatility Index (VIX):
+Investors Intelligence:
+The Power of Expectation Analysis
 
-I am trying to make up the gas for ENA deals on meter 1552,8024,1062, (deals 
-240061, 378904, 394489, 487588).  Per Anita, these need to be kept whole.  I 
-have the option of a buyback or swing on 1373....but, there is not enough gas 
-at meter 1373 to do this.  Please let me know if there is another way I can 
-achieve this.  
-
-Thu
-Daren's response.
-
-Daren J Farmer
-03/14/2001 12:30 PM
-We have a buyback under HPL (#586534).  ENA had only 7,000/day scheduled at 
-mtr 1373 in Feb.  In reviewing the daily volumes in POPS, I didn't see any 
-days with flow under 18,000.  So, we should not need a buyback for ENA.  Any 
-shortages should be allocated to the HPL ticket.
-
-D
-
-Aimee Lannou   03/14/2001 11:03 AM
-
-Daren - Thu has asked if I can extend deal 343421 thru Feb. '01.  I told her 
-I didn't have the authority to do this.  It is for Equistar.  It looks like 
-it is a term deal expiring Jan. '01.   She wants it added to keep the ENA 
-deal whole.  What do you suggest?
+It has often been said that the crowd is right during the
+market trends but wrong at both ends.  Measuring and
+evaluating the sentiment of the crowd, therefore, can give
+savvy option traders a decided edge.

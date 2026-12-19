@@ -1,74 +1,76 @@
-Company			Name			Date Submitted
-NTT Communications		Taka Maeda		7 June 01
-Yuen Foong Yu Paper		Yileng Tseng		10 Aug 01
-Beijing Zhengcheung Technology	Mr. Hwzhao		17 Aug 01
-Moraka Pte				Venkatesh Raman	13 Sept 01
-Terragate Pty Ltd			Charlie Bell		12 Sep 01
-Mitsui Mining Australia		Akihiro Imazawa		9 Oct 01
-Coal & Allied Operations		Matthew Wall		6 Nov 01
-Nipponkoa Insurance		Kenji Terauchi		6 Nov 01
+Spyros
 
-As I am sure you can appreciate, I have had several inquiries regarding these applications.  With the exception of the last 2 which have only recently been entered, these PA's for the most part seem to be taking quite a long time.  Any information you can provide regarding the status of any of the above would be greatly appreciated
+Frank,
 
-Thank you and regards,
+I have on my laptop. It's easier to send it from home.
+What is your E-mail address. Please cc to
+vkaminski@aol.com.
 
-Alison Keogh
+Vince
 
-Enron Australia Pty Ltd
-Level 21, 9 Castlereagh Street
-Sydney NSW 2000
+   
 
-P: 612 9229 2316
-F: 612 9229 2350
+Vince,
+I throughly enjoyed last night.  A sincere thank you.  J
 
-You do not have to grant Nakesha access.  She already has view only access as does any Enron employee.  If you show her how to set up an icon to get into the database, she should be able to get view access to the database.  All Enron employees have view access.  Only employees of Legal and Credit can have edit access access.  Does that help?
+Frank
 
-Tana,
+Any chance I could get a copy of your presentation?
 
-The only information that I have pertaining to Nekesha is what I could find in People Finder.  I hope this helps.
- << OLE Object: PBrush >> 
+Ludkam@aol.com on 01/31/2001 02:41:55 PM
+robertlu@friko6.onet.pl 
 
+FYI
+
+Vince
+Melinda McCarty@ENRON
+01/31/2001 02:06 PM
+I have reserved conference room 32C2 for Thursday, Feb 1, Feb 8, and Feb 15 
+from 3:30 - 5:30
+John to teleconference in tomorrow (Feb 1) call 713-853-9554  
+
+Please let me know if Wharton is using a different number from last week so 
+that I can inform the scheduling people  
+
+Melinda
+x31641
+
+	Christie Patrick@ECT
+	01/30/2001 06:34 PM
+		 
+Melinda,
+
+Would you please coordinate John Henderson into the Thursday videoconference? 
 Thanks!
-Lisa Scully
-Enron Messaging Security
 
-I need to know what group Nekesha is in.
+--Christie.
+Mohn Henderson@NEWPOWER
 
-Tana,
+01/30/2001 04:13 PM
 
-I got your name from Michael Neves who developed the Financial Trading Agreements database.  He said that you can approve access to this database.  If you are not the correct person, do you know who is?
+Sent by: Melissa Corley@NEWPOWER
+John would prefer to join the Thursday call via teleconference.  If you could 
+provide the dial in number he will call in.
 
-Nekesha Clark has requested access.  Can you tell me what type of access she should have?  Listed below are the various types of access to this database:
+Thanks,
 
-Group					Access		Delete Rights		Role
-ECT Credit - Core			Editor		No			CreditGroup
-ECT Credit - Global			Editor		No			CreditGroup
-ECT Legal - Swap - Mgrs		Editor		Yes			LegalGroup
-ECT Legal - Swap - Readers		Reader		No			LegalGroup
-ECT Legal - Swap - Users		Editor		No			LegalGroup
-Legal-Interest Rate and Currency Desk	Reader		No			OtherAgreements
+Melissa Corley
 
-Thank You for Your Help,
-Lisa Scully
-Enron Messaging Security
+John Henderson
 
-Tana Jones - EWS Legal
+	Christie Patrick@ECT
+	01/30/2001 03:50 PM
+		 
+Hi John and Vince!
 
-Hello Michael....
+John, hopefully you received my voice mail regarding the matter set forth 
+below.
 
-Do you know who can approve access to the Financial Trading Agreements database on ECTHOU_LN1/ECT\Legal\new_swp.nsf?   Nekesha Clark has requested access.
+I'm in NY now and won't  return until Thursday morning.  Perhaps it would be 
+easiest for John to come to the video conference on Thursday (if he's in 
+Houston) or via telephone if he's travelling??
 
-Many Thanks!
-Lisa
+Whatever  you both think is best..please let me know!
 
-We are trying to get a Master Netting Agreement in place tomorrow with various AEP companies.  ECTRIC has several trading agreements in place with AEP entities.  We need someone in London to verify that we are referencing the ECTRIC agreements correctly in the Master Netting Agreement.  I am faxing the first two pages of the Master Netting Agreement to Edmund's attention at fax number 011-44 20-7783-8667.  Can one of you please take a look at this in the morning and verify that the information referenced in the agreement is correct since we do not have a copy of your agreements.
-
-Much thanks!
-
-Edmund Cooper is the only person that has keyword access to add legal people, credit people, companies, or change other drop downs in the database.  I have key word access on this side of the Atlantic and Edmund has it there.  If you need London Credit people added that aren't listed already you need to have Edmund go add them, or the company as a new key word.
-
-Hi Tana
-
-I am putting on the Financial Trading Agreements database ISDAs that are currently under negotiation and have a couple of questions (sorry Matt is away today).
-
-Where the Credit Contact is not listed under the arrows how do I add a new one? I have the same problem with an Enron entity - EFET LLC is not on there.
+My assistant, Melinda McCarty, is setting up the call location at the Enron 
+Building, as well as the dial-in number with Donna Piazze at Wharton.

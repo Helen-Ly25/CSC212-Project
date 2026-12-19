@@ -1,76 +1,75 @@
-1. Right mouse click on the presentation link
-2. "Save target as"
-3. Pick the directory where you want to save it
-4. Click on "save"
+Some pipelines do not allow us to change counterparties after there is 
+feedback - I assume for the same reasons
+we had this rule - it used to blow up our old scheduling systems 
+(pre-UNIFY).  Some pipelines will require a new 
+deal and we will have to zero out the old deal.
 
-This will download the presentation or presentations they wish to save to their PC.
+Before you make the change - make sure the logistics person is aware - just 
+in case it causes problems with their
+pipeline.   Sorry - I don't know which pipes these are - you will have to ask 
+the UNIFY team.
 
-Thx,
+There is one rule still in place - you can change from ENA-IM East to ENA-IM 
+Market East - but not from 
+ENA-IM Texas to HPLC-IM HPLC - when changing business units - they must be 
+the same legal entity. 
+"Warning - not the same legal entity"
 
-Toby
+Also - beware of making contract and counterparty changes to Service deals 
+(Transport Capacity, Storage, Cash Out).
+Once the deal is invalidated - there are no rules.  Don't forget - the items 
+were locked down for a reason.
+ If you invalidate a service deal - and change the previously locked down 
+data that was validated - and someone used these
+deals in UNIFY - it is highly likely that the UNIFY deals and paths created 
+using these deals will get corrupted.  Always check 
+with someone from UNIFY to make sure no one used these deals for anything in 
+UNIFY.
 
-	Todd, I'll be glad to lead the discussion.  Is this informal or do I have to
-	have a formal presentation?  Thanks. Lynn
+With the release that was put out Tuesday evening, Deal Validation should be 
+able to change the counterparty on deals where the volume is something other 
+than expected (e.g. confirmed, nominated, scheduled, etc.).  
 
-Lynn,
-We lost our discussion leader for the "mismatches during ID2" topic.  Are
-you interested in leading a discussion on this issue?  I think it is
-important as there is no GISB solution and we have to deal with this
-everyday.  Kathy Royal was going to discuss El Paso's solution, but all of
-the El Paso and CIG people had to cancel.
-Thank you,
+In addition, this release will also capture "near-time" the contract changes 
+that are made in global.  This means that need for server bounces will not be 
+necessary.
 
-Todd Hudson
-Information Systems Analyst
-California Gas Transmission
-Pacific Gas & Electric Company
-415.973.1386
+ New/Changes to contracts will show up without having to get out of deal 
+manager.
+ New Counterparties, and new/changes to facilities will require getting out 
+of all active Sitara apps (except for launch pad).  
+  Once out of all apps, start a new app - the respective information that you 
+are looking for will appear.
 
-	Todd, I am looking forward to the meeting in October as well as
-meeting you.  I wanted to let you know
-	ETS would like to add one more person to list for the meeting.
-Theresa Hess is now in the ETS Gs Logistics
-	group and I think it would be beneficial for her to attend.
-Please add Theresa on any future emails.  Her
-	email address is theresa.hess@enron.com.  In talking with
-Sheryl, I think you are all booked up for the
-	Sunday activity, but Sheryl put Theresa on the list in case of a
-cancellation.
+I mention "near-time" because we are constrained by the amount of time it 
+takes for the change in Global data to trigger an alert for Sitara who then 
+updates its information
 
-	One topic I wouldl ike to talk about at the meeting:  is the
-"mis matches" across interconnecting
-	pipelines at the Intraday 2 cycle.  This is still a concern for
-the Enron pipes and I wold like to know
-	if anyone has come up with any "great" ideas on minimizing these
-mismatches.  If you would like
-	to discuss further, please call me (713) 853-7637.
+SRM (x33548)
 
-	Have a great day and I look forward to seeing you on October 21.
-Thanks. Lynn
+Cyndie Balfour-Flanagan@ENRON
+04/04/2000 03:41 PM
+The following changes will be made in the Global Contracts database due to 
+receipt of executed Consent to Assignment for the following contracts:
 
->  -----Original Message-----
+Current Counterparty Name   Contract Type  Contract #   'New' Counterparty 
+Name
+CES - Commonwealth Energy Services  GISB   96029892  Commonwealth Energy 
+Services
 
-	Large.  Thanks. Lynn
+CES - Samuel Gary Jr. & Associates, Inc  GISB   96029302  Samuel Gary Jr. & 
+Associates
 
-Thanks.  What size t-shirt?
+CES - South Jersey Gas Company  GISB   96029143  South Jersey Gas Company
 
-	Lisa, I will not be able to walk, but put me down for $25.00 for you.  Thanks. Lynn
+CP name change and Contract Type correction (Contract Type different than 
+that provided by CES)
+Per CES
+CES - Southwest Gas Corporation  1/1/98 GISB  96029146
 
-    
-Well, I can't believe another year has passed, but it has.  Sunday, October 28th  is the Juvenile Diabetes Walk for a Cure! Again this year, I'm recruiting walkers for my team or simply asking for your support.  I know you hate to hear those pleading calls for more of your money, but I'm going to ask anyway - most of you know me well!  You see I have to.  As an insulin dependent diabetic myself, it is my obligation to do what I can to support every effort to find a cure for this disease which affects so many adults and children!  I know many of you see me deal with this disease everyday as I face it each time I put food in my mouth.  I follow my meals religiously with a shot of insulin along with several finger sticks a day to check my blood sugar.  It was only 4 years ago that I was diagnosed with diabetes, but your dollars are making a difference.  Within 2 years, they are expecting to be able to release insulin that can be inhaled which would eliminate the painful injections.  
-
-I know that you have been inundated with organizations seeking your support to fund their projects and this has been especially true this year, but I hope that you will consider JDF one of the few that you continue to support as I do.  Please consider joining my team or one of the many other Enron teams and help us find a cure for Diabetes!  An Enron JDF t-shirt will be given to each walker or sponsor who contributes $25.00 or more!  If $25.00 isn't in your budget, you can purchase a "JDF Shoe" for only $5.00 and it will be posted at the Big E Caf? on October 26th.  As always, your contributions are matched by Enron!  Thanks for your support and I hope to see you on the 28th!
-
-Lisa Sawyer
-
-	Todd, sounds good to me.  Iike that better than a formal presentation.  Thanks. Lynn
-
-Lynn,
-I don't think the discussion will be too formal.  I was thinking that you
-could introduce the topic by talking about the history and background and
-the situation it has put your pipeline(s) in. Our goal is get people to
-understand the root of the problem, get them to understand how different
-pipelines are affected by the problem depending on far they are from the
-supply. Then we could go around the room and ask people about their
-experiences with the problem and how they are dealing with it.  What do you
-think?
+Per Contract File
+CES - Southwest Gas Corporation  04/14/93 Master Purchase/Sale Interruptible 
+(will edit Global #96029146)
+&
+CES - Southwest Gas Corporation  12/01/94 Master Sale Firm   (created new 
+Global record to accommodate this K, #96037402)

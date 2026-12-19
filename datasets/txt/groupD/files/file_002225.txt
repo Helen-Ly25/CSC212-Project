@@ -1,76 +1,80 @@
-Critics claimed that power enables EnronOnline to "soak up liquidity" in the 
-marketplace, and in doing so give itself a tremendous advantage over its 
-competitors. With each trade, Enron gains a little bit more information about 
-its competitors' positions in the market. 
+Please let me know if you need anything else.
 
-"Over the long term I think the market will always correct itself," said 
-Altra's Coleman. "But in the short term, I think if any one player has enough 
-of a presence in any one market they can cause prices to move in one 
-direction or another." 
+Jim
 
-EnronOnline Director Bob Shults said the company is simply "providing a 
-service for our customers, particularly a bid and ask. But I don't think 
-Enron has the ability to move markets. We are just putting a bid and ask out 
-there, and if people want to buy at our prices, then fine. If people want to 
-sell at our prices, fine then sell it. I don't think we have the market 
-manipulation capability people suspect... We are not bigger than the 
-marketplace." 
+The Strategy Meeting previously scheduled for tomorrow, November 14, 2000, 
+has been cancelled.  If you have any questions, please feel free to call Kay 
+@ 713-853-0643.
 
-When asked specifically about historical data collected on those who use the 
-system, Shults denied the company studies the buying and selling patterns of 
-its competitors with an eye toward manipulation --- sort of the "Big Brother" 
-of the energy marketplace. 
+Thanks,
 
-"The historical information is not available," EnronOnline's Shults admitted. 
-"We just started calculating the indices and price reports... We are now 
-providing that information to the market so everyone else has that 
-information as well." He said Enron does not retain information about those 
-who use its system. 
+Dave
 
-Shults did, however, warn that the system will make the U.S. energy market 
-much more closely connected to the global marketplace in the future. With 
-increasing demand for LNG imports and rapid price discovery of worldwide 
-commodities on EnronOnline, for example, market activity in Africa and the 
-Far East could have a more immediate impact on domestic markets. 
+Jim, is there executive summaries for the following:
+ a) Eastern Interconnect investigation  by region;
+ and b) RTO's filings.
 
-Quoting analysis conducted by Forester Research Inc., Shults also predicted 
-electronic exchange revenues could grow from $500 billion this year to more 
-than $3 trillion in 2004-2005. 
-
-,Copyright 2000 Intelligence Press Inc. All rights reserved. The preceding 
-news report may not be republished or redistributed, in whole or in part, in 
-any form, without prior written consent of Intelligence Press, Inc.
- 
-Copyright ,2000 Intelligence Press Inc. All rights reserved.  
-
-Andy Zipper@ENRON
-09/13/2000 09:24 AM
-I think we should discuss our response to this.
-FYI
-
+Regards
+Delainey
 	
-	                           
 	
 
-EnronOnline Market Power Under Fire
+On 11/1/00, FERC Staff issued reports on its Investigation of Bulk Power 
+Markets in the Eastern Interconnection.  These reports were the result of a 
+Commission order earlier this summer.  Enron's Federal regulatory staff 
+(Christi, Charles Yeung, and Sarah Novosel) provided a great deal of 
+information for this investigation and Joe Hartsoe and Donna Fulton discussed 
+many of the problems with the grid with the new head of Staff, Scott Miller 
+(who recently joined FERC from PG&E Gen).    While the Commission is under no 
+obligation to take any of Staff's recommendations, the Commission typically 
+looks to Staff for guidance on transmission and market issues.  Importantly, 
+Staff concludes that the Commission should consider these options for the 
+Southeast and Midwest -- all of which Enron has been asking FERC to implement 
+for several years:
 
-The simmering pot of market concerns regarding the market power of 
-EnronOnline finally boiled over in public yesterday at Chicago's LDC Forum. A 
-representative from EnronOnline had to fend off verbal attacks from 
-competitors and from the audience, who criticized the system as giving Enron 
-the ability to manipulate prices and provide it with an unfair advantage over 
-competitors. 
+Reduce the advantages of network service over point to point service by 
+requiring that native load be served under the same tariff as other 
+transmission services to eliminate the current incentives that VIUs have to 
+favor their native load through the calculation of ATC and handling of 
+interconnection requests.
 
-Scott Coleman, an official at Altra Energy Technologies, said proprietary 
-systems like EnronOnline, and systems being developed by a consortium of 
-large market players, represent a danger to the health of the energy industry 
-because of their current or potential market power. Altrade operates its own 
-independent online exchange that is one of Enron's biggest electronic 
-competitors. It differs from EnonOnline in that various buyers and sellers 
-trade with each other with Altrade serving to clear the transactions. On 
-EnronOnline, Enron posts bid and asked prices and is a party in every 
-transaction. 
+While the Staff Hotline is used productively, the Commission can direct Staff 
+to conduct formal investigations into entities that have a pattern of 
+complaints.
 
-The proprietary EnronOnline trading system has been accused of market 
-manipulation mainly because of its tremendous growth since going live last 
-November and because of the market strength of its operator, Enron Corp.
+The Commission could require TPs to submit tariff provisions containing a pro 
+forma interconnection process specific to interconnection, rather than simply 
+relying on the Tennessee Power order that utilizes the OATT timelines and 
+procedures.
+
+Require TPs to retain real-time transmission data on market functions 
+pertaining to daily load, internal generation to meet that load, and imports 
+and exports.
+
+RTOs should submit the basis and methods for calculating ATC and TTC, as well 
+as standardized criteria for curtailment.  In addition, since even such 
+standardized criteria might not "get to the root of the problem" -- that 
+control area still control generation -- the Commission could require that 
+each RTO set a date certain by which it will create one control area.  
+Regardless of the implementation of these two options, the Commission could 
+standardize ATC and TTC methodology.
+
+Staff finds that while electricity is a commodity with market characteristics 
+similar to many other commodities, it is still viewed as "different," with a 
+reaction of price caps.  Staff encourages that basic decisions about the 
+regulatory model be made in order to complete the transition from a 
+traditional cost-of-service model to a model that uses markets to price the 
+commodity and services.  
+
+DETAILS  (Also, the reports contain good summaries of the generation, 
+transmission, state retail, federal reg. and other issues for the region):
+
+Midwest:  The Midwest is dominated by vertically integrated Transmission 
+Providers ("TPs") that control transmission, generation and load.  "As such, 
+they have weak economic incentives to provide access to transmission service 
+to third-parties and strong incentives to favor their own services."  Staff 
+received numerous complaints; however, due to the lack of information 
+available from TPs, Staff cannot conclude whether these are isolated 
+incidents or wide-spread.  At the very least, the complaints indicate a lack 
+of confidence in the bulk power market and the ability of market participants 
+to rely on transmission access, thus harming the liquidity of the market.

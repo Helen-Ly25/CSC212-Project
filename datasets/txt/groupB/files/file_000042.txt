@@ -1,74 +1,76 @@
-Each week, we'll summarize commodity trading activity, and provide an open 
-forum for discussion.  Your input is valuable, and we've limited this group 
-to our most experienced traders, and would appreciate regular participation.  
-Our first meeting will be Tuesday, January 16 at 4:00pm in EB3321.
+I got two numbers from Tammi De Paolis.  In her voice message she referred to 
+these numbers as meter numbers and then later as transfer point numbers so 
+I'm not sure which they are.  One number is 6562 and the other is 6068 
+(Public Serv. NC).
 
-T Jae,
+From this information can you determine whether these points are on the 
+Transco mainline or a lateral off the mainline?
 
-Please put this on my calendar and remind me beforehand if you would.  Thanks,
+Thanks
 
-Fletch
+Baby shower photo from last night.
 
-Vince J Kaminski
-01/12/2001 04:41 PM
-I would like to invite you to a meeting with Jeff Shankman on Tuesday
-January 16, 3:30 p.m.  at Jeff Shankman's office.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-We are meeting to plan the agenda for the Tiger Team, a group of about 20 
-Wharton School
-students visiting Enron.  A Wharton  tiger team works through a semester on a 
-special project, proposed by
-a corporation. The team sponsored by Enron works on project regarding the 
-impact of
-electronic trading on the energy markets. The semester long project will  
-result in a report that
-will be submitted to Enron for review and evaluation. I hope that  you will 
-find this report useful.
+I was going to send you a photo of your woman from the baby shower but I 
+can't load it from work.  I'll send it to you next week.
 
- We have invited our tiger team to visit Enron. The students will arrive on 
-Thursday, 
-January 18, and will spend Friday at Enron. I would appreciate if you could 
-find 30 minutes
-on Friday to talk to the students.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-The meeting with Jeff on Tuesday  should not last longer than 10-15 minutes.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-Vince
+dkinney@columbiaenergygroup.com on 07/27/2000 04:26:11 PM
+The attached file contains updated August FOM volumes for CES.  This file is 
+an
+update to the one sent on 7/26/00.   The changes are listed on the 'Comment'
+worksheet.   Please call me if you have questions, problems, etc.
 
-sorry, just got your e-mail...I actually don't have any in hand anyway.  
-thanks for your interest.
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
 
-fletch sturm
+ - Aug00_FOM_Req03.xls
 
-Thank you very much for doing that for me!
+hherzog@columbiaenergygroup.com on 08/01/2000 08:55:15 AM
+The attached file contains our daily volume requirements for 8/1and  the
+following day(s) as listed .    There are three  worksheets labelled as
+follows:
 
-Fletch
+'Total Reqs':  Contains the volumes that CES is requesting from Enron at each
+of the delivery points and dates indicated in the columns labelled "NOM".   
+The
+Enron schedulers will want to check this sheet to see how much gas is needed 
+at
+a specific point.   The AGL volumes are not timely and should be ignored until
+further notice.    CES schedulers note:  the attached file is archived on
+P:\Energy Ops\Enron\May_00\Daily\ *.xls, so you don't have to save a duplicate
+copy elsewhere on the network.
+'Daily Change' :  shows the change (increase +/decrease -) in the daily volume
+needed from Enron at the designated citygate delivery point relative to the
+supply volumes arranged previously with Enron prior to the current date.  For
+the current gas day, the change is an intra-day change and is calculated using
+the previous day's volume request for the current day (e.g., If the current 
+gas
+day is 3/28, then the change is computed with respect to the 3/27 request for
+3/28.  Note that this procedure assumes that the prior day supply change was 
+in
+fact effectuated).  For tomorrow's gas day and any subsequent ones shown, the
+change is computed as the latest Dth Nomination requirement less the
+First-of-the-month supply volume plus or minus any adjustments made since the
+first-of-the-month to the FOM supply for the (future) days shown.  (e.g., If
+today is 3/28, then the change for 3/29, 3/30, etc. is computed with respect 
+to
+the first-of-the-month volumes for those days adjusted for any additional
+purchases or sell-backs since the first-of-the-month thru 3/27.)   This sheet
+should be useful in determining prices for daily changes in gas volumes that 
+we
+take or turn back.   The column labelled "ENA Daily Swing +/- vs FOM volume'
+shows the absolute magnitude of the daily swings allowed by ENA at
+pre-specified prices.  Prices for Swing volumes exceeding these magnitudes or
+for swings at delivery points without pre-specified pricing must be 
+negotiated.
+'Comments':   Contains comments on selected items on various days.
 
-please put this on my calendar.  thanks,
-
-fletch
-
-Dave,
-
-John Lavorato would like me to get back with him regarding exactly why we 
-can't send out a pop-up window to advertise the new power products that we're 
-launching this week.  Could you call or e-mail back?  He basically said he 
-wants to do one, but I don't want to if it could crash all of EOL on our 
-behalf.  Let me know.  Thanks,
-
-Fletch
-
-TJ,
-
-We'll need another room.  These meetings are only for the MidWest traders.  
-The meeting with the guy from PJM is for the northeast group.
-
-Thanks,
-
-Fletch
-
-TJ,
-
-Please put this on my calendar.  Thanks,
-
-Fletch
+Hans Herzog
+ph: 703 561 6331
+fax: 703 561 7317

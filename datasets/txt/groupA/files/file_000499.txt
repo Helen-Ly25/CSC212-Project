@@ -1,78 +1,102 @@
-Sent at the request of Debra Perlingiere
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>252</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-   
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>253</OMNICalendarEntryID>
+        <OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Joanne Rozycki
-Senior Administrative Assistant
-
-Yes,  This looks to be a separate deal and mine was only a spot deal.  
-
-	
- See below. Should I proceed with this?
-
-Attached is a credit worksheet for the listed counterparty.  Kindly prepare a draft Enfolio Master Physical and forward to named contact.
-
- << File: Credo Petroleum Corp..xls >> 
-
-Thanks
-Rudwell. 
-x5-3596. 
-
-Gerald,
-
-This is the contract that Boeing requires for their suppliers.  Let me know what you think.
-
-Dave Fuller
-503-464-3732
-
- 
-
-Based on our discussions yesterday, attached are the BHP Confirm and GTC.  Please review and let me know if you have any questions.  We still need to input the Delivery Point information.
-
-  
-
-Bill,  The contract itself does not have a confidentiality clause, but per Jeff Stone's email, Gulf does consider the contract proprietary information and does not want this info voluntarily disclosed at this time.  I forwarded the email to you earlier.
-
-Concerning the emails etc., as I mentioned before, ECS has a copy of a Confidentiality Agreement that we executed by Gulf,  initialed by me as ECS attorney, but not signed by an officer of ECS.  Our business guys think we executed this agreement.  This CA would cover all information exchanged between Gulf and ECS.  I have asked Russell Badder's to check with Gulf to obtain an executed copy.  Nothing in the CA agreements prohibit me from disclosing the CA. So we could potentially provide the copy of the CA we have to John.  Obviously the correspondence between ECS and Gulf contains the commerical terms of our power deal as we negotiated with Gulf.  Given Jeff's email and the CA copy I have in hand, I would not want to disclose the emails and memo's without Gulf's explicit permission.  Let me know if you have any ideas on the best way to approach this with WFLA.
-
-Gerald,
-
-Where are we in the process of gathering e-mails and other discovery that may be responsive to WFLA's request? Also, can I tell John Haswell that our contract with Gulf does contain a confidentiality clause? We discussed this but I can't remember if we agreed that I could disclose it.
-
-Bill
-
-Katz, Kutter Haigler, Alderman, Bryant & Yon et al
-106 East College Avenue, Suite 1200
-Tallahassee, FL  32301
-(850) 224-9634
-www.katzlaw.com
-_______________________________________
-
-This transmission is intended to be delivered only to the named addressee(s) and may contain information that is confidential, proprietary, attorney work-product or attorney-client privileged.  If this information is received by anyone other than the named addressee(s), the recipient should immediately notify the sender by E-MAIL and by telephone (850) 224-9634 and obtain instructions as to the disposal of the transmitted material.  In no event shall this material be read, used, copied, reproduced, stored or retained by anyone other than the named addressee(s), except with the express consent of the sender or the named addressee(s).  Thank you.
-
-Chris,  I am fine with his revision if you are OK with the terms.
-
-I'll call you later today about this.  I'm travelling to West Texas for the day.
-
-Chris
-
-Chris, 
-Sorry I missed your call. 
-
-Enron's need for protection of classified information furnished verbally is accepted. However, such information needs to be identified. Changed CA accordingly.
-
-Hank 
-
-Hank, 
-
-Made a couple of minor changes to the CA that incorporated yours. 
-Please review and we will get you execution copies. 
-
->  <<Enron Confid--Ormat11A.DOC>> 
-> 
-Thanks, 
-Chris Hilgert 
-Enron Compression Services 
-Work: 713-853-7350 
-Cell:   713-857-2479 
-www.enron.com/compression
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>254</OMNICalendarEntryID>
+        <OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

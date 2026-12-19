@@ -1,79 +1,108 @@
-le=20
-is concluded in Q2 2001.  After the sale of HPL, this team will build a Tex=
-as=20
-gas business without ownership of the HPL assets. =20
-Financial =01) this group will continue to be managed by John Arnold with n=
-o=20
-significant changes.
-Derivatives =01) this group, lead by Fred Lagrasta, will offer derivative a=
-nd=20
-financial mid-market products and services to the natural gas market=20
-specifically targeting CFO=01,s and treasury departments.  Fred will contin=
-ue to=20
-maintain certain existing mid-market accounts with a number of producer and=
-=20
-industrial accounts where relationships are well formed. Otherwise,=20
-mid-market coverage will gravitate to the regions. The New York office gas=
-=20
-marketing efforts will continue to be managed by Fred.
-Upstream Products =01) this group, lead by Jean Mrha, will develop several=
-=20
-distinct product offerings for the upstream segment of the gas market.  Thi=
-s=20
-group will develop and market the product in conjunction with the regions.=
-=20
-This is consistent with our desire to have a broader product offering and=
-=20
-greater market penetration in the upstream segment.  These products include=
-=20
-producer outsourcing, similar to our successful Petro-Canada and Suncor=20
-relationships in Canada, physical storage re-engineering, compressor=20
-services, wellhead liquidity products and offshore asset and capital=20
-products.  In addition, Jean will manage our Bridgeline joint venture with=
-=20
-Texaco. =20
-Gas Structuring =01) this group will be lead by Ed McMichael, reporting to =
-Frank=20
-Vickers, will provide structuring and deal support to all the gas teams.
-Gas Fundamentals =01) this group will be lead by Chris Gaskill, reporting t=
-o=20
-Hunter Shively, will provide fundamentals to all the gas teams.   =20
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>83</OMNICalendarEntryID>
+        <OMNICreatedDate>7/18/2000 9:48:31 AM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 02:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 03:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 03:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 02:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/18/2000 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject>Lloyd Will - PRC - EB3109F</OMNISubject>
+        <OMNIStartDate>07/20/2000 02:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 02:30:00 PM-07/20/2000 03:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/18/2000 09:50:05 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Julie Gomez will continue to support the gas floor through several identifi=
-ed=20
-projects including long-term supply/demand analysis and, natural gas=20
-transportation capacity trading opportunities.
-=20
-There is an expectation of some customer overlap between the gas and power=
-=20
-groups; for example, the combination utilities and the IPP=01,s.  The teams=
- will=20
-coordinate with regard to the combination utilities like Con. Edison or=20
-PG&E.  With regard to the IPP=01,s, to the extent that the product offering=
-=20
-involves an underlying power position, the power teams will manage. We have=
-=20
-asked Janet Dietrich to coordinate such overlaps between the two=20
-organizations in Houston.=20
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>84</OMNICalendarEntryID>
+        <OMNICreatedDate>7/14/2000 3:37:29 PM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 03:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 03:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 03:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNICalendarDateTime>07/20/2000 03:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/20/2000 03:00:00 PM</OMNIReminderTime>
+        <OMNIStartDate>07/20/2000 03:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 03:00:00 PM-07/20/2000 03:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNISubject>Jeff King - PRC Mtg. (3109F)</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Felicia Doan/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/14/2000 03:38:04 PM;07/14/2000 03:38:04 PM;07/17/2000 04:40:21 PM;07/17/2000 04:40:21 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-e) Technical/Restructuring - In the effort to consolidate and centralize ou=
-r=20
-technical resources (engineering, development, operations, pipeline) to=20
-ensure that this skill base is available to all ENA groups and utilized=20
-productively across the organization, Brian Redmond will form and manage th=
-e=20
-Technical Services Group.  This group will manage ENA=01,s technical risks =
-and=20
-will provide, on a cost basis, technical services for the entire ENA=20
-organization. This group will manage the interface with EE&CC and OEC.  In=
-=20
-addition, the Restructuring Group, currently managed by Dick Lydecker, will=
-=20
-report to Brian Redmond.  This group is currently monetizing a large portio=
-n=20
-of the merchant investment portfolio given our current strategies.  This=20
-group will have continuing responsibility to manage troubled commodity and=
-=20
-capital transactions that need considerable time and attention to manage ri=
-sk=20
-and monetize.=20
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>85</OMNICalendarEntryID>
+        <OMNICreatedDate>7/17/2000 4:36:02 PM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 03:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 04:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 04:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 03:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/17/2000 04:45:00 PM</OMNIReminderTime>
+        <OMNISubject>Rogers Herndon - PRC - EB3109F</OMNISubject>
+        <OMNIStartDate>07/20/2000 03:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 03:30:00 PM-07/20/2000 04:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/17/2000 04:38:16 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

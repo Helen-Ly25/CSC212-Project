@@ -1,89 +1,77 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>391</OMNICalendarEntryID>
-        <OMNICreatedDate>1/11/2001 6:55:31 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNICalendarDateTime>02/01/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>02/01/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>02/01/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/11/2001 06:55:37 AM;01/11/2001 06:55:37 AM;01/11/2001 06:55:37 AM;01/11/2001 06:55:37 AM;01/11/2001 06:55:37 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Sacramento, California, July 13 (Bloomberg) -- California regulators won't 
+need to raise electricity prices for consumers to cover a planned $13.4 
+billion bond sale, said a spokesman for the agency that buys power on behalf 
+of the state's utilities. 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>392</OMNICalendarEntryID>
-        <OMNICreatedDate>1/29/2001 1:20:07 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Delainey/Lavorato Mtg. rm 30c2</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/02/2001 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/02/2001 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/02/2001 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>02/02/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/02/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNIOriginalDateTime>02/02/2001 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+The California Department of Water Resources, which has spent more than $7.7 
+billion on power this year, is expected to recommend a rate increase of as 
+much as 25 percent, Dow Jones reported today, citing three unnamed members of 
+the state's Public Utilities Commission. Oscar Hidalgo, a spokesman for the 
+agency, said no rate increase is expected. 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>393</OMNICalendarEntryID>
-        <OMNICreatedDate>1/25/2001 10:07:47 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIOriginalDateTime>01/29/2001 03:00:00 PM</OMNIOriginalDateTime>
-        <OMNICalendarDateTime>02/05/2001 01:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>02/05/2001 01:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>02/05/2001 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/05/2001 02:00:00 PM</OMNI$NoPurge>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>01/31/2001 02:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Interview Kenneth Bean for M. Dobler rm 3125</OMNISubject>
-        <OMNIStartDate>02/05/2001 01:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>02/05/2001 01:30:00 PM-02/05/2001 02:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/25/2001 10:09:16 AM;01/26/2001 08:43:24 AM;01/26/2001 08:47:05 AM;01/29/2001 12:35:26 PM;01/31/2001 10:17:36 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+``Our folks are stunned by this revelation because it is nowhere near what 
+our numbers show,'' Hidalgo said. ``In fact our numbers show that there is no 
+need for any increase beyond what's already been done.'' 
+
+The Department of Water Resources will submit a report to the California 
+Public Utilities Commission today or Monday with the state's revenue 
+requirements for repaying a planned $13.4 billion bond sale, Hidalgo said. 
+The bonds are to be repaid by customers of utilities owned by PG&E Corp., 
+Edison International and Sempra Energy. 
+
+The bond sales, the largest municipal offering in U.S. history, are scheduled 
+to begin in September. Governor Gray Davis has said repeatedly that he 
+believes the bonds can be repaid without further rate increases. His position 
+hasn't changed, spokesman Steve Maviglio said today. 
+
+Previous Increases 
+
+In March, the PUC voted to boost rates by 3 cents a kilowatt- hour at the 
+state's two largest utilities. Rates at PG&E's Pacific Gas & Electric, the 
+largest California utility, would rise by as much as 36 percent and Southern 
+California Edison rates would rise by as much as 27 percent, the PUC said at 
+the time. 
+
+The average consumer-price increase would be 30 percent, the PUC said. The 
+increase, the second this year, was intended to help the state pay for power 
+purchases. The PUC voted in January to raise rates about 10 percent. 
+
+California Treasurer Philip Angelides has said that the bonds will let the 
+state cushion the immediate rate impact on residents and businesses by 
+spreading power costs over time. The debt will be repaid over 15 years. 
+
+Investors have said they can't predict how the bonds will be received without 
+knowing how much cushion is built into the revenue pledge backing the debt. 
+
+Legislation that paved the way for the bonds allows the state to raise 
+electricity rates as needed to cover debt repayment. That pledge, typical for 
+revenue bonds, usually entails a promise to raise a specific level of money 
+annually to cover interest and principal payments on the debt and provide an 
+added cushion. 
+
+That formula, known as a debt service coverage ratio, must result in 
+investment-grade ratings for California's power bonds, according to the 
+legislation. Investors want assurance that an issuer will raise rates to 
+maintain the promised cushion, even if increases aren't needed at the time of 
+the bond sale. 
+
+Barry, et al:
+
+FYI.  Some initial info I got from our outside council regarding utility 
+authority to engage in financial risk management tools.  More info to follow 
+as we get it.  If you have quesitons, comments, or suggestions for additional 
+research needed, just holler. Please forward to others who might need it.
+
+Best,
+Jeff
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++
+
+Electric:  SCE, PG&E and SDG&E are all authorized to enter into bilateral
+forward transactions with non-ISO or PX parties.  D.00-08-023 and
+D.00-09-075.  These transactions are limited to contracts which must expire
+on or before 12-31-05.  Initial contracts are subject to a blanket
+reasonableness test (if less than 5% above cost of non-forward cost of
+portfolio=deemed reasonable)  but contracts after 12-31-02 will be subject
+to a CPUC preapproval process.

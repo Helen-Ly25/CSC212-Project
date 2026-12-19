@@ -1,75 +1,78 @@
-Zimin Lu
-05/02/2001 11:29 AM
-Tai Woo,
+In addition, I have asked my commercial teams to prepare regional business 
+plans by July 12. A primary component of these plans will be
+identification of major new business initiatives by sub-region. Tammy 
+Shepperd asked me to provide you with an initial report this week. I 
+don't want to provide you with something "half-baked".  Is it acceptable to 
+allow my commercial teams to complete their plans then provide
+you with our suggested initiatives by July 13 ? 
 
-Here are the c-codes for the CrudeAPO.  'Sig' is the spot
-volatility meaning the price volatility within the delivery period. 
-You should consult  with Pavel for the definition of this "extra" parameters.   We 
-would like to see the Position Monitor once you get it running.
-We might have some additional suggestions.
+Finally, I have provided Tammy with reports on 1st/2nd quarter completed 
+transactions plus a deal flow "hot list" .
 
-Paulo,
+Sorry for being verbose. Please advise. 
 
-Why don't we have a documentation on CrudeAPO you worked on ?
-I can not find it in Exotica help file.   Please supply that to Tai, thanks.
+Thanks,     Ed
 
-     
+Guys, what is the contingency plan to manage these outages in the event we 
+can't manage this as effectively in future situations?
 
-This morning, Zimin told me that Pavel is using a special model in evaluating his Asian option portfolio. 
-He asked me to talk to you in order to access to the code so that I can see the difference made to the model.
+Regards
+Delainey
+David W Delainey
+06/29/2000 12:25 PM
+Guys, your teams did a great job managing a very difficult situation with 
+very few material effects to the organization.  It is noticed and appreciated 
+please pass on to your organization if you feel appropriate.
 
-As I cannot find the doc. describing this model, please tell me what that new input parameter 'Sig' is.
+Regards
+Delainey
 
-Thanks,
+Guys, your teams did a great job managing a very difficult situation with 
+very few material effects to the organization.  It is noticed and appreciated 
+please pass on to your organization if you feel appropriate.
 
-<Embedded StdOleLink>
-<Embedded StdOleLink>
-<Embedded StdOleLink>
+Regards
+Delainey
 
-Stinson,
+Guys, good job with the California issues - we didn't get everything but we 
+managed the position in a very effective manner.
 
-Let's talk about it. It seems like an open personality clash developing 
-for the first time in the history of the group.
+Jim, given our view to support the growth of the ISO structures as a 
+necessary evil and given the socio-political leaning of these entities, 
+should we be more actively or aggressively supporting or nominating directors 
+on these boards?
 
-Vince
+Jim/Rick, we need a full court press on this NEPool ICAP issue - Allegretti 
+is putting plan in place.
 
-Zimin Lu
-05/02/2001 01:41 PM
-Our convention is whoever finalizes the model should write the documentation.  It does not make sense
-to write one when changes are anticipated.  You have been working on this almost a year, it never 
-strikes you that we need a documentation ? 
+Regards
+Delainey
 
-I created Exotica.xll, does that also give you an excuse not working on Exotica documentation ?   
+Nella, sorry to see you go; however, best of luck in all your future 
+endeavours.
 
-Zimin 
+Regards
+Delainey
+	
+	
 
-Paulo Issler
-05/02/2001 11:52 AM
-I am surprised that we do not have the documentation ready.
-I can make that for you. It is not there because you did not put that together by the time it was created and all the changes I have made did not required changes on the functionality.
-Paulo Issler
- 
+It is with great regret that I announce that Nella has resigned from Enron 
+Canada effective July 14th.  Nella has been with Enron Canada for 61/2 years, 
+including many of the formative years.  
 
-Zimin Lu
-05/02/2001 11:29 AM
-Tai Woo,
+Nella has been an extraordinarily valuable asset to Enron Canada and she will 
+be greatly missed.  Frankly, for all Nella has done for Enron Canada, and the 
+dedication, commitment and sincerity with which she has done it, she cannot 
+be replaced.  Nella has been instrumental in the development and ongoing 
+maintenance and administration of our contracting forms, precedent systems, 
+confirmation letters, contracting files, contract diarization and data base 
+systems,  and has had significant input on the development and/or 
+implementation of key corporate and managerial policies and controls.  
 
-Here are the c-codes for the CrudeAPO.  'Sig' is the spot
-volatility meaning the price volatility within the delivery period. 
-You should consult  with Pavel for the definition of this "extra" parameters.   We 
-would like to see the Position Monitor once you get it running.
-We might have some additional suggestions.
-
-Paulo,
-
-Why don't we have a documentation on CrudeAPO you worked on ?
-I can not find it in Exotica help file.   Please supply that to Tai, thanks.
-
-     
-
-This morning, Zimin told me that Pavel is using a special model in evaluating his Asian option portfolio. 
-He asked me to talk to you in order to access to the code so that I can see the difference made to the model.
-
-As I cannot find the doc. describing this model, please tell me what that new input parameter 'Sig' is.
-
-Thanks,
+More importantly, Nella always appreciated that, because of the nature of our 
+business, our core assets are our contractual rights, and with much personal 
+commitment, and often at much personal expense, Nella always endeavored to 
+ensure that things not only got done, but that they got done properly and 
+punctually.  I know that Linda, Greg, Mark and I (and many of you) will 
+discover aspects of our jobs which we did not know existed because they were 
+so capably and quietly looked after by Nella.

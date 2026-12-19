@@ -1,75 +1,76 @@
-c) facts of the case, as we know them:
+- ctc.doc
 
-common carrier ship carrying the generator supposedly arrived in port of 
-houston approx. 14jul00.  i.e., that was the ship's estimated time of arrival 
-(eta).
-westinghouse is claiming that delivery occurred on or about 23jul00.
-enron representative (frank cervenka) went to CTSS (i.e., the westinghouse 
-facility here in houston) on friday, 21jul00 to inspect the combustion 
-turbine.  during that inspection, westinghouse employees informed him that 
-the generator had salt water damage at the port.  as a result, the following 
-monday, 24jul00, he visited the port of houston with the siemens-westinghouse 
-insurance adjustor and saw the damaged generator.  note - this was just a 
-cursory visit to verify that in fact the unit had been damaged.  the full 
-extent of the damage and impact on the project was not known at that time - 
-e.g., repair or replace were still viable options.
-enron received formal notification (faxed letter) of the damaged generator on 
-approx. 18aug00.
-enron has already made progress payments to siemens-westinghouse in the 
-amount of 95% of the contract value of the gas turbine and generator.
-DDP, per incoterms 1990, means delivered duty paid.
-Westinghouse, despite 2 prior requests from enron, has not provided copies of 
-the customs clearance documentation.  i.e., we don't know the exact date that 
-the generator cleared customs, or if it cleared customs.
-title means ownership, but does not imply either risk of loss or care, 
-custody, and control.  with title comes both ownership and the responsibility 
-for payment of taxes.
+Any idea where EES is on this this am - I'm meeting w Mark H now to discuss.
 
-d) info not known by enron:
+	"JOHN G KLAUBERG" <JKLAUBER@LLGM.COM>
+	01/16/2001 10:53 PM
+		 
+Vicki & Elizabeth:  here is a short draft of a proposed Assignment Agreement 
+for the existing accrued, but not yet paid, amount of the Negative CTC 
+Receivable (but not any future amounts).  There are a few items in brackets 
+that we need to discuss.  Also, we should talk about the "consideration" 
+issue for the transfer.  Also, we sent out earlier tonight a draft of a 
+proposed Settlement Agreement on the MEGA transaction.  I subsequently 
+received an e-mail from Shari that she had sent that on to MEGA.  The one 
+item in particular that we should dsicuss there is which way the "true up" 
+payments will need to move, based upon the different values of the 
+transactions involved.  Please call me if you have any questions.  John
 
-when did ship come into port?
-when did damage to generator occur?
-when, or if, u.s. customs duties were paid?
+"This e-mail, including attachments, contains information that is 
+confidential and it may be protected by the attorney/client or other 
+privileges.  This e-mail, including attachments, constitutes non-public 
+information intended to be conveyed only to the designated recipient(s).  If 
+you are not an intended recipient, please delete this e-mail, including 
+attachments and notify me by return mail, e-mail or by phone at 212 
+424-8125.  The unauthorized use, dissemination, distribution or reproduction 
+of the e-mail, including attachments, is prohibited and may be unlawful.
 
-f) info known by enron:
+John Klauberg
+LeBoeuf, Lamb, Greene & MacRae, L.L.P.
+212 424-8125
+jklauber@llgm.com
 
-generator is a total loss, as determined by westinghouse.
-per section 10.2.3 of contract, enron was not given the formal opportunity to 
-inspect the damaged generator until a month after it arrived in port.  as 
-recalled by matt tezyk, westinghouse was then advised by enron in writing 
-that the generator was rejected and that delivery had not occurred.  
-(author's note - matt to find cc of that letter).
+ - ctc.doc
 
-g) enron's assertions are that:
+	Steve C Hall
+	01/19/2001 02:37 PM
+		 
+Please forward to anyone else who needs to see this.
+D Brett Hunsucker
+01/19/2001 10:59 AM
+FYI
 
-DDP was not satisfied.  i.e., delivery of the generator did not occur in 
-accordance with the terms of the contract.
-title (i.e., ownership) remains with siemens-westinghouse.
-risk of loss remains with siemens-westinghouse.
+	Lisa Mellencamp
+	01/22/2001 10:52 AM
+		
+i thought ceg was out for regulatory issues??
+Lisa J. Mellencamp
+	"Meier, Peter" <peter.meier@neg.pge.com>
+	01/22/2001 10:49 AM
+		 
+Per my voice mail, in addition to other changes we are discussing, I would
+like to modify PG&E Affiliate and Enron Afiliate to mean affiliates who are
+party to an Underlying Master Agreement, and expressly recognize that PG&E
+Gas Transmission, Northwest Corporation is not a PG&E Affiliate.  These
+additions are shown blacklined in the first attachment to this e-mail. Also,
+add to signature block of the Netting Agreement and to the coverage of the
+Guarantee our affiliate CEG Energy Options Inc.   Thanks, Peter
 
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+cell phone 301-502-1715
 
-john - plz assess the copy of the contract provided to you this afternoon 
-under separate cover.  we request a legal opinion as to whether delivery, in 
-accordance with the contract, of the CT-Unit occurred or not.  plz call with 
-any questions.  regards.  scott.
+Attached is the revised netting agreement based upon certain PGE comments.
 
-Here's a couple of clauses from some other contracts:
+(See attached file: PG&E MASTER NETTING AGREEMENT 1-20COOKRED.DOC)(See
+attached file: PG&E Master Netting Agreement 1-20cook.doc)
 
-From ABB contract:
-
-Maximum Liability.  Seller=01,s maximum aggregate liability for claims by=
-=20
-Purchaser arising out of Seller=01,s performance of this Agreement whether=
-=20
-arising from tort (including negligence), breach of contract or any other=
-=20
-cause of action is limited to one hundred percent (100%) of the Purchase=20
-Amount; provided, however, that the foregoing limitation of liability of=20
-Seller shall not apply to the following:=20
-
-(i) under Article XX (Indemnification);
-
-(ii) under Article XXIV (Liens and Claims);
-
-(iii) Section 3.8(a) and 3.8(b), (Compliance with Governmental Rules);
+Cordially,
+Mary Cook
+PG&E National Energy Group and any other
+company referenced herein that uses the PG&E name or
+logo are not the same company as Pacific Gas and
+Electric Company, the regulated California utility.  Neither
+PG&E National Energy Group nor these other
+referenced companies are regulated by the California Public
+Utilities Commission.  Customers of Pacific Gas and Electric Company
+do not have to buy products from these companies in order
+to continue to receive quality regulated services from the utility.

@@ -1,76 +1,74 @@
-OEX Close                        616.5    622.12    616.21
+4.     No Automatic Termination for a Bankruptcy Event -- in the PGE/SCE 
+situation, it should be the non-defaulting party's (Enron in this case) 
+option to terminate rather than an automatic termination on "inability to pay 
+debts as they become due".
 
-Underlying Support  (595-610)      1.0       1.1       1.2
-                    (605-610)       .9        .9       1.0
-                    (595-600)      1.0       1.7       1.9
+Let me know if you have any other proposed changes to our trading contracts 
+or entities through which we conduct our trading.  I believe these changes 
+will (i) improve efficiency, (ii) reduce risks, (iii) develop the opportunity 
+to do more business with certain counterparties and (iv) substantially 
+improve Enron's position in the next California type market.  The long range 
+goal is to conduct as much as possible of the trading business through a 
+single entity and a single or limited number of standardized agreements.
 
-Average ratings:
-Resistance levels 2.0 / Support .5
+Louise:
 
-What the Pinnacle Index is telling us:
-Overhead sentiment resistance is Moderately weak at the
-OEX 620/635 level while the underlying support is moderately weak.
+Is Enron ready for this?  I think it is a good suggestion for the most 
+significant deals.  It is really positive in that it would force dealmakers 
+to pay more attention to what the contracts provide.  I am not sure it makes 
+sense to follow this procedure for every deal that is dashed.  Let's talk 
+about what are the objectives.  Great question! 
 
-Put/Call Ratio                  Friday     Tues     Thurs
-Strike/Contracts                (1/15)     (1/17)   (1/19)
-Peak Open Interest (OEX)
-                     Friday         Tues           Thurs
-Strike/Contracts     (1/15)         (1/17)         (1/21)
-Put/Call Ratio       .97            .84            .96
+Mark
 
-Volatility Index (VIX)
-January 15, 1999                        29.75
-January 19, 1999                        31.42
-January 21, 1999                        31.42
+	Louise Kitchen
+	03/28/2001 04:27 PM
+		 
+Response?
+Louise Kitchen
+03/21/2001 12:35 PM
+We have spoken about this before, the issue is that Enron Americas has no 
+approval mechanism for contracts. Neither does any other group but that is 
+not my problem.  I have spent too much time reading DASH forms which really 
+do not provide full authorization.
 
-Investors Intelligence Survey
-January 21, 1999                      60.0        30.0   *
+There are two suggestions that I would like to be implemented:
 
-Great Expectations - By Pinnacle Capital Advisors
-******************
-Thursday, January 21, 1999
+(i) DASH forms need to include all of the contracts which are to be signed 
+under the deal.  So if a DASH is signed then this authorizes all of the 
+contracts to be signed in the deal.  Any contracts which are not included 
+need to go through the process outlined below.
 
-The Power of Sentiment Analysis
+(ii) All contracts need a Contract Approval Form attached and Enron's legal 
+team cannot initial any contract until this form has been completed (ie 
+signed) by the following Enron staff.
 
-On Tuesday (1/19), we provided a closer sentiment analysis on
-companies reporting earnings this week and alerted subscribers
-that several companies revealed excessive optimism as reflected
-by our Pinnacle Index.  It's worth taking a minute and looking
-at how each of the following stock's reacted after they released
-their numbers.  All the companies gapped down or sold off
-precipitously even though many reported favorable news.  The
-bottom line:  It's all about expectations.  Pinnacle Capital
-Advisors will be providing another analysis this weekend.
+Trader/Originator ________________________________
+Head of Group (VP or above)______________________
+Credit__________________________________________
+Legal__________________________________________
+Tech Services (where applicable)__________________
+Commercial Support (where applicable)_____________
 
-Reporting                            Estimated   Pinnacle
-Date       Company                         EPS      Index
-Hardware:
-1/21 SUNW  Sun Microsystems, Inc.         0.66       10.6
-1/21 IOM   Iomega Corp.                   0.05        8.3
-1/20 QNTM  Quantum Corp.                  0.24        6.2
-1/19 WDC   Western Digital Corp.         -1.01        5.4
+A database of all completed contracts on behalf of Enron Americas needs to be 
+maintained by Legal.
 
-Software:
-1/19 CTXS  Citrix Systems Inc             0.49       15.1
-1/20 CHKPE Check Point Software           0.47       13.0
-1/19 CPWR  Compuware Corp.                0.45       11.6
+Thoughts please?
 
-Semiconductor:
-1/19 XLNX  Xilinx                         0.40       13.2
-1/20 CRUS  Cirrus Logic                   0.04        6.6
-1/20 TXN   Texas Instruments              0.54        6.5
-1/21 LSCC  Lattice Semiconductor Corp     0.43        9.9
+I will call Mark Golden to respond in a few days.  I don't think this is 
+entirely negative for us.  We can use it to get the products we want.
 
-Networking:
-1/19 FORE  FORE Systems                   0.10        9.5
-1/19 QCOM  Qualcom Inc.                   0.59        8.7
-1/19 ASND  Ascend Communications          0.31        5.3
-1/21 LU    Lucent Technologies            1.00        4.5
-1/19 NVLS  Novellus Systems               0.23        3.0
-1/19 NETA  Network Associates             0.46        1.3
+Mark
 
-Internet:
-1/19 ONSL  Onsale Inc                    -0.16        7.0
-1/20 SPYG  SpyGlass Inc.                 -0.15        5.2
-1/21 XCIT  Excite Inc.                    0.04        5.0
-1/20 ATHM  At Home Corporation           -0.06        4.4
+Add my name as a person to contact.  Mark
+
+	Elizabeth Sager
+	03/29/2001 11:16 AM
+		 
+Mark
+
+Here is a draft of the memo I prepared to explain the Negative CTC assignment 
+issue.  Please review and let me know if this appropriate and I have included 
+the correct individuals on the distribution list.
+
+Thanks for you help.

@@ -1,107 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>528</OMNICalendarEntryID>
-        <OMNICreatedDate>4/20/2001 10:37:20 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/23/2001 10:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/23/2001 10:30:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/23/2001 10:30:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/23/2001 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>04/20/2001 10:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Kim Melodick (your office)</OMNISubject>
-        <OMNIStartDate>04/23/2001 10:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>04/23/2001 10:00:00 AM-04/23/2001 10:30:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>04/20/2001 10:37:39 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+The EEI creep was evident when Mike Small after himself, personally,  takin=
+g credit for drafting Enron's market disruption language (he said it was ve=
+ry time consuming to draft) proceeded to be challenged by all the EEI membe=
+rs who the day before had sat around the table for 2 productive hours chall=
+enging certain concepts that Enron originally proposed (as a result we will=
+ be modifying our language soon since some good issues were raised).  After=
+ hearing the new issues Mike threw up his arms and asked that we propose ne=
+w language.  Afterwards, I spoke with Mike, sorry Clyde, and proposed to me=
+et with him to discuss the possibility of bringing the groups together, usi=
+ng the absurdity of the market disruption language discussion as good evide=
+nce of what we could achieve together.  He said theoretically that might be=
+ able to happen but he never saw it happening.  I asked why.  He said too p=
+ainful.  What pain.  He said Shari Stack.  I said one bad day in Newport.  =
+He stopped talking.  He did ask if we wouldn't sit down with him and tell h=
+im line by line why we don't like the WSPP. , I think this meager offer is =
+something we can't miss so ....  Maybe, at this meeting, Clyde and others c=
+an begin the writing of a world of one, a world where Clyde can make yet an=
+other name for himself.=20
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>529</OMNICalendarEntryID>
-        <OMNICreatedDate>4/20/2001 9:03:08 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/23/2001 11:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/23/2001 12:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/23/2001 12:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/23/2001 11:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>04/20/2001 09:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Duran & Baughman reg Mkt. (your office)</OMNISubject>
-        <OMNIStartDate>04/23/2001 11:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>04/23/2001 11:30:00 AM-04/23/2001 12:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>04/20/2001 09:04:47 AM;04/20/2001 09:04:48 AM;04/23/2001 11:12:22 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Elizabeth Sager
+713-853-6349
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>530</OMNICalendarEntryID>
-        <OMNICreatedDate>4/23/2001 7:42:25 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/23/2001 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/23/2001 01:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/23/2001 01:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/23/2001 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>04/23/2001 07:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Todd Busby (your office)</OMNISubject>
-        <OMNIStartDate>04/23/2001 01:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>04/23/2001 01:00:00 PM-04/23/2001 01:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>04/23/2001 07:43:00 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+The clincher will be Clyde recommending a two-week conference at Club Med i=
+n Jamaica to draft a "transition plan" for the WSPP.
+
+Elizabeth,=20
+
+More changes, all made as the slouching hound  creeps forward shamelessly, =
+in its perverse sickness,   looking more and more like what they dread the =
+most:  the EEI.  I remember as a kid, there would be things that my older b=
+rother would do that I would secretly envy and want to copy, but his scorn =
+kept me from doing it.  But slowly, secretly, over time, I would copy him a=
+nyway and at the critical moment of being caught, just act like I had no id=
+ea what the hell he was talking about, that I had always done things this w=
+ay.  This is what is going on with the WSPP.  They shamelessly creep toward=
+ being more and more like the EEI, all the while feigning unique identity. =
+ At some point we have to have somebody stand up and advocate merger.  I wa=
+nt to be that person that history calls to make that speech.  I want Clyde =
+Durham to rise from his chair in one of those hideous hotel conference room=
+s with the sliding panel walls, the brown  carpet, the plastic podium with =
+that hated overhead projector and big white screen,  I want to rise up in t=
+hat setting in front of all those contract administration nerds and passion=
+ately argue for merger!  Please let me move in this direction!  I want it t=
+o be on my resume that I was the catalyst for the death of the WSPP by merg=
+er.    ----cgy =20
+
+fyi
+Elizabeth Sager
+713-853-6349
+
+Enclosed is a summary of the August 10, 2001 WSPP Contracting Committee mee=
+ting.
+
+ - WSPP CONTRACTING COMMITTEE.doc << File: WSPP CONTRACTING COMMITTEE.doc >=
+>
+
+Elizabeth Sager
+713-853-6349
+
+For our call this afternoon.  This is very helpful.  I ta slo sounds compli=
+cated, but I think you will se that absent a perfect world, Robert is sugge=
+sting only minor changes to the set-off clause previuosly circulated by Mar=
+k for EWS trading contracts.  Roberts has also attached more fully develope=
+d provisions for both triangular set-off and for square set-off (which woul=
+d be applicable under the Master Netting and Collateral Contract) which add=
+ress the issues of mutuality, privity and consideration in greater detail.
+
+  Further to our conversations yesterday and today, I attach the following:
+
+1.  Memorandum of Square Set-Off Combinations;
+2.  Memorandum of Triangular Set-Off Combinations;
+3.  Mandatory Set-Off Language for EWS Trading Contracts -  Revision #1, bl=
+acklined to the version forwarded by Mark Haedicke;
+4.  Clean copy of attachment 3;
+5.  Revised Triangular Set Off Provisions; and
+6.  Square Set-Off Provision

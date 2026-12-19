@@ -1,75 +1,74 @@
-Celeste,
+There are four deals on the no report that look like they sould be 
+confirmed.  Can you take a look at them and check to see why they are coded 
+not to be confirmed?
 
-It seems that the process lasted too long for some students
-and only Kim Whitsel is interested in the internship at this point.
+#533919
+#533931
+#533932
+#533934
 
-Her resume has been forwarded to you.
-I am enclosing it just in case.
-Thanks for your help.
+I guess you have seen the email that shows what your computer looks like when 
+you work in (or apparently near) California?  You open it and the screen 
+starts moving around.
 
-Vince
+Stay well!
 
-FAP <FAP@management.wharton.upenn.edu> on 02/23/2001 02:28:48 PM
-Vince:
+This has been changed. 
 
-Thank you to you, Ken and Christie for coming to campus for the Enron Tiger
-Team Mid-Project review.  The students are working hard and appreciate your
-insight and suggestions to the project.  Thank you for your support of the
-Wharton School.
+Evelyn Metoyer@ENRON
+03/01/2001 07:09 AM
+Can you change the time zone to PPT so that the strips accurately splits the 
+zime change for April.
 
-Kim Whitsel (whitselk@wharton.upenn.edu) of Tiger Team 1 has informed me
-that she is very much interested in a summer internship at Enron this year.
+The first strip should be   4/1 - 4/1    M-S    PDT   07-22
+The next strip should be  4/2 - 4/30  M-S   PDT   07-22
 
-I don't believe some of the students understood the process you had setup
-for them at Enron as part of the Tiger Team. Being concerned with having
-summer employment, they interviewed with other firms and ultimately accepted
-positions. The students asked that I express to you that this does not mean
-they are not interested in full time work at Enron next year.  I apologize
-and take responsibility for the lack of communication in this regard.  I
-think it is a lesson learned and perhaps, in the future, we can make the
-agreement to students understood in advance of their "dedicated interview
-week" and eliminate their need to interview at all. This can also be an
-added advantage of applying to be a member of the Tiger Team.
+Thanks!
 
-Please let me know if you have any questions and exactly how Kim Whitsel
-should proceed.
+I've put a call in to Mike Driscoll to see which deal is correct. He "fixed" 
+them yesterday, but frankly I have no idea what he really did, as they still 
+look completely different. As soon as I confirm with him, I'll change the 
+deals and let you know.
 
-Thank you,
+Thanks,
+Kate
 
-Donna Piazze
-Program Director
-Field Application Project
-The Wharton School
-Univ. of Pennsylvania
-215.573.8394   fax 215.573.5727
-fap@management.wharton.upenn.edu
-piazze@wharton.upenn.edu
+Kerri Thompson@ENRON
+11/16/2000 08:22 AM
+deal number 458405 and 458406 still do not match total mw quantity.  pls let 
+me know which one is correct, and if they should both be the same.
 
-Bernard,
+   Kate Symes @ ECT                11/15/2000 06:09 PM
 
-It seems the msg has been truncated.
+Mike Driscoll went in and changed this deal to match 458405. It should be 
+correct now.
 
-Vince
+Thanks,
+Kate
 
-V
+Kerri Thompson@ENRON
+11/15/2000 03:07 PM
+458406 
 
-Bernard,
+i don't think this deal is entered correctly, the hours are not matching the 
+other deals.  can you pls check on this deal
 
-I am forwarding your message to my assistant and she will mail you a
-reprint.
-I would be glad to take a look at your dissertation. Is it available as a
-publication, working paper?
+thanks
 
-Vince
+do you mean you changed it to PPT - it looks like that's what's in there 
+already...
 
-Hello Vince,
+Kerri Thompson@ENRON
+03/01/2001 09:04 AM
+ch deal 534053 to ppt
 
-My name is Bernard Murphy - I received your e-mail address from Les
-Clewlow,
-who was my PhD supervisor at the Financia Options Research Centre at
-Warwick
-Business School.  I've just finished my PhD on Electricity Price Jump
-Diffusions :  A Theoretical and Empirical Study in Incomplete Markets -
-hence my interest in electricity price modelling and derivative pricing.  I
-was looking to get hold of a copy of your 1997 paper, which has recently
-come to my attention :
+It looks like your Deal Blotter settings may be defaulting to PST time zone. 
+But these April deals need to flow during the PDT time zone. Could you check 
+your settings and make sure the time zone defaults to PPT (that way the 
+strips will choose PST or PDT accordingly)?
+
+Two additional deals were changed to the correct time zone:
+534074
+534072
+534071
+534053

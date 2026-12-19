@@ -1,76 +1,77 @@
-Nancy Sellers
+~~Ms.~~~~~~~~~~~~713-853-5046~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#PERSON~J=
+ohn~~~~Zurita~~~~~~~~~~~~~~~~~~~~~~~~~~Tx~~~~~~~~~~~~281-807-4945~~~~~~~~~~=
+~~~#</OMNIPAB>
 
-                                                   cc:
+<OMNIToDos>    <OMNIToDo>
+        <OMNIStartDateTime></OMNIStartDateTime>
+        <OMNIDueDateTime></OMNIDueDateTime>
+        <OMNIDUESTATE>1</OMNIDUESTATE>
+        <OMNISubject>Don't forget to register!</OMNISubject>
+        <OMNIBody>To register your Palm Computing
+ organizer electronically, you must have an=20
+Internet connection or a modem connected to your computer.
 
-                    04/12/2001 10:31 AM            Subject:     RE: FW:
-Jonah and the whale          
- 
+Or if you prefer, you can fill out and send the mail-in registration card=
+=20
+included in your Palm Computing package.
 
- 
+Special rewards only for registered users:
 
-sunday probably -do you have a preference?
+-FREE software programs *
+-FREE technical support **
+-Upgrade information
+-Important updates
 
-what day you planning on golfing?
+* For a complete list of free software, go to www.palm.com/eregdownload
+** Subject to change without notice</OMNIBody>
+        <OMNIImportance>1</OMNIImportance>
+        <OMNIASSIGNSTATE>0</OMNIASSIGNSTATE>
+        <OMNIAssignedTo>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIAssignedTo=
+>
+        <OMNIFrom>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIORGTABLE>T0</OMNIORGTABLE>
+        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNIToDo>
+</OMNIToDos>
 
-I don't know about the roommate info, but I do know that they go back a very 
-long way.  Then Gov. Jerry Brown (now Mayor of Oakland) appointed Bryson to 
-be the President of the California PUC.  Way before out time---I think that 
-it was in the early '80s.  At the same time, Davis was Brown's chief of 
-staff---so their relationship goes way back.
+<OMNICalendarEntries>
 
-Best,
-Jeff
-
-	Peggy Mahoney@EES
-	04/11/2001 11:24 PM
-		 
-fyi - very few press calls today.  I suspect most will use the wire stories.
-As we discussed, here is the statement we used today.
-
- 
-
-Is it possible to get the call-in number for the 2:30 call?  Thanks very much.
-
-Best,
-Jeff
-
-Thanks.  Which attorney is this info from?
-
-Greetings:  I'll be bringing the beginnings of the valuation model and an 
-idea (for folks to beat up on) for the approach in the presentation.  
-
-Best,
-Jeff
-
-let's talk and figure out a time.  i'm off for school now.
-Best,
-jeff
-
-=09Cameron Sellers <cameron@perfect.com>
-=0904/12/2001 05:44 PM
-=09=09=20
-I would love for you to meet our new VP of Professional Services (who is,
-incidentally, now for all intents and purposes running our company).  I
-think you will love him.  He is very interested in the idea of working with
-Enron and I want you to meet him.  Can we set up a dinner for the three of
-us sometime in the next couple weeks?  I know your schedule is busy with
-school, so why don=01,t you tell me a couple nights that work (other than
-Mondays) and I will make it work on our end.  Please oh please.
-
-Love,
-
-Your Pal Cameron=20
-
-P.S.  Going to Colleen=01,s new (to me) place for some wine tonight.  I=01,=
-ll tell
-her hello for you=01(
-
-Cameron Sellers
-Vice President, Business Development
-PERFECT
-1860 Embarcadero Road - Suite 210
-Palo Alto, CA 94303
-cameron@perfect.com
-650.798.3366 (direct dial)
-650.269.3366 (cell)
-650.858.1095 (fax)
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>1</OMNICalendarEntryID>
+        <OMNICreatedDate>6/20/2000 7:41:04 AM</OMNICreatedDate>
+        <OMNIStartDateTime>07/03/2000 12:00:01 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/03/2000 11:59:01 PM</OMNIEndDateTime>
+        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNI$NoPurge>07/03/2000 11:59:01 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/03/2000 12:00:01 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>P0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>2</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/20/2000 07:45:00 AM</OMNIReminderTime>
+        <OMNISubject>Enron Holiday</OMNISubject>
+        <OMNIStartDate>07/03/2000 12:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>06/20/2000 07:45:00 AM-06/20/2000 08:45:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>9</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>06/20/2000 07:41:19 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

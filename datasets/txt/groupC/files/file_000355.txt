@@ -1,75 +1,84 @@
-Can you please let Phil know that he should be testing deals in the enpower 
-test database not the actual system.  
+Attached are the executables.  Please note the a redline of the Capacity 
+Release and Assignment Agreement is also included.  I cleaned up references 
+to the Renewal Notification (which are now the Non-Renewal Notification) that 
+were missed earlier in Article 3 and Article 5.   
 
-Thanks
+Please note the Exhibit D of the Enfolio Master also needs to be signed by 
+Calpine.
 
-   Kate Symes @ ECT                03/09/2001 12:20 PM
+Thanks for your help and quick response on those comments.  
 
-This was just a practice deal entered by Phil yesterday to test our new 
-version of deal entry. He zeroed out the volume, but neglected to kill the 
-deal or at least change it to no confirm. So this is NOT a good deal - I'm 
-killing it now.
+	Greg Johnston
+	12/29/2000 10:45 AM
+		 
+Gerald, I have just faxed to you the pages with a few last comments.  They 
+relate to the change back to Calpine providing a non-renewal notice rather 
+than a renewal notice, because there were a couple of places where the 
+reference wasn't caught.
 
-Thanks,
-Kate
+You should have it on your fax now.
 
-Evelyn Metoyer@ENRON
-03/09/2001 09:46 AM
-Kate can you ask Phil Platter is Dane Energy Corp the correct broker on this 
-deal?
+Greg
 
-Thanks
+Brant,  Attached is a clean and redlined guaranty with the changes we agreed 
+upon.  We still need Hess' address for the notice section.  Sorry about the 
+delay.
 
-It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
-and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
+Dwight,  Attached is a form O&M Agreement that was recently used on power 
+project in the US.  This form is very similar to the one you forwarded Steve, 
+but is more detailed in the Scope of Services to be performed.  There are 
+performance bonuses and penalties for electricity output.  We would have to 
+add the steam output.  Should be very similar.  I think this form can be 
+turned around to Coogentrix fairly quickly once we establish what the 
+performance standards to be met are.  I will be out of the office on Jan.2 
+but will be back on Wednesday.  Please review.  I apologize for not getting 
+back with you yesterday or today, but unfortunately the Calpine capacity 
+assignment has to be signed today and it has consumed my time.  Thanks
 
-Kate
+Brian,  Mark forward the executed docs. to me.  The Trailblazer Assignment 
+was not included.  I have attached the assignment in case you don't have the 
+one I forwarded earlier.  Please execute and return.   Also the Amended and 
+Restated Transaction No. 2 was initialled, but was not executed.  I am 
+forwarding those back to you for execution.  Thanks for your cooperation.
 
-   
-	
-	
+Ken,  Attached is the form of compressor site lease agreement.  Please 
+forward to all appropriate ROW agents.  This will be the form for screw 
+compressor stations only.  The recips. will be a fee simple purchase and that 
+form will follow shortly.
 
-These two legs are entered with NP-15 delivery points with firm energy.  Let 
-me know if this is correct.
+Follow up on Mike's voicemail.
 
-Thanks!
+	Michael C Bilberry
+	01/02/2001 06:06 PM
+		 
+Gerald:  Could you advise status of this amendment. Thanks. 
+<william.e.nicas@exxon.com> on 12/19/2000 03:33:35 PM
+Thanks...
 
-okay - cool.
+	Ken Choyce@ENRON
+	12/20/2000 04:49 PM
+		 
+Gerald,
 
-   
-	
-	
+As we discussed earlier, following is a list of the high points agreed upon 
+in yesterday's meeting with Hanover.  Hopefully this is enough to get a draft 
+of a letter agreement going.
 
-Thanks!  Stewart had already called me this morning about this deal and had 
-someone in risk change the other two legs.  
-
-   Kate Symes                03/09/2001 01:29 PM
-
-It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
-and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
-
-Kate
-
-   
-	
-	
-
-These two legs are entered with NP-15 delivery points with firm energy.  Let 
-me know if this is correct.
-
-Thanks!
-
-Questions about this deal - 
-
-1. Should energy type be CAISO? 
-2. Should trade date be 3/7?
-3. Should confirmation status be "NO"?
-
-I believe the answer to all of these is yes, but I wanted to check before 
-changing anything. The confirms group is getting extra sensitive about deals 
-marked for confirmation, since they are now confirming all daily deals. Just 
-a reminder to double-check your default settings and your deals for the 
-confirmation status.
-
-Thanks,
-Kate
+- the compression services agreement will be terminated
+- there will be a 90 day transition period starting 1/1/01within which 
+Crestone will build up an operations and maintenance strategy
+- during the 90 day transition, Crestone will make an election as to whether 
+we want all of the O&M, part of it, or recontract with either Hanover or 
+another 3rd   party  (basically we want the flexibility to do anything we 
+want).
+- Hanover will provide to us a rate stucture that will be in effect during 
+the 90 day transition.  We talked about covering their costs (under a flat 
+monthly fee) plus  a 15 to 20% markup.  We also agreed to meet with them very 
+soon to define exactly who does or pays for specific services.
+- We will need to address the way new units will be ordered in the future.  I 
+have not worked on this yet.
+- Hanover made the committment to maximize on line availability of their units
+- There will be a 2 year term during which Hanover will be Crestone's 
+"preferred provider" of either rented or purchased machines.  This needs to 
+be   structrured so that we dont necessarily have to use them.The term will 
+start 1/1/01.

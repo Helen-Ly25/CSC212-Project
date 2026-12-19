@@ -1,81 +1,78 @@
-$29 + 7,500  Miles Houston, TX - New Orleans, LA
-$29 + 10,000 Miles Houston, TX - Alexandria, LA
-$29 + 10,000 Miles Houston, TX - Lubbock, TX
-$29 + 10,000 Miles Houston, TX - San Angelo, TX
-$29 + 10,000 Miles Houston, TX - Tyler, TX
-$29 + 10,000 Miles Houston, TX - Abilene, TX
-$29 + 10,000 Miles Houston, TX - Gulfport/Biloxi, MS
-$29 + 10,000 Miles Houston, TX - Oklahoma City, OK
-$29 + 12,500 Miles Houston, TX - Laredo, TX
-$29 + 12,500 Miles Houston, TX - McAllen /Rio Grand Valley, TX
-$29 + 12,500 Miles Houston, TX - Washington DC (Dulles only)
-$29 + 12,500 Miles Houston, TX - Richmond, VA
-$29 + 12,500 Miles Houston, TX - Atlanta, GA
-$29 + 17,500 Miles Houston, TX - Wichita, KS
-$29 + 17,500 Miles Houston, TX - Orange County/Santa Ana, CA
+Aaron, this is Mike's latest sheet with all transporation path combinations included.  The files includes rates, receipt and delivery points, and live links to an EOL listen sheet.  It's basically everything you need to have an internet version developed.  Also, we do need an ops sheet modified.  Basically, we're trying to develop a net total for Keystone production.  More importantly, by the weekend we're going to need my Keytext Socal capture to work.  This is absolutely critical since we have a Nuke going out on Saturday and a major coal plant down.  Let me know if you have any issues.  Stop by sometime about the Keystone modification.
 
-$29 + 7,500  Miles New York/Newark (Newark only) - Washington DC (Dulles
-only)
-$29 + 10,000 Miles New York/Newark (Newark only) - Providence, RI
-$29 + 10,000 Miles New York/Newark (Newark only) - Hartford, CT
-$29 + 10,000 Miles New York/Newark (Newark only) - Burlington, VT
-$29 + 10,000 Miles New York/Newark (Newark only) - Greensboro/Piedmont
-Triad, NC
-$29 + 12,500 Miles New York/Newark (Newark only) - Albany, NY
-$29 + 12,500 Miles New York/Newark (Newark only) - Rochester, NY
-$29 + 12,500 Miles New York/Newark (Newark only) - Syracuse, NY
-$29 + 15,000 Miles New York/Newark (Newark only) - Greenville/Spartanburg,
-SC
-$29 + 15,000 Miles New York/Newark (Newark only) - Columbia, SC
-$29 + 17,500 Miles New York/Newark (Newark only) - Sarasota/Bradenton, FL
-$29 + 17,500 Miles New York/Newark (Newark only) - Los Angeles, CA
+Mat
 
-Remember, you must call 1-800-642-1617 and ask for OnePass CO.O.L. Travel
-Specials.  Please have your Personal Identification Number (PIN) available
-when you make the call.
-****************************************
-THE FOLLOWING ARE THIS WEEK'S CO.O.L. TRAVEL SPECIALS.
+ 
 
-TO PURCHASE YOUR LOW FARE CO.O.L. Travel Specials, visit CO.O.L. Travel
-Specials at
-http://airmail.continental.com/cgi-bin5/flo?x=dBgmKEKAEwgmouP
-then login.  You can also purchase CO.O.L. Travel Specials for an additional
-cost of $20 per ticket through our telephone service at 1-800-642-1617.
-********************************
-TRAVEL MAY ORIGINATE IN EITHER CITY:
-********************************
-****Roundtrip Fare For Travel BETWEEN CLEVELAND, OH and:
-FARES LISTED AT ONLINE DISCOUNTED RATE
-ADD $20 FOR PHONE RESERVATIONS
+thanks
 
-$89   Washington DC (National only)
-$99   Milwaukee, WI
-$109  Madison, WI
-$129  Hartford, CT
-$129  Syracuse, NY
-$139  Buffalo, NY
-$139  Fort Wayne, IN
-$139  Saginaw, MI
-$149  Rochester, NY
-$209  Dallas/Ft. Worth, TX (Love Field only)
-$209  Portland, ME
+O:\Fundy_Ops\IT\Applications\SQL 2000 Enterprise\x86\setup\setupsql.exe
 
-****Roundtrip Fare For Travel BETWEEN HOUSTON, TX and:
-FARES LISTED AT ONLINE DISCOUNTED RATE
-ADD $20 FOR PHONE RESERVATIONS
+Remember, you want to install the "Client Tools" only...
 
-$79   New Orleans, LA
-$99   Alexandria, LA
-$99   Lubbock, TX
-$99   San Angelo, TX
-$99   Tyler, TX
-$109  Abilene, TX
-$109  Gulfport/Biloxi, MS
-$109  Oklahoma City, OK
-$119  Laredo, TX
-$119  McAllen /Rio Grand Valley, TX
-$139  Washington, DC (Dulles only)
-$139  Richmond, VA
-$139  Atlanta, GA
-$219  Wichita, KS
-$249  Orange County/Santa Ana, CA
+Chris
+
+P.S. - the license key you need is in O:\Fundy_Ops\IT\Applications\SQL 2000 Enterprise\Serial key.txt
+
+Chris,
+
+I need to reinstall SQL on my machine.  Can you send me the link to the setup file in the IT directory.  I can't remember where it is.
+
+Thanks.
+
+Mat
+
+Chris,
+
+I need to reinstall SQL on my machine.  Can you send me the link to the setup file in the IT directory.  I can't remember where it is.
+
+Thanks.
+
+Mat
+
+Ina,
+
+Ya, the departure should now be Thursday Oct. 18th.  I think the 11:15 am flight will do.  Everything else remains the same.  Thanks.
+
+Mat
+
+PS.  My frequent flyer # is EG235566
+
+Do you know what changes you are going to make yet?
+
+Ina,
+Please book me on these flights to Portland.  Also, please arrange a reservation at the Vintage hotel for Sunday, Monday, and Tuesday nights (21st through 24th).  Thank you.
+Mat << OLE Object: Picture (Metafile) >> 
+Fri 19-Oct-01 1833 mi (2950 km)
+4hr 25mn Houston (IAH)
+Depart 11:45 AM to Portland (PDX)
+Arrive 2:10 PM  << OLE Object: Picture (Metafile) >> 
+Flight: 478 
+Economy/Coach Class, Lunch, Boeing 737-300 
+Total miles: 1833 mi (2950 km)
+Total flight time: 4hr 25mn 
+Wed 24-Oct-01 1833 mi (2950 km)
+4hr 5mn Portland (PDX)
+Depart 3:00 PM to Houston (IAH)
+Arrive 9:05 PM  << OLE Object: Picture (Metafile) >> 
+Flight: 128 
+Economy/Coach Class, Dinner, Boeing 737-300 
+Total miles: 1833 mi (2950 km)
+Total flight time: 4hr 5mn 
+
+Hey,
+
+You better do something about the crappy weather.  I mean, am I going to have to bring my ski jacket?  So, I'm planning on going into the office early on Friday, but I'll be done by 9 am probably.  Don't feel like you have to take any time off because of me.  I'll find plenty to do with people from the office or by myself (like make up sleep for when I get up at 5 am to go into the office).  So, I'll take care of a dinner venue and accomodations for Saturday night, but other activities are in the air.  If Bonneville is on the way, that's cool.  I suppose there's probably some cool hikes/drives around the area with great views.  Let me know if you have any suggestions.  Anyway, today was pretty hectic as well here, but now its quiet, and I'm ready to go home....and look at that, it's 5:30 already! 
+
+Hope you're staying warm and dry.
+
+Mat 
+
+Hi Mat,
+
+It is raining and cold here today.  Hopefully, the weather will be good when
+you come to visit.  Are you going to take that Friday off, or are you going
+into work?  I might be able to take it off if you are.  Well, I am still
+super busy at work, but am able to find the time to corresponde  with you.
+I am excited that you are coming to visit and that we get to go on a field
+trip, it will be fun.  I hope you are having a good day.

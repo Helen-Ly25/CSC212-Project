@@ -1,74 +1,76 @@
-GD-New
-QL7501.1
-QM8047.1
+Thank you, 
+Melissa Graves
+X39173
 
-I didnt' come across any deals with Duke Energy Marketing LP and ECC in your 
-books, so I think there may be some being booked still as ENA and DEMLP.  
-These all need to be flipped to settle in the FT-US/CAND-ERMS books like the 
-rest of these deals.  I've spoken to Jennifer Denny with EOL about getting a 
-program set up for Duke deals similar to ones we have with TransCanada Energy 
-and Dynegy Canada so they automatically get booked to settle with ECC, but I 
-don't think this has happened yet.  Please go through your books to make sure 
-that no Duke deals have been missed.
+Shawna, 
 
-Please let me know if you have any questions on this.
+Per my voice mail, please send the amendment to the above referenced 
+contract, to allow for Flexible Pricing transactions.  (Jill Zivley has 
+reviewed and approved the draft amendment.)  Please also attach confirmations 
+with the following details regarding Flexible Pricing deals that have been 
+done with Cabot Oil & Gas Marketing Corp.:
 
-Thanks for all your help
-Stacey
+ 
+ Period of Delivery:  May 1999
+ Price:    $2.035
+ Flexible Pricing Volume:  10,000/d
+ Date Agreed:   3/7/99
 
-Russ,
+ Period of Delivery:  Jun 1999 - Aug 1999
+ Price:    $2.10
+ Flexible Pricing Volume:  5,000/d
+ Date Agreed:   4/8/99
 
-Org Region Code                             Tagg Book Code
-WEST                                 GD-NEW
-DENVER   FT-DENVER
+ Period of Delivery:  Jun 1999 - Aug 1999
+ Price:    $2.05
+ Flexible Pricing Volume:  5,000/d
+ Date Agreed:   4/7/99
 
-DG    3-9573
+ Period of Delivery:  Jun 1999 - Sept 1999
+ Price:    $2.21
+ Flexible Pricing Volume:  10,000/d
+ Date Agreed:   5/12/99
 
-Russ Severson
-01/25/2001 02:55 PM
-In order for the physical desks to roll out positions into TDS,  a mapping is 
-required between the Org region code used in Portcalc
-for the physical calc and the related Tagg book code that is used for that 
-region.
+ Period of Delivery:  Sept 1999
+ Price:    $2.265
+ Flexible Pricing Volume:  10,000/d
+ Date Agreed:   4/22/99
 
-An example would be similar to:
+ Period of Delivery:  Oct 1999
+ Price:    $2.565
+ Flexible Pricing Volume:  15,000/d
+ Date Agreed:   7/26/99
 
-Org Region Code                             Tagg Book Code
-CENTRAGULF                                  
-FT-INTRA-GULF                        This is just an example and might not be 
-a valid grouping
+The address for Cabot is: 
 
- TDS knows the Tagg books to pick up, it just does not know which physical 
-region codes that are related to it.
+Cabot Oil & Gas Marketing Corporation
+P. O. Box 4544
+Houston, Texas  77210
 
-Can you provide for your desk all Org Region Codes used on your desk, and 
-what Tagg Book it would relate to.
-If you could send me the list, I will forward them to the TDS developers.
+Stephanie, 
 
-Any questions or concerns, please call me.
+Below, please find the revised pricing matrix.  Please adjust Sitara and pay 
+Cabot accordingly:
 
-Thanks
-Russ
-x37386
+MAY:
+0 - 10,000 HSC fixed at $2.035 $2.035-$0.11= $1.925  Have deal ticket
+10,001 - 20,000    $2.35 - $0.11= $2.24   Per original contract
+20,001  - 30,000    $2.35 - $0.15= $2.20  Per original contract   
+30,001+      $2.35 - $0.20= $2.15  Per original contract
 
-Please read.
-
-DG
-Jeffrey C Gossett
-01/25/2001 01:46 PM
-We have had a few recent instances where deals have been unwound in TAGG and 
-not in Sitara.  This, has,  in all cases resulted in a negative financial 
-impact.  Going forward,  no long-term physical deals will be unwound without 
-my signature,  and that of the physical trader responsible for trading the 
-area for which the deal was done.  Also,  all unwind tickets will require  
-the old TAGG and Sitara deal number to be written on the ticket.
-
-Greg Couch
-01/25/2001 12:09 PM
-Cool sites!
-
-Also, unrelated, but interesting as well!
-
-http://antwrp.gsfc.nasa.gov/apod/image/0011/earthlights_dmsp_big.jpg
-
-http://www.wnd.com/news/article.asp?ARTICLE_ID=21384
+JUNE AND JULY AND AUGUST (same for both months):
+0 - 5,000 HSC fixed at $2.05 $2.05-$0.11= $1.94  Have deal ticket
+5,001 - 10,000 HSC fixed at $2.10 $2.10-$0.11= $1.99  Have deal ticket
+10,001 - 20,000 HSC fixed at $2.21 $2.21-$0.11= $2.10  Have deal ticket
+20,001 - 30,000    $2.24-$0.15= $2.09 June Per original contract
+      $2.29-$0.15= $2.14 July Per original contract
+      $2.62-$0.15= $2.47 August Per original contract
+30,001+      $2.24-$0.20= $2.04 June Per original contract
+      $2.29-$0.20= $2.09 July Per original contract
+      $2.62-$0.20= $2.42 August Per original contract
+SEPTEMBER:
+0 - 10,000 HSC fixed at $2.21 $2.21-$0.11= $2.10  Have deal ticket
+10,001 - 20,000 HSC fixed at $2.10 $2.265-$0.11= $2.155  Per deal ticket, 
+requested copy
+20,001 - 30,000    $2.91-$0.15= $2.76  Per original contract
+30,001+      $2.91-$0.20= $2.71  Per original contract

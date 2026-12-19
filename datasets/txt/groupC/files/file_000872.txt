@@ -1,79 +1,84 @@
-The language in the Schedule should reflect what is in our Form#3, whereby 
-"Enron Re:" is the U.S. entity and "Swiss RE - EFR" is a Barbados entity.  
-Also, the tax form requested should be a W-8.
+Dennis,  I am travelling Wednesday and will not be able to attend.  I am asking Lorraine to attend in my place. 
 
-In addition, the following language should be added to the confirmation:
+Thanks, Kim.
 
-United States Federal Income Tax Characterization and Reporting.  The parties 
-recognize and intend that, for United States federal income tax purposes, any 
-payment by the Counterparty of the Floating Amount will be treated as a 
-payment pursuant to a guaranty by the Counterparty of the obligations of Bob 
-West Treasure, LLC to make payments pursuant to Section ___ of the 
-[underlying Financing Agreement between Bob West Treasure and Royal Bank of 
-Canada.]  The parties agree that to the extent either of the parties is 
-required to report any item of income, gain, loss, deduction or credit 
-relating to the Transaction for United States federal income tax purposes, 
-such party shall report such item consistent with the characterization set 
-forth above and shall not take any position on any tax return or report 
-relating to United States federal income taxes which is inconsistent with 
-such characterization.  The parties recognize that the manner in which they 
-have agreed to characterize the Transaction for United States federal income 
-tax purposes may be inconsistent with the manner in which the Transaction is 
-characterized for other tax purposes and for accounting, regulatory or other 
-purposes.  The provisions of this Section are not intended to affect the 
-manner in which the parties report the Transaction for such other purposes, 
-or the interpretation of the provisions of the Confirmation and the rights 
-and obligations of the Parties arising hereunder, for any purposes.
+Lorraine,  Will you be able to attend this meeting?  Thanks, Kim.
 
-Lorraine, Mike is wrong.  I never got the fax of the executed NDA.  May he 
-could call his contact at the company and get them to send it to me?!
+Please plan to attend a short meeting Wednesday, March 13 at 10:30 in ECN 3907 to discuss TW Firm shippers' amendments, transactional reporting, and "Holding Capacity".
 
-	Lorraine Becker
-	05/31/2000 06:43 AM
-		 
-Tana - 
+The session should not last more than 1 hour.
 
-May I get a copy of this?  Our fax number is 713-646-2308 or my location is 
-EB2642B.  Please advise on how you will send so I can be on the "look-out". 
+Thank you.
 
-Thanks!
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com
 
-Lorraine
+Audrey, I have no off duty time to report.  Thanks, Kim.
 
-Michael Danielson
-05/25/2000 10:58 AM
-Yahoo signed this nondisclsure agreement.  And fax'd it back to Tana Jones.  
-Will you call Tana, make sure we executed the document and fax'd back to 
-Yahoo, and get a copy for our files.  We also need to set-up and new file for 
-Yahoo.
+ Please submit....
 
-Thanks...
+adr
 
-At the request of Mike Danielson, I am attaching our form of NDA.  If you 
-have any questions please do not hesitate to call me at (713) 853-3399 (fax 
-no 713/646-3490) or Mike at (713) 853-9052.  We look forward to hearing from 
-you.
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
 
-Can you get the new attorney in our group, Jason Peters access to both the 
-Financial Trading Database and the Online Trading Database.  Please let us 
-know when he has access.  Thanks.
+Mark, let's discuss this and get with Kevin.  Thanks, Kim.
 
-Attached is the revised list of our Online Confidentiality Agreements.  
-Please let me know if you have any comments, questions or changes.
+Kim:
+In the past, we have looked at this as a joint venture - my understanding is that this has been changed to an undivided ownership at the TW level.  From a deal structuring perspective, this is a major change. I just need to re-think this one a bit.  
+Kevin
 
-	Tom Moran
-	05/31/2000 05:12 PM
-		 
-Please find attached Credit's EOL responses for 5/31/00
+pretty cute.
 
-Regards
-tm 
+To all my Aggie friends and other friends who will be amused ....
 
-Per instructions from Brant Reves in Credit dated 5/15/98 (a copy of which 
-has just been provided to me by Global Contracts), please inactivate the 
-Master Agreement [ERMS] with the referenced counterparty.  It appears Aurora 
-Natural Gas Systems LLC is a dba for Aurora Natural Gas, LLC.  We have an 
-ISDA Master Agreement dated 1/20/00 in place with Aurora Natural Gas, LLC and 
-all financial business should be transacted under such ISDA Master.  Further, 
-per Brant's instructions, all trades done with Aurora Natural Gas Systems, 
-LLC should be moved to the correct legal entity, Aurora Natural Gas, LLC.
+http://yugop.com/ver3/stuff/03/fla.html
+
+Earl,
+
+Will you be able to coordinate with Agave to do this?  Have you talked to Paul Ragsdale yet?  FYI, I had Audrey send my copy of the as-built drawing to you last week.  If this is a duplicate from what Agave sent you, would you please forward the copy I sent you to Mansoor for his files.  
+
+Let me know if I need to talk to Agave.  
+
+Thanks, Kim.
+
+Kim
+
+Received an as-built package for the interconnect on West Texas Lateral. Material matches up but there is not a hydro test and test log for the installation. This is needed to set MAOP and PHD of the facility. 
+
+Thanks
+Earl Chanley
+505-625-8031
+
+Lou--while you were on the lake...
+
+Thanks, Kim.
+
+After having several conversations, I found out that TW's daily unsubscribed capacity will not actually match the monthly unsubscribed capacity.  The lowest of the numbers from the posting date to the end of the month will show up as the monthly number (i.e.  If the available capacity is 0 on the last day of the month, "0" will show up as the monthly number for the whole month).  I also found out that for on-line reporting, we can display the actual daily number from TW's CAS system.  EDI will continue to send out the monthly numbers which match the on-line monthly report.  EDI will continue this process until further analysis can be done.
+
+Patty Hermanek will modify the daily report in Model Office and notify everyone when she is done.
+
+	 -----Original Message-----
+	In a meeting to discuss a new FERC commission ruling, it was decided that TW needs to post daily unsubscribed capacity information to the web by August 10th.  Since the daily numbers will be the same as the monthly numbers for August through October, we will post the monthly numbers published through the new TW unsubscribed capacity system as if they were daily numbers.  The posting will be for two days in advance.  (i.e. on August 1, we will post numbers for August 3).  Since these will be the same numbers used by EDI, TW's unsubscribed capacity EDI will not need to change at this time.  To do this, TW's new unsubscribed capacity posting must be in production by the 10th.  We will do our best to be ready for testing the daily posting by Monday,  August 5. (Jeanne & Patty - is August 6th doable for testing and August 10th doable for production?)
+
+	This is only a temporary solution until further analysis can be done to design the correct solution.  The permanent solution must be in place before November 1.
+
+	The meeting attendees were:
+
+	Glen Hass
+	Toby Kuehl
+	Brad Holmes
+	TK Lokman
+	Ramona Betancourt
+	Mary Draemer
+	Kim Watson
+	Perry Frazier
+	Terry Kowalke
+	Ranelle Paladino
+	Rita Bianchi

@@ -1,74 +1,75 @@
-|------------|
-| (*) Normal |
-| ( ) High   |
-|------------|
-|--------------------|
-| [ ] Return receipt |
-|--------------------|
+I was not aware that the market closed at 1:00 on Friday 11/23.  Funny we did not discuss this when we talked on the phone on Wednesday.  How does this impact the bigger issue that needs to be resolved?  Let me know when you get the answer on the rest of the matter.  Thank you for getting back to me so quickly.
 
-Edmund.Cooper@enron.com
-Memo
- cc:
+Tom
 
- bcc:
+Tom,
 
- Subject Bank ISDA credit
- :
+Got your voicemail and e-mail.  Below is the explanation I received from Corp Benefits on the price for your recent activity through Hewitt.  Will get back with you on final resolution to this problem before the end of the week. Hopefully will have an answer for you by  Thursday, no later than Friday. 
 
-________________________________________
+Thanks again for your patience.
 
-James,  additional credit details for you.  Thanks, Edmund
+Response:
+Irma,
 
- (Embedded
- image moved
-(See attached file: Bank Masters List.xls)
+I've just verified the following information from Hewitt:
 
-(See attached file: pic03035.pcx)
-(See attached file: Bank Masters List.xls)
+On Tuesday, 11/20/01, Mr. Martin spoke with a rep at Hewitt to roll over his ESOP balance into the Savings Plan.  He made this request at 4:28 p.m.  Since this was after the market close (which was 3:00 p.m.), his transaction did not occur until the 11/21/01 update.  He rolled 1,522.00 shares over to the Savings Plan, at a total value of $7,625.22, which is $5.01 per share.  That value was posted to the Enron Corp. stock fund in the Savings Plan the evening of 11/21/01.  They were in his Savings Plan account as of the morning of 11/22/01 (which was Thanksgiving Day).  
+On 11/23/01, Mr. Martin transferred his holdings in the Enron Corp. Stock Fund to the Stable Asset fund.  He did this transfer at 2:22 p.m., via the web site.  However, on 11/23/01, the stock exchange closed at 1:00 p.m., instead of the usual 3:00 p.m.  Consequently, the transfer was not effective on Friday, 11/23/01, but occurred on the next business day, which was 11/26/01.  At the time of the transfer, the value in the Stock Fund was $6,113.26, which was equal to $4.01 per share.
 
-======================================================================
+Thanks again for your patience and cooperation.
 
-This email is confidential and may also be privileged.  If you are not the
-intended recipient please notify us immediately by telephoning +44 (20)
-7330 3000 and requesting the Technology Services Helpdesk. You should not
-copy it or use it for any purpose nor disclose its contents to any other
-person.
+Irma Alvarez
+HRSvcConnection
+Ext. 3-1543
+"HRServiceConnection@enron.com"
 
-Allen & Overy
-One New Change
-London
-EC4M 9QQ
+I left you a voicemail as well.  I just wanted to drop you a line to tell you that it appears the ESOP rollover into Savings Plan ocurred as we discussed last week.  I got into the Savings Plan on Friday 11/23 and moved the Enron shares to Stable Assets also as we discussed.  It appears that the price used was Monday's close of $4.01 instead of Friday's close of $4.71.
 
-Tel:+44 (20) 7330 3000
-Fax: +44 (20) 7330 9999
-General Email: Helpdesk@allenovery.com
-www: http://www.allenovery.com
+So where do we go from here?  I am assuming per our previous meeting that whether $4.01 or $4.71 is used; that one of these prices will be used to keep me whole versus a price sometime in September (probably September 30th) when the ESOP shares should have been put into the Savings Plan.
 
-Allen & Overy is a solicitors' partnership.  A list of the names of
-partners and their professional qualifications is open to inspection at the
-above office.  The partners are either solicitors or registered foreign
-lawyers.
+Please call me at you earliest convenience to resolve this.
 
-======================================================================
+Thanks,
 
- - pic24946.pcx
- - pic03035.pcx
- - Bank Masters List.xls
+Tom  
 
-======================================================================
+You are mistaken.  I have never logged into "iPayit" before, so it impossible that I have an unpaid invoice.
 
-This email is confidential and may also be privileged.  If you are not the
-intended recipient please notify us immediately by telephoning +44 (20)
-7330 3000 and requesting the Technology Services Helpdesk. You should not
-copy it or use it for any purpose nor disclose its contents to any other
-person.
+Tom
 
-Allen & Overy
-One New Change
-London
-EC4M 9QQ
+Alert!
+You are receiving this message because you have an unresolved invoice in your iPayit in-box that is past due.  It is critical that you login to iPayit and take immediate action to resolve this invoice.
 
-Tel:+44 (20) 7330 3000
-Fax: +44 (20) 7330 9999
-General Email: Helpdesk@allenovery.com
-www: http://www.allenovery.com
+Remember, you play an important role in ensuring that we pay our vendors on time.
+
+Tip!:  You must login to the system to forward this invoice to another user.
+
+To launch iPayit, click on the link below:
+http://iPayit.enron.com
+Note:  Your iPayit User ID and Password are your eHRonline/SAP Personnel ID and Password.
+
+First time iPayit user?  For training materials, click on the link below:
+http://isc.enron.com/site/doclibrary/user/default.asp
+
+Need help?
+North America: ISC Call Center at (713) 345-4727.
+Europe: European Accounts Payable at +44-20-7783-7520.
+Asia-Pacific: Sydney Accounts Payable at +61-2-9229-2336
+
+Kelley,
+
+Given our financial situation we did not do any fixed price physical transa=
+ctions for December so we have no trades to report this month.  Hopefully o=
+ur situation we be resolved soon so that we can be a part of the process in=
+ the near future.  For whatever it is worth, it that there are some unusual=
+ things happening in the "Fixed Float" markets in Texas particularily at HS=
+C.  The NYMEX is down 10 cents today yet the HSC fixed float market went fr=
+om plus 2 cents or $2.336 to $2.345 yesterday to now $2.36 with the Henry H=
+ub also appearing to be inflated by maintaining a fixed float value of $2.3=
+1 again in a falling market.  We feel like we are defenseless because we ha=
+ve no trades to report and yet have basis and Gas Daily positions and some =
+trade players know it so they are inflating the prices to hurt us more fina=
+ncially.  I have no evidence since I was not a participant in the fixed pri=
+ce physical market this month all I am asking is that you be extra vigilant=
+ in determining the validity of the transactions that are being submitted f=
+or index consideration.

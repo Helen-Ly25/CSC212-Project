@@ -1,79 +1,74 @@
-This is the schedule that was sent to gas control.
+LD Calculation Methodology.  Pirog said it was very unlikely CDWR would 
+accept our proposed language.  He said they are striving for consistency 
+among contracts and said their proposal is viewed as more "objective."  My 
+sense is that we will need to get comfortable with it in general.
 
-(Embedded image moved to file: pic01588.pcx)
- - pic01588.pcx 
+Arbitration.  In general, Pirog did not have a problem, except for the 
+following: a desire to limit it to contractual claims only (i.e., no tort 
+actions, extra-contractual disputes, etc. would be subject to it).  Also, 
+holding hearings in New York City was not well received, and a request was 
+made that all three arbitrators be neutral.  I would think that the situs 
+issue will be a big one for Richard Sanders in light of the political 
+environment if a dispute were to arise.  My general sense, however, is that 
+this is not a "deal breaker" for CDWR.
 
-            We met with SoCal today to discuss the changes SoCal is making for
-	November 1.  Here is a high level recap in relation to impacts on TW:
+Assignment.  In general, he understood the nature of our changes on this 
+issue and said they were reasonable although he caveated that on this issue 
+as well they are looking  for some consistency.  We were again asked if 
+assignment back to the IOUs would be acceptable, even though he knew what our 
+reaction would be.  Pirog offered to provide us sample language, which we 
+said we would look at.  We stated that conceptually this would be a difficult 
+sell in light of the environment.  He did not elaborate on how stringent the 
+assignment standards are in the other deals.
 
-	1.  SoCal will NOT set the capacity at needles lower than 750 unless
-	     they have operational problems. And they will maintain 750 for a gas 
-	     day (during all cycles).  (Good news for TW)
+New Govt Charge Pass Throughs.  A pass through of some governmental charges 
+was considered to be okay, but he said our proposed language was too broad.  
+Pirog offered to provide some examples of acceptable language on this.  He di 
+agre, howeve, that if for example, CA imposed an excess profits tax, that it 
+was fair for us to be protected from that.
 
-	2.  SoCal may set a capacity higher than 750.  If they do, they will
-	     maintain that capacity for a gas day (during all cycles), unless there
-	     are specific operational problems. (Good news for TW)
-	   
-	4.  SoCal will have the option to call OFO's at the beginning of each cycle
-	     for the gas day, which could cause a confirmation reduction.  Today they
-	     only call an OFO before the gas day begins.   Starting Nov. 1, they can 
-	     call an OFO anytime before a GISB cycle, including Intraday 1 and 
-	     Intraday 2 which are cycles in the gas day. (This will be a major impact
-	     to SoCal's customers)
+Legal Opinions.  Pirog did not think that a legal opinion from Hawkins would 
+be forthcoming, although he did say that he would look into whether or not 
+they would be providing one on the bonds.  Also, he said it was a possibility 
+that the California Attorney General would issue the opinion on the bonds, so 
+we might possibly ask for that in lieu of an opinion from Hawkins.  
+Realistically, it likely will be very difficult to get this before we have to 
+extend the option; perhaps, we can put in a covenant on CDWR to get us that 
+before our walk right expires.
 
-	5.  SoCal says the "windowing" is gone.  But, they are still giving us a
-	     capacity and TW will continue to do the allocation if nominations
-	     exceed their capacity.
+Additional CDWR Covenants.  Pirog stated that the additional covenants we 
+have requested are conceptually okay with him, but need to be discussed 
+internally with CDWR.
 
-	6.  SoCal can still reduce the scheduled volumes after an allocation.  This
-	     would be due to SoCal's market not burning their schedule.  At that
-	     time SoCal will confirm down to the market burn.
+Pro Rata "Spread" Amortization.  Pirog had not reviewed the idea of 
+amortizing the Credit Amount over the four year term, and said that he would 
+run it by CDWR.
 
-	Overall, our process does not change. If you have any questions, please
-	let me know.  Thanks. Lynn
+CDWR Information.  Pirog said he would follow up with CDWR on how often it 
+plans to give suppliers financial information.  He was resisting our request 
+for monthly information, although I pointed out that we really only wanted 
+information that frequently in the beginning of the transaction as things 
+start to fall into place.
 
-	
+Let me know when you wish to follow up.
 
-yes we control the flow into TW.
+John
 
-ds
+"This e-mail, including attachments, contains information that is 
+confidential and it may be protected by the attorney/client or other 
+privileges.  This e-mail, including attachments, constitutes non-public 
+information intended to be conveyed only to the designated recipient(s).  If 
+you are not an intended recipient, please delete this e-mail, including 
+attachments and notify me by return mail, e-mail or by phone at 212 
+424-8125.  The unauthorized use, dissemination, distribution or reproduction 
+of the e-mail, including attachments, is prohibited and may be unlawful.
 
-Darrell - Doesn't TW operate the Florida interconnect?
+John Klauberg
+LeBoeuf, Lamb, Greene & MacRae, L.L.P.
+212 424-8125
+jklauber@llgm.com
 
-The operator for oba contract 21580(Amoco Abo) in our system is Arco Oil and Gas.  The operator for oba contract 24828(Amoco Florida) in our system is Amoco Production.  I think that the correct operator for both of these contracts should be BP Energy.  
-
-Lorraine and Christine - Should BP Energy be listed as the operator for these contracts?  If so - Dennis, what do you need to make appropriate changes in our system?
-
-fyi
-
-ds
-
-Attached is an excel workbook that contains the details of the September PNR billing. If you have any questions, please call me.
-Below is a summary of the PNR charges:
-
-Buyer		P.O.#	POI		BOM BAL	 Dekatherm 	 Rate/Dth 	 	 Invoice Amount 
-USGT		27268	500622		(722)		722 		 $0.0400 		 $1,264.69 
-Calpine 		27507	78151		0 		39,000 		 $0.3883 	 	 $15,526.95 
-TOTALS						39,722 					 $16,791.64
-
- 
-
-The pigs arrived at Gallup about 1:00 pm, and were pulled  out of the trap for inspection. We found very little
-liquid and about a gallon of yellow chalk looking powder. The pigs showed to be worn some, and that may indicate
- there was not liquid in the line.  We blew the scrubber before and after the pigs arrived and found no liquid in it. We will
-go ahead and run another set of pigs om Monday 10/15/01 and we let everyone know the results then. We are going to send the samples we pulled into the Lab. next week, if you have any questions please give use a call..........Gallup Team..Pat
-505-863-4104  
-
-TW
-
-Socal Window                                  (Scheduled) 
-Friday                           672              	 653
-Saturday                       656               	 656
-Sunday                         645               	 643
-Monday                        687                	 674
-
-California Del.
-Friday		                       		 933	         	
-Saturday                       		 936
-Sunday                          		 921
-Monday       				 954
+My goldfish died this weekend - He was with us for over 6 months.  A trusted 
+companion for me in the early morning as he sang sweet "O's", he looking for 
+food and me looking for peace of mind early in the morning before the days' 
+voices began.

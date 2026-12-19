@@ -1,75 +1,108 @@
-c) facts of the case, as we know them:
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>83</OMNICalendarEntryID>
+        <OMNICreatedDate>7/18/2000 9:48:31 AM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 02:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 03:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 03:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 02:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/18/2000 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject>Lloyd Will - PRC - EB3109F</OMNISubject>
+        <OMNIStartDate>07/20/2000 02:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 02:30:00 PM-07/20/2000 03:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/18/2000 09:50:05 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-common carrier ship carrying the generator supposedly arrived in port of 
-houston approx. 14jul00.  i.e., that was the ship's estimated time of arrival 
-(eta).
-westinghouse is claiming that delivery occurred on or about 23jul00.
-enron representative (frank cervenka) went to CTSS (i.e., the westinghouse 
-facility here in houston) on friday, 21jul00 to inspect the combustion 
-turbine.  during that inspection, westinghouse employees informed him that 
-the generator had salt water damage at the port.  as a result, the following 
-monday, 24jul00, he visited the port of houston with the siemens-westinghouse 
-insurance adjustor and saw the damaged generator.  note - this was just a 
-cursory visit to verify that in fact the unit had been damaged.  the full 
-extent of the damage and impact on the project was not known at that time - 
-e.g., repair or replace were still viable options.
-enron received formal notification (faxed letter) of the damaged generator on 
-approx. 18aug00.
-enron has already made progress payments to siemens-westinghouse in the 
-amount of 95% of the contract value of the gas turbine and generator.
-DDP, per incoterms 1990, means delivered duty paid.
-Westinghouse, despite 2 prior requests from enron, has not provided copies of 
-the customs clearance documentation.  i.e., we don't know the exact date that 
-the generator cleared customs, or if it cleared customs.
-title means ownership, but does not imply either risk of loss or care, 
-custody, and control.  with title comes both ownership and the responsibility 
-for payment of taxes.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>84</OMNICalendarEntryID>
+        <OMNICreatedDate>7/14/2000 3:37:29 PM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 03:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 03:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 03:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNICalendarDateTime>07/20/2000 03:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/20/2000 03:00:00 PM</OMNIReminderTime>
+        <OMNIStartDate>07/20/2000 03:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 03:00:00 PM-07/20/2000 03:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNISubject>Jeff King - PRC Mtg. (3109F)</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Felicia Doan/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/14/2000 03:38:04 PM;07/14/2000 03:38:04 PM;07/17/2000 04:40:21 PM;07/17/2000 04:40:21 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-d) info not known by enron:
-
-when did ship come into port?
-when did damage to generator occur?
-when, or if, u.s. customs duties were paid?
-
-f) info known by enron:
-
-generator is a total loss, as determined by westinghouse.
-per section 10.2.3 of contract, enron was not given the formal opportunity to 
-inspect the damaged generator until a month after it arrived in port.  as 
-recalled by matt tezyk, westinghouse was then advised by enron in writing 
-that the generator was rejected and that delivery had not occurred.  
-(author's note - matt to find cc of that letter).
-
-g) enron's assertions are that:
-
-DDP was not satisfied.  i.e., delivery of the generator did not occur in 
-accordance with the terms of the contract.
-title (i.e., ownership) remains with siemens-westinghouse.
-risk of loss remains with siemens-westinghouse.
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-john - plz assess the copy of the contract provided to you this afternoon 
-under separate cover.  we request a legal opinion as to whether delivery, in 
-accordance with the contract, of the CT-Unit occurred or not.  plz call with 
-any questions.  regards.  scott.
-
-Here's a couple of clauses from some other contracts:
-
-From ABB contract:
-
-Maximum Liability.  Seller=01,s maximum aggregate liability for claims by=
-=20
-Purchaser arising out of Seller=01,s performance of this Agreement whether=
-=20
-arising from tort (including negligence), breach of contract or any other=
-=20
-cause of action is limited to one hundred percent (100%) of the Purchase=20
-Amount; provided, however, that the foregoing limitation of liability of=20
-Seller shall not apply to the following:=20
-
-(i) under Article XX (Indemnification);
-
-(ii) under Article XXIV (Liens and Claims);
-
-(iii) Section 3.8(a) and 3.8(b), (Compliance with Governmental Rules);
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>85</OMNICalendarEntryID>
+        <OMNICreatedDate>7/17/2000 4:36:02 PM</OMNICreatedDate>
+        <OMNIStartDateTime>07/20/2000 03:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/20/2000 04:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 04:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 03:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/17/2000 04:45:00 PM</OMNIReminderTime>
+        <OMNISubject>Rogers Herndon - PRC - EB3109F</OMNISubject>
+        <OMNIStartDate>07/20/2000 03:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 03:30:00 PM-07/20/2000 04:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/17/2000 04:38:16 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

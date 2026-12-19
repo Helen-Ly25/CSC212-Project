@@ -1,75 +1,77 @@
-Dan  
+thanks
 
-I talked with Rod and Bob Hayes and they say the discussion with Stan at his meetings tends to compare the current month to that month in the last Current Estimate because (which I didn't know) the Current Estimate is the last number that Corporate has seen.  The QTRly Forecasts are not published upstairs.
+I think what was happening with the VaR is that we would like the POS with VaR in the evening but not relink in the morning when they run the VaR p/l so the numbers in the pos are a day behind.
 
-In an effort to produce a document on the Web that all the VPs could use, would you consider publishing the Weekly Net Commercial Contribution Summary that compares to Current Estimate instead of the QTRly Forecast or try to squeeze a comparison to Current Estimate also?
+John
 
-Whaddya think?
+I was comparing the 'Position by Trader PRINT' tab in WestPos to the VaR report (Nov. 26 for example).
 
-Stan,
-      Last week we coordinated with Steve Kean, Rick Shapiro, Joe Hartsoe and the Washington office, so that they would make sure that our objections (as outlined in Dennis's communication below ) to certain portions of Bingaman's proposed legislation would be heard. They've all been working on the issue this week and will continue through the Bingaman hearings. Williams, El Paso and Duke have all done the same.
+I would hope the rules for carrying over a week will still apply, but I have not heard anything concrete.  I'll see what I can find out.
 
-Dan   
+Stacey
 
-Please advise as to what you want to do.
-Stan, this has the attachment I refer to in the prior email.
+Stacey, I have checked the VaR numbers in the DPR against the date specific VaR reports for several days and they tie out. Can you tell me which reports you were looking at.
 
-Tom, as you probably are aware Senator Bingaman is holding hearings on the Alaskan pipeline situation next Tuesday in Washington. As Foothills and ANNGTC, 
-Mike Stewart and I are going to be appearing before that committee. Other notables will be the producers and state of Alaska. We will be finalizing our prepared 
-remarks on Monday and I will undertake to email a copy prior to our appearence. The basic messages will continue to be: 
-  
-  
-          a view that no legislative action is required at this time. In fact, any unsettling of the legislative status quo may actually slow down the overall commercial         process pariticularly if two conflicting statutues were to be put in place.
-          genuine commercial activity is progressing, both in terms of dealing with the liabilities issue within ANNGTC and a commerical proposal to the      producers     from a reconstituted partnership
-          ANGTS continues to remain a viable and expeditious means of bringing this resource to market within decade, particularly from the broadest      stakeholder   perspective
+Any news on running the DPR's? Do you know what happens with unused vacation time?
 
-We have been advised by our Washington counsel that it would be extremely helpful if the Withdrawn Partners ,or "to be" re-enlisted Partners, would provide the 
-Chairman will some communication on thier view of the need for any legislative initiative at this time. 
-I understand Williams is intending to communciate to the Chairman in this manner. 
-I offer you the following attachment drafted by our Washington counsel for your consideration as a basic framework if you see merit for Enron in providing a 
-contribution to Senator Bingaman. 
-However you wish to proceed, I dutifully provide you with a copy of our prepared remarks prior to our appearence.
- - VANDOC_109208_1.doc << File: VANDOC_109208_1.doc >> 
+John
 
-I was very disappointed to not have any advance warning about the announcement that construction on 41 has been put on hold for financial reasons.
+Christina,
 
-The Gas Logistics team was "relocated" off the 41st floor on October 5.  Prior to the move, we had a very efficient, open configuration that let us work together as a unified team.  
+This is just a reminder that I will be out of the office on Monday.  If they need me to answer any questions here are the phone numbers:
+281-894-0468 (home)
+281-382-5215 (cell)
 
-After the move, we are located on 3 different floors.   Besides the general impact on team unity, this move also means that our evening staff work alone on separate floors, rather than in a group.  It means fewer individuals to cover customer calls.  It means having more equipment to cover the day to day business.   I have worked hard to calm the team that this arrangement is just temporary and that we will eventually be put back together as a team.
+Stacey
 
-Prior to our move I constantly questioned whether our move was necessary.  I asked about smaller, more practical changes to fit more people on the floor.  And, I specifically asked about whether Enron issues might impact the groups desire to continue to spend $7-$10 million -- even as I reluctantly packed up my boxes.
+Any specific reason we need two different portfolios?
 
-I hope you can appreciate that the current seating arrangement is a serious issue for my team and one that generates constant questions as my staff meetings.  Finding out  that we moved off of 41 for no reason at an all-employee floor meeting undermines my team's faith in my leadership.
+Stacey
 
-Not yet.
+One more change....the two desks should be broken down into separate portfolios, so we actually need two new portfolios set up in Enpower:
 
-Any news?
+East Bankruptcy
+West Bankruptcy
 
-I just got off of fifty and there is no news yet.  Last we heard, Chevron's CEO had one more call to make with someone from Texaco, and that their response was eminent.
+They should each have their respective bankruptcy book only in each portfolio.
 
-Dan
+Thanks.
+ << File: bankrupt book request.xls >> 
 
-Any news?
+I apologize, but here is the book request with a revised access/trader list....thanks!!
 
-We'll have $1.5 B. for about 15 minutes.
+ << File: bankrupt book request.xls >> 
 
-Danny - What are you going to do with $1.5 billion?  Want to buy some steel?
+Please set up a new portfolio in Enpower called:
 
-Fran,
-    I've already talked with Bob about the specifics of this, so go ahead and forward it to him (he's expecting it).
-Dan
+Bankruptcy
 
-Danny-
+There will be 2 desks which will be in this portfolio and they will be called:
 
-I have Bob Hayes' Stock Option Grant Agreement.  Should I forward it directly to him, or would you like to give it to him?
+East Bank
+West Bank
+
+The book request form is attached below:
+
+ << File: bankrupt book request.xls >> 
+
+Let me know if you have any questions.
+Thanks.
+Casey
+
+James' birthday party is that Saturday.  Before I knew that I was thinking of going home.
+
+Stacey
+
+Did you Say we had something planned for the  weekend of the 15th in December.
+
+Norman & Zhiyun,
+
+Please see the bottom of this e-mail for the original values given to Andrea for this exercise.  At the time, we had not broken out East & West and only had a total value.  My issue is that the original values do not tie to the values were are seeing today.  Just to be sure, the calcs we are running should include all Sempra deals killed on or after Saturday, Dec. 1.  Can you please advise as to which numbers are correct.
 
 Thanks,
+Stacey
 
-Fran Fagan
-Sr. HR Rep
-Enron Transportation Services
-713.853.5219
-fran.fagan@enron.com
-
-Rod,
-     I had approved an offsite Happy Hour for our Market Services Group following our string of emergencies (about a $2500-$3000 expenditure).  Considering everything that has happened, we're reviewing all costs, whether previously approved or not, and cutting where we can.  This is one that I don't think I should pull unless you feel strongly that I should.  Let me know your thoughts.
+East    - ($10,105,808)
+West   -  $24,627,341
+Total	 $14,521,533

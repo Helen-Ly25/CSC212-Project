@@ -1,100 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>376</OMNICalendarEntryID>
-        <OMNICreatedDate>1/23/2001 10:17:24 AM</OMNICreatedDate>
-        <OMNIStartDateTime>01/23/2001 11:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>01/23/2001 12:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>01/23/2001 12:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>01/23/2001 11:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>01/23/2001 11:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Kim Melodick (Your office)</OMNISubject>
-        <OMNIStartDate>01/23/2001 11:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>01/23/2001 11:30:00 AM-01/23/2001 12:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/23/2001 10:19:13 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Sue
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>377</OMNICalendarEntryID>
-        <OMNICreatedDate>1/18/2001 1:46:57 PM</OMNICreatedDate>
-        <OMNIStartDateTime>01/23/2001 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>01/23/2001 02:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>01/23/2001 02:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>01/23/2001 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>01/22/2001 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/John Lavorato reg. Florida (Lavo Office)</OMNISubject>
-        <OMNIStartDate>01/23/2001 01:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>01/23/2001 01:00:00 PM-01/23/2001 02:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/18/2001 01:47:32 PM;01/18/2001 01:47:32 PM;01/22/2001 10:16:11 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Cool--I'm in Monday--lets talk then.  Thanks. DF
+John Dushinske
+06/01/2000 08:22 AM
+Drew - Just wanted to follow up on our discussion on Monday about new 
+services, especially hourly firm.   As we discussed
+our team does not see a need to create or offer this service at this time.   
+However, we did not get a chance to discuss the merits of going forward 
+anyway to act on the receptivity of FERC to these services.   Please give me 
+a call or let me know when we can stop by to discuss briefly.  I would like 
+Tim to participate in the discussion as well.  He is out today meeting w/
+GRE and will be back on Friday.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>378</OMNICalendarEntryID>
-        <OMNICreatedDate>1/23/2001 4:38:48 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Traders Roundtable Mtg. w/Shankman rm 3321</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNICalendarDateTime>01/23/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>01/23/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>01/23/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/23/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNIOrgEntityNumber>0</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/23/2001 04:39:56 PM;01/23/2001 04:39:56 PM;01/23/2001 04:39:56 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Thanks.  John 
+
+PS - I could give you a quick update on Hubbard at that time also.
+
+Martha, please print up and sign for me and send.  Thanks.  Robert--this is 
+what I'm sending to Emma.  Nothing definite yet, but Soldano might have 
+something soon.  I didn't want to raise expectations on that yet.   DF
+
+Martha Benner
+06/01/2000 07:34 AM
+See attached.  One thing on the letter I am not sure on the procedure you 
+used in interviewing her in Houston.  Will check on the VFT order when people 
+start arriving this AM and I will get your mail sent overnight to you.  Talk 
+with you later.
+
+Martha
+
+Yes.  Thanks.  DF
+
+   
+	
+	
+
+ Drew,
+
+ I will be there. Will it be in your office?
+
+ Paul
+
+   
+	
+	
+
+Augie Shouse of V&E is coming over here at 3 tomorrow.  Dari, I'll dial you 
+in.  Kent--do you want to be involved?  Paul, could you and Ted join us at 3 
+to talk about the credit/guarantee issues?  Hopefully we'll know more by then 
+about where TCEM is coming from.  DF
+
+Lets talk about this tomorrow--obviously this changes the facts somewhat.  DF 
+01/05/2000 12:34 PM
+Louis Soldano
+Louis Soldano
+Louis Soldano
+01/05/2000 12:34 PM
+01/05/2000 12:34 PM
+I am obviously not y2k complaint.   The agreement does read as Charlie 
+indicated 
+
+? 2.3  TW shall own, operate and maintain facilities. "...capable of 
+delivering no less than 200,000 MMBtu of gas per day..." and PG&E facilities 
+"...capable of receiving no less than 200,000 MMBtu per day...".
+
+There are also pressure obligations - a minimum delivery pressure of 600 psig 
+and a maximum of 700 psig.   
+
+otherwise, there are no volume restrictions...
+
+Michel Nelson
+01/04/2000 10:09 PM
+Charlie is doing some more digging, but hasn't found anything in the 
+operating agreement to limit us to 250/d yet (other than the July or August 
+99 letter related to '250/d limits until all PCB issues are resolved'..

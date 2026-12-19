@@ -1,74 +1,75 @@
-=09=09Discussion - Questions & Answers
+Week 2 (May 21-25)
 
-I have been assuming around 10k.   Talk to you later.
+Continue working on Full Requirements model.
+Work with Risk Management (Stacey White's group) to set up delivery points =
+and curves in Enpower.=09
+Begin to book deal in Enpower - Getting access to Enpower took some time.
+Discovered that our assumption on hours for the 12x12 was incorrect.   We h=
+ad gotten about 1/3 of the deal booked by the time we realized this.
+At times, the database tables would run out of space, because we have never=
+ entered a deal of this size in the test database.  This would keep us from=
+ entering any new data.
 
-Kevin -
+Week 3 (May 29-June 1)
 
-Just spoke to Allen Stewart (PIRA).  His studies show 7,000 Mw demand erosion (around the clock) in East (excludes ERCOT).  Discussed some other interesting things that I will discuss with you later.
+Finished Excel Full Requirements model.  The EES Batch and the Wholesale mo=
+del tie out except for some minor differences on discounting and ICAP.  The=
+ current ICAP curves are            $/MW-day, and they are not calculated u=
+sing the correct numbers of days (i.e. June and July have the same MW/day p=
+rice, even though there are 30 and 31 days, respectively, in each month).  =
+This can be fixed in the curve files.  In the future we should mark the cur=
+ves as $/Kw-month.
+Again, we ran into problems with the test database.
+Completed booking in Enpower.
 
-RH
+Week 4 (June 4-5)
 
-Stuart Zisman can answer this question.
+Took 2 days to get a MTM valuation (portcalc) to work.
+Discovered deal entry errors in booking.
 
-Please let me know whether the following Milestone was achieved:
+=09
 
-06/21/01	Signing of the PSA
+Sounds OK for now.   Long term, your portfolio manager should know how to value options.
+
+Mr. Presto,
+Your current fee is 1%. I called the PaineWebber online services. There is
+no way to make the system reflect the fact that your NQ stock options don't
+go below zero. I did create 2 new portfolios for you though. So now we have
+the following:
+
+Presto-ENRON: Lists all stock options along with their gain/loss(first on we
+created)
+Presto-Enron Restricted: Lists only your restricted shares
+Presto-Enron3: Lists only those options that have a value greater than zero.
+This portfolio, I can update monthly for you, or as often as you wish. This
+is, I feel, the way that will give us the truest overall value of your stock
+options, and it will also help us focus on the in the money options for
+exercise purposes.
+
+Please let me know what you think.
 
 Thanks,
+Hank Emery
 
-Monique V. Shankle
-Risk Assessment and Control/Compliance
-Enron Corp.
-1400 Smith Street, EB 2403
-Houston, Texas 77002
-Telephone:  (713) 345-8172
-Facsimile:  (713) 646-4039
-Email:  monique.shankle@enron.com
+Thanks.
 
-Congrats.
+    -----Original Message-----
+[mailto:IMCEANOTES-+22Emery+2C+20Henry+22+20+3Chenry+2Eemery+40ubspainewebbe
+r+2Ecom+3E+40ENRON@ENRON.com]
 
-Kevin,
+   Sent:   Friday, June 08, 2001 8:31 AM
+   Will do. Let me figure something out for the online portfolio. The only
+   problems we have for the online portfolio are that it is pretty limited
+   in
+   our parameters. We'll figure something out though.
 
-I am now a member of the Enron team.  I accepted the offer for
-42,500.  The 10% shift differential is still there and I am
-waiting to hear about moving expenses.  Thanks for getting me in
-the door.  It is now time for me to kick it in the ass and
-determine my future with Enron.
+   Thanks,
+   Hank Emery
 
-DP
-
-Please approve access.
- 
-Kevin,
- 
-Thanks for the access.  Although, I am also needing access for two analysts in the group - Todd Litton and Erin Willis.
- 
-You had given access to Jaime Gualy, an associate, but he rotated out of the group in mid-June.  If you agree with the two analysts listed above, the following individuals in the Equity Group would have access to the curves:
- 
-Michelle Ruch (already has access)
-Heather Kendall
-Danielle Romain (already has access)
-Todd Litton
-Erin Willis
- 
-Thanks,
-Heather
-Llody, fyi
- 
-Heather, please have your assistant submit an eRequest for access to the curves and structuring model (Chaun can help if you need it)
- 
-- Jim
-
-Please grant Heather Kendall access to East Power Curves
-
-They have agreed to grant us access.   I granted access to power curves based on the understanding they would grant full access to all coal curves.
-
-Attached are the Nymex prices for coal.
-
-We are currently in the process of getting access to the information and will include it in the pricesheet asap. 
-
-I have also asked for the PRB curves as well.  They are currently checking to see if they will be granting us access. 
-
-Rika 
-
- << File: NYMEX_072301.xls >>
+   -----Original Message-----
+   I think you forgot the cash position.  I would rather have on-line
+   valuation, even if the $'s aren't perfect.   I like to look at my
+   personal
+   equity portfolio (includes Enron hedging) separate from Enron granted
+   stock
+   and option value.

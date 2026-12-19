@@ -1,80 +1,75 @@
-The Associates PRC was completed on Monday, July 24.  As the PRC rep, I will 
-communicate the final ranking from the PRC process to your supervisor.  I 
-received a copy of the rankings from Charlene on Friday while I was on 
-vacation.  I will be communicating the final rankings to each Associate's 
-supervisor today.  It is your supervisor who will the one be to give you your 
-performance review and the ranking.  In your case, I would guess that Jean 
-and your new supervisor will have to work out which one (or both) will do 
-your review.  --Sally   
+David Smith
 
-Sally,
+This is TW pressure at the inlet of the Griffith I/C.
 
-I don't know whether you or Jean (or Paul?) should be doing the feedback 
-meeting.  If you will be doing it, please respond with your earliest 
-availability to conduct that meeting.  I am fairly open currently except for 
-3pm-4pm Mon-Thurs.  
+(Embedded image moved to file: pic30674.pcx)
 
-Thanks,
+Mom,
+     hey what are you up to nothing much here man today   i  had to mow the lawn man its really hot down here is it really hot there ....................i still dont have a sun tan yet but its getting there u know.............. man i miss u so much and i mean hah i dought you miss me u are probably haveing to much fun to even think about me..............    >=) thats ok im haveing alot of fun here too .............man i cant wait till i come home i miss u so much..................umm i really dontknow what else to say so i mean i guess iwill talk to you l8er or sometin i have to go get ready to go to the mall and get somemore clothes and a new bathing suit and shorts and shoes so i will talk to you l8er love ya byebye.............
 
-Grant W. Zimmerman
-Enron Broadband Services
-Phone:  (713) 853-6210
-Fax:  (713) 646-8795
+<3  Kara
 
-The Associates PRC meeting has been rescheduled for Monday, July 24th at 9:00 
-am.  I have also sent an e:mail message to the associates letting them know 
-about the new date.  
+We need to keep our communications open to the plant.  I know that during their test mode they have had a variance in load projections.
+Hopefully when they become operational their loads will be more steady.  
+Ken,
+Sorry about yesterday.  Thanks to your quick responce to our gas control so we could correct the problem before the plant
+went down.  
+If you have any more questions please call. 
 
-We have a new date - Monday, July 24th beginning at 9:00 am.  I will contact 
-your supervisors after the PRC meeting to let them know the final results.  
-Your supervisor will give your performance review and will be able to 
-summarize the feedback received through the PEP system during the review.  
+Thanks DS  713-853-4299
 
-Thanks for providing your resumes.  I will feel more informed during the 
-process.   
+Citizens Griffith Az. I/C (Mainline Takeoff)(GRIF)
 
-Today's Associates PRC meeting that was to begin at 1:30 has been cancelled 
-and will be rescheduled for a date yet to be determined.  Both the morning 
-Analyst PRC meeting and the Associates PRC meeting were scheduled for the 
-same location and with Joe Sutton as chair.  The Analysts PRC meeting is 
-apparently running very long, so someone from the program office called to 
-cancel the Associates PRC meeting for this afternoon.  I will let you know as 
-soon as I know a rescheduled date.  
+The lo pressure alarm on the analog page for the downstream pressure going to the Griffith plant from TW's mainline 
+has been reset at 800#.  
+The lo lo pressure alarm is set at 750#.
+Reason:  This should give you time to react to possible low pressure concerns in the 3 to 4 miles of pipe from mainline to 
+              Griffith plant and hopefully prevent any plant upsets.  This is for our protection.  You may need to raise the
+              setpoint.
+For call outs for alarms TW operations is responsible. 
 
-In preparation for today's PRC meeting, I was able to meet in person with 
-most of your supervisors to get input on your job responsiblities, 
-accomplishments and performance.  For those that were unavailable for a 
-meeting, we managed a phone call or at least a series of voice mails to 
-accomplish the same thing.  I also have any materials that you may have 
-provided to your supervisor for the mid-year review process, as well as 
-copies of the internal feedback that was gathered through the PEP system.  
+If anyone does not agree with this please let me know and we can discuss.
 
-With this delay in the meeting date, I have the time to ask for a copy of 
-your resume.  The PRC process clearly focuses on your performance 
-specifically from January through June 2000.  However, it would be helpful to 
-me in representing you to at least be familiar with your backgrounds.  Please 
-e:mail a copy to me or you can send a hard copy to EB3015.  A couple of you 
-have come by my office to meet with me.  I would also be happy to put a name 
-and face together for others of you or to talk by phone if you are not in 
-Houston.  My extension is 35926. 
+Griffith Power Plt. El Paso and TW (CITZ)
 
-Count on me for interviews at OU on Monday, October 30.  If possible, I would 
-love to fly up on Monday morning, preserving my Sunday night at home.  The 
-first flight from IAH to OKC arrives in OKC at 8:10 am.  I could easily be in 
-Norman for a 9:00 am interview.  I can also stay for interviews on October 
-31, with a target of catching a flight from OKC at 1:35 pm back to IAH (the 
-next flight after that for leaves OKC at 4:36 and arrives at IAH at 5:56, 
-putting me at my house around 7:00 - too late for the start of trick or 
-treating with a 2 year old).  
+We monitor these two sites as EMAR for Citizens.  Remember anytime you receive alarms on these points you refer
+to the call out list for Citizens.  If you have questions please refer to the handout you received or call me.
+The plant is currently down and planning on coming on line and commercial Tuesday September 11.
+There are still some questions on which is the better way to set the site for flows.  Let me know what you think of 
+setting TW on pressure control and El Paso on flow control.  
+Reason:  TW pressure is higher and with El Paso on flow control this will allow TW to take the swing when Griffith
+              has orders from both pipelines.  Let me know of your experience with this and let's discuss and write up  
+              some guidelines for us to follow.  
 
-I plan to have dinner on Monday night with Chris Hoyle, the student that Jody 
-Crook believes is the top graduate from the business school this year.  I 
-would like to get to know him since I did not interview him when I was at OU 
-this last time.  
+Thanks DS
 
-I have also forwarded your message on OU to Cary Carrabine in the Chicago 
-office.  I will let you know what I hear back from him.  Consider Shona 
-Wilson and Steve Venturatos as interviewers again if you are short on 10/30 & 
-31.  
-Finally, I have noted November 10 on my calendar for the management 
-overview.  Keep me posted on details.  --Sally
+FYI
+
+DS
+
+On may 26th unit 103 went down on high bearing temp #4 main bearing. In the last two weeks this bearing has been changed two other times due to high temp problems. The last time the bearing was changed Roy Smith identified a high spot in the saddle area. This would cause a heavier load on the bearing and would result in temp problems. Today (Monday 28th) we worked on cleaning up the high spot. We also identified that the bearing that was installed also had a bonding problem. The babbitt on the bearing was pealing off. We then installed a bearing and took a complete set of deflection readings. The readings on number 2/10 throws indicated that the #4 main bearing is not over loaded. How ever the readings on numbers 7/15 indicate that #14 main is loaded heavy and might explain why this bearing is running higher then normal. Tomorrow ( Tuesday 29th.) we plan on making some adjustments to the chocks to relieve some of the load. 
+  On Tuesday and Wednesday the Kingman team will be changing a turbo and after cooler. Myself and Roy Smith and two Tehas crew members will be working on the main bearings. We should have the alignment and bearing problem resolved by the time the turbo work is complete. 
+
+Ronnie....... 
+
+FYI
+We had to pull unit 2 from Plant held for future use at P-3 on the below date.
+
+DS
+At 11:23 on may 28th I had to have p-3 put on unit two to supply gas for the 130mmbtu deliveries we had sched. behind that station.
+
+			H. Cummings
+
+Lindy,
+You are correct they are physical plant receipt points.
+The Pecos Diamond plant is the straddle plant located on the Atoka Lateral.
+
+Thanks DS
+
+I don't think any of these are straddle plants.  (The plant we discussed previously, I think, was the Peco Diamond which is a straddle plant.)
+
+Linda, am I correct on these 3 below?
+
+Sorry it took me so long to respond.  Maybe you already have answers to this.
+
+I'm afraid I asked you this question before, but I can't find where I wrote down your answer. Sorry.

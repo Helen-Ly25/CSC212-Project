@@ -1,78 +1,77 @@
-K, J & G are coming for an overnight Sat.  Karin has a haircut appt.  Glad
-for the company.
+Attend one of our World Markets Energy training sessions: 
+		
+September 11	1:30 - 2:30 P.M.	EB5C2
+September 11	2:45 - 3:45 P.M.	EB5C2
+September 11	4:00 - 5:00 P.M. 	EB5C2
 
-Mother's a/c went out in her car as she was leaving Austin on the 5th.  All
-that way to Houston in the heat.  At least she left early.  She just spent
-$800 for a new compressor for that old heap.  Couldn't believe it.  She had
-just spent $200 for freon on her previous trip--it all leaked out.  Even with
-her other gas guzzler, $1000 would have gone a long way paying for gas.
+	Seats fill up fast! To reserve a seat, please call Stephanie E. Taylor at 5-7928
 
-Hope you're having a good week.  Did Bill make it home?  love, mum
+Check the eSource training page at http://esource.enron.com/training.htm for additional training sessions and vendor presentations.
 
-Oops, I meant to send this note to Mary Darveaux instead -- my apologies!
+<Embedded Picture (Metafile)>
 
-   
-	
-	
+Dear Vince,
+Your Northern Light account has been activated.  Please use the following to sign on:
+	User Name:	vkaminski
+	Password:	kaminski1
+Please let me know if I can assist you in any other way.
+Stephanie Taylor
+eSource
+5-7928
 
-Susan, I don't believe I'm involved in this filing.   Donna
+Ron:
 
-   
-	
-	
+I added to your spreadsheet the valuation of the combined Peregrine and Shortfall restrictions using an approach that Vassant and I discussed yesterday. 
+It assumes: 
+	1) Below $50.00 Shortfall will have restrictions on the whole number of shares (18MM shares); 
+	2) Above $76.00 Peregrine will be fully rstricted.
+	3) Between $50.00 and $76.00 Peregrine will bear a restriction proportional to (S-50)/(76-50) on 18MM shares and 
+	   the Shorfall takes the restriction on the remaining shares.
+Let's fix some time today to discuss the approach and results.
 
-I know you do not want to think about this today, but I'm just thinking ahead 
-to next week.  Let's come up with an action plan for drafting TW's Order 637 
-compliance filing.  You two should be experts by now!  Give me a call Monday 
-or Tuesday, and let's discuss getting started, and I will get to work on a 
-draft.  I still have the marked up tariff sheets from when we talked about 
-this in March or April.  
-
-Drew -- I've looked at this and it is fine; really does not deviate from what 
-we have posted before.
-
-One issue that arose Friday was whether our all-or-nothing approach (i.e., 
-shipper must take all 49,000 dth of capacity or none at all -- or all 20,000 
-or none at all) constitutes tying.  The 49,000 package includes 35,000 to 
-North Needles and 14,000 to Topock.  So if a shipper wants the Needles space 
-it has to take the Topock space too.  This looked like a clear case of tying 
-to me until I remembered that this capacity is now, and has been, posted and 
-available and any shipper can bid on any part of the Needles space right now 
-if they wanted to and we'd sell it to them without making them take the 
-Topock space.  That'll be true during the IOS too -- i.e., nothing can stop 
-shippers from bidding on the Needles space outside of the IOS process.  This 
-is just a situation in which we're putting a special package together with 
-the expectation that the price will reflect the fact that the less desirable 
-Topock space is part of that package.  
-
-Does this make sense to you?  If not, give me a call.
-
-   
-	
-	
-
-pls let me know if this looks ok to you.  thanks df
-Christine Stokes
-07/17/2000 10:28 AM
-TRANSWESTERN PIPELINE COMPANY 
-INTERACTIVE OPEN SEASON 
-APPROVAL REQUEST
-
-Please review the attached file for the announcement of Transwestern's 
-Interactive Open Season (IOS) to be held Friday, July 21, 2000.  The 
-following summarizes the bidding rules and capacity definition for the two 
-bid packages of East of Thoreau (EOT) to California capacity:
-
- Package 1:
- Volume: 20,000 Dth/d
- Term:  3 months (August - October, 2000)
- Path:  East of Thoreau to California.  Maximum available delivery capacity 
-   of 12,000 Dth/d at Needles, Ca.  Remaining may be chosen between
-   PG&E and Mojave.
  
-Package 2:
- Volume: 49,000 Dth/d
- Term:  12 Months (November 1, 2000 - Oct. 31, 2001)
- Path:  East of Thoreau to California.  Maximum available delivery capacity
-   of 35,000 Dth/d at Needles, Cal.  Remaining may be chosen between
-   PG&E and Mojave.
+
+Thanks
+Paulo Issler 
+
+Paulo,
+Attached is the option valuation model that I put together.  Also, the high end number for the Peregrine/Shortfall forwards range is actually $75.89, rather than the $76 which I gave you.  Thanks again for the assistance.
+Ron
+
+ << File: Put Option Valuations.xls >>  
+
+Larry,
+
+I shall be glad to join you and Prof. Goldenfeld for dinner.
+
+Vince
+
+Guys:
+         Professor Nigel Goldenfeld of the University of Illinois, [who
+also runs an options pricing software firm, NumenX, with Professor Mitchell
+Feigenbaum of Rockefeller University] will be visiting the University of
+Houston Physics department Monday and Tuesday September 24-25.  Goldenfeld
+arrives on Monday afternoon, and we were wondering if there would be any
+interest in anyone there going out to dinner with us on Monday evening
+(Sept. 24).  His Colloquium will be given at 3:00-4:00 PM (rather than the
+normal 4:00-5:00 PM) on Tuesday afternoon in room 634 SR1 on our campus,
+but at present it is on Soft Condensed Matter Physics, and I don't know if
+he will say anything about his work in "Econophysics."  He has also been a
+pivotal person in starting an "Econophysics" program at Illinois.  You can
+either let me know or get in touch with Mike Gorman, who is coordinating
+his visit, at 713 743 3558 (or Gorman@uh.edu).
+
+                                                 Larry
+
++------------------------------------------------------------------------------+
+| Prof. Lawrence S. Pinsky, Esq.                                   |
+| Chairperson                                                               |
+| Physics Department                                                   |
+| University of Houston                                                  |
+| Houston, Texas 77204-5005                                        |
+|
+|
+| Tel. +1 713 743 3552 (Private +1 281 488 6719)            |
+| FAX: +1 713 743 3589 (Private +1 281 488 4339)          |
+| e-mail: pinsky@uh.edu                                               |
++------------------------------------------------------------------------------+

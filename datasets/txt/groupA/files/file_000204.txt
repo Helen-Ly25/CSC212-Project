@@ -1,75 +1,74 @@
-SAVE THIS link <http://texasmonthly.savethis.clickability.com/st/saveThisPopupApp?clickMap=saveFromET&partnerID=989&etMailToID=1882864300>	 FORWARD THIS link <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=forward&etMailToID=1882864300&partnerID=989>	
- 	
-Please note, the sender's email address has not been verified.	
- 	  	
-Get your EMAIL THIS Browser Button and use it to email information from any Web site.	  <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=browserButtons>	
- 	  	
-	  <http://images.clickability.com/eti/spacer.gif>	
- 	  	
+Major Support
+Financial            /Resistance    Last    Posture/Since  Alert
+****************************************************************
+BIX Banking          660     710     647    BEARISH   1.14 *
+XBD Brokerage        545     725     638    Neutral   1.14 *
+IUX Insurance        600     620     588    BEARISH   1.14 *
 
-Tom,
+                   Major Support
+Other                /Resistance    Last    Posture/Since  Alert
+****************************************************************
+RLX Retail           800     860     814    Neutral   1.08
+DRG Drug             720     795     740    Neutral   1.08
+HCX Healthcare       710     780     726    Neutral   1.08
+XAL Airline          310     350     312    Neutral   1.12
+OIX Oil & Gas        245     260     240    BEARISH   1.14 *
 
-I agree w/ this position (67,016 Peak) as of last night.
+Posture Alert
 
-Thanks,
+After tumbling more than 350 points over the past two days, we
+have turned BEARISH across the Dow Jones 30 and select
+industry sectors including Banking, Insurance and Oil & Gas.
 
-Errol, X5-8274
+A detailed description of our Market Posture and its
+applications can be found at:
 
-Hi Errol, 
+www.optioninvestor.com/marketposture
 
-We're trying to generate our executive reports for Power positions from EnPower directly (trying to avoid using multiple spreadsheets). For the Financial group's power positions, I'm using the GASPOW portfolio in Enpower. For effective date 10/24, the query returned the numbers below for Peak and Off-Peak, respectively. Please confirm that these are correct and that these numbers capture all of your traders' positions.
+Market Sentiment - By Pinnacle Capital Advisors
+******************************************************************
 
-Thanks.
-- Tom
+Stay Focused on the Pinnacle Index
 
- << OLE Object: Picture (Metafile) >> 
+After selling off precipitously over the past couple of days, it
+is very important to keep in eye on the Pinnacle Index and other
+put/call ratios for clues as to whether the sell-off is a major
+reversal or profit taking.
 
-Looks good.  Settlement is last nite's settle.
+Based upon the early returns, it appears that most option
+speculators are viewing the sell-off as profit taking and this
+could be prove BEARISH over the near-term.  Despite the negative
+economic news from Brazil, the Pinnacle Index actually climbed
+and other put/call ratios indicate increased call buying.
 
-Errol
+Add this to the latest Bullish figures from Investors
+Intelligence (60% Bullish 1/14) you get the impression that
+investors are ignoring economic and corporate earnings pressures.
 
-Errol,
+Pinnacle's short-term indicators are still flashing bearish
+overtones over the near-term so we advise subscribers to
+tightly protect their long positions.  Any questions
+regarding market sentiment can be directed at:
+pinnacle@optioninvestor.com
 
-Please review and revise as necessary or confirm to me that this is acceptable to send (I just need the actual settlement date)
+Market Sentiment at a Glance
+********************************************************************
+                                Friday    Tues    Thurs
+Indicator                       (1/8)    (1/12)   (1/14)   Alert
+********************************************************************
 
-Diane
+Pinnacle Index (OEX):
+Put/Call Ratios:
+Peak Open Interest (OEX):
+Puts                              575     575      575
+Calls                             620     630      630
+P/C Ratio                         1.3     1.0      1.0
 
- << File: Carr-Expit 10.25.doc >> 
+Market Volatility Index (VIX):
+Investors Intelligence:
+The Power of Expectation Analysis
 
-fine
-
-Correction!
-
-13 through the 31st.
-
-Thanks,
-
-Dan
-
-Sounds good
-
-Errol,
-
-I would like to take vacation starting on the 13th and ending on the 28th.
-
-Please let me know if there is a conflict as soon as possible.
-
-Thanks,
-
-Dan
-
-what is this?
-
-Errol,
-
-Do you know if the trade below Frank is talking about was booked to NGI-Malin or to another curve.  His concern is that there isn't a volatility curve set and the P&L/Positions may be off.  
-
-KK
-
-Bharat was digging around in ERMS and noticed that NGI-Malin is missing a vol curve.. 
-The immediate concern was gas VAR, and think I'm, okay given below?
-The second concern is Larry May.
-Larry booked $8MM last week on SoCal option trade.  The question I have is where is his vol curve?  How can he book $8MM when he isn't even posting a vol curve for Malin?was his trade elsewhere
-Can you all noodle around for me?
-Thanks
-Frank
+It has often been said that the crowd is right during the
+market trends but wrong at both ends.  Measuring and
+evaluating the sentiment of the crowd, therefore, can give
+savvy option traders a decided edge.

@@ -1,75 +1,74 @@
-HELLO,
-I will be in Houston next week.  I would like to stop by to visit with you on 
-Monday morning, November 12th.  Please let me know if this meets your 
-schedule.  
+Zone 1   Zone 2   Zone 3   Zone 4   Zone 5   Zone 6
+Rec. Zone
 
-Thanks,
-Jack Lollis
-Pipeline Equipment, Inc.
-(918) 224-4144
-(918) 224-4455 fax
-PEITulsa@aol.com
-Visit our website @ www.pipelineequipment.com 
+Zone 1    0.24     0.50     0.75     1.86     2.74     3.20
+Zone 2    0.50     0.30     0.55     1.66     2.54     3.00
+Zone 3    0.75     0.55     0.29     1.40     2.28     2.74
+Zone 4    1.86     1.66     1.40     1.15     2.03     2.49
+Zone 5    2.74     2.54     2.28     2.03     0.92     1.38
+Zone 6    3.20     3.00     2.74     2.49     1.38     0.50
 
-The "revised" bear looks better, a little softer, more cuddly.  I'd do the revised version.
-kh
+Zone 4A (Mobile Bay) Commodity Rate   0.34
 
-What do you guys think about these 2 posters?
-LV
+Summary of Rate Schedule IT Commodity Maximum Rates
+(Excluding Surcharges)
 
- << File: Enronkids_Poster_OrgBear.pdf >>  << File: Enronkids_Poster_RevisedBea.pdf >> 
+Commodity Rates (cents/Dt)
+Del. Zone
 
-Lillian:
-Attached are two Enron Kid's posters. One of the logos has changed the outline of the teddy-bear to make him feel a little less threatening while the other keeps to the original logo. 
+          Zone 1   Zone 2   Zone 3   Zone 4   Zone 5   Zone 6
+Rec. Zone
 
-Thank you, 
-Aramis Nunez	
-ext.51816
+Zone 1    06.37    08.72    12.00    24.10    33.10    37.96
+Zone 2    08.72    06.76    10.04    22.14    31.14    36.00
+Zone 3    12.00    10.04    07.69    19.79    28.79    33.65
+Zone 4    24.10    22.14    19.79    16.51    25.51    30.37
+Zone 5    33.10    31.14    28.79    25.51    13.41    18.27
+Zone 6    37.96    36.00    33.65    30.37    18.27    09.27
 
-message from Doug Pedigo
- 
- 
-The shooting east of you was actually southeast, mostly south of me and off our property.  I hunted at the southeast corner of our property, 2 miles from the front gate.  We got 1 mallard and 3 woodducks, but did not see a big number of ducks.  The water dropped 1.5 feet from the day before and had mostly receded completely off our property.  The mallards and woodies had followed the water south -- that's what all the shooting was.  They really got into them down there.  We are competely dry in the woods now.
+Zone 4A (Mobile Bay) Commodity Rate   7.39
 
-Doug Pedigo 
+For additional information please contact your Customer Service
+Representative or Rate Department Representative.
 
-Ben and Ron--
-	Following up on our meeting today, I need to know what my negotiation parameters are regarding the fuel charge for our Sun Devil Project.  How much (if any) can I discount the fuel charges for Sun Devil shippers, based on the following assumptions, 
+Charlotte Hutson
+Manager - Rate Department
+(713)215-4060
 
-Project cost $911mm
-Include all compression adds/mods from Doug Cebryk engineering scope dated 9/28/01
-Incremental Volume MMBtu/d: 780,000 San Juan, 810,000 Mainline, 500,000 to Phoenix, 310,000 to Cal Border
-Of 1,520,000 total capacity to Cal Border and 500,000 to Phoenix, assume 390,000 has to come from East of Thoreau
-Assume load factors in 10% increments from 50% west flow up to 100%.
-Assume fuel collection of 5% from shippers
+Scott Goodell said the Sonat items look correct.  The other items are for the 
+Central Desk and I don't know who looks at it.  It's probably ok since the 
+Central Desk items are more straight forward.
 
-In theory, we all agreed in the meeting that with the additional loop line installed for Sun Devil, and the new compressors at stations 1-4 are more efficient, then the actual fuel use should be less.  Please verify this for the load factors above.  If we can keep the same net fuel retainage, but collect less because our actual fuel use is less, then this is a win-win for both TW and the Sun Devil shippers.
+Darla Saucier@ENRON
+02/01/2001 11:47 AM
+Please take a look at these prior period adjustments that came across in 
+Unify this month.  Should I forward these invoices to New Power?
 
-Is an answer possible by Tuesday 11/12?
+Thanks!
 
-thanks
-kh
-x35559
+Nope.  How's that for an anwser.  Noone responded and I would be more than 
+happy to have a big ol meeting on it too.
 
-Ben and Ron--
-	Following up on our meeting today, I need to know what my negotiation parameters are regarding the fuel charge for our Sun Devil Project.  How much (if any) can I discount the fuel charges for Sun Devil shippers, based on the following assumptions, 
+Darla Saucier@ENRON
+02/01/2001 11:42 AM
+Hi Chris,
 
-Project cost $911mm
-Include all compression adds/mods from Doug Cebryk engineering scope dated 9/28/01
-Incremental Volume MMBtu/d: 780,000 San Juan, 810,000 Mainline, 500,000 to Phoenix, 310,000 to Cal Border
-Of 1,520,000 total capacity to Cal Border and 500,000 to Phoenix, assume 390,000 has to come from East of Thoreau
-Assume load factors in 10% increments from 50% west flow up to 100%.
-Assume fuel collection of 5% from shippers
+Did you ever get an answer on this?
 
-In theory, we all agreed in the meeting that with the additional loop line installed for Sun Devil, and the new compressors at stations 1-4 are more efficient, then the actual fuel use should be less.  Please verify this for the load factors above.  If we can keep the same net fuel retainage, but collect less because our actual fuel use is less, then this is a win-win for both TW and the Sun Devil shippers.
+Chris Germany@ECT
+01/04/2001 04:25 PM
+Hey gang.  Attached is the maualy invoice for Oglethorpe.  I have fixed the 
+pricing and the volumes on the top part of deal 516907 to match the maual 
+invoice.  Can we adjust the expected volumes in Sitara to match the manual 
+invoice?  If yes, how do you balance Unify since these are deal volumes and 
+not actual flow volumes.
 
-Is an answer possible by Tuesday 11/13?
+AND Sherri, how this be entered from the accounting side in Unify, since 
+scheduling vs actual flow vs billing are all different?
 
-thanks
-kh
-x35559
+Darla Saucier@ENRON
+01/04/2001 03:50 PM
+Can the Sitara ticket be updated to match this invoice?
 
-FYI, I will be out of the office on Monday11/12 but will plan on working the lobby the remainder of next week.
-
-thanks
-kh
+Hey - I just started taking a Spanish class last week.  My class name is 
+Miguel and I'm a cocinero!

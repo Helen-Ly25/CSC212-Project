@@ -1,73 +1,74 @@
-Okay here is the question:  Marketing and Gas Logistics is asking if they can retier retroactively to March 2001 up to current.  We have retiered for other reasons in the past due to our own measurement problems and this also appears to be Northern's "mistake" by providing misinformation.  What is your feel for this or  would be better to enter into a "settlement" with WTG Marketing so as not to set a precedent.  
+TGS wants to close a swap with us starting November 1st. The problem is that 
+their lawyer, Enrique Prini (do you know him??) is going for vacation next 
+monday for two weeks. I told the guy from TGS that he should have Chris 
+Dougall taking over while he is outside, but he did not sound convinced. 
+Maybe you could talk to Chris?? But still, let's wait until they send us 
+their comments.
 
-Lynn or Janet,  feel free to straighten me out if I have the story confused.
+Rolo
 
-Mary Darveaux
-Rates & Tariff ETS 
-Enron
-mary.darveaux@enron.com
+We will conference you in at 9 am (Houston).  Thanks.  Sara
 
-	
-	It looks like we are on for a meeting with Oneok on the 29th.  Are you
-	guys in the office on that day?  The main topic of discussion is
-	the new Mid Continent Market Center interconnect at Bushton.
+Andrea Bertone@ENRON_DEVELOPMENT
+10/13/99 05:34 AM
+Sara: I will participate. Let me know if there is going to be a call in 
+number.
 
-	Please let me know if you are available or not.  Thanks. Lynn
+Sara Shackleton@ECT
+10/12/99 12:09 PM
+In an effort to establish regular communication on the progress of trading 
+issues (primarily related legal and tax perspectives)  in the S. Cone, Lynn 
+and I have agreed to conference on Friday, October 15 at 9 am (Houston time) 
+and weekly at that time.  Would anyone else like to participate this Friday?  
+If you are interested in participating on a weekly basis, are Fridays at 9 am 
+(Houston time) convenient for you?  My immediate concerns are financial 
+trading issues.  However, we can focus on all relevant issues as we so 
+determine.  I will create a "short list" to initiate discussion.  Thanks.  
+Sara
 
-	FYI.  Is this the same on NNG and TW?  Thanks. Lynn
+Hope you are well!  I had a wonderful vacation in L.A.  I never made it to 
+either the Norton Simon or the Getty; I'll just have to plan another trip to 
+the west coast.
 
-	I received a question this morning from FGU regarding a cut they got on contract 5141 for ID-2.  The total volume nominated on the
+In connection with your recent review of our standard ISDA Schedule, Credit 
+Support Annex and legal opinion (the "Documents"), could you please advise as 
+the whether additional provisions are required or advisable in any of the 
+Documents when our counterparty is an Argentine public utility, municipality 
+or other type of regulated entity.  In the U.S., we use the ISDA 
+Multicurrency - Cross Border boilerplate and incorporate most of the ISDA 
+municipal language and some of our own into the Schedule for municipals and 
+governmental entities.  However, for public utilities which are general 
+corporates (and not governmentally owned), we take a different approach and 
+incorporate language which might trigger an "Additional Termination Event" 
+for "regulatory type developments" (e.g., orders issued by a public utility 
+commission) which would cause or might cause our master agreement to become 
+void or unenforceable or similar swap agreements to become void or 
+unenforceable.  For example:
 
-	contract did not change from ID-1 to ID-2, however, they did move around some volumes on their delivery points - (decreased some
+"The filing of a motion, pleading, application or other similar action in any 
+proceeding or action by Party B, a commission, regulatory agency or other 
+entity having jurisdiction over Party B, in respect of Party B, or in respect 
+of any other similarly situated entity organized under the laws of the 
+state(s) in which Party B is located or regulated, to the effect that 
+performance under this Agreement or one or more Transactions hereunder or 
+similar agreements is unlawful or that this Agreement or one or more 
+Transactions hereunder or similar agreements are void or voidable." 
 
-	primary delivery points and increased alternate-firm delv. points).  When we did the Market Area allocation for ID-2, it looked at
+By fax, I will send you our Municipal Schedule.
 
-	the "alternate point" increase as "incremental" - even though total contract volume remained the same.  I was somewhat confused by
+Please advise as to changes in both the (i) Schedule and (ii) legal opinion 
+for both (a) public utilities (corporates, non-governmental) and governmental 
+entities (municipals, public agencies, governmental utilities, etc.).  Please 
+call if you have any questions.  Regards.  Sara
 
-	this cut  and talked with Joe Hoang.
-
-	According to Joe:  PLEASE NOTE that the Market Area Flowing rights for a contract are retained by:
-
-	1)   Contract
-	2)   Gas Type
-	3)   Nominator - Duns
-
-	
-	Therefore, if a shipper  has a total of 30,000 mmbtu's of flowing gas rights on a contract:  10,000 Alternate firm and 20,000
-	of Primary firm and they change their nom - reducing the Primary firm volume to 15,000 and increase the Alternate firm
-	volume to 15,000 - the additional 5,000 of Alternate firm would be considered "incremental".
-
-	FYI
-
-	Lynda
-
-	Rob and Teb, this is the agenda I left you a message about.  I realize this is last
-	minute, so if it does not work for you to visit with Mr. Formaggio, I think we can cover
-	the time.  Thanks. Lynn
-
-This is the schedule so far for Mr. Formaggio, who has asked to meet with someone in Enron to understand more about the general operation of a big pipeline (dispatching, the nomination and balancing operation, the allocation of measurement, and other major aspects of third-party-access implementation, including OBAs with interconnecting pipelines).
-
-He was scheduled to arrive this afternoon, and will be staying at the Hyatt Regency.  
-
-Thursday, 8/23
-
-9:00 through	Arrive at Enron.  He was given either Ginger Dernehl or myself as initial contacts.  
-   Lunch	Advise John Buchanan of arrival (X.37429).  
-	John will come to 47 to escort Mauro down to 41 for presentations by Lynn Blair and others about ETS gas logistics.
-	Then Mauro will meet with Dannis Bellard for a tour of Gas Control.
-
-3:30-4:30	Meet with Julie Gomez, VP of Long-Term Fundamentals-Gas
-
-Friday, 8/24
-
-11:00-12:00	Meet with Rick Shapiro and Jim Steffes, Government Affairs-The Americas
-
-I am trying to arrange a meeting also with George Smith, either at about 2:00 on Thursday or on Friday morning.  He is a manager in the EWS logistics area who could talk about pipeline operation from the shipper perspective.
-
-	Jim, good idea.  I had not thought about that.  Thanks. Lynn
-
-Lynn, 
-
-I talked with John Buchanan and we decided not to do the pop up notice for the new scheduled quantities report because we reserved that means of communication for instant critical notices.  So, we are going to send an email notice to all users using the email distribution list that we have for critical notices.  This email list should cover all active users whether they are online users or EDI users.  Also, I can put more info in an email notice.  
-
-Jim
+Randy,
+I can certainly participate in your Tuesday morning meetings (and I can 
+appreciate the time constraints under which Andrea is working!).  I believe 
+that Lynn will defer to Rick's participation.  Please let me know if there is 
+a call in number.  I think that I will be able to keep you updated through 
+your meetings.  My need for meeting with Lynn and Brent stems from the fact 
+that we are "offshore" Brazil and need to communicate regularly to keep the 
+fires burning.
+Have a great weekend!  I just got back from my vacation - I went to L.A. - 
+and the weather was extraordinary.  So was the food.  I'm looking forward to 
+Sao Paulo.  Will see you soon.  Sara

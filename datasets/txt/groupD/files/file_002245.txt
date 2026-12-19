@@ -1,75 +1,76 @@
-Recommendations:
-
-Work with Anthony Dayao to set up a system that can handle these trades for position management, valuation, reporting, scheduling, settlements, accounting, etc.
-In the interim:
-
-Enhance RPS to make the valuation consistent with the batch valuation process.  This includes strengthening information for position and DPR reporting.  As well, create tools to help identify change in valuation due to curve shift, reg switch options, and new deals.
-Enhance Intramonth valuation and reporting (East desk does not currently have an intramonth book).
-Integrate the Tariff Valuation and Reporting.  Currently, this is done in a stand-alone spreadsheet application.
-Support the Curve Database project which will allow the breakdown of curves into its components (as opposed to current bundled curves).
-Move all the EPMI hedges to Enpower.  All hedges will become desk to desk instead of being entered in both RPS and Enpower.  Position and P&L reports will have be integrated between Enpower and RPS. 	
-
-Here is a breakdown of what it took to 'rebook' this trade:
-
-Week 1 (May 14-18)
-
-Read Contract.
-Get Batch model, as well as a breakdown of value between Energy, Ancillary's, etc.
-Sit with Underwriting to answer questions about Load growth and contractual questions.
-Work on Wholesale Full Requirements model (in Excel) to check valuation.
-
-Week 2 (May 21-25)
-
-Continue working on Full Requirements model.
-Work with Risk Management (Stacey White's group) to set up delivery points and curves in Enpower.	
-Begin to book deal in Enpower - Getting access to Enpower took some time.
-Discovered that our assumption on hours for the 12x12 was incorrect.   We had gotten about 1/3 of the deal booked by the time we realized this.
-At times, the database tables would run out of space, because we have never entered a deal of this size in the test database.  This would keep us from entering any new data.
-
-Week 3 (May 29-June 1)
-
-Finished Excel Full Requirements model.  The EES Batch and the Wholesale model tie out except for some minor differences on discounting and ICAP.  The current ICAP curves are            $/MW-day, and they are not calculated using the correct numbers of days (i.e. June and July have the same MW/day price, even though there are 30 and 31 days, respectively, in each month).  This can be fixed in the curve files.  In the future we should mark the curves as $/Kw-month.
-Again, we ran into problems with the test database.
-Completed booking in Enpower.
-
-Week 4 (June 4-5)
-
-Took 2 days to get a MTM valuation (portcalc) to work.
-Discovered deal entry errors in booking.
-
+HOUSTON (Dow Jones)--In the latest update of Enron Corp.'s (ENE, news, msgs) 
+bandwidth trading activities, the company's chairman said Tuesday that it has 
+completed about 90 trades of telecommunications bandwidth. 
+	Speaking at the Dain Rauscher Energy 2000 Conference, Enron Chairman Ken Lay 
+talked about the current status and futures plans the company has for 
+bandwidth trading and broadband services. 
+	Asked what kind of company Enron is, Lay gave an answer that shows the recent 
+expansion of the company's business strategy beyond energy. Enron is still 
+basically "an energy and broadband company," he said. 
+	While energy is still the source of most of Enron's revenue, Lay's answer 
+underlines the growth potential it sees in broadband services and bandwidth 
+trading. A number of Enron officials have been quoted in the last year as 
+saying that, in a few years, it could be making as much money from those 
+areas as it now makes from its lucrative natural gas and power businesses. 
+	Enron plans to spend $600 million-$650 million this year and about the same 
+amount over the next two to three years on broadband and bandwidth trading, 
+Lay said. It will spend more during that time if necessary. 
+	In fact, the company is planning to sell energy assets around the world in 
+emerging markets that aren't growing quickly enough to meet Enron's 
+standards. Proceeds will be deployed into businesses like broadband and 
+bandwidth trading, which are growing more quickly, he said. 
+	In pioneering bandwidth trading as a commodity, Enron's 90 bandwidth deals 
+put it far ahead of competitors in that nascent market area. El Paso Energy 
+Corp. (EPG, news, msgs) officials have said they have done 5-10 bandwidth 
+trades this year. Companies like Williams Communications Group (WCG, news, 
+msgs) won't talk about the number of bandwidth trades they have made. 
+	Bandwidth is the capacity to move data between two points on a 
+telecommunications network. 
+	Enron will finish deploying its domestic telecommunications network by the 
+end of this year, Lay said. Some of the fiber-optic network will be lit, or 
+made operational, this year with the rest to be lit later. 
+	The company has four bandwidth trading pooling points completed in New York, 
+Los Angeles, Las Vegas and London. Enron's current plans call for a total of 
+13 pooling points. 
+	Bandwidth trading pooling points are facilities where telecom carriers can 
+connect to each other to allow data to flow from one carrier to another, 
+facilitating bandwidth trading. 
+	Enron plans to begin delivering movies to home via broadband connections in 
+December as part of its deal with Blockbuster Video and a number of telecom 
+carriers. 
+	The deal is a 20-year exclusive, worldwide deal with a potential contract 
+value of more than $1 billion to Enron, according to materials the company 
+handed out at the conference. 
+	By Michael Rieke, Dow Jones Newswires, 713-547-9207, michael.rieke@wsj.com 
+	Quote for referenced ticker symbols: ENE, EPG, WCG, WMB
 	
+	, 2000 Dow Jones & Company, Inc. All Rights Reserved.
 
-No, I won't be using.
+Hi Guys,
 
-Kevin, you have been given one ticket to the game from the Services Desk.  Please let me know by July 10 if you will be using your ticket.  Open the following attachment for more details.   Thank You,  Amy Ochoa      
- << File: Astros Game.ppt >> 
+I'm trying to figure out what info we submitted from which turbine 
+contracts.  Could someone please identify the contract and what was sent to 
+Allyson?
 
-You caught that.  I guess that's fair.   We would likely leave around 1:00 pm CPT which would put us in Portland at 2:30 (West time).
+Thanks,
 
-Does this work?
+Kay
 
-what if we did a loop so that we split the flying pain.
+Gregg,
 
-houston to portland	east traders
-portland to cabo		east traders and west traders
-cabo to houston		east traders and west traders
-houston to portland	west traders
+Sheila was telling me that Enron has an ISDA agreement with Peoples, and 
+there's some guaranty language there, also.  I'll try to track this down.
 
-I talked with Lavo and we agreed Herndon and Black should go as well.   I think Zufferli would make 14, but we should be able to squeeze.
+Kay
 
-I am calling aviation today and I plan on arranging the following:
+ps I've asked Sara for the ISDA agreement.  I'll let you know when I get it.
 
-	1) Plane goes to Portland and picks up your guys at 9:00 am on Friday 6/21 (or 6/28 if more notice is required)
-	2) Plane picks up Houston guys at approx. 3:30-4:00 pm (Houston time)
-	3) We arrive in Cabo around 7:00 pm.
-	4) Plane returns to Houston 6:00 pm Sunday
-	5) Plane continues to Portland and arrives around 8:00 pm (Portland time)
+Gregg Penman
+09/19/2000 01:02 PM
+I have not received anything from Clement regarding the corporate guaranty 
+issue.  He recently worked on a guaranty for a deal with Alliance.  I don't 
+know where we stand on either an umbrella guaranty or third parties.  Any 
+thoughts or assistance is greatly appreciated.
 
-Let me know if this works for you guys.
-	
-
-should he be on the trip?  we could make him fly to portland.  to ease the travel he could spend a day or two working out of our office.
-
-We need to send someone.
-
-Thanks.
+Thanks,
+Gregg

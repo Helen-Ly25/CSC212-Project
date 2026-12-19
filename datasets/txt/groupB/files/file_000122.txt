@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>45</OMNICalendarEntryID>
-        <OMNICreatedDate>8/15/2000 3:24:57 PM</OMNICreatedDate>
-        <OMNIEndDateTime>08/16/2000 09:45:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>08/16/2000 09:45:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>08/16/2000 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>Petual Jeanmard @ ENRON                     =
-     </OMNI$AlarmDescription>
-        <OMNIStartDateTime>08/16/2000 09:00:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/15/2000 03:30:00 PM</OMNIReminderTime>
-        <OMNISubject>Petual Jeanmard @ ENRON       31630                   =
-</OMNISubject>
-        <OMNIStartDate>08/16/2000 09:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>08/16/2000 09:00:00 AM-08/16/2000 09:45:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>08/15/2000 03:26:00 PM;08/15/2000 03:26:00 PM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+Ava, did you recieve this message?  Thanks. Lynn
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>46</OMNICalendarEntryID>
-        <OMNICreatedDate>8/15/2000 11:28:37 AM</OMNICreatedDate>
-        <OMNIEndDateTime>08/16/2000 11:30:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>08/16/2000 11:30:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>08/16/2000 10:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>3013 with EOL</OMNI$AlarmDescription>
-        <OMNIStartDateTime>08/16/2000 10:30:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/15/2000 11:30:00 AM</OMNIReminderTime>
-        <OMNISubject>3013 with EOL</OMNISubject>
-        <OMNIStartDate>08/16/2000 10:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>08/16/2000 10:30:00 AM-08/16/2000 11:30:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>08/15/2000 11:28:55 AM;08/15/2000 11:28:55 AM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+Effective, July 1, 2001, a number of measures and recommendations were implemented to reduce costs associated with travel, entertainment and professional services throughout Enron.  As ETS employees, it is our responsibility to follow the Enron-wide cost-savings guidelines below:
+
+Travel and Business Expenses
+
+?	Air Travel - Reducing air transportation costs is Enron's top priority.  Please take advantage of Enron's negotiated discounted airline fares by using ClickTrip, the Enron-managed online travel booking service, located at <http://clicktrip.enron.com/enron>.  Although use of Travel Agency in the Park ("TAP") or the Global Strategic Sourcing (GSS)-approved preferred travel agency for your location are still available, ClickTrip is the tool we should all use.
+
+ClickTrip provides employees easy access to all travel and pricing options for their destination (excluding proprietary carriers) and assists employees in making the most cost-effective travel decisions by providing the most current information.  In addition to bringing an estimated savings of 20%, ClickTrip is easy to use and is accessible 24 hours a day from any internet-enabled personal computer.  After-hours telephone support is also available.
+
+When making travel reservations, please purchase non-refundable coach tickets when flying in the U.S., for these tickets can cost up to 65% less than refundable tickets and can usually be changed, if necessary, for a $100 fee.
+
+?	Lodging and Car Rental - GSS has negotiated preferred rates at a number of worldwide hotel chains, as well as with National and Alamo car rental companies.  For more detailed information, please visit <http://travel.enron.com>.
+
+?	On-line Expense Reporting - All requests for reimbursement of business-related expenses should be made through XMS, the new on-line expense account reporting tool.  Please access XMS at <http://xms.enron.com>.
+
+?	Off-site Meetings - To schedule off-site meetings and events for more than 10 people, please contact Tracy Ramsey, GSS Director, Travel and Transportation Services Portfolio Team at (713) 646-8311.
+
+For information on all travel services, please contact Tracy Ramsey at (713) 646-8311.  
+
+Professional Services
+
+To better leverage Enron's purchasing power, all new professional service expenditure arrangements including legal, financial, accounting, engineering, information technology and others, and those due for renewal, must be negotiated through, or in consultation with, GSS.  Contracts for more than $5,000 must be pre-approved by both GSS and ETS. Prior to engaging GSS, please submit all service requisition forms to Rod Hayslett, Danny McCarty, Phil Lowry or me for business unit approval.  
+
+To comply with the professional service procedure, a Professional Services Requisition form must be completed.  This requisition can be accessed on-line at <http://ibuyit.enron.com/gss/ibuyit/servicesprojectrequestform.xls>, or by contacting Ron L. Smith, GSS Director, Administrative and Indirect Services Portfolio Team at (713) 345-6329.
+    
+Additional information about Enron's cost-saving initiative will be on ETV, in eBiz and Enron Business, as well as in information booths in the Enron Building.
+
+As we all work together to reduce costs across Enron, please forward additional cost-saving ideas to <recommendationsforcostsavings@enron.com>.  
+
+If you have additional questions, please contact Derryl Cleaveland, GSS Senior Director of Operations, at (713) 646-7024.  
+
+Stan
+
+		
+	Well, guys sorry it has taken me so long to get this out.  But attached is
+	the list of functions that we could designate certain assistants to be
+	primary and secondary knowledge base.  
+
+			 
+
+	Please review and let me know of changes and additions you would like to see
+	by Tuesday, July 17th.  Then I will recap for the Wednesday meeting.
+
+	Thanks. Lynn
+
+	
+	Ava, please change per our conversation.  Thanks Lynn
+ 
+
+ 
+
+	Julia, Thursday sounds great.  We can leave as early as 11:00 a.m. since Steve is
+	catching a plane to Minneapolis that afternoon.  Just let us know where and when.
+	We look forward to seeing you guys Thursday.  Have a good week.  Thanks. Lynn
+
+Lynn & Steve,
+   How about next Thursday for lunch?  If that day works, we will call you
+Thursday morning about where and when (obviously, we retirees have a pretty
+tight schedule).
+   It'll be great to see you.  Look forwarding to getting caught up!
+   Take care,
+       Julia & dave
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
+
+	FYI.  A little higher capacity than we had anticipated.  Thanks. Lynn
+
+FYI,
+
+Injection capacity has been changed to 600,000 MMBtu effective 7/17/2001 until further notice.
+
+Thanks.
+Reyna Cabrera
+(713) 853-3072

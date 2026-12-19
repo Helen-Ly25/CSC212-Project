@@ -1,76 +1,76 @@
-Thank you,
-Lisa
+Thanks!  
 
-	Richard B Sanders
-	12/27/2000 02:43 PM
-		 
-	John Enerson
-	11/15/2000 02:42 PM
-		
-Lisa - The attached schedule calculates interest on overdue interest at the 
-9.9% rate.  This is fine except that I do not know if we are able to charge 
-interest on overdue interest.  That is Richard Sanders call - Richard, please 
-let us know.  If we can charge interest on interest, this schedule is fine.  
-Otherwise, we will have to recalculate using simple interest.
+I've forwarded this message to Geier and Bill Williams III, the Real Time 
+manager, who will remedy the problem - probably something to do with deal 
+blotter defaults.
 
-Lisa King
-11/15/2000 02:19 PM
-John-
+Thanks.
+Kate
 
-Attached is the schedule that we had at Monday's meeting which has been 
-updated through 10/31/00.   After looking more closely at the schedule and 
-the way it is calculating interest, it appears that interest is being 
-compounded.  The estimate that we had used in Monday's meeting was simple 
-interest for one year calculated on the sum of $1,061,300.90 and $264,452.89 
-(October 1999 values) which equated to roughly $131,246.65.  However,  based 
-on the schedule's calculation, I believe the total interest and principal due 
-is $1,171,585.67.  Please look over this schedule and see if you agree with 
-my thinking.
+   
+	
+	
 
-Thank you,
-Lisa
+There is an hourly trader named Geir Solberg whose trades appear on our 
+reports to be confirmed.  We go into each trade and change them to not to be 
+confirmed.   The other hourly deals do not appear on these reports.  I think 
+perhaps his defaults are not set correctly.  Can you check with him on this. 
+I don't know why his are appearing on the reports and not other hourly deals.
 
-	Richard B Sanders
-	01/02/2001 11:43 AM
-		 
-	Richard B Sanders
-	11/30/2000 09:25 AM
-		 
-	Elizabeth Sager
-	10/30/2000 03:05 PM
-		 
-fyi
-	Christian Yoder
-	10/30/2000 02:57 PM
-		 
-Here are the values of the Vernon transactions.  ----cgy
-Christian,
+Thanks!  
 
-As you requested, here are the current values of trades involving Vernon:
-
-1)  $ value of killed 10 yr transaction = $13,300,000
-
-2)  $ value of all other deals with Vernon = ($5,800,000)
-
-3)  $ value of killed deal for 1st year = $1,300,000
-
-Let me know if you have any questions or need additional information.
+The strips in this deal have been changed. Total MW for the deal is now 
+24,800. If this solves the problem, great. If not, let me know.
 
 Thanks,
+Kate
 
-Kim Ward
+The first two deals were already entered by Chris Mallory. Numbers are 478469 
+and 478477. I'll add APB as the broker on both those deals.
 
-Is this still an active case? If so, I'd like to get  a status report. Who is 
-handling(inside and outside)
+The third deal was not entered and is actually a buy from Idaho, not Entergy. 
+478978
+buy Idaho
+25 MW
+325.00
+Jan
+Mid-C
+Off Peak
 
-	Richard B Sanders
-	01/21/2001 10:23 AM
-		 
-	Peter Keohane
-	12/19/2000 10:09 PM
-		 
-Jim (and Richard) my apologies.  In the pace of the year-end I forgot to 
-inform you of a piece of litigation commenced by Enron Canada.  The 
-litigation is against NGX Canada Inc. and Canadian Enerdata, and their 
-shareholders, Westcoast Energy and OM Groupen for NGX, and Richard Zarzeczny 
-for Canadian Enerdata.
+Thanks,
+Kate
+
+Kerri Thompson@ENRON
+12/12/2000 02:26 PM
+missing deals
+
+buy scem
+25 mw
+560.00
+sp15
+next day
+on peak
+
+buy el paso
+25 mw
+375.00
+np15
+next day
+off peak
+
+buy entergy
+25 mw
+325.00
+jan
+mid c
+off peak
+
+Deal number 478905. Jeff Richter forgot to put the broker in. I'll change it 
+when the calc is done. 
+
+Thanks,
+kate
+
+Kerri Thompson@ENRON
+12/12/2000 02:29 PM
+missing deal

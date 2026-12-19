@@ -1,75 +1,74 @@
-Kay
+HPL Operational -  This Shipper on HPL has been left unpathed for December 
+and January 1.  Who is this assigned to?  This can wait until we get back 
+next week.  If it is left     unresolved, I will get it pathed when I return. 
+I haven't had time to do this yet.  If we haven't figured out the assignement 
+then I will get to it asap.
 
-Yesterday, Mike Sandridge faxed me an addition to the spare parts listed
-on Exhibit M-1.  The additional spare parts were "Lot Spare Bushings".
-However, the information he provided does not show the expected purchase
-lead time, which is provided for other items in Exhibit M-1.  It is a
-minor issue, but can I e-mail Mike directly for clarification, or would
-you have someone on the business team pass this along?
+Aimee, 
 
- <<2RR403!.DOC>>
+I assume that you are looking into this.
 
-Kay:
+D
+	
+	
 
-An updated closing checklist is enclosed.
+Here are the days I have discrepancies with PG&E.  Please let me know which 
+numbers are good.  Thanks
 
-Carolyn M. Campbell
-King & Spalding
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
+Thu
+3-7159
 
-Enclosure: 129280v3
+ 
+ Day PG&E HPL
+ 12-05 145833 120000
+ 12-10 60000 35000
+ 12-11 70000 80000
+ 12-17 3125 3100
+ 12-21 50000 70000
+ 12-22 0 20000
+ 12-25 0 30000
+ 12-26 0 30000
+ 12-27 31375 63000
 
-                    Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended 
-exclusively for the individual or entity to which it is addressed.  This 
-communication may contain information that is proprietary, privileged or 
-confidential or otherwise legally exempt from disclosure.  If you are not the 
-named addressee, you are not authorized to read, print, retain, copy or 
-disseminate this message or any part of it.  If you have received this 
-message in error, please notify the sender immediately by e-mail and delete 
-all copies of the message.
+10,000 is being sold to ICC @ 2.84 on deal 131478.
 
- - 2RR403!.DOC
+Julie Meyers
+01/11/2000 05:22 PM
+What is the deal number?
 
-Way cool.
+Daren J Farmer
+01/11/2000 05:02 PM
+Then 10,000 is already moved.  It just needs to be reallocated by vol Mgmt.
 
-Fred Mitro@ECT
-01/04/2001 04:09 PM
-I reviewed the GE Facility Agreement for CA Dev I and CA Dev II.
+Julie Meyers
+01/11/2000 04:03 PM
+Tina Valadez
+01/11/2000 01:30 PM
+I only need 10,000 to be moved to ICC.
 
-Section 6.1.2 of each Facility Agreement references the $1,829,000 payment 
-which is required to be made on each turbine on or before 1/15/01.  This 
-amount ties exactly to the amount shown in the most recent payoff calculation 
-from Global Finance ($1,759,000 progress payment and $70,000 change order).
+Sounds fine to me.
 
-I am currently revising the Exhibits (1, 2a, 2b) for the Notice of excercise 
-and the Bill of Sale to show the Purchase Amounts that correspond to the 
-TurboPark payoff numbers.  I will forward those Exhibits to you shortly.
+D
 
-Fred
+Mark L Schrab
+01/11/2000 04:58 PM
+Would any of the desks be opposed to enabling Unify to default the 
+Destination rankings to the same rankings that are created in the Source 
+rankings.  There would still be the ability to change to ranking on the 
+Destination side however, it would not  affect the rankings on the Source 
+side.  This will save time pathing and prevent the amount of data entry 
+errors.   Would you please forward comments to your manager.    Dave 
+Nommenson is aware that some of us are interested in this and would like to 
+find out if it would be something worth putting into production.
+Thanks.
 
-Yes, please.
+Then 10,000 is already moved.  It just needs to be reallocated by vol Mgmt.
 
-Would you like the folder labeled as you have the subject line of this email?
+Julie Meyers
+01/11/2000 04:03 PM
+Tina Valadez
+01/11/2000 01:30 PM
+I only need 10,000 to be moved to ICC.
 
-	Kay Mann@ENRON
-	01/04/2001 03:58 PM
-		 
-Please print two copies, put one in a folder.
-
-Thanks,
-
-Kay
- <<2RZ502!.DOC>>  <<2rz602!.DOC>>  <<2rz802!.DOC>>
-
-Kay:
-
-We have enclosed the most recent drafts of the following "prototype"
-documents:
-
-1.  Letter Agreement for the turbine transaction;
-2.  Letter Agreement for the transformer transaction
-3.  Limited Liability Company Agreement fur the turbine/transformer
-transaction.
+Hey, I think that we are coming in this weekend.  We are only going to be 
+there through Sat nite though.  See you then.

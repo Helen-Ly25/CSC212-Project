@@ -1,76 +1,78 @@
-Suzanne,
-
-Please be advised that Kelly Lovvorn (x5-8997) will coordinate the FERC data requirements with IT personnel for the EES Systems.
-I passed on all the details regarding data specifications and a high level overview of ENAs plan.
-
-The EES data will need to be pulled from all Settlement applications which include HP9000, STAT, and Altra.  Kelly does
-have a few programming resources available in house, yet he may need to request the information from CSC.  If that is the
-case, there will be costs associated with the data pull and it will be much more difficult to validate the data.  In addition, there
-may also be timing issues (????)....
-
-I have asked Kelly to coordinate directly with you as he has questions/concerns.  You may want to check back with him in a few days to
-workout target dates for your team to actually receive the information, who he should forward info to, etc...
-
-Thanks,
-
-dg
-
-(note:  Just as an "extra" thought....as long as we Settle out of Altra/HP/Stat, all FERC data 
- requests (involving pricing w/ volumetric actuals) will need to come from those systems.)
-
-There was a discussion today involving Home Depot and our inaction regarding not having sent out a DASR.
-
-To make sure that we are all on the same page (please let me know if anyone disagrees with the following) --
-
-1.	We (meaning EES broadly) do have customers with metered demand greater than 1 MW (otherwise known as non-Price to Beat).
-
-2.	For non-Price to Beat customers that have not been DASRd or have no contract, the Affiliated REP will provide service to the customer beginning on their first meter reading after Jan 1, 2002 under a blanket Term of Service Agreement (let me know if you want copies) under the following price terms =
-
-TXU Energy Services cost = $5 per kw for Demand (based on highest demand in last 12 months) + $50/Mwh + $100/month + Delivery Costs + Taxes.  
-Reliant Energy Services cost = [1.5 * Daily Gas Index * kwh] + [{1.15 * Capacity Price} * kw (billing demand)] + $490/month + Delivery Costs + Taxes.
-
-3.	If the customer does not pay their bill, they will then be placed on POLR service.
-
-4.	The AREP offers month-to-month service with a 30 calendar day notice provision for cancellation.
-
-5.	Next opportunity to DASR these customers will be Dec 16, 2001.
-
-6.	When we find a buyer for the Texas book or all of the company, EES intends to obtain permission from the customer to assign the non-Price to Beat customers.  This implies that we will not be sending out the Opt-Out provision to non-Price to Beat customers.
-
-Jim
-
-Thanks Marianne.  We've been in contact with the PUC but we will need some help next week.  Are you in Monday?
-
-Jim
-
-FYI.  The PUC's rule under which Enron Energy Sservices was certified as an
-REP in Texas requires that a REP notify the Commission of any petition in
-bankruptcy within 10 days of the filing.  In addition, 10-day notification
-is required for any material change in the financial requirements presented
-by a REP pursuant to which its application for REP certification was
-approved.  A REP has 30 days to notify the Commission of any change in the
-technical conditions presented in its application.  Finally, a REP may not
-cease operations as a REP without prior notice to the Commission, as well as
-to customers and any other affected persons (such as the T&D utility, etc.).
-
-Please let me know if we can assist Enron in any of these filings, and give
-me a call if you have any questions.  The relevant rule governing these
-requirements is PUC Substantive Rule 25.107.
-
-I don't know of any EES collateral at PJM.  Very small position in PECO territory.  
- 
-Jim
-
-I can check with PJM, if necessary, unless there is someone else at EES that may know of the collateral situation.  Thanks.
-
-I don't have any knowledge of EES or EEMC posting collateral.  
-
-Ed--Does EES or EEMC have collateral at PJM?  Is it $0?  Thanks.  Christi 
-
-PJM 
-        EPMI  -  $31,000,000 in cash 
-
-ISO New England 
-        Enron Power Marketing, Inc.     $52,000,000 in bonds (aggregate) 
-        Enron Energy Services, Inc.     $20,000,000 in bonds (aggregate) 
-        Enron Energy Marketing Corp.    $14,423,297.39 in bonds
+that it needs so much money. The pressure to allocate more cash to the=20
+utilities could also rise if a state-sponsored bailout plan for SoCalEd fai=
+ls=20
+and the utility joins PG&E in bankruptcy proceedings.=20
+Sorting all these issues out before the PUC may lead to legal challenges th=
+at=20
+could delay the bond issuance for months. And potential investors face=20
+another nagging concern: Under a $43 billion series of long-term power=20
+contracts signed by the state, electricity generators and traders involved=
+=20
+get first call on revenue from ratepayers. Only then would bondholders, who=
+=20
+are accustomed to being first in line, get paid.=20
+In fact, some investors who were initially enthusiastic about a bond that i=
+s=20
+expected to pay more than half a percentage point above other municipal=20
+issues in the market are starting to have doubts. Marilyn Cohen, president =
+of=20
+Envision Capital in Los Angeles, a firm that manages bond portfolios for=20
+individual investors, says she spent several months setting aside money to=
+=20
+participate in the deal. Now, she says, she is starting to look elsewhere. =
+"I=20
+don't have confidence that it will get done," she adds.=20
+Many investors are concerned the state hasn't proved it can overcome its=20
+energy crisis. "These are the same guys who told us energy prices were goin=
+g=20
+south five years ago, they're trying to gloss over the potential problems,"=
+=20
+says Kelly Mainelli, a portfolio manager at Montgomery Asset Management in=
+=20
+San Francisco, who is considering investing in the bonds. He says he also=
+=20
+worries about a spike in natural gas prices ahead of the offering.=20
+To reassure potential investors, the state now is offering to amass a $3=20
+billion reserve -- from bond proceeds and ratepayer revenues -- to ensure=
+=20
+that bondholders would get paid in the event of any unforeseen developments=
+=20
+in the power market. In addition, California lawmakers are moving a bill=20
+through the Legislature that would set aside a specific portion of revenues=
+=20
+from ratepayers solely to pay bondholders. Such an approach could help the=
+=20
+bond issue "to get a higher rating," says David Hitchcock, director of=20
+Standard & Poor's state and local government group.=20
+It might not, however. It isn't clear whether bankruptcy courts can overrul=
+e=20
+state government. So, some investors worry that PG&E's bankruptcy judge cou=
+ld=20
+rule that money collected by the utility should go to the company's=20
+creditors, and not to paying investors in the coming bond deal, throwing a=
+=20
+wrench into the offering. The same would be true in the case of SoCalEd if =
+it=20
+ended up filing for Chapter 11 protection.=20
+Underwriters are moving to broaden the appeal of the planned issue by=20
+chopping it into small slices aimed at different types of investors. There=
+=20
+will be taxable, tax-free, variable-interest, fixed-interest, short-term an=
+d=20
+long-term bonds. State Finance Director Tim Gage says the state is assuming=
+ a=20
+rating "in the range of single-A" on the power bonds and thus expects to pa=
+y=20
+an average annual interest rate of 5.77% on the tax-exempt issue and 7.77% =
+on=20
+the taxable bonds.=20
+Investors and analysts "may think we're crazy," says Guy Phillips, one of t=
+he=20
+state's top legislative aides on energy matters, "But in the end, the=20
+decision for them is: `Do we see a path to get our money.'"=20
+---=20
+Journal Link: Would you purchase California bonds that are backed by utilit=
+y=20
+payments? Participate in the Question of the Day, in the online Journal at=
+=20
+WSJ.com/Question.=20

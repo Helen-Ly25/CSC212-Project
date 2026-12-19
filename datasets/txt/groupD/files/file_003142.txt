@@ -1,81 +1,76 @@
-Phone charges:  Phones are being charged to the person's company and cost 
-center where possible; otherwise to the rent location.  If you are being 
-charged for phones/lines/services, etc. not belonging to you, or the room 
-number is incorrect on the phone or long distance billings, please contact 
-the Notes Mail ID "Move-Team" or move-team@enron.com and place a request for 
-the disconnection of that line, hardware, or service.
+The questions that Gas Daily is receiving most likely pertain to the issue 
+that Nicor was closed on Friday but the weekend index published substantially 
+different from the Thursday index.  We did not transact at Nicor City Gate on 
+Friday and did not submit a change in trades to Gas Daily.  I will discuss 
+this with you tomorrow. 
 
-Data connections:  One connection is being charged for each room instead of 
-one connection for each port in a room.
+Patrice L Mims
+01/09/2001 05:10 PM
+On December 21, 2000,  I reported a weighted average price of $16.00 for gas 
+flow on  December 22-26, 2000.
 
-EIS billings for items attached to the room, such as phones and data ports, 
-and people specific services for contractors, such as LAN ID's and AT&T 
-calling cards, are billed to the same company and cost center as room rent in 
-EB, 2AC, 3AC, or JF.  For Omaha, EIS uses a phone database maintained by 
-Tammy Anderson for this purpose.  
+The weighted average trade price via Enron Online will reflect a price of 
+$15.76.   This price was increased to $16.00 to encompass trades transacted 
+via the telephone. 
 
-People-specific services are billed to the company and cost center 
-corresponding to the employee's SAP company and department. Video conference 
-usage, data circuits, Ardmore usage, EDI, and web site billings are based on 
-a company and cost center furnished by the resource using the service.
+The reason for the interest in this time period is as follows:
 
-EIS bills services on a one month lag.  We take a snapshot of the Corporate 
-Administrative Services rent file for each room in EB and 3AC, of the Omaha 
-phone database for each room in Omaha, and of the SAP company and cost center 
-for each employee.  This snapshot is taken about the 21st of each month for 
-use as a source for billing information.  
+Nicor Gas Company was closed for  their company holiday on Friday, December 
+22nd.  As a result, volumes delivered at Nicor were traded for  the December 
+22-26 time period.  Gas Daily published a price of $15.70 for the December 
+22-26 time period.  Nicor Gas Company made a decision to buy gas on December 
+22nd (even though they were closed)  for the December 23-26 time period, 
+which resulted in a $13.88 posting for the December 23-26th period.  I 
+received several phone calls from various marketing companies expressing 
+concern that Gas Daily was going to revise the posting, based on the minimal 
+activity that transacted on December 22nd.  
 
-If the billings are incorrect, generally speaking either the rent should be 
-corrected by contacting FMS/EPSC or the person should be moved to the correct 
-SAP company/cost center by contacting an HR representative.
+My practice is to take the price as reported on Enron Online.  On occasions 
+there will be significant volumes transacted over the telephone that will 
+impact the Enron Online price.  Due to timeliness of sending the price 
+report, my volume is overstated, as opposed to intentionally reporting 
+erroneous information.
 
-See suggestions
+Please ensure that this get's on eveyone's calendar.  Tom has also requested 
+this event.
 
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	01/02/2001 05:28 PM
-		
-Greetings:
+Happy Holidays,
 
-Attached is the draft.  I've attempted to capture everyone's comments.  The 
-only piece that is not likely to go this evening is the piece providing 
-comments on the Governor's specific proposals.  That will likely go first 
-thing tomorrow morning.  You'll note that only one of the Governor's 
-proposals currently has any comments attached to it.  Comments on the 
-Governor's proposals are appreciated.  The remainder of the materials will go 
-to the Governor's staff later this evening; so any and all comments on those 
-portions are welcomed and appreciated.  Thanks to all for the assistance, 
-particularly in light of the holiday.
-
-Best,
-Jeff
-
-See revisions.  Am also attaching the "solutions document" we left with the 
-Governor.  I think we should follow that basic format and include the 
-solutions set out there.  
-
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	01/02/2001 01:40 PM
+Laura
+	Gregg Penman
+	11/21/2000 01:23 PM
 		 
-It could certainly use some doctoring, but it's getting there. I'm now 
-shifting my focus to the "informal advisory group" on procurement.
+I just spoke with Bill Morrow and he has a request.  Peoples is holding their 
+April 4th Board of Directors meeting in Houston to highlight their production 
+business.  Tom Patrick would like Enron to give the Board members a tour of 
+our trading operations sometime between 11 a.m. and 2 p.m.  He has also 
+suggested that we provide an update of enovate as another agenda item.  I 
+realize this is very advance notice, but I thought I would give you both 
+heads up so that you could try to hold this time open on your calendars. 
 
-Minor edits as shown.  Otherwise, looks good.
+Thanks - Gregg
 
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	01/02/2001 04:20 PM
-		 
+Rain,
 
-I'm afraid we have our work cut out for us.  We have been working the proces 
-at the state and federal level in the past couple of weeks.  I continue to 
-believe (hope)
+Has Demetrion set up a meeting with you?  If not, please call him and arrange 
+a time.
 
-Susan J Mara
-08/11/2000 11:56 AM
-I heard you've been raising a ruckus about our activities on the price caps 
--- asking us to do more.  Thanks.  I feel as if I have been a voice in the 
-wilderness for the past six months when I was trying to get people to pay 
-attention to the bad things happening in CA and warning that the problems 
-(mainly a threat of reregulation) will spread elsewhere.
+Thanks
+The Peoples Energy Project is Currently On the Public Internet.  The version 
+that has been released is not in its final phase.  
+Many of the rules of the business have to be tested and changed to reflect 
+the correct data representation.  The only way 
+for us to do this is to have the current users who will be using the system 
+to verify the correctness of the data.  Due to this fact, it 
+is not recommended that this system be used for trading purposes until the 
+portion of the system being worked on is verified to 
+be in fact correct in its representation of the data.  It is still imperitive 
+that  this system is viewed daily for its correctness, validation, 
+fault tolerance and efficiency on a daily basis, for this is where we devise 
+our metrics on the systems completeness.  
+
+Currently there is a new update version of the application that resides in 
+Chicago that delivers the data to the website.
+Our current contact has been sent to a training in Canada and will not be 
+available until Jan 20, 2001.  Due to this I would like to set up a meeting
+to:

@@ -1,74 +1,75 @@
-1:30pm Keynote Todd Thompson
+<< File: E&Y request.xls >> 
 
-2:15pm Telecom: Global Industry in Transition
-	4 panelists 
+Thanks
 
-Tim
-x37388
+Shona Wilson
+Director, Global Risk Operations
+X39123
 
-Not entirely sure - John requested this on Friday I 'll check
+please add Stephanie McGinnis to the email.
 
-Just to be clear, do you mean 
+it should be 
 
-A) Every ENA employee
-B) Every Enron US Employee
-C) Every Enron Global Employee
-D) Another breakdown ?
+John Powell
+Debbie Brackett
+Stephanie McGinnis
 
-Mark Pickering 
-Chief Technology Officer
+Hector,
 
-Enron Net Works, LLC
+Carole Frank has resigned effective today.  I will collect her badge and any other equipment.  Please let me know if there is anything else that we need to do.
 
-  _____  
+Thanks
 
-Could you put together  a list of all the Enron Corp employees who have Enron (non-Dell) equipment at home.
+Kam
 
-WAHEY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Francis,
 
-We have just been informed that the FTC has granted early termination
-of the Hart-Scott-Rodino waiting period for the purchase of Enron's gas
-and power business.
+Can you call Errol McLaughlin or Jeff Gossett when you are done?
 
-Visit our website at http://www.ubswarburg.com
+Thanks
 
-This message contains confidential information and is intended only
-for the individual named.  If you are not the named addressee you
-should not disseminate, distribute or copy this e-mail.  Please
-notify the sender immediately by e-mail if you have received this
-e-mail by mistake and delete this e-mail from your system.
+Kam
 
-E-mail transmission cannot be guaranteed to be secure or error-free
-as information could be intercepted, corrupted, lost, destroyed,
-arrive late or incomplete, or contain viruses.  The sender therefore
-does not accept liability for any errors or omissions in the contents
-of this message which arise as a result of e-mail transmission.  If
-verification is required please request a hard-copy version.  This
-message is provided for informational purposes and should not be
-construed as a solicitation or offer to buy or sell any securities or
-related financial instruments.
+This what she sent.
 
-When is it - I can't miss that if its the budget meeting?  It appears to be every day.
+Thanks
 
-I am a bit worried now about next week - I appear to have some real scheduling difficulties.
+Kam
 
-When is it as Marcus is away on Thursday - I presume Chicago is Wed and obviously I can't do Philadephia as Marcus is away.  I presume you know all this - am I looking at the wrong week - is Chicago next week?
+fyi
 
-Could you put together  a list of all the Enron Corp employees who have Enron (non-Dell) equipment at home.
+Attached is a new list of Counterparty Deal terminations for Financial Natural Gas.  Please move all the Financial Natural Gas transactions for the Counterparties to the Bankruptcy Book.  I have included the Counterparty IDs for your reference.  Please let myself and Jeff Gossett know when the move has been completed.  Please call with any questions.
 
-You have two problems
+ 
 
-(i) Unwind of interest rate swap ($2.3mm)
-(ii) Mismatch of money from swap versus interest rate swap. (approximately ($9mm) is not offset)
+Kim Theriot
+x. 31771 
 
-Louise
+Here are today's post-ids.
+ 
+Price - 1445523
+Basis - 1445524 
+Index - 1445525 
+Gas Daily M - 1445526
+Gas Daily Y - 1445527
+ 
+Kam
+ 
+ 
 
-yes, we took $1.3M for the Nymex swap against this
+Yes, send them to John Powell and cc Debbie Brackett
 
-Did we take the money against this from the nymex swap?
+I will do it Wed and Thursday.  Kam and I will be out Friday, can someone else do it then?  We are supposed to email the post-id's to Debbie Bracket correct?
+PL
 
-I am getting zeros from everyone else on DealBench.  Have not heard from EES or EBS yet.
+I started calculating the bankruptcy book last night for the credit group.  This needs to be done nightly.  I may be out a few days so if I am can someone else take this over from me please?  We can also use these to check daily for counterparties that have been moved incorrectly.
 
-Pickering says you have a sheet showing 610 on IT last year (I assume expense and capital).  Mark says he is getting it from you tomorrow so I look forward to sitting down with him and seeing that vs. our estimated 720 for all of ENW in 2002, which includes all operations as well. 
+The file is in O:\erms\1intra\west\Bankruptcy post-ids.xls
 
-I explained the complete expense and capital numbers across all the business units to Wes this morning.
+Thanks
+
+KK
+
+I started calculating the bankruptcy book last night for the credit group.  This needs to be done nightly.  I may be out a few days so if I am can someone else take this over from me please?  We can also use these to check daily for counterparties that have been moved incorrectly.
+
+The file is in O:\erms\1intra\west\Bankruptcy post-ids.xls

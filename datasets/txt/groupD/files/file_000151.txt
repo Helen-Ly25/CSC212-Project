@@ -1,74 +1,74 @@
-You need to path the change at mtr 8055.  You should not path the buyback at 
-mtr 1040 (Only deals 538950 and 702826 should be pathed with volume.  All 
-other deals at mtr 1040 should be pathed with zero volumes.)
+Eddy Daniels
+Legal Dept.
 
-D
+Brian,
 
-Daren,
-I have HPL Resources meter 988055 wasn't sure if I should path this for April 
-3rd's deal change.
-and I have Mobil Oil meter 981040 that I pathed on the first for 30,000 that 
-change to 50,000 for the 3rd.
-I didn't path them since they are industrials and Aimee's notes told me to 
-path Industrials -
-except for a few exceptions.
-Thanks, Julie
-x58639
+Would you like to stop by this  weekend for a drink or two?
 
-March Midcon volumes at Mobil should be 30,000 each day.  Any swings should 
-be on the buyback HPL has with Mobil.
+Vince
 
-D
+Vince
+I am not sure if this email ever got out so I am  resending it just in  cas=
+e
 
-Rebecca Griffin@ENRON
-04/02/2001 11:04 AM
-Just want to confirm the March MidCon volumes for Mobil:
+Zimin, already left. Plz, send to vkaminski@aol.com.
+Vince
 
-3/21 28,271
-3/22 26,221
-3/23 24,459
-3/24 30,000
-3/25 30,000
-3/26 26,852
-3/27 30,000
-3/28 30,000
-3/29 30,000
-3/30 20,164
-3/31 12,365
-Total    288,332 mmbtu
+Wolak makes some good points.  In ERCOT, Enron is in support of nodal pricing.  I would not go so far as to say we are pushing for PJM's implementation, however, but for a market with nodal prices (and unilateral bids - aka unbalanced schedules, congestion reflect by price differentials, etc).  I was unaware PJM had such great power to alter bids.  This is something we don't want, and something for which I am not aware we have advocated.  Perhaps in Enron's promotion of locational prices, it has been retold as PJM-style locational prices.  Given that PJM is the most commonly cited example of locational prices, it does not surprise me to have the sloppiness in discussions that could lead to the rumors.
 
-This is what I saw in POPS - please let me know if there should be any 
-different volumes/days.  
+Martin
 
-Thanks for your help.
+	 -----Original Message-----
+	Martin, Lance
 
-Rebecca
-Rebecca
+	What do you think?
 
-For Mobil in March, beginning on March 21, HPL started delivering 30,000/d 
-for MidCon (just like we did in Dec and Jan, and maybe in Feb too)
+	Vince
 
-Check with Daren Farmer when you get ready to do the flash invoice on the 
-first to confirm the MidCon volume amounts and dates
+	 -----Original Message-----
+	Vince,
 
-Thanks!!!!!
+	  I've been hearing rumors that Enron has decided to endorse
+	the nodal pricing model as implemented in PJM.
+	I just wanted to warn you that I'm not sure
+	this is in Enron's long-term interest at all.  Let me explain
+	why.  Feel free to give me a call if you'd like to talk
+	more about this.
 
-Lee
+	  First, let me say that I firmly believe in locational pricing
+	and specifically pricing congestion.  However, the way that PJM
+	implements nodal pricing is to eliminate as much price volatility
+	and reduce the transparency of the market.  Specifically, the
+	PJM tariff gives the ISO the ability to mitigate to cost plus a
+	%10 adder the bids of any market participant that the ISO deems
+	is out of merit in one of the three zones in region.  (The fact
+	that a nodal market is talking about zones should give you cause for alarm.)
+	Then the ISO takes this mitigated bid and re-runs its price-setting
+	software to compute new nodal prices.  The way I have (somewhat
+	unfairly) decribed this price-setting process is that the
+	PJM ISO decides what prices it would like
+	for a given day and mitigates bids until it gets them.  This is not
+	a transparent market, nor one where it makes any sense to buy
+	the risk management services that Enron provides.  The
+	only price volatility you have to worry about in the PJM market is
+	that kind that comes about if they need imports into their control area
+	to meet demand.  Under these circumstances, you need to pay the
+	imports whatever is necessary to get them to come to your market.
 
-The deal with Oxy Vinyls (#276478) will covers the volume for all of 
-October.  We had zero in the system after the 6th because the plant was 
-down.  The deal should have been nom'd at zero on these days.
+	  However, bear in mind FERC's desire to make a large RTO on the
+	East Coast.  This will effectively mean little imports
+	to the East Coast RTO, so all bids can be mitigated at
+	the discretion of the ISO.  Paying market-clearing prices to cost-of-service
+	mitigated bids is just paying too much to eliminate price volatility.
+	It effectively kills off the development of risk management at
+	the wholesale and retail level.  Power marketing becomes much less
+	profitable because retailers know you can always buy at cost-mitigated
+	prices.
 
-D
-
-Susan Hadix@ENRON
-11/07/2000 10:33 AM
-Daren,
-
-A sale to Oxy Vinyls went into effect 10/01 through 10/16 for 5,000 per day.  
-We also delivered gas to Entex, 10,000/day for the entire month.  More gas 
-was pulled towards the end of the month than confirmed and I need to know if 
-Oxy Vinyls should get the swing for the remaining of the month even though 
-their deal went to zero.  Please advise.
-
-Susan
+	  In short, the PJM model is not market.  It is just an alternative
+	form of regulation that is politically attractive because it reduces
+	price volatility, but it is not good for consumers or traders because they just
+	get a higher cost form of regulation than traditional cost-of-service
+	regulation. You pay market-clearing prices to cost-of-service
+	mitigated bids, but under regulation you could just pay cost-of-service
+	prices and eliminate the infra-marginal profits to low cost generators.

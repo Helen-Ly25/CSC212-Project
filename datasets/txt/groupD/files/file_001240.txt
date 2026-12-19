@@ -1,75 +1,76 @@
-The first list is what I got from you => we added the deal comments together.
-The second list is from Casey => Sam and I changed the deal termination dates in each deal 
-The third list is from Will Smith => Will Smith changed the deals listed from the original desk to the bankruptcy desk
+Statement by Jan Smutny-Jones,
+Executive Director of Independent Energy Providers,
+in Response to Today?s News Conference by Governor Davis
 
-However, I am not sure if these three lists together provide the whole picture of what we have done so far.  Per Stacey's instructions, after we changed the termination dates, I exported ad hoc for the bankruptcy and west portfolios and found below issues:
- 
-a. some counterparties showing up in the bankruptcy portfolio are listed in any one of the above three files.  Please see this attachment and look at those not highlighted in yellow.
- 
-b. for some counterparties we still have deals in the days after the termination date.  Please see this attachment and look at those highlighted in orange and red.
- 
-* AQUILA: please check out deal # 656568 and # 569156.  According to Will Smith's list, the termination date for AQUILA should be 11/30/01.  However these two deals are not changed accordingly.
-* ELPASOMERLP: according to the termiation dates list (from Casey), are we terminating all deals with this cp on 12/3/01?  If yes there are a bunch of deals left unchanged in the west portfolio for the rest of the month.  For example, #883630 has volumes for 12/4/01-12/31/01 under STNW desk.  There are many more deals like this.  Please search in deal entry to see all.
-* Same case for MORGAN.  Example # 884431.1 in which we have volumes for all December 01' but according to the termination dates list, the termination date for this counterparty should be 12/7/01
-* SMUD: please check deal# 647957.  This financial swap is still as it has been, i.e. under LTCA book for Q2 02'.  But according to Will Smith's list, the termination date for the counterparty should be 11/30/01?
+ "We applaud the Governor?s plan to increase electric generating capacity i=
+n
+California.
 
-If you could please help me look at this I will appreciate it very much.
+"Despite dramatic population growth, no major power plants
+have been built in California for ten years -- making it impossible to keep
+up with the demand for power and driving up the cost of electricity.
 
-Thanks,
-Fran
+"We are working with the Governor, legislators and regulators to help solve
+the problem =01. and we?ve made heroic efforts to keep our plants running a=
+t
+capacity to provide power during this crisis.
 
-Yes, you will do normal calculation tonight.  In addition, either today or tomorrow, please also calculate the Bankruptcy Portfolio.  Export data from both West and Bankruptcy Portfolio by Counterparty and Physical/Financial.  Compare the data to the Termination Lists.  All counterparties on the termination list should be included in Bankruptcy Portfolio and all other counterparties should be in the West portfolio.  If you notice discrepencies, please investigate and correct.  Also, Will is still changing some deals that Casey sent him an e-mail on.  Do you know if this affected the West?  If so, you will need to wait until he is complete.
+"Rather than using tax money, we?re investing billions of private-sector
+dollars to buy, modernize and build new power plants to provide California
+with clean, reliable and affordable electricity.
 
-Stacey
- 
+    "Meanwhile, we urge California electricity users to do everything
+possible to conserve electricity at home and work."
 
-Thanks for the offer, I have a Dr's appt.  Maybe later this week.
+#        #        #
 
-Mid C is R9, but WSCC-N is R8.  A 'B' indicates a basis curve which WSCC-N is not.
+ - 8
+ - IEP/Davis Response 2/8
 
-Have you talked to Bruce from Chase re: these files?
+It is EXTREMELY useful.  Please continue.  And on behalf of freedom-loving 
+people everywhere, thank you, jean.
 
-Stacey
+Best,
+Jeff
 
-I thought Mid C was R9 and WSCC-N was B8?
-Thank you for your help.
-Evidently they are looking at removing BPA deal, and we wanted to understand the changes in VAR because of it.
+Vikram Budraja
+cell 818.414.5998
 
-Attached is the file you are trying to reconcile, which I've already reconciled.  Reconciled is New file.1,  Old file is EnronVarcurveshift II
+S. David Freeman
+cell 213.792.4900
 
-Care to grab lunch?
+L.A. Office
+213.897.0006
 
-Frank
+FYI.  Calger is in active talks with Freeman and DWR lawyers about the offer 
+letter we submitted on Tuesday.  Freeman's very anxious to do a deal for 200 
+MWs from the West Desk and then start talking about a deal for power from 
+Parquet's Pastoria plant.  Credit is of course the issue and Calger's told 
+them that unless the credit issue is bulletproof it's not going to work.  See 
+Chris' comments below.  It looks like progress is being made, but the details 
+will make it or break it.  Any thoughts?  Might make sense to discuss on the 
+call.  Please forward along to others.  Thanks.
 
- << File: EnronVaRCurveShift II.xls >> 
- << File: New file.1.xls >> 
+Best,
+Jeff
+	Christopher F Calger@ECT
+	02/08/2001 06:11 PM
+		 
+CDWR is proposing to all potential suppliers the following security package 
+for new PPA's:
 
-R8
+1) Irrevocable PUC Order / Agreement that "locks in the revenue stream" for 
+CDWR to cover the PPA costs.
 
-Yes, I can get BPA volumes.  What is it for?
+2) PPA covenant that the power supplier has payment priority over any debt, 
+including the contemplated debt issue
+  - the concept is that the supply is the operating cost and any debt would 
+be subordinate
 
-Stacey
+3) PPA Covenant that their is a uniform package to all suppliers; no more 
+favorable terms or priority to ayone, no L/C, etc.
 
-What is the curve code for WSCC-N
-
-Also, do you have the breakdown for BPA volumes by peak and non-peak and reference date?
-
-Thanks
-Frank
-
-What did today's look like?  Do we still have the same problems in power?
-
-Stacey
-
-Current open items are:
-
-Weather - looks like there are still probs bringing this stuff in.  Ramesh, would you have time to work with Todd and see if you can track down the problem?
-Freight exotic - this hasn't been officialized for days - what's the status here?
-Gas - they are still working to officialize the 12ths (should be done by 10 am this am) and then will do the 13th - there were problems deleting the interdesk transactions.  Jeff will let me know when they are done and we can rerun VAR/credit.
-Power - a few EPMI books showed up.
-Lumber - I probably need to reload the 12ths, but waiting on confirmation.
-Liquids - a few exotics books showed up as well as 1 UK book that has been officialized in the recent past, I'm not sure of the status of these going forward.
-
- 
-
-Thanks
+Subject to definitive language, CDWR is trying to get people to buy into this 
+general plan.  What do people think?  Please try to shoot holes in this.  
+Please forward to the appropriate legal, regulatory and credit folks to air 
+this out.

@@ -1,111 +1,74 @@
-JRG
+INVOICE TOTAL USD       
+1982.00
+ 
+PAYMENT: CCCA5424180314178838/0104/A803494
+ 
+RESERVATION NUMBER(S)  CO/UJ106D
+ 
+SMITH/MATHEW D                           TICKET:CO/ETKT 005 7035060324
+ 
+CO  FREQUENT FLYER COEG235566
+***********************************************
+THIS IS A TICKETLESS RESERVATION. PLEASE HAVE A
+PICTURE ID AVAILABLE AT THE AIRPORT. THANK YOU
+***********************************************
+                  THANK YOU FOR CALLING VITOL TRAVEL
 
-12/13/2000 08:34 AM
-John Geresi
-John Geresi
-John Geresi
-12/13/2000 08:34 AM
-12/13/2000 08:34 AM
+=====
+Vitol Travel Services
+713 FARGO AVE.
+HOUSTON, TX 77006
 
-Jeff -
+713-526-0633 NEW NUMBER
+800 724-7002 24 HOURS
 
-Let's do dinner on the 17th.   I'd be happy to stop by your house for a quick
-drink and tour.  I will assume 6:30 p.m. works unless I hear that this does 
-not
-work for you. I look forward to seeing you on Sunday.
+__________________________________________________
+Do You Yahoo!?
+Make a great connection at Yahoo! Personals.
+http://personals.yahoo.com
 
-JRG
+Mo,
 
-Jeffrey.A.Shankman@enron.com on 12/13/2000 08:24:33 AM
+Hey, glad to know you are recovering swiftly from Friday nights festivities.  I think I just might have finally kicked my hangover.  Joe said he woke up early Saturday morning to find me passed out in my clothes face down on the couch with the cat snuggling up against me.  As exhausted as I was, I had to meet keith at the office Sat. and then went to a party Sat night where some asshole at the party backed into my car and didn't even come in and tell me!  Now I have to play detective to find out who did it.  Anyway, I had a great time hanging out Friday night and I'm glad you did too.  Hope to see you around soon.  Give me a call if you're going to be around anytime.    
 
-Yes, Love to have dinner, either the 17th or 18th--you pick.  Let's have a
-drink at my house first so I can show you the digs.  Sorry I couldn't make
-it...last minute schedule problems...
+Mat
 
-Jeff
+Susan and I are suffering from extreme neck pain this weekend from 
+overenthusiastic dancing to "Nookie" at the Swan.  Just wanted to say thanks 
+for hanging out, I really had a good time.  I didn't think I was going to 
+get my second wind after dinner but I was pleasantly suprised.  I had a 
+monster hangover on Saturday and did not get out of pj's until 4pm..it was 
+pathetic.  But I had a great time and its only fitting that I get sloshed on 
+my last day.  Take care and catch you sometime at the FP or Lil W.
+Mo.
 
-geresj@tdusa.com on 12/12/2000 04:02:50 PM
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
 
-Jeff -
+Bart,
 
-Jean and the boys will be heading to my parents for X-Mas on 12/17.  I am
-in
-Houston until the morning of the 21st, and would love to get together for
-dinner
-sometime during that interval.
+Sorry I didn't get back to you right away.  Because I had my hard drive switched out last week, I have to reinstall SQL server on my computer.  However, because of the latest virus scare, they've taken away my administrator access to my machine.  This should all be taken care of this week.  Please check back with me, and I should be able to provide you with the load data.
 
-Are you scheduled to be in town during that period?  If so give me a call
-at
-713.653.8207 (day) or at home at 713.522.9381.  I'll also be happy fill you
-in
-on what happened at the MFAH subcomittee meeting today as well.
+Mat
 
-JRG
+Chris, 
 
-here's a funny one....Jeff
-Richard Shapiro@ENRON
-12/15/2000 01:36 PM
-Jim- I do have faith.
+The IHS DRN's are identified in red below.  Please make one up for the 608 Novelty Hill M/S point.  Thanks.  
 
- BREAKING NEWS!
->
->  GOD OVERRULES SUPREME COURT VERDICT
-> Bush to be smitten later today
->
-> (Vatican) In a stunning development this morning, God invoked the "one
-> nation,
-> under God" clause of the Pledge of Allegiance to overrule Tuesday night's
-> Supreme Court decision that handed the White House to George Bush.
->  "I'm not sure where the Supreme Court gets off," God said this morning on
-a
-> rare Today Show appearance, "but I'm sure as hell not going to lie back
-and
-> let
-> Bush get away with this nonsense." "I've watched analysts argue for weeks
-> now
-> that the exact vote count in Florida 'will never be known.' Well, I'm God
-> and I
-> DO know exactly who voted for whom. Let's cut to the chase: Gore won
-Florida
-> by
-> exactly 20,219 votes."
->
-> Shocking political analysts and pundits, God's unexpected verdict
-overrules
-> the
-> official Electoral College tally and awards Florida to Al Gore, giving him
-a
-> 289-246 victory. The Bush campaign is analyzing God's Word for possible
-> grounds
-> for appeal.
->
->  "God's ruling is a classic over-reach," argued Bush campaign strategist
-Jim
-> Baker. "Clearly, a divine intervention in a U.S. Presidential Election is
-> unprecedented, unjust, and goes against the constitution of the state of
-> Florida."
->
-> "Jim Baker's a jackass," God responded. "He's got some surprises ahead of
-> him,
-> let me tell you. HOT ones, if you know what I mean." God, who provided the
-> exact
-> vote counts for every Florida precinct, explained that bad balloting
-> machinery
-> and voter confusion were no grounds to give the White House to "a friggin'
-> idiot." "Look, only 612 people in Palm Beach County voted for Buchanan.
-Get
-> real! The rest meant to vote for Gore. Don't believe me? I'll name them:
-> Anderson, Pete; Anderson, Sam, Jr.; Arthur, James; Barnhardt, Ron..."
->
-> Our Lord then went on to note that he was displeased with George W. Bush's
-> prideful ways and announced that he would officially smite him today. In
-an
-> act
-> of wrath unlike any reported since the Book of Job, God has taken all of
-> Bush's
-> goats and livestock, stripped him of his wealth and possessions, sold his
-> family
-> into slavery, forced the former presidential candidate into hard labor in
-a
-> salt
-> mine, and afflicted him with deep boils.
+Mat
+
+PS.  This just reminded me that we need to start scraping that additional PG&E point that we discussed last week.
+
+Hello...since I was working to reload some cycle 13 data for Northwest today, it seemed like a good a time as any to take care of these few foreign key violations as well.  These 4 points are reported on the Northwest site, but do not appear in our PIPELINE_LOCATION table as of yet (hence the foreign key violation):
+
+458 OWYHEE COMPRESSOR - 3553
+611 NORTH DOUGLAS RECEIPT (2001) - 37032
+608 NOVELTY HILL M/S - (mkup one)
+612 FOUNDATION CREEK PLANT (2001) - 2603
+
+If we can get these matched to their IHS DRN counterparts, that would be great.  If not, we can make up the IHS number as we have in the past.
+
+Thanks,
+Chris
+
+Ina,

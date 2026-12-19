@@ -1,95 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>333</OMNICalendarEntryID>
-        <OMNICreatedDate>11/28/2000 7:01:25 AM</OMNICreatedDate>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNICalendarDateTime>12/12/2000 03:15:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>12/12/2000 03:15:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>12/12/2000 03:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>12/12/2000 03:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>11/28/2000 07:15:00 AM</OMNIReminderTime>
-        <OMNISubject>PRC Mtg. w/Michael Wong by phone (he will call from San Francisco; faxing accomplishments)</OMNISubject>
-        <OMNIStartDate>12/12/2000 03:15:00 PM</OMNIStartDate>
-        <OMNITimeRange>12/12/2000 03:15:00 PM-12/12/2000 03:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>11/28/2000 07:03:08 AM;11/28/2000 07:03:08 AM;11/28/2000 07:03:38 AM;11/28/2000 07:03:38 AM;12/05/2000 11:58:44 AM;12/08/2000 11:53:57 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+I just forwarded directions to Pastor Beth's and a note about the number of 
+people.  Did you get it?  We just got Windows 2000 and I'm having trouble 
+with my emails...
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>334</OMNICalendarEntryID>
-        <OMNICreatedDate>12/11/2000 9:00:10 AM</OMNICreatedDate>
-        <OMNIStartDateTime>12/12/2000 03:45:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>12/12/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>12/12/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>12/12/2000 03:45:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>12/11/2000 09:00:00 AM</OMNIReminderTime>
-        <OMNISubject>PRC Mtg. w/Milson Mundim rm 3125</OMNISubject>
-        <OMNIStartDate>12/12/2000 03:45:00 PM</OMNIStartDate>
-        <OMNITimeRange>12/12/2000 03:45:00 PM-12/12/2000 04:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>12/11/2000 09:00:38 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+	"Preisinger, Andrea" <PREISINGER@tmh.tmc.edu>
+	05/09/2000 02:35 PM
+		 
+Just wondering how many people we will be serving.  Also, are you going to
+send directiosn to you house?
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>335</OMNICalendarEntryID>
-        <OMNICreatedDate>12/14/2000 11:52:33 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Trading Mtg. w/Lavorato, Gas Desk Heads, Belden rm 3321</OMNISubject>
-        <OMNICalendarDateTime>12/14/2000 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>12/14/2000 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>12/14/2000 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>12/14/2000 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>12/14/2000 05:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>12/14/2000 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Thanks-
+
+Andrea
+
+I have opened the referenced counterparty to trade weather online.  However, 
+they should continue to use the same special form of confirm that they are 
+using offline until we get an ISDA Master in place with them.
+
+We cannot move the trades until we agree to the assignment, which we have not 
+done yet.  We are resolving the trades being assigned, so don't move the 
+trades until you hear from me.  Bob Bowen has been working on this on the 
+confirm desk side.
+
+Yes, we will be having it at Pastor Beth's.  Do you need directions?  It's at 
+7:00 pm.
+
+	"Preisinger, Andrea" <PREISINGER@tmh.tmc.edu>
+	05/09/2000 03:55 PM
+		 
+I didn't get it.  Are we dining at Pastor Beth's?
+
+I know how that software changeover thing can be...
+
+We will have 14 people.
+
+	"Preisinger, Andrea" <PREISINGER@tmh.tmc.edu>
+	05/10/2000 08:03 AM
+		 
+No, I can figure it out.  How many folks?
+
+I didn't havw any time off.
+
+	Tom Moran
+	05/09/2000 05:48 PM
+		 
+Please find attached Credit's EOL responses for 5/9/00
+
+Regards
+tm 
+
+Attached is the Confidentiality Agreement you requested.
+
+At your request, attached is the bilateral Confidentiality Agreement for the 
+referenced counterparty.
+
+	Michael Neves
+	05/10/2000 01:12 PM
+		 
+Click on the following  link to add the 'Financial Trading Agreements' 
+database to your Notes Workspace:
+
+Link -->
+
+At the request of Louise Kitchen, I am attaching our proposed form of 
+Confidentiality Agreement.  If you have any questions or comments concerning 
+the agreement please do not hesitate to call me at (713) 853-3399 or Mark 
+Taylor, Assisant General Counsel, at (713) 853-7459.  If the agreement meets 
+with your approval, please have it executed by an authorized officer and 
+return it to me via fax at (713) 646-3490.   
+
+This Koch trade you sent me is a London based Credit counterparty, not a 
+Houston counterparty so I have no information on it.  You are going to have 
+to resolve this with London Legal, Edmund Cooper  who is an attorney in 
+London at  011 44 20 7783 5382.

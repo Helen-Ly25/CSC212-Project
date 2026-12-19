@@ -1,77 +1,76 @@
-.
+We will assemble an appropriate litigation team to work onthis matter. Randy 
+Pais will be handling this for EEOS legal. I suggest that Mike Pearson and 
+Mark Brand get the word out to the Project Management and Project Control 
+teams on  this matter ASAP.
 
-As an emergency measure, our mailing list software has been configured
-to prohibit e-mail with attachments from being distributed.
+ 
 
-If you have inadvertently opened one of the infected files, please consult
-your local IT divisional support or the Consulting Center at x4983 as
-soon as possible.
+JWVS
 
-As always: *never* open attachments unless your virus protection is
-up-to-date, and you're 100% sure that the attachment is what it appears
-to be.
+I'm back.  Last night my little boy was sick, so I guess it was a virus.  I 
+feel good today.
 
-                                Glenn Forbes Fleming Larratt
-                                Rice University Network Management
-                                glratt@rice.edu
+CA time.
 
-Rick Russell <rickr@is.rice.edu> (by way of Suzana Gamez-Vazquez <ramos on 05/07/2001 02:26:23 PM
-The Magistrad Worm
+Kay
 
-    Systems affected: PCs with Windows 95/98/ME, Windows NT/2000 with poor
-security
+Have you made it back into the office today?  Just checking on the CA.
 
-    Method of propagation:  E-mail attachment; when opened it attaches
-itself to Windows executable files and sends itself to e-mail recipients.
-It can grab e-mail recipient addresses from Outlook, Outlook Express,
-Netscape and/or Microsoft Internet Mail and News.
+Let me know.
 
-    Risk to the Rice campus:  High. It spreads quickly, and it can damage
-or destroy files and damage the system BIOS. It does not attack document
-files specifically.
+Gregg
 
-Hi again, it's Rick Russell your local virus guy. Two e-mail messages to
-ALLDEPTS this morning contained this vicious virus. The virus affects PC
-systems with Windows 9X/NT/2000, not Macs or UNIX systems.
+Thanks!
 
-For all the details, visit:
+Kay
 
-   http://www.rice.edu/Computer/Computing/Virus/magistr.htm
+Welcome back.  I know you are probably really busy.  
 
-This virus does not execute unless you open the attached files. So, if you
-didn't open the attachments, you're fine. If you did and you're using a PC
-system with some version of Windows, please contact IT staff for help
-immediately. Contact information is included on the above web page.
+Paige will be coming home on Thursday.  I told her we might not be leave for 
+PH until Saturday.  I want Michael to be able to go to the Easter egg hunt 
+here if he wants to.  I don't know Paige's plans beyond Thursday.
 
-Please do NOT open attachments without confirming their validity.
-Confirmation might include a second e-mail with an exact description of
-the attachment contents (including file names and sizes), a telephone
-call, or a face-to-face meeting. NEVER open attachments with EXE in the
-filename.
+Since you've been out of town so much, would it help if I took off Friday so 
+that you can catch up?  That still leaves Monday.  
 
-Please do not distribute this e-mail outside the Rice community, or
-forward it after June 15, 2001.
+Glad you are back!
 
-Yours truly,
+Kay
 
-** Rick Russell, IT Consulting Specialist
-** rickr@rice.edu, Mudd 106D, 713-348-5267
+I love free stuff, even agreements.  
 
-ERisk <eRisks_news@email.eRisks.com> on 05/04/2001 11:30:41 AM
-ERISK ESSENTIALS --
-What's New at ERisk.com, 4 May 2001
+Any calls from 33?
 
-****************************************************
-This week&#8217;s Essentials is brought to you by ERisk Analytics 1.0, the first executive information system dedicated to strategic capital management. Learn more about this comprehensive new software solution and how it delivers enterprise risk management analytics that effectively link risk, capital and shareholder value.
-http://www.erisk.com/about/PressRoom/releases/about_pressreleases_043001.asp
-****************************************************
+Kay
 
-WEEKLY REVIEW
-http://www.erisk.com/news/weekly/news_weekly2001-05-04_01.asp
-This week's economic, banking and P&C insurance news, from an enterprise risk management perspective. Featuring exclusive coverage of this week&#8217;s RIMS conference in Atlanta.
+Reagan thought you may like to see the Bracewell draft of an Asset Management 
+Agreement for AIG.
 
-ANALYSIS
-http://www.erisk.com/news/news_analyses.asp
-?	Who matters most - stakeholders or shareholders?
-?	Risk managers neglect overseas operations at their peril.
-?	Mobile banking is on the way - but will banks benefit from it?
+Read it, file it, or throw it away.  Completely your call.
+
+Heather
+Attached please find the initial drafts of the proposed Asset Management 
+Agreement and Brokerage Agreement for your review.  We'll be prepared to turn 
+around these documents to AIG tomorrow.
+
+Jay
+
+Jay Sonnenberg
+Bracewell & Patterson, L.L.P.
+711 Louisiana St., Suite 2900
+Houston, TX  77002-2781
+(713) 221-1417 (Ph)
+(713) 221-2158 (Fax)
+
+ - #1142119 v3 - ASSET MANAGEMENT AGREEMENT.doc
+ - #1276593 v2 - BROKERAGE AGREEMENT.doc
+
+for your info
+Kay:
+
+I am attaching a blackline of the Letter Agreement that includes
+Marguerite's latest changes so that your tax/accounting specialists may
+review Section 5(e) (which deals with deemed refunds and deemed payments).
+Although we are still reviewing the Letter Agreement and the other
+transaction documents, we wanted to alert you to Section 5(e) so that we
+could discuss this provision with you on the 12:30 call.

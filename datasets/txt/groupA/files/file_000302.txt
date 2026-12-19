@@ -1,74 +1,77 @@
-Thank you! 
+Thats all I can think of give me a call if I am missing someone.
 
-I have been really crazy and was going to come down and talk to you this 
-afternoon. 
+Are we still on for lunch?  Where do you want to go?
 
-They were deducting me for parking 9 and parking 11.
+Robin
 
-Thanx again,
+Okay.  See ya downstairs.
 
-Chris Dorland
+EFF_DT PORTFOLIO_ID DOWN95
+1/10/01  MANAGEMENT-COAL 2,542.
+1/10/01  MANAGEMENT-CRD 29,505.
+1/10/01  MANAGEMENT-GAS 1,551,575.
+1/10/01  MANAGEMENT-PWR 131,929.
+1/10/01  AGG-MANAGEMENT 1,671,464.
 
-Brad,
+You crack me up...I think I only know one person who has worse luck at work 
+than you do, and that would be my EMT friend that broke someone's glass eye.  
+I can't believe your boss is making you work on Monday...even we don't have 
+to work Monday.  
 
-Can you change my address in your system (and with fund companies) to my mom 
-and dad's address. I haven't heard from this nurse yet and I am leaving next 
-week. Please be sure to let me know if any of that Clarica transfer doesn't 
-go smoothly.
+I'll talk to ya later,
+Robin
 
-Thanx,
+Gabriel Monroy
+01/10/2001 05:08 PM
+Oohhh that is fine. Not a problem.  I love biiiiigggg breakfasts in NIICE 
+restaurants. 
 
-Chris
+What is up with me in this group. They are definitely going to fire me. We 
+were in a conference call with  the CEO of the Transportation company. His 
+counselors, his tax lawyer, his investment bank, my boss, our counselor, our 
+tax expert, and other very important people. Actually the conference was very 
+very interesting. We (they, I just listened)basically talked about what to do 
+with the unvested options of all the employees from the transport company, we 
+talked about how the deal was going to change from a Stock purchase to a 
+Merger. We talked about tax strategies, etc. It was very interesting.  HERE 
+is the funny part. When we were discussing about all these things, I decided 
+to stretch my leg  and guess what? "I unplugged the phone line".  Yeahh we 
+missed some of the conversation.   My boss was like "ohhh sh.....".  I 
+thought it was funny, but obviously he did not think so. 
 
-Paul,
+Oohhh you know what. I actually work Monday. My boss decided to veto our 
+holiday Monday.   I am going to come in just to sort out all the due 
+dilligence paperwork. It will be for a couple of hours only. YOu can take my 
+car, and when the car is ready, you can probably pick me up and we'll go and 
+pick it up.   
 
-I would like the following data (and anything else you can think of):
+Gabriel
 
-Daily Power Prices
+ I couldn't schedule my car appointment for Sat.  They were booked.  So I had 
+to schedule it for Monday, and you'll love this.  I need to have it there by 
+9am!!  So, if you're still willing to take me to drop it off I'll buy you 
+breakfast and then we can go home and take naps.  
 
-- PJM West / East (Others?)
-- NYPP  
-- Cinergy
--TVA
-- any other markets that you think are relevant
+I'm leaving now.   Goodnight.
 
-Temperatures (Max, Min, Mean)
+Robin
 
-- Philadelphia
-- Allentown
-- Pittsburg
-- Washington DC
-- Newark
-- Baltimore
-- NYC
+Jeffrey C Gossett
+01/10/2001 11:39 AM
+Jeffrey C Gossett
+01/10/2001 11:39 AM
+ I appreciate everyone's help in making sure that all the information for 
+Lagrasta's originated is deals is accurate.  He is now receiving a daily 
+report with all originated deals.  
 
-Gas Prices
+ He has also asked that we give him the data on the deals that his group has 
+done that do not have origination.  Therefore,  going forward we will need to 
+put all deals for Lagrasta's group into the origination file.  Meaning,  if 
+his group does a deal where no origination is granted,  you will need to put 
+all the relevant information into the origination file and just put a $0 for 
+the Origination granted on the report.  Thanks so much for your help.
 
-- Transco Zone 6 Non- NY and NY
-- What other pipes are close to the above cities? 
-
-Supply (Generation)
-
-- Any information you have on generation in PJM (by plant) including:
- - Fuel type
- - Capacity (typical production vs. maximum production)
- - Efficiency (heat rates) / Marginal production costs 
- - Historic outages
- - Forecast Outages
- - Who owns / operates the facilities?
- - Reserves ?
-(I am trying to understand what the supply curve for PJM looks like but I am 
-not sure if I am asking the correct questions. What parts of the puzzle am I 
-missing?)
-
-Demand (Load)
-
-- Historic load information for PJM
-
-Interchanges
-
-- What are the historic imports and exports in and out of PJM
-- What are the costs associated with wheeling power in and out of PJM ? 
-
-Thank you for all your help and please include any other info. you think may 
-be relevant.
+Canada officializes one calc that includes both their price and basis 
+positions.  Risktrac only recognizes the book id to which it assigns the post 
+id.  Since the Canada post id includes two books ids,  we manually assign the 
+same post id to the basis book so that both books are picked up.

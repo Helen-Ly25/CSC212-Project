@@ -1,78 +1,75 @@
-*  For a party of 12, you will need to triple this recipe.  Please use 6 po=
-rk=20
-chops and 6 chicken breasts for a triple recipe.  If your party will have 8=
-=20
-guests, use 4 pork chops and 4 chicken breasts.
+______________________________________________________________________
+To unsubscribe, write to financewise-unsubscribe@listbot.com
 
-**  Use fat-free (Health Valley) chicken broth.  Available at Rice Epicurea=
-n,=20
-Signature Kroger stores and Randall=01,s flagship stores.  Can be found in =
-the=20
-diet/specialty food section (rather than soups/broths).  This brand does no=
-t=20
-contain MSG.  Please also ascertain that the soy sauce you are using is=20
-MSG-free.  Kikkoman (Lite) does not contain MSG.
+RiskNews Update - http://www.RiskNews.net
 
-DIRECTIONS TO PASTOR BETH'S HOUSE
+==================================================================
+RiskNews Update - week ending 27/4/2001
+http://www.risknews.net
+News for derivatives and risk management professionals
+===================================================================
 
-Our address is 4605 Willowbend Blvd.  We are in between Post Oak and Stella=
-=20
-Link just south of the 610 South Loop. Directions from Christ the King: =20
-(There are many ways to get to our house, but I will give freeway =20
-directions.)  From the church parking lot take Rice Blvd west to Kirby.  Tu=
-rn=20
-right (north) on Kirby until you get to 59. Get on 59 going south and exit=
-=20
-the 610 loop going south. 610 will pass Meyerland Plaza on the right.  At t=
-he=20
-same point where 610 turns headed east, take the Post Oak exit going south=
-=20
-and get in the far left lane (do not exit at West Bellfort).  Willowbend=20
-Blvd. will be the first stoplight. Turn left.  After the first stoplight ou=
-r=20
-house will be on the right.  You may park in our driveway or on the street=
-=20
-(it is legal after 6 p.m.) or in the turn around space in the medians (just=
-=20
-make sure there is room for cars to pass).
+Dear Subscriber,
 
-=09"Ulf Henningsen" <uhenningsen@hotmail.com>
-=0905/09/2000 12:10 PM
-=09=09=20
+Welcome to RiskNews Update!
 
-Tana,
+A week full of news for the risk management and derivatives professions
+culminated in the RiskNews exclusive that World Bank treasurer and chief
+investment officer Afsaneh Mashayekhi Beschloss has stepped down to become
+a partner of Carlyle Group, the Washington-based private equity investor.
+Beschloss oversaw a $48 billion investment portfolio at the World Bank, as
+well as its $12 billion pension fund. A successor to Beschloss, who leaves
+in May, has yet to be named.
 
-I have an efax number you could use.  I haven't received anything to the
-other fax line yesterday.
-(509) 272-2601
+The BIS, which issued a number of reports this week, found that financial
+firms using one-day value-at-risk (VAR) models could be seriously
+underestimating their exposure to market risk. The BIS said
+liquidity-adjusted VAR models, which estimate risk using holding periods
+determined by the length of time that would be required to unwind
+positions, produce, on average, five times higher estimates of risk than
+standard VAR.
 
-Talk to you soon...
+In the operational risk world, two of the leading players PwC and NetRisk
+have tied their resources to create a joint initiative called OpVantage
+that will be headed by Dan Mudge, a co-founder of NetRisk. It aims to take
+advantage of the introduction of an operational risk charge as stipulated
+in the Basle II capital accord proposals.
 
-:) Ulf
+Meanwhile, the value of non-performing loans held by Japanese financial
+institutions is ?151.1 trillion ($1.25 trillion), representing about 30%
+of gross domestic product and 28% of total loans, according to the latest
+figures released by the Democratic Party of Japan
 
-There has been a change in plans, the dinner is now going to be held at 
-Pastor Beth's.  A list of who is coming, what they are preparing and 
-directions to Pastor Beth's house are attached.
+On the technology front, GFInet's online FX options broking system is
+likely to be postponed until May, due to delays in connecting clients to
+the system, the firm said; while BNP Paribas and Commonwealth Bank
+invested in BondsInAsia and asiabondportal.com, respectively.
 
-Laura, is Steve getting the recipe from you or Pastor Beth?  Pastor Beth, 
-I've got you coordinating with Matthias & Karen.
+Christopher Jeffery
+Editor, RiskNews
 
-I've faxed the recipes to Karl & Ulf.  July Weller is the only one I need to 
-assign a recipe.  I'm hoping she'll do one of the Gazpacho recipes since it's 
-a little more complicated.  Everyone else I having doing double recipes.  
-I'll keep you posted...
+Tel: 44 (0)20 7484 9880
+E-mail:cjeffery@riskwaters.com
 
-	Tana Jones
-	05/09/2000 02:53 PM
-		 
-There has been a change in plans, the dinner is now going to be held at 
-Pastor Beth's.  A list of who is coming, what they are preparing and 
-directions to Pastor Beth's house are attached.
+RiskNews Update - 27/4/01
 
-Laura, is Steve getting the recipe from you or Pastor Beth?  Pastor Beth, 
-I've got you coordinating with Matthias & Karen.
+Headlines/Technology and Exchanges/People/Events
 
-I've faxed the recipes to Karl & Ulf.  July Weller is the only one I need to 
-assign a recipe.  I'm hoping she'll do one of the Gazpacho recipes since it's 
-a little more complicated.  Everyone else I having doing double recipes.  
-I'll keep you posted...
+===================================================================
+Headlines - 27/4/2001
+===================================================================
+
+27 April - Financial firms using one-day value-at-risk (VAR) models could
+be taking account of just 20% of their exposure to market risk, according
+to research carried out by a group of international regulators
+
+27 April - Germany's new national debt agency, founded last September,
+will stage its capital markets debut in early June when it takes on the
+German finance ministry's debt management activities. Initially, the
+Frankfurt-based Bundesrepublik Deutschland Finanzagentur will deal
+primarily in money-market instruments - the finance ministry's main tools
+
+27 April - The RISConsulting Group is preparing to roll out in the third
+quarter a Web-based aircraft pricing facility, which the Boston risk
+management company believes could trigger the creation of a new
+derivatives market

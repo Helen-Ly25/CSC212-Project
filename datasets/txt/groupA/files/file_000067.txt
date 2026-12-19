@@ -1,74 +1,76 @@
-Sincerely, 
+Mark Taylor wants to make sure ECT management is comfortable with assuming 
+the risk of all these transactions.  Has anybody on your deal team obtained 
+the proper ECT-NA support for these transactions.  If tax reasons are driving 
+these deals to ECT-NA, perhaps we will need a side letter where ECT-Europe 
+guarantees to ECT-NA performance on these transactions.
 
-Mike Cook 
+Let us know how you want us to proceed to get the necessary signatures by the 
+end of the day.
 
-SURE
+Bill
 
-Do you want it to include index positions?  It doesn't now, but it can...
+   
 
-Are you going to include the index position summary in this file? 
+Mark Evans will be coordinating with Sara's replacement today the signing of 
+the Customer Swaps (1&2).
 
-Thanks,
-Mike
+I was glad to see that the next Monmouth meeting was rescheduled for a time 
+other than December.  I guess Monmouth is a little harder to get to than 
+Chicago but it will be nice to see the campus again.
 
- << File: HS_WESTall1025.xls >> 
+I'm going to be in New York Nov. 1 & 2.  Any chance of getting together?
 
- << File: HS_WESTminusPA1025.xls >> 
+Mark
 
-until 4:30
+The difficulty is in knowing which entites are regulated and which are not.  
+For instance, ENA is an "unregulated" affiliate of a regulated utility 
+(PGE).  But many utilities have energy services companies affiliates which, 
+while not regulated utilities like San Diego Gas & Electric, are nevertheless 
+heavily regulated.  We have tried to figure out what we can in the time 
+available and have relied on readily available public inofrmation. 
 
-Mike:
+David Forster
+10/14/99 08:48 AM
+Mark,
 
-How long do you need the meeting room for.  Currently you have EB32C2 from 3:00 to 4:00 on Wednesdays
+Does the legal precedent which we previously discussed, apply to subsidiaries 
+of utilities as well as the utilities themselves?
 
-Keith and I discussed working towards this meeting being organized every week.  We would like the meeting to begin at 3:00 and to have all interested parties (Canada and Portland) dialed in to AT&T.  I would like the meeting room cleared and the handouts to be emailed before the meeting begins.  Please work towards emailing everyone an itinerary each week.
+Dave
 
-You guys are making great progress with the fundies information.  Nice work.
+As far as your email questions, my responses are following:
 
-Thanks,
-Mike
-
-That is fine.  Just please coordinate the format with Keith.  
-
-Thanks
-
-There will be no formal rockies fundies today since i will be in the air...general discussion with Frank and Steve along with Canada will work for this week.
-
-Jay
-
-Keith and I discussed working towards this meeting being organized every week.  We would like the meeting to begin at 3:00 and to have all interested parties (Canada and Portland) dialed in to AT&T.  I would like the meeting room cleared and the handouts to be emailed before the meeting begins.  Please work towards emailing everyone an itinerary each week.
-
-You guys are making great progress with the fundies information.  Nice work.
-
-Thanks,
-Mike
-
-Keith and I discussed working towards this meeting being organized every week.  We would like the meeting to begin at 3:00 and to have all interested parties (Canada and Portland) dialed in to AT&T.  I would like the meeting room cleared and the handouts to be emailed before the meeting begins.  Please work towards emailing everyone an itinerary each week.
-
-You guys are making great progress with the fundies information.  Nice work.
-
-Thanks,
-Mike
-
-Please see the attached chart outlining our Confirmation process.  This is the same process that Barry Tycholiz implemented for Origination.  I think it is a great way to verify our booking process.  
-
-Please use the trading books that Anne Bike passed out yesterday.
-
-Thanks,
-Mike 
-
-thank you
-
- << File: financial confirm process.ppt >> 
-Here is the new chart.  I changed anything that used to say originator to trader.  If there is anything else that needs to be changed, just tell me and I'll fix it.
-Thanks,
-Mara
-
-Can you check on the progress of the pipe expansion graph.  
-
-Thanks,
-Mike
-
-thank you
-
-All of the West Desk is now in your contact database for you to download to IPAQ
+1.  The list I have provided you is the only list that exists on financial 
+counterparties.  There is no Excel spreadsheet to follow.
+2.  Duke Energy Corporation.  At Mark's direction, I am sending his note 
+below regarding utilities.  Again, until we do the due diligence on a utility 
+counterparty we have no way of knowing what kind of local, state or federal 
+regulation or approvals they may be subject to.   We currently have masters 
+in place with only about 10 utilities/govt's.  We are in the process of 
+negotiating another 30.  Until those masters are executed and we have the 
+relevant resolutions, authority documents and/or legal opinions, I cannot 
+approve them for online trading.  I have made every effort to search company 
+websites and elicit from Credit whether a counterparty is a regulated utility 
+or not.  If I cannot tell by the information available to me, additional due 
+diligence will be needed to see if they are subject to local, state, or 
+federal regulation.   Mark can override any decision I have made, I can only 
+make decisions within the guidelines the attorneys have set for me.
+3.  Montana Power Trading and Marketing Company is a subsidiary of a 
+regulated utility.  I am unable to determine from Credit or their website 
+what type of regulation they might be subject to.  The note is true that 
+Credit says they are getting out of the business anyway.
+4.  Petrotemex.   Per my conversations with Mark and our advice from counsel, 
+unlike U.S. and U.K. counterparties, Mexican counterparties are not able to 
+enter into derivative transactions unless their articles and bylaws 
+specifically provide for these types of transactions.  We will not know this 
+until the due diligence is completed, so I am supposed to say "no" for 
+Mexican counterparties we do not have a master swap agreement in place with.
+5.  PSEG. It is an energy services company; however, it is also not an 
+eligible swap participant (or "ESP").  CFTC regulation limits the derivatives 
+trading we may do to certain types of counterparties that meet certain 
+financial requirements (large, institutional type investors, companies, 
+banks, etc).  Corporations and partnerships have to meet certain net worth 
+and asset levels or we cannot trade financially with them.  Whenever I say 
+"not ESP" or "not eligible swap participant" it means they have not met the 
+financial net worth test.
+6.  The American Coal Company.  See prior note.

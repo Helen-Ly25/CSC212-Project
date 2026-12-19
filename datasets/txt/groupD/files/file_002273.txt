@@ -1,75 +1,73 @@
-Will we be valuing/booking a series of monthly call options or a series of 
-daily call options?
-What power curve are we valuing the deal against - PJM East or West Hub?
-Please send me the current fuel curve that you are converting to $/MWh to 
-value the deal?
-What volatilities are you using to value the options - monthly volatilities 
-or intra-day volatilities or a blend of the two (if blending please show me 
-what formula you using to blend the two vols)?
-What expiration date are you using, i.e.: for monthly call options the 15th 
-of the relevant month, and for daily options?
-What correlation are you assuming, 15% flat for twenty years?
-Are you deducting all operating expenses from the value of the option?
-Are you using the "SPRDOPT" Exotic Options function to value the option?
-Are you using the $/MWh VOM dollar amount as your strike?
-Has Don provided the fixed payment stream?  This stream should be covering 
-both P&I and not just principal.
+All games are on Wednesday nights at Jaycee Park ballfield
+9/6 8:30pm vs. Raiders
+9/13 7:30pm vs. Jay Ballers
+9/20 8:30pm vs. Organized Confusion
+9/27 7:30pm vs. Dawgs (Enron)
+10/4 6:30pm vs. Team 3 (Enron)
+10/11 6:30pm vs. Raiders
+10/18 6:30pm vs. Jay Ballers
+10/25 7:30pm vs. Organized Confusion
+11/1 8:30pm vs. Dawgs (Enron)
+11/8 8:30pm vs. Team 3 (Enron)
 
-Yvan, and Ben, please provide answers to these question via written 
-correspondence so that their is limited probability of misunderstanding.  
-Thank you both very much for your time and help thus far.  Furthermore, I 
-would like to reiterate that RAC's goal, prior to quoting any credit reserve, 
-is to be 100% confident that: (i) the methodology that is being employed is 
-consistent among the internal groups; and (ii) the inherent value of the 
-price risk management contracts matches.  This enables RAC to manage the 
-associated risk during the life of the transaction both effectively and 
-appropriately.
+Directions to Jaycee Park ballfield (NW)
+1300 Seamist @ Grovewood
+Go out the West Loop N (610) to W. 18th Street.
+Exit W. 18th Steet, go right
+Take right on Seamis, follow to the park
 
-Regards,
+Brian Hoskins
+09/07/2000 01:04 PM
+Heat,
 
-Christopher
+I have good news and bad news.  The bad news is that Danny Campbell, our 
+esteemed Enron Flag Football President, left the company and forgot to
+tell us that our first game was...last night.  So we forfeited our first 
+game.  The good news is that it was against the Raiders, and we probably 
+wouldn't
+have won anyway.  
 
-I will have those this morning. Thanks
-Ben
+Here is the schedule.  Enron's Team 3 is probably not going to play, so this 
+means that we'll have some open dates unless they decide to reschedule.
+Take note that we're playing in the City League again this fall, but the 
+location has changed.  We're going to play at Jaycee Park.  Directions are
+below.  Sorry about the confusion this week, but I'll see you on the field 
+next Wednesday night.
 
-Ann:
-Here is the list of people who were responsible for helping put together the 
-Info Memo for the Peakers.  Please give me a call if you have any questions.  
-Thanks
-Ben
+Brian
 
-I guess I can't disagree with that.  Thats fine.
-Ben
+All games are on Wednesday nights at Jaycee Park ballfield
+9/6 8:30pm vs. Raiders
+9/13 7:30pm vs. Jay Ballers
+9/20 8:30pm vs. Organized Confusion
+9/27 7:30pm vs. Dawgs (Enron)
+10/4 6:30pm vs. Team 3 (Enron)
+10/11 6:30pm vs. Raiders
+10/18 6:30pm vs. Jay Ballers
+10/25 7:30pm vs. Organized Confusion
+11/1 8:30pm vs. Dawgs (Enron)
+11/8 8:30pm vs. Team 3 (Enron)
 
-Only send me 2 of the Final Four tickets please.  Thanks
-Ben
+Directions to Jaycee Park ballfield (NW)
+1300 Seamist @ Grovewood
+Go out the West Loop N (610) to W. 18th Street.
+Exit W. 18th Steet, go right
+Take right on Seamis, follow to the park
 
-Hey!  How was DC?  Did JV get to meet the woman of his dreams?  Megan went to 
-NYC for the week - its her spring break.  I am finding out whether I can send 
-your parents the tickets early or if we will meet them at the "will call 
-window" at the RCA Dome.  These are box seats so I don't know if we can get 
-them earlier or not.  Looks like it going to be a very interesting Final 
-Four.  See ya!
-Ben
+Thanks Harry.  I appreciate the recognition.
 
-Thanks for getting those tickets - it sounds like its going to be a great 
-opening day.  If you can FEDEX them to my office address that would be 
-great.  Do you know who has the Final Four tickets?  Thanks
-Ben
+Eric
 
-Office Address:
-Attn: Ben Rogers
-Floor 3116d
-Enron Corp
-1400 Smith Street
-Houston, TX 77002
+   
 
-Here is the latest model.  Let talk about it ASAP.  
-Ben
+	
+	                           
+	
 
-Here are the new Fixed O&M numbers.  I have not talked to Teco yet to clarify 
-the other expenses, si these are just taking out the Marketing Fee.  Thanks
-Ben
+Eric:
 
-Could e-mail me a copy of your latest model for Teco.  Thanks
-Ben
+Bryan just told me you got promoted to Associate!   Congratulations!!!!!!
+
+Harry B.
+
+go to transactions - set lineup

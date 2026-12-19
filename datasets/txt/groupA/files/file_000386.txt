@@ -1,74 +1,78 @@
-Thanks,
-verlene
+sounds good to me.
 
- 
+I spoke with Catherine this a.m..  The vendor is actually a compnay called Bates Churchill. Willaims offices at their facility.  Catherine thought Bates Churchill had an agreement with us, but the company can't find it.  I'm checking the vault, but don't expect to find one. 
 
-We need to be able to monitor everything there is to see just as we would monitor a TW on NNG interconnect.  
-Along with the below mentioned items from Ben, we also need  All Accums, (previous and current 
-mmbtu and mmcf), All Flows both MMbtu and MMcf. on all runs, 2" rotary, 4" turbine meter, 10" ultra-sonic.
-All available History info..  This information request is for monitoring TW and El Paso at the Griffith Site.
-Gary, Steve, Dale please review and if you think we need anything else, now is the time to speak up.  We
-need as much information as possible to insure a smooth transition for gas control.  From what TW is 
-hearing we could take over the operation sometime next week.  
-Dale once we have the additional requests, will you foward them to Ben or would you like me to.  I will be 
-glad to help.  
+Should I just put together a consulting agreement and have Doug Williams sign the Confidentiality Agreement? Thanks.
 
-DS 
+It sounds like we are asking him to do it -- more like a consultant than it originally appeared.  MHC
 
-Steve and Darrell,
+Catherine's number is 55649.
+Hi Kay,
 
-This is the information that is available from the Griffith point.  Look it over and if we need more we will have to contact Ben and have someone program the RTU's differently.
+Here is the information you requested. Enron has been asked to write a chapter for the Euro money book. We have hired Doug Williams to put this chapter together on Trading and Investment Perspectives. He will be interviewing several of our weather traders. Thank you for all your help.
 
-Dale
+Catherine
 
-Dale,
+Douglas W. Williams
+Principal
+Lone Star Writers Group
+P.O. Box 7689
+Houston, TX 77270
 
-I do not have the list of "softpoints" with me that are available to Gas Control from the Citizen's Fisher ROC, but generally remember it as follows:  (we can go over it point by point Friday when I return to Roswell if you would like)
+Physical address is 300 Reinicke, Houston, 77007.
 
-TW & ElPaso's rotary meters: flow rate, current accum, prev accum, press and temp.
-TW & ElPaso's turbine meters: no data
-TW & ElPaso's ultrasonic meters: no data
+Cameron sleeps in a real bed, but would be happy on the floor as well.  No more cribs, yea!!
 
-TW & ElPaso's station results: totalized flow rate (it would be nice to have volume and energy accums)
+Great news about the tix.  We easily can have Cam sit on our laps, so no need to get any great seats -- if we can buy bleacher tickets to get him in the door, that works for us.
 
-All the station control registers look to be adequate.  All of the two state points that we normally would treat as Digital Inputs  are treated as Analog Input variables.
+We are so excited!!
 
-If these points are sufficient, it will be straight forward to map these to modbus registers.  If more points are required, we will need permission from Citizens to modify their FSTs.  As I stated on the conference call, this work is not difficult, but may be considered to be intrusive were we will be programming lines of code in the same area that their complex station control code resides.
+Good news, Rich got the tickets for Sat. (the 18th) at 1:05 p.m.
+against Atlanta, it's only four tickets so we will have to find one more or
+smuggle Cameron in, I'll try my friends Kathy and Don or our neighbors,
+shouldn't be a problem getting one more.
 
-Ben Tanner
+Hey, what do you suggest for a bed for Cameron when you visit?  Is he in a
+crib type bed or a real bed now? I can't remember.
 
-Startup Target Thursday.  There is a reasonably good chance that BVZ will
-make this date.
+Cheryl Brinkman
+McKesson HBOC
+Sr. National Product Manager
+Generic Rx
+415-983-7501
+415-732-2699 - Fax
 
-(Embedded image moved to file: pic18958.pcx)
- - pic18958.pcx 
+I just realized I misspelled Rich's name -- oops!
 
-Thanks DS
-Ben,
+    -----Original Message-----
+[mailto:IMCEANOTES-+22Brinkman+2C+20Cheryl+22+20+3CCheryl+2EBrinkman+40McKes
+son+2Ecom+3E+40ENRON@ENRON.com]
 
-This is what I got back from Darrell on what we need to operate this point.  I will be out of the office over the next several day but you call me at home (281-852-4304) or contact Darrell Schoolcraft at 713-853-4299 if you have any question or need more information.  You should call Sarabeth Smith or Don Hawkins if there is additional programming or hardware need to make this happen.  As soon as you have any register numbers please send them to George as soon as possible.  
+   Sent:   Thursday, July 26, 2001 12:23 PM
+   Rich is checking right now, I'll let you know!
 
-Thank you
-Dale 
+   Cheryl Brinkman
+   McKesson HBOC
+   Sr. National Product Manager
+   Generic Rx
+   415-983-7501
+   415-732-2699 - Fax
 
-We need to be able to monitor everything there is to see just as we would monitor a TW on NNG interconnect.  
-Along with the below mentioned items from Ben, we also need  All Accums, (previous and current 
-mmbtu and mmcf), All Flows both MMbtu and MMcf. on all runs, 2" rotary, 4" turbine meter, 10" ultra-sonic.
-All available History info..  This information request is for monitoring TW and El Paso at the Griffith Site.
-Gary, Steve, Dale please review and if you think we need anything else, now is the time to speak up.  We
-need as much information as possible to insure a smooth transition for gas control.  From what TW is 
-hearing we could take over the operation sometime next week.  
-Dale once we have the additional requests, will you foward them to Ben or would you like me to.  I will be 
-glad to help.  
+   -----Original Message-----
+   Were you able to get Giants' tickets from Rick's company?  If not, no
+   big
+   deal.  MHC
 
-DS 
+       -----Original Message-----
+[mailto:IMCEANOTES-+22Brinkman+2C+20Cheryl+22+20+3CCheryl+2EBrinkman+40McKes
+   son+2Ecom+3E+40ENRON@ENRON.com]
 
-Steve and Darrell,
+      Sent:   Thursday, July 26, 2001 11:46 AM
+      Sounds perfect! we can't wait to see you all!
 
-This is the information that is available from the Griffith point.  Look it over and if we need more we will have to contact Ben and have someone program the RTU's differently.
-
-Dale
-
-Dale,
-
-I do not have the list of "softpoints" with me that are available to Gas Control from the Citizen's Fisher ROC, but generally remember it as follows:  (we can go over it point by point Friday when I return to Roswell if you would like)
+      Cheryl Brinkman
+      McKesson HBOC
+      Sr. National Product Manager
+      Generic Rx
+      415-983-7501
+      415-732-2699 - Fax

@@ -1,75 +1,74 @@
-Thanks in advance for your assistance,
+Dave:
+I will take out omission and see what they say.
+Carol
 
-Tani  
+	David Forster@ENRON
+	05/12/2000 02:56 PM
+		
+As long as our omission by way of (for example) not having high enough 
+security is not enough to impact the liability clause, then I guess I am OK 
+with this - but I'd be happier if it did not include "omission"
 
-Shijie Deng <deng@isye.gatech.edu> on 10/16/2000 11:00:46 AM
-Hi,
+i.e. If we are stupid and hurt ourselves, then shame on us, but if we simply 
+do not take some action and thereby fail to prevent the Counterparty from 
+inflicting damage on us, then that is something different.
 
-Details of our session info. at the INFORMS conference can be found at the
-following link.  It'll be in the afternoon of 11/6 (Monday).
+Thoughts?
 
-http://www.informs.org/Conf/SanAntonio2000//TALKS/MD29.html
+Dave
 
-Since we have 5 speakers, I expect each of us will have no more than 20
-minutes to present.  Please keep that in mind and e-mail me if you have
-any questions.  Please also inform me if there will be any changes.  Look
-forward to seeing you all in San Antonio.
+   Carol St Clair @ ECT                05/12/2000 02:41 PM
 
-Best regards,
+Dave:
+1. Are you referring to the paragraph where I have a blank?  If so, this is 
+part of Leslie Hansen's issue which she and Mark have discussed and I wasn't 
+sure when I drafted this who our counterparty would be.
 
-Shijie
+2. With respect to Paragraph 4, all we are doing is saying that their 
+indemnity to us does not  cover losses that we incur as a result of our own 
+acts.  This is a crave out that we have given in the past to those that I 
+have requested it and it seems to us a fair compromise given the one-sided 
+nature of the indemnity language.
 
-Shi-Jie Deng
-Assistant Professor
-School of ISyE
-Georgia Institute of Technology
+Carol
 
-Office Phone: (404) 894-6519
-E-mail:       deng@isye.gatech.edu
-Home page:    http://www.isye.gatech.edu/~deng
+	David Forster@ENRON
+	05/12/2000 01:26 PM
+		
+Couple of questions:
 
-Gentlemen:
+- What is the intention of the first paragraph?
+- So, does Paragraph 4 roughly translate to: "Counterparty is allowed to 
+whack us if we don't have high enough security"?
 
-We have had favorable responses regarding the use of our Volatility
-Reduction Method (Roger, I've attached a copy of our article in case you
-hadn't seen it).  However, there continued to be a quibble about how to
-create the set of data points that would be inputs into the testing process.
+Dave
 
-Last week the consulting arm of a "Big Five" accounting firm indicated that
-the following method proposed by us would be acceptable.  We believe this
-method overcomes the statistical problems that arise from using interest
-rate differences from overlapping ("rolling") quarters.
+   Carol St Clair @ ECT                05/11/2000 03:18 PM
 
-Method:
+David:
+Enclosed is a draft of the GPU Energy ETA amendment letter.  Leslie Hansen is 
+working with them on the "affiliate" issue so there may be more to add to 
+it.  Please let me know if you are okay with these amendments.
+carol
 
-1)Calculate daily yield curve changes expressed as ratios, using historical
-rates from the most recent, say, two years. (Note: no overlap).  This
-results in a set of around 494 vectors of ratios (approximately 247 trading
-days per
-year).
+ 
 
-Example:
-If the first three yield curves in the historical set look like this:
-19980801   6.5  6.6  6.7  .........  7.2
-19980802   6.3  6.3  6.6  .........  6.9
-19980803   6.6  6.8  6.9  .........  7.1
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+	MWilson2@milbank.com
+	05/12/2000 02:46 PM
+		 
+Attached is a document list and diagram reflecting the current structure. 
 
-Then the change from 8/1/98 to 8/2/98 is:
-6.3/6.5   6.3/6.6   6.6/6.7 .......... 6.9/7.1
+Regards, 
 
-And the change from 8/2/98 to 8/3/98 is:
-6.6/6.3  6.8/6.3  6.9/6.6  ......... 7.1/6.9
-
-2)Randomly select 62 of these "ratio" vectors (approx. 62 trading days in a
-quarter).
-
-3)Multiply these ratio vectors together to get a single vector (ie, the 62
-6mo ratios are multiplied together, the 62 1yr ratios are multiplied
-togeter, etc.).  The result represents a single quarterly yield curve
-transformation.  Apply it to "today's" yield curve.  The resulting yield
-curve represents one simulated quarterly change in interest rates
-
-4)Repeat steps 2 and 3 until an adequate number of yield curves are
-generated, say 100.
-
-5) Proceed with testing process.
+Melanie Wilson Salinas 
+Milbank, Tweed, Hadley & McCloy 
+Dashwood House 
+69 Old Broad Street 
+London? EC2M 1QS 
+ph.:? 020 7448 3022 
+fax:? 020 7448 3029 
+email:? mwilson2@milbank.com

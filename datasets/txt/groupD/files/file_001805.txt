@@ -1,75 +1,75 @@
-Paul Thomas and Peter Makkai submitted tuition re-imbursement forms to Kim Melodick prior to bankruptcy approx Nov. 15.  I can not track down the actual paperwork and wanted to make sure that this was being processed.  Please confirm.
+for later:  (i.e. next version)
+sort by groups:  24inc, EOL, EPEC
 
-Virtual Bidding Questions
+For clarification:
+Average price is per MW not per deal?
 
-1)	How is uplift allocated when there is thunderstorm alert in NYC?  Is the uplift allocated to those short going into the real time
- in Zone J/K only or is it allocated statewide?
-2)	When is uplift allocated statewide as opposed to superzone?
-3)	Are credit amounts going to be adjusted and when?  Right now they are using the delta @ Zone K x 14 days of exposure.
+I've asked Susmitha Nalluri to work on this for you.  She sits 2 desks down from me and works on the VMS team.  She has experience with spreadsheets, however she is not yet familiar with the EnPower view of the database.  I have given her a query to give her a jumpstart on pulling the data data you need from EnPower.  She and I have also met to go over where the data is being pulled from.  In my abscence she can go to Lei, Pete, Matt or David about questions regarding the EnPower Data.  I told her to feel free to ask you or Kate any questions.  I brought her down to meet you and Kate but did not realize you both (as well as most people) had left around lunchtime.
 
-Thanks Tom
+Kate,
 
-I do not see anything... it is just a link to the chronicle....
+I told her you would be bringing her more information on the Dow Jones sheet.  I forwarded Susmitha our earlier emails about it.
 
-HoustonChronicle.com --   http://www.HoustonChronicle.com | Section: Business
+Susan Amador
+503.464.8681 office
+503.703.6714 cell
 
-Paul,
+I spoke with Jim Danielson at MWD regarding this cut on 11/26. We did not deliver the 25 mws to MWD. Jim at MWD requested that we "book out" the cut with him at the contract price of the 25 mws. I entered a deal to buy 25 mws from MWD at the contract price ($113.00) deal #882054, and a deal to sell to Calpine to capture LD's ($113.00) deal #882064. I attempted to enter this in the cuts database but got several errors and do not have confidence that this occurred. Please let me know if you have any questions.
+Bill
 
-Attached is a spreadsheet with the deals for HRLY NE for 10-15 thru 10-19.  It appears that most of the deals are financial deals done at R1E (Westhub), R1C (NY West), and R1B (Nepool).  These deals all have financial true-ups that come through in the financial liquidations line on your P&L.  I have tried to break the liquidations values down deal by deal.  When looking at the deals, please note that the liquidation amounts are the opposite value that they appear on the spreadsheet.  For instance, looking in the highlighted yellow column, the value should be the opposite value shown.  Please let me know if you have any questions.  Thanks
+TO WHOM IT MAY CONCERN:
 
-Warrick Franklin
-Phone#  713-345-4619
-Location:  EB3101D
-warrick.franklin@enron.com
+Tag number 38616 was cut for he 06 on sunday.  The schedule was 25mw to the ciso @ mead sinking with MWD.  Calpine couldn't supply the energy so the schedule was cut to zero.  I made every attempt to resupply the power from NEVP, which was willing to sell me the power for $16.00, but Dawn @ the CISO would not let me resupply the schedule.  I thought this to be sort of wierd considering even WAPA was on board.  Please see me with any question.
 
- 
+Bert Meyers
 
-yes I am... just want you to know that I love you very much! :)
-
-Hi Hon
-I think you are pretty busy today! Call me when you have a chance.
-I miss you
-Love
-me
-
-How is my bunda doing?
-
-LOve
-ME
-
-Yes, Paul Broderick is the administrator for the PJM e-applications.  Ask him and he should be able to get you set up with a username and password.
-
-Paul
-3-0403
-
-Paul,
-
-I am looking to get read only access to the PJM eTOOLS, eData web applications.  Do you know what steps I need to take to gain this access?
-
+Theresa,
+Could you add DL-Portland Shift to this distribution. I would like the guys in Real-Time to be able to see this information when they come in.
 Thanks,
-Jaime
-3-0521
+Bill
+ << File: gasdaily.01.31.2002.pdf >>  << File: powerdaily.01.31.2002.pdf >> 
 
-Thanks Pat for putting this together.
+I have also not been able to approve these. I do need those folks to have access...
 
-Frank
-Per your request to our phone conversation, please find below  the list of duplicate oasis requests that we are asking PJM to refund or annul because of system problems experienced by Enron on the PJM transmission site.
+Didn't know who this was going to.
 
-7/01/2001  Request that trans id 99409 be annulled (duplicate of 99408)
-7/05/2001  Request that trans id 99639 be annulled (duplicate of 99637)
-7/06/2001  Request that trans id 99688 be annulled (duplicate of 99683)
-7/08/2001  Request that trans id 99754 & 99757 be annulled (duplicate of 99749)
-7/13/2001  Request that trans id 100090 be annulled (duplicate of 100089)
-7/13/2001  Request that trans id 100078 be annulled (duplicate of 100077)
+Michael S. Tully
+Trade Floor Support, Portland
+(503)464-7790 Desk
+(503)807-7862 Cell
+michael.tully@enron.com
 
-please call me if you have any questions or need anything else from Enron in order to get the corrections made to the above transmission request.  Thanks you for your attention to this matter.  Please respond back to me when the changes have been made and Enron's back office can check out mw's and $'s for the month of July.
+He who runs behind car, often get exhausted.
 
-Patrick Hanse
-Enron Power Trading
-713-853-3806
+Mike, I am not the approver for these rights.  Try Bill Williams.
 
-Daniel,
+Regards,
+Will
 
-I need my EOL machine to be set up.
+         
 
-I need a keyboard and and the machine to updated? I already have the pc under my desk.. just need you to set it up ASAP
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077427&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077427
+Request Create Date : 11/27/01 12:44:35 PM
+Requested For       : kysa.alport@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077426&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077426
+Request Create Date : 11/27/01 12:43:45 PM
+Requested For       : bill.williams.iii@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077423&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077423
+Request Create Date : 11/27/01 12:37:52 PM
+Requested For       : michael.mier@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077422&Page=Approval to review and act upon this request.

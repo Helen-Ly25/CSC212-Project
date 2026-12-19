@@ -1,80 +1,89 @@
-Drilling -
-The comment was the formations are tough but will get there slowly but surely.
-Using 1 May as gas available at the plant date.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>147</OMNICalendarEntryID>
+        <OMNICreatedDate>3/6/2000 3:37:28 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Call Dan</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Change Orders -
-Transmitted SCCs frustration on little movement on change orders related to 
-the pipeline.  Told them that many of the change orders still without 
-documents and in any case the strategy was to settle up at the end of the job.
-Brad and Sue mentioned that they would feel more comfortable with the process 
-and putting a number on the value of the change orders if we were closer to 
-resolution.
-worried about the size of the change orders - especially the outside case.
-have not given this to the banks
-there outside change order case is as follows -
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>148</OMNICalendarEntryID>
+        <OMNICreatedDate>8/19/1999 1:39:12 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Call Dan</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-    Power Plant  Pipeline  Total
-
-Total EPC         US$ 419 mm
-Approved Change Orders                    22 mm
-Pending Change Orders  US$  10 mm  US$ 25 mm               35 mm
-Cont Change Orders                8 mm            24 mm               32 mm
-
-Hope this information is useful.
-
-rgds
-
-Laine
-
-NIce Man! Especially #10
-
-Blowjob Etiquette For Men, From Women:
-
-> >  1. First and foremost, we are not obligated to do it.
-> >
-> >   2. Extension to rule #1 - So if you get one, be grateful.
-> >
-> >   3. I don't care WHAT they did in the porn video you
-> >   saw, it is not standard practice to cum on someone's
-> >   face.
-> >
-> >   4. Extension to rule #3 - No, I DON'T have to swallow.
-> >
-> >   5. My ears are NOT handles.
-> >
-> >   6. Extension to rule #5 - do not push on the top of
-> >   my head. Last I heard, deep throat had been done. And
-> >   additionally, do you really WANT puke on your dick?
-> >
-> >   7. I don't care HOW relaxed you get, it is NEVER OK
-> >   to fart.
-> >
-> >   8. Having my period does not mean that it's "hummer
-> >   week" - get it through your head - I'm bloated and I
-> >   feel like shit so no, I don't feel particularly obligated
-> >   to blow you just because YOU can't have sex right now.
-> >
-> >   9. Extension to #8 - "Blue Balls" might have worked
-> >   on high school girls - if you're that desperate, go
-> >   jerk off and leave me alone with my Midol.
-> >
-> >   10. If I have to pause to remove a pubic hair from my
-> >   teeth, don't tell me I've just "wrecked it" for you.
-> >
-> >   11. Leaving me in bed while you go play video games
-> >   immediately afterwards is highly inadvisable if you
-> >   would like my behavior to be repeated in the future.
-> >
-> >   12. If you like how we do it, it's probably best not
-> >   to speculate about the origins of our talent. Just enjoy
-> >   the moment and be happy that we're good at it. See also
-> >   rule #2 about gratitude.
-> >
-> >   13. No, it doesn't particularly taste good. And I don't
-> >   care about the protein content.
-> >
-> >   14. No, I will NOT do it while you watch TV.
-> >
-> >   15. When you hear your friends complain about how they
-> >   don't get blowjobs often enough, keep your mouth shut.
-> >   It is inappropriate to either sympathize or brag.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>149</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:06 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
+        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Call Dan</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

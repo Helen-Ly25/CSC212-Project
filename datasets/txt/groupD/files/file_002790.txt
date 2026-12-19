@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>845</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:16 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 01:00:00 PM-02/29/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>MPC procedures for MRI</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+don't think so.  he's pretty old
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>846</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:38:09 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 04:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 04:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 04:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 04:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 04:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 05:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 05:30:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 04:30:00 PM-02/29/2000 05:30:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Joe Taylor - Tristates</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Does he have groupies?
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>847</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:16 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 04:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 04:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 04:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 04:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 04:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 05:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 05:30:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 04:30:00 PM-02/29/2000 05:30:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Joe Taylor - Tristates</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+there's an amazing guitarist playing at the double mo cafe (the one my
+friend's wife owns)
+on friday night.  ted williams.  i've seen him before and he's
+incredible.  i would call him
+a blues guitarist, but not sure ...  i think it starts at 9.  is strings
+interested?
+
+hey,
+
+can you send me the last few of these?
+
+thx,
+cooper
+
+ <<AB Power Fax.xls>>
+
+***************************************************************
+Confidentiality note: This e-mail contains information from the
+GFI Group Inc. and/or its affiliates, including GFInet inc.,
+that is confidential and/or legally privileged.   This
+information is intended only for the use of the individual or
+entity named on this e-mail.  This e-mail and its content may
+not be reproduced or retransmitted without the express written
+permission of The GFI Group.
+***************************************************************
+
+ - AB Power Fax.xls << File: AB Power Fax.xls >> 
+
+there's an amazing guitarist playing at the double mo cafe (the one my friend's wife owns) 
+on friday night.  ted williams.  i've seen him before and he's incredible.  i would call him
+a blues guitarist, but not sure ...  i think it starts at 9.  is strings interested?
+
+p	45
+o	15
+please let me know how it is looking tomorrow when you get a chance.  thanks,
+MW
+
+no relation
+
+that clip isn't the full one though.
+
+how does that relate?
+
+any interest in a chapter's visit sometime soon?
+
+    -----Original Message-----
+   I love the outfit dude.  Check the glasses (reflection).
+
+   Jai Hawker
+   403-261-2259
+   Peters & Co. Limited
+
+    - cartcop1.mov << File: cartcop1.mov >>
+
+any interest in a chapter's visit sometime soon?
+
+I love the outfit dude.  Check the glasses (reflection).
+
+Jai Hawker
+403-261-2259
+Peters & Co. Limited
+
+ - cartcop1.mov << File: cartcop1.mov >> 
+
+not really.  i'm sure you've already been labeled a playboy (i feel you playboy!)
+
+it depends how superficial and silly the men are there - my sense is that they
+aren't, but i don't know.  
+
+Do you think their would be some sort of advantage (from a career
+perspective) in taking auntie to my Christmas Party?

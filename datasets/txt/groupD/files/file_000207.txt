@@ -1,74 +1,75 @@
-For the time, you cannot get to your H:, P:, W:, R: (Local Drives)
- 
-I have no ETA.
- 
-You will have trouble starting some programs.
- 
-Terminal Server is UNAFFECTED:
- 
-Houston Based Data is UNAFFECTED:
- 
-I will follow up with more news / details later
- 
-Victor and Paul are available to help get you with anything we can.
- 
-Thank you for your patience
- 
-Dave 
+Most other leading Internet stocks started strong but finished lower,
+with Yahoo! (Nasdaq:YHOO) sinking 26 11/16 (-7.58%) to 325 1/4, CMGI
+(Nasdaq:CMGI) down 8 (-6.77%) to 110 1/4, Ebay (Nasdaq:EBAY) off 14 1/8
+(-9.39%) to 136 3/8, and priceline.com (Nasdaq:PCLN) declining 5.61%
+(down 3 9/16) to 59 15/16.
 
-FOR YOUR EYES ONLY: I dont wanna piss off the new massa	
+CompUSA (NYSE:CPU) shares bolted 41.67% (up 2 13/16) to 9 9/16 after
+Grupo Sanborns SA de CV, a Mexican retailing company, announced plans
+to acquire the U.S. #1 computer retailer for $10.10 per share in a cash
+tender offer.  Grupo Sanborns said in a statement that it expected
+Telefonos de Mexico (NYSE:TMX), Microsoft Corp. (Nasdaq:MSFT) and SBC
+Communications (NYSE:SBC) to be minority investors in the company.
 
- 
+Level 3 Communications (Nasdaq:LVLT) announced a major acceleration and
+expansion of its business plan, saying it would spend $3.5 billion in
+capital expenses in 2000 and $2.5 billion in 2001 to build out its
+global fiber-optic networks.  Level 3 shares closed up 2 3/8 (+2.15%)
+to 112 7/8.
 
- 
+In a strange trading pattern, shares of Enzo Biochem (NYSE:ENZ) were
+all over the map today, rising as high as 139 before ending the day
+down 44 (-36.07%) to 78.  Despite the gyrations in stock price, there
+was no notable news concerning the bio-tech company.
 
-<Embedded Picture (Metafile)>
+Other big movers in the tech sector included:
 
- 
+-- MP3.com (Nasdaq:MPPP), down 1/2 (-1.69%) to 29 1/8 on heavy volume
+after the online music service provider announced late last week it is
+being sued by an industry trade group alleging breach of copyright.
 
-10:30 meeting is delayed until further notice.  Sounds like what I indicated in the meeting is occuring and UBS will manage the contracts.
+-- Lexmark Intl. (NYSE:LXK), up 12 1/64 (+14.93%) to 92 1/2 after
+reporting better than expected fourth quarter earnings and giving a
+positive outlook for 2000
 
-Regards,
+-- Avista Corp. (NYSE:AVA), soaring 15.16% (up 7 1/8) to 54 1/8 after
+announcing its business-to-business (B2B) affiliate landed contracts
+with CVS (NYSE:CVS), Home Depot (NYSE:HD), Staples (Nasdaq:SPLS), and
+Time Warner (NYSE:TWX);
 
-Mo.
-I already have a commitment at 9:30 so will be unable to make it.  We will have represenation from the Portland cash and scheduling team there.
+-- Siliconix (Nasdaq:SILI), rising 56 3/4 (+34.66%) to 220 1/2 after
+the electronics component maker reported blow-out earnings and strong
+revenue growth.
 
-Portland,
+-- PMR Corp. (Nasdaq:PMRP), surging 109.09% (up 3) to 5 3/4 on news of
+a financial restructuring and a venture capital investment that will be
+used to finance its new Internet health care information subsidiary.
 
-Please plan on meeting in Mt. Bachelor at the appointed time.
+Leading Internet and tech stocks performed as follows:
 
-Thanks,
+Company                      $ Change   % Change      Close
+Amazon (Nasdaq:AMZN)          +8 1/16    +12.99%     70 1/8
+America Online (NYSE:AOL)      -2 7/8     -4.44%     61 7/8
+Commerce One (Nasdaq:CMRC)   +1 11/16     +0.85%  199 11/16
+Cisco (Nasdaq:CSCO)           -6 3/16     -5.37%   109 1/16
+CMGI (Nasdaq:CMGI)             -7 5/8     -6.45%    110 5/8
+Dell (Nasdaq:DELL)            -2 3/16     -5.00%    41 9/16
+Ebay (Nasdaq:EBAY)            -14 1/8     -9.39%    136 3/8
+ExciteAtHome (Nasdaq:ATHM)         -2     -4.97%     38 1/4
+Exodus (Nasdaq:EXDS)         -8 15/16     -6.48%  128 15/16
+Intel (Nasdaq:INTC)              +7/8     +0.89%   98 13/16
+Juniper (Nasdaq:JNPR)         -8 9/16     -5.71%    141 3/8
+Lucent (NYSE:LU)               +1 1/8     +2.13%     53 7/8
+Microsoft (Nasdaq:MSFT)        -2 1/2     -2.41%    101 1/4
+Oracle (Nasdaq:ORCL)           -5 1/2     -9.21%    54 3/16
+Schwab (NYSE:SCH)              -1 5/8     -4.22%     36 7/8
+Qualcomm (Nasdasq:QCOM)       -14 7/8     -9.60%   140 1/16
+Qwest (NYSE:Q)                   -3/4     -1.81%     40 3/4
+Yahoo (Nasdaq:YHOO)           -27 5/8     -7.85%   324 5/16
 
-Mo.
+3. Notable Earnings Announcements
 
-Please plan to attend a conference call at 11:30 AM Central (9:30 PST) to discuss logistics for transferring activities supporting non-terminated West Power contracts.
-
-Houston: Meet in ECS 4712
-
-Portland: MO- Please let me know what conference room phone # we should call.
-
-Thanks
-
- 
-
-Things are coming back a bit, here is your sheet
-
-Please copy me on anything that you need to speak to the developers on.  DART changes to the build route need to be done in the PreSchedule Workspace version of build route, as that is what we are using now, we have been phasing out the old build route.
-
-Cara
-
-Noted about the changes need to go thru you.  For now I only forwarded the request for adding a check box for option to exclude DART products.  From what you wrote, seems like we need the report to be able to show DART deals only, so real time can see it.  So basically we have two requests:  one to enable us to exclude/include DART deals and one to enable us to run DART deals only (while excluding all other deals that are going to be scheduled day ahead?)
-
-* when IT gets back to me on the addition of the check box I will let you know so you can play around to see if that's how you want it to work.
-
--Fran
-
-Build route is a very vital part of what we use every day. Any change to it must go thru me.
-
-The change in the Build Route for DART deals is a minor one, a check box on the user interface. Real time can run the report to show only DART deals, and they would be captured that way.
-
-Please see me before any changes to the build route are discussed.
-
-Cara
-
-Cara:
+For a calendar of recent and upcoming earnings announcements, visit:
+http://www.smartportfolio.com/earnings.asp
+<A HREF=3D"http://www.smartportfolio.com/earnings.asp">AOL users click
+here</A>

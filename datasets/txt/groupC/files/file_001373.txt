@@ -1,74 +1,74 @@
-Toby, what is the status of this issue?  Thanks. Lynn
+Megan,
 
-Before you write the request, please make these clarifications:
+Are we going to owe Pasadena money for every invoice?  If not, since we owe them so much on this one, is there a way we can offset with future invoices where they owe us money?  Can we check into that?
 
-1. If we allocated during timely,  then don't allocate again during any intraday cycles,
-    do we count that as being a day that was allocated ?
-2. Ventura receipt and delivery are currently being allocated separately, and not netted against 
-    each other like everything else.  Does it count if  either side got allocated ?
-3. If a point is in a group that is being allocated, but the point itself is not, does it count ?
-4. Percentages ?
+Let me know - 
 
-I know we can get the dates these points were allocated, but what about the percentages Chris is talking about?
+Kim
 
-Toby
-Here's the info I need:
+Steve:
+I have taken over your account from Janine Cashin and am working on the invoices for April forward.  As I complete them, I will send them to you for settlement.  The April 2001 Calc sheet and Invoice are attached.  Enron plans to wire the City of Pasadena $1,853,770.40 on Friday, 11/30/01.  Please review and let me know if you have any questions.
 
-Term:		November, 2000 through March, 2001
-Points:		Receipt Point - POI 192 Ventura
-		Delivery Point - POI 5532 NNG/Waukesha-Eagle
-Allocation:	Was point allocated 100%, 75%, etc?	 
+Megan Parker
+713-345-7480
 
-Yes this data can be extracted from TMS.  Just send a req. to TMS on Call so they can get the information for you.  I am not sure what you mean by percentages.
+ << File: pasadena 0401.xls >> 
 
-Chris,
+check this out - can you tell I am bored?
 
-What months are you talking about? November - March? 
-
-Gerry,
-
-Can Hasan extract this information from TMS for Chris?
-
-Toby, does Northern track the number of days and associated percentages that a point is allocated during a heating season?  We are trying to do a transport deal and the customer asked how often we allocated POI 5532 (Eagle) and POI 192 (Ventura) last heating season.
  
-Chris Sebesta
-Northern Natural Gas
-Office:  402-398-7064
-Fax:      402-398-7413 
-chris.sebesta@enron.com
 
-	
-	Robert, was there a problem getting the weekend notes out last night?  Shelley
-	pulls the recap for each pipe by 7:30 a.m. for Stan's staff meeting on Mondays.
+Wht do you think?  I was really bored today
 
-	I just need to make sure everyone understands the urgency (especially on Mondays)
-	to have the updates sent Sunday night.
+ 
 
-	Thanks. Lynn
+how's this
 
-	Sounds like a plan to me.  Thanks. Lynn
+ 
 
-Lynn, in the note below they talk about some detailed procedures being put together.  I thought that we would wait until that comes out and then get with the Reps.
+ 
+
+Suzanne, 
+
+can you forward to Lori and Joe Gordon.
+
+Terri, 
+
+Can you forward to Pierce, Stacy, and Donna?
+
+you still here?
+ 
+good try at the lingo but an inappropriate usage due to the fact monday morning is when YOU'RE SUPPOSED TO WORK OUT.
+
+thanks for the look 
+
+I went already lazy 
+
+Did you go this morning?  If not, do you want to go after work? 
+
+please remove my email address from your distribution list.
+
+ [IMAGE] << File: http://wireless.freeze.com/srbzipnew.htm >>   [IMAGE] << File: http://wireless.freeze.com/srbzipnew.htm >>  [IMAGE] << File: http://wireless.freeze.com/srbzipnew.htm >>      << File: http://wireless.freeze.com/srbzipnew.htm >> Click Here to view more details about your FREE  Nokia 3390  << File: http://wireless.freeze.com/srbzipnew.htm >>     Phone  Package Includes:  -Free*  Nokia 3390 -500 Minutes -Unlimited  Weekend Minutes  -Free Nationwide Long Distance -Free Nationwide Digital Roaming -AOL Instant Messenger (IM your friends from your  new cell phone with AOL Instant Messenger loaded right  on the phone!!!)    Click  Here to view more details about your FREE Nokia 3390 << File: http://wireless.freeze.com/srbzipnew.htm >>     [IMAGE] << File: http://wireless.freeze.com/srbzipnew.htm >>   	
+
+ * Phone free after  rebates. Offer subject to credit approval or deposit, and is available  to customers activating a new line of service on a one-year contract  with VoiceStream Wireless. Not all US markets are served by VoiceStream  Wireless. If you are in a non-VoiceStream Wireless area you will receive  another great offer from another major wireless company. Other restrictions  apply, see full offer for details. Offer Expires November 30, 2001. 	
+
+Thanks you so much for working on these as fast as you have - there was a priority in getting them out.  However, as you know, the less cash outlay that we have right now the better.  Lets wait and try to offset the amount we owe them with what they owe us - so I say wait until you get July and August done.  What do you think the time frame is on this?  And when would be the earliest that we would make the payment?
 
 Thanks,
 
-Raetta
+Kim
 
-	Larry and Raetta, do we need to communicate this to the teams?  Thanks. Lynn
+Kim:
+I have completed the invoices for April, May and June and we owe Pasadena each month for a total of $3,615,910.62.  I am waiting to hear back from Patti on May and June to make sure they are okay with her.  Do you want me to pay Pasadena on Friday for these months or do you want me to hold off until I finish July and August?  Again, I do not have all of the information for July and August, so I cannot give you any numbers.  If I go by what is currently in the system as a guide, Pasadena would owe Enron a little over $1 mil.  I need to forecast the money today, so please let me know what you would like to do.
 
-FYI - Accounting types...
+FYI-I will be out of the office all next week.
 
-Treasury, SAP, and GCP have been working together for a number of months to resolve payment issues.  During this time, Treasury has been reviewing each wire transfer manually.  It is now time to move to the next step and allow our banking system to provide these edits and focus our attention on just the wires that fail the edits.
+Megan
 
-Treasury has partnered with GCP and SAP to quickly resolve any vendor master and data entry related issues.  This team will be working with business units as needed to expedite the correction and reprocessing of payments to meet the commercial needs of Enron.  We will need your cooperation to expedite the turn around on any items in your area.
+ 
+ 
+Chinese Good Luck
 
-More detailed resolution procedures will be developed next week and communicated to all of you.  
-
-Thank you for your help in this process.
-
-Mary Perkins
-
-	Thought you guys would be interested in Phil's comments.  Steve, I think you need to
-	be in this meeting.  Anyone else want to attend?  Thanks. Lynn
-
-Drew, I won't be available until around 5pm today.  In lieu of a meeting let me leave you with some comments.
+You may not believe in this but the advice is great!
+Read all the way down, you might learn something
+THE FOLLOWING IS A CHINESE GOOD LUCK TANTRA TOTEM.

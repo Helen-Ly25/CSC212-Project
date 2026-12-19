@@ -1,93 +1,77 @@
-> "Should the cabin lose pressure, oxygen masks will drop from the overhead
->area. Please place the bag over your own mouth and nose before assisting
->children... or other adults acting like children."
->
-> ~~~~~~~~~~~~
->
-> "As you exit the plane, make sure to gather all of your belongings.
->Anything left behind will be distributed evenly among the flight
->attendants. Please do not leave children or spouses."
->
-> ~~~~~~~~~~~~
->
-> "Last one off the plane must clean it."
->
-> ~~~~~~~~~~~
->
-> And from the pilot during his welcome message: "Delta airlines is pleased
->to have some of the best flight attendants in the industry.
-Unfortunately,
->none of them are on this flight!"
->
-> ~~~~~~~~~~~~
->
-> Heard on Southwest Airlines just after a very hard landing in Salt Lake
->City: The flight attendant came on the intercom and said, "That was quite
-a
->bump and I know what y'all are thinking. I'm here to tell you it wasn't
-> the airline's fault, it wasn't the pilot's fault, it wasn't the flight
->attendant's fault ... it was the asphalt!"
->
-> ~~~~~~~~~~~~
->
-> Overheard on an American Airlines flight into Amarillo, Texas, on a
->particularly windy and bumpy day. During the final approach the Captain
-was
->really having to fight it. After an extremely hard landing, the Flight
->Attendant said, "Ladies and Gentlemen, welcome to Amarillo. Please remain
->in your seats with your seat belts fastened while the Captain taxis what's
->left of our airplane to the gate!"
->
-> ~~~~~~~~~~~~
->
-> Another flight attendant's comment on a less than perfect landing: "We
-ask
->you to please remain seated as Captain Kangaroo bounces us to the
->terminal."
->
->~~~~~~~~~~~~
->
-> An airline pilot wrote that on this particular flight he had hammered his
->ship into the runway really hard. The airline had a policy which required
->the first officer to stand at the door while the passengers exited, smile,
-> and give them a "Thanks for flying XYZ airline." He said that in light of
->his bad landing, he had a hard time looking the passengers in the eye,
->thinking that someone would have a smart comment. Finally everyone had
-> gotten off except for a little old lady walking with a cane. She said,
->"Sonny, mind if I ask you a question?" "Why no Ma'am," said the pilot,
->"what is it?" The little old lady asked, "Did we land or were we shot
->down?"
->
-> ~~~~~~~~~~~~
->
-> After a real crusher of a landing in Phoenix, the Flight Attendant came
-on
->with, "Ladies and Gentlemen, please remain in your seats until Capt.Crash
->and the Crew have brought the aircraft to a screeching halt against
-> the gate. And, once the tire smoke has cleared and the warning bells are
->silenced, we'll open the door and you can pick your way through the
->wreckage to the terminal."
->
-> ~~~~~~~~~~~~
-> Part of a flight attendant's arrival announcement: "We'd like to thank
->you folks for flying with us today. And, the next time you get the insane
->urge to go blasting through the skies in a pressurized metal tube, we hope
->you'll think of US Airways."
->
-> ~~~~~~~~~~~~
->
-> A plane was taking off from Kennedy Airport. After it reached a
->comfortable cruising altitude, the captain made an announcement over the
->intercom, "Ladies and gentlemen, this is your captain speaking. Welcome
-to
->Flight Number 293, nonstop from New York to Los Angeles. The weather ahead
->is good and therefore we should have a smooth and uneventful flight. Now
->sit back and relax -- OH MY GOD!" Silence followed and after a few
-minutes,
->the captain came back on the intercom and said, "Ladies and Gentlemen, I
-am
->so sorry if I scared you earlier, but while I was talking, the flight
->attendant brought me a cup of coffee and spilled the hot coffee in my lap.
->You should see the front of my pants!" A passenger in Coach said, "That's
->nothing, he should see the back of mine!"
->
+Marilyn,
+
+Krishna sent to me the information about the structure proposed by UBS .
+
+I shall review it during the weekend and we can talk about it on Monday.
+
+Vince
+
+http://www.ssrn.com/
+
+Attached is the latest issue of Btu's Weekly Power
+
+mail: info@Btu.net
+phone: 732-758-8222
+fax: 732-758-8286
+
+ - wp123101.pdf 
+
+Yes,
+
+Thanks a lot.
+
+Vince
+
+"Conditional Value-at-Risk for General Loss Distributions"
+
+      BY:  TYRRELL R. ROCKAFELLAR
+              University of Washington
+              Department of Applied Mathematics
+           STANISLAV P. URYASEV
+              University of Florida
+              Department of Industrial and Systems Engineering
+
+Document:  Available from the SSRN Electronic Paper Collection:
+           http://papers.ssrn.com/paper.taf?abstract_id=267256
+
+           Other Electronic Document Delivery:
+           http://www.ise.ufl.edu/uryasev/CVaR2.pdf
+           SSRN only offers technical support for papers
+           downloaded from the SSRN Electronic Paper Collection
+           location. When URLs wrap, you must copy and paste
+           them into your browser eliminating all spaces.
+
+Paper ID:  U of Florida, ISE Dept. Working Paper No. 2001-5
+    Date:  April 4, 2001
+
+ Contact:  STANISLAV P. URYASEV
+   Email:  Mailto:uryasev@ise.ufl.edu
+  Postal:  University of Florida
+           Department of Industrial and Systems Engineering
+           PO Box 116595
+           303 Weil Hall
+           Gainesville, FL 32611-6595  USA
+   Phone:  352-392-3091
+     Fax:  352-392-3537
+ Co-Auth:  TYRRELL R. ROCKAFELLAR
+   Email:  Mailto:rtr@math.washington.edu
+  Postal:  University of Washington
+           Department of Applied Mathematics
+           408 L Guggenheim Hall
+           Box 352420
+           Seattle, WA 98195-2420  USA
+
+ABSTRACT:
+ Fundamental properties of conditional value-at-risk, as a
+ measure of risk with significant advantages over value-at-risk,
+ are derived for loss distributions in finance that can involve
+ discreetness. Such distributions are of particular importance in
+ applications because of the prevalence of models based on
+ scenarios and finite sampling. Conditional value-at-risk is able
+ to quantify dangers beyond value-at-risk, and moreover it is
+ coherent. It provides optimization shortcuts which, through
+ linear programming techniques, make practical many large-scale
+ calculations that could otherwise be out of reach. The numerical
+ efficiency and stability of such calculations, shown in several
+ case studies, are illustrated further with an example of index
+ tracking.

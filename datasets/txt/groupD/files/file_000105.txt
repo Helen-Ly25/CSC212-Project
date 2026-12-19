@@ -1,79 +1,78 @@
-Dear Tom,
+work on the wording of the preamble
+make "two-way" protecting our terms and conditions etc.
+add agreement term
+add "confidentiality" term
+define "products"
+require their signature
 
-I am glad you like the website.  When you go into the personalize myquotes 
-filter, select the commodity, region, and products.  You will need to scroll 
-down the products list and select the US GAS phys index points of interest to 
-you.  Please call me if you have any problems.  Your filter can then be 
-sorted by right clicking on the filter at the column heading.  You can sort 
-by five different groupings.  
+Comments???
 
-Sincerely,
-Mike Grigsby
+Thanks,
 
-Dear Tom, 
+Doug
 
-Enron would be interested in getting together with other trading partners to 
-discuss listing other index points at the Socal border.  I think the market 
-requires other postings to reflect the fundamental changes in the market with 
-respect to transportation constraints.  The market has clearly seen a 
-divergence in the summer spreads between PG&E and Socal interconnects.  The 
-marginal generation load in SP-15 and Southern California this summer has 
-proven that Socal Gas is short delivered gas and is incapable of meeting 
-daily demand with flowing supplies, and will be incapable of injecting gas 
-during these months.  Because of this, supply being transported from the 
-Southwest supply basins can only find a home going into PG&E.  This places 
-downward pressure on PG&E Topock gas and upward pressure on Socal Topock 
-gas.  Remember, Socal is an island, not because of the delivered capacity to 
-the border via EPNG and TW, but because of the limited capacity of Socal's 
-interconnects.  Demand exceeds the supply interconnect capacity.   
+P.S.  This transaction has about $5 million in value to Enron.  Thanks for 
+your urgent attention.
 
-There is also a divergence between Ehrenberg and Topock because of 
-liquidity.  Topock is a more liquid market because of the upstream transport 
-contracts on EPNG and downstream buying patterns of certain Socal markets. 
-The market is more diversified at Topock than Ehrenberg.  The overwhelming 
-demand pressure on Socal gets exposed at Topock.  Although Ehrenberg is the 
-marginal point for gas into Socal, there is more of an imbalance in upstream 
-capacity (EPNG and TW) to downstream capacity (Socal Topock 545,000/d) at 
-Socal Topock than at Ehrenberg.  The Socal Ehrenberg interconnect has 1.1 bcf 
-of capacity and is primarily sourced by one market transporter.  Ehrenberg 
-simply gets placed at "market prices" because of varying objectives.  One 
-transporter may place gas to larger buyers to ensure flows, while smaller 
-buyers on Socal may not approach this transporter for supplies.  This 
-illiquidity has led to a spread existing between Topock and Ehrenberg. 
+Douglas,
+Attached please find the confidentiality agreement that will cover
+information received by Enron from OPP in connection with the proposed
+transaction. Please review and then send to OPP. Please fax me a copy of the
+signed confidentiality agreement as well so that I can send you all the
+information that you requested regarding OPP.
+ <<enron confidentiality agreement.doc>>
 
-Picture  the market, San Juan gas is trading well below the Permian and Waha 
-basins, which happen to be the marginal supply points for the west.  Because 
-of the of the limited capacity going into Socal Topock, every transporter on 
-EPNG and TW wants to fill their contracts with San Juan gas first.  These 
-molecules compete for Buyers at a limited delivery interconnect. Likewise, 
-all Buyers reach out for supply coming through a limited delivery 
-interconnect (Topock). The San Juan then trys to find an outlet going east on 
-the SJ east leg of EPNG.  This transport leg simply displaces Permian gas 
-going into Plains North and allows Permian gas to head west to Ehrenberg on 
-the EPNG south mainline.  While the Socal market peaks in the summer, so does 
-the EOC demand.  Permian west (Keystone West meter)  cannot satisfy both the 
-EOC demand and the Socal demand.  So for the first time ever, we saw EPNG 
-Waha West at maximum capacity to source transport contracts on the EPNG south 
-mainline.  This tells the entire story.  When demand exceeds all available 
-historical supply points, and begins to reach to Waha to meet Ehrenberg 
-demand, you have a paradigm shift.   This eliminates any correlation that may 
-have existed between the supply basins and the market area.  When Keystone 
-West reaches maximum capacity, the rule of market spreads not exceeding the 
-max rate transport rate then dies a fast death.  There is simply no available 
-capacity at the Keystone West meter to allow a shipper to buy max rate 
-transport on EPNG and ship it to Socal.  If you asked the market what the 
-maximum interconnect capacity at Keystone West is, 9 out of 10 would not 
-know.  This leads to blaming market participants for wide spreads that are 
-above historical levels.  It is like Al Gore blaming "big oil companies" for 
-the high prices of gas, when all refineries are at maximum capacity.  There 
-simply isn't the capacity to meet demand.  The supply exists, but there isn't 
-enough refining capacity available to meet demand.  Fundamentals rule the 
-market in all cases.
+Regards,
 
-I would like to propose the following index points for the Southern 
-California border.  The market would  be better served with supply being 
-included in these index points.  One, Socal CA production/Socal storage/EPNG 
-Ehrenberg, Two, Topock TW and EPNG, Three, KRS/Wheeler Ridge.  The market 
-will be experiencing more changes with respect to the Socal restructuring in 
-the future.  We will then address the different interconnects and propose an 
-index for the Socal citygate as well.
+Jasja De Smedt
+
+ - enron confidentiality agreement.doc
+
+Paul:  Enjoyed your talk in San Antonio.  Now for the real issues:  could you 
+send to me the confirmation templates that you have devised for credit 
+derivatives in the UK?  Also, are there any other materials which might be 
+helpful in the credit derivatives area?  Shari has passed this on to me and 
+I'm reviewing a couple of Deutsche Bank transactions executed last month.  
+Thanks.  Sara
+
+Carol:  I haven't heard a peep about this deal until this email.  You may 
+want to check with someone on the weather desk.  SS
+David Minns@ENRON_DEVELOPMENT
+04/19/2000 01:34 AM
+Attached is the Aquila/ENA weather HDD confirmation. A couple of points to 
+note.
+
+The Aquila company listed on the Confirmation is the one having an ISDA with 
+Enron. I'm not sure if ENA is the Enron counterparty.
+If we elect we can put a specific payment date in or just leave it to as 20 
+Business Days after the Floating Amount is detetmined.
+If there is an Aquila/ENA ISDA then that should be referenced  in Paragraph 1.
+
+Will you pass it on
+
+Marty:  I will have a response to setoff shortly.  With respect to the CSA 
+and calculation of the "Credit Support Amount," our change should not create 
+any inconsistencies in the calculation of that amount among your 
+counterparties since it would only change IF the calculation yielded a 
+negative number.  The only reason for "specifying otherwise" in Paragraph 13 
+is to capture the situation where the Pledgor MIGHT be holding Independent 
+Amounts (if there are ever any specified in a particular Transaction) of the 
+Secured Party as cushion (which is not meant to be returned until termination 
+of Transactions) and subtraction of that amount would create a negative 
+number when calculating the Credit Support Amount.  By specifying that the 
+Credit Support Amount will be "the higher of" the amount calculated (deemed 
+to be zero if a negative number) or the sum of the Pledgor's Independent 
+Amounts, the latter would prevail.  This calculation method will make a 
+difference if, for example, the Secured Party asks for a Return Amount when 
+the Pledgor intends to retain any Independent Amounts as cushion (such that 
+only Posted Credit Support exceeding the sum of the Independent Amounts will 
+be returned).  I hope this helps.  Sara
+
+Marty_Oelmann@cargill.com on 04/18/2000 04:53:26 PM
+     Hi Sara,
+     Confirming or conversation, only 2 issues remain unresolved.
+
+     1.  Please remove subclause (B) in Part 5(g) Setoff.  As we discussed,
+         this contemplates including all kinds of "obligations of any kind
+         whatsoever" and it is our intent to include only Energy trading
+         under this Agreement.

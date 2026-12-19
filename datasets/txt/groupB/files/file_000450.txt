@@ -1,76 +1,74 @@
-Hi Lisa,
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-I'm back, and will finish up these docs this am.  The notice provision does 
-not require that all the closing documents be completed as of the date of the 
-notice, although I expect to have the package finished anyway, including the 
-CA II documents.
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-We expect the escrow to be funded today, so as far as I know we will want to 
-give notice today, although it might be later than the am, depending on when 
-the escrow is funded.  Ben, Fred, are you ready for us to give notice?
+Thanks.
 
-Kay
+John,
 
-PS.  Laurie Mahon says "hello".
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-Kay,
-I see that the Notice is dated January 10th with a closing on January 18th.  
-If you are not back to clean these documents revised and CA II completed 
-until Wed am, I don't see how we can provide Notice on the am of January 
-10th.  Also, is the 18th an absolute purchase date so Catherine can work with 
-Ben to calculate how much money goes to TurboPark and how much we pay to GE?
+Joe Capasso
 
-Notice Ag:  Does "Confirmed by" mean the same thing as "Consented to" 
-legally?  Would think so but CSFB wants us to Consent so let's make sure we 
-have the strongest of the two language formations.
+Madup,
 
-Assumption Ag: Pg 2, Clause 1:  insert ")" after Administrative Agent.
-  Pg 2, Clause 3:  insert "and otherwise with respect to the Property" at the 
-end of the last sentence.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-Bill of Sale:  Last para:  Need to insert purchase date at end rather than 
-"January 2001."
-       Schedule 1:  Insert ")" after "Assigned Equipment".
+I will categorize the list based on Priority 1, 2 & 3.
 
-Look forward to knowing the final notice and closing date.
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-Here's a set of CA I revised docs.  If these are ok, we will get CA II lined 
-up as well.
+Priority 1A:
 
- << File: Assumption with GE ack(CAEDI)rev2.DOC >>  << File: Bill of 
-salerev2.DOC >>  << File: Purchase Option Notice(CAED I)rev2.doc >> 
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-I'm on the road tomorrow, but should be back in the office on Wednesday am.
+Priority1B:
 
-Kay
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-Hi guys,
+Priority1C:
 
-Could someone send an electronic file of the execution copy of the Coyote 
-Springs contract?
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
 
-Thank you,
+Priority2A:
 
-Kay
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
 
-Attached are assignment and assumption agreements for CA I and CA II.
+Priority2B:
 
-The only changes to the GE form were those changes suggested by Lisa, and a 
-little clean up.
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
 
-Kay
+Proirity3A:
 
-Opps.  Didn't mean to leave you out!
-Kay Mann
-01/10/2001 10:14 AM
-I'm attaching the notices for CA I and CA II.  Please pay particular 
-attention to CA II, since it is the first time it has been circulated.  
-Obviously, we will need to insert the final purchase numbers.
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
 
-Lisa, I set it up so ENA is consenting, which tracks the language in the DCMA.
+Priority3B:
 
-Kay
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
 
-Here are the two bills of sale for  the Intergen transaction.  The only 
-change to the form was the insertion of the date.  The CA II bill also 
-reflects the sale of the transformer.
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
+
+Thanks,
+Joe Capasso

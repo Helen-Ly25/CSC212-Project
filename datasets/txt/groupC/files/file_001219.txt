@@ -1,74 +1,78 @@
-- Southpoint Gas Model.xls 
+Let me know if there were any other issues with preparing this document.
 
-Citizens is going to sign the agency and operating agreement today.  TW will be taking over the operations
-and monitoring the Griffith plant on Citizens behalf.  We will be monitoring the alarms at the plant and you have
-a call out sheet for Citizens personnel.  We also will be responsible for the operations at the plant.  Currently
-in Scada we have Griffith Power Plant El Paso and Griffith Power Plant TW.  Please get familiar with the points
-and how set points will need to be sent.  To change El Paso, the set point will be at 1.  TW will be at 2.
-When you send flow set points of 140,000 that will automatically convert to pressure control.  Set points less than
-140,000 will stay on flow control.  We will have to experiment with set points when we have orders on TW and 
-El Paso.  Currently we have orders just off of TW.
+Thank you,
 
-1.  Currently El Paso is set on 140,000 flow which will control on pressure and TW flow set point is at 120,000.
-     this is on flow control.  
-2.  When we have a flow order from El Paso we may want to set them on flow control and TW on pressure.   We
-     will just have to experiment with the best operation. 
-3.  Remember the above mentioned is at the plant and not at the TW Mainline I/C.  We are working with Citizens 
-     to be able to see El Paso Mainline I/C.(El Paso will be responsible for the Mainline I/C and setpoints.) 
+Pat
 
-I put a copy of the agreement in everyone's inbox for your review.  
-If you have questions we can get with Craig Lipke with Citizens and ask for their help.  Last conversation with him
-was we would just have to operate and see which scenario best fits the situation.  In other words they really don't
-know which is the best way to operate.
+I spoke with Joann Bigwood at Harvard and she will negotiate the agreement.  
+We will comment to their prior draft.  I'm in CA until Thursday.  SS
 
-Thanks DS
+FYI - Barton Clark called me to discuss spark spread concept.  I'll be in 
+Brazil from 8/17-8/20.  However, I'll alert Carol St. Clair to the 
+possibility of a call.  Sara
 
- - SUN0906.xls 
+Barton Clark
+08/11/99 12:54 PM
+As we discussed earlier today, Chris Foster is in the process of analyzing 
+the economics of the proposed derivative structure to determine indicative 
+price,term, etc., and Catalytica is considering whether the structure meets 
+its requirements. The attached draft ECT/GE agreement should give you some 
+useful background and other details about the transaction. Thanks for your 
+assistance.
+Sean Black
+08/10/99 07:49 PM
+Attached is the latest revision of the agreement for your review and comment.
 
-This is the E:mail we received about the Ivanhoe dehy maintenance.  Will you
-please respond.
+With regards to the Catalytica/Enron agreement, we are still working with 
+Catalytica to come to agreement on an acceptable structure for both parties.  
+However, the basic agreement as it stands is that we are working on a spark 
+spread derivative structure which 'mimics' the macroeconomics of Pastoria as 
+much as possible (e.g., 750 MW, local spot PX prices and gas price, etc.) but 
+would not have any contractual link to the project.  Under this agreement, we 
+would always have the right at any time to buy back the spread for 10 MMUSD, 
+or exchange it for the XONON credit if we could not use it at Pastoria or at 
+another Enron project.
 
-Thanks DS
+We are working with the West desk to come up with a indicative price for such 
+a spread so we can begin to craft an agreement which we can then pass on for 
+your further review and comment.
 
-FYI........
+Keep you posted...
 
-I failed to identify myself on the note below. I am the Operations Foreman
-for St. Johns Operating # 1 L.. P.  We have a total of 7 wells in the
-Higgins Tx. area shut in. Our daily loss of production is 1.9 MMCFD. This
-loss is hurting our cash flow very badly. Your attention to this matter is
-greatly appreciated.........
+Regards,
 
-In early June 2001, GPM/Duke Energy informed me of the planned shut in for
-maintenance on your processing plant in western Oklahoma. The planned
-maintenance was supposed to be for the period of 6/12/01 thru 6/29/01. On
-6/28/01 I received notice that the shut in would continue until 7/9/01 due
-to "waiting on parts/material"
-On 7/8/01 I received a notice that the shut in would continue until 7/13/01
-due to "waiting on parts/material". On 7/10/01 I recieved a notice that the
-shut in would continue until 7/18/01 due to "waiting on parts/material".
-When I checked as to the status of the project early the morning of 7/18/01,
-I found that the shut in would continue until 7/27/01 due to " waiting on
-parts/material".
+What's happening here?  Please call ASAP.  Thanks.  SS
 
-When is the parts/material ever going to arrive?
+Pat,
 
-Was this a planned shut in?
+We are also discussing with EDES (same owners than EDEN) to work out the sa=
+me=20
+financial products we are planning to offer with EDEN. The only difference=
+=20
+will be the volume: 7 MW.
 
-This has turned out to be very, very, costly to your customers. Are their
-any plans for any compensation to them?
+I=01%ve asked them their financial statements. Whenever I get them I will f=
+axed=20
+them to you.
 
-(Embedded image moved to file: pic09535.pcx)
-(Embedded image moved to file: pic07208.pcx)
-(Embedded image moved to file: pic03264.pcx)
- - pic09535.pcx 
- - pic07208.pcx 
- - pic03264.pcx 
+Regards,
 
-I will be there.  Gary Spraggins needs to be invited.
+Rolo
 
-DS
+SUPER congrats!!!  Can I buy you lunch before the millenium?  SS
 
-SoCal Needles Allocation meeting is scheduled for Wednesday, July 25 at 12noon-1:30p.m. in conference room EB4102.  Lunch will be provided for those in Houston office, please let me know if you will be attending.
+Rod Nelson in credit forwarded the Gulf request and attachments.  ECTC's 
+execution of the No Interest Letter is fine from a legal and credit 
+perspective.  I agree wtih your analysis.  Sara
 
-Thanks,
-Ava-35842
+I will give you a revision to this doc and then I will need this printed on 
+ECT letterhead.  SS
+
+Mr. Zemp asked me to forward the attached revised support letter regarding 
+Mr. Saverance's application for an Employment Authorization.
+
+Janet Burton, Immigration Paralegal
+Bennett Jones
+Phone:  (403)298-3455
+Fax:  (403)265-7219
+Email:  burtonj@bennettjones.ca

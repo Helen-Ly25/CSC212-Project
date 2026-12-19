@@ -1,75 +1,79 @@
-Please send copy of contract by fax to :
-Francois Pichot/Olivier Golomer
-Totalfinaelf
-DGTGE/GE/LPG trading
-Paris, France
+(4) Following resumption of trading after a Temporary Trading Halt, there 
+shall be no additional trading halts and no further expansion of price limits 
+for the remainder of the trading day.
 
-fax  33 1 41 35 42 57
-phone 33 1 41 35 21 45 / 33 1 41 35 53 46
-telex 615743F
+(C) Duration of Session Following Temporary Trading Halt.   When trading 
+resumes after a Temporary Trading Halt, trading generally shall continue 
+until the regularly scheduled closing time subject to the following 
+exceptions:
 
-Please also tell me how we could automatically assign  Physical Belvieu
-screen deals to Elf Trading Inc in the future in the simplest way.
+1) if, at the start of the 15-minute Temporary Trading Halt, there is less 
+than 15 minutes before the close, then, when trading resumes after the 
+Temporary Trading Halt, the trading session shall be expanded as necessary to 
+provide for fifteen (15) minutes of trading following the resumption of 
+trading, and the closing period shall be the final two minutes of trading of 
+this 15-minute period of trading; and
 
-Many thanks
+provided however that if the five-minute Triggering Event is completed 
+during  the closing period, there shall be no Temporary Trading Halt for any 
+contract month and no expansion of price limits for any contract month.
 
-Best regards
+(D) Application of Price Fluctuation Limits to NYMEX ACCESS(r) The limits 
+described in this rule shall apply to trading on NYMEX ACCESS(r), except as 
+provided by NYMEX Rule 6.56 and except that:
 
-Olivier Golomer
+(1) if the five-minute Triggering Event is completed during the last ninety 
+minutes of a NYMEX ACCESS(r) trading session, there shall be no Temporary 
+Trading Halt and no expansion of price limits during the remainder of such 
+NYMEX ACCESS(r) trading session, and
 
-	Walter Guidroz@ENRON
-	01/09/2001 05:29 PM
-		 
-Attached are ClickPaper credit approvals for January 9, 2001.
+(2) there shall be no Temporary Trading Halt during a NYMEX ACCESS(r) trading 
+session if, in the opinion of the President of the Exchange or his designee, 
+either the Triggering Event was not reflective of otherwise prevailing market 
+conditions or a Temporary Trading Halt is unwarranted.
 
-I'm passing this on to you for review.
-	Dave Samuels
-	01/10/2001 07:32 AM
-		 
-Can you please look at these comments and let me know if we can accept them.
+(E) Exception for Last Three Trading Days of an Expiring Contract Month.
 
-thanks
-Dave
+(1) RTH Session on Last Three Trading Days. Notwithstanding the preceding
+sections of this rule, there shall be no limitations on price fluctuations 
+for any Natural Gas futures contract month during the entire RTH session of 
+the final three trading days in the current delivery month.
 
-David Hall <DavidH@gvsi.com> on 01/09/2001 05:23:45 PM
-Dave,
+(2) NYMEX ACCESS( Session on Last Three Trading Days. Price fluctuation limits
+for all Natural Gas futures contract months on these three trading days shall 
+remain in effect for the NYMEX ACCESS( session as provided by this rule.
 
-Attached is a marked version of the Mutual NDA agreement for your review and
-comment.  The provisions I've added are standard sorts of provisions from
-our normal agreement and I don't believe you will find them problematic, but
-please let me know.
+APPROVED RESOLUTION OF THE EXECUTIVE COMMITTEE OF THE BOARD OF DIRECTORS 
+REGARDING PRICE FLUCTUATION LIMITS FOR EXCHANGE CONTRACTS
 
-Thank you.
-David
+The Executive Committee of the Board of Directors hereby
 
-C. David Hall
-President & COO
-GlobalView Software Inc.
-223 W. Jackson Blvd.
-Suite 610
-Chicago, IL  60606
+Resolves that, until further notice, the price fluctuation limit rules for 
+each futures contract that is listed for trading on NYMEX ACCESS(r) and that 
+has such applicable rules shall continue in effect except as amended below 
+with regard to market activity occurring on NYMEX ACCESS(r):
 
-Phone: 312-786-0110
-Fax:      312-939-8289
- <<Enron-GlobalviewNDAv.2.DOC>>
+The initial and subsequent price fluctuation limits (for each Exchange 
+futures contract that has such limits) shall be expanded to 200% of the 
+initial and subsequent price fluctuation limits applicable to the first two 
+contract months of that futures contract that have price limits under the 
+applicable rule.
 
- - Enron-GlobalviewNDAv.2.DOC
+This expanded limit (200% of the limits for the first two months with limits) 
+shall be applicable to all contract months for that futures contract.
 
-I am faxing the ISDA Schedule and Credit Support Annex to you.  I sent a copy 
-to you a few days ago.  I hope you should get it shortly.
+In the event that such a price fluctuation limit is reached by a bona fide 
+bid at the high price fluctuation limit or a bona fide offer at the low price 
+fluctuation limit, trading on NYMEX ACCESS(r) shall be halted immediately 
+except as directed otherwise by the President or the President's designee.  
+Following resumption of trading, the price limits in effect shall be 200% of 
+the limits applicable to RTH trading.  In the event that a limit is touched 
+during the last 90 minutes of a NYMEX ACCESS(r) session, the market shall be 
+halted briefly, and price limits shall be expanded thereafter
 
-	Denis O'Connell
-	01/10/2001 10:26 AM
-		
-Tana -  we really need an awnser on this today - DB have given us assurance 
-that they are prepared to sign on Fri. mornig - as usch we need to address 
-any issues tomorrow morning.
-
-Many tks
-
-Denis
-
-Denis O'Connell
-10/01/2001 10:15
-Tana - can you confirm that the attached refelects what you have agreed with 
-Deutsche - in particular a ZERO Threshold under the CSA.
+In addition, in the event that a contract trading on NYMEX ACCESS(r) traded 
+for five minutes during the NYMEX ACCESS&#61495; session at a price 
+fluctuation limit applicable to the Regular Trading Hours session, then the 
+RTH session shall open with expanded price fluctuation limits as provided 
+under the applicable rule, even though no temporary cessation of trading 
+occurred during the NYMEX ACCESS(r) trading session.

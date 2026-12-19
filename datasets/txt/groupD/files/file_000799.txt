@@ -1,75 +1,80 @@
-(See attached file: 2001-001amd.doc)
+The cost basis is simply the strike price minus premium received.
+We list the cost basis of each play reference "owning the stock";
+if it is PUT to you...
 
-Dave,
-     I have attached Exhibit "B" to the above amendment draft.  Please let
-me know if you need anything further.
-                                                             Dan
+The collateral (or equity) required to sell a naked put varies for
+different brokers. One of the most common formulas used by online
+brokerages (Etrade for example) is:
 
-(See attached file: PG&E 4-3-01.doc)
+The greater of :
 
-Okay with me.
+40% of the current price of the stock plus the premium received,
+minus the difference between the cost of the stock and the strike
+price;
 
-	Debra Perlingiere
-	04/03/2001 11:56 AM
-		 
-I would like to take  Monday April 9th,  and Friday April 13th.
+-or-
 
-Debra Perlingiere
+20% of the current price of the stock plus the premium received.
 
-Gary,
- Please review the attached confirms.  if the appear in order, please send to 
-the counterparty.
+As you go deeper out of the money (OTM) the 20% requirement will
+take precedence.
 
-Grant, 
- I have removed the red-line from the above document.  If it is in order, 
-please print 2 originals, have them signed, and forward to me for signature 
-by Enron.  I will attach a list of current traders who might be available to 
-handle a trade with Palo Alto, and I will also have  a certificate of 
-incumbency attached for the officer signing in behalf of Enron, and return a 
-fully executed contract for your files.
- Regarding the OFO language, usually the pipeline notifies its customers of 
-the OFO event and leave it to those customers to notify their parties.  
-Therefore, if Enron is scheduling gas into your transport contract and your 
-transporter declares an OFO, you will get notice and be responsible for 
-giving that notice to Enron after which time Enron would be responsible for 
-its actions that were not in accord with the OFO notification.  Likewise, if 
-Enron receives notification from its transporter and notified Palo Alto and 
-Palo Alto failed to adjust its actions in compliance with the OFO 
-notification, Palo Alto would be responsible for the consequences of such 
-failure.  Usually, the OFO notification would require that the parties make 
-their receipts and deliveries balance in accordance with their scheduled 
-volumes.    I am not familiar with the concept of EFO, but do not think that  
-the OFO provisions apply.  Please advise as to what is meant by EFO so that I 
-can verify with the transport group.
+ROI is simply the premium received divided by the collateral (or
+equity) required to open the position...
 
-	Becky Spencer
-	04/05/2001 09:06 AM
-		 
-> > For their anniversary Lawrence and Marcy Snively go to a fancy
-> > restaurant in Manchester.
-> >
-> > The waiter approaches the table and asks for their order.
-> > "Well, my dear chap, I'll have your biggest, juiciest London Boiled
-> > Steak," he says.
-> >
-> > "But sir, what about the mad cow?!" asks the waiter.
-> > "Oh, eventually, she'll  make up her mind, and order for herself."
+Example:
+XYZ = 20.00, strike = 10.00, premium = 0.25
+40% rule = 0.4*20 + 0.25 - ( 20-10) = -1.75
+20% rule = 0.2*20 + 0.25 = 4.25
+ROI = 0.25/4.25 =  5.88%
 
-(If she wasn't mad before, I'm sure she is NOW!)
+Next week, we will discuss the requirements for trading naked puts.
 
->
->This one's mainly for the guys....but it's still pretty damn funny :)
->
->
->                                 For the Men
->                            The Perfect Breakfast
->
->
->You're sitting at the table and your son is on the cover of the box of
->Wheaties.
->Your mistress is on the cover of Playboy.
->And your wife is on the back of the milk carton.
->
->
->
->
+Good Luck!
+WAVO    9.44   8.88  Feb  7.50   0.63   *$ 0.63   25.0%  21.7%
+SRCM   19.75  20.88  Feb 15.00   1.06   *$ 1.06   21.2%  18.4%
+SMOD   25.38  22.31  Feb 22.50   1.63    $ 1.44   16.2%  14.1%
+BNYN   14.44  13.50  Feb 10.00   0.69   *$ 0.69   19.3%  14.0%
+PTVL   22.50  22.44  Feb 15.00   0.81   *$ 0.81   15.3%  13.3%
+SPLN   31.13  32.25  Feb 22.50   1.00   *$ 1.00   13.8%  12.0%
+VIRS   14.13  14.13  Feb 10.00   0.38   *$ 0.38   11.8%  10.3%
+VIRS   14.63  14.13  Feb 10.00   0.44   *$ 0.44   13.1%   9.5%
+SCUR   26.00  26.50  Feb 20.00   0.56   *$ 0.56    9.7%   8.4%
+PCYC   25.38  21.75  Feb 20.00   0.63   *$ 0.63   11.1%   8.0%
+SDTI   27.63  25.81  Feb 17.50   0.56   *$ 0.56    9.2%   8.0%
+OXHP   20.06  18.81  Feb 17.50   0.63   *$ 0.63   10.3%   7.5%
+MUSE   29.38  27.69  Feb 17.50   0.63   *$ 0.63    9.7%   7.0%
+
+-ROI is equal to the profit (or loss) divided by the original
+ investment requirement (varies broker to broker).
+-Monthly ROI represents the return on a monthly basis.
+ Example: a 10% return in 20 days equals 15.2% ROI for a month).
+-Profit/Loss Column: Asterisk indicates stock price above strike
+ price and put option should expire - not be exercised.  Stock
+ to be exercised assumed sold at current price.(for tracking)
+******************************************************************
+NEW PICKS
+******************************************************************
+Definitions:
+OI  - Open Interest
+CB  - Cost Basis (break-even point if put exercised)
+ROI - Return On Investment
+******************************************************************
+Sequenced by Company
+******************************************************************
+Stock  Price  Mon Strike Option  Opt   Open  Cost   ROI Opt
+Sym               Price  Symbol  Bid   Intr  Basis  Expired
+
+CATP   25.00  Feb 20.00  TQP ND  0.44  32    19.56   8.09%
+CDNW   23.75  Feb 15.00  NWQ NC  0.38  117   14.62   7.41%
+CMTO   27.56  Feb 20.00  CQH ND  0.56  20    19.44   9.22%
+PLCM   26.75  Feb 22.50  QHD NX  0.75  500   21.75  10.42%
+POWI   31.75  Feb 25.00  QPW NE  0.44  30    24.56   6.48%
+PTEK   11.19  Feb  7.50  TQO NU  0.31  3610   7.19  12.17%
+RNBO   24.00  Feb 20.00  BQO ND  0.69  20    19.31  10.97%
+VRIO   29.25  Feb 22.50  RLQ NX  0.94  67    21.56  13.84%
+******************************************************************
+Sequenced by Return on Investment
+******************************************************************
+Stock  Price  Mon Strike Option  Opt   Open  Cost   ROI Opt
+Sym               Price  Symbol  Bid   Intr  Basis  Expired

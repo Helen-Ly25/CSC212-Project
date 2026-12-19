@@ -1,77 +1,100 @@
-Jinsung:
-These need to be posted in DB!
-Ben
-Jonathan Hoff
-10/30/2000 05:12 PM
-Jonathan Hoff
-10/30/2000 05:06 PM
+Louise
 
-John:
-Here is the '01 Operating Budget.  Please let me know if you have any more 
-questions.  Thanks!
-Ben
+Louise Kitchen
+Chief Operating Officer
+Enron Americas
+Tel:  713 853 3488
+Fax: 713 646 2308
 
-I think you got this but here it is anyway. 
-Ben
-Don Miller
-10/29/2000 02:39 PM
-Don Miller
-10/29/2000 02:26 PM
-Attached is an email form Duke outlining the topics for Monday's 1:30 pm 
-call. Please review the attached email and compare to the group my email went 
-to.  If I left someone off, please forward to them and invite to call.
+ 
 
- We will be meeting in 3321 for the call.
+Mark,
+Thanks for the call yesterday . It was very helpful. Can you send me a copy
+of the  electronic trading and  pass word application agreements ? Thanks
 
-Thanks again for your continued assistance with this transaction.  Please 
-call me if you have any questions.
+Draft EnronOnline Relaunch timetable
 
-Thanks,
+ 
 
-Don
-3-0492
-jpsynnott@duke-energy.com on 10/29/2000 12:35:54 PM
-Don:
+Louise Kitchen
+Chief Operating Officer
+Enron Americas
+Tel:  713 853 3488
+Fax: 713 646 2308
 
-To confirm that we have scheduled a nominal two hour call on Monday (10/30)
-at 1:30 CST to warp up the Peaker operational due diligence.  Duke has
-arranged for a call in number  800/473-8492.  The conference host is Joe
-Synnott.
+Contracts cannot be assigned - its that simple.  They have to be offered ou=
+t to market under an auction like structure just like everything else.
 
-Our focus on this call will be to review the status of our outstanding
-requests and open questions.  An example of the former category are the
-inspection reports at Gleason and the gas questions.  In the latter
-category we still have some confusion about the units actual vs. guaranteed
-performance data, status of the warranty items, historic transmission
-performance, and relationship between the facility operations team and the
-asset management function in Houston.    In addition our insurance staff
-will be participating and will have some questions about the casualty loss
-histories at the facilities.
+All agreements remain with the Estate and will be managed by the estate.
 
-Organizationally: please make available people on your team knowledgeable
-in the operation and asset management of the facilities.  I would suggest
-Ross, the plant managers, Mitch, and your environmental team.
+I will check with Canada on their status but I presume its the same.
+Peggy Hedstrom, in Calgary would like to assign the Enron Canada Master Ser=
+vices agreements to NETCO and continue to service those via that entity.
 
-Any questions, please don't hesitate to give me a call at 713-627-6579.
+Bridgeline, which is a JV in which ENA owns a 40% interest, currently has n=
+o way that they can support themselves.  They are totally dependent on Enro=
+n for everything from email, internet, network services and office applicat=
+ions as well as trading, risk and back office applications.  If there are c=
+oncerns about the estate's ability to support Bridgeline then it may be in =
+Enron's best interest to assign this agreement to NETCO.
 
-Ron: 
-It looks like Jane has not received these questions.  Let me know where they 
-are in terms of being answered.  Thanks!
-Ben
-_______________________________________________________________
+AEP/HPL is more of a stand alone operation.  They have their own infrastruc=
+ture in place and currently provide for their own email and office support =
+services.  They have also brought up with their own version of our SCADA sy=
+stem and are in the process of trying to bring up their own version of our =
+Pipeline Operations system.  If we sell them our version of PGAS to support=
+ their measurement operations they will then try to tie these applications =
+into their own Trade Blotter, Open Link Financials and Altra.  Their goal w=
+as to try and have all of this in place by sometime in June of this year.  =
+Given all of the Commercial conflicts with AEP regarding the sale of HPL it=
+ may make the most sense to leave this agreement with the estate and sugges=
+t that AEP try to be stand alone ASAP.  That way if the estate defaults on =
+the service agreement then they can at least manually rekey information fro=
+m one system to another until they have put in their own integration betwee=
+n the applications listed above.
 
-This message and any attachments are intended for the individual or entity
-named above.  If you are not the intended recipient, please do not read,
-copy, use or disclose this communication to others; also please notify the
-sender by replying to this message, and then delete it from your system.
-Thank you.
-_______________________________________________________________
+Please let me know if you have any comments or if it makes sense to put tog=
+ether a meeting to discuss the issues of Service Agreements.
 
-Thanks for the response.  We had previously received the response regarding
-the SPCC plan issue but I had not seen the responses for the Lincoln
-facility (although I had received Gleason last week).  Just to confirm what
-is outstanding:  The questions relating to all facilities sent on 10/23,
-the questions relating to Wheatland sent on 10/23, the questions relating
-to LV Cogen I and II sent on 10/23, and the questions relating to the LV
-Cogen I and II schedules sent on 10/25.  Please let me know if this is not
-consistent with your understanding of what is outstanding.  Thanks.
+ =20
+
+Tommy J Yanowski
+Sr. Director - Enron Net Works
+Work # 713.853.6858
+Cell # 713.539.7094
+
+The AEP and Bridgeline deals must be investigated.  There is no way the est=
+ate can support a production environment.  I will be reviewing the contract=
+s to determine our obligations and possible alternatives.
+
+Beth
+
+Key Planning Assumptions
+1) Jan 20 go live
+2) New Co Conversions must be completed and tested by application teams by =
+Jan 15. This assumes all major production data setup - users, rights, books=
+, global data - is completed and tested on a per application basis. Some co=
+de changes may still be in process but integration testing can begin to ens=
+ure the applications still talk to each other.=20
+3) Integration test planning focus will be to run representative transactio=
+ns from EOL to SAP through all core trading applications to ensure that app=
+lications and interfaces still work. We will not be testing functional perm=
+utations, data conditions, validation or exceptions to any significant degr=
+ee.=20
+4) Each application conversion team must test their changes before approvin=
+g their changes for integration testing. We are operating from the premise =
+that data, infrastructure and code changes have been tested at a applicatio=
+n system level before the enterprise integration test starts.=20
+4) All systems will be physically split (even Unify at this point).=20
+5) Integration test team will develop and execute the test plan for both Es=
+tate and New Co.=20
+6) We will integrate key business reps into the process for planning and ex=
+ecution and they will have shared responsibility for signoff on the test to=
+ support go live to production.=20
+7) We will minimize the differentiation between New Co and Estate for conve=
+rsion and test team purposes. There are two teams - Conversion and Integrat=
+ion Test. Each team will focus on both Estate and New Co. Resources are too=
+ tight and the process is too inefficient to separate responsibility.=20
+8) Estate conversions must happen at the application level before New Co co=
+nversion work can begin in earnest. Estate conversion is on the critical pa=
+th for New Co.=20

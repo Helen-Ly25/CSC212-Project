@@ -1,74 +1,75 @@
-PLAY (long-term/debit-spread):
+=01. Energy companies, independent financial analysts and IEP warned that t=
+he=20
+PUC was failing to implement AB 1890 properly, and that the market was bein=
+g=20
+set up to fail, especially the residential market.
+=01. Last summer, generators were urging and offering long-term contacts. T=
+hey=20
+were flatly rejected.  Had they been adopted, the crisis could have been=20
+prevented or its severity dramatically lessened.
+=01. This crisis was caused by three things =01. the failure to enter into=
+=20
+long-term contracts, forcing an over-reliance on the spot market; a supply=
+=20
+shortage, and no retail market.  The market can be fixed.  It should not be=
+=20
+abandoned.
 
-BUY  CALL MAR-15.00 RHD-CC OI=0  A=$3.50
-SELL CALL MAR-17.50 RHD-CW OI=50 B=$2.12
-NET DEBIT TARGET=$1.25 ROI(max)=50%
+We?re an important part of the solution.
 
-Chart = http://quote.yahoo.com/q?s=RHD&d=3m
-******************************************************************
+=01. We?ve made extraordinary efforts to keep our plants running during thi=
+s=20
+crisis to supply California homes and businesses with electricity.
+=01. We?ve offered solutions and been cooperative partners in legislative a=
+nd=20
+regulatory efforts to end the crisis. =01. Rather than using tax money, we?=
+re=20
+investing billions of private-sector dollars to buy, modernize and build ne=
+w=20
+power plants in California =01. to generate electricity for California.
+=01. Our new and upgraded power plants will help improve California?s air=
+=20
+quality and generate power more efficiently.
 
-FREE TRIAL READERS
-*****************************************************
-If you like the results you have been receiving we
-would welcome you as a permanent subscriber.
+We?re hopeful that these hearing focus on facts, fairness and accountabilit=
+y.
 
-The monthly subscription price is 39.95. The quarterly
-price is 99.95 which is $10 off the monthly rate.
+=01. "Witch hunts," "scape-goating" and sensational headlines won?t solve t=
+he=20
+problem or end the crisis.
 
-We would like to have you as a subscriber. You may
-subscribe at any time but your subscription will not
-start until your free trial is over.
-
-To subscribe you may go to our website at
-
-www.optioninvestor.com
-
-and click on "subscribe" to use our secure credit
-card server or you may simply send an email to
-
- "subscribe@optioninvestor.com"
-
-with your credit card information,(number, exp date, name)
-or you may call us at 303-797-0200 and give us the
-information over the phone.
-
-You may also fax the information to: 303-797-1333
-
-*************************************************************
-                      DISCLAIMER
-*************************************************************
-This newsletter is a publication dedicated to the education
-of options traders. The newsletter is an information service
-only. The information provided herein is not to be construed
-as an offer to buy or sell securities of any kind. The
-newsletter picks are not to be considered a recommendation
-of any stock or option but an information resource to aid the
-investor in making an informed decision regarding trading in
-options. It is possible at this or some subsequent date, the
-editor and staff of The Option Investor Newsletter may own,
-buy or sell securities presented. All investors should consult
-a qualified professional before trading in any security. The
-information provided has been obtained from sources deemed
-reliable but is not guaranteed as to accuracy or completeness.
-The newsletter staff makes every effort to provide timely
-information to its subscribers but cannot guarantee specific
-delivery times due to factors beyond our control.
-
-Answer: Conde Nast Traveler
-
-Mark E. Taylor
-SC471253
-
-1322 Rutland
-Houston, TX 77008
-
-	Jarrod Cyprow
-	07/11/2000 05:47 PM
+	"Ronald Carroll" <rcarroll@bracepatt.com>
+	04/04/2001 11:41 AM
 		 
-I have attached a final copy of the Media General Confirmation.
+By Jonathan Stempel
 
-As per John's request.
-	Jarrod Cyprow
-	07/11/2000 05:47 PM
-		 
-I have attached a final copy of the Media General Confirmation.
+NEW YORK, April 3 (Reuters) - Edison International (NYSE:EIX - news), parent 
+of troubled utility Southern California Edison, said on Tuesday bankers are 
+giving it and the utility more time to cure their defaults on three credit 
+lines.
+
+The announcement came after the California Public Utilities Commission (PUC), 
+which sets rates, also on Tuesday voted to authorize the state's Department 
+of Water Resources to sell between $12 billion and $14 billion of bonds to 
+finance power purchases, and examine the financial links between the 
+utilities and their parents.
+
+The 30-day extension from Edison's banks means the banks will ``forbear,'' or 
+not act upon, the credit line defaults.
+
+``That will take us out to basically around April 14,'' said Ted Craver, 
+chief financial officer of Edison International, during an investor 
+conference call. The prior forbearance, the banks' second, had expired March 
+13.
+
+The California power crisis has led to periodic blackouts and left SoCal 
+Edison, which owes more than $5.4 billion for post power costs, and the 
+state's largest utility Pacific Gas & Electric Co., which owes about $8.9 
+billion, on the brink of bankruptcy. A rate freeze imposed under the state's 
+1996 utility deregulation law has prevented them from passing on their 
+soaring wholesale power costs to consumers.
+
+Though the PUC awarded the utilities a roughly 40 percent rate hike last 
+week, allowing them to collect $4.8 billion more each year, analysts and the 
+utilities said the hike effectively does nothing to let the utilities to 
+recoup their prior costs.

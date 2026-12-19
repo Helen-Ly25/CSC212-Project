@@ -1,88 +1,72 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>11</OMNICalendarEntryID>
-        <OMNICreatedDate>6/19/2000 9:17:07 AM</OMNICreatedDate>
-        <OMNIEndDateTime>06/21/2000 10:30:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>06/21/2000 10:30:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/21/2000 09:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>Kevin Sweeny Demo on the blotter</OMNI$Alarm=
-Description>
-        <OMNIStartDateTime>06/21/2000 09:30:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/21/2000 09:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Kevin Sweeny Demo on the blotter</OMNISubject>
-        <OMNIStartDate>06/21/2000 09:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/21/2000 09:30:00 AM-06/21/2000 10:30:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/19/2000 09:18:01 AM;06/19/2000 09:18:01 AM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+> > 15  or more persons: Your life will improve drastically and all that you
+> > have always dreamed will take shape.
+> >
+> > If at any time you do not receive the smile you were expecting, be
+> > generous
+> > and give that person a smile.
+> >
+> > Because nobody has as much  necessity of a smile than the person that
+>does
+> >
+> > not know how to smile at others.
+> >
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>12</OMNICalendarEntryID>
-        <OMNICreatedDate>6/26/2000 10:40:03 AM</OMNICreatedDate>
-        <OMNIEndDateTime>06/27/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>06/27/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/27/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>exotic curve shift</OMNI$AlarmDescription>
-        <OMNIStartDateTime>06/27/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/27/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNISubject>exotic curve shift AA</OMNISubject>
-        <OMNIStartDate>06/27/2000 10:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/27/2000 10:00:00 AM-06/27/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/26/2000 10:44:41 AM;06/26/2000 10:44:41 AM;06/26=
-/2000 10:44:42 AM;06/27/2000 09:23:52 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
+
+lets start on the 30th -- monday -- that way we can start it for may 1st 
+trades.
+
+the trader over there is JB Smith.  if you would like - you can send me a 
+copy of the invoice, and we will send them a letter with the invoice attached 
+- and tell them to stop sending invoices to you because we consider the 
+issure to be resolved.
+
+wow - thats awesome - have a great time -- bring pictures to the baby shower 
+-- you should be getting an invitation soon -- i think my friend jennifer is 
+sending them out early next week.  i cant believe i only have 7 weeks left!
+
+damn  - we eat really early here - they bring lunch at 11 oclock if you can 
+believe it.  maybe i will come meet you anyway and not eat - it's dead here 
+today.  when and where were you planning on going??
+
+i am not in risk - can you get with anne bike and explain what you need her 
+to do?  thanks.
+
+Hi.  I am an employee at Enron and I have applied for an infant spot in the 
+new day care center.  I was wondering when we would be notified as to whether 
+or not we have been accepted.  I know the center doesn't open until 
+September, but for me it will be first time child care and I need to line 
+something up if I do not get in.  Also , do you know an exact date for the 
+scheduled opening?  Thanks for your help.
+Thank you for your Pre-Enrollment Application for our Enron Kid's Center.
+
+If you have questions related to the care of your child, lottery, room
+capacity, tuition, wait-listing, etc...please email your questions to
+gwing@knowledgebeginnings.com.  If you have questions related to enrollment
+information, please email cfranklin-rhem@klcorp.com.
+
+Thanks again!
+
+Catherine
+
+i need to send jennifer a shower invitation and i have your address but i 
+lost the zip code - duh.  can you forward me your zip code??
+
+hey melba -- guess what -- we have come to the point where we no longer need 
+to make blanco a restricted product.  can we go ahead and change these ep 
+blanco avg products - both the fixed and index - back to normal unrestricted 
+products?  let me know...
+
+can you just let me know one way or the other if his background would be 
+compatible with anything that might come up?  thanks.
+
+thanks
+
+hey dan - it's tori from the good ole west gas desk.  i was talking to the 
+klapper the other day and he said that i might be able to forward my hubby's 
+resume to you to see if you knew of any good fits for his experience in your 
+arena.  his background is in ecommerce account management/development and 
+other IT consulting and auditing.  i'm gonna go ahead and attach his resume.  
+please let me know if you think there's anything here for him - i would 
+greatly appreciate the help.

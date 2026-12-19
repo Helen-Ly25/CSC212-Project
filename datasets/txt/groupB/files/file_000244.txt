@@ -1,75 +1,74 @@
->
->
->
->
-> > I AM THANKFUL FOR THE TEENAGER WHO IS NOT DOING DISHES BUT IS WATCHING
-> > T.V.,  BECAUSE THAT MEANS HE IS AT HOME AND NOT ON THE STREETS.
-> >
-> > FOR THE TAXES THAT I PAY, BECAUSE IT MEANS THAT I AM EMPLOYED.
-> >
-> > FOR THE MESS TO CLEAN AFTER A PARTY, BECAUSE IT MEANS THAT I HAVE BEEN
-> > SURROUNDED BY FRIENDS.
-> >
-> > FOR THE CLOTHES THAT FIT A LITTLE TOO SNUG, BECAUSE IT MEANS I HAVE
-> > ENOUGH TO EAT.
-> >
-> > FOR MY SHADOW THAT WATCHES ME WORK, BECAUSE IT MEANS I AM OUT IN THE
-> > SUNSHINE.
-> >
-> > FOR A LAWN THAT NEEDS MOWING, WINDOWS THAT NEED CLEANING, AND GUTTERS
-> > THAT NEED FIXING, BECAUSE IT MEANS I HAVE A HOME.
-> >
-> > FOR ALL THE COMPLAINING I HEAR ABOUT THE GOVERNMENT, BECAUSE IT MEANS
-> > THAT WE HAVE FREEDOM OF SPEECH.
-> >
-> > FOR THE PARKING SPOT I FIND AT THE FAR END OF THE PARKING LOT, BECAUSE
-> > IT
-> > MEANS I AM CAPABLE OF WALKING AND THAT I HAVE BEEN BLESSED WITH
-> > TRANSPORTATION.
-> >
-> > FOR MY HUGE HEATING BILL, BECAUSE IT MEANS I AM WARM.
-> >
-> > FOR THE LADY BEHIND ME IN CHURCH THAT SINGS OFF KEY, BECAUSE IT MEANS
-> > THAT I CAN HEAR.
-> >
-> > FOR THE PILE OF LAUNDRY AND IRONING, BECAUSE IT MEANS I HAVE CLOTHES
-> > TO WEAR.
-> >
-> > FOR WEARINESS AND ACHING MUSCLES AT THE END OF THE DAY, BECAUSE IT
-> > MEANS I HAVE BEEN CAPABLE OF WORKING HARD.
-> >
-> > FOR THE ALARM THAT GOES OF IN THE EARLY MORNING HOURS, BECAUSE IT
-> > MEANS THAT I AM ALIVE.
-> >
-> > AND FINALLY.......
-> >
-> > FOR TOO MUCH E-MAIL, BECAUSE IT MEANS I HAVE FRIENDS WHO ARE THINKING OF
-> > ME.
-> >   :-)
-> >
-> > SEND THIS TO SOMEONE YOU CARE ABOUT.  ;-)
-> >
->
->
->
->
->
->
->
->
+Do you have permission to access anyone's Email/Calendar? =20
+    If yes, who?  No
 
-ENA has a put to COH (deal 213360) for up to 10,000 dth/day.  This deal was 
-in the system for December and I just took it to 0 for the whole month.  I 
-estimate we should make about $495,000 on the deal change.
+Does anyone have permission to access your Email/Calendar? =20
+    If yes, who?  Yes, my secretary, Alice Wright
 
-Kimat, this deal also has a demand charge that ENA pays COH for the put.  I 
-believe its in the deal correctly.
+Are you responsible for updating anyone else's address book? =20
+    If yes, who?  No
 
-Alvin, please show this on the morning sheet as a "Put to COH at IF" or 
-something real intelligent like that.
+Is anyone else responsible for updating your address book? =20
+   If yes, who?  =09Yes, my secretary, Alice Wright
 
-This deal goes thru 2/28/01.
+Do you have access to a shared calendar? =20
+    If yes, which shared calendar?  Yes
 
-Joan Veselack@ENRON
-04/26/2000 03:27 PM
-This is updated for actuals through April 25th. Use "Choice Flow" Tab.
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)? =20
+    If yes, please list here: =20
+
+Address Books:   Enron, Personal, ECT, EES, EI Lotus Notes, EC, Eott's, Azu=
+rix NAB, Transredes, MGUSA, New Power, Local Address Books.
+
+Please list all Notes databases applications that you currently use:=09ECT =
+Sec Resource, ECT Bulletin Boards, Catalog 5.0, Personal Web Navigator, Dev=
+elopment Center, ECT Legal Foreign and Domestic, New Power Contracts, On Lo=
+cal, Journal on Local, Favorites on Local, Finanical Trading Agreement, ECT=
+ Technical Support for SRRS.
+
+Media - Wall Street Journal, New York Times, Carthage Today
+
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
+
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
+
+At the request of Ed Sacks, attached is a draft form of agreement pursuant to which EPMI would be able to assign certain power trades to a third party in order to reduce AEP's exposure to EPMI.  Please do not hesitate to call me if you or your attorneys have any questions.
+ 
+
+Elizabeth Sager
+713-853-6349
+
+Elizabeth Sager
+713-853-6349
+
+Dan DiDio
+Customer Relations
+518-356-6097
+                    market_relations@nyiso.com
+                    09/27/2001 05:18 PM
+                    Please respond to
+                    market_relations
+
+Dear Market Participants:
+
+Methodology used in developing the NYISO Virtual Bidding Credit
+Requirements:
+
+Day Ahead Market Hourly Zonal LBMP and Real Time Market Integrated Hourly
+Zonal LBMP values were used as the data source for developing the NYISO
+Virtual Bidding Credit Requirements.  These values are available on the
+NYISO web site.  The time period of June 1, 2001 through August 31, 2001
+was used.  Peak hours are defined here as the hours of 6am (06:00) through
+and including 10pm (22:00).  The absolute value of the difference of the
+DAM and R/T price was calculated for each peak hour.  The 97th percentile
+of these series of prices was calculated for each zone.  The maximum of
+these zonal 97th percentiles was calculated to be $159.33.  The data
+manipulation and calculation was performed in MS Excel. The attached
+spreadsheet contains the data used in the June 2001 to August 2001
+calculations.
+
+(See attached file: Virt Bidding Credit Req data.xls)
+
+Please contact the Customer Relations department with any questions.

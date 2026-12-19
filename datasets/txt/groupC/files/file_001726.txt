@@ -1,75 +1,72 @@
-1111 Bagby, Suite 5100
+Registration Under SubPart B:
+EES is registered as an ARES under Subpart B of Section 451.100 - expedited certification for ARES that seek to serve only non-residential customers with maximum demand of  1MW or more. Subpart B has additional financial qualifications
+	1. To maintain certification under Subpart B, EES needs to maintain at least one of the following long-term credit ratings of BBB- (S&P), Baa3 (Moody's), BBB- (Duff 	& Phelps), or BBB- (Fitch); or
 
-Houston, Texas 77002
+	2.  Maintain a borrowing agreement with an affiliate that has the above ratings. The amount of credit available to EES under the borrowing agreement shall 
+	not be less than $500,000 or 5% of EES' revenue for last fiscal year; or
+	
+	3. Show that the EES obligations arising from electric energy and fuel purchases are covered by an unconditional guaranty, bond, or LC, in an amount not less than  	$500,000 or 5% of EES's revenue for the last fiscal year; or
 
-(713) 654-0396  Direct
+	4. Certify that it will reimburse its IL retail customers for additional costs they incur to acquire electricity upon EES' contractual failure. This certification shall be 	covered by an unconditional guaranty, bond, or LC in the sum of 1080 times the maximum MW EES estimates to schedule in the next 12 months, multiplied by the 	average of the 45 highest daily market prices of energy traded in the previous year; or
+	
+	5. EES maintains a  line of credit or revolving credit agreement in the amount of $500,000 or 5% of its revenue for last fiscal year, from an "A" rated financial 	insitution; or
+	
+	6. EES earns 12 points on the financial ratios - pre-tax interest coverage, funds from operations interest coverage, funds from operations to total debt, and total debt 	to total capital.
 
-(800) 553-3119  Toll Free
+Enron's Credit Rating and downgrades: To satisfy the Subpart B requirements, EES provided an unconditional guaranty from Enron Corp. Given our current credit rating of BBB(S&P) and Baa2 (Moody's), that guaranty is still valid. However, if Enron Corp is downgraded below the required credit level, EES will have to provide any of the above alternative forms of creditworthiness.
 
-(713) 654-4723  Fax
+IMPACT: The above creditworthiness requirements relate to EES's ability to do business in IL. Failure to maintain the foregoing standards will result in the loss of our IL license. This will trigger contractual default for all our customers, both financial and physical. Please note that, EES is out of compliance on the license bond and needs to post a new bond ASAP.
 
-roundtable meeting.
+Single Bill Option:
+Pursuant to Section 451.500, Subpart F, any ARES that chooses the Single Bill Option (SBO), must demonstrate ability to establish and maintain sufficient financial resources to satisfy the obligation to remit to the utilities, monies that it collects under the SBO tariff. To satisfy these additional creditworthiness standards, EES must either:
+	1. Post and maintain bond in the amount of 15% of its estimated obligation to the utility under the SBO
 
-Kevin,
+	2. Provide an irrevocable LC issued by a financial insitution with an "A" rating
 
-What meeting is this that Harry is talking about?
+	3. Maintain at least the following long term credit ratings, a BBB- (S&P), Baa3 (Moody's), BBB-(duff &Phelps, BBB- (Fitch)
+	
+	4. Provide an unconditional guaranty from an affiliate with the above ratings.
+Enron's Current Rating: EES is currently working to obtain ICC certification under the SBO tariff. This means that EES must maintain the minimum long term credit ratings set out in 3, or provide a guaranty from an affiliate with those ratings. EES is not rated. However, given Enron Corp's current credit rating of BBB and Baa2, a parental guaranty will suffice to meet the qualification under the SBO tariff. 
 
-Thanks Tjae
+Further Downgrades: If Enron Corp is down graded below the required minimum ratings, EES will need to provide a bond or LC, or forego the SBO option.
 
-TJae
+IMPACT: EES will continue to do business in IL as an ARES. Thus EES will maintain its ability to service its customers both financial and physical. However, there could be substantial impact on EES customer service and operation, particularly our ability to meet customer expectations and timely collect outstanding receivables.
 
-Can you put me on the Tuesday "traders meeting".  I spoke to Kevin and he suggested I come to those meetings.
+Instrument Fund Charges: (akin to stranded costs)
+Under the Illinois tariffs, EES can choose annually, one of two remittance timelines for IFC charges. (1) To remit IFC charges within 7 days of receipt of customer payment, or more frequently as required; or (2) within 15 days of utility invoicing, whether or not customer has paid. If EES chooses the 2nd option, it has to provide a security deposit equal to one month's estimated IFC charges for all EES' customers. Deposit amount will be determined based on monthly KW customer usage, and the IFC charge per KWH. If the expected IFC charge for EES' customers is $5,000,000 or more, this deposit amount will be revised monthly.
 
-Thanks
+If EES chooses the 2nd option - remittance of bills within 15 days of utility invoicing, we will be required to provide the deposit.
 
-Harry
+IMPACT: This deposit requirement for the IFC charges relate to Illinois Power customers and not to ComEd. For ComEd, IFC charges nets out to zero, and customers do not pay those charges. EES is currently doing business as a billing agent in IP's service territory, and is required to execute the Billing Agent Agreement which will implement the deposit requirement. If EES chooses the first remittance option, it will avoid the deposit requirement. However, this may have operational implications.
 
-Let's sit down and talk.   I think we should fill from within our current desk.   I have some ideas.
+Can we talk about this and a number of other issues tomorrow?  I'll try and get Linda Noske to arrange a time.
 
-I need to move on hiring a trader for the group sometime within the next (2) weeks.  Do you have a list of potential candidates or should I go to HR for resumes.  As far as EBS goes, I am a bit weary of hiring anyone from the desk at this moment due to the attrition were are experiencing.
+Jim
 
-Let me know.
+Jean/Jim:
 
-Thanks.
+Jeff Fischer and I in EES Tax have been working with Nancy Hetrick regarding the question of whether REPs will be responsible for administering Texas taxes on T&D services.
 
-I will talk to him today to gauge his interest.  
+As you may have heard, at the request of a number of investor owned utilities, the Texas Comptroller of Public Accounts has initially ruled that REPs will be responsible for administering the taxes.  This conclusion was based upon the assumption that the REPs are purchasing the T&D Services from the TDU and then reselling the services to their customers.
 
-Sounds like he might fit in the LMP/transmission/congestion management group.   As I mentioned, we are attempting to create an Eastern Interconnect LMP model to model congestion in every region.   This will lead to the creation of hubs and basis markets.
+After a number of REPs objected to that ruling, the Comptroller's office agreed to reconsider.  We believe the Comptroller is worried about doing something that will have a serious impact on deregulation in Texas, so she is passing the question off to the Texas PUC by requesting that the PUC determine whether REPs purchase and resell T&D Services.
 
-Ravi might be a good fit for this group.
+The New Power Company raised this issue with the PUC recently and at last count TXU and Entergy had filed responses of their own.  A number of tax representatives from several REPs thought it might be good to show the PUC this is a significant issue for all independent REPs.
 
-Kevin,
+Attached for your review and comment is a draft of a proposed letter to the PUC regarding this matter.  Nancy suggested we send the letter to you for your comments and to get clearance for EESI to sign the letter.  Thank you for your assistance with this.
 
-Here is the scoop on Ravi:
+Ron
 
-- He has extensive technical and financial modeling experience that would be an asset to the group.
-- He would like the opportunity to using modeling (artificial intelligence, etc.) to realize arbitrage opportunities.  He has spoken to John Arnold and the crude desk about doing some variation of the above.  
-- He is not ready to sit down in a trading seat day 1, however he is interested in getting to learn the commodity via research and modeling with the opportunity to move into trading.  
-
-What are your thoughts?
-
-John D. Suarez
-Enron Broadband Services
-(713) 853-5267 work
-(713) 443-5267 mobile
-(877) 597-0646 pager 
-email: john.suarez@enron.com
-
-Please make the following revisions to the peak and off-peak position reports:
-
-Remove ERCOT wind position completely from the report (PPA has been terminated)
-Add ERCOT north zone positions
-Add ERCOT south zone positions
-Show separate positions for FL/GA border and FPL/FRCC
-Add PJM-East positions (show separate from PJM-West)
-Off-Peak position still shows SERC-FL (this location no longer exists) - Florida positions are either FL/GA or FPL/FRCC.
-
-Thanks.
-
-TJ,
  
-Please provide me with the latest hard copy so I can have one final meeting with my direct reports to get final confirmation for East Power seating.
- 
+
 Thanks.
 
-Attached are the revised floor plans with data that has been presented through today.  Tina Rode has submitted the churns for the groups that fall under Duran.  Doug Gilbert-Smith and Harry Arora have okay'd their people/locations.  DSM is complete.
+It makes sense for Gloria and Rebecca to get together (I am available to talk tomorrow and have asked Gloria to set something up).  
+
+Also, we need to work together to make sure that EES' reports, taxes, and other requirements are filed in a timely fashion (with the right internal groups).
+
+On the IL Bond issue, there must be a disconnect between us and the ICC.  The ICC believes that our Bond isn't current.  Maybe we can figure this out together tomorrow?
+
+Call if anyone has any questions.  
+
+Jim

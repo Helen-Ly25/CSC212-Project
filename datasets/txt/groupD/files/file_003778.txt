@@ -1,75 +1,74 @@
-EPMI purchased 225 MW of Calender 03 NEPOOL ICAP (Installed Capability) from Calpine at $1.35/kW/Mo.   The parties agreed via a recorded phone conversation (Paul Posoli and Kevin Presto) that the LCRA lawsuit would be dropped and neither party would have any further obligations with respect to that lawsuit.
+We will have to change the links to the NGP&L and anything else that links to files in Netco.  Let me know this morning if that will be a major problem for anyone.
 
-The parties attorneys have 48 hours to agree on lawsuit termination language, at which time the ICAP transaction becomes a binding obligation on both parties.
+Thanks
 
-Let me know if you need anything else.
+Z,
 
-I support this.   This wan an oversight on our part.
+Attached are the files that need to be copied for the Netco files.
 
-Louise,
+ 
+I will get you the list of curves tomorrow and you should talk to Louise for a list of the Netco traders.
 
-Seung-Taek Oh will be working for me as the head of real-time markets in Ercot. As a two year associate he would have been eligible for promotion to manager. He was also an UBS employee and as such was an associate director. I would like to change his title from undefined to associate director.
+Thanks
 
-Please let me know if you have any questions.
+Kam
 
-Thanks,
+We all need to sit down again.
 
-Doug
+Then who is my strongest person? I do not know anything about Kristen. I prefer at least one aggressive person on the desk, Monte and Ashley are kind of shy.
 
-Kev,
+Scott,  
 
-I spoke to Steve at Vitol and he changed the seats for you....6 DEF and 7DEF both to and from Ft. Lauderdale.
+I really think that Melissa would be able to handle Storey better than Kristen.  I think we should keep her on Central and let you take Kristen on the East.
 
-Thanks Tjae
+Are you ok with that?
 
-With respect to the flight to Ft. Lauderdale on 9/13, can you see if Steve or Continental can improve our row 25 seats to a bulkhead row for both the outgoing and return flights.   Let me know.
+KK
 
-Thanks.
+Ashely,
 
-You didn't attach anything.
+I noticed that there isn't a wacog being used in your P&L.  Currently it is taking the UA4 volume and multiplying it by $0, it needs to have a dollar value in cell M83 on the physical tab.
 
-Kev,
+Thanks
 
-Tell me what you think.  Is it necessary to have a better resume
-format?
+Ok, once that is done, we need to set up the RMS access query to extract the new VaR and dump it in the positions by trader spreadsheet.
 
-DP
+KK
 
-Joe will get promoted at year-end.   Associates are not eligible until 18 months of service.   We placed Joe in Superior.
+No, they are not.  Risktrac DB not set up for NETCO.  Jeff just talked to me.  He wants it all done by Friday.  Will do.  Just can't take excuses anymore from idiots and need to go around them.
 
-Kim -
+Do you know if all of our books are set up and ready to go in risktrac, ready to report VaR?  
 
-Have we looked at associate rankings yet?  I was wondering how Joe fared and what the policy is on promoting individuals out of the associate program and into a manager role.  what are the time guidelines etc.  
+KK
 
-Thanks,
-Rogers
+Do you know if all of our books are set up and ready to go in risktrac, ready to report VaR?  
 
-Has East Power recognized the 750k refund?
+KK
 
-The Court of Appeals for the DC Circuit issued a decision today upholding FERC's order requiring MAPP to provide refunds to transmission customers on MAPP's system.  As you may recall, in response to EPMI's 1997 complaint against MAPP regarding the unauthorized assessment of third party compensation charges assessed on import and export transactions, FERC ordered MAPP (and its utility members) to pay refunds to customers.  EPMI's refund, including interest, was $750,000.
+Thank you.
+ 
 
-The utilities appealed FERC's order, arguing that FERC erred in ordering refunds.  EPMI filed a counter-appeal, arguing that FERC did not go far enough and the refunds should have been greater.  Our primary goal in filing the appeal was to counteract the utilities' argument and give the Court the other side of the story.  
+Kam,
+ 
+Here's an example of the file we use to reconcile one book from the DPR to G/L.  If you need me to walk someone through this, just let me know.
+ 
+thanks
+ 
+ 
+Tracy Irvin
 
-Although the Court did not grant EPMI's appeal, we're very pleased that the Court rejected the utilities' argument to revoke the refunds.   Now, unless the utilities appeal this to the Supreme Court (which is highly unlikely), EPMI's refund will no longer be subject to dispute.
+Scott,  
 
-Please let me know if you have any questions.
+I really think that Melissa would be able to handle Storey better than Kristen.  I think we should keep her on Central and let you take Kristen on the East.
 
-Sarah
+Are you ok with that?
 
-Yes, I am very busy today.   I will get back with you tommorow or Friday.
+KK
 
-let me know if you got anything.  What is Greg Wolfe's title?
-What division of Enron does he work for?
+Brian,
 
- - ENRONR~1.DOC << File: ENRONR~1.DOC >> 
+In an effort to keep things consistent at UBS we have tried to perfect a roll spreadsheet that all regions should use.  We added extra rolls so we should never have to add rolls.  We have saved copies for our new P&L's in O:erms\erms_adm\netco\2002\0102\Regions0102 (this will be out new regions file until further notice.  
 
-I'm not doing this interview.   I told Dave Duran we have no interest, and I'm not going to waste my time on this individual.
+Can you copy one of those files and use that as your new P&L's?  Let me know if you see a problem in doing that.  We are trying to start linking up all new P&L's to the DPR, can you save yours out to that file when you are ready.  
 
- << File: Nathan Crowell.doc >> 
-
-Short and sweet.   I like it.   You will have to sell your competitiveness and work ethic, because you bring zero experience and your resume reflects that.
-
-let me know if you got anything.  What is Greg Wolfe's title?
-What division of Enron does he work for?
-
- - ENRONR~1.DOC << File: ENRONR~1.DOC >>
+Thanks

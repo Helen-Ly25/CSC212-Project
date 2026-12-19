@@ -1,80 +1,77 @@
-HUMAN RESOURCES - TIMEKEEPERS:
-   No roles in this area were selected.
+Thanks - David
+David O'Dell
+05/30/2000 07:26 AM
 
-HUMAN RESOURCES - BENEFITS (BENEFITS PERSONNEL ONLY):
-   No roles in this area were selected.
+Michelle,
 
-HUMAN RESOURCES - PAYROLL (PAYROLL PERSONNEL ONLY):
-   No roles in this area were selected.
+This is the second of 2 messages we are looking for your input on, can you 
+advise when can we anticipate a response to Diane's questions?  At this point 
+it is too late to make configuration changes for the 7/1 go-live but we 
+wanted to get your feedback so that if we are not in compliance we can get 
+the corrections on the schedule for post 7/1. 
 
-FYI
+Your assistance, as always,  is greatly appreciated.
 
-Vince
-Alex Huang@ENRON
-03/08/2001 10:04 AM
-Hi all,
-Martin has kindly arranged the following presentation for us.  Come and enjoy 
-it. 
+Thanks - David
 
-Zimin, Alex
+Diane Taylor
+05/09/2000 08:10 AM
+Michelle,
 
-Giuseppe Paleologo of Stanford and Enron Research Summer Intern fame will 
-present a talk on 
-  IP Pricing 
-at 1pm in EB 46C2, Friday, March 9.
+Here is another question we need resolved as well. 
 
-Below is a description of the topic.
+Thanks for your assistance,
+Diane
+Diane Taylor
+04/24/2000 04:29 PM
+Michelle  - Can you review the following examples as well?  USO means 
+unscheduled overtime, UPG means upgrade and the UO1 means Upgrade Overtime.
+If I should be forwarding these to someone else, please let me know.
 
-Because of the bursty and intermittent nature of IP traffic, 
-"oversubscription" is possible.  
-In telephone or cell phone networks, selling more lines than the physical 
-capacity is 
-commonplace.  When too many users access the lines at 5pm, busy signals 
-result.  With service level agreements that call for damages to be paid when 
-capacity is unavailable, simple busy signals will not do.  An approach to 
-this 
-issue and thoughts on the trade off between oversubscription and liquidated 
-damages will be the focus of this interesting talk.
+Thanks,
+Diane
 
-Greg,
+Diane Taylor
+04/20/2000 06:00 PM
+See answers below in blue.  Shawn - can you please review as well.  The first 
+example is a tough one.
 
-This is the agenda for the recruiting trip to Stanford next week.
+Ken Mueller
+04/11/2000 10:31 AM
 
-Vince
-Althea Gordon@ENRON
-03/07/2001 04:30 PM
-Thank you for agreeing to participate in the Associate Program's recruiting 
-efforts at Stanford Graduate School of Business.   
+Diane,
 
-The itinerary for the trip is as follows:
+Regarding Example 2 below - The employee's time sheet from ETA in question 
+was Christopher Tracy for Period 1-16 thru 1-31.
 
-Wednesday, March 14, 7:00 p.m. to 9:00 p.m. Dinner with students selected to 
-interview 
-       Il Fornaio, the Sala Del Canaletto Room 
-       520 Cowper Street, Palo Alto 
-       (650) 853-3888
+Thanks, 
 
-Thursday, March 15, 8:30 a.m. to 4:45 p.m.  Round 1 interviews for both 
-Summer and Full Time Associates
-       Stanford GSB Career Services Center   
-       Interviewers:  
-       Theresa Riedman
-       Brad Romine
-       Brad Alford
-       Martin Lin
-       Michael Smythe - to be confirmed
-       Benjamin Bell - to be confirmed
-       Mauricio Mora - Greeter/Alternate Interviewer
+Ken
+Jarrod Haughn
+04/11/2000 10:00 AM
+Diane,
 
-Thursday, March 15, 12:15 p.m. to 1:30 p.m. Lunch with Dean George Parker 
-(Associate Dean of Academics) and 
-       Sherrie Taguchi (Director of Career Services).  
-       Stanford GSB Career Services Center
-       We will be ordering lunch in.
-       
-Friday, March 16, 8:00 a.m. to 12:00 p.m.*   Round 2 interviews for both 
-Summer and Full Time Associates
-       Stanford GSB Career Services Center
-       Interviewers:
-       Vince Kaminski
-       Matthew Harris
+I.  We need help with the following:
+
+1) Employee works night shift  (12 SH2)
+     Same employee is on an upgrade (12 UPG)
+     Same employee works overtime
+
+What would the overtime entry look like, and what would be the rate 
+computation for the above employee?  
+
+Assumptions:
+
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+SH2   $1/hr
+UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
+UPG $350  $   2.19/hour (I am assuming a 88 hour period)
+
+  W F S S
+
+REG   12 12 12
+SH2  N N N N
+UPG  12 12 12 12 
+USO  12
+UO1  12

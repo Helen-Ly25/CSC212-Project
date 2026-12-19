@@ -1,95 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>27</OMNICalendarEntryID>
-        <OMNICreatedDate>7/18/2000 8:55:00 AM</OMNICreatedDate>
-        <OMNIEndDateTime>07/21/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>07/21/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/21/2000 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>ERMS - Scott Mills
-21C2</OMNI$AlarmDescription>
-        <OMNIStartDateTime>07/21/2000 03:00:00 PM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/21/2000 03:00:00 PM</OMNIReminderTime>
-        <OMNISubject>This is to confirm the Sitara/ERMS Priorties meeting a=
-s follows:
+Jason Sokolov
 
-Date:=09=09Friday July 21
-Time:=09=093:00
-Location:=09EB21C2
-</OMNISubject>
-        <OMNIStartDate>07/21/2000 03:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>07/21/2000 03:00:00 PM-07/21/2000 04:00:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>07/18/2000 08:55:40 AM;07/18/2000 08:55:40 AM;07/18=
-/2000 08:55:41 AM;07/19/2000 07:37:31 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Shirley,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>28</OMNICalendarEntryID>
-        <OMNICreatedDate>7/26/2000 5:34:53 PM</OMNICreatedDate>
-        <OMNIEndDateTime>07/27/2000 09:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>07/27/2000 09:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/27/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>call vickie at teh main street theater</OMNI=
-$AlarmDescription>
-        <OMNIStartDateTime>07/27/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmTime>07/27/2000 07:30:00 AM</OMNI$AlarmTime>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/27/2000 08:00:00 AM</OMNIReminderTime>
-        <OMNISubject>call vickie at teh main street theater</OMNISubject>
-        <OMNIStartDate>07/27/2000 08:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>07/27/2000 08:00:00 AM-07/27/2000 09:00:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>07/26/2000 05:35:30 PM;07/26/2000 05:35:30 PM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+Please, put on my schedule.
+
+Vince
+
+Alex Saldana
+01/05/2000 12:15 PM
+This meeting has been rescheduled for:
+
+Friday, January 7th
+2:15-3:15pm
+EB 3084
+
+If you have questions please call George Smith @36993
+or Alex @ 57389.  I will keep you informed of any changes.
+
+Thanks
+Alex
+Alex Saldana
+01/05/2000 11:30 AM
+Please plan to attend the above mentioned meeting:
+
+                  Thursday, January 6th
+                        3:30-4:30pm
+                          EB 3013
+
+If you have any questions please call George Smith @ 36993, 
+for any scheduling conflicts call me at @ 57389.
+
+Thanks
+Alex
+
+Shirley,
+
+The place to stay is Mariott Financial Center in NYC.
+
+Vince
+Mary Jaffier <mjaffier@stern.nyu.edu> on 01/05/2000 10:46:58 AM
+We confirm receipt of your registration for the above-mentioned conference.   
+The conference will be held at New York University Stern School of Business, 
+Henry Kaufman Management Center, 44 West 4th Street, New York City.  
+Registration and continental breakfast will begin at 8:30 a.m., when you will 
+receive the conference material and a name tag. Meanwhile, if you have any 
+questions regarding the conference, please do not hesitate to contact me.
+
+*************************************************************
+Mary T. Jaffier
+NYU Salomon Center
+Stern School of Business
+44 West 4th Street, Suite 9-160
+New York, NY 10012
+Tel:  212-998-0706
+Fax: 212-995-4220
+http://www.stern.nyu.edu/salomon
+
+greetings@ynot.com (Why Not Creations) on 01/05/2000 10:54:33 AM
+Please respond to greetings@ynot.com
+Your cards to the following individuals have been queued for sending on the 
+proper date (those listed for today have already been sent):
+
+ Richard at richard@austin.rr.com
+
+If you want to check your card, visit:
+
+http://preview.ynot.com:80/cgi-bin/nd_CGI_50.cgi/YnotPhoenix/CPgRetrieveCard?f
+ile=JXMZ685787
+
+Stinson Gibner
+01/05/2000 08:39 AM
+Here is a party invitation with updated address.    The party will be at 3421 
+Cason.    This is 2.5 blocks West of Buffalo Speedway and 1 Block north of 
+Holcomb (
+Bellaire) Blvd.

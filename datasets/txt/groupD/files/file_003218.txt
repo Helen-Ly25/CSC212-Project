@@ -1,78 +1,102 @@
-The reason for my call was to see if you would feel comfortable putting my
-name forward to Dick Cheney for a position in the new administration. I am
-not sure where the best fit would be, but it might be Chairman of the
-National Economic Council. That job has a good combination of management
-and economics. You know I have only been associated with Democratic
-administrations in past, but Democratic administrations were a little
-different in those days. You are somewhat familiar with my record on
-economics and there is a lot on that in the public domain.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>252</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Just let me know what you think. Maybe a quick E-mail would suffice ( I am
-carrying my computer).
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>253</OMNICalendarEntryID>
+        <OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Best regards,
-Bill
-
-+-------------------------------------------------------------+
-| This message may contain confidential and/or privileged     |
-| information.  If you are not the addressee or authorized to |
-| receive this for the addressee, you must not use, copy,     |
-| disclose or take any action based on this message or any    |
-| information herein.  If you have received this message in   |
-| error, please advise the sender immediately by reply e-mail |
-| and delete this message.  Thank you for your cooperation.   |
-+-------------------------------------------------------------+
-
-Diane, I will definitely show this to Ken, but he has a Dain Rauscher 
-presentation near the Galleria at 8:00 a.m. that morning, so I know he can't 
-attend.
-
-Rosie
-
-Diane Bazelides@AZURIX
-08/22/2000 03:01 PM
-On September 19th Dr. Bill Thies, vice president of medical and scientific 
-affairs for the national Alzheimer's Association, will be in Houston to  
-provide an update on some of the new and successful research underway for 
-Alzheimer's disease.  He'll also be meeting with local reseachers to learn 
-what they're doing in order to support and potentially fund their work.  
-Since all of you have been such great supporters of our efforts to raise 
-funds for this very cause, Phil and I are hosting a breakfast so you can hear 
-firsthand how your money is being spent.  No pledge cards will be handed out 
-at the door--just juice, coffee and maybe a bagel.  Please join us to hear an 
-update from Dr. Thies on September  19 from 7:00 to 8:00 a.m. in the Enron 
-Building, Room 49C1.  Please RSVP to Adriana Wynn at X55176.
-
- 
-
-Hi Mr. Moore -
-
-I'm sorry that we didn't discuss dates this morning as Mr. Lay is on vacation 
-until September 5.  As that will be his first week back after being out for 
-several weeks, it is already pretty booked up. 
-
-I will certainly share this e-mail with him.  Is it possible to update Mr. 
-Lay on the progress of the Committee to Encourage Corporate Philanthropy by 
-e-mail?  Another thought might be to see if our Executive Vice President of 
-Human Resources, Cindy Olson,  would be available to meet with you on August 
-28 or 29.  Ms. Olson is in charge of Enron's Community Relations Department.
-
-Please advise.
-
-Rosalee
-
-I would like to schedule a short meeting in your office to  share the 
-remarkable progress that the Committee to Encourage Corporate  Philanthropy 
-is making and to ask that you consider hosting a meeting for  ten to fifteen 
-CEOs of other major Houston corporations to encourage their  participation in 
-the only forum of CEOs focused on the agenda of corporate  giving.
-?
-I'm anxious to meet you as we have so many friends in  common: three of your 
-directors, John Duncan, Pug Winokur and Norm Blake, and  the Slocums, to name 
-just a few.
-?
-I look forward to hearing from you.
-?
-?
-P.S. If it works in your schedule, I'm available to come  to Houston on 
-August 28 or 29 or anytime the week of September  4.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>254</OMNICalendarEntryID>
+        <OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyPriority>2</OMNI$BusyPriority>
+        <OMNIAppointmentType>4</OMNIAppointmentType>
+        <OMNI_ViewIcon>10</OMNI_ViewIcon>
+        <OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Leave a/p.  flt 2210 at 4:33 AWEST</OMNISubject>
+        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+        <OMNI$AlarmDescription>Leave a/p.  flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+        <OMNIRemTune>Alarm Clock</OMNIRemTune>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

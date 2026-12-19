@@ -1,75 +1,81 @@
-Petra Hermstein <hermstein@yahoo.com> on 05/10/2000 10:05:28 AM
+script iconPOWER  PLANT
+Return to  index of stories... 	CONSTRUCTION ON THE GLEASON POWER PLANT BEGAN 
+LAST  OCTOBER AND WAS COMPLETED THIS PAST JUNE.
+	INSTEAD OF ACTING AS  THE WELCOMING COMMITTEE, NEIGHBORS WANT THE POWER PLANT 
+OUT OF THEIR  BACKYARD. 
+	THIS ONCE PEACEFUL GLEASON NEIGHBORHOOD ON JAMES MILL  ROAD HAS BEEN ROCKED 
+BY THE RUMBLING SOUNDS OF THE NEW GLEASON POWER  PLANT. GENERATING 
+ELECTRICITY NOT JUST TO WEAKLEY COUNTY, BUT ALL  OVER THE COUNTRY. BUT 
+NEIGHBORS SAY THEY'D RATHER HAVE IT  ELSEWHERE.
+	KAREN ELLIS SAYS SHE'S HAD TO REPLACE HER WINDOWS  BECAUSE OF VIBRATIONS FROM 
+THE PLANT.
+	BLACK AND ELLIS BOTH SAY  VERY LITTLE INFORMATION WAS GIVEN TO RESIDENTS 
+LIVING NEAR THE PLANT  SITE PRIOR TO ITS CONSTRUCTION. THEY'RE ALSO CONCERNED 
+ABOUT THE  POTENTIAL HEALTH HAZARDS.
+	BUT PLANT MANAGER PETER MCCORMICK WHO  REFUSED TO GIVE US AN ON-CAMERA 
+INTERVIEW SAYS: "THE PLANT  POSES NO THREAT TO THE ENVIRONMENT". HE FURTHER 
+ADDS, "THE  CONSTANT NOISE RESIDENTS COMPLAIN ABOUT IS BEING WORKED  ON".
+	BUT BOTH BLACK AND ELLIS SAY THAT'S NOT GOOD  ENOUGH.
+	
 
---- Robert Hermstein <rhermstein@encongroup.com>
-wrote:
-Things to Remember:
-We cannot see the future. We cannot change the past.
-We can only live in the now with an eye towards
-gaining enough power in the future to wreak revenge on
-everyone who ever screwed us in the past.
+script iconTG-POWER  PLANT
+Return to  index of stories... 	ATTEMPTS TO REACH THE HOUSTON BASED COMPANY  
+HEADQUARTERS OF ENRON, WHICH OWNS THE PLANT, WERE  UNSUCCESSFUL.
+	FOR NOW, RESIDENTS SAY THEY'RE LOOKING INTO LEGAL  MATTERS TO GET THIS ISSUE 
+RESOLVED. 
+	
 
-Dreaming frees the soul, energizes the spirit and
-allows you to do things that would get your ass thrown
-in jail if you really tried them.
+script iconMANHUNT
+Return to index of stories... 	A LATE NIGHT SEARCH FOR A WANTED MAN. 
+CONTINUES  TODAY IN HENDERSON COUNTY.HE'S CONSIDERED ARMED AND  DANGEROUS.
+	BACK IN MARCH THE POLICE DEPARTMENT IN CORINTH,  MISSISSIPPI, ISSUED A 
+WARRANT FOR 26-YEAR OLD REGGIE JAMISON OF  SELMER. 
+	HE'S CHARGED WITH AGGRAVATED ASSUALT.
+	SINCE MARCH  HE'S BEEN SEEN IN PARTS OF BOTH MCNAIRY AND HENDERSON COUNTIES.
+	A  SOLID LEAD AROUND 7 LAST NIGHT SENT OFFICIALS TO A RESIDENCE AT 49  
+MADISON AVENUE WHERE THEY FOUND JAMISON WITH TWO OTHER MEN.
+	ALL  THREE MEN FLED FROM POLICE INTO A THICKET NEAR THE LEXINGTON  CEMETERY.
+	
 
-Love means never having to say, "Does that twenty
-include the spanking?
+script iconB-MANHUNT
+Return to index of stories... 	"HE'D BEEN IN AND OUT SEVERAL TIMES AND  
+YESTERDAY THE INFORMATION WE RECEIVED WE VERIFIED IT AND THEN  ATTEMPTED TO 
+MAKE CONTACT WITH HIM AND HAD HIM TO FLEE ON  US."
+	THE TWO MEN WITH JAMISON ARE UNIDENTIFIED. 
+	JAMISON  IS A BLACK MALE. 5'8'' AND WEIGHS 140 POUNDS. 
+	POLICE SAY HE HAS  A TATOO OF A SIX POINTED STAR ON HIS RIGHT ARM.
+	INVESTIGATORS  BELIEVE ALL THREE MEN ARE STILL IN HENDERSON COUNTY.
+	POLICE ARE  OFFERING A REWARD UP TO ONE-THOUSAND DOLLARS FOR INFORMATION 
+LEADING  TO JAMISON'S ARREST. 
+	IF YOU HAVE INFORMATION CALL THE  CRIMESTOPPERS UNIT IN LEXINGTON AT 968-8477 
+OR THE LEXINGTON POLICE  DEPARTMENT AT 968-6666.
+	
 
-To truly love another, you must first love yourself.
-And it wouldn't kill you to wash your hands in between
-either.
+script iconMETH LAB  BUST
+Return to  index of stories... 	AND HENDERSON COUNTY AUTHORITIES ADD ANOTHER 
+METH  LAB BUST TO THEIR LIST.
+	THE HENDERSON COUNTY SHERIFF'S DEPARTMENT  DISCOVERD A METH OPERATION AROUND 
+ROBERTS ROAD OFF RUSH TRAIL AREA  ABOUT 8:00 LAST NIGHT.
+	THE SHERIFF'S DEPARTMENT SAYS SOME  RESIDENTS WHO LIVE NEARBY FOUND 
+CONTAINERS AND METH-MAKING  INGREDIENTS IN THE WOODS. 
+	OFFICIALS SAY THE METH HAS A VALUE OF  AROUND 7-THOUSAND DOLLARS.
+	AT THIS TIME, THE DEPARTMENT HAS NO  LEADS OR SUSPECTS.
+	THE CASE IS STILL BEING INVESTIGATED.
+	IF  YOU HAVE ANY INFORMATION, CALL THE HENDERSON COUNTY SHERIFF'S  DEPARTMENT 
+AT 968-2407.
+	
 
-A little bit of love goes a long way in our lives. It
-can provide us with higher highs and lower lows. But,
-if it comes with a persistent burning sensation, see
-your physician.
-
-When it becomes a crime to love, you should probably
-consider dating outside the family.
-
-If Life hands you lemons today, smile and give thanks.
-Then when Life isn't looking, give him a quick knee to
-the groin. That'll learn him.
-
-They say a smile is a gift which is free to the giver
-and precious to the recipient. But giving the finger
-is free, too, and I find it more personal and sincere.
-
-__________________________________________________
-Do You Yahoo!?
-Send instant messages & get email alerts with Yahoo! Messenger.
-http://im.yahoo.com/
-
-Dale/Melba,
-
-I need a gas daily monthly index to be set up for both Carthage Hub and Agua 
-Dulce Hub. We will be trading basis swaps off of this differential.  
-
-Call with questions.
-Thanks,
-Eric
-x3-0977
-
-I really just need historical throughput, especially third party, to the 
-major market areas.  I am going to analyze this data from a temperature 
-correlation perspective to see if we can use weather derivatives to hedge 
-throughput exposure.  
-Data as far back as can be pulled accurately would be helpful.
-
-Call with questions.
-
-Thanks,
-
-Eric
-x3-0977
-
-   
-
-We have access to a pretty realistic (close to actual) physical throughput 
-number going back to about February of 1998.  Anything prior to that would 
-take some work to come up with.  If you are looking for a scheduled 
-throughput number the best place to get that data from would be POP's/Unify.  
-By totalling all of the reciept or delivery contracts and including any 
-Bammel activity, you should get a pretty accurate scheduled throughput 
-number.  You just have to make sure you don't double dip on gas going through 
-processing plants, partnership activity, etc.
+script iconJACKSON DRUG  ARREST
+Return to  index of stories... 	AND, A COMBINED EFFORT FROM SEVERAL LAW  
+ENFORCEMENT AGENCIES BROUGHT OFFICERS TO AN EAST JACKSON  NEIGHBORHOOD LATE 
+LAST NIGHT
+	THE METRO NARCOTICS UNIT ARRIVED AT  28 ARCHWOOD IN EAST JACKSON SHORTLY 
+BEFORE ELEVEN LAST  NIGHT.
+	WITH THE ASSISTANCE OF SEVERAL CITY, COUNTY AND STATE  AGENCIES, OFFICERS 
+WENT SERVING A SEARCH WARRANT.
+	DURING THE  SEARCH, EIGHT POUNDS OF MARIJUANA, SIX FIREARMS, OVER 13-HUNDRED  
+DOLLARS IN CASH AND OTHER ITEMS WERE SEIZED.
+	39 YEAR OLD ZANNIE  JONES WAS ARRESTED AND CHARGED WITH POSSESSION OF 
+MARIJUANA WITH  INTENT TO SELL OR DELIVER, POSSESSION OF DRUG PARAPHERNALIA 
+AND  POSSESSION OF A FIREARM WITH AN ALTERED SERIAL NUMBER.
+	HE'LL BE  ARRAIGNED IN MADISON COUNTY GENERAL SESSIONS COURT.

@@ -1,75 +1,81 @@
-Carol
-
-Here's a stab at tthe procedures which provides for hte ability to revise or 
-revoke bids during the auction period.
-
-Comments?
-
-FYI
-Justin Boyd
-02/16/2000 02:22 AM
-thanks mark - the contracts are physical, and as a result all C/Ps that trade 
-UK physical gas can have access.
-
-j
-
-   
-	
-	
-
-Justin - are the EnBank contracts physical or financial?  It seems to me we 
-should use the same customer profiles - that is if the contracts are 
-physical, then any counterparty which can trade physical UK gas should have 
-access.  If the contracts are financial, then any counterparty that can trade 
-UK derivatives should have access.
-
-Mark
-David Forster
-02/15/2000 10:14 AM
-Justin,
-
-I am assuming that there is no reason from a legal perspective to restrict 
-access to EnronOnline EnBank Auctions - so we will proceed with setting up 
-the user profiles this way (I've already checked with credit).
-
-Please let me know if this is assumption is incorrect and we need to restrict 
-access.
+Matt, here are redlined and clean versions.  Let me know whether the 
+revisions are acceptable.
 
 Thanks,
+Susan
 
-Dave
+As you requested.
+	
+	
 
-I'm not sure which "process" you are referring to.  I have not yet seen a 
-list of proposed reference entities and if any of them have a business 
-relationship with Enron they will need to be subject to a deeper legal 
-review.  The process for that review has not yet been finalized but for some 
-potential reference entitiesit will be very time consuming (i.e. for those 
-entities where the extent and nature of the business relationship is 
-unclear).  The "soft" Chinese walls also have yet to be built for the US.  
-For those walls to be effective there may need top be training for people on 
-both sides of the walls.
+Please take a look at this and give me a call.  I didn't know we were 
+expecting any agreement from ECS.  DF
+Mark Courtney@ECT
+07/27/2000 07:35 PM
+How does this draft look to you guys?
 
-David Forster
-02/16/2000 08:46 AM
-Credit are pushing to launch online credit trading for this coming Monday.
+Mark
+Comments?
 
-Have you both "signed off" on the process, or are there issues outstanding 
-which need to be resolved, from your point of view?
+Here is the agreement with the changes you requested.
 
-Dave
+Here is the latest draft of the filing for transport options.  Significant 
+changes include:
 
-With the final comment from Sullivan & Cromwell:
+- added definition of Counterparty
+- added captions and reorganized the filing to more clearly reflect 
+compliance with 154.202
+- included an explanation of how the option fee will be part of a negotiated 
+rate
+- added an example of how options will work
 
-Is this a document that is available generall?  If so, can we get a copy? 
+I think we need to decide whether we are better off with the type of option 
+fee explanation I have in this draft, or whether we should instead state the 
+fee will be market based, and include an explanation that, pursuant to the 
+Commission's discussion in Order 637, market based rates are appropriate 
+because we are going to commit to an open season process that will be 
+nondiscriminatory and that will ensure we aren't withholding capacity from 
+the market.  
 
-Yes, this looks better to me.
+Can we have a conference call to discuss your comments this week?  I will 
+have Janet call to determine your availability.
 
-David Forster
-02/16/2000 10:21 AM
-Mark,
+You have just received the "Aggie Virus"!!!
 
-Further to our conversation the other day, are you happy for us to change the 
-following in the GTC screen in EnronOnline:
+Since Aggies arn't very smart and don't have any programming
+experience, this Virus works on the honor system.
 
-Old:  "(Guest Users will view Generic GTCs which are shown for information 
-purposes only)"
+Please delete all the files on your hard drive,
+and manually forward this Virus to everyone on your
+mailing list.
+
+I do not see any problems with this.  
+
+James Centilli
+08/01/2000 02:53 PM
+Susan
+
+Bob Chandler and I request some changes inorder to detail the upfront 
+payment.  If you do not have any problems with the document, please advise 
+and we will notify Gerald to create executables.
+
+Thanks,
+James
+
+Gerald Nemec@ECT
+08/01/2000 09:25 AM
+Attached is the letter.  I am forwarding per Mark's request.  Let me know if 
+you have any comments.  If everything looks good, let me know and I will 
+create executables.  Thanks.
+
+Christine, see the attached.  I've changed paragraph 8 to be like our last 
+posting, and added in a sentence saying ties will be decided by lottery (but 
+omitted reference to the lottery provisions of our tariff this time).
+
+My only other comment is that I think the group needs to discuss beforehand 
+how a shipper's request for alternate points is going to be treated.  As 
+currently drafted, this notice prohibits shippers from conditioning bids on 
+use of alternate points at the bid rate, which calls into question our 
+granting the winning bidder use of alternate points at a discount.  If we do 
+intend to let the winning bidder shippers use alt. points at a discounted 
+rate, we should take this statement out (end of paragraph 5).

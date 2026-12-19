@@ -1,0 +1,75 @@
+Sheri
+3-3543
+
+fyi-
+	Susan Bailey
+	12/12/2000 01:28 PM
+		 
+All,
+
+The Legal/Credit Meeting is CANCELED for today @ 2:00pm.
+
+See you all at the next one.
+
+Susan S. Bailey
+
+Awais
+
+Your email captured the concern of our lawyers concerning business review of 
+these descriptions.  They are being forwarded to our business people now for 
+review, but I don't expect that we will have them ready until Tuesday (Monday 
+being a federal holiday here).  I don't know what problems this is going to 
+cause, but our lawyers feel it is very important that we get this business 
+input on these descriptions.   Jeff Hodge left a voicemail with David Forster 
+to this effect.
+
+At the request of Bob Shults, I am enclosing a clean and redlined copy of the 
+Non-Disclosure Agreement revised to include your comment.  If the enclosed 
+meets with your approval, please have the agreement executed and return a 
+copy to me via fax no. (713) 646-3490.  I will then have it executed by Enron 
+and return a copy to you via fax.  
+
+Whatever Tom decides to mirror these two new products from, ditto from me!
+
+	Lisa Lees
+	12/12/2000 01:56 PM
+		 
+... and another.
+
+Your review and approval of the following two product type in the EOL 
+Datamanager is needed (for directions on approval , please see steps for 
+approval at the bottom of this e-mail).  
+
+Trader: Larry Gagliardi
+
+Note: The actual Sigma Factor for this product is $1.62.  Once the product 
+has been approved, the existing Sigma Factor will be corrected.
+
+Example:
+
+US MTBE Swap   Platts GC WB  Mo/Yr  USD/Gl-b
+
+New Product TypeCommodity:  
+Product Type:   US MTBE Fin Swap
+Commodity: MTBE 
+Currency:     USD
+Default UOM:   Barrels
+Country:   USA
+
+Financial Description :
+A US Methyl Tertiary Butyl Ether (M.T.B.E.) financial Swap Transaction with 
+The term of the Transaction shall be from the Effective Date of 01 Dec 2000 
+to the Termination Date of 31 Dec 2000.
+
+The Index for a Determination Period shall be the arithmetic average of the 
+mean of the daily high and low quotations for M.T.B.E. located in the talbe 
+entitled "Product Price Assessments:  U.S. Gulf Coast:  Waterborne:  c/Gal:  
+MTBE" for those issues of Platt's Oilgram Price Report published for the  
+applicable Determination Period.
+
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be gallons and 
+the volume shown shall be in total number of Barrels (42 US Gallons) per 
+month.

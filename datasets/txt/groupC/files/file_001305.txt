@@ -1,85 +1,75 @@
-Thanks,
+Jim
 
-Darlene
+Attached are files that compare the ISO's calculation of Mitigated Market
+Clearing Price (MMCP) against various prices that prevail and are used in
+the California market.
 
-Darlene C Forsyth
-12/01/98 10:58 AM
-Please let me know if you are available this Thursday, 12/3 2:00-3:00 p.m. 
-or  Friday. 12/4 1:30-2:30 p.m..  Thanks, Darlene
+The attached tables give monthly values for peak and off peak periods (using
+6X16 to define peak).  They show percent changes and absolute dollar values
+("Margin").
 
-Darlene C Forsyth
-12/01/98 10:36 AM
-Sorry for the confusion on this meeting, several were unavailable.  Please 
-let me know if you are available this Thursday, 12/3 2:00-3:00 p.m. or  
-Friday. 12/4 1:30-2:30 p.m..  Thanks, Darlene
+As you can see, the price reductions (that is original price minus mitigated
+price as a percent of original price) amount to 50% in some cases.
 
-Darlene C Forsyth
-11/25/98 02:19 PM
-Darlene C Forsyth
-11/25/98 02:19 PM
-Per the below, we need to schedule a meeting to discuss Canadian IDRs.  
-Please let me know if you are available Monday, November 30th between 2:00 - 
-4:00 p.m.  We need one hour.  
+The margins and percent reductions vary importantly by time period and the
+type of charge involved.
 
-Thanks,
+I hope that these are useful.
 
-Darlene
-Darlene,
+Please let me know if you have any questions.
 
-Can you please set up a meeting early next week to discuss the latest 
-Canadian IDR.  The participants should be as follows:  Jordan, Peter Keohane 
-(Calgary - via telephone), Laura Scott (Calgary - via telephone),Juanita 
-Ruffino, Mark Taylor, Bill Bradford, and myself.   Thanks.
+ <<mitigation margins.xls>>
 
-Jordan - by way of copy- should we invite Ed or Beth?
+Jan Paul Acton
+Vice President
+Charles River Associates
+1201 F St., NW, Suite 700
+Washington, DC 20004-1204
+Voice: (202) 662 3902
+Fax: (202) 662 3910
 
-Thanks.
+ - mitigation margins.xls 
 
-MRC
+1.	Dynegy vs. ComEd at FERC
 
-I have my Wine Country book here at the office today but don't know where to 
-send it - if you're in Houston I can have a messenger bring it to you.
+Dynegy filed a complaint at FERC that tries to disallow Firm LD from being used by marketers under the ComEd Network Service.  IP claims that is losing $ MM because customers are not paying for Capacity.  This will impact our ability to "go physical" starting next year.
 
-Mark
+2.	MISO vs. ARTO
 
-Here are the powerpoint slides for our presentation tomorrow.  Kevin should 
-be sending you some additional pages that are not part of the slides but that 
-we would like to hand out.  See you tomorrow!
+IP is a member of the ARTO.  EPMI continues to try and establish only one RTO in the region.  I think this is why Dynegy won't state very clearly that 4 RTOs makes sense.  No $ impact, although this decision may impact our ability to "go physical" starting next year in Illinois.
 
-Mark
+3.	CTC Bet in ComEd
 
-Louise - I'm already booked for Friday morning (including a 10:30 at S&C) - 
-hopefully I can get a download from Justin & Scott on Monday.
+My recollection (talking with Harry K.) is that we pre-sold a CTC roll-off in ComEd that could cost our business around $10 MM if it doesn't happen.  Most talk in Illinois is that CTC should end early for big customers, so not sure if this is an issue.
 
-	Invitation
-Chairperson: Louise Kitchen
+4.	Delivery Service Tariff Litigation
 
-Start: 06/18/99 08:30 AM
-End: 06/18/99 10:00 AM
+ComEd and IP have filed to increase their rates on Delivery Service Tariffs (but not on Bundled customers because there is a statutory rate cap).  EES told us originally that this could cost as much as $50MM, but current estimates are closer to $10MM for ComEd and $2MM for IP.
 
-Description: Meeting to discuss CC's Foreign Jurisdiction Report - London 
-2:30 / New York 9:30
+5.	PPO (Power Purchase Option) Termination
 
-This meeting repeats   starting on    (if the date occurs on a weekend the 
-meeting ).
-Meeting Dates: 
+ComEd is pushing to end the PPO service.  PPO provides a re-sell service to marketers while sharing the Mitigation Factor with customers.  It is the service we use to "deliver" today in ComEd.  IP will probably terminate this service because their stranded costs are expected to end sooner, hence, not a major issue for IP?
 
-Justin Boyd/LON/ECT
-Scott Sefton/LON/ECT
-Mark - ECT Legal Taylor/HOU/ECT
+6.	Relative Size of Current EES Book
 
-Detailed description:
+ComEd	=	7.8 MM Mwh (extends through 2010)
+IP	=	1.3 MM Mwh (extends through 2008)
 
-Sylvia:
+Hope this helps.  Data will improve with more time.
 
-I have been unable to reach either Jeff Keeler or Maureen McVicker to talk 
-about this today.  I'm a little worried about who is handling the 
-Commissioner's itinerary at this point and I don't know if anyone has 
-reserved a conference room for the 2:30 meeting.  Fred Lagrasta is now also 
-supposed to attend and will have a short presentation to make (I don't know 
-if he needs any audio/visual equipment).  Can you check on this - maybe 
-somebody else in Jeff Keeler's, Steve Kean's, or maybe even Ken Rice's office 
-will know where this is supposed to take place?  It is entirely possible that 
-no one has reserved a room yet.  If you could do that and then let the 
-attendees know where it will be, I'd appreciate it.  Unfortunately, I'm on my 
-way out to the airport now and can't take care of this myself.
+Jim
+
+sounds like the right approach to me
+
+ok
+
+OK.  Haven't heard back from Bob, but we may be able to avoid the call.  Mike Day got in touch with Edison's attorney this morning and here's the end result.
+
+Edison has agreed to tell the judge on the 7th that, with respect to the complaints we've filed, they agree to take them off calendar until and unless parties ask to put them back on calendar.
+Edison will  take the view that the proceedings underway at the commission (and presumably attempts to "settle" with parties) will resolve the issues in the complaint.
+The assumption from out end is that the status quo remains intact.  That is, we will continue to pay the Commission, not Edison, for T&D charges during the "time out" on our complaints.  
+Mike and Jeanne will make sure that this critical piece, i.e., that we continue to place payments in escrow, will remain intact as part of the "time out."  If it turns out there are any doubts about this aspect, we'll likely need regroup and reconsider our options.
+
+If anyone has any questions or concerns please speak up, and/or if folks would still like to have a very brief call to discuss, we can do that and ensure that Bob is kept in the loop and can weigh in when he returns.
+
+Comments/thoughts?

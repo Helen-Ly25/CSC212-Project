@@ -1,74 +1,74 @@
-Beth,
+No.  Although the lack of a concrete decision is a "decision" - just not one we like.  Our goal is to get this dealt with by end of November.
 
-Given our conversation two weeks ago, I want to keep the ball rolling at light speed.  Therefore, I would like to get together to walk through the action plan for the following:
+Jim
 
-Tariff - Flash to Actual
-Intra-desk Settlements
-Daily Tariff P/L
-Update the wholesale equivalents to retail generation positions
-Daily Price Curve changes by rate schedule
-Daily P/L by utility rate schedule
+I believe we are ok for now.  Do we have any indication of when the CPUC will make some decisions on the CTC methodology?  
 
-I will ask my assistant to set-up this meeting for early next week.
+Mary Lynne -
 
-Thanks
+Do you need anything on this?
 
-Jay
+Jim
 
-I used to get an e-mail every day with the component var.   I would like to start receiving this again.
+Before we carry this much further, let me explain some more why I raised the question in the first place.
 
-FYI, aggregate power VAR is $42MM, vs. limit of 50
+We currently assume that our exposure to CTC going forward is zero.  Arthur Andersen was questioning this assumption, as market prices in general are lower than embedded gen now (unless you include DWR costs), which implies that if we were under the old CTC regime we could be paying some positive CTC.  AA was wondering why we weren't holding some reserves for this eventuality.
 
-I've attached cVAR to isolate largest risk drivers.  Let me know if you want more granular detail.
+Mary Lynne and I told them we weren't reserving b/c we just have no clear idea what will happen in the coming months re:CTC, but that in all likelihood zero is the best guess b/c no one can agree on what PX credit ("market" price) is now that there is no PX.  Besides, though SCE and PG&E are arguing for different methods (the so-called "top-down" and "bottom-up"), in the end the result will be about the same (CTC=0), especially now that PG&E has supposedly stopped "adjusting" the PX credit to recover past undercollections.  And of course, the DWR contracts muddy the waters, since if one includes them in the calculation of utility gen costs, then you could easily get to a negative CTC situation.  Bottom line: we think things are so screwed up that everyone will prefer just to ignore CTC for the few months remaining that it has to run.
 
-Frank
+In light of all this we thought we might further quell AA's skepticism if we could show that although we had once argued that DJI should be used as a substitute for PX credit, we were now simply arguing that DA should pay T&D only, and that CTC should become a relic of the past.
 
- 
- 
- 
- 
+I think by now it may be a dead issue -- I believe AA has accepted our arguments w/o this extra bit of persuasion, else I would have heard more from Mary Lynne.  Thanks for all the background and input from everyone, and please let me know if you have any more relevant comments given this context.
 
-<Embedded Picture (Metafile)>
-<Embedded Picture (Metafile)>
-<Embedded Picture (Metafile)>
-<Embedded Picture (Metafile)>
+>  -----Original Message-----
 
-I would like hard copy executive summaries of all of the RTO orders
+Christi --
 
-Attached is a summary of the PJM RTO order.  While it is somewhat lengthy, =
-the order has a lot of good information in it that I wanted to share with t=
-he group, particularly the Commission's statements regarding the existing c=
-onfiguration of the northeast and the need to expand it.
+Some interesting language for the ICAP team.  Please forward along.
 
-We are working on summaries of the New York and New England RTO orders and =
-will have those out shortly.  If you would like copies of the orders, just =
-let us know.
+Jim
 
-We expect the mediation proceeding to begin within the next week.  We will =
-keep you updated.
+For over two years, PennFuture Facts has been informing you, and maybe even=
+ entertaining you, about important energy and environment issues in Pennsyl=
+vania.
 
-Sarah
+But PennFuture works hard not only to inform you about our state's energy a=
+nd environment issues and problems, we work to solve them. If you haven't a=
+lready, please visit our website at www.pennfuture.org to learn more about =
+PennFuture, and support our work by becoming a member online. $25 a year is=
+ all it takes to help us make Pennsylvania a better place to live, work and=
+ visit!
 
- << File: PJM RTO Order.doc >>
+PennFuture's E-cubed is a commentary biweekly email publication concerning =
+the current themes and trends in the energy market.
 
-I do not agree with this approach.   We are so busy managing stacks which could lead to someone forgetting to inform settlements to send a termination letter which would then kill the trade.  I strongly object to your recommended approach.
+The $45 Million Rip Off
 
-Kevin:
+Running back Ricky Walters, a native of Harrisburg, once responded to a que=
+stion about why he did not lay his body on the line to catch a ball over th=
+e middle by saying, "For who? For what?" Residential and business customers=
+ in the Duquesne Light service territory should also cry, "For who? For wha=
+t?" to the news that, starting in January 2002 when Duquesne Light joins PJ=
+M West, they will be charged $45 million per year to meet PJM West's new ca=
+pacity requirement called ACAP, the close relative of the rogue PJM ICAP ru=
+le.
 
-From time to time, we are notified that one of our traders has mistakenly posted a trade on EnronOnline or that a counterparty hit a bid or offer on EnronOnline by mistake.  In the past, the traders were instructed that if such an "oops" trade occurred, they should enter into an offsetting trade with the counterparty.  Confirmations would then be sent out for each of the offsetting transactions.  Several counterparties have objected to receiving confirmations for such transactions, and from Enron's perspective, entering into offsetting transactions is less than optimal.
+Actually, in this instance, "for who" is clear. PJM and Orion are the parti=
+es for whom customers will pony up $45 million, or $32.40 per year for a 60=
+0 kWh monthly customer. Orion is charging $44 per MW-day for capacity, the =
+equivalent of 0.45 cents per kWh. The cash goes into Orion's pocket and is =
+a windfall for a "product" that typically has a marginal cost of zero (see =
+the affidavit of Professor Peter Cramton, filed with FERC on behalf of the =
+New England Independent System Operator, who properly concluded that ICAP s=
+hould be scrapped). But the windfall to Orion is delivered courtesy of the =
+PJM Independent System Operator that stubbornly clings to its failed ICAP m=
+arket and won't  replace it with forward operating reserve markets and requ=
+irements.
 
-Accordingly, for all future oops trades, the traders should be instructed NOT to enter into an offsetting transaction.  Instead, I recommend that our traders take the following steps:
-
-A.  If both traders agree that an oops trade has occurred, 
-
-	1.  Agree to terminate the transaction and let the counterparty know that we will send a short written termination agreement.  
-
-	2.  Notify Melissa Murphy at *31886 that the transaction has been terminated.  Melissa will make the appropriate entry in Enpower and will notify me so that I can prepare the termination letter.
-
-B.  If the counterparty makes the mistake, we are not required to terminate the trade.  The counterparty agreed to be bound by the terms of its EnronOnline trades when it accepted the Electronic Trading Agreement.  It is up to our trader to decide whether to agree to terminate the trade.  Our trader can agree to terminate the trade only in exchange for some form of compensation, for example.
-
-C.  If our trader made the mistake and the counterparty refuses to terminate the trade, give me a call so that we can discuss the options.
-
-Please give me a call at your convenience to discuss.
-
-Regards,
+The real mystery is, "for what" will customers be paying $45 million? Has a=
+nyone shown that Duquesne's reliability record has been unsatisfactory? Has=
+ PJM demonstrated that the $45 million would reduce Duquesne's loss of load=
+ probability? There are no good answers to those questions. ICAP/ACAP remai=
+n the biggest consumer rip-off in the wholesale market. It's past time for =
+FERC, public utility commissions, and especially the offices of consumer ad=
+vocate to insist on their abolition and replacement.

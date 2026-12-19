@@ -1,76 +1,75 @@
-Rafael Rangel@ENRON_DEVELOPMENT
-05/25/2000 10:48 AM
-Corrections to #4 below.  Originally had EPCA, should be EDIDE.
+Billy
 
-RFR
+I think you are probably correct.   Upon closure, you will probably be marking your own curves.   Having said that, you should probably begin now.
 
-Rafael Rangel
-05/25/2000 10:20 AM
-Sheila, as discussed yesterday, I need to do the following:
+Kevin,
 
-Open a brokerage account at Morgan Stanley for Enron de Inversiones de 
-Energia S.C.A. (an Argentine company) (EDIDE)
-This account will hold ADRs that will be contributed or transferred into its 
-account by Enron Pipeline Company-Argentina S.A.  (EPCA)(account #038-088357) 
-at Morgan Stanley.
-EPCA will contribute 431,300 ADRs in Transportadora Gas del Sur (TGS) into 
-EDIDE's new account.  That contribution represents the capital contribution 
-that EPCA is obligated to make under the capital increase resolution dated 
-February 20th, 2000.
-After the ADR's are transferred into EDIDE's accounts, EDIDE will need to 
-convert such ADR's into ordinary Class B shares in TGS so that they can be 
-registered accordingly in Argentina.
-
-Sheila, I am forwarding a hard copy of this e-mail with appropriate support 
-(corporate resolutions authorizing me to open this account, resolution 
-authorizing the increase in capital and some forms that I had Eduardo 
-Ojea-Quintana (President of EDIDE) sign).
-
-Please review and advise of what else you need to finalize this transaction.
-
-Best Regards,
-
-RFR
-
-Rafael Rangel
-05/24/2000 05:50 PM
-Sheila, finally ready to open up the account at Morgan Stanley for EDIDE so 
-that EPCA can transfer the correct amount of ADRs.  I have the Corporate 
-Resolution from EDIDE.  I understand that the contact at Morgan Stanley has 
-changed.  Please advise.
-
-RFR
-
-I will be out on maternity leave soon (hopefully).  In my absence, please 
-call Sheila Glover (3-3210) for any questions that you may have.  If you just 
-need a copy of an old report, please call Aneela Charania at 3-0951.
+I think that is fine but what happens when the deal becomes final.  Will we definitively be given access to your curves?  Of course that would be easier but we have been given conflicting information on this one.  We were told that this information would be considered proprietary and that we could not depend on receiving curves all the time.
 
 Thanks,
 
-Terri
-3-9899
+Paul
 
-	Jarrod Cyprow
-	05/24/2000 02:16 PM
-		 
-Sara,
+One group needs to mark curves.   I personally think it is easier for us to mark curves because we have traders in every region.   I simply need to make it a priority again.   I can go either way, though.   We definitely don't want two sets of curves.
 
-I have attached draft Confirmation of a Collar with Rand Whitney. They want 
-to go live with this deal today and send out an executable Confirmation. 
-Tanya wants to put a provision in the confirmation that states that the deal 
-is subject to Credit approval. If we do not get credit approval Tanya will 
-kill the deal. I have left a message with Tanya asking her exactly what she 
-wants to say in the Confirmation. Please let me know what you think of the 
-Collar the way it is writtne and if we have any language to use for the 
-credit provision. I have a meeting at 3:00 an should be back at my desk by 
-4:00. 
+Let me know.
+
+Kevin -
+
+We are developing a process to mark estate curves.  We will be fully marking by Thursday (including vol curves) except possibly the West (still working on).  Is your group currently marking estate curves (I think someone dropped the PJM cash curves today)?  I think we should probably let the estate group begin this process so that they can be ready to go when UBS takes over - your thoughts?
+
+Kristen/Kevin - can we differentiate effective now between estate/netco curve manager so that we can start a parallel process?
 
 Thanks,
+RH
 
-Jarrod
+Yes.
 
-P.S. SITA? you were going to take a look at the governing law.
+Kevin, Corry Bentley handed me his employment agreement draft and is requesting to increase his signing cash from 10k to 15k.  Before I proceed with taking this to Robert Jones and Louise Kitchen, I would like to know if you are wanting to move forward?
 
-Mark:  Please verify for me that you told Susan F. that Samantha would be 
-responsible for the brokerage accounts when she joins us.  I wasn't certain 
-that Susan knew and I didn't want to spring it on her.  Thanks.  Sara
+Absolutely.   Please call Lloyd Will to get access to our new intranet site which has an unbelievable amount of data on historical prices, loads, new gen, HDD's, CDD's, outages, etc.
+
+Our new fundies group is 100% better in terms of data quality and presentation. 
+
+Kevin,
+
+Can I get a copy of the market fundamentals (capacity additions/retirements, load growth, proposed RTO structure, etc.) for the southeast power market?  I want to try to get a jump start before my move to the desk.
+
+Thanks.
+
+John D. Suarez
+Enron Broadband Services
+(713) 853-5267 work
+(713) 443-5267 cell
+email: john.suarez@enron.com
+
+Are we using this load now?
+
+FYI
+
+Rogers,
+
+Here is the answer on the TX pilots, we have all 5 accounts enrolled in TXU and 0 behind Reliant HL&P.
+
+Jeff
+ 
+Rebecca Fite
+08/20/2001 02:47 PM
+Team,
+
+I'm not sure what has been communicated regarding the enrollments.  I wanted to ensure everyone was aware of the current status. 
+
+The (5) packaged ice accounts were accepted by TXU and load availability was confirmed.  The 814 enrollment request will be submitted today/tomorrow by CSC.
+
+The (28) target accounts were rejected by Reliant as the rate class is full. There is no load available.
+
+Please advise if you have any questions.
+
+Thanks,
+Rebecca
+
+<Embedded Picture (Device Independent Bitmap)>
+
+Could you please enter the following Paine Webber Account Reps into my address book (include phone & e-mail)
+
+Thanks.

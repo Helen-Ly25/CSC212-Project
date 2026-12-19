@@ -1,74 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>662</OMNICalendarEntryID>
-        <OMNICreatedDate>11/14/2000 2:52:47 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>10/10/2001 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/10/2001 09:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/10/2001 09:00:00 AM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Exercise Reedy Creek Extension</OMNISubject>
-        <OMNIEndDateTime>10/10/2001 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/10/2001 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>10/10/2001 09:00:00 AM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Thanks so much for the call back.  Here it is.  It's got temperature and %RH from end of May to early November.  Couple of things.  I tried to keep and save heat days (cumulative) on the graph, but for some reason, it won't stick.  I'm assuming that you know how to add just about anything you want to the graph.  If not, let me know. 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>663</OMNICalendarEntryID>
-        <OMNICreatedDate>1/9/2001 7:58:33 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>10/10/2001 03:45:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>10/10/2001 03:45:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>10/10/2001 03:45:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>10/10/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>38</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>10/10/2001 03:45:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/09/2001 07:58:51 AM;01/09/2001 07:58:51 AM;01/09/2001 07:58:51 AM;01/09/2001 07:58:52 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Also, the data should be cut off for about a week at both the front end and the back end (to account for the time that it was in my apartment prior to setting in up on the property, and before I was able to download it in November).  Once you get a chance to look at, give a call and let me know what you think.  
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>664</OMNICalendarEntryID>
-        <OMNICreatedDate>11/14/2000 2:54:26 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>10/11/2001 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/11/2001 09:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/11/2001 09:00:00 AM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Exercise Reedy Creek Extension</OMNISubject>
-        <OMNIEndDateTime>10/11/2001 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/11/2001 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>10/11/2001 09:00:00 AM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+If the temperature range looks like it's around the ballpark for vines, I'll want to get Terry Rosetti up to do some soil testing, but wanted to get your take on the temperature, etc. first.  Really appreciate all your help.  My number is 415.782.7822.
+
+Best,
+Jeff
+
+ 
+
+Here it is.  Apologies that it's very sketchy and barely proofed, but wanted to get something out to folks to shoot at.  Have a great holiday.
+
+Best,
+Jeff
+ 
+
+Sue:
+This woman from NewWest is driving me crazy.
+
+Best,
+Jeff
+
+Greetings:
+I just talked to Marcie.  She's interested, but wants some more info to examine before setting up a meeting.  Aren't there some press articles about the sort of muni partnerships you want to pursue with SMUD and Anaheim?  Do we have anything else that I can email to her to wet her whistle for the meeting?  Will get back to you very soon about meeting with Schori at SMUD.
+
+Best,
+Jeff
+
+I have one tomorrow (09.25.01) at 10 AM.
+
+Please be advised that I have the following appointments this week:
+ 
+Doctor:    Tues, 9/25 @ 3 pm
+Dentist:    Thurs, 9/27 @ 10 AM
+ 
+Thanks for your consideration,
+
+Joseph Alamo 
+Sr. Administrative Assistant 
+Global Government Affairs 
+ph. (415) 782-7841 
+fax (415) 782-7854 
+e-mail: joseph.alamo@enron.com 
+
+Plan of Reorganization.
+
+By the way, what is POR?
+
+PG&E called.  They want to set up a conference call to brief us on the gas piece of their POR that they'll be filing with FERC around November 30th.  They want to try to do it in the next couple of weeks. Please let me know if you're interested and please pass this along to anyone else who might be interested.  Thanks.
+
+Best,
+Jeff
+
+Can you forward me both?  I'll take a look at them. Maybe they'll do the trick.  Also, do you have that press article where we partnered with a muni (in Canada, I think)?
+
+Hi Jeff...I have an intro letter, and the presentation that we typically give on our first visit.  Do you think one of those might be appropriate, or shall I put together something in between the two?
+
+Greetings:
+I just talked to Marcie.  She's interested, but wants some more info to examine before setting up a meeting.  Aren't there some press articles about the sort of muni partnerships you want to pursue with SMUD and Anaheim?  Do we have anything else that I can email to her to wet her whistle for the meeting?  Will get back to you very soon about meeting with Schori at SMUD.
+
+Best,
+Jeff
+
+This time with attachment...
+ 
+ 
+Dan: Looks good.  Sue calls me a party-pooper, but I've hi-lighted areas (in bold italics) that I think would benefit from some smoothing of the edges.  Not that I don't very much enjoy reading it.  I do.  I'm just concerned that it will unnecessarily create additional hostility in what is already--as you know--an incredibly hostile environment.  Thanks again.
+ 
+Best,
+Jeff
+
+Jeff, I never received your input for the filing due Wedensday regarding the utilities' joint filing on DA suspension.  Could you please give me a call or email whatever you have?  Thanks!
+
+Dan

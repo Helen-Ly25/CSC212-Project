@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>366</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:40 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/13/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/13/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/13/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/13/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/13/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/13/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/13/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/13/1999 12:00:00 PM-09/13/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>P/L August</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+EnronOnline
+Matt x35221
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>367</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:40 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/13/1999 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/13/1999 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/13/1999 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/13/1999 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/13/1999 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/13/1999 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/13/1999 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/13/1999 01:00:00 PM-09/13/1999 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Settlements organization</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Please note that there will be no call today.  However, there will be one 
+next Friday, August 18th at 10:30a.m. central time.  The dial in number is 
+1-800-998-2462.  Passcode 4309724
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>368</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:27 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/13/1999 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/13/1999 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/13/1999 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/13/1999 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/13/1999 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/13/1999 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/13/1999 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/13/1999 01:00:00 PM-09/13/1999 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Settlements organization</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Easter is good for us.
+
+Easter weekend is MUCH better for us. Just make it happen.
+
+We left at 10:30 and went to Kenneally's Irish Pub to get something to eat( 
+they ran out of food at the gala) I did bid on a piece of art, but I don't 
+know if I won. I doubt it, it was a popular item.
+
+Thanks for the update.
+
+The use of Enron's name is OK as long as it is limited to that.
+
+SHoward@milbank.com on 02/29/2000 05:23:38 PM
+Richard:
+
+We are currently preparing a marketing piece on Milbank's los Angeles
+litigation practice.  Is it okay if we include Enron in a list of
+"Representative Clients" that will appear in the peice?
+
+Steve
+
+This e-mail message may contain legally privileged and/or confidential
+information. If you are not the intended recipient(s), or the employee
+or agent responsible for delivery of this message to the intended
+recipient(s), you are hereby notified that any dissemination,
+distribution or copying of this e-mail message is strictly prohibited.
+If you have received this message in error, please immediately notify
+the sender and delete this e-mail message from your computer.
+
+ - att1.htm
+
+Plaintiff has canceled the hearing on its motion for summary judgment, which 
+was set for this Friday.  Since I am sure they will re-set it if immediate 
+settlement progress is not made, Ecogas has a window of opportunity to work 
+out an acceptable deal.  However, I suspeect the window is not a very big one.
+
+Our goal was to buy time.  Whether we bought it or not, we now have it.  I 
+will get together with Randy and Jerrel to make sure we use it effectively.
+
+Attached is the weekly status report regarding ENA Litigation.
+
+Attached for your review is a letter to Julio Cesar Rocha regarding 
+Votorantim.
+
+The lawsuit against Agency.com was filed this afternoon.
+
+Richard,
+
+As requested, below please find language that I recommend be included in the 
+Settlement.  The first sentence preserves Enron's right to appeal the 
+findings of an ADR proceeding that may emanate out of this matter to FERC or 
+any competent court; as it turns out, this right is provided under Section 
+4.1 of the PX's Dispute Resolution Procedures.  The second sentence is 
+intended to preserve Enron's right in other proceedings (as we have done 
+already) to challenge the legality of ISOs and PXs to conduct investigations 
+such as the one that they have in this instance:
+
+"Nothing in this Settlement prejudices or limits Enron's rights under Section 
+4.1 of PX Tariff Schedule 9, Dispute Resolution Procedures, related to any 
+ADR proceeding that may address the same subjects that are addressed in this 
+Settlement.  Moreover, although Enron has agreed not to seek review of the 
+decision and order issued by the Chief Executive Officer in this proceeding 
+based upon this Offer of Settlement, nothing in this Settlement prejudices 
+Enron's right in other proceedings to challenge the CalPX's right, under 
+United States federal law, the Federal Power Act, the Administrative 
+Procedures Act, and applicable FERC regulations and decisions, to investigate 
+allegations of improper market behavior and to issue findings and impose 
+sanctions related to such investigations."

@@ -1,0 +1,75 @@
+Mary, does that work for you at all?
+
+	Is everyone in the office those two days? 
+
+	I will be in the office Monday morning, August 6, so let me know and then I will
+	coordinate with Delaine.
+
+	Thanks. Lynn
+
+	Raetta, how come these guys did not have access to SAP?  Just curious.  Thanks. Lynn
+
+Vince, recently we found out that some of the people in our group (ETS Logistics - located on the 41st floor) do not have access to SAP - we called the SAP Help Desk and they directed us to fill out the proper forms and at the same time told us that it would take about 10 days to 2 weeks for us to get that access.  I was wondering if there is any way that we could get that sooner than the 10 days to 2 weeks. The people that recently sent in those forms are Joe Linhart, Harry Woodson, Randy Janzen and Jacob Conklin.  Please let me know what you might be able to do to accomodate us - we really need to get into SAP as soon as possible.
+
+Thanks so much for your help,
+
+Raetta Zadow
+Accounting Coordinator - Northern Natural Gas
+
+	Please set Randy Janzen up for SAP access.  Thanks. Lynn Blair
+
+Randy Janzen is requesting access to the below role(s) and its pending your approval.  Please email your response to SAP Security.  If you have any questions, please let me know.
+
+FINANCIAL ACCOUNTING ROLES:
+   1. Add FN AR Accounts Receivable Management-ETS
+
+User's Current Access:
+Std End-User profile for basis and prntg
+HR EMployee ESS CATS Enterprise HR
+FN FI Consolidated Viewer-ETS
+
+Thank you,
+ISC SAP Security (Eva)
+
+The following request information was recently submitted...
+
+REQUESTOR INFORMATION:
+
+   Business Unit:                ETS
+   Cost Center:                  111367
+   Company Code:                 179
+   Business Unit for Roles:      ETS
+   SAP ID:                       p00504038
+
+GENERAL INFORMATION:
+
+   Supervisor:                   Lynn Blair
+   Supervisor Telephone Number:  713-853-7637
+   Employee Name (Last,First,M): Janzen, Randy, B
+   Employee Location:            EB4130F
+   Employee Telephone Number:    713-853-5962
+   Employee Email Address:       randy.janzen@enron.com
+   Job Title:                    Gas Logistics Representative
+   SAP User Type:                Enron Employee
+
+   Business Reason:              
+   Need to print financial reports concerning Accounts
+   Receivable for customers.
+
+VIEWER ROLES:
+   No roles in this area were selected.
+
+FINANCIAL ACCOUNTING ROLES:
+   1. Add FN AR Accounts Receivable Management 
+
+PROJECT SYSTEM ROLES:
+   No roles in this area were selected.
+
+JOINT VENTURE ROLES:
+   No roles in this area were selected.
+
+MATERIALS MANAGEMENT / PURCHASING ROLES:
+   No roles in this area were selected.
+
+CENTRALIZED ROLES (LIMITED TO SPECIFIC PERSONNEL):
+   No roles in this area were selected.

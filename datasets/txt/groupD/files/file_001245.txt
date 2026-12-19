@@ -1,74 +1,74 @@
-Toby, what is the status of this issue?  Thanks. Lynn
+This has sound.  It is totally hilarious.
+Heather Kroll@ECT
+12/05/2000 03:56 PM
+-
 
-Before you write the request, please make these clarifications:
+ - elves2.exe
 
-1. If we allocated during timely,  then don't allocate again during any intraday cycles,
-    do we count that as being a day that was allocated ?
-2. Ventura receipt and delivery are currently being allocated separately, and not netted against 
-    each other like everything else.  Does it count if  either side got allocated ?
-3. If a point is in a group that is being allocated, but the point itself is not, does it count ?
-4. Percentages ?
+Hi there.
 
-I know we can get the dates these points were allocated, but what about the percentages Chris is talking about?
-
-Toby
-Here's the info I need:
-
-Term:		November, 2000 through March, 2001
-Points:		Receipt Point - POI 192 Ventura
-		Delivery Point - POI 5532 NNG/Waukesha-Eagle
-Allocation:	Was point allocated 100%, 75%, etc?	 
-
-Yes this data can be extracted from TMS.  Just send a req. to TMS on Call so they can get the information for you.  I am not sure what you mean by percentages.
-
-Chris,
-
-What months are you talking about? November - March? 
-
-Gerry,
-
-Can Hasan extract this information from TMS for Chris?
-
-Toby, does Northern track the number of days and associated percentages that a point is allocated during a heating season?  We are trying to do a transport deal and the customer asked how often we allocated POI 5532 (Eagle) and POI 192 (Ventura) last heating season.
- 
-Chris Sebesta
-Northern Natural Gas
-Office:  402-398-7064
-Fax:      402-398-7413 
-chris.sebesta@enron.com
-
-	
-	Robert, was there a problem getting the weekend notes out last night?  Shelley
-	pulls the recap for each pipe by 7:30 a.m. for Stan's staff meeting on Mondays.
-
-	I just need to make sure everyone understands the urgency (especially on Mondays)
-	to have the updates sent Sunday night.
-
-	Thanks. Lynn
-
-	Sounds like a plan to me.  Thanks. Lynn
-
-Lynn, in the note below they talk about some detailed procedures being put together.  I thought that we would wait until that comes out and then get with the Reps.
+Could you send me the Word final of the master GE contract which was the 
+basis for the subsequent facility agreements?  I don't have it in Word- just 
+WordPerfect.
 
 Thanks,
 
-Raetta
+Kay
 
-	Larry and Raetta, do we need to communicate this to the teams?  Thanks. Lynn
+Mike hasn't sent the new assignment language. To my knowledge we had not 
+discussed including it in this set of agreements, so he may have put it aside 
+to work on the consent issues.  
 
-FYI - Accounting types...
+Kay
 
-Treasury, SAP, and GCP have been working together for a number of months to resolve payment issues.  During this time, Treasury has been reviewing each wire transfer manually.  It is now time to move to the next step and allow our banking system to provide these edits and focus our attention on just the wires that fail the edits.
+See attached for our changes.  I am typing the Annex IV stuff now  - it has 
+to do with Sections 26.4 and 26.5 - resolution of certain Purchaser-Agent 
+Disputes.  We also will need to put in the currently-being-negotiated 
+assignment language, so the bank knows that they have access to their 
+collateral.
 
-Treasury has partnered with GCP and SAP to quickly resolve any vendor master and data entry related issues.  This team will be working with business units as needed to expedite the correction and reprocessing of payments to meet the commercial needs of Enron.  We will need your cooperation to expedite the turn around on any items in your area.
+Barnas said he was drafting that after the last version Kay drafted.  I have 
+not seen it yet.
 
-More detailed resolution procedures will be developed next week and communicated to all of you.  
+Rose
 
-Thank you for your help in this process.
+Good morning,
 
-Mary Perkins
+We have made some revisions to the consent agreement.  I did not redline the 
+changes since we were looking at  two different documents yesterday.
 
-	Thought you guys would be interested in Phil's comments.  Steve, I think you need to
-	be in this meeting.  Anyone else want to attend?  Thanks. Lynn
+We added language concerning material adverse event and the need for the 
+financing to occur before the consent is effective.  We could not include 
+Paul's request concerning compelling the Owner to take action.
 
-Drew, I won't be available until around 5pm today.  In lieu of a meeting let me leave you with some comments.
+Please call me (713 345 7566) or Rose (713 345 7726) with questions, or we 
+can address it in our 130 CST phone call.
+
+Thanks,
+
+Kay
+
+I've roughed out a document for you to discuss.  It isn't in good enough 
+shape to go to Peoples yet, but hopefully it gives you something to discuss 
+internally so we can decide what we want to do. In the meanwhile, I'm going 
+to continue to think through the issues.
+
+Please let me know what I can do to help.
+
+Kay
+
+Yipppee!!!!
+
+Tonight will be LATE.  It is a real rollercoaster.
+
+Love,
+
+Kay
+
+Well, we have a room at IAOC for Tuesday 12/26 at 3pm and departing Friday
+12/29 by 11am at $265.00 a night. I'm very excited about our vacation!
+
+Paige's care package was mailed this morning. It waited until I was coming
+out of the PO to start raining like a big dog!
+
+Love, NM

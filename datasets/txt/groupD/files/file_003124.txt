@@ -1,111 +1,74 @@
-<OMNIToDos></OMNIToDos>
+To solve this problem, we have just put a run script : 
+/home/kreeve/port_calc/run_implcit in your directory: /home/kreeve/port_cal.
 
-<OMNICalendarEntries>
-</OMNICalendarEntries>
+For the testing, cd to /home/kreeve/port_cal,  then run the script:  
+run_implcit  postid (you need to set up a postid for the test run).
 
-</OMNI>
+To get the reports, you can still use the port_calc screen brought up in the 
+egsstage environment (you can bring it up by typing: runmt on the command 
+line)
 
-Derek-
+postid 747584 is still available in the production environment, to run the 
+test version of port_calc in egsstage, you need to have a data set in the 
+egsstage database.
 
-Here is the notice that was sent out by PG&E on Friday.  This notice would not allow cycle 4 gas to flow. 
-Due to high inventory on the PG&E system, any new nominations placed in the
-Intraday 1 cycle will be cut to zero for gas day 05/11/2001.  System
-constraints will be held to Evening scheduled volumes.
+By the way, Are the issues you attatched in the reports(explici report and 
+top page report) new requests ?
 
-If you have any questions, please call the Gas Scheduling Hotline at (415)
-973-2424 or the CGT Helpline at 1 (800) 343-4743 and then press 2 for
-scheduling assistance.
+binbin 
 
-CGT Schedulers
-PG&E - California Gas Transmission
+Kathy Reeves@ECT
+07/17/2000 03:04 PM
+Please see the attached issues regarding the reports.
 
-we need to pass on penalties to counterparties who cut us on gas day of may 11.  many counterparties are swinging on eol deals, so  going foward we are going to rank those counterparties to take the cuts.  as far as this deal goes, the problems incurred were due to logistical issues.  we did rerank wild goose for cycle 4, but pg&e did not allow for renoms on this cycle. 
-	Matt
+Also, under esggsate I can not seem to bring up only old calc's (including 
+747584), in order to copy/amend them.  I need to test other types of deals so 
+I need to be able to bring things up postid's in portcalc.  Any ideas what 
+might be wrong?  Note that I can print reports from the reportscreen.
 
-	I am passing on these penalties for non-performance Friday for the
-firm volumes that did not flow.  The firm sales amount of which you did not
-perform was  5000 mmbtu at $6.90.  Gas daily reported that the weekend
-traded as low as $3.70.  Therefore, we are assessing liquidated damages in
-the amount of US$16,000, the amount of which Lisa Feisst will invoice.  I
-would like to ensure that this problem does not happen again. Wildgoose is
-not the swing market, and all transactions completed on your screen are firm
-as are all transactions, unless otherwise specified, with Wildgoose and
-Alberta Energy Company.  We, at Alberta Energy Company consider this a
-serious matter, not the dollar figure associated but the implications in the
-California market place and are treating it as such.  Our companies have had
-a longstanding relationship and we would like rectify this problem so we can
-regain trading together in the future.  A letter outlining the above will be
-sent to yourself  and John Lavorado for your records.
+Kathy
 
-	Thanks
+BinBin She@ENRON
+07/17/2000 02:28 PM
+Kathy,
 
-did you call for me at work today?
+I just checked with our DBA. The egsstage database has been refreshed and is 
+available now. Please let me know how your test run goes.
 
-did you call me today at work
+regards,
 
->
->
+binbin
 
- - jen,jamie,tabi and stacey.jpg 
+Kathy Reeves
+08/03/2000 01:21 PM
+How is this coming along.  I really need to make progress of getting these 
+reports into production and I can't do that if I can't test it.
+Kathy
 
-how was your wedding on saturday?  
+BinBin She@ENRON
+07/24/2000 01:46 PM
+Kathy,
 
-i can't remember if i sent these to you guys or not
+I ran a postid(834931) here and also got blank reports. I am examing this 
+problem right now. I'll let you know as soon as what's causing this.
 
- >"You Were an Accident!"
-> > >
-> > >"Strangers Have the Best Candy"
-> > >
-> > >"The Little Sissy Who Snitched"
-> > >
-> > >"Some Kittens Can Fly!"
-> > >
-> > >"Getting More Chocolate on Your Face"
-> > >
-> > >"Where Would You Like to Be Buried?"
-> > >
-> > >"Kathy Was So Bad Her Mom Stopped Loving Her"
-> > >
-> > >"The Attention Deficit Disorder Association's Book of Wild Animals of
-> > >North Amer... Hey!  Let's Go Ride Our Bikes!"
-> > >
-> > >"All Dogs Go to Hell!"
-> > >
-> > >"The Kids' Guide to Hitchhiking"
-> > >
-> > >"When Mommy and Daddy Don't Know the Answer They Say 'God Did It'"
-> > >
-> > >"Garfield Gets Feline Leukemia"
-> > >
-> > >"What Is That Dog Doing to That Other Dog?"
-> > >
-> > >"Why Can't Mr. Fork and Ms. Electrical Outlet Be Friends?"
-> > >
-> > >"Bi-Curious George"
-> > >
-> > >"Daddy Drinks Because You Cry"
-> > >
-> > >"Mister Policeman Eats His Service Revolver"
-> > >
-> > >"You Are Different and That's Bad"
-> > >
-> > >"Dad's New Wife... Timothy"
-> > >
-> > >"Pop!  Goes The Hamster (and Other Great Microwave Games)"
-> > >
-> > >"Testing Homemade Parachutes With Nothing At All But Your Household
-> > Pets"
-> > >
-> > >"The Hardy Boys, the Barbie Twins and the Vice Squad"
-> > >
-> > >"The Tickling Babysitter"
-> > >
-> > >"Babar Meets the Taxidermist"
-> > >
-> > >"Curious George and the High-Voltage Fence"
-> > >
-> > >"The Boy Who Died from Eating All His Vegetables"
-> > >
-> > >"Start a Real-Estate Empire With the Change From Your Mom's Purse"
-> > >
-> > >"The Pop-up Book of Human Anatomy"
+binbin
+
+Kathy Reeves@ECT
+07/19/2000 03:39 PM
+BinBin,
+I am having trouble running new calc's in the test environment.  I want to 
+run the implicit position report for our entire book and see how it compares 
+to our excel models (post id 834931/836743/839620... anyone will to).  The 
+reports I print in Stage are always blank.  I can run calc's using the 
+implcit command but I can not print reports on the new postid.
+
+The top page request in an old request but the expicit report request is a 
+new one.  I need to be able to look at the positions this way as well as the 
+implicit way.
+
+Kathy
+
+BinBin She@ENRON
+07/17/2000 03:58 PM
+Kathy,

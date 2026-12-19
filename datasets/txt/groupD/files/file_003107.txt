@@ -1,89 +1,77 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>171</OMNICalendarEntryID>
-        <OMNICreatedDate>8/19/1999 1:39:13 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 05:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 05:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 05:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 05:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 06:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 06:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 05:00:00 PM-08/16/1999 06:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Scl transmission issue</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+I would expect that on the basis of almost 3 1/2 years solid experience & 
+value-added at Enron Europe, the value of several million pounds I have 
+identified & justified to external auditors for Enron Europe this year and an 
+"Excellent" rating (my fourth making my 3 1/2 yr average rating also 
+"Excellent"), I could reasonably be expected to justify a fair deal (i.e. my 
+existing Enron Europe salary & benefits package plus a reasonable one-off 
+allowance to cover unavoidable additional personal expenses).
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>172</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:30 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 05:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 05:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 05:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 05:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 06:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 06:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 05:00:00 PM-08/16/1999 06:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Scl transmission issue</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Regards & thanks again for the opportunity,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>173</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:08 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 05:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 05:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 05:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 05:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 06:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 06:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 05:00:00 PM-08/16/1999 06:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Scl transmission issue</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Anjam
+x35383
+
+I think you buy a SAS Manual, not a Manuel.  
+
+Vince Kmainski
+
+Enron IT Purchasing
+08/09/2000 02:12 PM
+Please respond to Enron IT Purchasing
+Sent by: Messaging Agent
+This is an automatic confirmation of the order you have placed using IT 
+Central. 
+
+Request Number:   ECTH-4N2QJB
+Order For:               Amitava Dhar
+
+We need to order the latest version of the "SAS" Manuel.
+
+ 
+
+Enron IT Purchasing
+
+Aram Sogomonian
+
+Phone: (503) 813 5754 (w)
+           5608 (w) 
+ (503) 701 6692 (c)
+ 
+ (503) 675 1658 (h)
+
+ 
+kweenmarys@aol.com
+
+Vince
+Here's the Powerpoint version of the presentation I sent earlier.
+Regards,
+
+Leslie Abreo
+Andrew Kalotay Associates, Inc.
+61 Broadway, Ste 2205
+New York NY 10006
+Phone: (212) 482 0900
+Fax: (212) 482 0529
+email: leslie.abreo@kalotay.com
+
+Visit AKA's website at http://www.kalotay.com
+ - FAS133_Effectiveness_Testing.ppt
+
+Blake,
+
+I forwarded the Azure presentation to Greg Whalley recommending
+that he takes a look at it.
+
+Vince
+
+Greg,
+
+Blake Johnson sent me this proposal (I think some of his friends are
+the founders of this group). It looks like a good project for Brad Romine
+to evaluate it.
+
+Vince
+
+Blake Johnson <blakej@stanford.edu> on 07/20/2000 01:02:59 PM
+Please respond to blakej@stanford.edu
+Vince,

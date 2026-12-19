@@ -1,81 +1,78 @@
-Wicek
+Thanks,
+            
+            Willie
 
-rkosecki@mieco.com
+I know that you were in the Rio office during the latter part of last week.  
+I sent you an e-mail last week to see how you were doing with the 
+research/memo.  I also called Marcelo Rodrigues and left a message.  I have 
+not heard from either you or Marcelo and I am anxious to continue our 
+dialogue.  Please e-mail or call at your earliest convenience.  Thanks.  Sara
 
-Molly,
+insert this paragraph as marked on the document.  ss
+Sara,
 
-It's OK (even if the answer is ex post).
+This looks fine to us.
 
-Vince
+Thank you.
 
-   
+Let me know if this works.  Sara
+Clement Abrams@ENRON
+10/01/99 09:41 AM
 
-Vince:   Would this be okay with you?
+Sara, here's the language. Call me if you have any questions or comments.  
+Clem
 
-Molly
+EXPENSES. The Guarantor agrees to pay on demand all reasonable out of pocket
+expenses ( including reasonable fees and expenses of Counterparty?s counsel) 
+in
+any way relating to the enforcement or protection of the rights of the
+Counterparty hereunder, provided that the Guarantor shall not be liable for 
+any
+expenses of Counterparty if no payment under this Guaranty is due.
 
-Dear Molly,
+Either sounds good.  But let's do Friday!  SS
 
-I asked about change of the departure city.  They said I should send my ticket
-back to get a new ticket. Since Aquila provides the ticket, it's hard for me
-to change the departing place. If possible, can I ask you to arrange the one
-way flight from Houston to Seattle on the evening of 25th?  I'm sorry for
-this.
+Molly LaFuze
+10/18/99 09:44 AM
+Hey there Sara!  I'm back from Pittsburgh and Indy and would love to get 
+together with you for lunch.  I'm free on Wednesday and Friday.  Let me know 
+if either of these dates work for you.  Otherwise, we will probably have to 
+wait until November since bid week is right around the corner!  Hope you had 
+a nice weekend.  Happy Monday!
 
-Thank you very much.
+no way!  never mind, OK!  have fun.  I'll miss you.  Sara
 
-Sincerely,
+Marie Heard on 10/18/99 01:33:27 PM
+I will be taking tomorrow and Friday as vacation days.
 
-Jaesoo Lew
+I am about to engage the Johannesburg firm of Webber Wentzel Bowens to 
+proceed with a response to ENA's questionnaire.  ISDA has used this firm.   
+Has ECTRIC done any previous studies in South Africa?  Please let me hear 
+from you today, if possible.  Thanks and regards.  Sara
 
-Paul,
+Yes, I've received messages but have not heard from the right person.  
+However, I want to clean up the transaction itself.  Why is it a swaption?  
+ss
 
-Thanks a lot.
+I see that you completed an ISDA comparison in late September.  What has 
+happened with it?  SMUD is calling.  Can you advise Stuart Rosman ASAP?  SS
 
-Vince
+jointly to Morris Clark and Steve Douglas
 
-FYI
-	Steven Batchelder
-	10/19/00 04:36 PM
-		 
-Just wanted to let you know that the check went out Fedex - priority 
-overnight.  They should have it tomorrow morning.
+I have copies of the documents...
 
-The tracking number is 823038069157 and can be tracked at www.fedex.com
+I will have them delivered to your office tomorrow ...if you let me know
+who in tax you want the documents sent to, we can forward the documents
+to them directly...thanks...mgg
 
-Sally~per our conversation I will interoffice you the airbill slip.
+Was this meeting cancelled yesterday?  It wasn't on my calendar?
 
-If you need anything else, please let us know.
+I am sitting in on this conference call as I write this message.  Brent just 
+mentioned that you were preparing an analysis addressing "trading locations" 
+to present to Don.  Randy is interested in seeing your written response.  Do 
+you need anything from me?
 
-Thanks.
-
-Steven Batchelder
-Accountant
-Enron Broadband Services
-713-345-9340
-Steven_Batchelder@enron.net
-
-FYI
-
-Vince
-
-	Clayton Vernon @ ENRON
-	10/20/2000 09:30 AM
-	
-V
-
-Last night, I tested our new system for real-time surveillance and messaging 
-of the weather, and it delivers the data to desktops throughout the building 
-more than 6 1/2 minutes before the National Weather Service updates their 
-webpages. Our current technology was web-scraping these pages via ftp, then 
-parsing into a database. The impact of these 6 1/2 minutes for the hourly 
-power traders is enormous- the weather stations upload their data around 53 
-minutes after the hour, and we can now receive them within 2 minutes later. 
-We can now re-estimate our nonlinear stack model before the top of the hour, 
-when hourly power trading begins. Otherwise, we would not have model results 
-until around 15 minutes after the hour. Notably, hourly power trading is, for 
-all intents and purposes, concluded by then (they trade for 10-15 minutes and 
-manage the scheduling for the next 30 or so miutes). So, effectively, we may 
-now be one *hour* ahead of where we were just a few days ago, in terms of 
-information. People are very excited up here, from the CTO on down- thanks 
-for letting it happen.
+Also, I heard from AFAC by e-mail yesterday and he said that Marcelo was 
+working on a memo (which I was to receive yesterday!).  We may need Randy to 
+intercede and keep the lawyers working on ALL projects.  Apparently AFAC 
+handles all Central Bank issues for Tozzini and Cuiaba has these issues now.

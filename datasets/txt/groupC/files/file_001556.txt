@@ -1,77 +1,82 @@
-The market price of risk incorporated in the model depends on this ratio and
-the calendar time.  This time dependence of the market price of risk allows
-capturing of the dynamics of the returns per unit risk over time, and its
-dependence on the ratio mentioned above reflects the intuition and the
-reality that closer the demand to the maximum available supply higher
-compensation do the investors expect.
+I changed the Oct 2000 volume on deal 203062 (tagg NA1167.8) from 95244 dth 
+to 95246 dth.
 
-I have also realized that the transmission related factors may be
-incorporated into this framework in a very consistent and robust manner.
+Please make the following change:
+Deal 203030 (NA1137.4)  change the volume for April from 50,857 dth to 13,527 
+dth, and change the volume for May from 17,866 dth to 4,752 dth.
 
-This approach also allows quantification of the margins as a stochastic
-process dependent on the volumetric factors, among other things.  It allows
-posing and solving the problem of maximization of the margins while keeping
-their variance under control in a very elegant and robust way.
+Please verify the following info;
+The confirm for deal 169036 (NA0713.1) shows a price of $2.295 + $.6800, 
+according to CES this should be a price of $2.795 + $.6800.  Please verify 
+which price is correct.
 
-I have developed the first version of mathematical tools and prototype
-software reflecting all these issues.  My inability to complete this program
-has been resulted from the severe instability, lack of access and the cash
-flow problems I have experienced in the last few years.  I have also
-understood that programs of this magnitude cannot be finished from the
-"grandpa's garage."
+The confirm for deal 168997 (NA0713.4) shows a basis price of $.455 for April 
+and CES is showing $.175.  Please verify which price is correct.
 
-Nevertheless, I think I have developed a very systematic and robust
-understanding and methodology, and at least, I have convinced myself that
-this approach leads to a comprehensive system.
+Do you need a HUG??    :o)
 
-With all this said, I don't want to make an impression of a stiff person,
-who has his agenda and under any circumstances is willing to push it
-forward.  I have always been very flexible, and in my consulting experience,
-I have always accommodated the needs and wishes on my clients.  In my short
-period of employment with Altra I have been very ethical, I have played by
-the rules, I have done whatever I have been asked to do, and have been a
-team player.  The reasons they have asked me to resign have nothing to do
-with me personally.  They have been respectful to me, they have valued me as
-capable person, but have found that given the direction of the company
-(which has become self-evident with the consequent developments), "further
-Altra goes, further I will be frustrated with where they go."  It was almost
-formulated that it is better for me to separate from Altra as soon as I can.
-As an evidence of appreciation, they have continued paying me as of today,
-something that they have not done for some others, but it is coming to its
-end, too.  I am bringing this up just to reiterate that my separation from
-Altra has had nothing to do with me or my entrepreneurial working style vs.
-corporate style, etc.  I have no doubts that I can function equally well in
-either environment.
+Crystal Hyde
+05/12/2000 09:29 AM
+That would be the coolest thing that has happened to me all week!!  not 
+really, but I just wanted to show some enthusiam which is really hard to do 
+on friday at 9am.  Let me know when it is done so I can get me numbers from 
+it ...okie dokie??
 
-I wish that your presentation goes well with your new superior, and that my
-joining Enron becomes a possibility.
+Thanks
 
-Regards,
-Martin
+IF + .0075 + transport + .17% fuel + $.0153
 
- - martin.doc
-
-Vince J Kaminski
-04/24/2000 11:34 AM
-Sam,
-
-This is the final version of the presentation.
-
-Vince
-
-Hi again,
-
-     Please ignore this email if you have already paid about $100 for a copy 
-of the orange book - "Numerical Recipes in C."
-
-     If you have not, and don't mind the hassle of printing it out chapter by 
-chapter - it is offered free on the following website:
-
-http://www.ulib.org/webRoot/Books/Numerical_Recipes/bookcpdf.html
-
-Enjoy,
-Iris
-
-Vince J Kaminski
-04/24/2000 11:34 AM
-Sam,
+> >
+> >
+> >There's an old couple, both in their 80's, on a
+> >sentimental holiday back to the place where they first
+> >met.   They're sitting in a pub when he says to her
+> >"Do you remember the first time we had sex together,
+> >over fifty years ago? We went behind the bar.  You
+> >leaned against the fence and I made love to you from
+> >behind."
+> >
+> > "Yes, she say, "I remember it well."
+> >
+> >"OK," he says, "How about taking a stroll round there
+> >again and we can do it for old times sake?"
+> >
+> >"Ooh Henry, you devil, that sounds like a good idea",
+> >she answers.
+> >
+> >There's a man sitting at the next table listening to
+> >all this, having a chuckle to himself.  He thinks,
+> >"I've got to see this, two old timers having sex
+> >against a fence.  So he follows them.
+> >
+> >They walk haltingly along, leaning on each other for
+> >support, aided by walking sticks.  Finally they get to
+> >the back of the bar and make their way to the fence.
+> >The old lady lifts her skirt, takes her knickers down
+> >and the old man drops his trousers.  She turns around
+> >and as she hangs on to the fence, the old man moves
+> >in.  Suddenly they erupt into the most furious sex the
+> >watching man has ever seen.  They are bucking and
+> >jumping like eighteen-year-olds.  This goes on for
+> >about forty minutes.
+> >
+> >She's yelling "Ohhh God!" He's hanging on to her hips
+> >for dear life.  This is the most athletic sex
+> >imaginable.  Finally, they both collapse panting on
+> >the ground.  The guy watching is amazed.  He thinks he
+> >has learned something about life that he didn't know.
+> >
+> >After about half an hour of lying on the ground
+> >recovering, the old couple struggle to their feet and
+> >put their clothes back on.  The guy, still watching
+> >thinks, 'That is amazing, he was going like a train.
+> >I've got to ask him what his secret is.'
+> >
+> >As the couple pass, the guy says to them, "That was
+> >something else, you must have been shagging for about
+> >forty minutes.  How do you manage it?  Is there some
+> >sort of secret?"
+> >
+> >"No, there's no secret", the old man says, "except
+> >fifty years ago that fucking fence wasn't electric."
+>

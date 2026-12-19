@@ -1,74 +1,75 @@
-CBSMARKETWATCH:  Interim CEO Cooper expects a return to regulated roots 
-http://home.enron.com/updates/articles/roots.hth
+David Smith
 
-When: Monday, March 11, 2002 2:00 PM-3:00 PM (GMT-06:00) Central Time (US & Canada).
-Where: 3801a
+This is TW pressure at the inlet of the Griffith I/C.
 
-*~*~*~*~*~*~*~*~*~*
+(Embedded image moved to file: pic30674.pcx)
 
-thursday
+Mom,
+     hey what are you up to nothing much here man today   i  had to mow the lawn man its really hot down here is it really hot there ....................i still dont have a sun tan yet but its getting there u know.............. man i miss u so much and i mean hah i dought you miss me u are probably haveing to much fun to even think about me..............    >=) thats ok im haveing alot of fun here too .............man i cant wait till i come home i miss u so much..................umm i really dontknow what else to say so i mean i guess iwill talk to you l8er or sometin i have to go get ready to go to the mall and get somemore clothes and a new bathing suit and shorts and shoes so i will talk to you l8er love ya byebye.............
 
-Cordially,
-Mary Cook
-UBS Warburg Energy LLC
-PO Box 4764
-Houston, Texas 77210-4764
-1500 Louisiana Street
-Houston, Texas   77002
-(713) 584-7732
-(713)  646-2496 (fax)
-mary.cook@ubswenergy.com
+<3  Kara
 
-check with me on Monday; I have a letter drafted to send to them
+We need to keep our communications open to the plant.  I know that during their test mode they have had a variance in load projections.
+Hopefully when they become operational their loads will be more steady.  
+Ken,
+Sorry about yesterday.  Thanks to your quick responce to our gas control so we could correct the problem before the plant
+went down.  
+If you have any more questions please call. 
 
-FYI -- status.
+Thanks DS  713-853-4299
 
-I received the docs today...will go through them and send them over on monday.
+Citizens Griffith Az. I/C (Mainline Takeoff)(GRIF)
 
-thakns
+The lo pressure alarm on the analog page for the downstream pressure going to the Griffith plant from TW's mainline 
+has been reset at 800#.  
+The lo lo pressure alarm is set at 750#.
+Reason:  This should give you time to react to possible low pressure concerns in the 3 to 4 miles of pipe from mainline to 
+              Griffith plant and hopefully prevent any plant upsets.  This is for our protection.  You may need to raise the
+              setpoint.
+For call outs for alarms TW operations is responsible. 
 
-Jim:
+If anyone does not agree with this please let me know and we can discuss.
 
-Are you looking solely for Enron Corp. executory contracts?
+Griffith Power Plt. El Paso and TW (CITZ)
 
-We can identify the Enron Corp. ISDA Master Agreements (which are safe harbor contracts under the Code) as well as securities contracts (also safe harbor contracts).  Please be a bit more specific.
+We monitor these two sites as EMAR for Citizens.  Remember anytime you receive alarms on these points you refer
+to the call out list for Citizens.  If you have questions please refer to the handout you received or call me.
+The plant is currently down and planning on coming on line and commercial Tuesday September 11.
+There are still some questions on which is the better way to set the site for flows.  Let me know what you think of 
+setting TW on pressure control and El Paso on flow control.  
+Reason:  TW pressure is higher and with El Paso on flow control this will allow TW to take the swing when Griffith
+              has orders from both pipelines.  Let me know of your experience with this and let's discuss and write up  
+              some guidelines for us to follow.  
 
-Thanks.  Sara
+Thanks DS
 
-In rereading my original email, which is below, I see that I misspoke---please delete in your mind the words I have put in bold letters below and ignore them.  Thanks again.
+FYI
 
-There is a requirement to identify all executory contracts--that is all contracts that are currently active and still have performance required by one party or the other(s).  You each have probably already been asked to list those for somebody as part of the gathering effort.  If you have not, I am asking that.
+DS
 
-Would you please let me know whether you have already engaged in this effort and provided the information or, if that is not the case, give me a list of those types of contracts that you know of [or tell me where I can go---maybe I shouldn't have started that way (joke)--to get such a list]?
+On may 26th unit 103 went down on high bearing temp #4 main bearing. In the last two weeks this bearing has been changed two other times due to high temp problems. The last time the bearing was changed Roy Smith identified a high spot in the saddle area. This would cause a heavier load on the bearing and would result in temp problems. Today (Monday 28th) we worked on cleaning up the high spot. We also identified that the bearing that was installed also had a bonding problem. The babbitt on the bearing was pealing off. We then installed a bearing and took a complete set of deflection readings. The readings on number 2/10 throws indicated that the #4 main bearing is not over loaded. How ever the readings on numbers 7/15 indicate that #14 main is loaded heavy and might explain why this bearing is running higher then normal. Tomorrow ( Tuesday 29th.) we plan on making some adjustments to the chocks to relieve some of the load. 
+  On Tuesday and Wednesday the Kingman team will be changing a turbo and after cooler. Myself and Roy Smith and two Tehas crew members will be working on the main bearings. We should have the alignment and bearing problem resolved by the time the turbo work is complete. 
 
-Thanks.  I appreciate it.
+Ronnie....... 
 
-Louis:
+FYI
+We had to pull unit 2 from Plant held for future use at P-3 on the below date.
 
-Just a reminder that ENA received a letter from Tri-State last month and you are going to verify that Deal Nos. YB 5708.1 and 5833.1 are the only active financial deals with ENA.  If you can confirm, then we can indicate on the Master Log that Tri-State has actually terminated all outstanding trades effective as of 2/27/02.  
+DS
+At 11:23 on may 28th I had to have p-3 put on unit two to supply gas for the 130mmbtu deliveries we had sched. behind that station.
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+			H. Cummings
 
-I just received two letters from IR dated 12/6/01 and 2/1/02 which were probably in a black hole somewhere or on Elliot Bonner's desk.  IR is terminating Commodity Swap Y810701 and demanding payment from ENA.
+Lindy,
+You are correct they are physical plant receipt points.
+The Pecos Diamond plant is the straddle plant located on the Atoka Lateral.
 
-Kevin, can you please confirm that Y810701 is the only active financial swap between the two parties?  If it is not, then we cannot reflect that IR has terminated its swap(s).  We will also need 
+Thanks DS
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+I don't think any of these are straddle plants.  (The plant we discussed previously, I think, was the Peco Diamond which is a straddle plant.)
 
-Scottie:
+Linda, am I correct on these 3 below?
 
-I heard about your new job and, what can I say except "Congratulations!".  I'm really excited for you.  I'm also glad you stuck it out at Entertainment Weekly because that job will look good on your resume, especially because you had the gumption to remain for a full year.  
+Sorry it took me so long to respond.  Maybe you already have answers to this.
 
-Believe it or not, your dad is very "with it" and knows what goes on in the real world.  I think that he would probably appreciate a candid discussion with you.  The reality is that he cannot control what you decide to do with your life, he wants you to be happy and he wants to protect you from all of the bad things that can happen in life (if he had that power).  Since you have decided to tell your dad about your decision, I think you should talk to him like you always do and listen to him the same way he will listen to you.  You guys have a terrific relationship and you should keep it that way forever (you know fathers and daughters are really special).  He may or may not be happy with what he hears but he would rather hear it from you than from someone else.
-
-I'm looking forward to seeing you (briefly).  Tell Park hi.
+I'm afraid I asked you this question before, but I can't find where I wrote down your answer. Sorry.

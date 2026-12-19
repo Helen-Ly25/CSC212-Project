@@ -1,74 +1,72 @@
-Jay and Tanya:
+Tom Tran
+Logistic & Trade Accounting
+Chevron Financial Center(CFC)
+Phone 713-754-4737
+E-mail  Topt@Chevron.com
 
-Legal would like to speak with one of you about the "Chase" and "Morgan" issues surrounding the Master Netting Agreement requests.  There seems to be some confusion.  I think the Chase request came from credit and the Morgan request came directly from Morgan.  The items below summarize what I know about the two different counterparties.
+	i changed it
 
-(1)  At the request of Chase and with Jay's approval, ENA terminated the Morgan Guaranty Trust Company of New York Master Energy Price Swap Agreement.  All outstanding trades have been transferred to the April 5, 1994 Interest Rate and Currency Exchange Agreement between The Chase Manhattan Bank and ENA ("the Chase Master).  When the merger is complete (anticipated around November 10, 2001), the survivor JP Morgan Chase Bank will be ENA's counterparty under the Chase Master. [See Letter Agreement dated October 24, 2001]
+6/26 - DEAL 664367, NY TRANS ID 5071111, NY SHOWING 2,963.82 MW WHILE ENPOWER IS SHOWING 2,679 MW
 
-(2)  The Chase Master has been amended several times, most recently to provide for FX forward trades and resolve multibranch issues.
+Travis,
 
-(3)  Chase recently agreed that ENA propose a new ISDA Schedule/CSA.  Legal has requested a credit worksheet.
+Count me in on Cozumel.
 
-(4)  Among other things, it appears that the Chase Master currently provides for First Method.  This has never been amended.
+LC
 
-(5)  The Chase Master is used for FX/rate and commodity trades.
+http://www.quicken.com/investments/news/cbsmw/notemplates/frame.dcg?symbol=ENE&ntlink=/relocate/co=quotes_cbs;http://cbs.marketwatch.com/news/intuit/story.asp?guid=%7B9490A893%2D4795%2D4A61%2D9B4B%2D268C6F0C34DC%7D&siteid=intuit&dist=intuit&793136649
 
-On a different note,
+	I AM NOT THE LARRY CAMPBELL YOU'RE LOOKING FOR.
+	I'M LARRY F. CAMPBELL.
 
-(5)  Morgan Stanley Capital Group, Inc. has signed "mini-netting" agreements with ECTRIC.  Morgan now wants to sign similar "mini-netting" agreements with ERAC and EGLI.  I believe that John Viverito is working on these agreements.  Morgan is currently satisfied with its status with ENA but would like to see our Master Netting Agreement and may decide to execute.  Three outstanding ELFI financial trades will be reconfirmed under ENA and I am waiting for Morgan to forward that documentation.
+Alert!
+You are receiving this message because you have an unresolved invoice in your iPayit in-box that is past due.  It is critical that you login to iPayit and take immediate action to resolve this invoice.
 
-(6)  Both ENA and Enron Corp. have been in the process of negotiating ISDA agreements with Morgan Stanley Capital Services, Inc.  Nothing has been executed.  ECTRIC has an executed ISDA with that entity.
+Remember, you play an important role in ensuring that we pay our vendors on time.
 
-(7)  The names "Morgan Stanley & Co., Inc." and "Morgan Stanley & Co. International Limited" also appear in our database but you can check that out if necessary.
+Tip!:  You must login to the system to forward this invoice to another user.
 
-QUESTION:  The Master Netting Agreement assignment list contains the name "J.P.Morgan".  Legal is waiting for direction from credit for preparation of the JP Morgan Chase Master Netting Agreement.  
+To launch iPayit, click on the link below:
+http://iPayit.enron.com
+Note:  Your iPayit User ID and Password are your eHRonline/SAP Personnel ID and Password.
 
-QUESTION:  Does credit also want to send a Master Netting Agreement to Morgan?  Or should legal merely send Morgan a blank template to see if Morgan has any interest in executing such an agreement?
+First time iPayit user?  For training materials, click on the link below:
+http://isc.enron.com/site/doclibrary/user/default.asp
 
-Sorry for the length of this message but the word "Morgan" raises all kinds of questions.  I hope this explanation helps to identify some of the issues for anyone involved.
+Need help?
+North America: ISC Call Center at (713) 345-4727.
+Europe: European Accounts Payable at +44-20-7783-7520.
+Asia-Pacific: Sydney Accounts Payable at +61-2-9229-2336
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+	THANJ YOU.
 
-FYI
+Hey Larry,
 
- Hi Jeff
+SOCO and JEA deals in Excel were checked with all upstream and downstream counterparties using OATI.  They all saw what we saw.
 
-Please see the attached expiration notice.  Please confirm the details.
-Also, please provide delivery instructions.
+brant
 
-Any questions, please give me a call.
+John/TXU
+Brad/TEA
+Jack/JEA
+Todd/Soco
+Joe/Morgan
 
-Thanks
-Erica Smoller
-Equity Derivatives
-(201) 793 2715
-(201) 524 5161
-Esmoller@lehman.com
+	THANK YOU.
 
->  <<ENE_31.dot>> 
+Campbell,
 
-Jim:  Please see attached.  Urgent.  Sara
+We had a discrepancy with WESCO on our checkouts for 9/23/2001.  WESCO shows all 100 MW with the following path:
 
- <<Termination Agreement nov1_n1.doc>>
+SCEG-SCEGW135074F50/50-SCEG-DYPMI - WESCO ---E--- MORGAN  - SOCO-SOCOW/S
 
-Russell F. Hackmann, CFA
-Lehman Brothers Corporate Equity Derivatives
-(201) 524-2279 phone
-(917) 596-2936 cell
-rhackman@lehman.com
+WESCO does not recognize the schedule with the following path for 25MW:
 
- - Termination Agreement nov1_n1.doc 
+MDU-CARGILL-MAPPW-AMRNW-TVAW-CARG-SCEG-DYPMI - WESCO ---E--- MORGAN  - SOCO-SOCOW/S  
 
- <<Termination Agreement nov1_n1.doc>>
+We both agree that 100 MW should sink at SOCO, however, they show all 100 coming from SCEG into SOCO, and we show 75 from SCEG to SOCO and 25 from MDU to SOCO.  Let me know if I need to make any changes.
 
-Russell F. Hackmann, CFA
-Lehman Brothers Corporate Equity Derivatives
-(201) 524-2279 phone
-(917) 596-2936 cell
-rhackman@lehman.com
+Thanks,
 
- - Termination Agreement nov1_n1.doc
+Jason Berlin
+(I'm using Reese's email)

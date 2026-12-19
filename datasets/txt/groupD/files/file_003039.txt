@@ -1,75 +1,74 @@
-Attached is an environmental matrix to install EFM on the existing fuel run.  
-All work will be inside the Northern Natural Gas Kermit Compressor Station.  
-The only excavation required will be for a pole and conduit.  
+Greetings - I have attached the most basic expectations for our group.   We have been spending a lot of time balancing the books lately, and the attached will relieve some of this, so we can focus on trading.   I will make sure that we receive balanced books from Day ahead trading/scheduling.
+Also,  make an effort to know why we run reports, etc.  so that you can make suggestions to streamline this operation. 
 
-No asbestos will be disturbed.  No hydrotest water will be used.  
+I will provide more documented general procedures and will spend time with each of you on how to handle cuts in Enpower and Lotus Notes.      
 
-Roger W. - Am sending you a copy of this so you can obtain any necessary ROW 
-permits.  Please give me a call at 505/627-9124 if you have any questions.  
-ljk
+We have a good group and we will do well in the new market.    However,  this will take an extra effort from each of us.
+If you have questions about any of the expectations,   ask.    That is why we make the list.
 
-Amey Mesko <amesko@NUI.com> on 09/08/2000 10:20:47 AM
-Due to internal issues, the BTU factor, previously reported to the marketers
-for the month of August 2000 as 1.027, was incorrect.
+Thanks,
+JMF
 
-The correct BTU factor for August 2000 is 1.029.
+ 
 
-Any questions may be directed to my attention.
-Amey Mesko
+CHECK IT OUT.    IF YOU TRADE DAYS WITH ANYONE,  MAKE SURE THEY HAVE A SIMILAR SKILLSET.
+IE,  DONT TRADE WITH THE NEW GUY TO FILL A NIGHT SHIFT ALONE.
 
-Never Underestimate Initiative !!!!
+THANKS!
 
-908-289-5000,x 5263
+JMF
 
-Lawrence
+Thank you,
+JMF
 
-We bought 100mw at $50 for HE 11-23 edt.  If the P&L shows 50mw, that's 
-because we had to give the cash guys 50mw.
+Unplanned Losses - ($898.22)
+Static Sch Fees - $49.00
+ERCOT Sch Fees - $136.40
 
-Larry C.
-800-963-0942
+Total - ($713.82)
 
-I don't have an expense account.  I guess I'll let the money sit until I 
-think it's safe to take it out.  Thanks for your help.
+Don't spend it all in one place!
 
-LC 
-39351
+PS  I'll be out on Friday however I will be in early Monday to finish calculating June's losses and fees then putting the monthly annuities in so that they will be included in June's numbers.  I can email you the file when I finish it so you can check the numbers if you want.  Let me know.
 
-I am short 2762 behind Etown,  Please call 603-430-5351 if you have extra
-gas.
-Thanks, Tom Dyer
+Thanks,
+MJ
 
-get transmission done
+Jerry,
+Please see the attached:
 
-http://mis.nyiso.com/public/rtapp/nyiso.html
+JMF
 
-click on this then bookmark it.
+ 
 
-Datek????
+https://portal.ercot.com/PORTAL.ERCOT.COM:9999/hrnp$30000/PORTAL.ERCOT.COM:9999/Action/26011[portal]
 
-Don Baughman@ECT
-09/14/2000 12:30 PM
- - KELLOGS_.JPG
- - GREENGIA.JPG
- - TUBBIES_.JPG
- - SANDWICH.JPG
- - BASTARDC.JPG
+JMF
 
-Don Baughman@ECT
-09/14/2000 12:35 PM
- - salsa_1.mpe
+Find the attached files and links:
 
-Jane James <JJames@NUI.com> on 09/13/2000 04:53:29 PM
-September 13, 2000
+http://wnahou-0001452/rocks/frameset_test.htm
 
-Attached please find a letter concerning changes in our distribution on the
-NUI/Elizabethtown Gas system.  If you are not the proper person to receive
-this information, please forward it to that person and notify me so that I
-may
-update my records.  Thank you.
+http://oasis.ercot-iso.com/
 
-   <<E-Mail Marketer Distribution Ltr. 9-8-00.doc>>
+Yes I can.    I have already started working on this.   Chris Watts will help me get this sorted out ultimately.
+Sorry for the imbalance.    
+You should see drastic improvement from our side effective immediately.   Have a good weekend.
 
-Jane James
-NUI Elizabethtown Gas Company
-908-289-5000 X5745
+JMF
+
+John-
+
+Can you help me solve some imbalance issues on these 2 days in June?
+
+Thanks!
+
+Andrea
+
+  << File: teco 6-24.xls >>  << File: teco 6-12.xls >>  
+
+Chris,
+I had tried to reconstruct Sunday the 24th based upon your notes,  but was unsuccessful.    I am going to need you to spend some time straightening this out.     Enpower is out of balance  and the books are as well.  
+Risk management/Settlements wants this balanced,  as we cannot tie out with our customers.
+
+We will probably need to restore Enpower to precut status,  then initiate the proper deal entry to handle the cuts that came in.

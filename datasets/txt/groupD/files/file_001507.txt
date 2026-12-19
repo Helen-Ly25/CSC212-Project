@@ -1,75 +1,90 @@
-Kay
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>7</OMNICalendarEntryID>
+        <OMNICreatedDate>6/8/2000 3:44:26 PM</OMNICreatedDate>
+        <OMNIEndDateTime>06/09/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>06/09/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/09/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>file for Rich Puma</OMNI$AlarmDescription>
+        <OMNIStartDateTime>06/09/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/09/2000 08:00:00 AM</OMNIReminderTime>
+        <OMNISubject>file for Rich Puma</OMNISubject>
+        <OMNIStartDate>06/09/2000 08:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>06/09/2000 08:00:00 AM-06/09/2000 09:00:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>06/08/2000 03:44:47 PM;06/08/2000 03:44:47 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-Kay:
-
-I agree as to the original deliverables.  However, for the GE Turbine
-Contract, an officer of the LLC who is named on the Secretary's certificate
-(i.e., Duran, Calger or Thomas) should sign.  Just to be safe, we may also
-want the M/D of the LLC who is named on the Secretary's certificate (i.e.,
-Duran) to sign the LLC membership certificates. =20
-
-Will you be sending the originals to me to forward to Freshfields and Paul
-Hastings?
-
-Carolyn M. Campbell
-King=01;& Spalding=20
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>=20
-=01;
-
-Here's what I have on my list as original deliverables
-
-GE turbine contract - any officer of LLC
-Amended LLC- any officer of ENA
-Membership certificates - signed by MD of LLC, which isn't Jake
-
-The only things I have which MUST be signed by Jake are the written
-consents of the LLC, which aren't on the original deliverable list.  These
-will be ready first thing Wednesday am.
-
-I'm sorry,  I don't recall you telling me that the original membership
-certificates had to be in New York on Wednesday. However, we will be able
-to handle this.
-
-This pre-closing drill is why I asked for a definitive, signed off  closing
-list by mid-day Friday.
-
-Thanks,
-
-Kay
-
-Kay:
-
-It won't be a big deal if we can get these documents into Federal Express
-Tuesday night for delivery Wednesday as indicated below.  If there is a
-chance that Jake will be late so as to miss the Fed Ex deadline, then we
-need to make alternative arrangements for signature.  Otherwise Paul
-Hastings will be forced to renegotiate its legal opinion with Freshfields,
-and we owe them the courtesy of letting them know this first thing Tuesday
-morning, as I indicated to them as early as Thursday of last week that we
-had no objection to getting at least the original membership certificate to
-them by overnight delivery prior to closing to hold in escrow until the
-closing, in order to satisfy opinion issues associated with perfection of
-the lien on the membership interest.  Please let me know.  Thanks.
-
-As soon as I get back to the office, I will re-check the Salmon resolutions
-electing officers to confirm Chris Calger's title with Salmon and will let
-you know.
-
-Carolyn M. Campbell
-King=01;& Spalding
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
-
-I think we will be able to get the documents you listed signed tomorrow,
-but Jake won't be here before 7pm, so anything he is signing won't be ready
-until Wednesday am.  It seems to me that this isn't a big deal, but I would
-appreciate it if you could confirm.
-
-Thanks,
-
-Kay
-
-Kay:
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>8</OMNICalendarEntryID>
+        <OMNICreatedDate>6/8/2000 7:26:11 AM</OMNICreatedDate>
+        <OMNIEndDateTime>06/09/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>06/09/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/09/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>This meeting will take place, Friday, June 9=
+th
+10:00am - 11:00am      rm312</OMNI$AlarmDescription>
+        <OMNIStartDateTime>06/09/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/09/2000 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject>This meeting will take place, Friday, June 9th
+10:00am - 11:00am      rm312</OMNISubject>
+        <OMNIStartDate>06/09/2000 10:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>06/09/2000 10:00:00 AM-06/09/2000 11:00:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>06/08/2000 07:26:35 AM;06/08/2000 07:26:36 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

@@ -1,75 +1,75 @@
-With the release that was put out Tuesday evening, Deal Validation should be 
-able to change the counterparty on deals where the volume is something other 
-than expected (e.g. confirmed, nominated, scheduled, etc.).  
+This is what I have for Feb.  I still need to update the 27th and 28th 
+volumes.  Let me know if you have questions.
 
-In addition, this release will also capture "near-time" the contract changes 
-that are made in global.  This means that need for server bounces will not be 
-necessary.
+Could you get me the Gas Daily's for Columbia Gas Appalachian for Feb 2001?
 
- New/Changes to contracts will show up without having to get out of deal 
-manager.
- New Counterparties, and new/changes to facilities will require getting out 
-of all active Sitara apps (except for launch pad).  
-  Once out of all apps, start a new app - the respective information that you 
-are looking for will appear.
+It shows up as Columbia, App in Gas Daily.
 
-I mention "near-time" because we are constrained by the amount of time it 
-takes for the change in Global data to trigger an alert for Sitara who then 
-updates its information
+I'm still working on Feb.  This is March.  First 6 days look good.
 
-SRM (x33548)
+	
+	
 
-Cyndie Balfour-Flanagan@ENRON
-04/04/2000 03:41 PM
-The following changes will be made in the Global Contracts database due to 
-receipt of executed Consent to Assignment for the following contracts:
+TMR earnings report tomorrow...
 
-Current Counterparty Name   Contract Type  Contract #   'New' Counterparty 
-Name
-CES - Commonwealth Energy Services  GISB   96029892  Commonwealth Energy 
-Services
+I've been watching this sector -  ie small cap oil&gas.
+Most companies have risen prior to earnings, but then have a pretty good 
+sell-off
+after announcing record earnings.
 
-CES - Samuel Gary Jr. & Associates, Inc  GISB   96029302  Samuel Gary Jr. & 
-Associates
+Examples: 
+ CHK earnings report on 2/20 stock price=$10.80, by 2/24 stock price = $9.10.
+ GW earnings report on 2/12 price = $6.70, by 3/1 price $5.05.
+ OEI earnings 1/25 price $18.05, then 1/30 $16.75 but today $19.00
+ DNR earnings 2/23 price + $11.00 by 3/1 $9.70
+ CRK earnings 2/14 price = $13.80 by 2/20 $10.20
+ 
+So...buy the rumor, sell the fact ????
+I still want to hold TMR long term, but maybe take a little profit tomorrow 
+?????????
 
-CES - South Jersey Gas Company  GISB   96029143  South Jersey Gas Company
+For Columbia Gas Transmission (CGAS in Sitara) and Columbia Gulf Transmission 
+(CGLF in Sitara)
 
-CP name change and Contract Type correction (Contract Type different than 
-that provided by CES)
-Per CES
-CES - Southwest Gas Corporation  1/1/98 GISB  96029146
+ID nav0409
+pass bovine
 
-Per Contract File
-CES - Southwest Gas Corporation  04/14/93 Master Purchase/Sale Interruptible 
-(will edit Global #96029146)
-&
-CES - Southwest Gas Corporation  12/01/94 Master Sale Firm   (created new 
-Global record to accommodate this K, #96037402)
+https://www.columbianavigator.com/Ebb/Default.asp
 
-Please note that Southwest Gas Corporation has consented to the assignment of 
-both of these contracts.
+yes sir
 
-Tom, 
+That might work, I'll let ya know.
 
-Leave the noms the way they are in Sitara.  These volumes are so small, there 
-is no need to adjust anything.
+tonite, tomorrow, and Wed nite all baaaad.  how about thur after you and i 
+work out?
 
-D
+What day works for you?   Working out tonite??
 
-Tom Acton@ENRON
-04/05/2000 09:26 AM
-do you still want me to hold off on these.  
-Vance L Taylor@ECT
-03/29/2000 04:44 PM
-Tom,
+I'm here for you buddy.
 
-I recently received this nomination and the total package of gas for the 
-aforementioned changed as follows:
+Remember me for lunch next week.
 
-Counterparty    Meter  Last Nom  Latest Nom  Chg.
-Walter O & G    9747  3,901mmbtu/d  3,426mmbtu/d  (475)mmbtu/d
-Walter O & G    9787  1,604mmbtu/d  1,713mmbtu/d    109mmbtu/d
-Walter O & G    9808  4,890mmbtu/d  4,950mmbtu/d      60mmbtu/d
-Superior Natural Gas   9741  2,783mmbtu/d  2,570mmbtu/d  (213)mmbtu/d
-          Total change  (519)mmbtu/d
-I've made the change in my spreadsheet.
+JRB
+
+tonite, tomorrow, and Wed nite all baaaad.  how about thur after you and i 
+work out?
+
+What day works for you?   Working out tonite??
+
+I'm here for you buddy.
+
+Remember me for lunch next week.
+
+JRB
+
+I'm here for you buddy.
+
+Remember me for lunch next week.
+
+JRB
+
+Please change the desk on deal 680472 from IM ME TCO to IM NE GULF3.
+
+thanks
+
+Let's chat about CNG retail storage on Monday

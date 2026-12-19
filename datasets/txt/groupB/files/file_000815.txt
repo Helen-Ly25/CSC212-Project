@@ -1,76 +1,90 @@
-Scott Mills provided a query of Jan. EOL deals to (just for Texas business) 
-Settlements to help them gauge and anticipate potential counterparty issues.  
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>7</OMNICalendarEntryID>
+        <OMNICreatedDate>6/8/2000 3:44:26 PM</OMNICreatedDate>
+        <OMNIEndDateTime>06/09/2000 09:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>06/09/2000 09:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/09/2000 08:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>file for Rich Puma</OMNI$AlarmDescription>
+        <OMNIStartDateTime>06/09/2000 08:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/09/2000 08:00:00 AM</OMNIReminderTime>
+        <OMNISubject>file for Rich Puma</OMNISubject>
+        <OMNIStartDate>06/09/2000 08:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>06/09/2000 08:00:00 AM-06/09/2000 09:00:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>06/08/2000 03:44:47 PM;06/08/2000 03:44:47 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-Settlements might be able to have another billing address set up for Aquilia 
-Energy with the address being the San Antonio office in order to minimize the 
-effort to getting the invoices to the correct office.  
-
-I have not heard anything more regarding an assignment processes for Aquilia 
-Risk/Energy and would like to know were that stands.  I would like 
-clarification about Aquilia Risk having credit approval taken away for 
-Physical deals.  
-
-Thanks,
-KC
-
-Attached is the list for 1/24/00. 
-
- For the list dated 1/25/00 which only had one amended counterparty, First 
-Energy Corp., I have a change in my earlier approval, from the Power Group.   
-I don't have a code for this, so I'll just tell you, for this Counterparty 
-Enron call SELL power only to them pursuant to an on-line GTC.  This 
-Counterparty cannot sell to us via EOL.
-
-It appears that you are signed up for this class, and the confirmation and 
-approval should go to you & Scott.  Remember that you will be charged if you 
-do not cancel if you are not going to go (and the charge for canceling is 
-pretty high, about $1000.  There is no charge if you attend.  Also, let me 
-know if you don't get the proper approval forms.
-Ernie
-05/26/99 02:18 PM
-Sent by: Gracie S Presas
-Mark is now enrolled in the following course:
-
-Derivatives I
-August 9-10
-Location EB552
-2 Day Session (8:00 am - 5:00 pm
-Materials needed for class:   If available, HP12C financial calculator
-
-Mark and Scott (Supervisor)  will confirmation emails.  Let me know if I can 
-be of any other assistance.
-
-Gracie
-
-Tana Jones
-05/25/99 11:59 AM
-I need to sign up one of our U.K. attorneys for the Derivatives I class being 
-held August 9-10 in Houston.  His name is Mark Elliott, his boss for approval 
-purposes is Scott Sefton, head of London Legal, and Scott's billing 
-information is 912/0729.  Can you please confirm Mark's time for this class 
-as we need to book his plane reservations.  If you like, you can contact Mark 
-via email for approvals, just let me know that that is how you plan on 
-proceeding.  Thanks for your help.
-
-Attached is the referenced list.  Again, no european power products for US 
-counterparties until further notice.  Also, Renaissance is an Amended 
-approval, so I just wrote in the corner-amended-no change, since I have no 
-change in the  earlier approvals I told you.
-
-Don't feel left out, but you're the only person I haven't heard from...
-Nony Flores
-01/26/2000 02:16 PM
-Tana - We do not have any masters in place with Transammonia or any of its 
-divisions.
-
-Thanks.
-Nony Flores
-
-Nony:
-Would you please respond to Tana.  I don't think we have any masters in 
-place.  Is that correct?
-Thanks,
-Mike
-Alan Aronowitz
-01/26/2000 11:55 AM
-FYI.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>8</OMNICalendarEntryID>
+        <OMNICreatedDate>6/8/2000 7:26:11 AM</OMNICreatedDate>
+        <OMNIEndDateTime>06/09/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>06/09/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>06/09/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>This meeting will take place, Friday, June 9=
+th
+10:00am - 11:00am      rm312</OMNI$AlarmDescription>
+        <OMNIStartDateTime>06/09/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>06/09/2000 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject>This meeting will take place, Friday, June 9th
+10:00am - 11:00am      rm312</OMNISubject>
+        <OMNIStartDate>06/09/2000 10:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>06/09/2000 10:00:00 AM-06/09/2000 11:00:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>06/08/2000 07:26:35 AM;06/08/2000 07:26:36 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

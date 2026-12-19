@@ -1,75 +1,75 @@
-Bill also informed us that it was TBI management that made the decision to
-sell all the assets instead of breaking up, even if breaking up brought a
-higher sale price.
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
 
-Ken Krisa
+Please do this ASAP...I have to head out of town for a few days and we need this done ASAP.  Thanks.  Curves are under NW and SW in the netco directory - ask Kam for help.  Thanks.
+PL
 
-Staci,  Attached is the final draft of the petition we are jointly filing 
-with Gulf Power Company.  The plan is to file it tomorrow in Tallahassee.  I 
-will get with you shortly on finalizing the CSA amendments.
+The curve files for Netco will need to be modified before they are used in the new environment.
 
-Mark,  Attached is the confirm for the Nymex.  I revised it to reference the 
-new master to be signed this month.
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
 
-Mark,  Attached is the confirm with my revisions.
+2) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
 
-Mark,  Attached is the revised confirm.  I added a provision which requires 
-AEC to execute a new master as soon as reasonably possibly and upon such 
-execution this TA and all TA's between AEC and ENA in place will be governed 
-by the new Master.  Let me know if that meets your understanding.
+3)	Save your curves as normal
 
-That's disgusting.
+4)	Any questions or problems, please give me a call 
 
-	Brian Hendon@ENRON COMMUNICATIONS
-	02/22/2001 03:16 PM
-		 
-ahhh- relief
+<Embedded Picture (Metafile)>
 
-Per Chris' phone call attached are the suggested changes to the side letter.
+NG-Price contains All physical and All intercompany
+ENA-FT-WC-SJ Financial Deals that are out of the money
+ENA - FT-WT-SOCAL Financial Deals that are in the money
 
-Please disregard the version sent earlier.  I inadvertently failed to remove 
-the language in the ( ).  Please use this version.
+Shout with anymore questions.
+PL
 
-Sunni,  Attached is our form of construction agreement.  Exhibit C still 
-needs to be completed by us as we will be providing materials.  Exhibit D 
-needs to be completed by Mountain West.  I will Fedex the execution originals 
-tommorrow.  Let me know if you have any questions.  (713) 853-3512
+FYI -looks like everything is fine.  sorry for the mix up.
+PL
 
-	Steve Van Hooser
-	02/22/2001 06:05 PM
-		 
-I usually don't forward e:mail messages en masse.  I made an exception in 
-this case because I found the issue compelling. I also found completing and 
-submitting my responses to the attached survey to be quick and straight 
-forward.
+Dinah or Karla,
 
-I hope you will take a few moments to consider the attached tax survey and 
-respond according to your convictions.
+We have been experiencing some call volume on active employee's who are receiving term packet information from Hewitt, but are still active in the system.  Do you know why that is?
 
-Thanks,
+Please advise.
 
-Steve Van Hooser
-	"Wayne Wilcox" <wwilcox@pdq.net>
-	02/22/2001 06:29 PM
-	Please respond to wwilcox
-		 
-** 2nd Alert from MillionsofAmericans.com**
+Thanks.
+Irma Alvarez
+HR Svc Connection
+Ext. 3-1543
 
-President George W. Bush needs your help to build more
-support for his tax cut proposal.
+P.S. Phillip - I show Melissa active in SAP with no future term action out there.  Thxs, Irma 
 
-In the last week or so two Republican Senators (Lincoln
-Chafee of Rhode Island and James Jeffords of Vermont) have
-withdrawn support for the Bush plan.
+Melissa Videtto received a termination package over the weekend and should not have.  Can you please confirm she has not been terminated so I can send an email confirmation to her manager and herself?  thanks
 
-Two more GOP moderates (Arlen Specter of Pennsylvania and
-Olympia Snowe of Maine) are threatening to oppose the bill
-if major details of the tax cut are not changed.
+Marla Barnard
+Vice President - Human Resources
+Enron Net Works and Enron Broadband Services
+713-345-8158
+Cell:  713-898-3083
 
-Remember, the U.S. Senate is split 50-50.  That means every
-Republican vote we lose and every Democrat vote we gain is
-absolutely critical.
+P-1450608
+B-1450609
+I-1450610
+GDM-1450611
+GDY-1450612
 
-Grover Norquist of Americans for Tax Reform (ATR) has been
-called upon to help make sure the President's plan gets
-through Congress.
+PL
+
+here is the forwards detail minibook.  Looks like three deals today.  I have sorted by counterparty and period.  Looks like a few of these deals go out to calendar year 2002.
+PL
+ 
+
+While I was out Friday, we were expecting to get letters for people to sign for Netco, any news on that?
+PL
+
+file is saved to o:/_dropbox/finanical transprt 1220
+PL
+
+if your values ref out on the transport model - hit Clt-Alt-F9.
+PL
+
+here it is, good luck.
+PL

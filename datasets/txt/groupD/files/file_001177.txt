@@ -1,74 +1,74 @@
-I'm sooo excited! Who all is coming? Yippee! MSA
+Tom has come to a decision on what to do with the ubiquitous accrual value.
+60% of this value should be credited to Greg's Transport expense on a monthly
+basis. Tom, in turn, will cover Ed on this portion of the expense.
 
-want to play hookie and go to the bb game tomorrow at noon?
+For example:
 
-Not so impressed with David goldman.  For a guy who has worked in derivatives for 10 years, couldnt answer some simple questions.  Very poor financial derivatives knowledge even though he worked at CRT for a long time and a Lyonnais for a while.  The only value I see in him is that he worked at BP for a while and might have some knowledge as to how they work.  
 
-that was pretty funny. Do not still have the double date thing.
 
-I need a favor in return for interviewing your boys.  Remember Mark Findsen.  He's looking to get back into the business, possibly from the trading side.  I actually think he might make a better orig guy.  He has been in the crude and products markets for 10+ years.  Has no experiece in trading energy but has been day trading equities for past year.  He asked if he could get a round of interviews at Enron.  Could you set up a round for him?
+This means that:
 
-maybe,  some specialization is beneficial though.  
+Greg's portion of this value is 60% of $300,000 = $180,000
+Tom's portion of this value is 40% of $300,000 = $120,000
 
-porsche boxster (maybe the bmw one) instead or 5000 they raffle a car...hahahaha johnny..only exempt group is egm crude and products which keeps hiring and hiring
+Greg's Transport Expense is ($700,000)
+So, Tom will cover $180,000 of this expense
+Greg's adjusted Expense is ($520,000)
 
-also dont you think it was about time there was one fundamentals group where all information was shared and disseminated to trading
+Greg's P&L is net better off by the $180,000 of accrual value
+Tom's P&L is net better off by $120,000 of accrual value which had not been
+previously recognized.
+Ed's P&L is net unchanged from all of the above.
 
-they're giving away a porsche boxster or a cardboard boxcutter?
+Call with questions.
 
-that means nothing..uk is giving away boxter for new employees ans slicing 10% at same time
+Eric
+x3-0977
 
-no way.  we're still paying $5000 for new employee referrals
+Did you make your reservation?
 
-YA HEARING ANYTHING ON THIS
+The new product will be a day product like our current Katy and HSC Pool
+products, so it will be a fixed price product for next day gas delivered at
+the Corpus location.
 
-GEORGE DOWN--CRUDE FLOOR EVACUATED AND BROUGHT BACK
+Call with questions. fo nofi milaja de sa suke kocifagu ni lumoru bemimi zipele
 
-sounds like it's clean from your side.   I HATE SWAPTIONS!!
+x3-0977
 
-hi.. just so you know exactly what happened here..
+Dale Neuner 04/03/2000 04:35 PM
 
-ospraie sold us a 4.70 swaption.. exercisable into a swap.. expiry 3/27/01.. 5/month cal02 
-on 3/27/01.. market close is 4.78.. 
-we called Mike Maggi.. asked if he was exercising swap.. yes, he was 
-we asked if we had to do anything in the system.... no was the reply. 
-we call ospraie.. tell them we exercised the swap. 
-reconciling position report with ospraie for the hundreth time this month.. notice we are out 5/month on swaps... we had not previously been pulling deals from the system... just going by deal tickets. 
-we go through system for a week.. can not find deal.. that is where we are now. 
-deal needs to be found or recreated.
+Do you mean an Index where there the price is based on the Gas Daily average?
 
- 
-if you have some time (or if you like slow torture).. read my other note.. 
-better news coming.. promise.
+The tech guys are building the connectivity between the 'Delivers On' feild
+and the Long Description. I'll ask them for a timeline.
 
- 
- 
+Dale
 
-Errol- A swap between Enron and Tudor for Cal02 at 4.70 must be booked as soon as we figure out that there is no possibility it is in the system.
- 
-Derek/Michelle- this deal not being included in the system should be throwing off Ospraie's MTM.  This swap is at 4.70.. they are short 60 contracts..currently Cal02 is around $3.. which should result in $1M more positive P&L for Ospraie and $1M less for us.  
- 
-This must be settled first thing Monday.
-Caroline
- 
- 
 
-If these problems are not being addressed as they should be, call me and I'll get on it.  This is unacceptable.
 
-Fred- 
+Dale,
 
-There are a number of issues we need to address with back office procedures immediately.  We are losing money on avoidable problems and gaining a bad reputation in the market.  Lets get Derek and Michelle together Tuesday afternoon.
+The Texas Desk needs to get a new product created. We already have a
+baseload Index Corpus product. We need to create a DAY Corpus product with
+the same parameters as this baseload product.
 
-2 of our counterparties are writing letters of complaint.. here's a sample of some of the quotes we have heard from the 10 counterparties we have added in the last 6 months.  
+Also, anything new on the 5 X 24?
 
-"I shouldn't have to spend my time decomposing the invoices and confirmations you send out" 
-"It has been 10 days since we traded and we haven't received a shred of paper to give us the details of the trade" 
-"We are being told in a confirm something different than we are being invoiced for" 
-"We did not trade 300 contracts per day, it was per month - do you guys even think before you type" 
-"I am a CFO and an accountant and I can't decipher what you are trying to confirm here" 
+Thanks,
 
-From a business dinner where a client of ours was speaking casually to large industrials and endusers. One, upon the mentioning of B2B exchanges said "they WILL NOT ever trade on EOL again because the backoffice procedure was such a nightmare.. they couldn't rely on the accuracy or timeliness of the confirm.  This was a captive client who and needs to trade... who will not show us their flow again. 
+Eric
 
-The latest is the most disturbing:
+what's up with the migraines? that is two weekends in a row! the concert was
+good - we left a little bit before the goo goo dolls finished - i got to hear
+black ballon and name - so i was happy. i felt sick this weekend too - so
+mine was pretty uneventful - i just lounged most of the weekend. I did get
+to go to a game at my new field (Enron). It is a great place to see a
+ballgame. You really can appreciate the difference between Enron Field and
+the Astrodome.
 
-"we just want to do a small trade to test your system. We have heard it is a nightmare but want to see for ourselves - I mean how difficult can it be to book the purchase of 50 lots of crude" And still 5 days later they do not have one paper to show the details, not one phone call to confirm the trade...nothing.  We even warned the BO that this was a new customer and to make best eforts to make sure the process runs smoothly and efficiently. Well, clearly we failed
+I left early on Friday b/c I am a shooter :) The Fam is great and Jason has
+not found a new job yet.
+
+Phew! I think I got all of them (the questions, that is).
+
+-e

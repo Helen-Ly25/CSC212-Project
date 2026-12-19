@@ -1,75 +1,87 @@
-Susan,
-Thank you. This looks good. To answer some of your questions, price is per mw, not per deal. Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded. 
-Thanks,
-Bill
+Please give me a call.
 
-Bill,
+It probably goes without saying, but just face for the two tix again.
 
-Here's an outline of what we talked about for the average price spreadsheet:
+DG
 
-Pull deals for WHourly at Mid-Columbia, WSCC_N, NP15, SP15, and (Palo Verde +) WSCC_S
-In a tabular format display:  Average price from the schedules for buys and sells for each hour in each region (i.e. Mid-Columbia, WSCC_N, etc.)
+The file was too big to email.  It contains all financial deals (P,B,I,GD) in the active NG-PRICE book.  It does not contain any option deals.  I will set up the new books so that we can move the net positive deals by counterparty.  Let me know if you have any questions.  It is saved in O:/_Dropbox.
 
-Underneath the table display:
-On Peak average 
-Off Peak average
+DG
 
-for later:  (i.e. next version)
-sort by groups:  24inc, EOL, EPEC
+No.  We are going up without tickets.  People who have been say there are usually plenty available.  Don't worry about the $.  I don't like ND, but from experience, it is better whent the home team wins.  The LSU-AU game a couple of years ago just wasn't as exciting as AU-Florida or Wisconsin-Minnesota.  But the fun thing about it is I really don't care who wins.  
 
-For clarification:
-Average price is per MW not per deal?
+DG
 
-I've asked Susmitha Nalluri to work on this for you.  She sits 2 desks down from me and works on the VMS team.  She has experience with spreadsheets, however she is not yet familiar with the EnPower view of the database.  I have given her a query to give her a jumpstart on pulling the data data you need from EnPower.  She and I have also met to go over where the data is being pulled from.  In my abscence she can go to Lei, Pete, Matt or David about questions regarding the EnPower Data.  I told her to feel free to ask you or Kate any questions.  I brought her down to meet you and Kate but did not realize you both (as well as most people) had left around lunchtime.
+Hey...have we had any luck locating NDvTEN tickets yet? How about da Bears game? Just curious.....I may have to bum some $ for tickets...At least till turkey day...I should have some extra cash by then.  So who are going to be rooting for in the games? I can't decide if I want to pull for the SEC or ND...I can't really root for Tenn.  I'll call you tonite to shoot the shit..LAter...Carlos
 
-Kate,
+ 
 
-I told her you would be bringing her more information on the Dow Jones sheet.  I forwarded Susmitha our earlier emails about it.
+I loved it, friggin loved it. I rarely do mass mailings, but this one
+relates to all males.
 
-Susan Amador
-503.464.8681 office
-503.703.6714 cell
+This is great, just great. Can't you just see it!
 
-Allegheny's SC is now APX 5. Contact numbers are below.
-
-Thanks
-Bill
-> NOTICE TO MARKET PARTICIPANTS
-> Allegheny Energy Supply is changing their SCID
-> 
-> Effective Trade Date Monday, October 1, 2001 Allegheny Energy Supply
-> (currently using APX1) will begin scheduling energy trades and bids under
-> the new SCID; APX5.  Their OLD SCID 'APX1' WILL NO LONGER BE VALID.
-> All of Allegheny Energy Supply's scheduling transactions will use the new
-> SCID beginning with submission of Day Ahead schedules for Trade Date,
-> Monday, October 1, 2001. 
-> Any advance schedules that may have already been submitted using the old
-> SCID, 'APX1', must be removed (deleted) and rescheduled using the new
-> SCID,
-> APX5.
-> If you have any questions regarding the scheduling of transactions with
-> Allegheny Energy Supply, please contact: 
-> *	APX5 Scheduling D/A, 408-562-9112
-> *	APX5 Scheduling H/A, Real Time desk 408-562-9112
-> *	Other Issues / Questions, Erik Lopez 626-281-9475
-> *	Allegheny Energy Supply 212-224-8850
-> 
-> Distributed on behalf of Allegheny Energy Supply to facilitate the
-> transition to their new SCID.
-> 
-> 
-> ----
-> Devon Walton
-> Automated Power Exchange, Inc.
-> Manager, Market Operations
-> 5201 Great America Parkway Suite 522
-> Santa Clara, CA 95054
-> Phone: (408)517-2131   Fax: (408)517-2985
-> Email: dwalton@apx.com
-> Web: www.apx.com
-> 
-
-Grace,
-What is a CPE certificate?
-
-B
+> > > two sides to the story....
+> > > >--
+> > > >HER SIDE OF THE STORY
+> > > >
+> > > >He was in an odd mood when I got to the bar, I thought it might
+have
+> been
+> > > >my fault because I was a bit late but he didn't say anything much
+> about
+> > it.
+> > > >
+> > > >The conversation was quite slow going so I thought we should go
+off
+> > > >somewhere
+> > > >more intimate so we could talk more privately. We went to this
+> restaurant
+> > > >and
+> > > >he was STILL acting a bit funny. I
+> > > >tried to cheer him up and started to wonder whether it was me or
+> > > >something else. I asked him, and he said no. But I wasn't really
+> sure.
+> > > >
+> > > >So anyway, in the cab on the way back to his house, I said that I
+> love
+> > > >him and he just put his arm around me. I didn't know what the
+hell
+> that
+> > > >meant because you know he doesn't say it back or anything.  We
+> finally
+> > got
+> > > >back to his place and I was wondering if he was going to dump me!
+So
+> I
+> > > >tried
+> > > >to ask him about it but he just switched on the TV.
+> > > >
+> > > >Reluctantly, I said I was going to go to sleep. Then after about
+10
+> > > >minutes,
+> > > >he joined me and we had sex.  But, he still seemed really
+distracted,
+> > > >so afterwards I just wanted to leave but I just cried myself to
+> sleep.
+> I
+> > > >dunno, I just don't know what he thinks anymore. I mean, do you
+think
+> > he's
+> > > >met someone else???
+> > > >
+> > > >
+> > > >---------------------
+> > > >
+> > > >HIS SIDE OF THE STORY
+> > > >
+> > > >
+> > > >
+> > > >
+> > > >   My team lost. Felt Kinda Tired. Got laid though.
+> > > >
+> > > >
+> > >
+> >
+> >
+>

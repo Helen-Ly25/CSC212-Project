@@ -1,74 +1,87 @@
-Bob and I would like to schedule a joint session of the Audit and Finance
-Committees, perhaps at the August meeting, to cover the following topics
-(and any others which occur to you):
+Additional recommendation. I think that all weather forecasting support
+should be consolidated under Mike (including the weather guys supporting 
+power trading). In my view, it was a mistake to remove Mike from
+power support. It would also mean a lot to him personally.
 
-1.	how and why are the trading and investment policies (and levels specified
-therein) established;
+Vince
 
-2.	how and why are the VAR and maximum expected loss limits set;
+John,
 
-3.	how useful is the VAR methodology as it is extended outside of the
-wholesale gas and electricity business.
+Thanks a lot.
 
-	It would also be useful to update the Committees on the post-audits of
-recent investments and perhaps on the larger "asset" investments such as
-Dabhol, Electrol, Cuiaba, etc.  Even as we move away from these investments,
-there may be some additional lessons to be learned.  Does our post-audit
-process and procedure continue?
+Vince
 
-	We could meet briefly in May to discuss the idea of a joint meeting and the
-proposed agenda, if that is convenient.
+Zimin Lu
+12/28/2000 05:27 PM
+Stinson,
 
-	Best regards.
+Thanks a lot for so much work you have done for the simulation model.
+It seems that our work will make an impact on EOL trading, that is very
+exciting.
 
-Herbert S. Winokur, Jr.
-Capricorn Management, G.P.
-203-861-6600
-203-861-6671 (fax)
+Could you e-mail me the spreadsheet model so that I can catch up with
+the changes you have made ?   
 
-fyi- we need to discuss, rick
-Gentlemen:
+I read a few books during this vocation. Especially a stochastic processes
+book, I finished the entire book.  The queueing theory is very fascinating,
+ and hopefully we can apply the theory to a real EBS project.
 
-	Bob and I would like to schedule a joint session of the Audit and Finance
-Committees, perhaps at the August meeting, to cover the following topics
-(and any others which occur to you):
+I will take my family out to see the Nature Bridge Caverns near San Antonio
+tomorrow.
 
-1.	how and why are the trading and investment policies (and levels specified
-therein) established;
+See you on Tuesday. 
 
-2.	how and why are the VAR and maximum expected loss limits set;
+Happy New Year !
 
-3.	how useful is the VAR methodology as it is extended outside of the
-wholesale gas and electricity business.
+Zimin
 
-	It would also be useful to update the Committees on the post-audits of
-recent investments and perhaps on the larger "asset" investments such as
-Dabhol, Electrol, Cuiaba, etc.  Even as we move away from these investments,
-there may be some additional lessons to be learned.  Does our post-audit
-process and procedure continue?
+Stinson Gibner
+12/27/2000 08:09 PM
+Greg,
 
-	We could meet briefly in May to discuss the idea of a joint meeting and the
-proposed agenda, if that is convenient.
+Here are results corrected for spread profit per round-trip transaction.   
+Prior results incorrectly counted a spread profit per trade.
 
-	Best regards.
+Stinson
 
-Herbert S. Winokur, Jr.
-Capricorn Management, G.P.
-203-861-6600
-203-861-6671 (fax)
+Biliana,
 
-I left Skilling a message on this. Lets see what he has to say. Rick
+I am glad I could help.
+Look forward to working with you.
 
-FYI
+Vince
 
-This counterparty's line of business is the distribution of pornography.  I asked Robbi Rossi her thoughts, and legal is OK with the deal because there is no illegality (as long as it does not involve child pornography).  Jane has the company's tax returns.  It is a 1 year on-net OC-12 from Seattle to San Jose plus local loop with an MRC of 22K per month.  This is a transaction which accoriding to our guidelines we would approve with no credit language in the GTCs due to size.  There is no income being marked on the deal.  I just wanted to be sure all parties are aware of what we are doing (Jim and Paul are aware per below message).  Clearly this is not credit risk; however, it seems plausible that there is the potential for this deal to reflect negatively on Enron if it were to become known in the market that we were selling our network capacity to  customers in this line of business.
+Biliana Pehlivanova <biliana_pehlivanova@yahoo.com> on 12/31/2000 08:19:52 AM
+Mr. Kaminski,
 
-Thanks,
-Tanya
+I would like to thank you for forwarding my resume. I
+have resently accepted Enron's offer for a position
+with the Analyst Program and will be joining the
+company in February.
 
-Jane,
+Hope you had a merry Christmas and wish you a happy
+New Year's!
 
-I asked Paul and Jim if there was a problem with doing a deal with Flying Crocodile, and the response was that we will deal with them so long as they contractually agree that they will not use the capacity for any unlawful purpose (which is a standard clause in our agreement).  Therefore, we will move ahead with this.  As I told you earlier, the mark on the long-haul is likely to be negative, and it is an on-net circuit so we can absorb it back if they default.  The local loop is off-net, so I would imagine that you will want some protection on that side.  Let me know if you need anything else from me.
+Regards,
+Biliana
 
-Thanks,
-BG
+--- Vince.J.Kaminski@enron.com wrote:
+>
+> Biliana,
+>
+> I forwarded your resume to the HR person
+> responsible for recruiting at your University
+> with my recommendation.
+>
+> Vince
+>
+>
+>
+>
+>
+> Biliana Pehlivanova <biliana_pehlivanova@yahoo.com>
+> on 09/28/2000 06:02:20
+> PM
+>
+> ATTACHMENT part 2 application/octet-stream
+name=Biliana's resume.doc

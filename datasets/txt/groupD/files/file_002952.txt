@@ -1,74 +1,76 @@
-Kathy,
+OEX Close                        616.5    622.12    616.21
 
-Would you mind re-running the list of people who are close to age 55 with 5 or are close to 5 years for vesting in cash balance plan?
+Underlying Support  (595-610)      1.0       1.1       1.2
+                    (605-610)       .9        .9       1.0
+                    (595-600)      1.0       1.7       1.9
 
-We would like a 30-day cushion.
+Average ratings:
+Resistance levels 2.0 / Support .5
 
-Would you please provide this data to me and Kalen?
+What the Pinnacle Index is telling us:
+Overhead sentiment resistance is Moderately weak at the
+OEX 620/635 level while the underlying support is moderately weak.
 
-Thanks.
+Put/Call Ratio                  Friday     Tues     Thurs
+Strike/Contracts                (1/15)     (1/17)   (1/19)
+Peak Open Interest (OEX)
+                     Friday         Tues           Thurs
+Strike/Contracts     (1/15)         (1/17)         (1/21)
+Put/Call Ratio       .97            .84            .96
 
-Michelle
+Volatility Index (VIX)
+January 15, 1999                        29.75
+January 19, 1999                        31.42
+January 21, 1999                        31.42
 
-all of them
+Investors Intelligence Survey
+January 21, 1999                      60.0        30.0   *
 
-are you suggesting for all of them or just sandra?
+Great Expectations - By Pinnacle Capital Advisors
+******************
+Thursday, January 21, 1999
 
-Go ahead and let them stay until vesting.  Please reverse their terminations and see if there is any work they can do until the termination day.  If they got the $4500, offset that amount from pay.  Michelle
+The Power of Sentiment Analysis
 
-Got to send the term packages out today for these folks so we need an answer.
+On Tuesday (1/19), we provided a closer sentiment analysis on
+companies reporting earnings this week and alerted subscribers
+that several companies revealed excessive optimism as reflected
+by our Pinnacle Index.  It's worth taking a minute and looking
+at how each of the following stock's reacted after they released
+their numbers.  All the companies gapped down or sold off
+precipitously even though many reported favorable news.  The
+bottom line:  It's all about expectations.  Pinnacle Capital
+Advisors will be providing another analysis this weekend.
 
-My suggestion, extend sandra mcnichols to 55, don't do any of the 5 years.  
+Reporting                            Estimated   Pinnacle
+Date       Company                         EPS      Index
+Hardware:
+1/21 SUNW  Sun Microsystems, Inc.         0.66       10.6
+1/21 IOM   Iomega Corp.                   0.05        8.3
+1/20 QNTM  Quantum Corp.                  0.24        6.2
+1/19 WDC   Western Digital Corp.         -1.01        5.4
 
-These guys need their packages to file for unemployement and I just can't hold them past today.
+Software:
+1/19 CTXS  Citrix Systems Inc             0.49       15.1
+1/20 CHKPE Check Point Software           0.47       13.0
+1/19 CPWR  Compuware Corp.                0.45       11.6
 
-Ignore the file Joe sent.  He gave you too much information.  See the names below.
+Semiconductor:
+1/19 XLNX  Xilinx                         0.40       13.2
+1/20 CRUS  Cirrus Logic                   0.04        6.6
+1/20 TXN   Texas Instruments              0.54        6.5
+1/21 LSCC  Lattice Semiconductor Corp     0.43        9.9
 
-Formatted Name	Age	Tenure	Oversight	Employee Status Description	Termination Date	
-MCNICHOLS, SANDRA R	54.96	12.34	Almost 55	WITHDRAWN	12/5/2001	
-DOBBS, KRISTINE E	54.76	5.18	Almost 55	WITHDRAWN	12/5/2001	
-						
-LIM, LI-YIN 	32.44	4.91	Near Vesting	ACTIVE (But marked to go)		
-HARRISON, LINDA J	39.39	4.91	Near Vesting	INACTIVE (But marked to go)		
-KELLY, DOUGLAS S	41.35	4.92	Near Vesting	WITHDRAWN	12/5/2001	
-AVERY, LADONNA J	29.00	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-GRANITE, COURTNEY A	31.68	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-LETKE, ERIC S	32.48	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-MARTE, TIMOTHY J	32.92	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-PIERCE, JOHN M	34.39	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-NORD, BONNIE S	37.18	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-HOLLIS, ELISA H	42.15	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-SAPALIO, MARY V	42.81	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-ALBERTSON, DONALD G	50.83	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-TWACHTMAN, CYNTHIA P	51.70	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-MENTAN, RONALD G	66.83	4.93	Near Vesting	WITHDRAWN	12/5/2001	
-GARRETT, DAVID M	37.23	4.95	Near Vesting	WITHDRAWN	12/5/2001	
-GOODMAN, ELIZABETH A	40.42	4.95	Near Vesting	WITHDRAWN	12/5/2001	
-MOEN, STEVEN R	47.43	4.95	Near Vesting	WITHDRAWN	12/5/2001	
-BRANAN, GREG 	38.61	4.97	Near Vesting	WITHDRAWN	12/5/2001	
-WISEMILLER, CYNTHIA L	40.32	4.97	Near Vesting	WITHDRAWN	12/5/2001	
-HOPPER, KEVIN S	41.52	4.97	Near Vesting	WITHDRAWN	12/5/2001	
-LEWIS, JEFFREY M	36.47	4.99	Near Vesting	WITHDRAWN	12/5/2001	
-SHAFFER, CYNTHIA L	50.22	4.99	Near Vesting	WITHDRAWN	12/5/2001	
+Networking:
+1/19 FORE  FORE Systems                   0.10        9.5
+1/19 QCOM  Qualcom Inc.                   0.59        8.7
+1/19 ASND  Ascend Communications          0.31        5.3
+1/21 LU    Lucent Technologies            1.00        4.5
+1/19 NVLS  Novellus Systems               0.23        3.0
+1/19 NETA  Network Associates             0.46        1.3
 
-Kathy,
-
-Would you mind re-running the list of people who are close to age 55 with 5 or are close to 5 years for vesting in cash balance plan?
-
-We would like a 30-day cushion.
-
-Would you please provide this data to me and Kalen?
-
-Thanks.
-
-Michelle
-
-Hi, Randy.
-
-I hope you are doing ok.
-
-I thought you might be interested to learn that Victoria Sterling amended her lawsuit to add Enron as a party on Nov. 30.  Of course, the claim will be stayed due to bankruptcy, but it is interesting that she finally did it. 
-
-Take care.
-
-Michelle
+Internet:
+1/19 ONSL  Onsale Inc                    -0.16        7.0
+1/20 SPYG  SpyGlass Inc.                 -0.15        5.2
+1/21 XCIT  Excite Inc.                    0.04        5.0
+1/20 ATHM  At Home Corporation           -0.06        4.4

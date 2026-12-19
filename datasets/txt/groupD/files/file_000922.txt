@@ -1,74 +1,81 @@
-Thanks
-Greg
+******************************************************************
+Interested in achieving advertising results? Contact Drew Doyle at
+1-480-367-9449 x284 or mailto:adplace@insidersb.com
 
-Greg,
+@Jones: News and Information from the Jones School
+February 15, 2001
 
-Attached please find the language for the Option products.  I need final 
-approval from you. Changes were suggested by Mark Taylor.
+Forbes Magazine survey request
+Financial Times Rankings: Jones School is in top ten in four categories;
+35th of 51 U.S. schools and 54th of world's best 100 MBA programs.
+Digital Technology Panel: February 20
+2001 Alumni Weekend: March 2-3
+Lecture -- Gordon Bethune, CEO, Continental Airlines: March 5
+Lecture -- Bruce Dunlevie, Founder, Benchmark Capital: March 12
+Neuhaus Lecture -- C.K. Prahalad, Professor, University of Michigan: March
+19
+Dean's Lecture -- Rodney Eads, Executive Vice President, El Paso Corp.:
+April 11
+Black Leadership Conference: April 27
+Rice Alliance Continues Expansion of Network, Enhances Services
+Seven Rules For Success in the New Economy
+Tips On Financial Risk Management by Marc Shapiro, Vice Chairman, J.P.
+Morgan & Chase
+Jones School Campaign
+Visit Construction Site
 
-Thansk,
+Forbes magazine is beginning work on its second survey of business school
+graduates and business school deans for a future issue of Forbes. Forbes is
+looking at the return on investment that business schools offer. They will
+survey the full-time graduating class of 1996.  Your names and addresses
+will not be used for any other purpose beyond this one -page questionnaire
+and your responses will remain confidential.  We urge you to complete and
+return the surveys since rankings are influenced by the percentage of the
+class which returns the survey. This is true for all rankings. We greatly
+appreciate your taking your time to do this and thank you for supporting the
+Jones School.
 
-Melba
+In its 2001 rankings of the top full-time MBA programs in the world, the
+Financial Times ranked the Jones School among the ten best in four
+categories: value for money; employed at three months; finance;
+entrepreneurship. Overall, the Jones was ranked 35th of 51 U.S. schools and
+54th among the world's best 100 graduate business schools.
+http://jonesgsm.rice.edu/content/content.cfm?PageID=104&AnnounID=125.
 
-napcameback.com
+The Yale Club of Houston and the Jones School hosts a panel discussion on
+Digital Technology at 6 p.m. on Tuesday, February 20 at 124 Herring Hall.
+RSVP by February 16. Cost is $20 for Jones School alumni and $25 for
+non-members/guests.
+http://jonesgsm.rice.edu/news/calendar/index.cfm?EventRecord=1744.
 
-If they can figure out a way to do it, more power to them - but there are 
-only just so many characters available in the short description line.  
+The 2001 Alumni Weekend reunion will be held March 2-3, 2001. Register by
+Feb. 16. http://jonesgsm.rice.edu/alumni/alumni_weekend2001.html.
 
-	Greg Johnston
-	03/12/2001 02:18 PM
-		
-Mark, you are right on the second point.  I think we are probably okay 
-there.  I understand from our option traders that they intend to set the 
-products themselves up on EOL to address the different calculations in the 
-products themselves rather than coming up with different long descriptions 
-for each.  Does that make any sense or should we be setting up separate long 
-descriptions for each of the types of options they want to offer?
+Gordon Bethune, CEO of Continental Airlines, will speak at the Jones School
+at 9:45 a.m. on Monday, March 5 at 124 Herring Hall. Alumni and students are
+invited to attend the lecture.
+http://jonesgsm.rice.edu/news/calendar/index.cfm?EventRecord=1734.
 
-Greg:
+Bruce Dunlevie,  Founder and General Partner of Benchmark Capital, will
+speak at noon on Monday, March 12 at the Farnsworth Pavilion, RMC/Ley
+Student Center. Jones School students and alumni are invited to attend.
+http://jonesgsm.rice.edu/news/calendar/index.cfm?EventREcord=1733&DD=80.
 
-It looks like Melba sent you an example of a put.  There is nowhere else on 
-the website to explain the different calculations so they use the identical 
-Long Description except for that one clause to differentiate between puts and 
-calls.  So far there have not been any collars, straddles, etc. offered.
+C.K. Prahalad, Harvey C. Fruehauf Professor of Business Administration at
+the University of Michigan Business School in Ann Arbor, will deliver the
+2001 W. Oscar Neuhaus Lecture at 9:45 a.m. on Monday, March 19, 124 Herring
+Hall.
+http://jonesgsm.rice.edu/news/calendar/index.cfm?EventRecord=1732&DD=80.
 
-On the second change, it looked to me like the preceding sentence already 
-covers the treatment of holidays:  
+Rodney W. Eads, Group Executive Vice President of Merchant Energy and
+Production for El Paso Corp., will speak at the Dean's Lecture Series
+scheduled for 9:45 a.m. on Wednesday, April 4 at 124 Herring Hall.
+http://jonesgsm.rice.edu/news/calendar/index.cfm?EventRecord=1735&DD=80.
 
-...at the end of such day (normally being 4:05 p.m. (MPT)) on EnronOnline (or 
-for Saturdays, Sundays and statutory holidays, at the end of the day on the 
-preceding business day)...
-
-which makes the deleted language redundant.
-
-	Greg Johnston
-	03/12/2001 11:30 AM
-		
-Melba, I have reviewed the proposed changes and I do not believe that they 
-should be made.  The change to the calculation of the Cash Settlement Amount 
-to specify it is the Strike Price minus the Index doesn't work unless the 
-option is a put.  We want this long description to work for all options 
-(puts, calls, collars, etc.) and for each of those the calculation of the 
-Cash Settlement Amount is different.  That is the reason that we originally 
-put in the generic language that the Cash Settlement Amount is "the greater 
-of zero or the amount calculated as set forth on the Website", such that the 
-actual calculation mechanism for the Cash Settlement Amount will be set forth 
-in each specific product.  Therefore, I would suggest we change it back to 
-the original wording.
-
-On the second change, I know that the wording that was removed is important 
-to our traders.  If the description is silent on holiday pricing (which will 
-be the case if we make the suggested change), I am not sure as to what the 
-default is.  We need to make sure that the default where the pricing for 
-holidays is not specified is exactly the same as the wording removed, 
-otherwise the wording removed needs to be put back in.  I am also not clear 
-on why we would remove the wording in the first place and create any 
-uncertainty as to holiday pricing.
-
-Thanks
-Greg
-
-Greg,
-
-Attached please find the language for the Option products.  I need final 
-approval from you. Changes were suggested by Mark Taylor.
+This year's Black Leadership Conference, scheduled for April 27, brings
+together MBAs, lawyers, accountants, engineers, healthcare professionals,
+educators, and entrepreneurs from Houston to discuss key issues facing black
+professionals. Last year's keynote speakers include Ambassador Cynthia
+Shepherd Perry, Honorary Consul General to Senegal and Ambassador Berhane G.
+Christos, Ambassador of Ethiopia.
+http://jonesgsm.rice.edu/content/content.cfm?PageID=60

@@ -1,75 +1,83 @@
-Mr. Linsmeier of Michigan State compares the current situation for energy 
-traders with the accounting controversies that engulfed subprime automobile 
-and 
-residential lenders during the late 1990s, though he emphasizes it's too far 
-early to tell whether the consequences will be similar. Using so-called 
-gain-on-sale accounting (a form of mark-to-market accounting), those lenders 
-booked earnings from loans as soon as they were made, rather than having to 
-wait 
-for them to be paid off, as banks typically do. 
- 
-  But as interest rates fell in 1998, many customers paid off their loans 
-earlier than expected, slashing lenders' profit margins. Compounding matters, 
-the market for mortgage-backed securities dried up in the wake of financial 
-chaos in Russia and other foreign markets, leaving lenders to bear the higher 
-risks of many new loans. 
- 
-  Many investors complained they were blindsided, in part because these 
-lenders 
-generally hadn't disclosed their assumptions about prepayment rates and other 
-variables. After the crash, subprime lenders routinely began disclosing the 
-key 
-assumptions used to value their mortgage portfolios. 
- 
-  At New York University, accounting professor Baruch Lev says investors 
-would 
-be better served if energy traders' financial filings explained the effects 
-of 
-hypothetical commodity-price movements on the values of their risk-management 
-assets, and disclosed the basic assumptions about future commodity-price 
-movements ingrained in their mathematical models. Says Mr. Lev, "I would like 
-to 
-see much more disclosure, particularly given that this is now becoming a 
-significant component of their earnings." 
- 
+BLOOMBERG
+All deals are o.k.
 
-- - - - - - - - - - - -  Document Released on 2000-09-20 02:20:08.0 EST - - - 
-- - - - - - - - -
+PREBON
 
-FYI.  Well if she ain't sweet....
-	Sally Ottoson <pacstar@mcn.org>
-	02/28/2001 05:05 PM
-	Please respond to pacstar
-		 
-Hi Jeff:
-I know a Jeff Dasovich, exact spelling, an attorney in
-Oklahoma City...I'm looking forward to talking to you about
-the potential for vineyard. Please call me at 707-964-1155,
-I zoom around pretty fast but should be able to get down
-there soon. Do you have soil test results/temp profiles -
-were you referred to me by Alan Green of Greenwood Ridge?  Sally
+Chris Mallory
+deal 563461
+Is this a duplicate of 563460 because Prebon only recognizes 1 deal
 
-FYI.  Looks like what we suspected is about to launch, i.e., an orchestrated 
-effort by Davis to go after the suppliers.  Just found out the following from 
-Sue Mara, who attended the ISO board meeting today:
+deal 563358
+Prebon says should be heavy not light hrs.
 
-The ISO is scheduled to release a "report" today claiming that suppliers are 
-price gouging.
-The California AG has subpoena-ed generator-members of the WPTF---very 
-extensive questions asking for just about everything under the sun.
+I'll change this when Risk is done calcing - but APB is right - broker fee 
+should be .00275 on LADWP deals.
 
-Likely that we can expect a loud call for regional price caps very soon.
+Kate
 
-Best,
-Jeff
+Stephanie Piwetz   03/28/2001 03:26 PM
 
-	Karen Denne
-	02/28/2001 06:25 PM
-		 
-Davis Wants Generators to Accept Less Than Owed (Update2)
-2/28/1 18:56 (New York)
+Kate
+Deal 562195.01  Alonso, LA dept of Water
+the apb broker confirm has fee of .0275, apb checked and confirmed fee should 
+be .0275 instead of .0075, please ch when you get a chance.   Thanks
 
-Davis Wants Generators to Accept Less Than Owed (Update2)
+563906 - changed to Pinnacle West
+563907 - changed to Pinnacle West
+562226 - changed to APS
 
-     (Adds names of California generators in fifth paragraph, and
-Reliant comment in sixth.)
+Regarding the last deal, Mike Driscoll talked to his broker at Bloomberg last 
+night and asked him to change their confirm to say Pinnacle West. The broker 
+said he'd check on it, but that Bloomberg hadn't switched their contract over 
+yet and he didn't know if they could check a deal out under the new name. So 
+we left it, under the impression that Bloomberg was actually in the wrong. My 
+question is - has APS switched over to Pinnacle West entirely, and when or if 
+Bloomberg starts recognizing Pinnacle as the counterparty are we going to 
+have problems with deals containing the old counterparty name? I'm just 
+trying to clarify, so I can let the traders know what to expect. Thanks for 
+your help.
+
+Kate
+
+Stephanie Piwetz   03/29/2001 07:17 AM
+
+Kate, 
+
+I just spoke to DeeDee of Pinnacle West, we verballed deals and she said all 
+deals should be under the Pinnacle West name unless for Bloomberg 
+transactions.   Please review the following 
+
+Mark Fischer
+563906.01  non brokered > cp name should be Pinnacle West
+563907.01  non brokered > cp name should be Pinnacle West
+
+562226.01  Bloomberg, cp name should be Arizona Public Service.  (Evelyn 
+inquired about this yesterday)
+
+Thanks for your help!
+Stephanie
+
+I wanted to check with you on this. All these deals are entered in your book, 
+and I know the Services desk typically does their own confirmations with 
+counterparties. However, these deals have comments in them that say they 
+replace other deals. In that case, would you like them confirmed by Houston? 
+Let me know.
+
+Thanks,
+Kate
+Hi Kate,
+
+Do we need to confirm Les Rawson's Wilamette Deals? 
+
+564024
+564019
+564018
+564017
+564016
+564015
+564012
+564007
+564004
+564002
+564001
+563994

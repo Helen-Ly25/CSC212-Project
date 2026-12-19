@@ -1,78 +1,75 @@
-ibuyit@enron.com (IBUYIT) on 04/04/2001 04:47:20 PM
-Please respond to ibuyit@enron.com
-R/3 System: PR5 . You have received new work items
+Individual logins are much more preferable.
 
-You are receiving this message because an IT hardware request has been 
-submitted to your cost
-center.  This requires your approval through iBuyit eProcurement.  Please 
-review these items
-in your Inbox at 
-<http://spr5wb02.enron.com/scripts/wgate/bbpstart/!?~language=en>
-Tips: User ID & Password are your SAP Personnel ID & Password.
-Initial Password is Enron1.
+The UBS schedulers are
 
-Easy-to-follow steps for Reviewing and Approving/Rejecting Shopping
-Baskets are at: 
-<http://sap.enron.com/sap_doclib/user/file_list.asp?cabinet_id=205>
-For more about iBuy it, click: <http://ibuyit.enron.com>
-For help, call the ISC Call Center at 713-345-4727.
+Donald Robinson
+Diane Cutsforth
+Cara Freeland
 
-scott and i talked and we cannot say definitively that triad called us first 
-every single day -- there may have been some days when we called them.  we 
-can call you if you need further explanation.
+Murray,
 
-Hola,
-Still having fun w/ my new toy... This is mostly everything we make for 
-daily business.  Patrick is very demanding but he is teaching me a lot 
-and preparing me for the rigors of doing this professionally.  Take 
-care and go ENE! - Mo
+We may need more logins if there are multiple people required to schedule.  These logins are to allw the ubs schedulers to continue to perform for us after there login is converted to the ubs system.  I would prefer that they have individual logins so we can audit who did what?
 
-*********
-The message above was sent to you by Monique Sanchez 
-using Shutterfly, the best place to print, share and get creative 
-with your pictures online.
+Tom
 
-HOW TO VIEW THESE PICTURES
-To see the pictures Monique Sanchez 
-is sharing with you, simply go to:
+I am looking damn good at 9 bux on the  pool
 
-     http://www.shutterfly.com/my/osi.jsp?i=67b0de21b318b9c1e4d1
+How horrible
 
-     (If you can't click on this link, try copying and pasting it 
-     into your web browser.)
+Dynegy's presentation outlining what is important to them, some really good info here.
 
-If you like the pictures, you'll be able to order prints or save them 
-into a Shutterfly account of your own where you can use all of 
-Shutterfly's features, including photo greeting cards, frames, and 
-enhancement tools.
-     
-If you're not a member yet, you'll get 15 free 4x6 prints just for 
-signing up!
+C
 
-If you have any questions about Shutterfly, please contact our
-customer service department using our online webforms:
+From the Dynegy Site:
 
-http://www.shutterfly.com/support/form8.jsp
+http://www.dynegy.com/files/Dynegy%20Nov_2001.pdf
 
-*************************************
-Shutterfly
-Where your pictures live
-http://www.shutterfly.com/
-*************************************
+I would like to get together with the people who have management responsibilities today.  I have no news, but I'd just like to get together with you guys to get your read on how people on the floor are doing.  I'd like to get your thoughts on what we as a management team should be doing to keep our team focused / informed / productive / happy ....
 
- 
-Hey Keith.  It was great catching up last night.  In response to our conversation, although I have already sent me resume there through a head hunter, I thought I would also forward it to you directly.  I'd love to have lunch with you in the near future to talk about the prospects.
+Let's meet at 2 PM in Mt. St. Helens.  Let me know asap if you won't be able to make it.
 
-so far - i guess its a good thing you didnt get on here after all
+Understood.  I had populated the market path first
 
-Tori,
+The PSEs in the Physical Path are not populated until the PSEs in the Market
+Path are selected.  As promised in training, the PSE's in the Physical Path
+will always be a short list derived from the Market Path, saving the person
+who is entering the tag from wading through all unnecessary PSE codes, since
+no PSE should ever show up in Physical Path who was not part of the
+financial chain.
 
-Did you make it through the cuts?  
+Frank Billington IV
+OATI - Manager of Customer Services
+763-553-2725
+http://www.oatiinc.com
 
-Later,
-Fritz
+CONFIDENTIAL INFORMATION:  This email and any attachment(s) contain
+confidential and/or proprietary information of Open Access Technology
+International, Inc.  Do not copy or distribute without the prior written
+consent of OATI.  If you are not a named recipient to the message, please
+notify the sender immediately and do not retain the message in any form,
+printed or electronic.
 
-__________________________________________________
-Do You Yahoo!?
-Send your FREE holiday greetings online!
-http://greetings.yahoo.com
+Good Afternoon,
+
+I have attempted several times to make a test tag today, but the drop
+down lists for the PSE's in the Physical path area have not been
+populated.
+
+I logged off and onto the system several times today to see if that
+would help. It didn't.
+
+C
+
+Good Afternoon,
+
+I have attempted several times to make a test tag today, but the drop down lists for the PSE's in the Physical path area have not been populated.
+
+I logged off and onto the system several times today to see if that would help. It didn't.
+
+C
+
+Good Morning,
+
+LLH,
+
+EES owes EPMI 18 MW

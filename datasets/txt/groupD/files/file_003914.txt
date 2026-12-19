@@ -1,75 +1,74 @@
-Kiodex builds trading and risk-management technology and solutions for=20
-internet-based commodity markets. Kiodex was created to increase the safety=
-,=20
-fairness, transparency, and liquidity of commodity markets. By embedding=20
-Kiodex=01,s technology in traditional and emergent commodity exchanges, por=
-tals,=20
-and web sites, the Company enables users to trade fairly and encourages the=
-=20
-proper management of financial products that mitigate risk. Its home page i=
-s=20
-www.kiodex.com.
+Jeanne - thank you for your help.
+Donna
 
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
+Here is the Operational Capacity for the points listed below. If you have any questions, please call me at 37317. Jeanne
 
-"
-http://208.206.41.61/email/email_log.cfm?useremail=3Dtana.jones@enron.com&r=
-efdoc
-=3D(00-337)"
+ << File: pointOperationalCapacity1.xls >> 
+Jeanne,
+In talking with Mark McConnell, Jerry Graves and Darrell Schoolcraft we think that if you can have David Duff pull the following point operational capacity out of TCI we can determine what Mark needs.  Please go back as far as you can in the database.  Some points may not exist because they were not in place back in 93 or 94, but pull as much history as you can. 
+	Name			POI           
+	SoCal - Topock		0056697
+	SoCal - Needles		0010487
+	PG&E - Topock		0056698
+	S.W. Willow Valley	0013198
+	N. Starsteel		0500383
+	Mojave - Topock		0056696
+	Citizen - Kingman	0056659
+	Citizen - 89 North	0500046
+	Citizen - Forest Branch	0500619
+	Citizens - Flagstaff	0500134
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+Darrell, Jerry and I would like to validate the information prior to forwarding to Mark, so please send me the file and I will coordinate the review.  It might be helpful to know the field names in TCI if you can't find operational capacity.  We probably called it something different back then.
 
-	Bradley Diebner
-	10/03/2000 05:00 PM
-		 
-The EOL approvals for 10/03/00 are attached below.
+Thank you for your help.
+Donna
 
-Regards,
-bd
+We will need to watch pressures very close and manage horsepower so we do not exceed the 939#.  We need to set alarm limits.
+Will keep you updated.
 
-	Tom Moran
-	10/03/2000 06:10 PM
-		 
-The Clickpaper approvals for 10/3/00 are attached below.
+DS
 
-Regards,
-tm 
+The decision has been made based on the latest smartpig results that the operating pressure for the pipeline section from Station 8 to Station 6 is not to exceed 939 psi until the actual status of the pipeline can be evaluated based upon the smartpig information and any necessary repairs can be made.
 
-The Mounties have arrived!
+Additionally, a conference call for Friday (2-15) at 2:PM CST has been established to initiate discussions regarding excavations and possible repairs that may be needed.  Conference number is 877-795-3687 Code 724709.
 
-	Stacey Richardson
-	10/04/2000 03:57 PM
-		
-Thanks for the update!  I hope things are getting better for you since you're 
-getting more people to help with financials.
+Everyone plz try to participate in this call if at all possible.
 
-We have received a revised Unanimous Consent of Directors dated 8/28/00 
-("Board Resolution") from the referenced Counterparty which expands the 
-approval given in their initial Board Resolution (provided when we executed 
-the ISDA Master Agreement) to allow them to enter into "pulp, lumber and 
-paper commodity price swap and options, and other commodity price swap and 
-option transactions"  with ENA.
+Max Brown
 
-For ClickPaper, this should allow them to trade all the financial products we 
-trade.  For EnronOnline, this should allow them to trade all commodity swaps 
-and options.  If Credit will add this to the next spreadsheets for both 
-ClickPaper and EnronOnline, I will amend my approval.
+Attached is the TW Weekly for February 15, 2002.
 
-I will circulate a copy of the revised Board Resolution to Global Contracts 
-and Camille Gerard.
+ 
 
-When you have a minute can we talk about this...thanks!
-	Alan Aronowitz
-	10/04/2000 09:05 AM
-		
-Please remove me from the Clickpaper.com approval list, and replace me with 
-Julia Murray or her designee.
+Jan Moore
+X53858
+
+ 
+Make sure your sound is up.
+
+http://www.angelfire.com/fl4/IceWalker/ATributetotheVictimsandFamily.html 
+
+Thanks 
+
+ds
 
 Thanks
+Earl Chanley
+505-625-8031
 
-	Tana Jones
-	10/04/2000 08:57 AM
+Earl, we noted in a weekly report that this IC was approved for construction with a May 1st startup date.  [Chanley, Earl]  David, the IC has not been approved to date, a PA has been submitted and is being routed for approvals.   We gave a heads up to Jerry and Darryl that a potential interruption to flow could occur in the near future as a result of tie-ins for this IC.  Jerry and Darryl then requested that the tie-ins be made during our LaPlata outage which is a three day outage during April 2nd, 3rd, & 4th.   [Chanley, Earl]   Talked with Darrel and the Hot tap date will coordinate with other outage of April 2, 2002. Line pressure has to be lowered to 702# for welding.  I asked that Jerry and Darryl discuss the time frame of tie-ins for Questar with you, as I could not say one way or the other if you could mobilize by then.  [Chanley, Earl]   trying to get material ASAP for tap. Working on details of who buys material for the IC. Will know more next week.  
+
+Jerry/Darryl, I did however, discuss with the Team to determine if the tie-ins occured during the same time frame as the La Plata outage, what would be the impact to manpower and scheduling of tasks at La Plata.  The Team committed to the tie-ins during the same time frame but will be asking for 4 days of down time at La Plata now versus the 3 days origianlly requested.  They will look at options such as contract labor, support team, etc... to see if they can squeeze this back to three days, but it will be a few weeks before that information is communicated.   [Chanley, Earl]  David, E&C will have the contract crews, Inspector and others in place to lessen the impact to their schedule.   [Chanley, Earl]  The team choice to extend the outage should not be based on the tap as E&C will supply any support needed, if the team has concerns, contact me and we will work them out.  
+
+Chris Gaston will be the team point of contact for the Questar tie-ins...  Blackie Foutz will be the Team point person for measurment related issues related to design/installation.
+
+Earl, can you provide the team with the work order number so that payroll can be charged as they become involved?   [Chanley, Earl]  As soon as it is approved and funded.  Also, can you provide the tentative date of commissioning the interconnect so that we can insure George Kniesley is available to participate along with the team.   [Chanley, Earl]  IN service is requested for May 1, 02, but will know more after meeting with Questar on who will purchase material and build.  
+ 
+Team, charge time to the work order only as support is requested from E&C and/or is necessary as part of start up and commissioning.  
+
+If I can do anything to help, please give me a call...
+
+        
+Jack Ohearn with Questar and Roswell E&C will meet at the Bloomfield station on 2-20-02 @ 8:00 am to determine where the interconnect will be located, TW or Questar right of way. All of the details of the IC are being worked out and TW is to own and operate at this time. Locations, design, who is to construct and equipment are issues being resolved at this time. 
+If you have any questions, please let me know next week. 
+I'm not sure of who the team contact will be on this project, but if the team or contact has other commitments, this meeting is to resolve the location and the team's impute is welcome.

@@ -1,100 +1,74 @@
-Mercury News Staff Writer Mike Zapler contributed to this report. 
+Thanks,
+Frank
 
-No problem.  Let's talk.  I'm really comfortably having you and me and your 
-mom and keith talk about.  I'm very interested in buying Jay's property, but 
-I don't even the details yet.  Here's my suggestion.  If they want to come up 
-that bad, they should.  My agent is a very cool person up there.  Here name 
-is Sharon Burningham.  She is with Coldwell Banker.  Her number is 
-707.884.5270.  ext. 308.  You should feel free to tell your mom that Prentice 
-and I have always have the intention of buying Jay's place, and we've had a 
-sort of unspoken agreement that he'd give us the first "head's up" when he 
-decided to sell.  To be honest, we didn't expect it to be this quick, but 
-hey, it is what it is.  You can also tell your mom that I'm very happy to 
-talk about partnering with her.  But it's WAY to early right now.  As we 
-discussed, I need to spend some time with Jay---the other very important 
-thing for me is that Jay's a very good friend, and I want to protect that, 
-too.  In the meantime, I think that it would be great for your mom and Keith 
-to have Sharon take them around and show them some killer 
-million--plus--dollar homes and have some fun cruising around and seeing what 
-the area has to offer.  I'm real happy to call Sharon, too.  That sound like 
-a plan?  Where can I call you?
 
-Best,
-Jeff
+<< OLE Object: Picture (Metafile) >>
+<< OLE Object: Picture (Metafile) >>
 
-	"Scott Laughlin" <scottwl@hotmail.com>
-	05/21/2001 02:38 PM
-		 
-Dude,
+Lavorato is asking why Jeff Richter still has $25MM of reserve associated to him since he has moved to EES? How would you like me to handle this question?
 
-I just talked to my mom, and they are chomping at the bit, if that's the 
-right expression. My mom even wants to come up Wed and stay til Thurs night! 
-I told her to chill a bit, that she might not be able to see Jay's property. 
-She still wants to come up, so I told her we might be able to look at some 
-other stuff, so do you think I should talk to an agent about this? They are 
-damn excited, and I don't really know how to calm them down. They went to 
-bookstores and looked at pictures of the area. They are probably talking 
-about it all the time. I tell you this so you know what I'm dealing with 
-over here. She also asked me if you were thinking of buying it, and I told 
-her I wasn't sure. Do you want me to tell her that you're thinking about it? 
-I know they'd totally respect your position, if we told them that. I'm not 
-sure I even want them to come up this week, but they are so emphatic that 
-it'd be nothing less than an insult to tell them not to. Anyway, give me 
-some advise on this matter, please.
+Thanks,
+Stacey
 
-Cheers!
 
-Scott
 
-Also, thanks for giving Cameron your car; I know she's psyched.
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com
+I will talk to Tim re: Jeff Richter's Schedule C reserve and get back to you.
 
-Ditto.  Hope to get to see you in person again soon.  Lay said the CSU 
-meeting went pretty well.
+Stacey
 
-Best,
-Jeff
+The blending vs. non-blending can be confusing and could potentially cause problems down the road so I would first like to make some general statements regarding the history or this change and what the rules should be as I understand them.
 
-Oversight.  No other reason.  Thanks for noticing and letting me know.
+Only the curves applicable to the East NERC regions are being marked as a daily and monthly volatility; therefore, no blending is needed for daily options (they point directly to the daily vols) or monthly options (they point directly to the monthly vol). All curves applicable to the West NERC regions are still being marked as intramonth and monthly; therefore, blending is needed to provide a volatility for daily options.
 
-Best,
-Jeff
+The best rules to be in place for the blending vs. non-blending would be based on curve. East curves do not blend. West curves do blend. Therefore, ANY daily or monthly option in the East would not have to blend. The potential problem that could be caused by making the rule apply to portfolios is that, for example, the East portfolio could potentially enter into an option at a West region (curve) and that transaction would need to use blended curves even though it is in the East portfolio.
 
-	James D Steffes
-	05/21/2001 04:03 PM
-		
-Jeff -
+Options at a different expiry than daily or monthly is another problem. Are there different blending rules embedded in the code for weekly expiration? We still need to discuss this.
 
-Why don't you send this also to Phillip Allen?
+I would be happy to all sit down and have a meeting concerning this issue whenever everyone is comfortable enough that we know all the current rules. Let me know.
 
-Jim
+Stacey
 
-PG&E will announce via press release very early next week an open season on 
-Redwood, Baja and Silverado.
-It comes in direct response to recent announcements of expansions into 
-California by pipelines.
-The bid protocols will be structured similar to original open season from the 
-original Gas Accord.
-The open season will start on June 1 and end on July 31.
-Capacity will be available starting 1.1.03.
-Bidders will be able to bid up to 30 years (PG&E states that that's what 
-generators want).
-Accompanying the announcement will be another announcement that PG&E will 
-expand Redwood by 200mmcf/day, which they hope to have available by 1.1.03, 
-or some time during Q103.
-About 2-4 weeks after the open season begins, PG&E will file its proposed 
-"Gas Accord II,"  (the first one expires end of 02).
-As part of that filing, PG&E will offer its proposed ratemaking treatment for 
-the next five years (beginning 1.1.03).
-PG&E will not include in the open season 1) core capacity and 2) certain EAD 
-contracts that extend beyond the Gas Accord 1 end date.
-In addition, PG&E will hold back an additional 20% (after excluding core and 
-EAD), to be "open-seasoned" at some "future" date.
-The capacity to be auctioned is: 1) 900 mmcf/day on Redwood, 2) 245 (annual) 
-on Baja, plus an additional 200/day in summer on Baja, 3) 155 on Silverado.
-How PG&E will market the 20% they intend to hold back, and when they might 
-auction it off in the future will be discussed in PG&E's Gas Accord II filing.
-No single company will be awarded more than 30% of the capacity on any 
-specific path in the primary open season (though firms can bid whatever level 
-of capacity they choose).
+
+
+Clarification 1, I haven't come to East Power last March. Therefore, the change must not be my request.
+Clarification 2, I like the change.
+Clarification 3, I do NOT have concerns about the difference itself, but it is scary that people (i.e., myself) don't know the difference exits. I think your summary below is very valuable and I would like to make sure Risk team and other relevant people be aware of it.
+
+Thanks
+Hai
+
+Hi Hai:
+
+Here's the logic about volatility. Originally all volality is calculated as a blend of monthly and daily volatility. From last March, based on your request, I made the changes for East and its mirrored portfolios (ENAWEATHER, ENACCO,PLANT,SVCE) only, and for option, spread and basis option only, that we use daily vol for daily option and monthly vol for monthly option. The implication of that is that for
+
+1. other portfolios,
+2. other deal types such as Asian, Transmission Deal, index option ( which East does not have right now),
+3. other expiry frequency, say, WEEKLY (which East does not have right now), or deals that doesn't have expiry frequency explicitly defined,
+
+the blend approach will still be applied. Please let us know if you have any concerns.
+
+- Zhiyun
+
+I agree with this request.
+
+Stacey
+
+Please inactivate LT-EPGC-NA (book's related CPID ) and we will inactivate the book in RisktRAC.
+
+Thank you.
+
+J.P.
+
+CPID is counterparty ID. Each trading book is assigned a CPID so that a book can be associated with each deal entry.
+
+NH
+
+What is CPID?
+
+J.P.:
+
+When you say inactivate are you requesting that the book's related CPID be inactivated or are you requesting that the RisktRAC book be inactivated. If you are referring to the RisktRAC, you can inactivate the book on the Website. If you requesting the CPID inactivation that will please reply and CC Stacey White to insure Supervisor agreement.
+
+Regards
+
+Nancy

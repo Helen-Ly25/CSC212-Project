@@ -1,75 +1,80 @@
-Jay, do we have copy's of all the executed documents... and if so, where are you going to put them. 
-Also, did we change the counterparty names in the system and put in offsetting transactions with SOCAL etc.... and new positions with PG&E.  These need to go into the system. MAKE SURE YOU CHECK THIS. 
+The amount of 209,139.52 has been sent and the fed reference number is 1876.  Please let me know if you have any questions.
 
-BT
+Thank you,
+Ramona Rodriguez
+57323
 
-Barry, what did you do to the company!?  Listen, sorry to hear about the 
-problems at ENRON.  What a strange turn of events.  It is pretty bizarre 
-after 10 years of ENRON being the model for other companies on how to 
-succeed in the energy industry. What's your take on why it happened?  We get 
-a little bit of news down here but we're a little out of touch.
+    01445398
+01/14/02    NON-CHECK FINANCIAL DATA FOR REF. #    30201445398
+ACCOUNT: 40781075      ENRON CORP-ECT CASH SVC
+            AMOUNT      POST DATE  VALUE DATE   CODE      BATCH/TRACK       DUP
+        209,139.52       01/14/02    01/14/02    479     650000000571         1
+TRANSACTION DESCRIPTION
+SAME DAY DR TRANSFER
+         GID:LCT20141113900
+         FED20020114B1Q8021C001876
+         USER REF:TWS000378430
+         REF:      TWS000378430
+         ORDER:    ENA CASH SERVICES
+         CR BK ID: 021000021
+         CR BK:    JPMORGAN CHASE BANK FORMERLY CHASE
+          MANHATTAN BANK,N.A NEW YORK, NY 10004
+         BENEF:    323009980 ENTERGY KOCH
+         DETAILS:PREPAY JAN POWER
+         INSTRUCT DATE:01/14/02 ADVICE TYPE:MAIL
 
-How are you taking it?  Are you pissed? Do you feel like you squeezed pretty 
-much what you wanted out of the job? What's the next thing for Barry Tic?  
-Well, like all of life's curve-balls there is always something sweet in the 
-next pitch you get (jeez, how sappy is that!).  Anyway, hope you're taking 
-it all with the good nature you always do.
+ENTER  (1) YESTERDAY    (2) TODAY        (3) SEARCH       (4) SERIAL
+       (5) REFERENCE    (6) HISTORICAL   (7) TRANS FLOAT  (8) BACK VALUE
 
-Hey, maybe this will give you the chance to take a holiday in Ecuador 
-(Christmas turkey at our house this year?).  Say hi to Kim for us, drop me a 
-line as soon as you can (a better address to reach me is craigh@ph.com.ec).  
-Sorry I haven't sent a note before this but you know we are always rooting 
-for you.
+Fill out and last guy forward to Steve Luong
 
-Your pal, Craig.
-
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
-
-nice to know that people care... thanks so much for the note... it is a bit crazy... hope to be able to talk to you soonest.  
-
-my home phone # is 713-667-9556 incase all else blows up, but it doesn't look like it is going to right at this moment.
-
-BT 
-Just checking in... I know you are swamped but I am worried.  Are you ok?
-
-Anything I can do?
-
-David, I just received a call from Mark Whitt and Paul Lucci.  They have been advised by there banks that the cheques being deposited today will take 4 days to clear.  Although you have indicated that there are no issues related to these funds..... I am contacting you to see if there is any way to either authorize the wire immediatly or provide for a faster solution.  Thanks in advance and if you are able to do so, communicate response and cc me as required.    BT
-
-Any updates
-
-Testing system, pls respond to this note asap.  BT
-
-Frank, call me later today re the contract sales being worked on. Lavo asked me to pull together a list and status report.  I will also being taking to Duran and Calger.
-
-Thanks, BT
-
-Mike, please ensure that as part of the dealer price quote process, we secure a long term quote to establish a MTM on this transaction. The particulars of the structure are.
-
-Est Volume: 	 5,000 - 50,000 MMbtu/day
-Start Date:	June 1, 2003 - May 30, 2020
-Delivery Point:	El Paso Keystone Pool
-Pricing Reference Point:	Gas Dailiy Daily Index Electronic Index Midpoint or the Gas Daily Daily Index Midpoint.
-
-We need the index two way if that is possible.
-
-Thanks, BT 
-
-Can one of you please secure this price for MTM purposes.  If there are any questions, let me know. BT 
-Please have Tori Kuykendall and Randy Gay get these quotes for you.  I will be out of the office until Thursday.  Please call me at the house if there are any developments with Swapco.
- 
 Thanks,
-Mike
-713-528-1141
+Jeff
 
-Mike, please ensure that as part of the dealer price quote process, we secure a long term quote to establish a MTM on this transaction. The particulars of the structure are.
+ 
 
-Est Volume:      5,000 - 50,000 MMbtu/day 
-Start Date:     June 1, 2003 - May 30, 2020 
-Delivery Point: El Paso Keystone Pool 
-Pricing Reference Point:        Gas Dailiy Daily Index Electronic Index Midpoint or the Gas Daily Daily Index Midpoint. 
+Ken Merideth @ KOCH 713-544-5362
 
-We need the index two way if that is possible. 
+Doug Sewell, takes spreadsheet to cash committee, 713-853-6337
 
-Thanks, BT
+Reginald Hart, Gets wire confirm#, 713-853-6653
+
+On the email you send out include:
+
+Evelyn Aucoin
+Corry Bentley ?
+Larry Cash
+Jason Choate ?
+Mark Confer
+Patrick Hanse ?
+Elsie Lew
+Don Miller(Asset Mktg)
+Stepen Plauche
+Paul Racicot
+Chip Schneider
+Doug Sewell
+Carl Tricoli
+Gwendolyn Williams
+
+I Will Send you the "Wire Confirmation" later.
+
+MC
+
+ 
+
+http://www.bol.ucla.edu/~rahjr79/ninja.htm
+
+ACCOUNT:  40781075      ENRON CORP-ECT CASH SVC
+
+30201145381 SAME DAY DR TRANSFER                  255,800.00
+            GID:LCT20110819600
+            FED20020111B1Q8021C001787
+            USER REF:TWS000378237
+            REF:      TWS000378237
+            ORDER:    ENA CASH SERVICES
+            CR BK ID: 021000021
+            CR BK:    JPMORGAN CHASE BANK FORMERLY CHASE
+             MANHATTAN BANK,N.A NEW YORK, NY 10004
+            BENEF:    323009980 ENTERGY KOCH TRADING LP
+            DETAILS:PRE PAY FOR JANUARY POWER
+            INSTRUCT DATE:01/11/02 ADVICE TYPE:MAIL

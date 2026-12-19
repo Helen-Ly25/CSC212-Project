@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>111</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:01 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/10/1999 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/10/1999 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/10/1999 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/10/1999 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/10/1999 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/10/1999 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/10/1999 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/10/1999 02:00:00 PM-08/10/1999 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Firehand for all</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Nick,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>112</OMNICalendarEntryID>
-        <OMNICreatedDate>8/10/1999 5:28:08 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/10/1999 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/10/1999 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/10/1999 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/10/1999 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/10/1999 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/10/1999 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/10/1999 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/10/1999 02:00:00 PM-08/10/1999 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Firehand for all</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Thanks for your message. The best date for a visit to Enron
+would be Friday, May the 26th. Please, let me know if this date would work 
+for you.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>113</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:01 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/10/1999 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/10/1999 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/10/1999 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/10/1999 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/10/1999 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/10/1999 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/10/1999 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/10/1999 02:00:00 PM-08/10/1999 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Firehand for all</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+Vince 
+
+Nick Bambos <bambos@stanford.edu> on 05/01/2000 04:26:30 AM
+Vince,
+
+How are you? Hope all is well.
+
+Is there any chance we can schedule my visit to Enron on Friday, May 19,
+or Friday, May 26?
+
+By the end of April I was able to attract a top new student to work on the 
+project.
+The other one for the coming year will be Giuseppe. By spending the summer
+at Enron, he will be in a position to bring the new one up to speed and
+create an intellectual team here at Stanford to look at these problems.
+
+I must move ahead soon to put the project in place and get the work going.
+
+Talk to you soon,
+
+Nick
+
+Vince.J.Kaminski@enron.com wrote:
 >
-    </OMNICalendarEntry>
+> Nick,
+>
+> We can close the loop on our commitment to support the research projects
+> before your visit to Enron.
+>
+> My assistant, Shirley  Crenshaw, will call you to set up a conference call
+> with me, Stinson Gibner,
+> and Tom Gros from Enron Broadband Services to discuss all the isssues.
+> Friday this week would work for
+> both Tom and me. I think we need about 15 minutes.
+>
+> Vince
+>
+> P.S. Shirley, Nick's phone number is 650 796 8163 (cell), 650-725-5525
+> (office).
+>
+> Nick Bambos <bambos@stanford.edu> on 03/12/2000 05:32:35 PM
+>
+
+Paula,
+
+Does not wok for me.
+
+Vince
+
+Ok - One more time ... Will Friday, May 19 work for everyone? Dinner at La 
+Mora 5:30 ish?
+Please let me know and I will make reservations
+
+Thank you
+
+Paula
+
+	
+	
+
+We wanted to catch up with you on where you are on ideas for testing.  Also, 
+I think we will need to get testing N America power and gas hedges on genco 
+as fast as possible.  
+
+Zimin Lu
+05/08/2000 03:22 PM
+
+Professor Darrel Duffie
+450 Miramonte Avenue
+Palo Alto, CA 94306

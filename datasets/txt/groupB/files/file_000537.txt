@@ -1,88 +1,74 @@
-Where does this get us:
-1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind 
-will have been taken out of HU sails - plus you can do it month 
-avg--therefore less noise)
-2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng 
-puts nov-jan
+(See attached file: TXULSP Avail Cap Elec Gen.xls)
 
-Ng-Disagree:
-I think prices stay high through June. The big drop off come some where in 
-July 15 to Aug 15 and downhill from there. (Looks like 1998)
+Hang in there
 
-Jen Fraser
-Enron Global Markets Fundamentals
-713-853-4759
+This is cute!  Two down (Maria and Ted) and one to go (Chuck).  Current
+status is red, puffy eyes and runny nose.  This is not easy.
 
-the only change that's happened to my long term outlook has been that the 
-weather in the short term has been more bullish and we'll have 30 or so bcf 
-less storage than i was anticpating in two weeks.  so yea, my curve is a 
-touch higher, but it doesnt change my longer term view.  most of the move 
-this week was a short sqeeze of spec shorts combined with a strong heat 
-market.  a little concerned about heat, but also saw products very strong 
-going into the season this past winter only to stage a huge failure.  not 
-convinced this rally in products is different.  
+The following ad is reported to have gotten numerous calls...
 
-where's your curve now?
-MAy
-June
-Jul
-Aug
-Sep
-Oct
-Nov
-Dec Jan 02
+SINGLE BLACK FEMALE... Seeks male companionship, ethnicity
+unimportant. I'm a svelte good looking girl who LOVES to play.
+I love long walks in the woods, riding in your pickup truck,
+hunting, camping, and fishing trips, cozy winter nights lying by
+the fire. Candlelight dinners will have me eating out of your
+hand. Rub me the right way and watch me respond.
+I'll be at the front door when you get home from work, wearing
+only what nature gave me. Kiss me and I'm yours.
+Call xxx-xxxx and ask for Daisy.
+Callers found themselves talking to the local Humane Society
+about an eight-week-old black Lab.
 
-Jen Fraser
-Enron Global Markets Fundamentals
-713-853-4759
+Lunch is hard to do. After work one day would be better.
 
-schedule 30 min to sit down with me either mon or tues after 430.  if you 
-want to get info, sending out an email survey is not the right way.  much 
-easier to respond to a question in voice rather than typing it out.  
+Joe,
 
-<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
-Hello Mr. Arnold,
+How about lunch on Wednesday with Kathy and me?
 
-Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
-none of my teammates are available to meet with you today.  Would you please
-review our questionnaire and reply back to me with your comments about the
-questionnaire and answers to any questions that apply to your work.
+things are well, slowly ramping it up and gegtting back into it
 
-We will follow up with you later this week if we have questions.  Thank you
-for your help.
+For VAR 95 using a Delta gamma approach
+1.645 * position * price * daily vol = VAR 
 
-Charles Womack
-2002 Rice MBA Candidate
-281-413-8147
-cwomack@rice.edu
+Remember daily vol is implied vol divided by sqrt of time or 16 in this case.
 
- - Questionnaire.doc
+How do you like your new digs?
 
-eat my shorts
+hey, how are you? can you send me an example of how you callculate var on contracts.
 
-3:1 and your on
-Jen Fraser
-Enron Global Markets Fundamentals
-713-853-4759
+for example: price is 3.10, 100 contracts, vol. 60%
 
-the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    
-that's all the juice i'll pay.
+"SHOW ME THE MATH"
 
-Most import  - the wager - I will take the over on May NG (4.95). 2:1 is 
-okay--- $5 per penny okay? 
+JOE
+832-851-2821
 
-Agree - Products
-Rally is not different for products. 92% of heating oil is made ondemand  
-(storage is not as important as in nat gas) Heat will get ugly this October 
-and then give it up (unless we have 7 blizzzards in the Northeast very 
-early). 
-SOme things to consider :
-1- in the next 3-4 weeks we will finish the very heavy maintenance season and 
-be in full blown gasoline season.
-- yields will be preferentially shifted for HU
-3- nobody will pay any attention to HO
-2-HO will have incremental demand due to utlity switching and will quietly 
-build slower than last year 
-4- therefore by September everyone will freak out
-5- After the OCtober contract expires (HO) , everyone will realize (similar 
-to NG) that the world will not end.
+For VAR 95 using a Delta gamma approach
+1.645 * position * price * daily vol = VAR 
+
+Remember daily vol is implied vol divided by sqrt of time or 16 in this case.
+
+How do you like your new digs?
+
+hey, how are you? can you send me an example of how you callculate var on contracts.
+
+for example: price is 3.10, 100 contracts, vol. 60%
+
+"SHOW ME THE MATH"
+
+JOE
+832-851-2821
+
+hey, how are you? can you send me an example of how you callculate var on contracts.
+
+for example: price is 3.10, 100 contracts, vol. 60%
+
+"SHOW ME THE MATH"
+
+JOE
+832-851-2821
+
+Greg,
+
+Good morning. I really apologize about yesterday. The webmaster decided to
+tighten up the web address and it is now:

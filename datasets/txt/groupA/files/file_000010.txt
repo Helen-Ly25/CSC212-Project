@@ -1,78 +1,74 @@
-!
-!
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                       !
-!
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                       !
-!
+Vince
 
- - Smith.doc
+Pamela Vande Krol Castro <castro@rice.edu> on 04/19/2001 10:11:23 AM
+One last reminder ..
+Today is really your last day for scheduling final exams with Linda Werckle
+(3463).  She will be out of town after today until exams begin.
 
-FYI
+Also, please remember to turn in your grades for all of your graduating
+seniors by Friday, May 4th.  This is the university deadline so we cannot
+miss this date.  The registrar needs final information on each student in
+order to verify their graduating status.
+
+As always - thank you for your help!
+
+Pamela Castro
+MBA Program Associate
+Rice University
+713-348-6223
+
+Claudio.
+
+Who was the professor who came up with the request?
 
 Vince
 
-Osman Sezgen@EES
-02/18/2000 08:50 AM
+   
+	
+	
+
 Vince,
 
-I do not think that there is match with our group but I forwarded Steve's 
-resume
-to Ford Cooper and Joe Phalen of the Water Group.
+I have received a call from MIT asking if Enron would be interested in 
+sponsoring a Financial Engineering Pro-Seminar.
 
-Regards,
-Osman
+This means that Enron would propose a problem that would have its solution 
+developed by students in the Financial Engineering Track. These students 
+would present the findings in the end. 
 
-Charlene,
-I am sending you as promised the information I have about 3 of our summer 
-interns.
-I shall fax you this morning two additional resumes I have in hard copy.
+I think that Enron has already sponsored a Financial Engineering Pro-Seminar. 
+I remember something about Real Options at the time I was at school.
 
-In the case of Paulo Rocha we don't have a formal
-resume, just a letter from him with the summary of his skills.
+Please, let me know if Enron has the interest, specifically the Research. 
 
-Thanks for your help. Enron desperately needs this talent.
+Talking here at the Weather Desk, Mark Tawney expressed interest. If you 
+agree, we (the Weather Desk) could co-sponsor this Pro-Seminar with the 
+Research. The idea, then, would be to propose a problem connected to Weather 
+Trading.
+
+Please, give me your thoughts about this issue.
+
+Thanks,
+
+Claudio
+
+Renee,
+
+I have passed on your resume to 3 people.
 
 Vince
 
-Drogi Panie Andrzeju,
+Patrick,
 
-Probuje skontaktowac sie z Jarkiem Astramowiczem, by znalezc sposob 
-dofinansowania Waszej imprezy. 
-Jedyna mozliwosc, by to zrobic jest poprzez Enron Poland. Mnie byloby
-bardzo trudno usprawiedliwic to z mojego budzetu.
+Please, contact Zimin Lu, 713 853 6388.
 
-W. Kaminski
+Vince
 
-Szanowny Panie Kaminski!
+Patrick Markey
+11/21/2000 05:15 AM
+Vince,
 
-Nazywam sie Andrzej Wodnicki i jestem czlonkiem Stowarzysznia Studentow 
-AIESEC przy Szkole Glownej Handlowej (dawnej SGPiS).
+I am trying to price a crack spread option utilizing either of the following 
+models in the Exotica Library:
 
-Prosze o poswiecenie paru chwil na przeczytanie tego maila.
-(Kontakt do Pana otrzymalem od kolegi, ktory organizowal prezentacje firmy 
-ENRON na SGH, a posrednio od Pana Jarka Astramowicza, przedstawiciela ENRON 
-na Polske.)
+1. Spread Options by 1-D integration - SPRDOPT

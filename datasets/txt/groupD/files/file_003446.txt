@@ -1,84 +1,75 @@
-What's clear is that Enron isn't the company it was a decade ago.
-In 1990 around 80% of its revenues came from the regulated gas-
-pipeline business. But Enron has been steadily selling off its old-
-economy iron and steel assets and expanding into new areas. In 2000,
-95% of its revenues and more than 80% of its operating profits came
-from "wholesale energy operations and services." This business, which
-Enron pioneered, is usually described in vague, grandiose terms like
-the "financialization of energy"--but also, more simply, as "buying
-and selling gas and electricity." In fact, Enron's view is that it
-can create a market for just about anything; as if to underscore that
-point, the company announced last year that it would begin trading
-excess broadband capacity.
+<< File: E&Y request.xls >> 
 
-   But describing what Enron does isn't easy, because what it does is
-mind-numbingly complex. CEO Jeff Skilling calls Enron a "logistics
-company" that ties together supply and demand for a given commodity
-and figures out the most cost-effective way to transport that
-commodity to its destination. Enron also uses derivatives, like
-swaps, options, and forwards, to create contracts for third parties
-and to hedge its exposure to credit risks and other variables. If you
-thought Enron was just an energy company, have a look at its SEC
-filings. In its 1999 annual report the company wrote that "the use of
-financial instruments by Enron's businesses may expose Enron to
-market and credit risks resulting from adverse changes in commodity
-and equity prices, interest rates, and foreign exchange rates."
+Thanks
 
-   Analyzing Enron can be deeply frustrating. "It's very difficult
-for us on Wall Street with as little information as we have," says
-Fleischer, who is a big bull. (The same is true for Enron's
-competitors, but "wholesale operations" are usually a smaller part of
-their business, and they trade at far lower multiples.) "Enron is a
-big black box," gripes another analyst. Without having access to each
-and every one of Enron's contracts and its minute-by-minute
-activities, there isn't any way to independently answer critical
-questions about the company. For instance, many Wall Streeters
-believe that the current volatility in gas and power markets is
-boosting Enron's profits, but there is no way to know for sure. "The
-ability to develop a somewhat predictable model of this business for
-the future is mostly an exercise in futility," wrote Bear Stearns
-analyst Robert Winters in a recent report.
+Shona Wilson
+Director, Global Risk Operations
+X39123
 
-   To some observers, Enron resembles a Wall Street firm. Indeed,
-people commonly refer to the company as "the Goldman Sachs of energy
-trading." That's meant as a compliment. But the fact that part of
-Goldman's business is inherently risky and impenetrable to outsiders
-is precisely the reason that Goldman, despite its powerful franchise,
-trades at 17 times trailing earnings--or less than one-third of
-Enron's P/E. And as Long Term Capital taught us, the best-laid
-hedges, even those designed by geniuses, can go disastrously wrong.
-"Trying to get a good grip on Enron's risk profile is challenging,"
-says Shipman.
+please add Stephanie McGinnis to the email.
 
-   Nor at the moment is Enron's profitability close to that of
-brokerages (which, in fairness, do tend to be more leveraged). While
-Wall Street firms routinely earn north of 20% returns on their equity-
--Goldman's ROE last year was 27%--Enron's rate for the 12 months
-ended in September (the last period for which balance sheet
-information is available) was 13%. Even less appealing is Enron's
-return on invested capital (a measure including debt), which is
-around 7%. That's about the same rate of return you get on far less
-risky U.S. Treasuries.
+it should be 
 
-   Enron vehemently disagrees with any characterization of its
-business as black box-like. It also dismisses any comparison to a
-securities firm. "We are not a trading company," CFO Andrew Fastow
-emphatically declares. In Enron's view, its core business--where the
-company says it makes most of its money--is delivering a physical
-commodity, something a Goldman Sachs doesn't do. And unlike a trading
-firm, which thrives when prices are going wild, Enron says that
-volatility has no effect on its profits--other than to increase
-customers, who flock to the company in turbulent times. Both
-Skilling, who describes Enron's wholesale business as "very simple to
-model," and Fastow note that the growth in Enron's profitability
-tracks the growth in its volumes almost perfectly. "People who raise
-questions are people who have not gone through [our business] in
-detail and who want to throw rocks at us," says Skilling. Indeed,
-Enron dismisses criticism as ignorance or as sour grapes on the part
-of analysts who failed to win its investment-banking business. The
-company also blames short-sellers for talking down Enron. As for the
-details about how it makes money, Enron says that's proprietary
-information, sort of like Coca-Cola's secret formula. Fastow, who
-points out that Enron has 1,217 trading "books" for different
-commodities, says, "We don't want anyone to know what's on those
-books. We don't want to tell anyone where we're making money."
+John Powell
+Debbie Brackett
+Stephanie McGinnis
+
+Hector,
+
+Carole Frank has resigned effective today.  I will collect her badge and any other equipment.  Please let me know if there is anything else that we need to do.
+
+Thanks
+
+Kam
+
+Francis,
+
+Can you call Errol McLaughlin or Jeff Gossett when you are done?
+
+Thanks
+
+Kam
+
+This what she sent.
+
+Thanks
+
+Kam
+
+fyi
+
+Attached is a new list of Counterparty Deal terminations for Financial Natural Gas.  Please move all the Financial Natural Gas transactions for the Counterparties to the Bankruptcy Book.  I have included the Counterparty IDs for your reference.  Please let myself and Jeff Gossett know when the move has been completed.  Please call with any questions.
+
+ 
+
+Kim Theriot
+x. 31771 
+
+Here are today's post-ids.
+ 
+Price - 1445523
+Basis - 1445524 
+Index - 1445525 
+Gas Daily M - 1445526
+Gas Daily Y - 1445527
+ 
+Kam
+ 
+ 
+
+Yes, send them to John Powell and cc Debbie Brackett
+
+I will do it Wed and Thursday.  Kam and I will be out Friday, can someone else do it then?  We are supposed to email the post-id's to Debbie Bracket correct?
+PL
+
+I started calculating the bankruptcy book last night for the credit group.  This needs to be done nightly.  I may be out a few days so if I am can someone else take this over from me please?  We can also use these to check daily for counterparties that have been moved incorrectly.
+
+The file is in O:\erms\1intra\west\Bankruptcy post-ids.xls
+
+Thanks
+
+KK
+
+I started calculating the bankruptcy book last night for the credit group.  This needs to be done nightly.  I may be out a few days so if I am can someone else take this over from me please?  We can also use these to check daily for counterparties that have been moved incorrectly.
+
+The file is in O:\erms\1intra\west\Bankruptcy post-ids.xls

@@ -1,75 +1,73 @@
-Chris Dorland
+1) Tighten control of access to the Gas Control facilities
+	- They recommended reducing access to a single door and posting a guard for the next week or so.
+	- They recommended reviewing the card access lists for the secure doors and reducing to critical staff only.
 
-(eg. Nov-Mar Physical Huntington Index))
+	We have arranged for a guard beginning Monday morning. Access to Gas Control will be through the South
+	hallway and door only. Exit, except for emergencies, will be limited to the South door as well. The guard
+	will be checking everyones card prior to entry. 
+
+	We have reviewed the card access lists for all secure doors and removed everyone except Gas Logistics and
+	IT support staff. We have disabled access into Gas Control on all doors except the	South door.
+
+	We have cancelled all scheduled meetings and presentations scheduled for the Gas Control Presentation
+	Center (EB42C1). 
+
+2) Isolate the Gas Control Network environment - disconnect our network from the Corporate backbone 
+	
+	We DO NOT intend to Isolate Gas Control until events dictate that we should. We are taking steps to be prepared 
+	to isolate, while minimizing the impact to the Gas Control SCADA system, the TMS system, and PGAS. 
+	
+On Monday we will also configure the Hangar to support temporary operation of the Gas Control and other Gas Logistics
+business functions. Two conference rooms and the break room will be configured with phones, network connections, 
+and workstations. They will be configured to support up to 60 staff. The minimum staffing requirements for the Hangar to
+support the Gas Control and Gas Logistics functions,as currently defined, is 35 staff. The Hangar will be left configured
+for approximately two weeks, depending on events.
+
+Let me know if you have any questions or concerns.
+
+Thanks, Gary
+
+My thought is that the Enron contract is probably going away anyhow so that it makes sense to set this up for Jan 1.  I think the charges should be recorded to the balancing tools account.  
+
+I finally got a price quote of $1990 per year on a package deal for one user.  Platts doesn't sell the data without a subsciption to the daily publication. The package includes the daily issues and data(table) and back issues and data. 
+
+Please let me know if you want me to go ahead and sign up for this package. I'll have to let Platts know the user's name and billing information etc...
+
+Thanks.
+
+Either Galen or Jim Studebaker.  I'll check with Sheila.  
+
+I'll go ahead and sign up. I just left a message for my contact at Platts to get information on the registration process.  Do you think Galen Coon should be the designeated user since he handles the weekly postings and accounting of imbalance invoices?
+
+My thought is that the Enron contract is probably going away anyhow so that it makes sense to set this up for Jan 1.  I think the charges should be recorded to the balancing tools account.  
+
+I finally got a price quote of $1990 per year on a package deal for one user.  Platts doesn't sell the data without a subsciption to the daily publication. The package includes the daily issues and data(table) and back issues and data. 
+
+Please let me know if you want me to go ahead and sign up for this package. I'll have to let Platts know the user's name and billing information etc...
+
+Thanks.
+
+Your prayers and concerns are much appreciated!  
+
+I have been meaning to call you, but have been swamped with bid week. I just
+wanted to check on you and make sure you are ok. You and your family are in
+our prayers and if there is anything at all I can you for you, please call.
+
+Have a very blessed day.
+Letha Russell
+wk 713-783-7723
+home 281-531-5581
+
+ You are welcome.  What a neat idea - electronic thank you cards.
+
+This iCard has been sent to you from Stacy Erb
 
  
 
-Thanx
+Kevin,
 
-After rebooting your computer, you should now have full access to the Gas Fundamentals Site.  To get onto the Gas Message Board, you can use your corp id and password.  If you should have any questions, please feel free to contact me.  
+Per my phonemail message, attached is a summary of Oct 2000-Sept 2001 Transwestern transportation & storage revenues by counterparty.  
 
-Thank you, 
+Shelley Corman
 
-Amanda K. Huble 
-Gas Fundamentals 
-Phone: (713) 853-4384
-Pager: (877) 482-0772
-Fax: (713) 646-8453
-
-Made it safely. Thanx for the concern.
-
-Take care,
-
-Chris
-
-Dear Chris,  Just checking to see if you are safely  living in Calgary now?
- 
-Hope all is well!  The next time I am into Manulife's  office in Calgary I will stop by and say Hi as they are on floor below you I  believe.
- 
-Make it a Great and Glorious Day,    Garnet
-
-Tricia
-
-Not that I'm counting but I started May 5, 1997.
-
-Chris
-
-Mike,
-
-Do you have John Hughes e-mail address?
-
-Dorland
-
-I made it. Thanx
-
-Chris
-
-Chris, sorry I didn't get back to you sooner.  As you know by now, the plane to Portland didn't happen.  I ended up driving to Salt Lake City and flying to Portland (I left Houston on Wednesday night and got in to Portland late Thursday night).  I hope you were successful in getting back to Calgary.  Regards, Wayne.
-
-Wayne,
-
-I was talking to Kevin Presto and he mentioned that you have a plane going to Portland. I need to get to Calgary and Kevin suggested I look into catching a ride with you and getting them to swing north and drop me off on their way back. Can you let me know when you plan to leave and if it isn't an inconvience I will talk to Lavo and see if he is OK with it.
-
-Thanx
-
-Chris Dorland
-3-1663
-
-Tricia,
-
-Here is my missing info.
-
-T2T 3Y1
-403-214-0454
-
-Thanx
-
-Chris
-
-John
-
-My month to date P&L is incorrectly showing (300K) on the P&L report because they haven't transferred all of the deals out of the BC book into Lambie's book. I am told that this won't be done untill next week? because Brian Gillis is out of the office. Just so you know I back of the envelope calc. my P&L at about 225K MTD.
-
-Chris
-
-Untill my shit gets here I am a resident of the Westin hotel.
+x37083

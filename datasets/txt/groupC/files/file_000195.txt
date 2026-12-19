@@ -1,75 +1,88 @@
-Hunter
+I think that I might have seen that face somewhere before, in fact that
+could be one of our faces.  I found out last week that I didn't get drawn
+for the deer/hog hunt that I have gone on the last two years.  Are you going
+to take Ryan hunting?  If so when and where.  Right now Daniel is tied up
+with being football manager and we don't get to do much.  Thanks for the air
+force song that you sent, I got a big kick out of it.  I have been going to
+a seminar call "Making your children mind without loosing yours" by a man
+named Kevin Leman.  It has been really good and is Biblically based.  He has
+a book out by the same name that I would highly recommend.
 
-I have attached how I would do it.  check out the red comment marks.  Do not 
-add day ahead + 1
-I leave for Portland around 4:00
+Later,
+Randy
 
-Thanks
-Hunter
+Jon and Ruth, presented below are the comments to the air perimts at 3 and 
+4.  Please review for clairty and content.  I have spoken to Roger Kohn about 
+all of these issues and the only one which may be a problem is with No. 2.  
+He is checking on what the EPA can do about this.  I have spoken to Arnold 
+Eisenstein about what we can do with the strict 25 ppmvd requriement for NOx 
+and CO and he has said that we can hold to the 25 ppm value by doing some 
+major gas recycling.  This is a fuel waste and costly.  Anyway, depending 
+upon how long this issue delays the issuance of the permit will undoubtably 
+determine whether we give in to the 25 ppmvd or hold out for 40 ppmvd.  Id 
+like your comments asap.
 
-next week sometime is possible.  not Tuesday
+          1.  The responsible official name change to  Danny Pribble.
 
-Hunter
+                         2.. The draft permit limits NOx and CO emissions to 
+25 ppmv at 15% O2, based on a 3-hour average, except during periods of 
+startup   and shutdown.  At 60F and above the GE data indicates that these 
+rates are achievable under all operating conditions.  However, GE   data 
+indicates that NOx and CO may be as high as 40 ppmv during low-load 
+conditions of 60%and lower.
 
-Any more documentation on this deal?
+ The permit application represented turbine operations at base load 80% of 
+the time with reduced load operations (64% load) occurring  no more than 20% 
+of the time.  The potential to emit calculations presented the emissions in 
+the application in units of lb.hr and ton/yr.  These values were accepted by 
+the EPA for the netting analysis, and  took were taken into account by the 
+EPA (See EPA Statement  of Basis document).  Because the permit conditions 
+hold us to ppmvd values and not lb/yr or ton/year values, Transwestern is   
+concerned that under low load conditions of less than 60%, the emissions of 
+NOx and CO would be 40 ppmvd.  Transwestern is  requesting that  a provision 
+be made in the permit conditions that  emissions of NOx and CO be held to 40 
+ppmvd during the 20 % of  the time that the turbines operating conditions is 
+less than or equal to 60%.
 
-Midwestern Gas Transmission
-5/18/00 - Midwestern filed notice of a negotiated rate deal with Dynegy.  It 
-provides for a monthly reservation charge of $.025/dth and a tiered indexed 
-commodity rate based on spreads.  If the index spread is less than or equal 
-to $.02, then the daily commodity rate shall be $.01.  If the index spread is 
-greater than $.02 but less than $.10, then the rate shall be 50% of the 
-spread.  If the index spread is greater than $.10, then the rate shall be 
-$.05 plus 75% of the spread exceeding $.10.  The deal is effective 5/1/00 
-through 10/31/00.
+3. The word "Catepillar" is mispelled throughout the permit.
 
-Donna
+4. Permit conditions for sulfur testing in the fuel gas requires Transwestern 
+to use methodologies (wet chemistry technology) that are not     normally 
+used to monitor and measure sulfur in the natural gas.  Transwestern has 
+received approval from the EPA for other custom  fuel monitoring schedules to 
+use  "GPA Standard 2377" (length of stain tube) or gas chromatography as the 
+proposed methodology  to  monitor sulfur in the natural gas.
 
-What is the ANSI Compliance Team?
+  
 
-Thanks
-Hunter
+Roger, presented below are the comments which Transwetern has on the permits 
+which were issued to the Klagetoh and Luepp compressor station.  The most 
+critical and sensitive issue for us is item 2 below. The permits really 
+restrict us and cause us some major operational concerns if we are held to 25 
+ppmvd for NOx and CO throughout the entire operating range of the turbines.  
+We would really appreciate your help and assistance in this issue.  Let me 
+know what additional information you may need. 
 
-Colleen 
+1.The responsible official name change to Danny Pribble, VP Southwest
+Operations.
 
-What is XML?
+2.The draft permit limits NOx and CO emissions to 25 ppmv at 15% O2, based
+on a 3-hour  average, except during periods of startup and shutdown.  At 60F
+and above the GE data indicates that these rates are achievable under all
+operating conditions.  However, GE data indicates that NOx and CO may be as 
+high as 40 ppmv during low-load conditions of 60% and lower.
 
-Thanks
-Hunter
-
-I have little need for Volp at this time.
-
-Thank You
-
-Laura
-
-Dave Forster from Eol may be calling you.  I am trying to get the Hub online 
-and I am having trouble because Enron does not own more than 50% of the 
-Midwest Hub.  An EOL lawyer may have found a solution.  I have asked Dave to 
-call you.  I wanted to give you a heads up.  
-
-Thanks
-Hunter
-
-I talked to Louise and she said that Mark Taylor had the following idea.  If 
-the Chicago office signs an agreement that binds the Chicago office to every 
-"Midwest Hub" deal on EOL then we could avoid the PA and ETA.  I believe the 
-Chicago office is on the network so the stack manager should not be a 
-problem.  Louise said that she would have someone call Laura Luce.  Laura 
-manages the Chicago office and is the person that would authorize the above 
-agreement.
-
-Thanks
-Hunter
-
-Dave
-
- 
-
-can you redo with day + 1 products only?  Also can you display the data 
-without placing multiple data in a given row?  I have attached an example.  
-The first row in this spreadsheet is how I would like to see the data.  This 
-way I can sort the data in any fashion.
-
-Thanks
-Hunter
+The permit application represented turbine operations at base load 80% of
+the time with reduced load operations (64% load)occurring no more than 20%
+of the time.  TWP also included a 15% safety factor to cover periods of
+reduced operating loads and fluctuating ambient temperatures.  The potential
+to emit calculations presented the emissions in the application in units of
+lb/hr and ton/yr.  These potential to emit values were accepted by the EPA
+for the netting analysis, and were taken into account by the EPA (See EPA
+Statement of Basis document). Because the permit conditions hold us to ppmvd
+values and not lb/yr or ton/year values, Transwestern is concerned that
+under low load conditions of less than 60% and low ambient temperatures, the
+emissions of NOx and CO could go as high as 40 ppmvd.  Transwestern is
+requesting that a provision be made in the permit conditions that allows
+emissions of NOx and CO be held to 40 ppmvd during the 20 % of the time that
+the turbines operating conditions is less than or equal to 60% load.

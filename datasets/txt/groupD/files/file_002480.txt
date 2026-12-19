@@ -1,75 +1,76 @@
-As per our conversation, please find enclosed my resume.
+Sara Shackleton
+	Janelle Scheuer
+	02/01/2001 04:35 PM
+		 
+Hi Sara....We will be quoting on a deal for NYPA on Tuesday.  We are set with 
+the ISDA.  This is the confirmation form they wish to use. Can you look it 
+over to see if there are any issues.
+Thanks.
+Attached is a sample of the Confirmation Agreement that is to be submitted.
 
-I will come to your office at 1:30 PM, Friday, May 12, 2000. Please let me
-know if the dress code is casual or formal.
+Marissa D. McGill
+Marketing Coordinator
+Marketing and Economic Development
+New York Power Authority
+123 Main Street - Mailstop 10F
+White Plains, New York  10601
+(914)390-8146 or 718-8146
+marissa.mcgill@nypa.gov <mailto:marissa.mcgill@nypa.gov>
 
-Thanks again for taking the time to talk to me regarding opportunities at
-Enron.
+ - RFPCONFIRM-11__.doc
 
- <<ResumeSanjeevKhanna.doc>>
+Mary:
 
-___________________________________________________
+Melissa Murphy (financial power) will be in Calgary next week (Tues - Fri) 
+assisting the confirm desk.  I thought it would be helpful if you and I 
+scheduled a short meeting with Melissa on Monday to discuss desk issues.  
+What is your schedule like on Monday?
 
-Sanjeev K Khanna, M.Sc., P.Eng.
-Director, Quantitative Risk Management
-PG&E Energy Trading
-1100 Louisina Street, #1000
-Houston, TX 77094
+Thanks.  Sara
 
-Email: Sanjeev.Khanna@et.pge.com
-Tel: (713) 371 6647, Pager 800-526-4095, Cell (281) 302-8468
-___________________________________________________
+Sara Shackleton
 
-PG&E Energy Trading and any other company referenced herein which uses the 
-PG&E name or logo are not the same company as Pacific Gas and Electric 
-Company, the California utility.  These companies are not regulated by the 
-California Public Utilities Commission, and customers do not have to buy 
-products from these companies in order to continue to receive quality 
-regulated services from the utility.
- - ResumeSanjeevKhanna.doc
+Bob:  I spoke with John on Friday and you can revise this master per Paul's 
+email.  SS
 
-Mr. Jeffrey K. Skilling
-President and C.O.O.,
-Enron Corp.
+Sara Shackleton
+	Paul Radous@ENRON
+	02/05/2001 09:47 AM
+		
+I have spoken with Matthew Carnwath.  I have explained the meanings of the 
+various thresholds.  Sara, it appears that I made an error in calculating the 
+cross default threshold for the c/p.  Please raise it from $10MM to $15MM in 
+the executable version.  For your reference, I have enclosed another credit 
+worksheet incorporating that change.  Otherwise, there appear to be no 
+remaining points of disagreement involving Credit.
 
-Dear Jeff,
+John Fortunato
+02/02/2001 11:01 AM
+Paul:
 
-This email is from Robert Jarrow (Cornell) and myself (Joe Cherian). I hope
-you recall meeting/lunching with Bob Jarrow & me when you keynoted at my
-1999 Math Finance Day conference here at Boston University. I wanted to
-introduce you to SKG Inc., a startup that is focused on providing an
-innovative service to the electronic trading community. Messers Kuppuswamy
-Seshadhri, Sriketan Mahanti, and Gaurav Mallik are the principal founders
-of SKG, Inc. Bob Jarrow and I represent the company's Scientific Advisory
-Board. Nobel laureate Robert Merton, who also sat on our table during your
-keynote address, very kindly serves as an ad hoc Senior Advisor to SKG and
-has been an invaluable resource to SKG, including putting us in touch with
-JP Morgan. Coincidentally, the C.O.O. of JP Morgan Capital Corp. Ed
-Colloton, in an April 7 meeting told us he would introduce us to the C.F.O.
-of Enron Online, whom he knows and at which he felt SKG would have huge
-value-adding opportunities. However, given Ed's busy travel schedule, I
-don't believe he has been able to do that yet. Hence this joint decision by
-Bob Jarrow and myself to send you this email.
+I will have Mathew Carnwath contact you early next week. Mathew is the 
+controller at Caruastar's large Rittman Ohio mill and has been directed by 
+the CFO (Lee Thrash) to work out these details. Mathew is only the messenger, 
+but is in contact with the Caruastar attorney's on these issues.(FYI, he can 
+be reached at 330-927-7244 or via e-mail, Mathew.Carnwath@Caruastar.com).
 
-SKG's solution is to provide dynamic pricing and value maximization in
-electronic trading of securities/commodities on ECNs and ATSs (Alternative
-Trading Systems). It achieves this through a process of "strategic
-negotiation" using automated agents (intelligent software manifestations).
-Our system should not be viewed as an ECN, but rather as an enhancement to
-any extant trading system, be it an ECN, ATS, CLOB, NASDAQ, etc. Our
-initial system design has been conducted for financial instruments trading,
-e.g. bonds/equities, but our strategy is as much applicable to energy/power
-instruments trading, high speed communications bandwidth trading, and other
-web-based commodities trading, which we believe is of interest to Enron
-Online.
+Thanks for the help
 
-SKG is superior to existing solutions in the following way:
-1)  It considers multiple attributes, e.g., price, time, volatility,
-bandwidth. (In high speed communication bandwidth scenarios, for example,
-the dimensions could be price, bandwidth size, time for which bandwidth
-available, continguity of the allocation, and such.)
-2) It involves dynamic matching as opposed to "static" matching.
-3) It is multi-lateral.
-4)  It adapts itself dynamically to changing market conditions.
-5) It allows traders to make important trade-offs, as they do in
-traditional markets.
+John
+John:  Please have Caraustar call Paul Radous about the cross default issue.  
+Legal will wait to hear back from Paul after his discussion with your 
+counterparty.
+
+Sara Shackleton
+	Paul Radous@ENRON
+	02/02/2001 10:09 AM
+		
+We are ok with reciprocal website financials.  Please have the counterparty 
+call me to discuss the cross default threshold.  We use a widely accepted 
+standard in the industry, which is 2% of total debt, rounded.  In fact, by 
+this standard, Enron has set it's own threshold too low.
+
+Paul:
+
+John Fortunato has advised me that CP has only three (3) issues with the 
+draft which we delivered in November, 2000.  The credit issues are:

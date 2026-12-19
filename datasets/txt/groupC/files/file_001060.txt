@@ -1,76 +1,74 @@
-<<reg form.doc>>
-> AGENDA
->
-> 7:00-7:30  Registration
-> 7:30-8:30  Breakfast/Introduction to Candidate Companies
-> 8:30-9:00  Wrap-up/Networking
->
-> The companies that will be presenting are listed below:
->
->  * Knowledge Online - James Taylor
-> *  Cushcity.com - Gwen Daye Richardson
-> *  E-ceptionist - Dirk Voorhees
-> *  Phat Chip - Rod Endo
-> *  Lantel World Wide - Stephen Curry
-> *  Megamania - George Bogle
-> *  Biocyte - Jerry Cobb
-> *  Rotary Steerable Tools - Steve McLoughlin
->
->
-> I look forward to a great turnout!
->
->
-> Sincerely,
->
-> Juan F. Samudio
-> Development Manager
- Houston Technology Center
- Phone:   713-658-1750
+Expertfinder is a secured HR application that is available upon completion of 
+your Certificate of Compliance.   Expertfinder can be accessed on the Enron 
+Intranet by typing the following URL at the Internet Explorer command line 
+and Log In using the HRGIS Id provided below:  
 
-> For driving directions use this link: Yahoo! Driving Directions
-> <<http://maps.yahoo.com/py/ddResults.py>>
->
+https://hrglobal.enron.com
 
- - reg form.doc
+Your HRGIS Id:
+Your Password:  Date of Birth (Format YYYYMMDD)  
+*Current users of the Global Launch Zone will maintain the same password.
 
-Sanjay, Jeff asked me to write you to introduce you to Gerald Chan, the 
-brother of Ronnie Chan (ENE director).  Gerald has been investing in capital 
-ventures in the US and Asia for many years.  Of late, he has been running 
-into companies in which Enron is investing or is interested in investing, and 
-Jeff met with him today to discuss this.  Jeff suggested that Gerald contact 
-you to discuss further.  I have provided Gerald with your telephone numbers, 
-address and e-mail address.  You should expect to hear from him shortly.
+If you don't remember your password, click on Forgot ID/Password below the 
+Log In button.  Should you have any questions regarding access or data issues 
+in Expertfinder contact the HRGIM Line (HR Global Information Management) at 
+713-853-5666.  
 
-For your information, below is the pertinent information on Gerald:
+Expertfinder is only as good as the data provided.  Does your personal data 
+need updating?  Go to eHRonline.enron.com or home.enron.co.uk/hrol_caller.htm 
+(Eastern Hemisphere only) to update your data today.  Or, contact your HR 
+Generalist for business unit related updates.  
 
-Gerald Chan
-Chairman & CEO
-Morningside Technologies
-22/F, Hang Lung Centre, 2 Paterson Street
-Causeway Bay, Hong Kong
-Telephone: 852.2894.9800
-Fax: 852.2576.6863
-e-mail: glchan@morningsidetech.com
-web: www.morningsidetech.com
+Steven J Kean
+04/15/2001 08:02 PM
+Thanks for taking the lead on this.  Note Tim's question about handicapping 
+the liklihood of approval.  Prices will move in the West based on these 
+odds.  We need to have a better view than anyone else.
 
-Please let us know if you have any questions.  SRS
+Ray Alvarez
+04/13/2001 01:19 PM
+Tim,  although there's always a "chance" my impression is that the FERC won't 
+buy the ban on exports, as this would appear to run afoul of the Commerce 
+Clause and certainly goes counter to everything that FERC hopes to accomplish 
+with their own Order 888 and 2000 initiatives.  I am less certain about the 
+direction FERC will go on pricing, since even the staff has recognized 
+stumbling blocks in their own recommendation and offers possible variants.  
 
-John,
+The ISO has not submitted revised tariff sheets for approval yet, so it is 
+unlikely they would try to implement their own plan in the near term.  If 
+they try to do so without FERC approval, possible legal avenues might include 
+the filing of a complaint at FERC, asking for fast track processing (this 
+"fast" is measured in weeks, not days) and/or seeking injunctive relief in 
+court (faster), which can be hard to obtain but not impossible, depending 
+entirely on the circumstances.
 
-Many thanks for agreeing to speak at our YPO session on April 24, 2001, in=
-=20
-Houston.  The meeting will be held at Enron Broadband Services=01, network=
-=20
-equipment staging building, which is close to downtown.  We anticipate=20
-attendance of about 100 people.
+Will keep you posted if I learn anything new on this.  Ray
+    
 
-Breakfast will begin at 7:30 a.m., and the program will run from 8:15 a.m. =
-to=20
-10:15 a.m.  The subject is "New Trends in Technology and Venture Capital." =
-=20
-You will be on a panel discussion with two other venture capitalists.  I=20
-expect the tone will be highly informal, but I will schedule a conference=
-=20
-call (probably in early March) to provide more details and specific topics =
-of=20
-interest.
+James D Steffes
+04/12/2001 11:21 PM
+Ray --
+
+Can you please take the lead in responding to Tim re:  FERC v. state actions?
+
+Sue --
+
+Any info on whether the ISO would do this unilaterally?
+
+Jim
+
+The recent plan filed at FERC is horrible.  The two most aggregious parts are 
+the cost based standing bids and the ban on exports.  I know that we are 
+commenting on this proposal.  I am also looking for intellegence on whether 
+the ISO proposal has any chance of getting approved by FERC.  If it is not 
+approved by FERC, what can the Californians do?  California has ignored FERC 
+before.  If they attempt to unilaterally implement changes what is the 
+likelihood that the Feds step in to intervene?  If you hear anything on this 
+matter please keep me posted.  The proposed plan will have a huge impact on 
+the California market and we need as much advance notice as possible.
+
+Do what you need to do; the system has to work.  The only question I have is: 
+why doesn't IT just take care of this without a charge? This is not an 
+extraordinary item or special request.  This ought to be something IT simply 
+takes care of without us having to get involved or pay extra.  Am I missing 
+something?

@@ -1,75 +1,75 @@
-1212 fairview #a
-houston  77006
+Now a few more detailed comments.
 
-Matt, I need your mailing address for the wedding invites. Email me back by
-Thursday. Thanks
+1. I think that illiquidity discount represents double counting when combined 
+with 
+a project finance discount rate. Illiquidity discount, in my view,
+should be applied to financial options that trade in a market without 
+sufficient depth.
+One should apply a haircut if liquidating  a position takes a long time. The 
+approach used in valuation
+of the Turkish transaction is the same as approach used in valuation of 
+investments in physical
+assets, which are by definition illiquid. This illiquidity  is recognized 
+through other aspects
+of valuation technology used in RAROC. 
 
---ALEx
+If we apply an illiquidity correction in this case, we should be consistent 
+and use
+this approach  across the board for all project finance type cases (not that 
+I recommend this course of action).
 
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+2. Valuation of an unheadgable options.
 
-pins and needles.
+Let's look at it from the position of a seller of the option.
 
-company is pathetic.  everyone is on edge.  it is like working at a morgue/funeral parlor.
+He cannot hedge a short call or put and Black-Scholes valuation becomes the 
+floor for
+the valuation: the seller has to be compensated for taking a price risk (as 
+opposed to taking a vol
+risk when he hedges). The issue of the compensation he will require becomes 
+fuzzy.
+The option really becomes an insurance type product and pricing depends on 
+two factors:
 
-ckl
+1. risk preference
+2. existing portfolio positions
 
-there is a credit spread b/t ice and eol for phys transactions
+Risk preference. Insurance companies typically require a payment that 
+consists of two parts:
+expected loss + unexpected loss. The latter is typically defined as 1 to 2 
+standard deviations.
+The number of  standard deviations depends on risk appetite and the ability 
+to absorb the loss.
+I admit that it is a bit fuzzy, but this is the way the world works. We 
+looked into insurance pricing at the
+request of Jere Overdyke. You can talk to Vasant Shanbhogue to find out more 
+about it.
 
-of this merger not going through?  a pwr trader that reliant's ice (trading platform) is having record breaking days.  just glad i never believed the "hype'
+Existing portfolio positions. An additional contract may increase or decrease 
+the risk of the overall portfolio.
+I would expect the deal to provide some risk diversification, but it does not 
+look to me as a deal that reduces risk
+(given all our positions in this region).
 
-ckl
+What are the practical implications? Pricing depends on risk appetite (the 
+utility function of a decision maker
+in technical jargon) and becomes to some degree arbitrary. 
 
- 
+If we are short an option embedded in a deal and the option cannot be hedged,
+we should subtract from the value of the contract
+the value of the option (that is greater than the Black - Scholes value).
+If we don't price this option explicitly,
+the valuation of a contract will be based on a discount rate with a risk 
+premium.
 
-yeah baby.  i am a limited partner.
+In the case of an option buyer, the situation is reversed. If he cannot 
+hedge, he should recognize the risk
+of losing the value of his investment and apply a discount to the value of 
+the option.
+How big is the discount? See the comments above. 
 
-matt-
-
-should start an on-line trading site and call it "ice"
-
-ckl
-
-there is a credit spread b/t ice and eol for phys transactions
-
-of this merger not going through?  a pwr trader that reliant's ice (trading platform) is having record breaking days.  just glad i never believed the "hype'
-
-ckl
-
- 
-
-they did talk to the trading floor yesterday and everyone was upset.  the only thing i can say for him is that at least he has hung around and stood in the fire.  skilling and fastow bolted.  i have no respect for them.  i guess his golden parachutte was in place since 89, but that was a situation in which the company is trading at 80 and we are taken over at 110.  not 90 down to 10.  
-
-I read in the WSJ that Lay is foregoing his $60.2 million parachute. How
-thoughtful! The article said that considerable pressure was exerted by the
-trading department. Were you in on any of it? Hooray for the trading
-department. Lay took a chunk out of Enron over the years. Can the trading
-department go after Skilling and Fastow?
-
-cartoon hits a little too close to home, considering my current work enviro=
-nment, it is still hilarious.  Click below and wait a few seconds for the c=
-artoon to load.
-
-http://www.oddtodd.com/
-
-CKL
-
-what is going on?  did you end up going out on sat?
-
-hey matt! how's it going?  is it crazy over there right now? 
-i wanted to see what was going on this weekend - we are going out tonight. 
-i think we are going to Tony's for margaritas and then we are going out 
-downtown. 
-This message (including any attachments) contains confidential information intended for a specific individual and purpose, and is protected by law.  If you are not the intended recipient, you should delete this message.  Any disclosure, copying, or distribution of this message, or the taking of any action based on it, is strictly prohibited.
-
-r&r was fun.  we went downtown first and it sucked.  i felt like i was in kabul w/ all of al queda.  r&r was packed though.  i didn't get there until around 1am.  when are you going home?
-
-no, i didn't end up going out.  i went out friday night and felt hung over until 
-about 5 on saturday, so i decided to take it easy.  
-i heard you went to R&R.  how was it?  did you have a good time? 
-i was going to call you yesterday to ask you about it. 
-
-that is disgusting.  watch for me i will be the one dancing like a maniac.
-
-i am going to stay here.  i am going to the ut/a&m game on fri.  i am just looking forward to hanging out and relaxing.  i need to get some sleep, relax and get my mind off of enron.  seems like it is day to day on whether or not we are going out of business.  it is wearing on me.
+In the special case, where hedging is possible and the Black-Scholes-Merton 
+paradigm applies, both values
+will become equal (ignoring transaction costs). The values of an option form 
+the point of view of 
+a seller and a buyer will converge.

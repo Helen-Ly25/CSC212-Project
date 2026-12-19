@@ -1,74 +1,74 @@
-Richard:
+In this analysis we examined only the executed contracts and NOT the 
+agreements-in principle.  (Only executed contracts were released by the state 
+in the last few weeks.) Also, gas-indexed contracts were examined on their 
+nongas costs only.  Since gas costs are a pass through on some contracts, we 
+excluded them as a conservatism; i.e., we did not ascribe costs to the gas 
+portion of the contracts since they will float with market costs over time.  
+These contracts were marked to market using current, applicable curves.  
+Finally we discounted at the LIBOR rate, which is around 4%/year.
 
-Have you sent a letter?  The first payment should be due (for the month of 
-November, 2000, billed in early December, 2000).  Sara
-	Alan Engberg
-	12/18/2000 07:51 AM
-		
-Jennifer, please continue to invoice and treat this as a confirmed trade.
+The stranded cost under these assumptions  is approximately $10 billion.  The 
+spreadsheet shows the overmarket costs by contract.  Note: a negative 
+"mark-to-market" equals a positive stranded cost.
 
-Our legal group is investigating (Sara Shackleton and Richard Sanders) and 
-will enforce the deal.  Rich and Sara, any feedback yet?
+As before, this analysis is based upon Enron's confidential forward curves.  
+Approval from Tim Belden is needed before this analysis can be released.
 
-Thanks,
-Alan
+Alan Comnes
 
-   
-	
-	
+FYI.  You may have read that Calpine is close to reaching a deal with the 
+state on its overcharges (about $240MM).  Note from structuring's analysis 
+that Alan sent around that Calpines share of the stranded costs is about 45% 
+of the total amount of stranded costs arising from the DWR contracts.  That 
+is, of the $9.5B (present value) of stranded costs, the Calpine contracts 
+account for about $4.4B  So, in exchange for settling on $240MM, Calpine gets 
+$4.4 B.  Nice work if you can get it.
 
-Alan,
+Thought you'd like this....
+Socialism: You have two cows. You keep one, but  must
+give the other to your neighbor.
 
-We have invoiced Salerno Plastics for November settle on Deal 
-Q29275.1.(-which remains active in TAGG)
-Bob at Salerno is disputing this trade due to the fact he never signed the 
-contract or confirmation.
+Communism: You have two cows.  The government takes
+both and provides you with milk.
 
-His #450 692-8642
+Fascism: You  have two cows. The government takes
+both and sells you the  milk.
 
-Please advise
-Thanks 
-Jennifer
-5-7678
+Bureaucracy: You have two cows. The government
+takes them,  shoots one, milks the other, pays you
+for the milk, and then pours it down  the drain.
 
-Hey, Brant:  We still have some of the same issues.  Sara
-	"Peters, Jason" <jasonpeters@akllp.com>
-	12/18/2000 09:01 AM
-		 
- <<Blackline 594071.3 vs. .2 Schedule to Master Agreement - Bridgeline
-Gas Marketing.DOC>>
+Dictatorship: You have two cows. The government
+takes both,  then shoots you.
 
-Sara,
+Capitalism: You have two cows. You sell one and buy
+a  bull.
 
-Attached for your review, please find a blacklined copy of the
-above-referenced ISDA marked to show changes to the previously
-distributed draft.  Please call me at 713-220-4124 with any comments or
-questions.
+Democracy: You have two cows. The government taxes
+you to the  point that you must sell them both to
+support a man in a foreign country who  has only one
+cow, which was a gift from your own  government.
 
-Jason
- - Blackline 594071.3 vs. .2 Schedule to Master Agreement - Bridgeline Gas 
-Marketing.DOC
+Corporation: You have two cows. You lay one off,
+force the  other to produce the milk of four cows, then
+act surprised when it drops  dead.
 
-Susan:  I need to review with Brant but here's your copy.  Sara
-	"Peters, Jason" <jasonpeters@akllp.com>
-	12/18/2000 09:01 AM
-		 
- <<Blackline 594071.3 vs. .2 Schedule to Master Agreement - Bridgeline
-Gas Marketing.DOC>>
+California: You have two cows. The state tells you how
+to milk  your cows, when to milk your cows, how much to
+milk your cows and the most  that you can charge for the
+milk. You go broke and sell the cows. The state  calls you
+greedy and blames you for the current milk shortage.  
 
-Sara,
+Thanks.Glad to hear it.
 
-Attached for your review, please find a blacklined copy of the
-above-referenced ISDA marked to show changes to the previously
-distributed draft.  Please call me at 713-220-4124 with any comments or
-questions.
+Sue and I discussed, and if it ain't too much trouble, I think the search 
+should go from 1996-1998 and should include any letters to FERC from any 
+legislator (but Peace in particular) and any PUC commissioner (i.e., Fessler).
 
-Jason
- - Blackline 594071.3 vs. .2 Schedule to Master Agreement - Bridgeline Gas 
-Marketing.DOC
+Best,
+Jeff
 
-Phil:
+Congratulations, Chris.
 
-I was just checking to see when we would execute the amendment to the 
-Security Agreement (to permit the rehypothecation of securities).  Please let 
-me hear from you.
+Best,
+Jeff

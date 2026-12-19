@@ -1,74 +1,75 @@
-Greg,
+Northwest Pipeline
+Change Steve Fliam to Northwest Gas Control
 
-FYI. I can see further escalation in compensation for quants.
+Change Williams Field Services and Gas Pipeline to Williams Midstream Gas and Liquids.
+Delete Sheree Anderson
+Change address PO Box 645 Tulsa, OK. 74102
 
-Vince
-Pinnamaneni Krishnarao
-day with Dilbert in your inbox.
-Vince:
-This is regarding Puneet Mathur who we interviewed last week and decided to
-make an offer to join the Retail research team. I called him to inquire about
-his current compensation. His current base salary is $115,000 with a minimum
-bonus of 20%. His last pay raise and bonus were in September 1999 and he is
-expecting a raise and a bonus this September. The offer we would like to give
-him ($85-90K base) is obviously way below his expectations. And I don't see
-how we can offer him what he expects from us ($125K base - on par with mine),
-as it would be placing him well above Ronnie & Osman who are definitely more
-experienced and, in my view, more qualified. Let me know what to do.
+Thanks DS
+Attached is the list from last year with some adjustments. It is setup and alphabetized by company for label printing purposes.  If there is someone who should be added, e-mail me the name and address. Let me know if there is someone who should be deleted.  Also if you see an incorrect address listed let me know. 
+	
+	 << File: xmaslabel.doc >> 
+slb
 
-Thanks,
-the ones under 18 be called juvenile duh-linquents.
+	
 
-"Scott Adams <dilbertnewsletter@unitedmedia.com>" <2.271.9c-HVun_VPyyWcR.1 on
-03/22/2001 11:18:29 PM
-Dilbert Newsletter 33.0
-defibrillator. If you see someone whose heart has stopped, yell
-means you can be one of the first to test the Daily Dilbert! See
-below for details.)
+ 
 
-Highlights:
-DNRC Update
-The DNRC has a whopping 330,000 members, each one so shockingly
-attractive and intelligent that he or she can be used as a
-(You've been randomly selected to get the newsletter early. This
-"clear" then press your hands on the person's chest (do not make
-the "honk-honk" sound if the victim is female) then start telling a
-witty joke. This method has never actually started anyone's heart,
-but sometimes the bystanders get a kick out of it.
+ 
 
-After Dogbert conquers the world you will have dominion over the
-so-called In-duh-viduals. A DNRC member suggests that Induhviduals
-above the age of 18 be called adolts. I like that. I propose that
-Krishna.
+Until you hear from myself or Gary, we cannot schedule gas at El Paso Windowrock.  Pressures
+do not work.
+ 
+DS
 
-Dilbert by E-mail Program
-By popular demand, Dilbert strips can now be delivered to you by
-e-mail every day (Monday - Saturday). If your evil employer is
-monitoring your web use, this is the answer for you. Start every
-02/18/2000 03:04 PM
+There will be a TW imbalance meeting after the gas control meeting tomorrow - Tuesday June 26th
 
-Follow this link to subscribe to The Daily Dilbert:
+ 
 
-http://ummail4.unitedmedia.com:80/Click?q=b2-M4xwQX0t3ZhgMI1izoikpsRR
+I had to wait to get back to you this morning, sorry I will not be able to be there.  I need to leave 
+at 2:00 pm today to take my daughter to the dentist.
 
-Note: This link has been customized for your e-mail address. If you
-forward this e-mail, the recipient will be able to change your
-Dilbert Newsletter subscription.
+I sent a message out last week regarding this meeting for today that Jo Williams requested and have not received a response from you.  Please let me know if you are available or if I need to reschedule.
 
-Shakespeare Hoax
-I have come to the unsettling realization that Shakespeare was an
-Induhvidual. In case you haven't read any Shakespeare since you
-were a gullible child, here's a little sampling of the Great Bard's
-work from Macbeth:
+Meeting time:	3:00 - 4:00 pm
+Place:		(VCR) 4102/696
 
--- start --
+Darrell,
 
-"That which hath made them drunk hath made me bold;
-What hath quench'd them hath given me fire.
-Hark! Peace!
-It was the owl that shriek'd, the fatal bellman,
-Which gives the stern'st good-night. He is about it:
-The doors are open; and the surfeited grooms
-Do mock their charge with snores: I have drugg'd their possets,
-That death and nature do contend about them,
-Whether they live or die."
+Like we talked about yesterday, Tri-States has decided to do some switching around on their equipment and in our sub-station. They still plan to change their insulators on July 12th but it should not effect operations at Gallup. Sorry for the false alarm.
+
+Korey / Gallup Team
+
+this is a test.
+
+DS
+
+this a test
+
+ds
+
+I would appreciate discussing any issues or concerns you might have with regards to Griffith.  I think I will be able to save you some time and effort here.   Please contact me on my cell phone for the remainder of this week (520-853-3253).  
+
+An update on TW mainline capacity west of station 4 after last weekend's efforts.  Using my tuned hydraulic model (with updated friction factors using current SCADA) and the current efficiencies and available power, and adjusting ground temperature to August conditions, I project we can transport a net of 1082 MMSCFD.  At 1010 BTU, this is an equivalent of 1093 MM/D.
+
+Note that the overall unit efficiencies and pipeline roughness did not change significantly from previous models.  What did change is the net available power (as generated by Jon's speed uprate algorithm).  The net result is a net increase in gas horsepower at Stations 1 & 2 by ~4%.
+
+Note that the margin is very close to the 1090 firm volumes.  We will want to monitor operations closely to ensure we maintain unit efficiencies/power output.  We may have to do some unit repairs during tariff months as nominations allow.  This may entail repairs on the weekends.
+
+I also note (as Mr. Schoolcraft pointed out to me) that we are seeing a large fluctuation in the flows at Griffith  (110 MM/d for 30 minutes, off for an hour, cyclical).  From what Darrell has told me, this is due to the way Griffith's flow/pressure control is configured with their dual feed interconnect.  Modifications to the interconnect controls that would smooth these flows would enhance deliverability.  Ideas anyone?  Earl, do you have pipeline/interconnect drawings & EFM/control information on this station for my review?
+
+As part of the control modifications at stations 1 & 2, the remote speed setpoint (from Houston Gas Control) has been deactivated.  Currently Station 2 is being limited by differential pressure control at 175#.  I recommend setting the differential setpoints out of range (200#) and dispatching only on discharge pressure control.  This will ensure we are not limiting power output due to differential pressures.
+
+Gary Choquette
+
+Ken this was forwarded to Gas Control.  Please add Gas Control to your E:mail distribution list.
+
+DS
+
+Plant Outage to remove ST screens started today.
+Target startup date is 9/9/01
+
+(Embedded image moved to file: pic05705.pcx)
+ - pic05705.pcx 
+
+looks good to me.  Thanks DS

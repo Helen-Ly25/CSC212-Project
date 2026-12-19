@@ -1,0 +1,75 @@
+"Overall, I am satisfied with my experience in the Analyst/Associate
+Program":
+
+Strongly Agree --- x
+Agree ---
+Partly Agree/Partly Disagree ---
+Disagree ---
+
+
+3. If you could improve one thing related to the Analyst/Associate Program,
+what would it be? (Please try to focus on the one key area with a concise
+reply.)
+Type your response here: I work in a domestic remote location and sometimes feel removed from the program. I would like more information available to me perhaps in the form of a weekly newsletter and/or a website. It would also be beneficial to have someone more available for questions on site.
+
+LD Mirant for the loss of revenue due to cutting the schedule. As long as we are kept whole financially then there should not be an issue. Please let me know if you need any more info. I assume that you will do the annuity but let me know if you want me to.
+
+Thanks,
+Holden
+
+Dear ST_SW Traders,
+
+FYI -
+There was a cut on deal # 622350.1 on June 2, 2001 for HE 11. It was a real time cut that reduced the schedule from 40 MW to 25 MW. Mirant is at fault for the cut. (our up-stream is PAC).
+We originally thought that this got booked out between Mirant and WAPA, but when I spoke with Kathy yesterday, she informed me that there was no bookout and that they want to cut the schedule. (the people involved during the cut were Geir at EPMI, Bob at PAC, Emily at Mirant, and Jackie for WAPA (Jackie is a control area dispatcher, so she cannot do bookouts for WAPA, hence there was no bookout)).
+
+We have agreed that to cut the schedule will be the best for now. They do not plan on charging us LD's (she's checking with her boss to make sure.) We will just reduce the schedules to 25 for HE 11.
+
+It is up to you if you want to charge LD's to Mirant for the spread.
+
+Just wanted to let you know and get your input.
+
+Virginia
+
+I have purchased 11mw of firm monthly transmission from Mead 230 to West Wing 500. The enpower deal number is 671184 and the oasis number is 21397.
+
+I am in the Portland office and using Foster. When I run the transmission report I get an SQL error that I have enclosed a screen shot of. Also I cannot run the batch scheduler. Please let me know if you can help.
+
+Thank You,
+Holden
+
+
+
+WALC refers to the Pinnacle Peak delivery we are currently performing on. In Enpower it is referred to as: Western Area Power Administration-Desert Southwest Region - WALC. The deal number is 705583. Please let me know if you need any more information.
+
+Thank you,
+Holden
+
+I will confirm deal numbers with the desk. Its our understanding (per the 1:30 CST call) that we are continuing to make deliveries to WALC, which is WAPADESERTSW, and Edwards AFB, which is believed to be WAPADESERTSWAFB. We will definitively identify WAPADESERTSW and Edwards deal numbers.
+
+If we assume that
+47358 Western Area Power Administration-Desert Southwest Region WAPADESERTSW
+and 98773 Western Area Power Administration-Desert Southwest Region (USAFB) WAPADESERTSWAFB
+
+were terminated as well only the desks of two deals 852890 and 853003 should be changed
+from EPMI Long Term Southwest to EPMI - West Performance
+
+Casey, can you do that with Deal Entry for me please so I can avoid one long procedure for two deals.
+
+Thanks,
+Kroum
+x39980
+
+I am not sure of your question, but DESERETGENTRAN has been terminated.
+
+Stephen,
+
+Now we have the question
+if the deals with
+
+29894 Deseret Generation & Transmission Coop. DESERETGENTRAN
+
+or
+
+47358 Western Area Power Administration-Desert Southwest Region WAPADESERTSW
+and 98773 Western Area Power Administration-Desert Southwest Region (USAFB) WAPADESERTSWAFB

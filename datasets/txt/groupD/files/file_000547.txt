@@ -1,75 +1,75 @@
-Sara, attached is a blackline which shows some minor changes we have made to
-the above to fix some nits/clarify exhibit references.  Let me know if you
-have any questions or comments.
+Thanks for keeping your eyes out there on our stuff!.
 
- <<Allegheny  ENRON ISDA SIDE LETTER(v4).DOC>>
+Theresa
 
-This e-mail is sent by a law firm and contains information
-that may be privileged and confidential. If you are not the
-intended recipient, please delete the e-mail and notify us
-immediately.
+Theresa:
+Please check Devon SFS deal 933399 on KNE for 8/01.  We paid them for 8,000 on 8/30, but I am now seeing 8,000 on the 31st.  Do we need to pay for the 31st?  Deal 933399 does not have day 31 for KNE, so the volume is not pulling into settlements.  I see the extra 8,000 in volume management.  If it needs to be paid, we will need to add the day to the deal.
 
- - Allegheny  ENRON ISDA SIDE LETTER(v4).DOC
+Megan
 
-Samantha Boyd had a death in her family early this morning and I do not know 
-when she will return to work.  I do not know her computer password she is 
-working on time sensitive documents with correspondence being done through 
-email.  Please reset her computer password and lotus notes password so I may 
-access the correspondence.  Please notify me of the new passwords.
+ << OLE Object: Picture (Device Independent Bitmap) >> 
 
-Thank you,
+ENA bids CIG Gas Daily +.03 for fuel in November.
 
-Sara Shackleton
+Theresa
 
-Here's a heads up (if you weren't aware) of a new brokerage account requested 
-by a NEW entity:  Enron India GDR Holding Ltd.
-I'm tracking down the details.  SS
-Marie Heard on 11/03/99 03:46:00 PM
-Bennett Kaufman
-11/03/99 09:13 AM
-Mary Perkins
-10/27/99 10:12 AM
-Bennett,
-At the bottom of the message is the name and address for the entity that will 
-be used to buy the GAIL shares we discussed.   Please let us know if there is 
-any other info you need to set up the settlement and custody accounts we will 
-need.
-You can contact me or Lauren Hagerty in legal.
-Thanks
-Rahul Basu@ENRON_DEVELOPMENT
-10/27/99 03:45 AM
-Thanks Lauren, this was really quick.
+The price for the sale back to you for fuel in September is 1.2497 (Avg. Gas Daily purchases)
 
-Mary, it would be useful if you could fill out the Jardine form and send it 
-to us. 
+Ruth,
+We made it back safely (about 1:00).  Thank you again for the evening...we had a great time!  It was great to finally meet you.  I guess the next time I'll see you is for Superbowl.
 
-We want to send the filled up form and the Officer Certifiacte from Wade only 
-when we give in our bid to Jardine.
+Talk to you soon,
+Theresa
 
-Rahul
+ 
 
-Lauren Hagerty
-10/27/99 01:02 PM
-The Cayman Islands entity to own the GDR has been set up.  It's name is Enron 
-India GDR Holding Ltd.  It is owned by Enron Oil & Gas India Ltd.  You may 
-use 333 Clay Street, 19th Floor, Houston, Texas as a general business 
-address.  There is no need to send things to the Cayman Islands.
+Valerie,
+I should have Greeley on Monday for August.  Robert Poole at Greeley is still reviewing all prior months to see where we have differences and what is causing it. 
 
-The Schedule III, No. 2 agreement  dated December 28, 1999 is irrelevant and 
-confusing to list for this assignment.
+I'll talk to you on Monday.
 
-Sara Shackleton
-	kpolozie@mwe.com
-	03/19/2001 03:28 PM
-		 
-Janice and Sara:
+Theresa
 
-Attached are Allegheny's comments.
+Hi Theresa,
+Just wondering how Greeley is looking this month. How about those prior month issues???
 
-Lauren:  In case you did not already copy Janice and Sara, in the future could
-you please also copy them on your comments due to the short time period we are
-working with.
+Let me know when you're ready and I'll look at what's in the system.
 
-Thanks.
+Thanks!
 
-Best regards,
+Valerie Vela
+Specialist, Gas Settlements
+Enron Net Works LLC
+t: 713.345.8749
+f: 713.646.8420
+
+I would like to be on the list if possible.  At least then one person in Denver would be able to get in.
+
+Thanks,
+Theresa
+
+Going forward, as a precautionary measure, we will begin locking users out of the system if the need arises.  We will use our Watchdog application in order to initiate this process.  We will do so only as a last resort and will notify you that we will be doing this.  Our reasons for doing this are mainly to ensure the critical system resources are provided to the users that need them the most.
+
+The old list we had from Sybase no longer exists.  I need your help in putting together a new list.  Please provide the list of people who ARE ABSOLUTELY CRITICAL users that have to be on the system.  Obviously, the situation isn't remedied if everyone is an exception user :)
+
+Please provide User Name and Application they need (i.e. Volume Management, Settlements, Path Manager).
+
+The sooner I get this, the sooner we can get this implemented.
+
+Thanks!
+
+Bob,
+I'll take Denver to Win.
+
+ <<losers pool.xls>> Here is the spreadsheet with the updated remaining
+players.  Good luck this week, I can't see any sure things out there.  Bob
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso 
+Corporation are confidential and intended solely for the 
+use of the individual or entity to whom they are addressed. 
+If you have received this email in error please notify the 
+sender.
+******************************************************************
+
+Here's your Gas Daily pricing.

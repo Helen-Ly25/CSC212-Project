@@ -1,0 +1,74 @@
+US RGC3 Opt     CMAI      EP.30                    Jul-Dec01       c/LB
+
+The term of the Transaction shall be from the Effective Date of 01 Jul 2001 
+to the Termination Date of 31 Dec 2001.
+
+The Index for a month shall be the arithmetic average of the high and low 
+prices in Cents/Pound of Refinery Grade Propylene published under the 
+headings "North America Product Prices for (DATE): RG Propylene Contract - 
+Freely Neg." in the month-end issue of Chemical Market Associates, Inc.'s 
+Monomers Market Report effective for such month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+#3
+PP-HP Call 
+
+US PP-HP Opt     CMAI      EC.30                    Jul-Dec01       c/LB
+
+The term of the Transaction shall be from the Effective Date of 01 Jul 2001 
+to the Termination Date of 31 Dec 2001.
+
+The Index for a month shall be the low price in Cents/Pound of Polypropylene 
+- homopolymer general purpose published under the headings "North America 
+Product Prices for (DATE): Polypropylene Domestic" in the month-end issue of 
+Chemical Market Associates, Inc.'s Monomers Market Report effective for such 
+month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+#4
+
+PP-HP Put
+
+US PP-HP Opt     CMAI      EP.30                    Jul-Dec01       c/LB
+
+The term of the Transaction shall be from the Effective Date of 01 Jul 2001 
+to the Termination Date of 31 Dec 2001.
+
+The Index for a month shall be the low price in Cents/Pound of Polypropylene 
+- homopolymer general purpose published under the headings "North America 
+Product Prices for (DATE): Polypropylene Domestic" in the month-end issue of 
+Chemical Market Associates, Inc.'s Monomers Market Report effective for such 
+month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+#5
+Ethylene Call 
+
+US Ethylene Opt     CMAI      EC.30                    Jul-Dec01       c/LB
+
+The term of the Transaction shall be from the Effective Date of 01 Jul 2001 
+to the Termination Date of 31 Dec 2001.
+
+The Index for a month shall be the Cents/Pound price of Ethylene Monomer 
+published under the headings "North America Product Prices for (DATE): 
+Ethylene Net Transaction Contract" in the month-end issue of Chemical Market 
+Associates, Inc.'s Monomers Market Report effective for such month.
+
+The price is quoted in cents (US) per unit of measure which will be the 
+Contractual Currency.
+
+The unit of measure against which the price is quoted shall be pounds.
+#6
+
+Ethylene Put
+
+US Ethylene Opt     CMAI      EP.30                    Jul-Dec01       c/LB

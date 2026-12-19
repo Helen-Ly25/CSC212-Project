@@ -1,75 +1,79 @@
-Debbie R Brackett
-10/15/99 10:34 AM
-I understand this is our stance here in the US for financial trades......but 
-why the difference in physical? English law?
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+	Susan Bailey
+	05/12/2000 05:00 PM
+		
+Carol,
 
-David Hardy
-10/15/99 09:16 AM
-fyi
-Justin Boyd
-15/10/99 09:16
-The underlying contractual structure for trades effected on-line between the 
-relevant Enron entity and a Counterparty is as follows:
+Not yet.  The master agreement documents were sent out by FED EX on Monday, 
+May 8th.
 
-if there is an existing Master for the particular product between the 
-contracting parties, that Master will govern on-line trades.
-if there is no Master between the parties, then the applicable on-line GTCs 
-will apply. 
+As for the effective date of the (a) Master Agreement and (b) Transfer and 
+Termination Agreement, both documents were given an effective date of May 3, 
+2000.
 
-If the terms of a Master are unacceptable to us for whatever reason (e.g. due 
-to insufficient credit provisions), then it may be appropriate to terminate 
-that Master.  
-If however, we wish to keep a Master in place but do not wish to use it for 
-on-line trades, then the counterparty needs to be notified of this and give 
-its consent.  Such notice could state that until the Master had been suitably 
-amended (i.e. by the negotiation of new credit provisions), then the on-line 
-GTCs will apply.
-
-Justin
-
-	
+	Carol St Clair
+	05/12/2000 03:46 PM
+		 
 	
 
-We are getting very excited about the BVI.  It's hard to believe it's only 5 
-weeks away.  I try to think about it whenever the stock market gets me 
-depressed (which is happening with altogether too much frequency these 
-days).  I see you guys got hit with a triple whammy today.  Oh well, can you 
-say "buying opportunity"?
+Susan:
+Has this Master been executed?  I forgot what we specified as the effective 
+date of the Transfer and Assignment Agreement with ARMS but we need to make 
+absolutely sure that the effective date covers all trades that are done by 
+ARMS and that there is no gap between that effective date and the effective 
+date of our Master.  Also, please make sure that Tana knows when the 
+Utilicorp Master becomes effective so she can notify the online folks.  
+Thanks.
+Carol
 
-I'm coming to NYC for a conference in a couple of weeks - any chance you guys 
-are free for dinner on Sunday the 31st?  We also need to talk about $ 
-sometime soon since I made the final payment on the boat a couple of weeks 
-ago.  Have you made your hotel arrangements (we still have a room reserved 
-for you for the night of the 20th which you won't need if you've made other 
-arrangements - and we can always get you a room there for the last night if 
-you want)?   And there's still the beverage list (you did get my fax, didn't 
-you?).  
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+	Carol St Clair
+	05/12/2000 05:02 PM
+		 
+John:
+Our credit person has agreed to the 3% equity test for cross-default.  With 
+respect to setoff, given our relationships with El Paso, this is an important 
+credit point for us and one that I guess the credit people will need to 
+discuss since it is important for us to have the Affiliate language.  Our 
+credit person is Brant Reves (713-853-9897).
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
 
-T. sends regards.  Hope you're well and not letting the market roller-coaster 
-get you down (my mantra is "think long term, think long term, think long 
-term").
+Rob:
+On the recording language issue, we can agree to the following:  Instead of 
+limiting it to trading, marketing and scheduling personnel, we can agree that 
+it is limited to all telephone communications that are made to or from each 
+party's trading floor. This is because all calls that originate out of our 
+trading area are always recorded no matter who picks up on the other line.   
+Does that work for you?  I'm still checking on the confirmation/transaction 
+tape issue.  Also, our credit person will agree to the Moody's trigger in the 
+MAC language that we discussed.
 
-Mark
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
 
-Let's go for dinner Monday night.  With any luck I'll be able to get to the 
-airport for a plane back to Houston Tues. night.
+Susan and John:
+We have finalized the amendment with Transcanada.  What we executed before 
+still works.  We modified slightly the LC form.  They are faxing me their 
+form of Guaranty and will send to Susan the docs.
 
-"Mark_Kopinski/INTL/ACIM/americancentury"@americancentury.com on 10/14/99 
-02:35:24 PM
-Yes I am glad it was rescheduled! I am around both days. Want to book a 
-dinner?
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
 
-I was glad to see that the next Monmouth meeting was rescheduled for a time
-other than December.  I guess Monmouth is a little harder to get to than 
-Chicago
-but it will be nice to see the campus again.
-
-I'm going to be in New York Nov. 1 & 2.  Any chance of getting together?
-
-Mark
-
-The people at Derivatives Week assure me that we should have access to their 
-web site (www.derivativesweek.com) by Wednesday. 
-
-User ID: enalegal
-Password: swap
+Rob:
+We can accept your comment regarding resolving conflicts between executed 
+confirms and Transaction Tapes.  Would you consider extending this to those 
+confirms that are "deemed" executed as a result of a failure to respond 
+within the period set forth in that section?

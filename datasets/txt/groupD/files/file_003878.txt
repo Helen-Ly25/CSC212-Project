@@ -1,74 +1,75 @@
-Best,
-Jeff
+Thanks,
+Kate
 
-Beware, the mighty reefer....
+I just entered these deals for Mark - 
 
-Maureen:
+586761 - sell pac
+586763 - sell bp
 
-Few things.  I was on the call with Steve today and he asked me to do a 
-couple of things.
+Thanks,
+Kate
 
-1) Send a summary of today's call to the email list that you've put 
-together.  I've got the list from the note you forwarded to me with the 
-call-in info for today's call.  Is that the complete list?  If not, could you 
-foward me the most recent one, which I'll use to distribute the summary?
+Stephanie Piwetz   04/19/2001 01:43 PM
 
-2) Could you set up another call for this Friday (May 18th) for 60 minutes at 
-10 CDT/8 AM PDT, and distribute to the same bunch of folks that were on 
-today's call?  Thanks a million.
+Prebon shows:
 
-Best,
-Jeff
+enron sells pacificorp  palo verde  4/23-4/30  25 mws   215.00
 
-FYI.
+enron sells bp energy  4/23-4/30  palo verde   212.00
 
-Best,
-Jeff
-	Scott Govenar <sgovenar@govadv.com>
-	05/14/2001 06:58 PM
-		 
-Following up on my previous e-mail, Mark Seetin with NYMEX sent the
-attached request for help to the California Manufacturers and Technology
-Association and WSPA for NYMEX's proposed direct access amendments
-currently pending before Congress.
+thanks
 
-Received: (qmail 20089 invoked by uid 41); 14 May 2001 23:51:17 -0000
-Received: from unidial.com (206.112.0.9)  by mx7.quiknet.com with SMTP; 14 
-May 2001 23:51:17 -0000
-Received: from markseetin (pool-63.52.131.137.dlls.grid.net [63.52.131.137]) 
-by unidial.com (8.9.3/8.9.3) with SMTP id TAA10253; Mon, 14 May 2001 19:49:05 
--0400 (EDT)
+These have been changed - and I changed the broker fee in 586569 to $15 flat.
 
-If  California businesses are to have any chance to avoid being forced to 
-endure  unbelievable rate increases under the CPUC plan, they must have 
-direct  access.? Subcommittee Chairman Barton has told us he supports DA, and 
-we  have several California congressmen considering introducing the DA 
-amendment at  this Friday's full committee markup.? Please contact ALL 
-members that you  can.? Mr. Radanovich, Mr. Ose, Mr. Lewis, Mr. Cox and Mr. 
-Shadegg(Arizona)  have all expressed positive interest, but none has given 
-the firm committment  necessary to introduce the amendment.? Use the 
-telephone, the fax, e-mail,  and any other method you can to convince the 
-members to push hard for DA in H.R.  1647.
-?
-Contact me with any questions.
-?
-Mark  Seetin
-Energy and Air Quality Subcommittee
- 
+Stephanie Piwetz   04/19/2001 02:19 PM
 
-Republican Members?-- with their staffers in e-mail format
+Please ch cp name for 2 bloomberg trades from Pinnacle to Arizona.....
+w/ contact names
 
-Full Committee Chairman Billy Tauzin (R-LA) David.Marventano@mail.house.gov  
-202-225-2927 fx225-1919
+586507.01  Leaf H.
+586569.01 Tom A.
 
-Chairman Joe Barton (R-TX), Andy.Black@mail.house.gov 202-225-2927  fx225-1919
+Thanks
 
-Chris Cox (R-CA), Andy.Olson@mail.house.gov 225-5611 fx225-9177
+It looks like both of these are in with Pacificorp. Were they corrected?
 
-Steve Largent (R-OK), Bob.Bolster@mail.house.gov 225-2211 fx225-9187
+Kate
 
-Richard Burr (R-NC), Brian.VanderBloemen@mail.house.gov 225-2071 fx  5-2995
+Stephanie Piwetz   04/19/2001 02:41 PM
 
-Edward Whitfield (R-KY) Karen.Long@mail.house.gov 225-3115 fx 225-3547
+586761.01   586762.01  should be Pacificorp.
+thanks
 
-Greg Ganske (R-IA), Doug.Stout@mail.house.gov , 225-4426 fx 225-3193
+I just spoke with Heather Dunton in Risk, and she said they've had problems 
+valuing index forward deals that settle at the last 5-day NYMEX average. So 
+to remedy the situation, they're taking a fifth of the volume out of the deal 
+each day, beginning five days prior to the expiry date. In this case, the 
+expiry date is 4/25/01, so they began with taking 5 MW out of deal 585480 and 
+putting it into a fixed price forward deal - 586775. Each day Heather will 
+take another fifth of the volume in 585480 and put it into 586775, and she'll 
+average the fixed prices each day to eventually end up with the last 5-day 
+average. That's the long and short of why this new forward deal - 586775 - 
+doesn't need to be confirmed. Our position with Deseret stays the same - it's 
+just split between two deals temporarily. 
+
+Please call Heather or me with any questions. She's going to add another 
+comment in both deals to indicate the changes she'll be making, so it should 
+be apparent to everyone that 586775 does not need to be confirmed at any 
+point. When we get to the expiry date, Heather will kill that fixed forward 
+deal, since the index price will pull into the system and 585480 will value 
+properly.
+
+Sorry for the winded explanation, but I thought it was better to give you 
+more than less!
+
+Thanks,
+Kate
+
+   
+	
+	
+
+Can you check and see why we are not confirming this deal with Deseret?  It 
+is on the not to be confirmed list.
+
+Thanks!

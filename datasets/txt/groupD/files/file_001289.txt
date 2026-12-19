@@ -1,76 +1,75 @@
-PORTLAND TIMBERS vs. the VANCOUVER WHITECAPS
+According to the audit viewer, you entered this deal.  It is part of the PGET 
+acquisition.  The documentation we have on this deal indicates the price 
+should be 29.90.  
 
-			Gates Open at  5:35...Kickoff at 7:05
+Also, we have documentation that indicates there should be another deal that 
+matches the terms of #487052, but I thought it should be with PGET.  Number 
+487052 is with EES.
 
-					See me for tickets (your ticket counts as a MAX ticket for the day)
+Can you check into these and let me know.
 
-						Food and Beverages will be provided
+Thanks!
 
-						 
+After researching the position further, I am very much interested in formally 
+applying to work in Deal Control. I have spoken with Jeff Richter, Val Sabo, 
+and Carla Hoffman about the requirements and responsibilities of the job, and 
+I have a good understanding of the kind of candidate they're looking for. I 
+feel I fit that profile and am excited by the challenge it presents.
 
-Jon,
-Thanks for the schedule.  Unfortunately I won't be at tonights game or the outdoor game tomorrow.  I should be at the games next week though.
-Bill
+I have also spoken with Mollie Gustafson and Chris Calger, who have given me 
+their support in pursuing another opportunity within the company. (Although 
+they would be understandably heartbroken.) 
 
-Hi Guys (aka FC TBA),
+Please let me know at your earliest convenience how to proceed in applying 
+for this position. Thank you for your help, Amy.
 
-I thought you might like a copy of the Portland Indoor Schedule.  Here are
-the remaining 7 games including tonight's game.
+Kate
 
-MON JUN 11   9:15 PM    THUNDER!         vs    FC TBA
-WED JUN 20  10:15 PM    EINTRACHT ROACH  vs    FC TBA
-MON JUN 25   6:15 PM    ROWDIES          vs    FC TBA
-THU JUL  5   8:15 PM    FC TBA           vs    IMPALAS
-THU JUL 12   9:15 PM    FC TBA           vs    CARVE....
-MON JUL 16   8:15 PM    FC TBA           vs    STICK BUILT
-WED JUL 25   7:15 PM    BALLERSS         vs    FC TBA
+These deals are all parts of sleeves we did for EES, and we only include a 
+broker fee on the sale side of the sleeve. I ended up changing just two 
+deals; they're highlighted in red:
 
-THU AUG  2   9:15 PM    #1 vs #2 CHAMPIONSHIP GAME
+459812 - no change (buy side of EES sleeve)
+459813 - added .0075 broker fee (sale side of EES sleeve)
 
-Here is a link to the Portland Indoor in case you loose your schedule or
-want to know the standings:
+457489 - no change (buy side of EES sleeve)
+457490 - no change (sale side already contained .0075 broker fee)
 
-http://pdxindoorsoccer.com/index2.htm
+468444 - added .0075 broker fee (sale side)
+468440 - no change (buy side)
 
-Jon 
-
-I'm sorry I missed your call. I know you are busy but please let me know when you have something. Leaf called yesterday looking for clarification and I would like to be able to give him an answer.
-Thanks,
-Bill
-
-I don't have an update yet, but will chase first thing in the morning.
-
-Sorry!
-Amy
-
-Jim,
-Just a quick note regarding scheduling on Saturday.  There should be a 25 mw n-firm export for HE 7-10 and HE 13-22.  The schedule ID for HE 7-10 was CISO_EPMI_BUNNY.  The schedule ID for HE13-22 was EPMI_CISO_BUNNY.  For HE 11 and HE12, Danielle at the CISO misentered our schedule.  CAPS shows a final of 25 mws as a firm import.  This should be a n-firm export.  We recieved the energy as a firm export from the CISO.  All schedules should be under ECTSTSW not ECTRT.  If you have questions please let me know.
+And as a disclaimer - I'm getting my information from our traders, so if any 
+of this sounds incorrect, or if Natsource still disputes, please let me know.
 
 Thanks,
+Kate
 
-Bill
+Kerri Thompson@ENRON
+01/10/2001 12:07 PM
+kate:
 
-Let me know if you have any questions.
-  
+these are some deals that i was waiting on revisions from the broker on the 
+fees.  apparently they are saying there should fees on all of these trades.  
+can you pls check this out....
 
-We are long 25 mws in NP-15 at $54 for HE 7-22.  This is under the ST-WBOM line in CAPS.  We are long at $54.00
-Call me with any questions...
-Thanks,
-Bill
+459812
+457489
+468444
+468440
 
-Thank you Kysa,
-I appreciate the info.
-B
+thanks
 
-Hi Bill
+Mike Swerzbin says this deal is good - he's got it in his trade log as 
+Natsource. ???
 
-Your deal number is 642575, 25 MW, on peak for $53.46.
+Kate
 
-Kysa M. Alport
+Kerri Thompson@ENRON
+01/10/2001 02:06 PM
+493987, is not there deal
 
-Jim,
-Harbor and Martel were declined with the CISO for 06/08/01 HE 1 and HE 2.  The reasons: for Harbor the CISO inc'd them to 10, and ignored their operating limits as entered at 60 and 80.  Martel was inc'd but could not ramp up.  Both bids were properly entered by were ignored by the CISO.  Delano was incd'd and dec'd several times in the morning and was able to respond.
-Let me know if you have any other questions.
+494092
+Price is 174.00
 
-Thanks,
-Bill
+494093
+Price is 173.00

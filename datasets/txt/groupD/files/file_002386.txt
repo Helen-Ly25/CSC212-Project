@@ -1,76 +1,80 @@
-I've researched the incremental rate question and here's what I've been able 
-to find out:
+john.sherriff@enron.com
 
-In the context of a 7(c) application, FERC generally requires use of existing 
-Part 284 rates.  This was the case when TW applied for a certificate to 
-construct the San Juan lateral.  TW requested a separate zone rate for the 
-lateral in that proceeding but FERC stated that a section 7 proceeding was 
-not the appropriate forum.  The Commission stated, however, that it would be 
-willing to entertain an abbreviated Section 4 filing by TW to revise its Part 
-284 rates to inclue zone rates for the lateral.  So TW made a Section 4 
-filing and got zone rates approved based on the cost of service for the 
-lateral. 
+Tanya Tamarchenko
+09/01/2000 01:05 PM
+It's been a while since I put this together. Some assumptions, such as those 
+about the current VAR methodology may not be correct. But my ideas and the 
+math involved are hopefully reasonable. Let me know if you have any questions.
 
-Whether we construct the Big Sandy lateral under the blanket certificate or 
-not, it appears that we would have to file a limited section 4 if we want to 
-implement rates for the lateral that are different from the West of Thoreau 
-rates.
+Pavel, x34778
 
-As for whether an open season would be required, I assume it would not be if 
-Caithness is going to fully subscribe the capacity on the lateral.  However, 
-if other shippers are interested and we want to get the best rate we'll 
-probably want to have an open season.  In any event, in the context of a 7(c) 
-application FERC is going to put us at risk for recovery of costs, so it 
-would be to our advantage to sell 100% of the new capacity.
+Dear Colleagues and Friends
 
-At this point I am uncertain whether we even want or need different rates for 
-the Big Sandy lateral...ultimately it will depend on the cost of the project 
-and what rates would make it economic for TW to proceed.
+As some of you may know, I accepted the Swiss Re Chair at the University of
+Nottingham.  I have finally arrived.  All my email addresses will continue
+to work.  My new address is in my signature.
 
-I hope this helps...if there are further questions or if any of this does not 
-sound right to you let me know.   
+Cheers
+Richard
 
-   Michele Winckowski                08/17/2000 01:39 PM
+Richard MacMinn, Editor
+The Journal of Risk and Insurance
+The Swiss Re Chair in the Management of Risk
+Centre for Risk and Insurance Studies
+Nottingham University Business School
+Jubilee Campus, Wollaton Road
+Nottingham, NG8 1BB
+United Kingdom
 
-As you are aware, Transwestern is working with a shipper to potentially 
-provide service to a new power plant located approximately 40 miles off the 
-mainline in Arizona.  Although, the final negotiation are not complete 
-certain options are being evaluated, I need some assistance in interpreting 
-the regulations regarding the authority we should use for approval of this 
-project.  
+JRI Office: 512 471 0018
+Nottingham Office: 44 0115 846 6679
+eFax: 305 768-0522
 
-The facilities that would be constructed include a delivery point and 
-approximately 40 miles of pipe.  As these facilities are non-mainline, it may 
-be possible to construct the proposed facilities under the prior notice 
-provisions of TW's blanket certificate, provided the project satisfies the 
-blanket criteria (generally costs and environmental).
+Journal: mailto:jri1@uts.cc.utexas.edu
+Editor:  mailto:macminnr@uts.cc.utexas.edu
+Other: mailto:richard.macminn@nottingham.ac.uk
 
-With this in mind, I have the following issues and questions:
+JRI: http://www.aria.org/jri/
+Editor: http://macminnrd.bus.utexas.edu:83/
+Vita: http://home.austin.rr.com/macminn/
 
-Preliminarily, marketing is thinking that we may want to develop an 
-incremental rate  to recover the cost of the project.
+The only thing necessary for the triumph of evil is for good men to do
+nothing. Edmund Burke
 
-Would a new incremental rate for this service impact our ability to file for 
-approval under the prior notice provisions?  Note: Generally, Subpart F of 
-Part 157 (blanket regulations) does not address service issues as 
-transportation service is provided under Part 284 of the Commission's 
-regulations.  However, the regulations (o157.204)  set forth Who may apply 
-for a blanket certificate.   The criteria includes, among other things, any 
-interstate pipeline that has rates accepted by the Commission.  Therefore, 
-would an incremental rate have to be approved by the Commission before the 
-proposed facilities would be blanket eligible?
+Attached is the latest issue of Btu Weekly.
 
-Can a new incremental rate be established through a limit-section 4 rate 
-filing or is a case-specific certificate required?
+e-mail: info@Btu.net
+phone: 732-758-8222
+fax: 732-758-8286
 
-As the facilities will not include any mainline expansion - Is an open season 
-required for the project?  My opinion is "NO".  Do you agree?
+ - wg091800.pdf
 
-Your thoughts and assistance in this matter would be greatly appreciated.  
-Thanks MW
+Attached is the latest issue of Btu's Weekly Power Report
 
-Somehow the "one-part rate" glossary item fell off of TW's list so I've 
-revised it again.
+e-mail: info@Btu.net
+phone: 732-758-8222
+fax: 732-758-8286
 
-I owe Michele a call because she has a couple of questions.  Will do after I 
-finish options draft.
+ - wp091800.pdf
+
+mkorn@nymex.com
+
+VKaminski@aol.com on 09/12/2000 12:32:40 AM
+
+Content-Transfer-Encoding: quoted-printable
+Return-Path:=20
+<bounce-midday-2000_09_11_16_22_02-vkaminski=3Daol.com@pbulk01.thestreet.co=
+m>
+Received: from  rly-yc05.mx.aol.com (rly-yc05.mail.aol.com [172.18.149.37])=
+=20
+by air-yc05.mail.aol.com (v75_b3.11) with ESMTP; Mon, 11 Sep 2000 13:03:35=
+=20
+-0400
+Received: from  pbulk01.thestreet.com (pbulk01.thestreet.com=20
+[209.191.134.144]) by rly-yc05.mx.aol.com (v75_b3.9) with ESMTP; Mon, 11 Se=
+p=20
+2000 13:00:58 -0400
+Received: (qmail 17631 invoked from network); 11 Sep 2000 16:22:06 -0000
+Received: from bulk-mgr01.thestreet.com (prod@192.168.20.20)  by=20
+pbulk01-o0.thestreet.com with QMQP; 11 Sep 2000 16:22:06 -0000
+Date: 11 Sep 2000 12:22:06 -0400

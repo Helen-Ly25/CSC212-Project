@@ -1,74 +1,77 @@
-Thanks.
+US Wthr BP BDD Swap    Bond Portfolio   [Nov00/Oct01]    USD/BDD
 
-Question for the team:
+A US Weather Bond Portfolio Basket Degree Day Financial Swap Transaction with 
+The Maximum Payout Limit is ____ USD, multiplied by the quantity submitted by 
+the Counterparty via the Website.
 
-If it appears that we may have land which may not be able to stay off balance 
-sheet, is it preferable to have the land held by a different LLC than the 
-project LLC, with a lease to the E-Next/OBS compliant project co?  
+==============================================================================
 
-If that is the case, what about the possibility of burdening the land with 
-some low dollar hard costs?  I don't have anything in particular in mind, it 
-is more of a theoretical question.
+STEPS FOR APPROVAL:
 
-Thanks,
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Partially Approved"
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
 
-Kay
+TO APPROVE:  Right mouse click on "Approved"
 
-How much is it and should this be the final amount?  One thought I have is 
-that maybe we can retool the option agreement so that we pay them a flat fee, 
-which is enough to cover the expenditures.  Don't know if this works, but it 
-is one thought.  What do you think?
+Clem,
 
-Kay
+Attached is the resume of my dear friend, Carolyn Varela.  Carolyn started 
+working at Liddell, Sapp, Zivley, Hill & LaBoon a few months before I did in 
+1984 (while I left after 10 years for the greener pastures of Enron!).  
+Before coming to Liddell, Sapp, Carolyn was a Corporate Paralegal at Texas 
+Commerce Bank, one of the principal clients of Liddell, Sapp, and was a key 
+contact for handling the TCB relationship over the years along with the 
+primary lawyer she worked for, Mr. LaBoon, who maintained the TCB 
+relationship for the law firm.
 
-One more thing on the SDEC project:  According to the option agreement we 
-executed last October, we agreed to reimburse Certosa Holdings for actual 
-third party costs that they incurred in support of our necessary 
-applications, submittals and in seeking local approval.  Several weeks ago, 
-we recieved an invoice from Shutts & Bowen, attorney for Certosa Holdings 
-requesting reimbursement pursuant to the contract.  I forwarded this invoice 
-on th Ann Elizabeth not necessarily to pay for but to review considering this 
-whole soft cost hard cost discussion.  I recieved another call this morning 
-from Shutts & Bowen asking about the invoice.  What should I do? 
-Greg,
+Carolyn is a kind, cheerful person, a hard worker and a pleasure to be 
+around.  I was in the Municipal Bond Group and she was in the Corporate 
+Group, but we frequently backed each other up (as well as the Real Estate and 
+Lending teams) on closings, proofreading documents, large filings, etc.  I 
+think she would be a great asset to your team and Enron.
 
-You can call me on whatever you have, including Midway, SDEC and Medley 
-Dunn.  If I have a problem getting to something, I'll find help.
+ - cpv.doc
 
-Kay
+fyi
+	Mary Cook
+	04/18/2001 11:08 AM
+		 
+As a reminder, paralegals should distribute guaranties as stated:
 
-Kay,
+Incoming Guaranties:  Original to Leslie Campbell at EB2866, copies to file 
+and Anthony Campos.
+Outgoing Guaranties:  Original to Counterparty, copies to Leslie Campbell, 
+file, and Anthony Campos.
 
-Ann Elizabeth did not provide a designated hitter for the South Dade Energy 
-Center (Dade Development Company LLC is Optionee, Certosa Holdings is 
-Optionor) nor did she provide one for tne Medley Dunn project.  I have been 
-told that the Dunns are considering backing off their ultimatums that they 
-gave Ann Elizabeth and I regarding taxes to the town and assumption of 
-enviromental liability.  Who do I talk to about the Dunn contract while Ann 
-Elizabeth is out?  
-Kay Mann is the designated hitter for the Pompano and Deerfied projects while 
-I'm on vacation.  I've given her a down load of the status of Greg and 
-Steve's projects.  Chris Boehler at A&K will be the designated hitter for 
-Midway.  I'm not going to check my voice mail while I'm gone but, if 
-necessary, here are the contact numbers while I'm gone.
+All original distributions should be by hand delivery (internal) and courier 
+(external).
 
-Walter and Marlena Schilling  011-49-8218-89351 schilling.jun@freenet.de
+Thank you.
 
-Monika and Bernhard Steinacher 011-49-8232-8932 m.steinacher@schwabmuenchen.de
+Cordially,
+Mary Cook
 
-If you call, Walter and Bernhard and Bernhard's daughter, Susanne, speak very 
-good English.  Monika's isn't bad.  Marlena may get flustered and hang up on 
-you.
+At the request of Bob Shults, I am attaching our proposed form of 
+Non-Disclosure Agreement.   I am not sure if we have the correct legal name 
+of your company, so can you please verify that for me.  If you have any 
+comments or questions please call Mark Greenberg, Senior Counsel, at (713) 
+345-8897 or me at (713) 853-3399.  We look forward to hearing from you.
 
-Best of luck at Deerfield and hope to see Pompano on track when I get back in 
-the office on June 11th.  Kay is planning on going to Florida on June 12 for 
-the moratorium hearing and the rezoning hearing.
-
-I'm on the phone with GE.  Their initial response to the assignment stuff is 
-positive.  They want a letter which sets out the ownership of the LLC and 
-what we are doing on payment.
-
-I've been working on TECO term sheet, but I'm not sure I'll be done by 300, 
-depending on this call.  
-
-Kay
+At the request of Mark Greenberg, I am forwarding to you the proposed 
+Non-Disclosure Agreement between Pricewaterhouse (for CreditDimensions) and 
+Enron Credit Limited.  Mark Greenberg has spoken to the counterparty and made 
+a few changes to Pricewaterhouse's form.  If you have any questions about the 
+transaction, the business person on the deal is Kim Detiveaux here in 
+Houston.  Otherwise, we would appreciate your assistance in getting Richard 
+Sage in London to execute this agreement.

@@ -1,77 +1,74 @@
-Contract    Additional Ticks
+Williams relationship:
 
-Crude Oil    20 ticks
-Natural Gas    50 ticks
-Unleaded Gasoline   50 ticks
-Heating Oil    50 ticks *
+Williams Energy Marketing & Trading Company
+	Financial trading with ENA (ISDA)
+	Physical liquids trading with EGLI (GTCs)
+	Physical liquids trading with ELFI (GTCs)
+	Physical crude trading with ERAC (GTCs)
+	Physical natural gas trading with ENA (???)
+	Physical natural gas trading with ECC (Master Physical - gas)
+	Physical power trading with EPMI (Master Physical - power)
 
-(C) During the End of Week Session, Floor Members, Floor Brokers and their=
-=20
-customers may participate in the same manner as trading occurring during th=
-e=20
-regular RTH session, except that any order submitted during the RTH session=
-,=20
-including but not limited to resting orders such as stop orders, limit orde=
-rs=20
-and good until cancelled (GTC) orders, will be deemed to have expired as of=
-=20
-the end of RTH for purposes of this End of Week Session.  Accordingly, in t=
-he=20
-event that a market participant with such an expired order seeks to=20
-participate in the End of Week Session, a new order must be submitted.
+Williams Refining & Marketing, LLC
+	Physical crude trading with ERAC (GTCs)
+	
 
-(D) Prices for trades executed during the End of Week Session shall  be=20
-reported on public ticker services;
+Guaranties:	Incoming
+		$15 MM from The Williams Companies, Inc.
+			Covers physical and financial transactions of all commodities
+			Beneficiaries: ENA, ECC, EPMI          Covers:  Williams Energy Marketing & Trading Company, Williams Energy (Canada), Inc.
+		$15 MM from The Williams Companies, Inc.
+			Covers physical and financial trading of natural gas, crude, and numerous refined products
+			 Beneficiaries:   ECC, EGLI, ELFI, ENA, ERAC     Covers:  Williams Energy Marketing & Trading Company, Williams Refining & Marketing, LLC
+		$75 MM from The Williams Companies, Inc.
+			Covers physical power trading
+			 Beneficiaries:  EPMI     Covers:  Williams Energy Marketing & Trading Company
 
-(E) Current market prices and trades executed during the End of Week Sessio=
-n=20
-shall not be considered in determining any settlement price; and
+		Outgoing
+		$100 MM from Enron Corp.
+			Covers financial transactions of all commodities
+			Beneficiaries: Williams Energy Marketing & Trading Company, Williams Energy (Canada), Inc.     Covers:  ENA, ECC
+		$15 MM from Enron Corp.
+			Covers physical power trading
+			Beneficiaries:  Williams Energy Marketing & Trading Company     Covers:  EPMI
 
-(F) Floor Members executing trades during the End of Week Session shall mar=
-k=20
-a line across their trading cards prior to the entry of an End of Week=20
-Session trade.
+Carlos:
 
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
+	This is the project I was talking about.  Let's get together and talk.
 
-"
-http://208.206.41.61/email/email_log.cfm?useremail=3Dtana.jones@enron.com&r=
-efdoc
-=3D(01-150)"
+Jeff
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+Jeff,
 
-	Aparna Rajaram/ENRON@enronXgate
-	05/04/2001 02:27 PM
-		 
-Please see attached.
+I spoke with Stephen Noe, Director at Duke Energy Field Services, today regarding Duke's evaluation of the Pluto gathering line.  He confirmed that Duke is still in the $14 to $15 MM range for the pipeline.  He did indicate that his original evaluation did not include abandonment costs in the figure he gave me over lunch several weeks ago.  He is posturing toward the lower end of the range.  However, he did indicate that $14 MM appeared to be minimum type valuation. 
 
-Aparna Rajaram
-Ph: (713) 345-4563
-Fax: (713) 853-9476
-Aparna.Rajaram@enron.com
+Given that Duke's price for the pipeline is still in the range Enron that will consider selling the pipeline, would you please begin drafting the purchase sale agreement and the necessary assignments for the transaction.  Attached herewith is a document that you reviewed last week regarding the schedule and structure for the transaction.  If we could have draft documents for internal review by Monday November 26, I believe that we can complete the review and send draft documents to Duke on November 29th.  
 
-	Walter Guidroz/ENRON@enronXgate
-	05/04/2001 02:52 PM
-		 
-Attached are EOL approvals for both today and yesterday.
+If you have any questions or identify any material issues please give me a call to discuss x-33541.
 
-Also, for future reference, please contact Wendi LeBrocq who will be assuming 
-my duties as the EOL administrator within the Credit Risk Group.  Thanks!
+ 
 
-I would love to pick up you and Henry!
+Thanks  ... Kevin     
 
-	Alicia Goodrow/ENRON@enronXgate
-	05/07/2001 09:21 AM
-		 
-We have had an overwhelmingly favorable response to the May19 Church 
-Gourmet.  I have already added one extra party to accomodate the additional 
-guests.  We now have 48 participants and need a place at the table for 2 or 4 
-of them.  Is there any way that Tana or Kleta could add a couple of chairs to 
-their tables to squeeze in two more?  Poor Lisa Kennedy has found herself 
-with a potential for 16 guests in her townhouse and is not sure where they 
-will all fit.
+Ms. Alexander:
+
+	At the request of Tanya Rohauer with Enron, I am forwarding you a form Master Netting, Setoff, and Security Agreement together with a Collateral Annex.  I will start preparing specific documents for Williams, but thought this might be a good starting place.
+
+	I would appreciate it if you could forward these on to all appropriate parties.  In particular, if I could get the name of your lawyer so that I could forward things directly to him or her, that would be greatly appreciated.
+
+Thanks so much.
+
+Jeff Hodge
+713-853-6911  
+
+Peter:
+ 
+    Attached is as Assignment Agreement that Tenaska Marketing Canada would like to enter to move certain November ENA trades to ECC.  Frankly, this ultimately becomes a payables issue as most of the deliveries have been completed.  I have approved the document and am forwarding it on to credit to handle getting the signatures.  I would appreciate it if you could expedite this when it gets to you.
+ 
+Thanks, 
+ 
+Jeff
+Jeff, 
+Attached is the New Revised spreadsheet of Tenaska transactions which they want to assign to ECC.  Please note that the top two deals on the spreadsheet are booked as ENA to Tenaska Marketing Ventures....Tenaska wants those trades to be between ECC and Tenaska Marketing Canda as well.  
+ 
+This new spreadsheet (attached at the bottom on the right) shows our Deal Info. as well Tenaskas Deal info.  Mark Soulliere at Tenaska would like to have this ASAP...He would like to have the executed copy fax to his attention at (402) 758-6142.  Please call with any questions.

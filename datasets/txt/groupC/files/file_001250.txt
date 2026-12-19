@@ -1,72 +1,88 @@
-Please review and advise your comments and/or direction. 
+We are trying to get approval to send the message out ASAP as requested;=20
+until approval is received, the message is scheduled to be distributed this=
+=20
+evening.
 
- Also, should we review our proposal with other Senior Management before 
-responding.
+Have a nice day,
+Gary Sta. Maria
+Enron Messaging Administration
 
- Regards.
+We are in the process of preparing applications for position limit exemptio=
+ns=20
+for ENA=01,s NYMEX energy commodities futures trading.  These applications=
+=20
+require that ENA represent whether its officers, employees, owners, or agen=
+ts=20
+have a power of attorney, control or have a financial interest in any relat=
+ed=20
+commodity future(s) account either individually or acting with another pers=
+on=20
+pursuant to express or implied agreement.
 
-here they are.  gracias
+Please direct any responses to my paralegal, Tana Jones, via intercompany=
+=20
+email or call her at (713) 853-3399 by the end of business on June 15, 2001=
+=20
+if you have any power of attorney, control or have a financial interest in=
+=20
+any commodity futures account (other than an ENA or other trading affiliate=
+=20
+account).
 
-Didn';t one of you guys review this for all of us last time?  Let me know--my 
-memory isn't helping me today.  Marhta, please print the stuff for me.  
-thanks all  DF   
-William E Brown
-01/24/2001 02:31 PM
-Sent by: William E Brown
-Attached for your review and comment is the 1st draft of the above subject 
-report and the distribution memo for the same.
+IF YOU DO NOT HAVE A COMMODITY FUTURES ACCOUNT, YOU DO NOT NEED TO RESPOND =
+TO=20
+THIS REQUEST.
 
-Please print the report and memo, and mark your changes.  In the event you 
-are responding for a group, please indicate for whom you are responding.  
-Regardless of whether or not you have any comments you are asked to return a 
-hard copy of this report and memo to me  (indicate on the return copy that 
-you have no comments) in Houston, EB4783, by noon, Friday, February 2, 2001.  
-A  final draft of the report will be circulated on February 7, 2001, with 
-your comments due to me by noon, Friday, February 16, 2001.
+OK for me.
 
-Please note that the report is required to be filed with the Enron Corp., 
-Compliance Director and the BOD of Enron Operations Services Corp., by March 
-31, 2001.  Your assistance in timely filing the report is greatly 
-appreciated.  You may contact me at (713) 345-7023, with any questions you 
-may have on this matter.
+=09Stephanie Sever/ENRON@enronXgate
+=0906/05/2001 10:27 AM
+=09=09=20
 
-Bill Brown
+Tana/Kelly/Karen:
 
-pls print.  thanks df
-Susan Scott
-01/24/2001 11:12 AM
-Paul, as we discussed on the phone, here are my conclusions on the 
-terminability of our firm contracts with PG&E.  I believe Drew and Shelley 
-concur (and they are welcome to add their comments, of course).  
+The product long descriptions below will fall under the new product type: =
+=20
+ US Crude WTI Fin Spd
+=20
+Credit (Tom Moran) has approved copying the profiles for the new product ty=
+pe=20
+from the following:
 
-If PG&E fails to comply with our request for assurance of creditworthiness, 
-the "Termination" provisions of Section 16.1(b) of our General Terms and 
-Conditions will be triggered.  If PG&E fails to perform any obligation under 
-a service agreement, TW may terminate the agreement under the following 
-procedure:  1) TW serves written notice on PG&E that it is in default, and 
-that TW intends to terminate the agreement, 2) PG&E gets 30 days to remedy 
-the default, 3) if PG&E does not remedy the default within 30 days, the 
-agreement shall become null and void, after we obtain the requisite 
-regulatory approvals, which Shelley advises me would include obtaining 
-abandonment authority from FERC.  
- 
-The Bankruptcy Code provides that a utility may not alter, refuse or 
-discontinue service to a debtor solely because of commencement of a 
-bankruptcy action or because a debt owed by the bankruptcy debtor was not 
-paid when due.  However, the utility may alter, refuse or discontinue service 
-if neither the trustee nor the debtor, within 20 days after the date of an 
-order for relief, furnished adequate assurance of payment for service after 
-such date.  I am not a bankruptcy expert, but my point is simply that our 
-rights may change once a bankruptcy action is filed.  Let's hope that our 30 
-days runs before PG&E goes to Bankruptcy Court.  FERC has held that 
-termination of service cannot be inconsistent with federal bankruptcy law:  
-see El Paso Natural Gas Company, 61 FERC P61,302 (1992) (involving El Paso 
-Electric bankruptcy).
+ US Crude WTI Fin Swap
 
-As far as whether there could be a temporary release of PG&E's capacity, our 
-tariff does not contain any provision under which we could compel any shipper 
-to release its capacity.  PG&E certainly has the ability to release its 
-capacity, but it does not sound as if they would want to without some 
-incentive.
+Please respond no later than 10 a.m. on Wednesday, June 6.
 
-If there are any other questions give me a call (or Drew or Shelley).
+Thank you.
+
+Let=01,s plan on copying the existing counterparty profiles for US Crude WT=
+I Fin=20
+Swap and use it for this new product.
+
+Regards,
+tm
+
+Please approve the following new product type in Data Manager after 11 A.M.
+
+US Crude WTI Fin Spd
+
+(Please note that this product type will replace the existing US Crude WTI=
+=20
+Cal Spd Fin Swap)
+
+STEPS FOR APPROVAL:
+
+click the  START button=20
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD=20
+click the Enron Online Production Cluster "START" button =20
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up=20
+TO APPROVE:  Right mouse click on "Approved"

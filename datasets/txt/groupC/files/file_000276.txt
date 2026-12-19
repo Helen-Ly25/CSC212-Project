@@ -1,101 +1,77 @@
-Lack of input from biggest supporters:  Given the time and effort that many 
-of us put into the MSAP, we are concerned that we haven't been asked to join 
-with you in some of your plans for the program.   We are concerned that 
-decisions (example:  the single start date) are being considered in a vacuum 
-without what could be some valuable input from some of us.  
+Attend one of our World Markets Energy training sessions: 
+		
+September 11	1:30 - 2:30 P.M.	EB5C2
+September 11	2:45 - 3:45 P.M.	EB5C2
+September 11	4:00 - 5:00 P.M. 	EB5C2
 
-MSAP has taken a step backward:  Previously, with a dedicated leadership team 
-and staff, the MSAP had made great strides in the consistency of our on 
-campus efforts, the quality of candidates, the acceptance rate of top 
-candidates and the pride of participants in the program.  We feel that the 
-focus on the MSAP has diminished considerably over the last nine months, and 
-we are anxious to work with you to renew excitment for the program.  
+	Seats fill up fast! To reserve a seat, please call Stephanie E. Taylor at 5-7928
 
-Summary Concerns/Discussion Points:
+Check the eSource training page at http://esource.enron.com/training.htm for additional training sessions and vendor presentations.
 
-Disc   
+<Embedded Picture (Metafile)>
 
-Kim,
+Dear Vince,
+Your Northern Light account has been activated.  Please use the following to sign on:
+	User Name:	vkaminski
+	Password:	kaminski1
+Please let me know if I can assist you in any other way.
+Stephanie Taylor
+eSource
+5-7928
 
-Sally says that Wes Colwell will be assigning ENA representative.
+Ron:
 
-Patti
-x39106
+I added to your spreadsheet the valuation of the combined Peregrine and Shortfall restrictions using an approach that Vassant and I discussed yesterday. 
+It assumes: 
+	1) Below $50.00 Shortfall will have restrictions on the whole number of shares (18MM shares); 
+	2) Above $76.00 Peregrine will be fully rstricted.
+	3) Between $50.00 and $76.00 Peregrine will bear a restriction proportional to (S-50)/(76-50) on 18MM shares and 
+	   the Shorfall takes the restriction on the remaining shares.
+Let's fix some time today to discuss the approach and results.
 
-I read the applications, letters of recommendation and resumes on the plane 
-to Austin and in the hospital this weekend.  Below are my suggested seven 
-appointees to the Analyst Advisory Board.  I made the selections based on 
-their answers to the application questions, plus I attended to get a mix of 
-male and female, commercial and merchant service analysts rotations, current 
-operating company assignments, undergraduate schools, etc.
+ 
 
-I am sorry that I will not be able to join you in the meeting today. 
+Thanks
+Paulo Issler 
 
-Analyst  School  Current Rotation Rationale
+Paulo,
+Attached is the option valuation model that I put together.  Also, the high end number for the Peregrine/Shortfall forwards range is actually $75.89, rather than the $76 which I gave you.  Thanks again for the assistance.
+Ron
 
-Ilan Caplan  UT   CALME Structuring Both MSA and Commercial Analyst rotations
+ << File: Put Option Valuations.xls >>  
 
-Erin Rice  Trinity   CALME Structuring Vocal; good to be part of the 
-solution; female minority
+Larry,
 
-Brian Hoskins  Vanderbilt  ENA Trading  I will trust Jeff Shankman on this one
+I shall be glad to join you and Prof. Goldenfeld for dinner.
 
-Carrie Southard  Texas A&M  ENA - EOL  Current MSA rotation
+Vince
 
-Alejandro Veiga Rice   ESA - Venezula  Good ideas; diverse background
+Guys:
+         Professor Nigel Goldenfeld of the University of Illinois, [who
+also runs an options pricing software firm, NumenX, with Professor Mitchell
+Feigenbaum of Rockefeller University] will be visiting the University of
+Houston Physics department Monday and Tuesday September 24-25.  Goldenfeld
+arrives on Monday afternoon, and we were wondering if there would be any
+interest in anyone there going out to dinner with us on Monday evening
+(Sept. 24).  His Colloquium will be given at 3:00-4:00 PM (rather than the
+normal 4:00-5:00 PM) on Tuesday afternoon in room 634 SR1 on our campus,
+but at present it is on Soft Condensed Matter Physics, and I don't know if
+he will say anything about his work in "Econophysics."  He has also been a
+pivotal person in starting an "Econophysics" program at Illinois.  You can
+either let me know or get in touch with Mike Gorman, who is coordinating
+his visit, at 713 743 3558 (or Gorman@uh.edu).
 
-Courtney Votaw  Pepperdine  Corp. - PR  Adds interest to the mix with her 
-rotation & background
+                                                 Larry
 
-Adrian Woolcock Rice   EES   Sounds mature; good ideas  
-
-    
-
-Can you coordinate the Scott Tholen's team to do this ASAP?  Thanks.  Keep me 
-updated on when Fernley will have access.  Thanks. 
-Mark Frevert@ENRON
-11/27/2000 02:16 PM
-
-Please go ahead and get Fernley access to the DPR  . Thanks . Mark
-
-Approved.
-Sally Beck
-
-For your approval
-Stephen
-Kimberly Perkins
-04/14/2000 09:55 AM
-Stephen,
-
-Attached is your latest expense report for your review.  Please let me know 
-if any revisions are required.  Thank you.
-
-Kim
-
-I do know Susan so I could probably approve this request.  However, in my 
-staff meeting on Monday ( I know that Katherine was there, and not you), one 
-of the major points that I made centered around my approval of requests for 
-EOL access.  We can discuss when we get together on Friday morning.  Susan 
-needs to put her managers name at the bottom of this form, and the manager 
-should  okay this as well.  --Sally 
-	Security Resource Request System	
-Application Approval		
-Please review and act upon this request. You have received this eMail because 
-you are listed as an approver on the original request.
-			Instructions	
-For: 	Susan M Scott                   			
-Request	Original: 			
-Application Name:	EOL - Backoffice (US)			
-Request Type:	Grant			
-Role(s):	EOL- Bridge Monitor, EOL- Data Manager, EOL- Product Data Manager, 
-EOL- Reports, EOL- Stack Manager			
-Comments:	I was sent an email with my log-on and password and then sent a 
-subsequent email telling me to disregard. When I cold booted my computer and 
-tried to log-on I was unable to. I need access ASAP as I am supporting a 
-trader who does most of his deals on EOL.		Review the request in the Request 
-section at left.
-			For more information regarding who the request is for, do the following:
-			Click on the name for PeopleFinder info
-			See the Further Information section below
-			In the Approval Section, select Approve or Reject, enter comments as 
-necessary and click [Submit].
++------------------------------------------------------------------------------+
+| Prof. Lawrence S. Pinsky, Esq.                                   |
+| Chairperson                                                               |
+| Physics Department                                                   |
+| University of Houston                                                  |
+| Houston, Texas 77204-5005                                        |
+|
+|
+| Tel. +1 713 743 3552 (Private +1 281 488 6719)            |
+| FAX: +1 713 743 3589 (Private +1 281 488 4339)          |
+| e-mail: pinsky@uh.edu                                               |
++------------------------------------------------------------------------------+

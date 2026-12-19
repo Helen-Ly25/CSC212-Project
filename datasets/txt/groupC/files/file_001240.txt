@@ -1,74 +1,74 @@
-We welcome any ideas and/or suggestions that you may have to make the 
-conference convenient, worthwhile and/or enjoyable.  These should be directed 
-to Travis or myself via e-mail.
+Any GCP adjustments will be highlighted in red.
 
-We look forward to seeing you there.
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-Thanks!!!!
+ 
 
-	E*TRADE <customers@etrade.0mm.com>
-	06/09/2000 05:46 PM
+Best Rgds.
+
+Samuel x3-9890
+ENW_GCP
+
+Please see attached.
+
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
 		 
-Dear SARAH:
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-Once again, welcome to E*TRADE(R).
+US Steel Hot Rolled Plate Phy
 
-By opening an account with us, SARAH, you've proven that you're serious
-about taking personal control of your finances.
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-To further help you plan your financial future, we're offering you a
-book that tells you how to take full advantage of the knowledge
-and power of the Internet and online investing. 1
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-It's called "It's Your Money: The E*TRADE Step-By-Step Guide to
-Online Investing" and was written by E*TRADE Chairman and CEO
-Christos M. Cotsakos. This 200+ page book has a $16 retail value but
-is yours when you go to http://e-trade.0mm.com/CST008001 or copy and
-paste this URL into your browser, and place your next stock or mutual
-fund order by July 12th.
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
 
-THE GURU OF THESTREET.COM(SM) SAYS TWO THUMBS UP
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
 
-Don't just take our word that "It's Your Money" is a helpful resource
-for any level of investor.  Listen to what James J. Cramer from
-TheStreet.com has to say:
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
 
-"Finally, an objective handbook that takes into account everything you
-need to trade and invest online, from the computer and phone lines to
-fundamental and technical analysis.  This is it, the only book you
-will need, to figure out how to get control of your finances and beat
-the professionals at their own game."
+STEPS FOR APPROVAL:
 
-In this new book, you'll discover:
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-* How to turn $60,000 into a million bucks
-* Financial planning's "rules of engagement"
-* Where to stash your cash between investments
-* A four-step checklist for researching technology stocks online
-* The three key aspects of technical analysis
-* How to invest in IPOs
-
-Of course, once you do start actively investing with E*TRADE,
-you'll begin enjoying all the benefits that come from being with the
-#1 place to invest online(SM): 2
-
-* A Web site designed for speed and easy navigation
-
-* Safe and secure access to your money 24 hours a day, seven days a
-week 3
-
-* Smart Alerts(SM) that keep tabs on your investment activity
-
-* Customized watch lists of your favorite stocks
-
-* A Mutual Fund Center with access to more than 5,000 mutual funds 4
-
-So again SARAH, to get your copy of "It's Your Money: The
-E*TRADE Step-By-Step Guide to Online Investing," simply visit
-http://e-trade.0mm.com/CST008002 or copy and paste this URL into
-your browser.  Then place a stock or mutual fund order by July
-12th.  Once you do, you'll be receiving a guide book that we
-hope will make your personal online investing experience an
-even more rewarding one.
-
-Sincerely,
+Thanks Bill - appreciate your help!

@@ -1,89 +1,78 @@
-State=20
+Thanks
+Timothy L Ray@EES
+01/04/2001 05:01 PM
+Chris;
+Send this bill to Raquel Magana at 600 Jefferson.  She will forward it onto 
+Ronnie Shields in our Conn. office for payment.  
 
-b. State permit concerns do not appear to be a problem.  Sixty-three (63) o=
-f=20
-the 106 tanks were constructed before 1971 (and not modified or=20
-reconstructed). These tanks are grandfathered and require no permit as long=
-=20
-as throughputs do not significantly change. =20
+Ronnie;
+Please have someone look at the CES purchase agreement to see how these 
+should be handled.  I would assume that at a minimum, they would pay, 7/12ths 
+of the bill since the deal was consummated on July 31.  There may be 
+provisions where they bear all the taxes.
 
-All of the EOTT Texas tanks of any size constructed/modified/reconstructed=
-=20
-after 1971 and equipped with a floating roof are exempt under Standard=20
-Exemption 86, currently known as Permit-by-Rule 106.478.   None of the tank=
-s=20
-store material with a true vapor pressure above 11.0 psia, and total actual=
-=20
-VOC emissions authorized under exemption from any site does not exceed the =
-30=20
-TAC 106.4 limit of 25 tpy.   No registration for the exemption is necessary=
-,=20
-since the tanks are not located in a nonattainment county for ozone.
+Chris Germany@ECT
+01/04/2001 03:23 PM
+I have a tax bill to Columbia Energy Services in the amount of $5,606.78 for 
+gas stored at the Bear Creek Storage facility.  The amount is $5,606.78 and 
+it is for the the 2000 tax year.  I was notified about this yesterday and I 
+think it was due on 12/31/2000.
 
-New Mexico=01,s permitting program for petroleum storage tanks is being=20
-developed but,  currently, there are no requirements. Therefore, all EOTT=
-=20
-tanks in New Mexico meet state permit requirements.  However, when finalize=
-d,=20
-the control requirements for tanks in New Mexico will not be more stringent=
-=20
-than the federal NSPS Subpart Kb.  Therefore, a tank equipped with a floati=
-ng=20
-roof would be authorized to store petroleum product with a true vapor=20
-pressure up to 11.0 psia.   Only the four fixed roof tanks at Maljamar and=
-=20
-the one at Loco Hills could be affected.=20
+How do you want to handle this?  I was going to pay it and bill New Power for 
+the whole amount.  I will also have our tax department fax a copy to Jeff.
 
-4. Recordkeeping and inspection issues.  The grandfathered tanks have no=20
-requirements. For tanks subject to NSPS Subpart K, only capacity data is=20
-required.  Tanks subject to Ka and Kb require inspection, repairs if=20
-warranted, and recordkeeping. =20
+Robert, please fax a copy of the letter from Jimmie Smith and the CES tax 
+bill to Jeff Porter at 713-646-3499.
 
-Note: Especially for some of the older tanks, neither a manufacturer=01,s=
-=20
-identification plate or=20
-strapping table is available.  I would suggest that we pursue a records=20
-search of old EOTT files to verify construction dates.  I dont know where t=
-o=20
-start on this.
+Thanks
 
-5. Specific compliance/requirements summary.  The tabled information=20
-identifies the following:
+Timothy L Ray@EES
+01/04/2001 05:01 PM
+Chris;
+Send this bill to Raquel Magana at 600 Jefferson.  She will forward it onto 
+Ronnie Shields in our Conn. office for payment.  
 
-Federal
-- 2 tanks (McElroy 58005, Loco Hills 4602) may not be meeting NSPS control=
-=20
-requirements
-- 4 tanks (Maljamar 1519-1522)  may not be meeting NSPS control requirement=
-s
+Ronnie;
+Please have someone look at the CES purchase agreement to see how these 
+should be handled.  I would assume that at a minimum, they would pay, 7/12ths 
+of the bill since the deal was consummated on July 31.  There may be 
+provisions where they bear all the taxes.
 
-(All are cone tanks,  subject to Ka/Kb.  Based on a capacity > 472 bbls and=
-=20
-product true vapor pressure > 2.18 psia, the tanks require a floating roof =
-or=20
-closed vent system);
+Chris Germany@ECT
+01/04/2001 03:23 PM
+I have a tax bill to Columbia Energy Services in the amount of $5,606.78 for 
+gas stored at the Bear Creek Storage facility.  The amount is $5,606.78 and 
+it is for the the 2000 tax year.  I was notified about this yesterday and I 
+think it was due on 12/31/2000.
 
-- 28 tanks at 18 sites are subject to NSPS K/Ka/Kb inspection and/or=20
-recordkeeping requirements:
-K (recordkeeping of tank capacity, dimensions only):
-Foster 787, 790=20
-Quito-Hendrick 58044
-Sands 15089A
-Lynch 1511;
+How do you want to handle this?  I was going to pay it and bill New Power for 
+the whole amount.  I will also have our tax department fax a copy to Jeff.
 
-Ka/Kb (inspection & recordkeeping):
-  Burger 58018 (if returned to active status)
-China Grove 56007-56010
-  Garden City 56003
-Haskell, N. 58509 (if returned to active status)
-Haskell, S.  58023 (and 58022, if returned to active status)
-  McAfee 1523
-  McElroy 58005
-  Midland 1516
-  Scurry 1517
-  Wildfire 1524
-  Livingston-Ridge 68414
-  Loco Hills 4602, 68417, 68418
-  Maljamar 1519-1522
-  Sonora 1515 (if returned to active status)
-Thomas 68413
+Robert, please fax a copy of the letter from Jimmie Smith and the CES tax 
+bill to Jeff Porter at 713-646-3499.
+
+Thanks
+
+Hey gang.  Attached is the maualy invoice for Oglethorpe.  I have fixed the 
+pricing and the volumes on the top part of deal 516907 to match the maual 
+invoice.  Can we adjust the expected volumes in Sitara to match the manual 
+invoice?  If yes, how do you balance Unify since these are deal volumes and 
+not actual flow volumes.
+
+AND Sherri, how this be entered from the accounting side in Unify, since 
+scheduling vs actual flow vs billing are all different?
+
+Darla Saucier@ENRON
+01/04/2001 03:50 PM
+Can the Sitara ticket be updated to match this invoice?
+
+We have a FTGSS contract with a MDQ of 40,148 dts.  The primary receipt point 
+on this contract is storage.  BUT, we can flow some of this gas from 
+secondary points like Oakford or the Pools.  How much gas can be sourced from 
+Secondary receipt points?
+
+Good point.  Is that also Bear Creek storage?  The tax bill specifically 
+states Sonat Bear Creek storage.  I also left a voicemail for our tax guy.  
+There is no support for the tax bill so I don't know how the taxing authority 
+comes up with their number.  I would like to see it but I bet it takes a 
+while to get the support.

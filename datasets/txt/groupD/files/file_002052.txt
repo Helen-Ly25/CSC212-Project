@@ -1,74 +1,89 @@
-<< File: EPNG Capacity Proposal II.doc >> 
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>584</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Heh.... What's going on.. I was talking to Kevin the other day and he asked how you were and I soon realized that I never called you back to take you up on the beer.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>585</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Are you around this weekend.. I have tickets for the Golf tournament... for Friday and Sunday, was thinking of going. Any interest.. I will probably go sunday a.m.
-
-Drop me a line...
-
-PS... work is OK, I think we will be fine..every day is a new day but overall, my guys tell me we will be alright.
-
-BT 
-
-Ina, please make the tour arrangements for our group for Tues Nov, 6 at 3:30. West Gas trading and West Gas orig. ( I can get you the names if you need them).
-
-Let me know if this is booked and I will put on my calender. Other than Mike, the group does not know we are planning for this tour. 
-
-Thanks. BT 
-
-Jay, what is status on credit worksheet for MGI.  Pls advise. 
-BT 
-
-	
-Barry Tycholiz has requested a Master Agreement for MGI Supply, Ltd, therefore please prepare and forward to my attention as soon as possible a credit worksheet for same.
-
-Thanks!
-
-Debra Perlingiere
-
-My location number is 3206b.  pls forward packet. Thanks. BT 
-
-Thanks for helping out.  
-Dolores
-
- 
-
-SUPER SATURDAY WEEKEND 
-
-Thanks to all who have volunteered to participate in the Analyst & Associate 
-Super Saturday Weekend.  Your response has been tremendous.
-
-PLEASE NOTE.  You are confirmed to Interview.  Please respond with your location so that interview packets may be delivered.
-
-Saturday, November 3rd
-8:30am-12:00pm
-
-Please check in at 7:45am
-Enron Center North Cafeteria
-(Breakfast @ 8:00 am)
-
-12:00pm - Decision Meeting - 5c2
-(Lunch will be served)
-
-Can I have a look at this resume please.
-
-Hello Barry,
-
-My name is Todd Neugebauer and I am a manager in EBS Wholesale Origination in Europe.  I came over here as an associate in February and was promoted in June.  I am looking to move back into one of our more core areas and Ted Bland recommended I speak to you, or someone in your group.  If you have a need, I am going to be in Houston late next week and would be able to meet then to discuss any opportunities.
-
-Regards,
-
-Todd
-
-Randy Maffet would be a good reference, if needed.
-
-Todd Neugebauer
-Enron Broadband Services
-Enron House, 40 Grosvenor Place
-London, SW1X 7EN
-Direct Tel:  44 (0) 20 7783 2471
-Fax: 44 (0) 20 7783 1495
-Mobile 44 (0) 7899 062 376
-www.enron.net
-
-Pls do not restrict my ability to kill my career.... the problem with me sending this note internally is that they would probably want to hire the writer of this note to help restructure some of our outstanding agreements.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>586</OMNICalendarEntryID>
+        <OMNICreatedDate>10/25/1999 10:36:46 AM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

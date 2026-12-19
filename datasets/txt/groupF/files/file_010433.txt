@@ -1,0 +1,74 @@
+Kathy,
+I will be available on Tuesday but it would have to be either earlier or later on in the day.  I could meet with Britt at 3PM or at 9 AM. Any idea what this is regarding?
+Thanks,
+Bill
+
+Bill,
+
+Would you be available to meet with Britt Whitman, Houston Competitlve Analysis, at 11:00 a.m. on Tuesday, 10/23?  
+
+Thanks,
+Kathy
+
+Kysers,
+
+St-WBOM is long again for HE 2 through HE 5 at PV from PNM at a price of $15.50. We will be 20 mws long each hour for a day total of 80. Same deal # as yesterday--#826094. If you could adjust your sheets for tomorrow I would appreciate it.
+
+Remember, we are also short 50 mws for Monday in SP-15 at $27.60
+
+Sweet.
+
+Group,
+Here is some input from Tony at EPE regarding running their system. I think the EPE system was run very well on October 18th, but aside from that, this email shows how closely they are watching our performance and what they expect. Let's do our best to continue to provide them with good service.
+
+Thanks,
+Bill
+
+ Bill,  thanks for the visit we enjoyed it.  It is always helpful to talk
+face to face and have some frank discussion regarding   our current
+business relationship.  Hopefully, we'll be able to reciprocate with a
+visit in the near future.
+
+On a different matter, I was going over some recent historical data and
+have come across some instances where I believe we have room to displace
+gas-fired generation with inexpensive purchased power.  In order to do
+this, we need to tighten up our real-time operations.  By this, I mean to
+start putting all our gas-fired generation down to their minimums and
+replacing it with purchased power (this would apply to the early morning
+hours only, since we have some take or pay gas we still have to burn some
+base gas but this can be done during the day when prices are higher and our
+loss will be less).
+
+For example,  Thursday October 18, the unit commitment called for purchases
+of around 330 MW during the early hours (see attached unit commitment for
+amounts and times).  We only purchased 130 MW net during this time frame.
+So we ended up generating around 200 mwh at around $44/mwh when purchase
+power  was available for $19/mwh.  Furthermore, there was a sale for HE
+06:00 to ENRON/CAISO for $22/mwh.  When we enter this sale into our costing
+model, the sale will result in a loss of approximately $1,000 for EPE Power
+Marketing since the model will use marginal cost (gas-fired generation) to
+cost this sale.
+
+Please look into this matter and  call me if you have any questions or wish
+to discuss it further.
+
+(See attached file: dispatch.xls)
+
+Tony Soto
+Power Marketing
+543-4181
+
+Group,
+
+Our deal with EES has changed. As Ryan indicated in his email we are now charging $3 for EES up to 100 mws, above 100 mws to  200 mws we are charging $4, above 200 mws per hour we are charging $5.  However, when we have transacted with EES for a peaker product or day-ahead schedule we will not integrate our fee into their price for that quanity of mws. I will indicate in an email to you when this occurs. This is a bit complex but if you have questions just let me know.
+
+Also, EnMax has recently been buying energy from us at the BC Border. This turned out to be a "Canadian" firm purchase on the part of Enmax. Please do not fill any sale to EnMax with MPC energy. We need to treat EnMax just like ECC. We should buy an option or a call and then exercise that option. MPC does not have this capability and should not be used in this manner.
+
+Finally, the NW evening peak has arrived. The NW has been extremely tight through morning and evening peaks, often over $30 to pick up...
+
+Any questions, just let me know.
+
+Thanks, 
+Bill
+
+Tim,

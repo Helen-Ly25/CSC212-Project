@@ -1,77 +1,77 @@
-Brenda H Fletcher
-04/11/2000 09:09 AM
-Chris,
-Do you invoice CES Retail for the monthly and volumetric demand paid by ENA 
-to CALP?
+The Wall Street Journal reported Thursday that some bond traders believe En=
+ron's bonds won't continue to hold up better the company's stock.=20
+The company's five-year bond has decreased about 16% in the past two weeks,=
+ much less than the 50% decline in Enron's stock price since the Oct. 16 di=
+sclosure of the $1.01 billion charges.=20
+But the fall in the bond's price translates to a yield of 7.7 percentage po=
+ints above bellwether U.S. government bonds, which is widening from about 3=
+ percentage points two weeks ago. Although Enron is still an investment-gra=
+de credit, that kind of "spread" is more characteristic of a junk bond with=
+ a credit rating of single B or lower, the Journal said.=20
+On Wednesday, Fitch put Enron's credit rating on watch for a possible downg=
+rade, following a similar move by Moody's Investor Service earlier this wee=
+k.=20
+Several energy trading companies said Thursday that although they have conc=
+erns about Enron's credit quality, they have made almost no changes in poli=
+cy concerning the company.=20
+Dynegy Inc. (DYN), Williams Cos. (WMB) and Aquila Inc. (ILA) said they have=
+n't changed their credit policy concerning Enron, which accounts for about =
+a quarter of the trade in U.S. power and gas markets.=20
+The Journal reported that bond traders expect Enron executives to meet with=
+ rating agencies, debt-trading desks, big bond holders and banks next week.=
+=20
+Company Web site: http://www.enron.com=20
+-Susan Willetts; Dow Jones Newswires; 201-938-5388
 
-Chris Germany
-04/10/2000 06:09 PM
-This is a good time to bring this up.  Unless the original CES agreement has 
-changed, ENA will pay CALP a monthly demand charge of $103,417 from 1/1/2000 
-- 4/30/2000.  From 6/1/2000 - 7/7/2000, ENA will pay a (volumetric) demand 
-charge of $.02/mmbtu to CALP for any volumes utilized by ENA.
+Copyright ? 2000 Dow Jones & Company, Inc. All Rights Reserved. =09
 
-Which brings up 2 important points;
- 1.The month of May has not been addressed which means Robin needs to discuss 
-this with CALP (and she may have already)
-     However, currently we will not be showing any demand estimates for May.
+Enron Employees Watch Options Devalue as Shares Fall (Correct)
+2001-10-25 18:41 (New York)
 
- 2.  It's a new ball game starting 7/8/2000.
+Enron Employees Watch Options Devalue as Shares Fall (Correct)
 
-Comments/questions?
+     (Company corrects structure of standard compensation package
+in second paragraph.)
 
-Brenda H Fletcher
-04/10/2000 04:37 PM
-This contract is on the ECT April spreadsheet under CES Wholesale.  What is 
-the relationship between ENA and Commonwealth Atlantic?
-(Who pays transport invoice?  Any reimbursements?)
+     Houston, Oct. 25 (Bloomberg) -- Enron Corp. prided itself on
+sharing the wealth with employees when the company was posting
+record profits last year. Now, from the boardroom to the mailroom,
+employees are sharing the pain.
 
-Thanks,
-Brenda
+     Enron, the largest energy trader, grants stock options to the
+bulk of its 20,000 employees. Under Enron's standard compensation
+package, most employees get stock options equal to
+5 percent of their annual base salary, spokeswoman Meredith
+Philipp said.
 
-Chewies on the way!!!!
+     Employees held 46.8 million exercisable options as of the end
+of 2000, all at average prices above the company's current share
+price. The stock has dropped 80 percent this year.
 
-Hey Anita, I changed the price and attached is my calculation.  Your rates 
-are close enough as far as I'm concerned though.
+     ``Virtually every option is under water right now,'' Enron
+spokeswoman Karen Denne said.
 
-achin@colcnr.com on 04/11/2000 07:48:51 AM
-I came up with $2.60218 on Cook School Road for March and $2.93210 for April
-(using new fuel rate).  Maybe I'm calculating it wrong!  Tell me how you
-calculated it.
+     Enron's board sets the strike price for the options in
+December or January. Employees can't cash the options in and make
+a profit unless the stock is trading above the strike price. At
+the end of 2000, Enron shares were trading at $83.13. In December,
+the board set a strike price of about $80.
 
-For Nora I got the same rate you did $2.11
+     Shares of Houston-based Enron fell 6 cents to $16.35 today.
+They have lost 37 percent of their value so far this week.
 
-My worked.  How many times a week did you put down?
+     Enron said Monday that the Securities and Exchange Commission
+was asking questions about partnerships run by Andrew Fastow, who
+was ousted as Enron's chief financial officer yesterday. One
+partnership cost the company $35 million, and Enron bought back 62
+million shares from a partnership at a cost of $1.2 billion.
 
-I need to talk about how to handle CES storage in Sitara and Unify.  
+     Enron named Jeff McMahon, head of its industrial markets
+group, as CFO late yesterday.
 
-The people that need to be their are Jeff, Mark, Victor, and one ot the CGAS 
-schedulers.  Please let me know if you can meet tomorrow afternoon around 
-2:30 pm.
+                         Unvested Options
 
-Everyone else is more than welcome to attend.  Please let me know if you will 
-be attending.
-
-I will schedule a conference room after I know who is attending.
-
-Here is a quick and dirty worksheet.  I've been trying to come up with a 
-total daily activity worksheet on "Sheet 2".  The storage numbers and choice 
-numbers are on "Sheet 3" and the proxy numbers with the daily storage volumes 
-are on "Sheet 1".
-
-I faxed you the PSNC invoices for Jan and Feb.  They have a little comment on 
-their that PSNC has not been paid for either month yet.  Give me a call once 
-you get these.
-
-cg
-
-Hey Sparky!  FYI.  
-Scott Goodell@ENRON
-04/10/2000 03:45 PM
-For the Nora Gas, we historically priced it as follows...
-
-TGP LA Index (March 00) 2.56 less
- Fuel   2.22%
- Commodity  .0108
- Demand  .38
- Total Purchase Price 2.11 at Nora.
+     Another 96.1 million options granted to Enron employees
+hadn't vested as of the end of last year. About 15.4 million of
+them, or 16 percent, were at prices ranging from $6.88 to $20 a
+share. The rest vest at levels well above the current share price.

@@ -1,75 +1,75 @@
-We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+for later:  (i.e. next version)
+sort by groups:  24inc, EOL, EPEC
 
-We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+For clarification:
+Average price is per MW not per deal?
 
-1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
-or
-2) By opening the Stack Manager directly from your "native" desktop (stand alone computer).
+I've asked Susmitha Nalluri to work on this for you.  She sits 2 desks down from me and works on the VMS team.  She has experience with spreadsheets, however she is not yet familiar with the EnPower view of the database.  I have given her a query to give her a jumpstart on pulling the data data you need from EnPower.  She and I have also met to go over where the data is being pulled from.  In my abscence she can go to Lei, Pete, Matt or David about questions regarding the EnPower Data.  I told her to feel free to ask you or Kate any questions.  I brought her down to meet you and Kate but did not realize you both (as well as most people) had left around lunchtime.
 
-Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+Kate,
 
-If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+I told her you would be bringing her more information on the Dow Jones sheet.  I forwarded Susmitha our earlier emails about it.
 
-Thank you,
+Susan Amador
+503.464.8681 office
+503.703.6714 cell
 
-Dan Diamond
+I spoke with Jim Danielson at MWD regarding this cut on 11/26. We did not deliver the 25 mws to MWD. Jim at MWD requested that we "book out" the cut with him at the contract price of the 25 mws. I entered a deal to buy 25 mws from MWD at the contract price ($113.00) deal #882054, and a deal to sell to Calpine to capture LD's ($113.00) deal #882064. I attempted to enter this in the cuts database but got several errors and do not have confidence that this occurred. Please let me know if you have any questions.
+Bill
 
-Thought you all might want to see this.....
+TO WHOM IT MAY CONCERN:
 
-> Note:  To those of you who don't know powerpoint......at the end, to get
-> it off your screen, right click and double click on "end show"........
->
->
->
-(See attached file: MessageFromBoeing.pps)
+Tag number 38616 was cut for he 06 on sunday.  The schedule was 25mw to the ciso @ mead sinking with MWD.  Calpine couldn't supply the energy so the schedule was cut to zero.  I made every attempt to resupply the power from NEVP, which was willing to sell me the power for $16.00, but Dawn @ the CISO would not let me resupply the schedule.  I thought this to be sort of wierd considering even WAPA was on board.  Please see me with any question.
 
- 
- 
+Bert Meyers
 
-Just it case it is true!
-
-I didn't see where Lucille sent this to you and I wanted to make sure you
-knew about it.  Please tell everyone you can--especially my nieces.
-
- 
-Dont know if this is true...but with everything going on...its better to
-be safe than sorry!!!!
-
- 
-I checked this out at an urban legend site and I found no evidence
-of this being a hoax.. I pray it is.. However, just as a precaution. 
-Be safe, 
-Jessica
-I received the following message and immediately contacted the
-person that initiated it since I don't like to forward hoaxes. 
-Laura lives near L.A. and tells me that to the best of her knowledge 
-this is true; however, it could still be a hoax, it's up to you if 
-you take it to heart or not. 
- 
-Peggy 
- 
-All, My friend Megan here at work called the lady at the end of the
-email who confirmed that this is a legit email....she's very skeptical
-as well but decided to send it anyway.....SCARY, HUH....Mon 
-
- 
-I called and emailed the creator of this message and it is true.
+Theresa,
+Could you add DL-Portland Shift to this distribution. I would like the guys in Real-Time to be able to see this information when they come in.
 Thanks,
-Megan 
- 
- 
-FYI - I was very skeptical of this e-mail so I called the telephone
-number and it really was Laura Katsis at work.  She said that she did 
-write and send the e-mail in reaction to what her girlfriend told her.
-This could still be a hoax, but I am taking it a little more seriously 
-knowing that Laura is a real person who admits writing the e-mail and 
-who stands behind what she wrote. ----- Forwarded by Lisa Kent/US/Fabtech
-on 10/05/2001
+Bill
+ << File: gasdaily.01.31.2002.pdf >>  << File: powerdaily.01.31.2002.pdf >> 
 
-Hi All - 
+I have also not been able to approve these. I do need those folks to have access...
 
-I think you all know that I don't send out hoaxes and don't do the
-reactionary thing and send out anything that crosses my path. This
-one, however, is a friend of a friend and I've given it enough
-credibility in my mind that I'm writing it up and sending it out to
-all of you.
+Didn't know who this was going to.
+
+Michael S. Tully
+Trade Floor Support, Portland
+(503)464-7790 Desk
+(503)807-7862 Cell
+michael.tully@enron.com
+
+He who runs behind car, often get exhausted.
+
+Mike, I am not the approver for these rights.  Try Bill Williams.
+
+Regards,
+Will
+
+         
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077427&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077427
+Request Create Date : 11/27/01 12:44:35 PM
+Requested For       : kysa.alport@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077426&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077426
+Request Create Date : 11/27/01 12:43:45 PM
+Requested For       : bill.williams.iii@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077423&Page=Approval to review and act upon this request.
+
+Request ID          : 000000000077423
+Request Create Date : 11/27/01 12:37:52 PM
+Requested For       : michael.mier@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
+
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077422&Page=Approval to review and act upon this request.

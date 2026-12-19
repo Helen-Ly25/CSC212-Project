@@ -1,74 +1,76 @@
-Acquiring a Company
+http://www.bucklesofestes.com/images/image123a.jpg
 
-     In the following exercise you will represent Company A (the acquirer),
-which is currently considering acquiring Company T (the target) by means of
-a tender offer.  You plan to tender in cash for 100% of Company T's shares
-but are unsure how high a price to offer.  The main complication is this:
-the value of Company T depends directly on the outcome of a major oil
-exploration project it is currently undertaking.  Indeed, the very
-viability
-of Company T depends on the exploration outcome.  If the project fails, the
-company under current management will be worth nothing--$0/share.  But if
-the project succeeds, the value of the company under current management
-could be as high as $100/share.  All share values between $0 and $100 are
-considered equally likely.  By all estimates, the company will be worth
-considerably more in the hands of Company A than under current management.
-In fact, whatever the ultimate value under current management, the company
-will be worth fifty percent more under the management of A than under
-Company T.  If the project fails, the company is worth $0/share under
-either
-management.  If the exploration project generates a $50/share value under
-current management, the value under Company A is $75/share.  Similarly, a
-$100/share value under Company T implies a $150/share value under Company
-A,
-and so on.
+If you'd rather shop around try these (there are some outstanding designs)...
 
-     The board of directors of Company A has asked you to determine the
-price
-they should offer for Company T's shares.  This offer must be made now,
-before the outcome of the drilling project is known.  From all indications,
-Company T would be happy to be acquired by Company A, provided it is at a
-profitable price.  Moreover, Company T wishes to avoid, at all cost, the
-potential of a takeover bid by any other firm.  You expect Company T to
-delay a decision on your bid until the results of the project are in, then
-accept or reject your offer before the news of the drilling results reaches
-the press.
+http://www.bucklesofestes.com/
 
-     Thus, you (Company A) will not know the results of the exploration
-project
-when submitting your price offer, but Company T will know the results when
-deciding whether or not to accept your offer.  In addition, Company T will
-accept any offer by Company A that is greater than the (per share) value of
-the company under current management.  Thus, if you offer $50/share, for
-instance, Company T will accept if the value of the company to Company T is
-anything less than $50.
+http://www.lazyassranch.com/
 
-     As the representative of Company A, you are deliberating over price
-offers
-in the range of $0/share (this is tantamount to making no offer at all) to
-$150/share.  What price offer per share would you tender for Company T's
-stock?
+Disclaimer:   Please realize these sites were sent in jest.  If you actually 
+don any of the items contained within them I may be forced to sever all ties 
+               and deny ever having known you.
 
-     $______ per/share
+Number 8 made me think of you...
 
-Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 * 8+....
-       = 0       +.25  +.25 +.25 +.25  +...
-       = infinity
+Top Ten Signs Your Amish Teen is in Trouble 
 
-rules to a game:
-You flip a coin. If you get tails you win 0.  if you get heads, i give you
-$1.  Keep flipping until you get a tails, at which point you walk away with
-the money.  however, each heads you get after the first you double your
-money.  So if you flip heads 3 times and then tails, you get $4.  What's
-you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
-what you charge me play against you?)
+10. Sometimes stays in bed till after 6am. 
 
-i think its a jv with the trading side mostly staffed by goldman folks
+9. In his sock drawer, you find pictures of women without bonnets. 
+  
+8. Shows up at barn raisings in full "Kiss" makeup. 
+  
+7. When you criticize him, he yells, "Thou sucketh!" 
+  
+6. His name is Jebediah, but he goes by "Jeb Daddy." 
+  
+5. Defiantly says, "If I had a radio, I'd listen to rap." 
+  
+4. You come upon his secret stash of colorful socks. 
+  
+3. Uses slang expression: "Talk to the hand, cause the beard ain't 
+listening." 
+  
+2. Was recently pulled over for "driving under the influence of cottage 
+cheese." 
+  
+1. He's wearing his big black hat backwards. 
+  
 
-so, its a goldman co, but it also controls Duquesne and BGE?
+AND, get ready for August
 
-yes
+ Texas Heat
+>
+>
+>  <<heat.exe>>
+>
+>
+>
+>  <<heat.exe>>
 
-Please respond to <epao@mba2002.hbs.edu>
+ - heat.exe
 
-is constellation energy a goldman company?
+Lorraine, I've been studying the El Paso/Dynegy reservation reduction 
+mechanism (RRM).  Basically the deal was that Dynegy's minimum-pay obligation 
+would be reduced by the amount of the fixed cost component of IT revenues 
+generated by El Paso's transportation of IT volumes above a historical 
+threshold.  (The parties based the threshold on El Paso's monthly IT volumes 
+for the 12 months ended 9/30/97.)  The volumes in excess of the threshold 
+were calculated and a ratio of the volumes in excess of the threshold to the 
+total volumes was determined; the ratio would then be applied to the fixed 
+cost component of all IT revenues and the resulting dollar value applied to 
+Dynegy's monthly reservation charge, to the extent Dynegy had not met its 
+minimum pay obligation for a particular month.
+
+This provision of course met with heavy opposition; however, FERC allowed 
+it.  FERC stated that while the RRM had anticompetitive effects because it 
+created a disincentive for El Paso to discount IT, it was not unduly 
+discriminatory.  The "unduly discriminatory" conclusion was based on an 
+analysis on the potential effect on the Cal. gas transportation market -- the 
+Commission found that due to relatively weak market demand, neither Dynegy 
+nor El Paso appeared to have been able to influence prices because so much 
+firm capacity was available.
+
+I assume Russ may be after something similar to the RRM.  We would have to 
+file it as a negotiated rate but I feel fairly confident that we could get 
+FERC to accept it.

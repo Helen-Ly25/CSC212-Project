@@ -1,0 +1,82 @@
+Steve's question:
+
+What economics would determine if a developer could site a power plant in New 
+Mexico (maybe 3,000MW) and build a line to the grid in California versus us 
+expanding to deliver the gas to a power plant in California?
+
+What you're really asking here is "What are the comparative economics of 
+energy delivered by wire versus energy delivered by pipeline?"  In this 
+analysis, there are a few considerations -- (1) original capital cost to 
+construct facilities, (2) the operating cost of the facilities, including 
+energy loss, and (3) environmental and other permitting considerations. 
+
+ Engineers tell us that, as a rule of thumb, high voltage transmission lines 
+and tower facilities cost approximately $800,000 to $1MM/mile to construct 
+turnkey.  This figure is comparable to the $1MM/mile "rule of thumb" we use 
+for turnkey construction of mainline diameter (30-36") high-pressure steel 
+pipeline.  
+
+In terms of operating costs, for anything over 100 miles in length, there are 
+three (3) basic sources of energy loss in electric transmission: (1) 
+transformation loss, (2) radiation loss (EFM) and (3) heat loss across the 
+conductors.  A rule of thumb for electric transmission loss is 3%.  This 
+number is comparable to the actual fuel used for compression on 
+Transwestern's pipeline.   
+
+The most critical issue impacting construction of high voltage transmission 
+lines is in the area of permitting.  There just aren't many new transmission 
+lines being approved.  It was suggested by more than one source that an 
+electric transmission project on the order posited in your example, could 
+take anywhere from 6 to 10 years to secure authorization.  The issues of 
+electromagnetic field (EMF) radiation around high voltage power lines, along 
+with other wildlife endangerment concerns, are significant obstacles in 
+securing permits for right-of-way.
+
+In short, the answer is that while the economics on face appear to be 
+comparable for construction and operation of both natural gas pipelines and 
+electric transmission lines, the protracted permitting process for electric 
+transmission lines tips the scale considerably towards the more immediate 
+returns available on investment in natural gas pipeline infrastructure.
+
+Drew's questions:
+
+1. What are the key factors that determine where a power plant developer puts 
+his plant?
+
+For purposes of this exercise, I'm assuming we're talking gas-fired 
+generation.  Developers generally describe four considerations in deciding 
+where to site a new electric power plant:
+ 1. Market area demand (distributive) and/or Transmission access to market
+ 2. Water rights for turbine cooling
+ 3. Ease of permitting (environmental, encroachment, fed/state/local 
+regulations, affected agencies/jurisdiction)
+ 4. Proximity to natural gas pipeline/supply infrastructure  
+
+2. Do the transmission access and pricing rules of the various 
+utilities/power pools vary all that much or are Order 888 tariffs pretty much 
+the same all over?
+
+FERC Order 888 and 889 require public utilities to commit to standards of 
+conduct and to file open access tariffs affecting transmission among and 
+between other utilities and/or power pools in the various operating regions.  
+FERC ordered public utility transmission owners to provide transmission 
+access and comparable service to competitors and to functionally separate 
+their transmission/reliability functions from their wholesale merchant 
+functions. The rulemaking is analogous to the open access requirements under 
+FERC Order 436/500/636 affecting interstate natural gas pipelines.  It's 
+pretty obvious from the California example this past summer, that with 
+respect to the overall operation of a deregulated power market in individual 
+states, particularly as concerns the establishment and regulation of 
+Independent System Operators (ISO's), there is substantial room for 
+improvement (and possible further FERC involvement).
+ 
+"In the open access final rule (Order No. 888), the Commission issues a 
+single pro forma tariff describing the minimum terms and conditions of 
+service to bring about this nondiscriminatory open access transmission 
+service.  All public utilities that own, control, or operate interstate 
+transmission facilities are required to offer service to others under the pro 
+forma tariff.  They must also use the pro forma tariffs for their own 
+wholesale energy sales and purchases.  Order No. 888 also provides for the 
+full recovery of stranded costs--that is, costs that were prudently incurred 
+to serve power customers and that could go unrecovered if these customers use 
+open access to move to another supplier."

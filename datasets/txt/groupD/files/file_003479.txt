@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>1022</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/21/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/21/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/21/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/21/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/21/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/21/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/21/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/21/2000 01:00:00 PM-06/21/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Sahara testing</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+I have been relying soley on Jose and Claudia for interpretations of the 
+relevant regs. I have not seen Enlish translations of the regs or the CCT & 
+CUST so I don't know how we get charged. I think Jose has some idea and I 
+seem to recall US$.0007/kw-hr but I don't have anything official.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>1023</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/22/2000 07:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>06/22/2000 07:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/22/2000 07:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/22/2000 07:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/22/2000 07:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>06/22/2000 08:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/22/2000 08:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>06/22/2000 07:00:00 AM-06/22/2000 08:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Put in deals for tomorrow</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Richard A Lammers
+12/18/2000 12:06 PM
+Sent by: Richard A Lammers
+Jose and Rob- This note is short and sweet and seems to say what we want it 
+to say,i.e the changes in the transmission regs came after the PPA was 
+signed,this really is the responsibility of Furnas and any costs can be 
+recovered thru economic equillibrium. However ,I think we need to bolster the 
+change in law argument by referencing the section in the PPA , provide some 
+economic examples of the type of financial exposure to the project and 
+reference the sections in the operatin accord and ppa where Furnas is 
+responsible for all charges after the delivery points.Jose- please focus on 
+cleaning this document up today so we can deliver the note asap. The lenders 
+raised the delay in getting this note to them again last Friday.Rob- do you 
+have some calculations that you have done that everyone can review for 
+inclusion into the note.We also need your review of the note for correct spin 
+on how you want to deliver to the banks
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>1024</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/22/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>06/22/2000 08:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/22/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/22/2000 08:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/22/2000 08:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>06/22/2000 09:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/22/2000 09:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>06/22/2000 08:00:00 AM-06/22/2000 09:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Reviews</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Em anexo, sum?rio da minuta preliminar do memo, conforme combinado. Gostaria 
+receber seus coment?rios, para conclus?o do trabalho.
+Atenciosamente.
+Cl?udia Bonelli.
+
+Tozzini Freire Teixeira e Silva Advogados
+S?o Paulo SP
+Brazil
+E-Mail: ceb@tozzini.com.br
+Telephone: 55- 11- 232.2100
+Telecopier: 55- 11- 232.3100
+Assistant Marta Bevilacqua, Extension 114
+
+_________________________________________________________
+Warning
+This message may contain confidential material.
+If you have received it by mistake please let us know and then destroy it.
+Do not copy this message or disclose its contents to anyone.
+Thank you.
+
+ - 12-14ME1.DOC
+
+Novak and I are still working on it. John's view is that the legal analysis 
+provided by Tozzini is not supportable based on the facts of certain regs, 
+etc.  We are trying to decide what are the implications so we can advise the 
+banks. It seems that we probably do need to assign the agreements.
+
+Rob,
+
+Your name came up on the Cuiaba taks list call today.  The issue was the 
+summary of the ONS contracts issue (who needs to signe ONS contracts... EPE 
+or Furnas?).
+
+Have you received the information you needed form Tozzini?  What is the 
+status of that memo?
+
+thank you,
+
+Steve Gray
+202-466-9174
+
+What's up with Laine and the incompetence routine?  
+
+Please confirm my inferences:
+
+1) The Southeast curve has been provided by the MAE in its official capacity 
+(do we have a reference from a press release or publication?)
+2) I assume the Southeast curve predicts the maximum marginal cost expected 
+to be dispatched for each period. Is this correct?  Is this for Peak demand 
+periods?  Do we have a prediction on an intra-day basis?
+3) The graph seems to  predict that EPE's cost will be below the Southeast 
+curve; therefore we can epect full dispatch (?)

@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>147</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:28 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Call Dan</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+I thought it might be easier to reply by email of the
+period, volume, and price for periods when the
+price for gas redelivered by Duke at Mobil Beaumont was not
+HSC Monthly Index - $.0375.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>148</OMNICalendarEntryID>
-        <OMNICreatedDate>8/19/1999 1:39:12 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Call Dan</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+You may want to come to this meeting. When we met with Bob Hall the other
+dayon OA, I mentioned that you and I should probably be included in the
+monthly meeting hemamete that we would have an idea of any problems that were
+occurring each month. If you have something else going on, don't worry about
+being there. I'll relay the info to you.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>149</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:06 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/16/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/16/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/16/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/16/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/16/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/16/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/16/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/16/1999 11:00:00 AM-08/16/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Call Dan</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+D
+
+We will have our monthly OA review tomorrow at 10 am with Steve Jackson. I
+will let you know the conference room soon.
+
+budo
+
+Rick Dietz@ENRON
+08/24/2000 05:30 PM
+The Enron Basketball Association is hosting a full court "five on five"
+tournament on September 16, 2000 from 8:00 a.m. untill 12:00 noon at Lutheran
+North High School near the Loop 610 north and Shepherd.
+
+You will be able to enter an entire team or enter as an individual and be
+placed on a team.
+
+If you are interested tajete participating, please contact one of the following
+people prior to September 7th:
+Jamie Lynn ext. 3-9515
+Rick Dietz ext. 3-5691
+Steve Kleb ext. 3-3959
+
+We will have a team captain's meeting on September 8th to discuss the
+tournament rules and prizes. We plan to limit the tournament to eight teams,
+so please sign up soon to join in on the fun. There is no entry fee for
+Enron Basketball Association Members.
+
+Thanks,
+
+Jamie Lynn, President
+Enron Basketball Association
+
+nesa
+
+FYI. Enron Methanol has been taking about 5,000 swing each day for August.
+So, I added 5,000 for September (#139057 @ GD) in addition to the 34,000 they
+nom'd.
+
+D
+Michael Mitcham@ENRON
+08/25/2000 02:39 PM
+Enron Methanol nominates the following natural gas requirements for the
+Methanol Plant for September 2000:
+
+34,000 mmbtu per day
+
+EGPFC nominates the following natural gas requirements for the MTBE Plant at
+Morgan's Point for September 2000:
+
+9,000 mmbtu per day
+
+Jackie,
+
+What does MOPS show for the days in question? It would be incorrect to add
+any days to the Adonis ticket mentioned below. It sounds as if the meter was
+allocated incorrectly in POPS and/or a deal was not pathed correctly in
+MOPS. Let me know what you find in MOPS.
+
+D
+
+
+
+
+Here is the issue for 1/16/99 at meter 984132.

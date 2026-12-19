@@ -1,75 +1,83 @@
-6. Is there an up-to-date set of exhibits?  
-[Fairley, David]  
-The Marketing Strategy, the Trading and Risk Policy, and the Description of 
-Asset Management have been upated.  The other Exhibits have not been 
-modified.  The Marketing Strategy and Trading & Risk Policy have been 
-discussed at length with MDEA (MDEA commercial, not legal), and their 
-comments/questions incorporated.
-  
- 
+This is a risk appetite question at the end of the day.
 
-7. It would help if theh commercial part of the team could send me the 
-following, in words and/or formulae:
+      Jane
 
-The defn and method of establishing the bogey (target production cost) 
-formula can be an exhibit, which would be great for the commercial team to 
-work on.  
-[Fairley, David]  
-Thought we had this covered in the definitions and obligations of the 
-parties.  Will look at it again.  Conceptually, MDEA, Services Group, and 
-Orig are in full agreement, so we need to make sure that the contract 
-language is clear enough.
-[Rorschach, Reagan]  See attached exhibit detailing the calc with an example.
+      ----- Forwarded by Jane McBride/AP/Enron on 10/20/2000 05:57 PM
 
- Are we determined how we should deal with imbalances (part of cost of 
-power)? 
-[Fairley, David]  
-There are three considerations on this: (1) who wears imbalance exposure?, 
-(2) who manages imbalances (hourly type activity), and (3) who pays for 
-imbalances?  Imbalances are billed by Entergy directly to MDEA under their 
-Network Services Agreement.  EPMI's hourly desk manages the load/resource 
-items hourly, but MDEA has the exposure (physical and price) to imbalances.  
-Weather/load changes, and fluctuations in supply create hourly imbalances 
-(they happen, they are uncontrollable, and we fix them) which EPMI's hourly 
-desk manages as part of the imbalance service described in the definitions 
-and obligations of the parties.  A different section in the contract states 
-that MDEA wears the exposure.
+                          Jane McBride
 
- How are we setting the bogey?    Formula?   [Fairley, David]  The bogey is 
-set when the load projection and stack models are run each day.  Both parties 
-participate by providing certain necessary info and discussing results and 
-planning the day's activities.  
-[Rorschach, Reagan]  Records of bogey decisions will be archieved
+Paul.TYO.Davis@BakerNet.com, Morten E Pettersen/AP/Enron@Enron, Joseph P  
+                                               Hirl/AP/ENRON@ENRON
 
-Subject to audit?  [Fairley, David]    Yes, but they would be auditing 
-something that is jointly derived each day.  Frankly, they would like to have 
-less involvement; ie, they trust us to do it all, but we are requiring them 
-to participate and buy in every day.  
+                                               Subject:     ... Urgent
+Weather Derivative Advice ...(Document link: Jane 
+                                               McBride)
 
-Two bogeys or one (gas and oil)?
-[Fairley, David]  
-One bogey for power.  Gas is an input for determining the bogey.
-[Rorschach, Reagan]  Bogey set day-ahead.
+   
 
-What is defn of profit?  I think I have the general idea, but a sentence or 
-two would be helpful as a reality check.  
-[Fairley, David]  
-This is in the pricing calc's.  Should we have a definition?
+      Dear Alan and Mark,
 
-What costs are included on the buy and sell side [Fairley, David]  see cost 
-definition being provided separately.
- 
+      I am going to need you to help me make a risk decision.  I
+welcome input
+      from Mark Evans but he may be more comfortable leaving this up
+to Alan and
+      Mark because Alan and Mark have been involved in this gambling
+issue from
+      the beginning.
 
-Re stack model: a sentence or two describing what it is and how it is used. 
-[Fairley, David]    See definition in my mark-up's to the main agreement. 
+      Jeremy Pitts and I have had a brief conversation re my email to
+him below,
+      this afternoon, but he will not be able to get written comments
+signed off
+      by Japanese lawyers to me until Monday.
 
-Updated exhibit on facilities, contracted resources, operating limits. 
-[Fairley, David]   Services and Orig are reviewing these, but other than what 
-was mentioned above, probably no changes unless you see a specific area that 
-is a problem. 
+      The situation relates to the Tokyo's office's first weather
+derivatives
+      deal, which is with a company called Toa Reinsurance.  In a
+nutshell the
+      situation is that negotiations have come to a standstill because
+neither
+      side can move on their positions re the gambling warranties.
+The deal of
+      course though has already been done over the telephone several
+weeks ago.
 
-What information does MDEA need for us to provide in order to split 
-costs/profits?  Are we clear that Cities buy gas, MDEA buys/sells power?
-[Rorschach, Reagan]  I will be getting exhibits of the reporting both daily 
-and monthly.  We need to make sure to limit our info providing 
-responsibilities to those reports.
+      In a nutshell then, based on discussions with Jeremy Pitts, but
+to be
+      clarified by Japanese lawyer on Monday, the situation is:
+
+      1.   In terms of Enron Japan's ability to trade weather
+derivatives here,
+      we are operating in the grey even if we can get warranty
+5(c)(ii) from
+      them.
+
+      2.   ToaRe will not give us the important warranty - 5(c)(ii)
+below,
+      because they say they can't.  They say they are not actually
+"entering into
+      the deal to hedge weather related risks arising in the ordinary
+course of
+      their business" - which is what the subject warranty says.  B&M
+have
+      advised that the obtaining of this warranty from a counter party
+helps keep
+      us in the grey and out of the red in terms of what we are doing
+and also
+      gives us comfort that the counter party can do the deal.
+
+      3.   ToaRe is, in addition, separately asking us to give them
+the same
+      warranty.
+
+      Jane McBride analysis
+
+      Re 3 - Given that our legal situation is grey at best, I do not
+think we
+      should be giving the warranty they have requested.  They say
+they will not
+      give us that warranty.  The issue then is whether we can go
+ahead without
+      getting the warranty from them, bearing in mind that a binding
+telephone
+      deal has been done.

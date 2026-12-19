@@ -1,74 +1,74 @@
-A number of recent analysts' reports characterized Enron as a hedge fund engaged in
-massive directional trading and representing huge risks to investors. One way to counter this
-crirticism is to emphasize the quality of Enron's risk amnageemnt system and
-our strong risk amangeemnt culture.  Our claims regarding the strong risk management
-technology and culture should be, however, supported  by reality.
+Would you be able to comment favourably or otherwise when you get a minute?
 
-It is critical that we continue to improve our risk management systems and also can
-convince the external parties (stock analysts, creditors,  credit rating agencies) about
-the quality of our financial technology. This can be done 
-through targeted disclosure of the elements of our technology, as we have done frequently in the past.
-by reality.
+Many thanks
 
-2. Inputs from the trading desks vs. historical calibration.
+Andy
 
-The VaR system used in Enron is based on the assumption that as much input
-information as possible should come from the market (i.e. trading desks), or should be calibrated to
-the market observations (as opposed to historical data).
+               OPEN MEETINGS FOR NOVEMBER 2001
 
-One immediate improvement: we should review inputs that are not based on the trading desks
-information and move, if possible, to replace them with market based, forward looking data.
+The Capitol Connection is pleased to announce that it will broadcast the
+Federal Energy Regulatory Commission Open Meetings on:
 
-One should not assume, of course, that the information coming from the
-trading desks is perfect. One problem that is persistent in some portfolios is the disconnect
-between the posted forward vols curves and subsequent fluctuations in the forward prices 
-curves. The forward vols curves should be relatively unbiased expectations of future realized 
-forward price volati;oty. If this is not the case, back testing for some portfolios will 
-systematically fail. 
+         Wednesday, Nov. 7, 2001, 10:00 am ET
+         Tuesday, Nov. 20, 2001, 10:00 am ET
 
-One way to address the problem is to implement a module that compares systematically
-fwd vols posted by the trading desks with subsequent price movements. It will allow us to identify the 
-source of problems we see in some books.
+Meeting dates and times are subject to change without notice. For current
+information, you can go to our website at www.capitolconnection.org <http://www.capitolconnection.org> for a
+link to the FERC's page or you can go to the FERC's web page at
+www.ferc.fed.us <http://www.ferc.fed.us>. The FERC Office of the Secretary can be reached at
+202.208.0400.
 
-3. VaR process management.
+                 SPECIAL MEETINGS FOR NOVEMBER 2001
 
-Given the size of our trading operation, we are running a VaR factory,
-a system designed to produce timely risk assessment for all the portfolios.
-What is missing is the industrial type process that guarantees the quality
-of the results.
+The Capitol Connection is pleased to announce that it will broadcast (via
+the internet and telephone) the following Federal Energy Regulatory
+Commission Special Meeting:
 
-Specifically, I am concerned about absence of one person vested with the responsibility
-for the model calibration. Right now this responsibility is dispersed in the organization
-and resides somewhere between the IT, RAC and Research. As a result we have
-inputs updated inconsistently and without proper quality controls. Some inputs used 
-currently in the system are 2 years old.
+Friday, November 2, 9.00 a.m. - 4:00 p.m. PST (12:00 noon - 7:00 p.m. EST)
+Topic:  Western Region's Energy Infrastructure and related matters.  This
+conference is being held at the WestCoast Grand Hotel in Seattle,
+Washington.  For the contract for this meeting, please go to our website at
+www.capitolconnection.org <http://www.capitolconnection.org>
 
-Another aspect of this problem is prioritization of different projects. In my view 
-some recent modification to the system tied up IT resources and were of marginal
-usefulness (and in some case on questionable
-understanding of mathematics). Of course, I can be wrong but there is was no systematic process to
-bring these issues to the table, in a meeting involving all the concerned parties
+If you have an annual subscription to the Capitol Connection internet
+service, these meetings are included in the annual fee.  Please contact us
+if you are interested in signing up for either of these meetings or want to
+get an annual subscription to our internet service.
 
-and 
+The Capitol Connection offers FERC meetings live via the Internet, as well
+as via phone bridge, and satellite, please visit our website at
+www.capitolconnection.org <http://www.capitolconnection.org>. or send e-mail to capcon@gmu.edu <mailto:capcon@gmu.edu> for more
+information. If there is a meeting you are interested in receiving, please
+call 703-993-3100.
 
-Hi,
+Sincerely,
 
-	As per your request, here is a very rough draft of the document you requested.  It is far from being complete.
+David Reininger
 
-	Hopefully while in London I will have time to work on it some more.
+Renee,
 
-	Your comments and feedback would be greatly appreciated.
+I wrote "check" as the method of distribution on the form I dropped off last Thursday.  I thought it would be more likely for the distribution to be made off-cycle.  
+However, if the distribution could be made on-cycle I would prefer direct deposit.  Is this email sufficient notice or do I need to do something else?
 
-Thanks,
-Iris 
+Thank you,
 
-Hello Professor Crew:
+Phillip Allen
 
-For your information I am forwarding you Vince Kaminski's travel itinerary for next week's conference.
+Carlos,
 
-Wednesday, May 23:
+I faxed you a copy of the contract to sell the property in Leander.  The title company is Chicago Title Company in Austin.  Their address is 1501 S Mopac, Suite 130, Austin, TX 78746.  Wendy Butters is the contact person.  Her number is (512)480-8353.
 
-Lv. Bush IAH	9:18 AM
-Ar Newark 	1:58 PM
+Phillip
 
-He will be driving to Tamiment.  Arrival by 4:00 PM.
+Jacques,
+
+Thanks for pulling together the copies of the organization documents.  Have you had a chance to gather the title work?
+Call or email when you get a chance.
+
+Phillip
+
+Renee,
+
+Thank you for digging in to the issue of Deferred Phantom Stock Units.  It is clear that the payment will be made in shares.  However, I still don't understand which date will be used to determine the value and calculate how many shares.  The plan document under VII.  Amount of Benefit Payments reads "The value of the shares, and resulting payment amount will be based on the closing price of Enron Corp. common stock on the January 1 before the date of payment, and such payment shall be made in shares of Enron Corp. common stock."  Can you help me interpret this statement and work through the numbers on my account.
+
+Thank you,

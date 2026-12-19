@@ -1,76 +1,76 @@
-Gregg
-	
-	
+Shari and Elizabeth,
 
-Welcome back.  I am sure you have been looking forward to getting all these 
-documents, so here they are.  Attached are the following:
+     We revised our CAISO language to address the 10 minute pricing
+implemented recently.  See attached.  Do you plan to change your language
+also?  As you can see, I took the easy way out and did not reference either
+the 10 minute price or the Hourly Ex Post Price -- I just said the price
+paid to CAISO by the Buyer.  Do you think this works?
 
-1)
+-Dede
 
-Current draft of the MEH Risk Policy.  Kay, Mary and I have discussed the 
-current draft line by line and are at the point where your review is needed 
-to proceed.  Vlady has reviewed the current draft and has no significant 
-changes.  
+(See attached file: CAISO LANGUAGE 092500.doc)
+ - CAISO LANGUAGE 092500.doc
 
-2)
+	drusso@reliantenergy.com
+	Sent by: Nina_Tillett@reliantenergy.com
+	10/11/2000 04:33 PM
+		 
+Attached is a clean and red-lined version of the CAISO language.
 
-Current draft of the Risk Procedures and Control Guidelines and accompanying 
-flowcharts.  Brent Price and his team have reviewed the Procedures and have 
-provided revisions where appropriate.  Linda and Mary have also provided 
-input which has been incorporated.  I need to circulate the draft to all 
-parties one more time to make sure everyone is comfortable with the last 
-updates and that there are no inconsistencies.
+-Dede
+(713) 207-5240
 
-3)
+(See attached file: CAISO LANGUAGE 101100.doc)               (See attached
+file: CAISO LANGUAGE 101100 RED.DOC)
+ - CAISO LANGUAGE 101100.doc
+ - CAISO LANGUAGE 101100 RED.DOC
 
-Current draft of the credit policy as last revised by Aparna.  The draft was 
-sent last night to Molly Harris at Enron for her review and I am currently 
-waiting to hear from her.  If there are any changes to this draft I will 
-notify you promptly and forward the newest draft.
-
-4)
-Current draft of the proposed cash management policy.  Jim Burns has reviewed 
-the proposed cash management policy and is in general agreement with the 
-procedures.  We will be drafting a Facility Agreement shortly which will 
-cover the specifics of the Enron Revolver to MEH.
-
-As for reports and a general understanding of limit development, modeling, 
-stress testing, etc., there have been several meetings over the last week.  
-Brent Price and his team were in Chicago last week to go over the daily 
-reports with Linda, Tim, Maria, Kay and Mary and discuss the development of 
-the Daily Position Report (DPR). To my knowledge, the only outstanding report 
-is the DPR.  The DPR you received on Tuesday was not an MEH only DPR and was 
-not scrubbed before it was sent out.  It was intended to show the format, but 
-they inadvertently pulled numbers into it.  I am expecting that a scrubbed 
-DPR will be sent out end of this week (Since the EMW and MEH books are 
-currently "flat", the DPR will not show any open positions or VAR - we can 
-discuss in more detail if you want).  Regarding risk management 
-methodologies, Mary has had discussions with Vlady and our research staff and 
-I have received positive feedback regarding the sharing of information.  
-
-I realize this is a large amount of information to digest, but I would like 
-to get together as soon as you have a chance to review the policies and talk 
-to Mary, Kay, Linda, etc. in order to come up with a list of any remaining 
-issues.  I acknowledge that this should and will be a evolutionary process, 
-but I also want to have a clear direction of what is necessary to approve the 
-policies.   Just let me know when you are available and I will make myself 
-available.
+can you arrange this for after 200 or on friday
+thanks
+	Felix Buitron
+	10/12/2000 09:03 AM
+		 
+Elizabeth, I have a monitor to install for you, please let me know when the 
+best time is to install.  Also, I'm I bring back your current monitor.
 
 Thanks,
 
-Gregg
+Felix
+Hardware Request Line Item	Master Request: 
+	Line Item Status:Scheduled
 
-Mark Haedicke approved the hiring of King & Spalding for this matter.  I will 
-drop Mr. Derrick a voice mail, but I would faint if he objected.
+				Hardware information:
+Item:	15IN TFT 5010 OPAL			
+Request Type:	Upgrade Existing		Request Date:	10/11/2000
+Requested By:	Janette Elbertson		RC #:	105657
+CO #:	0413		WO #:	
+Requested For:	Elizabeth Sager		Location:	EB3805
+Due Date:	10/18/2000		System # In Use:
+			PO # In Use:	0008373
+				20100138
+			System # On Shelf:
+			PO # On Shelf:	
+				
 
-John, we need to talk about the sale of the LLC, and the generation of a 
-draft doc re same.  Please let me know if you are available today to discuss 
-this transaction with Sr. Jacoby and me.  Additionally, it would be helpful 
-to discuss the tolling arrangement with Ken.
+	Comments and special requirements:
+Master Request Ops Comments:	
+Master Request IS Comments:	SM
+Line Item Ops Comments:	
+Line Item IS Comments:	
+	
 
-Thanks,
+				PO information:
+PO #:	20100428		Vendor:	COMPAQ DIRECT
+Order Date:	10/11/2000		Ordered By:	Shauncy Mathews
+				
+				
 
-Kay
+				Installation information:
+Team Assigned:	BaseSupport Team		Installed By:	
+Follow-up Due:	
+Follow-up Comments:	
 
-I haven't heard anything from David or Scott.  Have you heard anything from 
-Marvin or Bob?  Is there a meeting confirmed for Monday?
+				Customer order:
+				Received All Requested Equipment:  
+Explain:				
+	Technician Signature:

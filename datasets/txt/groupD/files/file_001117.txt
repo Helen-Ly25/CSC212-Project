@@ -1,74 +1,74 @@
-Let me know what you think after you have contacted them so we can move 
-forward with placement in your group.  Thanks.
+Can we discuss this tomorrow when I meet from 2:30 to 4:30
 
-Scott Neal
-10/04/2000 05:20 PM
-Thank you for sending.  
+dq
+Hi there Dutch!
 
-   
-	
-	
+How are you? Hope you're doing well.
 
-I received your needs request and hopefully you have seen the resumes that 
-were forwarded to you earlier today.  Please let me know if you did not 
-receive them.  Thanks.
-	
-	
+We having been working on a storage problem that Philip as given us the
+framework for.  In working out the details, we've come across a few
+questions that we know you can help us answer. I've included Philip's
+description of this problem in the word doc below, just for reference.
 
-Jana - Can you help Scott out with his request.  Thanks.  Ted
-Jennifer Milligan
-10/04/2000 09:06 AM
-Ted,
+1) In Philip's document, he lists discount factors over the months.  We
+understand that since the users are making storage decisions and hedging
+future months, they need to take time value of money into account.  What is
+actually being discounted? Is it NYMEX? Is it prices of the instruments?
+How does that factor into user's storage decisions?
 
-Jeanie and I met with Scott Neal (VP Gas Trading East Desk)  yesterday and he 
-mentioned that he needs an Analyst as soon as is possible.  Should I contact 
-Jana Giovannini or do you send her our request?  
+2) In our problem, we ask the user to fill out a storage schedule and then
+select instruments to hedge positions created by the storage.  In our other
+scenarios we have initial and natural position split out into the Enron
+risk buckets (Price, Index, Basis, GD) and have users choose the
+appropriate hedging instruments based on the risk areas the instruments
+cover.  In this storage scenario, the only positions created are by storage
+decisions.  What risk bucket would storage create a position in? My
+thoughts are that if the only positions created are by storage, then would
+the user really need only 1 type of instrument to hedge their risks?
 
-Thanks,
-Jennifer    
+Thanks in advance for your help, Dutch!
 
-do you need any info from me?
-How did our volumes look for Sept.?
+Ann
 
-It's that time again for the monthly and quarterly volumetric explanations!  
-The database for September is now ready for viewing.  Just as a reminder, 
-this is the shortcut on your desktop called "Statistical Database". 
+(See attached file: Storage Problem.doc)
 
-As there is continued investor focus on our Wholesale Operations, Investor 
-Relations requests that Business Analysis & Reporting provide monthly 
-volumetric analysis for Wholesale Operations in addition to the quarterly 
-analysis.  Please review the analysis for September 2000 and provide 
-explanations for all material changes (+/- 10%) for the year/year, 
-quarter/quarter, and month/month variances.  The current objective of 
-Investor Relations is to use this analysis as a resource to answer potential 
-investor or analyst questions, but it may be used for ad hoc requests and 
-presentations.   It is essential that the volumes be verified by commercial 
-personnel.
+This message is for the designated recipient only and may contain
+privileged, proprietary, or otherwise private information.  If you have
+received it in error, please notify the sender immediately and delete the
+original.  Any other use of the email by you is prohibited.
+ - Storage Problem.doc << File: Storage Problem.doc >> 
 
-Please forward your verification and explanations via e-mail to me by 3:00pm 
-Tuesday, October 10th.  Please feel free to call with any questions.
+dinner for 4 monday night at 8 pm
 
-Thanks,
+would you rather of gone jsut the 2 of us ?????
 
-Misti
-x39525
+hey there- see the link below to Delmonico's - the place at the Venetian that I tried to get us in last year in Vegas
+Do you want to call and see if we can get in for dinner one nite?
 
-Just wanted to let everyone know I started a new job last Friday:
-    Pipeline Power Partners
-    10000 Memorial Drive, Suite 200
-    Houston, Texas 77024
-    713-290-8762
-I'm back working on compressor stations and gas storage projects with some
-of the guys I worked with on the Columbia Gas Compressor station in '93-'94.
-Note new email address also.
+http://www.emerils.com/restaurants/delmonicolv/
 
-Barry called me last week about the well pump. It was not working and he had
-tried everything he knew to do. We decided to call Western Water Well
-Service in Conroe to check it out. Bottom line-it was beyond repair and we
-had to replace at a cost of $765.52. When our tenant at the time took it
-upon himself to dig a new well ($1500) he had them put in a real cheap
-pump-so that's why it went out in a relatively short period of time. We now
-have only $90 in the account so everyone needs to think about making a
-contribution sometime soon. If you have a question, please call.
+yes please on the directions
 
-Conrad
+Kingwood Cove it is! 
+Sunday 
+Tee Time(s):  8:06 and 8:12 
+Cost - $33 (includes cart) - that will be be $66 for Mr. 2700 Huevos. 
+ernie 
+Anyone need directions?
+
+ok done
+
+i don't care- it'll be fun with all  4 of us!
+
+dinner for 4 monday night at 8 pm
+
+would you rather of gone jsut the 2 of us ?????
+
+hey there- see the link below to Delmonico's - the place at the Venetian that I tried to get us in last year in Vegas
+Do you want to call and see if we can get in for dinner one nite?
+
+http://www.emerils.com/restaurants/delmonicolv/
+
+ENE Sells to Bank of America out of the money swap    Apr 2 Dec 2
+ENE Buys out of the money from Duke                         Apr 2 Dec 2
+Duke buys out of money from B of A                             Apr 2 Dec 2

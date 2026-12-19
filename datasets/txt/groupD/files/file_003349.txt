@@ -1,90 +1,111 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>25</OMNICalendarEntryID>
-        <OMNICreatedDate>7/12/2000 11:35:41 AM</OMNICreatedDate>
-        <OMNIEndDateTime>07/14/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>07/14/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/14/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>Meet with Brenda about Susan in 3748 Susan P=
-RC Copy of Accomplishmnents Pre Ranking</OMNI$AlarmDescription>
-        <OMNIStartDateTime>07/14/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/14/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Meet with Brenda about Susan in 3748 Susan PRC Copy of=
- Accomplishmnents Pre Ranking</OMNISubject>
-        <OMNIStartDate>07/14/2000 01:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>07/14/2000 01:00:00 PM-07/14/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>07/12/2000 11:35:53 AM;07/12/2000 11:35:54 AM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+=
+                                                            (Trade Date of =
+Thursday, September 27, 2001)                                              =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                   =20
+Click here to access index history << File: http://www.intcx.com/Subscriber=
+Servlet/subscriberservlet.class?operation=3DpowerIndexForm&hub=3DAll >> .  =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+   =20
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                            * volume repres=
+ents sell-side only *                                                      =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                   =20
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>26</OMNICalendarEntryID>
-        <OMNICreatedDate>7/19/2000 3:32:11 PM</OMNICreatedDate>
-        <OMNIEndDateTime>07/20/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>07/20/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/20/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>30C2 with the Mid market group</OMNI$AlarmDe=
-scription>
-        <OMNIStartDateTime>07/20/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/20/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>30C2 with the Mid market group</OMNISubject>
-        <OMNIStartDate>07/20/2000 01:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>07/20/2000 01:00:00 PM-07/20/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>07/19/2000 03:32:32 PM;07/19/2000 03:32:32 PM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+Hub=09High=09Low=09Wtd Avg Index=09Change ($)=09Vol (Mwh)=09
+Cinergy=09         $17.85=09         $16.50=09         $17.59=09-    .07=09=
+          64,000=09
+Comed=09         $17.00=09         $15.00=09         $16.08=09-   1.68=09  =
+         4,800=09
+Entergy=09         $17.10=09         $16.25=09         $16.55=09+    .16=09=
+          15,200=09
+Nepool=09         $32.25=09         $31.10=09         $31.67=09-   3.69=09 =
+          8,000=09
+PJM-West=09         $24.00=09         $23.45=09         $23.70=09-    .84=
+=09          24,800=09
+SP-15=09         $22.75=09         $22.25=09         $22.52=09-   2.51=09  =
+         3,600=09
+TVA=09         $18.00=09         $17.25=09         $17.58=09+    .53=09    =
+       9,600=09
+
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                            Includes all tr=
+ades done from 6 AM to 11 AM Central Prevailing Time on the trade date spec=
+ified for financially firm power delivered during the on-peak hours (6 AM -=
+ 10 PM CPT for Eastern hubs / 6 AM - 10 PM Pacific Prevailing Time for West=
+ern hubs) on the delivery date(s) specified.                               =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                         =20
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                           =
+                                                                         In=
+tercontinentalExchange is the world's most liquid trading platform for over=
+-the-counter energy and metals.  Active markets include North American powe=
+r and natural gas, global crude and refined oil products, and precious meta=
+ls.  Traded instruments include forwards, swaps, and options.              =
+                                                                           =
+                                                     =20
+To become an Exchange Participant or inquire about the indices, please cont=

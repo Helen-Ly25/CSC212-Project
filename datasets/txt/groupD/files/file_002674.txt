@@ -1,74 +1,76 @@
-That's what almost happened. Over the last three years, retailers like Green 
-Mountain Energy and Utility.com bought green power already available in 
-California and started to invest in building their own renewable energy 
-generators, like windmill farms and large solar-panel assemblies. Still, for 
-all the optimism and effort, only about 200,000 customers -- less than 1 
-percent of the 8.5 million households that had the option of switching 
-providers -- chose to support them. Many of those were swayed by a 
-deregulation-mandated credit of 1.5 cents per kilowatt hour for consumers who 
-switched. When natural gas prices were high, the credit actually represented 
-a real savings. Historically, environmentally conscious consumers have paid a 
-penny or two more per kilowatt hour for renewable energy, along with an 
-average monthly surcharge of $5.
+(Comments extracted from Engineering and Construction Weekly by Arnie Bailey)
+TW - Station 6-7 & Station 7-8 Smart Pigging - C.014524/C.014527
+Project will conflict with Station 8 Automation Project if conducted in September or later.  Actively chasing TD Williams and PII for their cost estimates.  Must review costs to determine if dollars are sufficient.  Project should try to be a done in August or sooner if at all possible.
+Contact:  Earl Chanley, Houston, (713) 345-6816/ James Moore, Houston,(713) 345-6815
 
-Then, last fall, the fledgling industry started to crumble. Energy 
-wholesalers like Enron (NYSE: ENE) and Calpine (NYSE: CPN) responded to a 
-rising demand for energy by raising their prices from 6 cents per kilowatt 
-hour to as much as $1.50. Green retailers had trouble getting credit to buy 
-power. Many chose to drop out of the market rather than have to charge a 
-price that was less than their cost. When the energy crisis hit, many green 
-consumers' bills more than doubled."
+Projected flows
 
-In light of the recent e-mail that was sent out, I thought that I would bring 
-this to your attention as it may warrant a response to bring clarity that 
-Enron does not raise prices, it transacts in a market where prices are set by 
-supply and demand.  The average person reading this could very easily come to 
-the conclusion that Calpine and Enron broke the back of the renewable energy 
-companies, which is clearly not the case.  Nonetheless, thought you might 
-find this of interest.
+DS
+Lisa Reichel <lreichel@calpine.com> on 05/24/2001 08:04:56 AM
+ <<SPTW0501.xls>>
 
-Chris Hilgert
-Enron Americas
-Enron Compression Services
+Lisa Reichel
+Mgr., Corporate Risk Management
+Calpine Corporation
+700 Louisiana Street, Suite 2700
+Houston, Texas  77002
+713-830-8841 Direct
+713-830-8749 Fax
 
-	eserver@enron.com
-	03/16/2001 09:59 AM
-		 
-The following expense report is ready for approval:
+ - SPTW0501.xls 
 
-Employee Name: James Steffes  
-Status last changed by:  Automated Administrator
-Expense Report Name: JS3/15/01
-Report Total: $4,231.54
-Amount Due Employee: $4,231.54
+You are correct looking at the models Ken  Chow ran before he left was between 175 to 225  this will allow the pig to move
+approx. between 5 to 6 miles an hour.
 
-To approve this expense report, click on the following link for Concur 
-Expense.
-http://nahou-wwxms01p
+DS
 
-Can we also get something in the stip that limits the market making activity 
-or at least promises a reexamination of the scope of the market making 
-activity after some period of time.  Also, can we strengthen the language to 
-give us something beyond simply a right to file  -- which is a right we have 
-anyway.
+   
 
-	James D Steffes
-	03/16/2001 03:34 PM
-		 
-Attached is the proposed Stip to allow PJM to move forward as an RTO.
+Darrell,
+At Gallup last year it took about 250 mmcfd to run the pig 6 miles per hour.  If my memory is bad someone let me know.  If we can move that amount with 7 & 9 easily then there should be no problem.
+Thanks,  Arnie
 
-In the Stip, we argue that PJM should be approved by FERC but condition our 
-acceptance on a FERC process to unify the Northeast markets.
+Darrell Schoolcraft
+05/24/2001 05:57 AM
+Is there a reason we think we will need to run station 8.  I think with the volumes we will have to move to insure 6 miles and hour for the smart pig
+will be approx. 100 to 200 m2.  If my thinking is wrong please let me know.  
 
-My only comment is to delete the final WHEREAS paragraph on congestion 
-management.  
+DS
 
-While our ability to later stop PJM from being an RTO is limited, I believe 
-that this gives us the ability to drive a consolidation of the Northeast 
-markets - which is one of the goals of the East Power desk.
+This is to advise that if we are now actively looking at rescheduling the smartpigging dates that was previously agreed upon at our Albuquerque mtg on April 11th, we need to know ASAP.  We do not have alot of flexibility in juggling schedules based on smartpig tool availability, but we can sure check and see what shakes out.
 
-In addition, I think that the overall direction of PJM in commercializing its 
-software is a good activity for our interest - even if we don't want 
-everything in their package.
+Plz let me know at the earliest possible date what the plans are here.
 
-Sarah is out until Monday when we need to get back with PJM.
+Thanks - Max
+
+(Comments extracted from Engineering and Construction Weekly by Arnie Bailey)
+TW - Station 6-7 & Station 7-8 Smart Pigging - C.014524/C.014527
+Project will conflict with Station 8 Automation Project if conducted in September or later.  Actively chasing TD Williams and PII for their cost estimates.  Must review costs to determine if dollars are sufficient.  Project should try to be a done in August or sooner if at all possible.
+Contact:  Earl Chanley, Houston, (713) 345-6816/ James Moore, Houston,(713) 345-6815
+
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+
+ - Southpoint Gas Model.xls 
+
+Revised estimate for Thursday, 5/24/01.
+
+                    Al J
+Sorry guys as it was sending I noticed a problem from 20:00.
+
+(Embedded image moved to file: pic29901.pcx)
+
+ - pic29901.pcx 
+
+Projected flows for Griffith.
+
+Ds
+Estimate for Friday, 5/25/01.
+                    Al J
+(Embedded image moved to file: pic03527.pcx)
+
+ - pic03527.pcx 
+
+Right now it looks like we can run station 9, station 7, station 6 or station 5.  We will just have to see what we have scheduled for the day.  This
+will allow us to set our HP accordingly.  Unless I'm missing something Station 8 should not be needed.  However I will check with OPS team 
+to reverify volumes.

@@ -1,79 +1,84 @@
-thanks.
+Dennis,  I am travelling Wednesday and will not be able to attend.  I am asking Lorraine to attend in my place. 
 
-Please see attached report on the Plan of Reorganization:
+Thanks, Kim.
 
- << File: 092101PCG.pdf >> 
+Lorraine,  Will you be able to attend this meeting?  Thanks, Kim.
 
-Thanks a million.
+Please plan to attend a short meeting Wednesday, March 13 at 10:30 in ECN 3907 to discuss TW Firm shippers' amendments, transactional reporting, and "Holding Capacity".
 
-Hello lawyers,
+The session should not last more than 1 hour.
 
-Attached is a draft of an appeal to the Sup Ct. of the CPUC's decision
-to suspend DA.  The authors would like review and comment and to
-consider joining the petition. Comments back to Jeff Dasovich asap, they
-want to file by Nov 9.
+Thank you.
 
-Dot
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com
 
-thanks.
+Audrey, I have no off duty time to report.  Thanks, Kim.
 
-mailbox:/C|/Program
-Files/Netscape/Users/rothrock/Mail/Inbox?id=3BE73650.5E09504E%40cmta.net&number=685597234&part=1.2
+ Please submit....
 
-FYI.
+adr
 
-Sue and Jeff --
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
 
-After reviewing ALJ  Barnett's Ruling again, it appears that the PHC
-statements are restricted to which of the four areas he as identified for
-discussion should go to hearing and why.  Attached is an outline of what we
-are thinking of putting in for Enron. Please circulate to any one you think
-needs to see it at Enron and provide input as soon as you can.
+Mark, let's discuss this and get with Kevin.  Thanks, Kim.
 
- <<X29077.DOC>> 
+Kim:
+In the past, we have looked at this as a joint venture - my understanding is that this has been changed to an undivided ownership at the TW level.  From a deal structuring perspective, this is a major change. I just need to re-think this one a bit.  
+Kevin
 
-Jeanne   	
+pretty cute.
 
-eeegads.  you heard about the story circulating that skilling attended a "high society" pajama party last weekend in houston. eeks.
+To all my Aggie friends and other friends who will be amused ....
 
-Interesting thanks.  Any word on the transcript?
+http://yugop.com/ver3/stuff/03/fla.html
 
-The Committee is not scheduled to meet until November 13.
+Earl,
 
-Could you forward Dan's draft.  While Aaron's points are good ones, I think may tipping at windmills...
+Will you be able to coordinate with Agave to do this?  Have you talked to Paul Ragsdale yet?  FYI, I had Audrey send my copy of the as-built drawing to you last week.  If this is a duplicate from what Agave sent you, would you please forward the copy I sent you to Mansoor for his files.  
 
- 
-Dan
- 
-Responses to your questions:
- 
-I think Enron would like to exclude the PX Credit issue from this case.  I am comfortable taking the lead from Enron on this issue and would support not advocating it be included in this case.  I think SCE is going to push for its inclusion, so Sue will need to provide you with some amunition on why it doesn't belong in this case before Wednesday.
- 
-On the second question, no.  I don't think we want to re-raise the rev req and tres letter leading to the end of DA.
- 
-I not sure we should push the bottoms up issue in this case.  It is not at all clear what the ALJ is trying to pull into the case with the reference to post px credits.  There is no pending matters on this, but for advice letters and protests.  We are much better fighting in that forum given the current decisions rather than getting some nasty decision from Barnett that messes up the victory we got in the rate increase decisions.
- 
-I strongly urge that we NOT push this into this proceeding.  It will be all downside.  Changes to the PE Credit (i.e. reductions) may end up here, but we should not be calling for it.
- 
-Lastly, how can we say that the commission doesn't have authority to implement exit fees without changes in law given prior filings of ARM that said they should implement a whole host of exit fees rather than end DA.  I don't think we can take this position without explaining the flip flop, which we certainly don't have room to do in the PHC statement.  Maybe we can get away with referencing other parties strong position on this and support the requirement of hearings if any such attempt is going to be made to establish exit fees.
- 
+Let me know if I need to talk to Agave.  
+
+Thanks, Kim.
+
+Kim
+
+Received an as-built package for the interconnect on West Texas Lateral. Material matches up but there is not a hydro test and test log for the installation. This is needed to set MAOP and PHD of the facility. 
+
 Thanks
- 
-Aaron
+Earl Chanley
+505-625-8031
 
-Attached for your review and comment is a very rough first draft of the prehearing conference statement that we must bring to the hearing on Wednesday afternoon.  It outlines, with some substance, the issues you have indicated we want to bring up, it identifies a few questions and seeks guidance from AReM members.
- 
-Please review and get back to me with comments by the close of the day, if possible.  I am running to the airport (which is why this is not in as finished a form as versions normally sent to you) and will be looking for comments in my hotel room this evening.  
- 
-Also, do we want to invite WPTF to join with us again, as it did in the comments last Friday on the Wood Ruling?
- 
-thanks!
+Lou--while you were on the lake...
 
-Dan
- 
-Law Offices of Daniel W. Douglass
-5959 Topanga Canyon Blvd.  Suite 244
-Woodland Hills, CA 91367
-Tel:   (818) 596-2201
-Fax:  (818) 346-6502
-douglass@energyattorney.com <mailto:douglass@energyattorney.com>
+Thanks, Kim.
+
+After having several conversations, I found out that TW's daily unsubscribed capacity will not actually match the monthly unsubscribed capacity.  The lowest of the numbers from the posting date to the end of the month will show up as the monthly number (i.e.  If the available capacity is 0 on the last day of the month, "0" will show up as the monthly number for the whole month).  I also found out that for on-line reporting, we can display the actual daily number from TW's CAS system.  EDI will continue to send out the monthly numbers which match the on-line monthly report.  EDI will continue this process until further analysis can be done.
+
+Patty Hermanek will modify the daily report in Model Office and notify everyone when she is done.
+
+	 -----Original Message-----
+	In a meeting to discuss a new FERC commission ruling, it was decided that TW needs to post daily unsubscribed capacity information to the web by August 10th.  Since the daily numbers will be the same as the monthly numbers for August through October, we will post the monthly numbers published through the new TW unsubscribed capacity system as if they were daily numbers.  The posting will be for two days in advance.  (i.e. on August 1, we will post numbers for August 3).  Since these will be the same numbers used by EDI, TW's unsubscribed capacity EDI will not need to change at this time.  To do this, TW's new unsubscribed capacity posting must be in production by the 10th.  We will do our best to be ready for testing the daily posting by Monday,  August 5. (Jeanne & Patty - is August 6th doable for testing and August 10th doable for production?)
+
+	This is only a temporary solution until further analysis can be done to design the correct solution.  The permanent solution must be in place before November 1.
+
+	The meeting attendees were:
+
+	Glen Hass
+	Toby Kuehl
+	Brad Holmes
+	TK Lokman
+	Ramona Betancourt
+	Mary Draemer
+	Kim Watson
+	Perry Frazier
+	Terry Kowalke
+	Ranelle Paladino
+	Rita Bianchi

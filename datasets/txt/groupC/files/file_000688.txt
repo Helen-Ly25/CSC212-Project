@@ -1,75 +1,90 @@
-Enron 2001: An Inside View is a unique publication. It provides valuable insight into the firm?s operations and analyzes its successes and failures. For those firms dealing directly with Enron, or thinking about adopting some of Enron?s business practices, it is an invaluable, must have tool. 
-This innovative study is available for purchase at $995.00.
-For a detailed Table of Contents and Executive Summary please download:
-http://www.pmaconference.com/Enron2001.pdf
-To be removed from this distribution list, please reply with the word REMOVE in the subject line.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>25</OMNICalendarEntryID>
+        <OMNICreatedDate>7/12/2000 11:35:41 AM</OMNICreatedDate>
+        <OMNIEndDateTime>07/14/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>07/14/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/14/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>Meet with Brenda about Susan in 3748 Susan P=
+RC Copy of Accomplishmnents Pre Ranking</OMNI$AlarmDescription>
+        <OMNIStartDateTime>07/14/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/14/2000 01:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Meet with Brenda about Susan in 3748 Susan PRC Copy of=
+ Accomplishmnents Pre Ranking</OMNISubject>
+        <OMNIStartDate>07/14/2000 01:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/14/2000 01:00:00 PM-07/14/2000 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>07/12/2000 11:35:53 AM;07/12/2000 11:35:54 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-"What happened to this guy?
-
-Louise - will do.
-
-FYI - he comes highly recommended by Mike McConnell.  Aquila wants him to move to Kansas City - which he does not want to do.
-
-Regards,
-Brian 
-
-Hey Guys,  here's the guy I spoke to you about this morning.  Excellent Texas producer contacts.....I think he's excellent!!  Worked with him for 2 years at Aquila.
-
-Linda,
-Any help would be greatly appreciated.
-Best Regards,
-Morris
-
- <<MLaRubbio resume.doc>> 
-
-Thanks
-
-Sorry, I think my fault.  I have spoken w/ Wes and Georganne to pull back out and need to get Mike to redo contracts to be dated in 4Q to survive any potential Arthur Andersen review.
-
-I really want it in Q4 - not Q3
-
- Booked in 3Q, 3.5 to origination, 3.5 to trading
-
-is speaking to Mike McConnell today
-
-Where are we with www.enrononline.com?
-
-Louise,
-
-1) I just received a call from Pat O'Donnell asking us to hold off on marketing to the Top 50 customers until he is able to address an email he just received from UBS corporate marketing folks, instructing us not to use the url: www.ubswenergy.com. It seems they want us to use www.ubswarburg.com/energy. Pat is going to argue on behalf of ubswenergy.com tomorrow. He anticipates having resolution by noon. I personally don't care much what URL we use: the brand name and achieving concensus to get this off the ground is more important. Of course, a change in URL now means we have to go back through the site and change all the references again. . .
-
-2) UBS (in the form of Matt Meinel, who feels Mike Hutchins will be in agreement with him) do not want us to redirect traffic from www.enrononline.com to the new site, as they feel that promotes too much of an association with Enron. I disagree with their position, but don't think this is too big a deal - we will just need to more heavily promote the new website name. Also, the execution version of the contract apparantly dropped the redirect requirement.
-
-Please let me know if you have any issues with the above and how you want to proceed. We are ready to put the Splash page out and start marketing as of noon tomorrow, but these 11th hour changes are making me feel skittish about pulling the trigger and I feel a real lack of comfort about our ability to market a system with no name.
-
-Dave
-
-No fine thanks
-
-Louise,
-
-The website in question has been cleaned up and the people at Premier Home Rental apologized for the confusion.  Did you have any other questions relative to the expenditure summary that I sent you?  I would be happy to discuss if you do.
-
-Thanks,
-Chris Hilgert
-Enron Compression Services
-Work: 713-853-7350
-Cell:   713-857-2479
-www.enron.com/compression
-
-All,
-
-You are invited to attend an ENA Trading Track Dinner, Tuesday, October 16th ( location details to be confirmed ).    
-
-Please RSVP your attendance.
-
-Regards,
-
-Karen Buckley
-x54667
-
-I really want it in Q4 - not Q3
-
- Booked in 3Q, 3.5 to origination, 3.5 to trading
-
-Yes and Yes
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>26</OMNICalendarEntryID>
+        <OMNICreatedDate>7/19/2000 3:32:11 PM</OMNICreatedDate>
+        <OMNIEndDateTime>07/20/2000 02:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>07/20/2000 02:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>07/20/2000 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>30C2 with the Mid market group</OMNI$AlarmDe=
+scription>
+        <OMNIStartDateTime>07/20/2000 01:00:00 PM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/20/2000 01:00:00 PM</OMNIReminderTime>
+        <OMNISubject>30C2 with the Mid market group</OMNISubject>
+        <OMNIStartDate>07/20/2000 01:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>07/20/2000 01:00:00 PM-07/20/2000 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>07/19/2000 03:32:32 PM;07/19/2000 03:32:32 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

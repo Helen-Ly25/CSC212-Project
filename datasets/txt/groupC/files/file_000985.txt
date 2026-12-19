@@ -1,74 +1,101 @@
-Just got your voice mail at the house this wk end.... We have just moved into 
-our house and had not checked that # for a couple days.......  I had wondered 
-why I never got a reply from you on the e-mails I sent......  I guess we know 
-now!
+Thanks,
+Stephanie x33465
 
-Update...... if you did'nt already know ,,,, Heather and I are having a baby 
-boy due in October.... We are both very excited!!!!!   
+Terry Furches@ENRON
+08/08/2000 03:16 PM
+The presentation mentioned below will be held in EB32c2 from 
+10:00AM-11:00AM.  
 
-Got to go....stay in touch
+Thank you,
+Terry Furches
+	Madhup Kumar
+	08/08/2000 03:09 PM
+		 
+Jim will give presentation of tool developed by him tomorrow from 10 to 11 
+AM. Terry Furches will let you know the location. Thanks.
+Madhup
 
-MC
+Terry Furches@ENRON
+08/08/2000 04:48 PM
+Colin Tonks has asked me to arrange a meeting to introduce John Simmons and 
+discuss the ENFO application.  This meeting will be held  in EB791 tomorrow 
+(8/9) from 2:30PM-3:30PM.  Please feel free to contact me if you have any 
+questions.
 
-perge!
+Thank you,
+Terry Furches
 
-Michael Carson
-4114 Riley
-Houston, TX 77005
+When are these guys coming to Enron?
 
-FYI---  Kenny's girl friend is throwing him a surprise party tonight at 
-Cadillac Bar(7:00)...... call me for info....713-853-6203 or cell: 
-281-381-7332
+Thanks
 
-MC
+looks great
 
-Heather
+I have attached the review.  Please let me know if this is the format that I 
+should submit to Kim.  If so, should I forward it to Kim or do you want to 
+give it to her and explain the situation.
 
-So,,,, will you guys be up for a few brewskies on Friday??
+Thanks
+Hunter
+x34772
 
-what time and when do we get the pork????
+http://wwwghcc.msfc.nasa.gov/GOES/goes8conuswv.html
 
-Saturday sounds good!!
+Our guys should go to this.
+Lloyd Will
+08/04/2000 05:55 PM
+Please invite your analysts and specialists to attend a 2 hour Power Systems 
+101session that will be presented by Mitch Robinson (Enron Peaker Asset 
+Manager).  You will find the session very informal and helpful in 
+understanding the many pieces of the bulk power system.
 
-Doug Towns <dttowns@swbell.net> on 06/13/2000 08:08:04 AM
-Any pork loins?  If not, bring on the chops.  If you bring them by on Sat AM
-I will marinate them for the grill.
+Location - 3125B (room for 15-20)
+Time - 10:00 - 12:00
+Date - Wednesday August 9th
 
-any lips and a-holes with that??
+Thanks.
 
-rlmichaelis@hormel.com on 06/13/2000 10:58:03 AM
-No need to marinade.  The tenderloins will be delivered by the
-pork man, already marinated and always tender ... guaranteed
+Paul,
 
-Ryan
+If you are coming to Houston for bidweek would you give my group a quick 
+presentation on future rockies expansions?  Please let me know and I will set 
+up a conference room if you can do it.
 
-what is up with you??  the baby is doing great!   Are you still at Power with 
-smelly hands??  
+Thanks
+Hunter
 
-still partying like a rock-star
-
-CARSON!
-
-It's a boy...........and he is hung like a horse!
-
-WHAT IS THE CROSS STREET ON RICHMOND??
-
-Are you guys up for a little guys night out tonight?? Call me 713-853-6203  
-or leave a message for me at home 713-668-3712.
-
-MC
-
-And it is on!
-
-It's all about the he said, she said bullshit
-
-Are you guys up for a little guys night out tonight?? Call me 713-853-6203
-or leave a message for me at home 713-668-3712.
-
-MC
-
-WHAT IS YO # @ WK??
-
-what is up?? ..... we need to have a beer sometime!
-
-MC
+Brent,
+?
+There is a way to stop the gain control from  automatically adjusting. The 
+parameter that needs to be modified in?the  html file is UseAutoGainControl. 
+It needs to be set to FALSE. This will stop the  volume from going down on 
+Hunter's and Patrice's clients.
+?
+Darshan.
+?
+?
+?
+You might try turning off AGC (set  UseAutoGainControl to FALSE) in the 
+HTML.? This should stop the mic volume  from changing.? Also check if AGC is 
+set in the sound card.
+?
+Corey
+?
+?
+?
+?
+Darshan,
+?
+Perhaps:
+??? if the client is set such that the  property
+???????  UseAutoGainControl=TRUE
+??? then the client is attempting to adjust the microphone level  
+automatically.
+??? A guess on my part is that if the sound card is somehow unable  to 
+automatically adjust the mike level, then an error such as the one described  
+could occur (?).
+?
+??? Could this be the case here?
+?
+-Kyle  Allen Yoshida
+Technical Suport Engineer

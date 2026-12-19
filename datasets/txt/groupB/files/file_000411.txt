@@ -1,74 +1,77 @@
-I have 3 bids from builders all around $325,000.  I am ready to go ahead
-and have the plans done so I can spec out all the finishings and choose a
-builder.
-I just wanted to give you the opportunity to do the work.  As I mentioned
-my alternative is $0.60/ft.  I thought that since I had a such a detailed
-sketch, you might consider the job for less than the $6,000 that Reagan
-allowed.
+thanks
 
-Phillip Allen
-713-853-7041
+I think what was happening with the VaR is that we would like the POS with VaR in the evening but not relink in the morning when they run the VaR p/l so the numbers in the pos are a day behind.
 
-Hunter S Shively
-03/26/2001 10:01 AM
+John
 
-(See attached file: F828FA00.PDF)
+I was comparing the 'Position by Trader PRINT' tab in WestPos to the VaR report (Nov. 26 for example).
 
-(See attached file: F828FA00.PDF)
+I would hope the rules for carrying over a week will still apply, but I have not heard anything concrete.  I'll see what I can find out.
 
- - F828FA00.PDF
+Stacey
 
-<postmaster@caprock.net> on 03/29/2001 07:36:51 AM
-Received: from postmaster.enron.com ([192.152.140.9]) by mail1.caprock.net  
-with Microsoft SMTPSVC(5.5.1877.197.19);  Thu, 29 Mar 2001 09:36:49 -0600
-Received: from mailman.enron.com (mailman.enron.com [192.168.189.66]) by 
-postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id PAB09150 for 
-<scsatkfa@caprock.net>; Thu, 29 Mar 2001 15:42:03 GMT
+Stacey, I have checked the VaR numbers in the DPR against the date specific VaR reports for several days and they tie out. Can you tell me which reports you were looking at.
 
-Cary,
+Any news on running the DPR's? Do you know what happens with unused vacation time?
 
-Here is the picture of the house I have in mind.  I was going for a simple
-farmhouse style to  place on 5 acres near Wimberley.
+John
 
-A few points that might not be obvious from the plans are:
+Christina,
 
-There will be a double porch across the back just like the front
-No dormers (Metal roof)
-1/2 bath under stairs
-Overall dimensions are 55 by 40
+This is just a reminder that I will be out of the office on Monday.  If they need me to answer any questions here are the phone numbers:
+281-894-0468 (home)
+281-382-5215 (cell)
 
-What I am looking for is a little design help in the kitchen.  More
-cabinets, maybe a different shaped island, and a way to enlarge the pantry.
-Reagan
-suggested that I find a way to make the exterior more attractive.  I want
-to keep a simple roof line to avoid leaks, but I was thinking about
-bringing the left
-side forward in the front of the house and place 1 gable in the front.
-That might look good if the exterior was stone and stucco.  Also the front
-porch would
-be smaller.
+Stacey
 
-I have 3 bids from builders all around $325,000.  I am ready to go ahead
-and have the plans done so I can spec out all the finishings and choose a
-builder.
-I just wanted to give you the opportunity to do the work.  As I mentioned
-my alternative is $0.60/ft.  I thought that since I had a such a detailed
-sketch, you might consider the job for less than the $6,000 that Reagan
-allowed.
+Any specific reason we need two different portfolios?
 
-Phillip Allen
-713-853-7041
+Stacey
 
-Hunter S Shively
-03/26/2001 10:01 AM
+One more change....the two desks should be broken down into separate portfolios, so we actually need two new portfolios set up in Enpower:
 
-(See attached file: F828FA00.PDF)
+East Bankruptcy
+West Bankruptcy
 
- - F828FA00.PDF
+They should each have their respective bankruptcy book only in each portfolio.
 
-Cary,
+Thanks.
+ << File: bankrupt book request.xls >> 
 
-Here is the picture of the house I have in mind.  I was going for a simple 
-farmhouse style to  place on 5 acres near Wimberley.  
+I apologize, but here is the book request with a revised access/trader list....thanks!!
 
-A few points that might not be obvious from the plans are:
+ << File: bankrupt book request.xls >> 
+
+Please set up a new portfolio in Enpower called:
+
+Bankruptcy
+
+There will be 2 desks which will be in this portfolio and they will be called:
+
+East Bank
+West Bank
+
+The book request form is attached below:
+
+ << File: bankrupt book request.xls >> 
+
+Let me know if you have any questions.
+Thanks.
+Casey
+
+James' birthday party is that Saturday.  Before I knew that I was thinking of going home.
+
+Stacey
+
+Did you Say we had something planned for the  weekend of the 15th in December.
+
+Norman & Zhiyun,
+
+Please see the bottom of this e-mail for the original values given to Andrea for this exercise.  At the time, we had not broken out East & West and only had a total value.  My issue is that the original values do not tie to the values were are seeing today.  Just to be sure, the calcs we are running should include all Sempra deals killed on or after Saturday, Dec. 1.  Can you please advise as to which numbers are correct.
+
+Thanks,
+Stacey
+
+East    - ($10,105,808)
+West   -  $24,627,341
+Total	 $14,521,533

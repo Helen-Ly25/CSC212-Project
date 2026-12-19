@@ -1,87 +1,75 @@
-US Styrene FOB Physical Forward
+- Olivia Newton John - Physical.mp3
 
-Please respond by Monday, April 2.
+Let's plan on mailing this out to the US customers only.    Call me today to 
+discuss the eol new version.
 
-Thank you.
+Thanks,
+Mike
 
-Chris Walker
-03/29/2001 02:28 PM
-Your approval is needed for the following new product type in Datamanager. =
-=20
-Please see the steps for approval below.
+After continuing to play musical chairs with the west eol products, I think 
+we have decided on a plan.  Keith and Frank will handle the prompt and term 
+basis.  This includes the monthly basis, daily basis, and gd index for SJ, 
+ROX, Scal, CG, and Malin.   They will make certain that the gd index products 
+are out there for all terms.  Cary Metz is managing the Perm products.
+
+I will handle the prompt month physical fixed price and index for all of the 
+index points.  The term physical index will be coming soon.
+
+The rest of the group will continue to manage their cash index points for the 
+next day trading, while adding the BOM physical with a basis link to 
+Monique's GD BOM products.  I would like to get the cash products out on eol 
+by 7:15 each morning.  The early info will come in handy as we approach 
+winter.  Let me know what you think.   Steve and Matt have started a pilot 
+program in the NW for rolling out their next day cash products after 11:00 am 
+each day.  We will look into rolling out the SW in the future.
+
+We are in the process of sending out the "odd lot" notice to our customers 
+regarding all products on eol.  We will change our product minimum to one 
+mmbtu in the next week.  You may want to discuss this with your direct 
+customers before the mailout.    
+
+With the addition of Olivia Newton-John to my Scour selection, it is no 
+secret that we have a new commitment to physical in the west.  If you review 
+your customer contact sheet and discover an old customer that we haven't 
+contacted in some time, then call them and visit.  We will be using EOL and 
+the brokers for physical volumes, but nothing beats the direct phone call for 
+the baseload phys.
 
 Thanks,
 
-CW
-3-7533
+Mike 
 
-US PlasticRGC3 Phy Fwd
+  
 
-A Transaction with Enron Petrochemicals Company, a division of Enron Liquid=
-=20
-Fuels, Inc., under which the Seller shall sell and the Buyer shall purchase=
-,=20
-at the Delivery Location specified below and at the specified=20
-quantity/tolerance, quality and price, a stream of  refinery grade=20
-propylene.  The stream shall include: refinery grade propylene with minimum=
-=20
-purity 65% propylene, a maximum of 2% butanes and heavier, a maximum of 1%=
-=20
-ethanes and lighter, a maximum of 10 ppm of sulfur, 1 copper strip test, wi=
-th=20
-propane as the remaining balance (the =01&Stream=018). The quantity shall b=
-e the=20
-volume submitted by Counterparty via the Website.
+Nice job on the postcard.  I will get you an answer on the mailout tomorrow 
+morning.  Let me know if you hear anything from EOL regarding the new version.
 
-The term of the Transaction shall correspond to the date(s) set forth in th=
-e=20
-Product description on the Website.
+Thanks,
+Mike Grigsby
 
-The transaction is for delivery via scheduled pipeline to Dynegy Storage,=
-=20
-Mont Belvieu, Texas.  Title to and risk of loss of the product shall pass t=
-o=20
-Buyer when the product enters the receiving inlet valve of the storage well=
-. =20
-The price  shall be determined as follows: (a) the price for contained=20
-Propylene shall be the price submitted by Counterparty via the Website, and=
-=20
-(b) the price for all other components shall be the 'Avg' price for Liquefi=
-ed=20
-Propane Gas published in the table entitled 'Mont Belvieu Spot Gas Liquids=
-=20
-Prices' under the heading 'Non-TET Propane:  Any Current Month in the issue=
-=20
-of Oil Price Information Service ('OPIS') that reports prices effective for=
-=20
-each month during the term of the Transaction.
+The Gas Daily basis issue should be worked out between your desk and the 
+monthly basis desk.  We are making markets on GD basis for every term and 
+index point.  This creates a nice market for term gd index.  Let us know how 
+you guys would like to cover the gd basis with us.  The real opportunity for 
+gd basis is at socal, where the monthly index is so unreliable.
 
-The price is quoted in cents (US) per unit of measure which will be the=20
-Contractual Currency.  The volume quoted on the Website is in barrels for t=
-he=20
-entire Stream.
+Mike
 
-The unit of measure against which the price is quoted for the entire Stream=
-=20
-shall be as follows: (a) contained propylene shall be quoted in cents per=
-=20
-pound (lb) and (b) all other components shall be quoted in cents per gallon=
-=20
-(gal) as specified in the OPIS publication described above.
+We will launch as soon as we get the mailout to our customers.
 
-STEPS FOR APPROVAL:
+Mike
 
-click the  START button=20
-select  PROGRAMS
-select  TEST APPLICATIONS
-select ENRONONLINE CLUSTER(PROD)
- PROCEED WITH USUAL LOGIN/PASSWORD=20
-click the Enron Online Production Cluster "START" button =20
-select EnronOnLine (this is the EOL Datamanager)
- PROCEED WITH EOL LOGIN/PASSWORD
-click on the "+" for EnronOnLine
-click on the "+" for Product Types
-click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
-select the product requiring review as stated in e-mail above
-Right "mouse" click on "properties" to view product set-up=20
-TO APPROVE:  Right mouse click on "Approved"
+Great. Can you come to trading floor around 11:30 am on Wednesday?  I am 
+located at 3210C.  
+
+Sincerely,
+Mike Grigsby
+
+Mike Grigsby
+10/08/2000 09:15 PM
+Let's begin rolling out the cash products at 7:15 am.  We should also get 
+back to the cash strategy of the desk each morning.  Let's start testing the 
+market, find the support and resistance each day.  It would be nice to have 
+EOL change the stack manager so that we can switch a product from manage 
+market depth to last trade is mid with the click of a button, and not go 
+through the product properties.  I'll call them tomorrow.

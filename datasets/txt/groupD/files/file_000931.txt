@@ -1,79 +1,75 @@
-We have many deals in the system with UI, but they are all part of one contract.  To my knowledge, this is the only big contract we have with them.  Just wanted to let you know because going through all the deals would be time consuming and they basically are one huge deal.
+Answer:  The maintenance reserve is intended to include parts and labor for 
+the overhaul.
 
-Stacey
+James:
+Just wanted to let you know that we sent out 2 books to Tractebel Power, Inc. 
+today.
+Ben
 
-Stacey,
+Jon:
+Here are the safety record files for the peakers.  Let me know if you have 
+any questions. Thanks!
+Ben
 
-I have attached updated termination lists.  FirstEnergy and GPU have been added to the attached spreadsheets (along with a few other counterparties not referenced in your e-mail below).  United Illuminating has terminated as well but we are researching which trades are terminated.  I will let you know once the research is finished.  I spoke to David Portz about the other counterparties listed below.  He said they are all terminated and we should be notified on the next list we receive from legal.
+Jonathan Hoff
+09/25/2000 01:27 PM
 
- << File: Financial Power Terminated.xls >>  << File: Physical Power Terminated.xls >> 
+Jonathan Hoff
+09/25/2000 01:27 PM
 
-Let me know if you need anything else.
+Jonathan Hoff
+09/25/2000 01:26 PM
 
-Thanks,
-Melissa
-3-1886
+Jonathan Hoff
+09/25/2000 01:26 PM
 
-Have you seen documentation on these counterparties?
+Scott:
+Regarding the NOV issues, please refer to DealBench document 02.05.06.02 A, 
+which will have the correspondance letters regarding these issues.  Please 
+give me a call if you have any additional questions. Thanks!
+Regards,
+Ben Rogers
+(713) 853-7998
 
-Stacey
-Below is an updated list of recent contract terminations.  I believe we need to review our internal notification system to make sure this information gets distributed in a more timely fashion.
+ 
 
-United Illuminating - effective January 1, 2002
-HQ Energy Services - effective January 1, 2002
-First Energy Solutions - effective January 2, 2002
-Old Dominion - effective January 10, 2002 - we should schedule in PJM through the 10th of January (do we have any other positions with Old Dominion).
-Ameren Energy
-GPU Energy - effective January 21, 2002 - we should schedule in PJM through the 21st of January (they may push back, but we should remind them that they will be subject to LDs).
+Jon: 
+Here is the first of six e-mails regarding the inventories of the peakers.  
+Regarding, the output and heat rates on the turbines, we copied for you the 
+performance tests, which should have summary information on the output and 
+heat rates at the end of each of the performance tests.  Please let me know 
+if you do not find them.  Thanks!
+Ben 
+Jonathan Hoff
+09/25/2000 01:25 PM
 
-Call David Portz at 3-9239 with questions.
+Stuart:
+These are the questions we have answered for them.  Please review and make 
+sure that they are in accordance with ENA's information policies.  We are 
+sending this out to them today.  Thanks
+Ben
 
-Have you seen documentation on these counterparties?
+I received a call from Tom Favinger at PG&E today.  He is looking for the
+responses to his questions from last week and also has a new question.  He
+would like to get a breakout of the $10.25 million item in the Pastoria
+capital budget labeled Pre-Commercial Operations Costs.
 
-Stacey
-Below is an updated list of recent contract terminations.  I believe we need to review our internal notification system to make sure this information gets distributed in a more timely fashion.
+I also spoke to Darryn O Llegas from PECO today.  They are planning to bid
+on the peakers and LV Cogen on Friday.  His questions are:
 
-United Illuminating - effective January 1, 2002
-HQ Energy Services - effective January 1, 2002
-First Energy Solutions - effective January 2, 2002
-Old Dominion - effective January 10, 2002 - we should schedule in PJM through the 10th of January (do we have any other positions with Old Dominion).
-Ameren Energy
-GPU Energy - effective January 21, 2002 - we should schedule in PJM through the 21st of January (they may push back, but we should remind them that they will be subject to LDs).
+Peakers
 
-Call David Portz at 3-9239 with questions.
+* Will Enron's control area dispatching/scheduling software be
+included in the property conveyed with the peakers?
+* Do the Peaker's permits make any allowance for combined cycle
+operation or would they need to re-start the permitting process?
+* They would like clarification concerning the joint ownership of gas
+interconnects - what is owned, cost to maintain, etc.
 
-I have another meeting at this time.  Can we reschedule or can I send someone else?
+LV Cogen
 
-Stacey
+* Update on status of Phase II permitting?
+* Update on status of development process?
+* Are there any tax abatements of any type for the Phase II project?
 
-Just wanted you to be aware of our concerns regarding Min Zheng.  He is our Excel support and is called upon on a daily basis for help.  
-
-Thanks,
-Stacey
-
-Steve, I wanted to send this email in reference to Min Zhen with regards to the fact that he has not been included as one of the employees that will be a part of the new company. I wanted to make you aware of the fact the West and Canada power risk management groups consider Min to be a vital and very important part of the IT support that we receive. His knowledge and understanding of several very important excel macros that we use daily is critical to the success of our groups. It must be noted that on several occasions when other people were asked for help in areas that Min supports, the response was slow as people tried to understand what the problem was and how to fix it. I feel that is very important and necessary that Min be a part of the staff for the new company to ensure that all the risk groups continue to receive the exceptional support that we have come to expect from him.
-
-John
-
-I spoke to Tim today regarding the prepayment transactions with terminated counterparties.  He constructed this e-mail in response.  Hope this clarifies.
-
-Have a Merry Christmas,
-Stacey
-
-Confidential:  For Internal Distribution Only
-
-The purpose of this e-mail is to bring everyone in the loop on activities on the west desk that we are undertaking to preserve as much value in our book as possible.  I realize that our efforts to date have not been communicated to all internal people who need to know what we are doing.  My apologies for this.  Hopefully this e-mail will accomplish that goal.
-
-A number of counterparties in the west have not yet terminated our deals and have benefited from our inability to procure power in the market to serve these deals.  As a result, we haven't been delivering on several contracts that are deep in the money.  Our counterparties have no motivation to terminate our contracts because such a termination would force them to write us a substantial check.  Instead, these counterparties have been happy to not receive high priced power from us and are filling their positions in the market at much lower prices.
-
-We have taken the limited supplies that we are still receiving and delivering these limited supplies to the highest price sales contracts that we have.  We now have the ability to prepay for additional supplies in order to fulfill additional pre-petition obligations that have not yet been terminated that are in the money.  We have received approval from the Cash committee for purchases through December 27th (I think) and we will secure additional cash to continue on.
-
-Here are the procedures as I understand them.  If you have any questions or modifications please me an e-mail or give me a call.
-
-Cash Desk
-Each cash desk needs to identify all transactions in its region that have not been terminated.
-On a counterparty by delivery point basis we need to assess whether the weighted average of all near term (next day to next week) deliveries with that counterparty are in the money.
-If the average of all transactions with that counterparty at a given location are in the money, we should submit a request for and endeavor to serve the entire portfolio of deals with that counterparty at that delivery point.  We are of the opinion now that we will not be able to cherry pick deals with one counterparty at the same location.
-The cash desks should prepare a two week view of the positions that we will need to fill and an estimate (based on spot market prices) of the cash that we will need to serve these transactions to Steve Thome.
-The cash desk should provide a daily list of prepay deals that have been done to John Postlethwaite via e-mail.
-The cahs desk should provide a list of all historic prepays done so far to bring John current.
+Additional Comments from PECO:

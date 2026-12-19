@@ -1,74 +1,75 @@
-Please add to my contact list
+Some pipelines do not allow us to change counterparties after there is 
+feedback - I assume for the same reasons
+we had this rule - it used to blow up our old scheduling systems 
+(pre-UNIFY).  Some pipelines will require a new 
+deal and we will have to zero out the old deal.
 
-Shelley-
+Before you make the change - make sure the logistics person is aware - just 
+in case it causes problems with their
+pipeline.   Sorry - I don't know which pipes these are - you will have to ask 
+the UNIFY team.
 
-Just to let you know I am thinking if you.  Please let me know how you are
-doing.  Take care.
+There is one rule still in place - you can change from ENA-IM East to ENA-IM 
+Market East - but not from 
+ENA-IM Texas to HPLC-IM HPLC - when changing business units - they must be 
+the same legal entity. 
+"Warning - not the same legal entity"
 
-Ellie
+Also - beware of making contract and counterparty changes to Service deals 
+(Transport Capacity, Storage, Cash Out).
+Once the deal is invalidated - there are no rules.  Don't forget - the items 
+were locked down for a reason.
+ If you invalidate a service deal - and change the previously locked down 
+data that was validated - and someone used these
+deals in UNIFY - it is highly likely that the UNIFY deals and paths created 
+using these deals will get corrupted.  Always check 
+with someone from UNIFY to make sure no one used these deals for anything in 
+UNIFY.
 
-Please add
+With the release that was put out Tuesday evening, Deal Validation should be 
+able to change the counterparty on deals where the volume is something other 
+than expected (e.g. confirmed, nominated, scheduled, etc.).  
 
-Shelley:
+In addition, this release will also capture "near-time" the contract changes 
+that are made in global.  This means that need for server bounces will not be 
+necessary.
 
-	Unfortunately I will be on vacation on November 26th.  However, Gary will be attending and is well versed and postured to speak to 16 and 31 day charted PD measurement.  Gary has been working behind the scenes with your group, the field, marketing and technology to resolve the problems associated with equipment not suited for providing adequate daily information.  At the same time he has been working on gaining assistance in getting 16 day measurement data into the office on time for processing and review prior to month's end close.   Just as a side note, I understand now that Charlie Thompson of the Measurement Technology Group and Tech Ops has been given the charge to come up with a five year plan for installing automated and adequate equipment accross the board for these situations.
+ New/Changes to contracts will show up without having to get out of deal 
+manager.
+ New Counterparties, and new/changes to facilities will require getting out 
+of all active Sitara apps (except for launch pad).  
+  Once out of all apps, start a new app - the respective information that you 
+are looking for will appear.
 
-Ellis
+I mention "near-time" because we are constrained by the amount of time it 
+takes for the change in Global data to trigger an alert for Sitara who then 
+updates its information
 
-Ellis/Gary
+SRM (x33548)
 
-I hope that you can both make it to the meeting on Monday to discuss the issue of daily NNG measurement readings.  A number of our NNG customers are protesting DDVC invoices based on our inability to provide daily measurement information.   Alliant is just the latest in the string of customers.   The NNG marketing group is very frustrated on this issue.  
+Cyndie Balfour-Flanagan@ENRON
+04/04/2000 03:41 PM
+The following changes will be made in the Global Contracts database due to 
+receipt of executed Consent to Assignment for the following contracts:
 
-We need to put all our collective talents together.  This issue needs the highest levels of attention possible from measurement.
+Current Counterparty Name   Contract Type  Contract #   'New' Counterparty 
+Name
+CES - Commonwealth Energy Services  GISB   96029892  Commonwealth Energy 
+Services
 
-Reminder, the meeting to discuss the Alliant measurement issue is at 3:30 Monday in 49c2. sj
+CES - Samuel Gary Jr. & Associates, Inc  GISB   96029302  Samuel Gary Jr. & 
+Associates
 
-Please print (incl attachment) and keep for reference
+CES - South Jersey Gas Company  GISB   96029143  South Jersey Gas Company
 
-Attached is a copy of an outline of the children's Christmas Eve service that 
-I reviewed with Patty last night.  I have delivered a hard copy of the 
-outline and readings to the Church Office.  Sorry to dash off an email 
-without calling everyone -before I leave town.
+CP name change and Contract Type correction (Contract Type different than 
+that provided by CES)
+Per CES
+CES - Southwest Gas Corporation  1/1/98 GISB  96029146
 
-Nancy - I'm hoping that you are still amenable to playing the piano.  If you 
-have selections that you prefer -- feel free to change my selections.  They 
-were picked only because the kids know these songs.  It is particularly a joy 
-to hear them sing the chorus of "The First Noel."
-
-Barbara Thompson - I was hoping that you could ask the children at children's 
-church whether any of them are interested in volunteering to read for the 
-worship .
-
-Stephanie - I am hoping that you can line up an adult leader willing to play 
-overall MC and to read the Christmas message.  If you find someone- please 
-let Patty know.  Otherwise I think she may be amenable to pinchhit.
-
-Lisa C. - Could you please line up a greeter/door tender for the worship.  
-And, also check with the trustees to make sure the sanctuary is unlocked in 
-time.
-
-Thanks everyone.  I just love rattling off email orders!
-
-	Shelley, we have been working with a number of Business and IT managers with the termination of IT Consultants.  In some cases, major IT projects have been cancelled and consultants have been eliminated.  There is one project at ETS, the rewrite of the contracts system, that was being staffed by some outside IT consultants ( Valtech).  Has that project been put on hold or discontinued?  If it has and the consultants are no longer here, GSS needs to be in the loop to send termination letters to the supplier.  There is specific termination language in the Master Services Agreements that we manage.  
-
-	Please let me know the status to the project or direct me to the person who can help me.
-
-	Thanks
-
-Tammy Hopkins
-Enron Global Strategic Sourcing
-Senior Contracts Manager
-Work 713-345-6556
-Fax 281-664-4825
-tamara.hopkins@enron.com
-http://gss.enron.com/
-
- 
-
-1.  NNG and ENA are entirely separate entities and our businesses are run entirely separate from one another.
-
-2.  Customers may think that they can net ENA invoices against NNG invoices.  NNG is a separate business and is not responsible for ENA invoices to their customers.
-
-3.  Should suppliers cut volumes for ENA; NNG will cut the market accordingly.
-
-4.  Creditworthiness status for ENA remains the responsibility of the Commercial Department. We are to maintain our normal course of business until instructed otherwise.
+Per Contract File
+CES - Southwest Gas Corporation  04/14/93 Master Purchase/Sale Interruptible 
+(will edit Global #96029146)
+&
+CES - Southwest Gas Corporation  12/01/94 Master Sale Firm   (created new 
+Global record to accommodate this K, #96037402)

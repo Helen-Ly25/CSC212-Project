@@ -1,77 +1,74 @@
-The Associate & Analyst Programs are please to present you with the 
-opportunity to attend one of the first four Astro's games in Enron Field.  
-There are a limited number of tickets, therefore the tickets will be given 
-away through a lottery system.  Program Management will draw names on 
-Wednesday, March 29 and the lottery winners will be notified by 4:00 p.m. of 
-the same day.
+The problem is trust. An ASP must convince its customers that their
+information is secure. But how does an ASP even know what information
+needs to be protected? Customers must retain full rights to their
+intellectual property and ensure that it is secure from disclosure.
 
-The Lottery rules are as follows:
-You are limited to two (2) tickets.  You may submit your name for all 4 
-games.  However, you are only eligible to receive tickets to one game.  We 
-must have your reply by 2:00 p.m.  Due to the short time frame replies 
-received after 2:00 p.m. cannot be considered.  
+The most effective way for a customer to secure IP rights and
+obligations is through a contract that clearly states who owns what.
+Just like a prenuptial agreement, both parties go into the arrangement
+with rights and property. It is important to get these on paper prior
+to the business relationship. And this contract is different from a
+service-level agreement SLA). While the SLA is a performance document,
+the business relationship contract is one of rights and responsibilities.
 
- Games     Number of tickets available
- March 30 vs. New York Yankees    22
- March 31 vs. New York Yankees    38
- April 1 vs. Texas Rangers     68
- April 7 vs. Philadelphia Phillies     15
+This also applies to the look and feel of the business. If an ASP
+develops a Web presence for a customer that provides a unique advantage
+to that customer, it is essential that the customer get its IP rights
+in writing. One peculiarity of the IP world is that unless you
+specifically say something to the contrary, the creator of the IP is
+the owner.
 
-To sign up for the lottery, please contact Cheryl Kuehl via lotus notes.
+The guidance Enterprise Management Associates always gives is: when in
+doubt, write it down. If it offends the other party, at least you know
+where the sensibilities are. If it doesn=01,t, then that tells you
+something as well. In any case, having an obligation or right expressed
+on paper establishes a point of reference if things get fuzzy in the
+day-to-day ASP operation.
 
-Thank you
-Celeste Roberts
-Director
-Associate & Analyst Programs
+As our telco manager friend noted, many things are uncertain in the new
+e-business world we are creating. She is right. But we will be more
+confident as we proceed if we remember that the obligations of good
+business practice have not changed.
 
-look at sheet 2
+To contact Mike Jude and Nancy Meachim:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FOR RELATED LINKS -- Click here for Network World's home page:
+http://www.nwfusion.com
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-sorry
+Of Copies and Rights, Network World, 02/07/00
+http://www.nwfusion.com/columnists/2000/0207bradner.html
 
-Is there any possibility in the remotest way that you can get me tickets for
-Thursday's baseball game :-)
+The ASP effect on the software industry, Network World, 01/24/00
+http://www.nwfusion.com/archive/2000/85264_01-24-2000.html
 
-Jason Bass
-TSE
-Compaq Computer Corporation
+E-commerce: Legal finesse, Network World, 02/28/00
+http://www.nwfusion.com/ecomm2000/ecomm-legal.html
 
-FYI
-	
-	
+Archive of Network World Fusion Focus on ASPs newsletters:
+http://www.nwfusion.com/newsletters/asp/
 
-Just so everyone is on the same page:
+Other ASP-related articles from Network World:
 
-Based on Jennifer and Dale's discussions with Eric Bass, a new "tokenized 
-period" will be set up in EOL.  The intent of this period (quick overview) is 
-to allow for gas flow Monday through Friday and no flow on the weekends.  
-This will generally be traded for in full month or rest of the month 
-increments.
+ASP specializing in customer service applications, Network World,
+04/17/00
+http://www.nwfusion.com/archive/2000/92655_04-17-2000.html
 
-It is my understanding the although the trade can be conveyed correctly to 
-the customer and priced accordingly using EOL, the trade itself (with 
-Multiple Monday - Friday, no flow during weekend periods) cannot be handled 
-internally by EOL.  Just as EOL is not able to handle this trade, the Sitara 
-bridge from EOL cannot handle this trade.  Because of this, there should be 
-heighten attention by Trade Capture given to the EOL Bridge monitor.  These 
-trades will error out and will have to be entered manually.
+Aventail CEO=01,s software-to-services tale, Network World, 04/17/00
+http://www.nwfusion.com/archive/2000/92309_04-17-2000.html
 
-An effort needs to be evaluated and prioritized by both applications (EOL and 
-Sitara) on how a deal with multi-periods can flow without human 
-intervention.  This has not been started.  In the meantime, a deal of this 
-nature will have to be entered manually.
+May We Send You a Free Print Subscription?
+You've got the technology snapshot of your choice delivered at your
+fingertips each day. Now, extend your knowledge by receiving 51 FREE
+issues to our print publication. Apply today at
+http://www.nwwsubscribe.com/nl
 
-How do I know that a particular deal has multi-period flow?  Once the EOL 
-product has been set up, Jennifer and/or Dale will let all involved know.  
-The person(s) responsible for entering the deal will have to understand what 
-is meant by the EOL product's delivery period and enter the deal 
-accordingly.  
+*********************************************************
+Subscription Services
 
-For example, assume that a deal has been traded for April:
+To subscribe or unsubscribe to any Network World e-mail newsletters,
+go to:
+http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
 
-  Four delivery periods (separate lines) should be included in the Sitara 
-ticket
-  
-  Start: 04/03 Stop: 04/07
-   04/10  04/14
-   04/17  04/21
-   04/24  04/28
+To change your email address, go to:
+http://www.nwwsubscribe.com/news/scripts/changeemail.asp

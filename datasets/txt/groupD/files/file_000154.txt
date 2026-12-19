@@ -1,74 +1,74 @@
-The information contained in this communication may be confidential, is 
-intended only for the use of the recipient named above, and may be legally 
-privileged.  If the reader of this message is not the intended recipient, you 
-are hereby notified that any dissemination, distribution, or copying of this 
-communication, or any of its contents, is strictly prohibited. If you have 
-received this communication in error, please re-send this communication to 
-the sender and delete the original message and any copy of it from your 
-computer system.
-Thank you.
+I will be emailing all of you with any capacity issues I find.
 
-For more information about Piper Marbury Rudnick & Wolfe, please visit us at 
-http://www.piperrudnick.com/
- - Enron Livingston Draft Response to Questions.WPD
- - Enron Livingston Draft Responses (WORD 97).DOC
+CGLF k#64502 ;  This is an offshore FTS2 contract that we use with the West 
+Cam Devon production.  The demand charge is $1.4381 on a volume of 29,000 dts 
+and the commodity is $.0024.  According to my notes; this is a volumetric 
+demand contract and the volumetric demand charge in my sheet is $.0648
 
-Hmm.
+I am changing this to a regular demand charge contract in Sitara and the 
+worksheet.
 
-Ben, given that they want to use the existing LM6000 contract for the GSU 
-change order, I wanted to know if you were okay with this interaction with 
-GE.  Also, by using the existing LM6000 contract, they will be using up 
-capacity available for other LM6000 related equipment.  Are you okay with 
-this, i.e., you believe there is capacity available for them, and any 
-suggestions on how you would like to see them pay for the usage since the 
-LM600s have already paid the upfront structuring fee and ongoing commitment 
-fees.
+Comments/Questions?
 
-Please call to discuss.
-Lisa
-Bill Williams@ECT
-09/25/2000 06:22 PM
-Hello Lisa
-I wanted to contact you to let you know that we (ENA West) are attemtping to 
-help the ENA San Francisco guys locate a Generator Step Up Transformer for 
-the Pleasanton project.  ENA is responsible to bring an LM6000 and GSU to the 
-project.  We cannot use one of the ABB transformers (Don Hammond checked with 
-ABB, and the as built configuration simply cannot be used or changed to meet 
-the needs of ENA SFO's application.  As such, we have had to go out and find 
-a GSU.  The good news is we have found one through GE.  It will meet SFO's 
-delivery schedule.  We have not received a quote, nor have we signed anything 
-(but we want to ASAP).  In talking to Dale Rasmussen, I understand we would 
-need to purchase this major component through a West LB structure.  GE 
-prefers to sell us the GSU through ENA's existing contract with GE.  As such, 
-I am asking what steps you (or Kay) would like us to take in setting up a 
-purchase option (or whatever is the correct noun name for reserving, buying a 
-needed GSU in a timely manner).
+That's all good and well buy where is my Diet Coke???
 
-This e mail is meant to be a starting point in dialog.  Please contact me on 
-Tuesday to discuss whatever is necessary.
+Joan Veselack@ENRON
+03/21/2000 12:24 PM
+This deal is starting to get confusing.... so here is the whole deal 
+effective 3/21 to 3/31.
 
-Thanks.
+  gulf / leach/coh 22-3
 
-Bill Williams
-ENA Portland
-503-464-8958
+38011/46 8979/8711/8527
+51875/25 3657/3548/3473
+60599/7  3159/3065/3000
+63895/6  3686/3576/3500
+63895/8  0/1917/1876  This piece from TCO pool.
 
-Ben F Jacoby@ECT
-09/25/2000 07:37 PM
-Sent by: Ben Jacoby@ECT
-Lisa:
+No contracts are currently overrun.
 
-I don't have a problem with this to the extent Chris Calger has approved the 
-expenditure which I would guess would be approximately $500k. If these guys 
-are simply trying to execute a purchase option while they try to firm up 
-their deal, they should probably do it as a stand alone agreement (since we 
-don't need to involve WestLB in purchase options).
+Cindy/Kathy/Jesse - we are pulling 19481 from your p20 pool on contract 
+63895, which max's out the contract. Any additional Aristech coh 22-3 sale 
+will  have to be from TCO pool.
 
-In any case, the key point here is Chris' approval of what is probably around 
-a $500k expenditure (of course, the option should only be for around 10% of 
-this amount). We don't need to worry about WestLB fees, etc., since this is 
-an ENA (West) Originations prospective deal.
+Kara - we are delivering to coh 22-3 as follows:
+38011 = 8527
+51875 = 3473
+60599 = 3000
+63895 = 5376
 
-Regards,
+John - I have 550,154 being pulled from p20 for the month. I hope that ties 
+to your number. I cannot pull any additional gas from p20, because this would 
+overrun your FTS1 contract. The 1 dkt SIT can be made up from Enron's TCO 
+pool. Please verify that this is okay. I'll schedule it for 3/23 gas day.
 
-Ben
+Thank you everyone for your patience!!!!!!!!!!!!!!!!!!!
+
+Chris Germany@ECT
+03/21/2000 09:40 AM
+I sold CES 2727dt of CGLF mainline gas (deal 221731) effective 21st-31st.  
+Aristech only had enough mainline capacity to pull away 751 dt.  I changed 
+the volume on this deal and created another sale to CES at the CGAS pool 
+(deal 222359) for a volume of 1917 dt.
+
+ 2727 - 751 = 1976 at mainline.  
+1976 at mainline less fuel of 2.988% = 1917 at the CGAS pool.
+
+Price = $2.77
+ .1045  variable cost mainline to Leach
+ .0250  demand charge 
+Please let me know if you have any questions.
+
+Looks pretty empty so far.
+
+jporte1@columbiaenergygroup.com on 03/21/2000 01:07:53 PM
+Here are the COH storage contract volumes on TCO for
+2000/2001.
+                                        Summer                    Winter
+
+Kewel!!!
+
+Chris Germany
+03/20/2000 12:19 PM
+I had this filed in the wrong spot.  These are John's citygate production 
+deals.

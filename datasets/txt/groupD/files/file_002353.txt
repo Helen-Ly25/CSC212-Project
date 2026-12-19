@@ -1,75 +1,75 @@
-Today's focus: Getting embedded with a penguin
-Linux may be red-hot as a server operating system, but it's also
-creating some heat in the embedded operating system market.
+see if you can get me on the wednesday schedule instead.  thanks. 
+	
+	Tracy L Arthur
+	
+	01/08/2001 04:33:19 PM
+	
+Thank you all for agreeing to participate with the Analyst Orientation - 
+Introduction  Enron's Businesses presentations.  The presentations will be 
+conducted on the dates and times listed below, as previously scheduled.  All 
+presentations will take place at the Doubletree Allen Center in the Dezavala 
+room.
 
-Developers have been putting Linux on small devices and cramming the
-operating system into a space the size of a SIMM for some time, but
-embedded versions of the operating system are on the verge of coming to
-mainstream devices, such as slimmed-down Internet clients, handheld
-devices and network appliances.
+If you have any questions or require any additional information, please feel 
+free to contact me at 713-345-7853.
 
-One of the major markets for embedded Linux systems lies in e-business
-and enterprise networks. Last fall, Red Hat bought Cygnus Solutions,
-which develops embedded Linux tools and embedded operating systems,
-creating the biggest open-source company in the world. The merger
-brought together the Red Hat development team's expertise in the
-operating system (they are the leading Linux distribution company) and
-the unique gadget-related technology of Cygnus, such as its embedded
-configurable operating system (eCos), embedded Linux tools and
-application programming interfaces.
+Thank you again,
+Tracy Arthur
+Communication Specialist
+  
 
-Last month, Red Hat began offering eCos as its own product, coinciding
-with the release of Red Hat Linux 6.2. Red Hat is banking on Linux to
-emerge as the standard technology in enterprise handheld and server
-connectivity. The leaders in server and handheld operating system
-development are currently Microsoft and Palm Computing, but Red Hat
-proclaims that having the same core operating system running on the
-front and back ends of these post-PC, wireless handheld network
-environments will lead to better performance and scalability. With
-Linux running on the client and the server, business applications will
-come to market more quickly as software can be written once for server
-applications, then only slightly modified for compatibility for the
-wireless handheld client, Red Hat says.
+LOCATION:
+Doubletree Allen Center
+Dezavala Room
+ 
+THURSDAY, JANUARY 18
+ETS  Dan McCarty  Thursday, January 18 9:15 a.m. - 9:45 a.m.
+EA  Dave Delainey  Thursday, January 18 9:45 a.m. - 10:15 a.m.
+ENW  Louise Kitchen  Thursday, January 18 10:30 a.m. - 11:00 a.m.
+EIM  Rodney Malcolm Thursday, January 18 11:00 a.m. - 11:30 a.m.
+Trading Simiulation - 
+  Colleen Sullivan Thursday, January 18 1:30 p.m. - 2:00 p.m.
+EEL  Paul Chivers  Thursday, January 18 2:00 p.m. - 2:30 p.m.
+EGM  Jeff Shankman  Thursday, January 18 2:30 p.m. - 3:00 p.m.
+EGA  Rebecca McDonald Thursday, January 18  3:00 p.m. - 3:30 p.m.
+EES  Dan Leff  Thursday January 18 3:45 p.m. - 4:15 p.m.
+EBS  Stewart Seeligson Thursday, January 18 4:15 p.m. - 4:45 p.m.
 
-Lineo, of Lindon, Utah, has also made strides in embedded Linux
-technology development recently. Lineo currently offers its own
-embedded Linux distribution, Embedex, in addition to the Embedex
-Browser - an embedded, graphical user interface-based microbrowser
-and a software development kit. The Embedex operating system, browser
-and development kit are aimed at the handheld and information appliance
-markets. Lineo is currently compatible with X86 and PowerPC processors
-and runs on less than 4M bytes of RAM and 2M bytes of read-only memory
-or flash memory. The company last week announced a new development
-partnership with MIPS Technologies, so look for embedded Linux running
-on the MIPS architecture in the near future.
+FRIDAY, JANUARY 19
+Global Finance  Andy Fastow Friday, January 19 8:45 a.m. - 9:00 a.m.
+Commercial Services Sally Beck Friday, January 19 9:00 a.m. - 9:15 a.m.
+Global Technology Beth Perlman Friday, January 19 9:15 a.m. - 9:30 a.m.
+Tax   Ed Coats Friday, January 19 9:30 a.m. - 9:45 a.m.
 
-Also on the embedded bandwagon is Pennsylvania company Neoware Systems,
-which just announced its NeoLinux embedded Linux distribution based on
-Red Hat's Linux distribution. The company is offering NeoLinux for
-small handheld devices but is focusing more on "information
-appliances" - that is, network devices dedicated to a single task such
-as firewalls, routers and security devices. To complement its own Linux
-distribution, Neoware has also released its own hardware to run
-NeoLinux - the Eon Anything Box - which lets users configure the
-hardware to act as a variety of network devices.
+I'd agree with you on this.  Let's not confuse our purpose for being down 
+there.   Also,  I'm trying to get Mike to go in my place.  
 
-With all these various flavors of embedded Linux sprouting up, embedded
-system and network device companies recently formed an industry board
-to help the technology's development. Created in March, the Embedded
-Linux Consortium (ELC) - http://www.embedded-linux.org - comprises over
-two dozen companies that specialize in embedded system hardware,
-software and Linux, including Red Hat, Motorola and IBM. The goal of
-the group is to spur "the advancement of Linux-based solutions in
-embedded applications," the ELC says.
+Doug Arnell@ENRON_DEVELOPMENT
+01/08/2001 02:18 PM
+Jeff, we talked last week about Ozzie Pagan coming to the FPL meeting.  My 
+thoughts are that the deals Ozzie are talking about it are great and could 
+very well be a part of what we do with the LNG deal, but I doubt the meeting 
+will get to that level of detail.  If we get the LNG deal and a possible gas 
+transaction on to FPL's radar screen, then we will have accomplished alot.  
+Having Ozzie there as Enron's Florida power project developer may be too 
+distracting.  As part of the many follow-up  meetings we will hope to have 
+with FPL, Ozzie can make his pitch to them.
 
-As information appliances, thin servers and handheld devices become
-more prevalent in the enterprise, it appears that Linux will be a big
-part of the post-PC networking era. As a result, network managers will
-need to become more familiar with what makes these embedded devices
-tick and with trends in the embedded Linux industry.
+If you concur, I'll let Ozzie know.
 
-To contact Phil Hochmuth:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-FOR RELATED LINKS -- Click here for Network World's home page:
-http://www.nwfusion.com
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Thanks
+
+print and file.  discard the one I just gave you.
+	
+	
+
+FYI, here is the latest updated presentation.
+mike
+Jason Rios@ENRON
+01/08/2001 09:48 AM
+As requested...
+
+Jennifer:  put on calendar.  Eric: do you want to attend?  Thanks. 
+Vince J Kaminski
+01/08/2001 12:06 PM
+FYI.

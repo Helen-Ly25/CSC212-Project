@@ -1,73 +1,107 @@
-So yes, since the 22nd of September I've been the proud father of a baby
-girl -- Camille.  She's a real angel and quite a character too (read
-rascal).  I hope Enron allows you to receive e-mail attachments that are not
-work related because I've attached a photo of her that is as recent as
-tonight.  She's got brown eyes like her mommy.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>436</OMNICalendarEntryID>
+        <OMNICreatedDate>2/27/2001 9:19:46 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/27/2001 09:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg.w /Melodick & David Oxley reg. Richard Hrabal rm 3302</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:00:00 AM-02/28/2001 11:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/27/2001 09:22:06 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-I heard you went to NYC.  How did you like it?  I love NYC and I was just
-there one week ago!  No matter how many times I go there I will never run
-out of things to do.  This last time I saw an exhibit on Brazil at the
-Guggenheim.  There are still a number of museums and neighbourhoods that
-I've not seen so I know I will return.  Actually, I ponder the idea of
-getting a small apartment there so that we can go and soak up a little
-American culture for six months at a time (NYC is only six hours from
-Paris).  Since Camille is American, I think this would be good for her.  Of
-course the problem is the price of an apartment.  It's bloody expensive,
-mate.  (Stress BLOODY)  I asked one agency and they told me $450,000 for a
-studio apartment in a nice area on Manhattan (I don't know how accurate this
-off-the-cuff quote was).  That's a little too much for me unless I get a
-mortgage which I horror the idea of owing any bank money.  Perhaps something
-cheaper can be found in a crack neighbourhood.  You know, the ones with ugly
-whores hanging around every small street intersection.  Then there's Harlem,
-maybe I can get a pad next to Clinton's.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>437</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:26:57 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 12:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 12:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Future Web Site Recommendation w/Lloyd Will (your office)</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:30:00 AM-02/28/2001 12:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:27:40 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-June 10th, 2000, we got married for a second time.  The marriage was in
-France and all my in-laws attended as well as my mother and aunt too.  They
-(my mother and aunt) were a little shocked to say the least.  They speak no
-French and were like fish out of water (to say the least).  But you didn't
-hear this from me.
-
-I've tons of little day-to-day stories that are worth a laugh but this
-e-mail covers all the big stuff that's been happening.
-
-Best Regards,
-Aaron
-
-Aaron,
-How are you doing?  How is France?  I imagine that it has been a great
-experience for you to live in another country and get to know another
-culture?
-
-Anyways, I just talked your mom and she let me know that you are a
-dad!!! Congrats!!
-
-Let me know how are things are going?
-
-Paul
-
- - Camille2.jpg << File: Camille2.jpg >> 
-
-I am going to go today.. I need to go.. I have really lost interest in the class.  I am really not that motivated right now.
-
-I hope your back is feeling better.  
-I am going to show Eric Saibi our house and then proabaly have lunch with.  He just got back from his fathers funeral yesterday.
-
-Love ME
-
-How is your day going?
-Are you going to the GMat class today?
-Call me when you get this message
-Love
-me
-
-Sorry for saying that.. did not mean to upset my honey.
-
-I am tired.
-
-Love ME :(
-
-How is your day going?
-Are you going to the GMat class today?
-Call me when you get this message
-Love
-me
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>438</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:27:51 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 01:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 02:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 01:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Northeast Mid -Mkt Off-Site rm 47c2</OMNISubject>
+        <OMNIStartDate>02/28/2001 01:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 01:30:00 PM-02/28/2001 02:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:28:35 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

@@ -1,74 +1,77 @@
-Day-ahead on-peak call on either power or gas
-Power qty = 250 MW
-Power strike = $45/Mwh
-Gas qty = 30,666 mmBtu per day (16 on-peak hours), which results in an 
-implied heat rate of about 7667 mmbtu/GWh
-Gas strike is $5.90/mmBtu
-Gas is delivered to plant; they will assign their Algonquin gas capacity 
-rights which will allow secondary rights anywhere on the Algonquin G lateral
-Power firmness:  unit contingent with availability guarantee of not less than 
-95%
-Gas firmness:  secondary firm
+Federal Government Affairs is convening a guest panel at tomorrow's GA 
+meeting @ the Woodlands (12:30 PM).
 
-Please get back to me ASAP with any comments or questions, including any 
-feedback on the degree of "strategic fit" this position would provide us.  
-Ed, I could especially use some gas expertise in scrubbing down the gas piece 
-and to make sure our gas curves are in the market (some miscellaneous 
-customer feedback I've gotten suggests our Northeast gas numbers are a bit 
-off).  Thanks all
+We'd like you to serve as our "guest" panelists.  No preparation is involved!
 
-John
+Looking forward to seeing you at the Woodlands.
 
-Please plan to attend an Origination Strategy meeting on Thursday 8/17 at  
-2:30pm.  We will be meeting with Gil Muhl, Janet Dietrich
-and others to discuss customer coverage, deal flow, strategic deals/customers 
-etc.  I think the meeting is going to held offsite  at either 
-the Doubletree or Hyatt.  
+Linda
 
-Details to follow.  Let me know if you have any questions.
+FYI.  Appears that the Davis administration has thrown down the gauntlet, 
+looking to position itself in a way that will allow it to blame the FERC/Bush 
+administration for California's electricity crisis, unless FERC agrees to the 
+ISO's price cap plan.
 
-A quick summary of the NYMEX meeting I attended on August 10.
+Best,
+Jeff
 
-1.   eNYMEX  NYMEX has begun developing an internet based trading system to 
-replace Access and to handle basis trading.
-   The system is targeted to launch some time during Q4  2000.   The basis 
-products that might be traded are    Nymex swap, AECO (C$/gj  fxd/float), 
-Transco Z6, Chicago City Gate, Houston Ship Channel.
+	"Katie Kaplan" <kaplan@iepa.com>
+	03/08/2001 10:44 AM
+		 
+Greetings:
+Late last night the ISO released a Market Stabilization plan that would
+essentially impose cost based pricing control caps and apply a strict
+California First Policy.
 
-2.  TAS   Overwhelming support of the TAS pilot program from trade players 
-with locals opposed.  A motion was passed to    add expiration day to the 
-current TAS pilot program.  The motion is to be presented to the NYMEX board 
-in the    next few weeks.    
+Here's ISO's 3-page sketch to impose cost-based pricing intended to control
+costs on consumers on very short order.  Unit-specific cost-based bid caps
+will apply to ISO markets.  ISO will have dispatch control over all CA
+generation.  Capital costs and return appear to be excluded from the bid
+caps.  ISO will pick of the day-ahead and day-of energy markets lot to the
+demise of CalPX, thus ending the "market separation."  There appears to be
+language that intimates direct unit dispatch, but the document is very thin
+on this. ISO proposes payments based either on the "as-bid" up to unit bid
+cap, or apparently a uniform market-clearing price based on marginal units
+cap.  Out of state resources are paid California capped rates.  Settlement
+will be on numbers other than those posted (so much for transparency).
+There's looking to procure AS based on optimization, although this is not
+spelled out well (it appears that self-provision is gummed up completely).
 
-3. AGA data release Favorable comments regarding the 1pm release of the 
-weekly storage data.     
+To prevent "MW Laundering" CA will required in-area generation to make all
+capacity
+available whenever Stage 1 or higher emergency (i.e., reserves below 7%).
+This California
+First! rule means the generation must be scheduled against CA loads or bid
+into day-ahead
+market.  If you don't bid your bid cap is applied.  There will be a capacity
+element
+similar to RMR.  This change will require FERC buy-in, which obviously will
+be
+litigation-central, and its likely to create a cascade of similar
+requirements from other
+states ...
 
-4.  Sabine Hub discounts  Sabine is considering offering some discount 
-through the Hub for volume commitment. 
+Thanks Andy for the quick summary!
 
-Please let me know if you have any questions.
+IEP will monitor the Friday call and review all documents to let people know
+what is happening.
 
-Scott Neal
-08/14/2000 05:05 PM
-fyi.
+Katie Kaplan
+Manager of State Policy Affairs
+Independent Energy Producers Association
+(916) 448-9499
 
-Please follow up to make sure these $ are going to the correct p&l.
+                ISO Market Participants:
+                Attached is the ISO's draft market stabilization plan.  This
+document will be the basis of our conference call on Friday, March 9th at
+10:00.
+                 <<Market Stabilization Draft 010307.doc>>
+                Byron B. Woertz, Jr.
+                Director, Client Relations
+                (916) 608-7066
 
-The first invoice for $5.4 million went out a couple of weeks ago.  CES came 
-back to us and said they were not going to pay.  They claimed that the total 
-of all of the invoices to this date that they have already paid had covered 
-that amount.  I have researched all of their invoices, and it looks like 
-there was a demand invoice in the system for the month of June for 
-approximately $6 million to much.  CES incorporated a credit for that invoice 
-in with the charge for $5.4 million, netting out to approximately $600,000.  
-I am meeting with CES on Thursday to see if we are in agreement.  The other 
-invoice for $7.5 million was sent out last week, CES is in agreement and the 
-payment should be here shortly.
-   If you have any questions don't hesitate to call me.
+ - Market Stabilization Draft 010307.doc
 
-Molly 
-x34249
-
-Robert Superty
-08/14/2000 04:06 PM
-Molly, please see Scott's note below and give us an update.
+Katie:
+Thanks so much for the info.  Do you have the call-in number for the ISO call 
+today?

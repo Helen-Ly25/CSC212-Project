@@ -1,77 +1,76 @@
-Sorry to hear that you have yet not successfully off loaded your duties of
-as unofficial secretary of the group.
+Tony
 
-Andy, not me, will be the Enron representative on the Steering Committee.  I
-had subbed at a meeting 10 or so days ago because Richard Sanders had been
-tied up on an extended project.  Andy will handle it from this point
-forward.
+  
 
-I will ask Andy to copy you on the information that he sends to Tom
-Nicholas.
+Here is the most recent draft of the Posting Agreement which we would like to 
+discuss with you at our meeting tomorrow.
 
-Hope you have a nice holiday.
+This is certainly a tough one.  We go to great lengths to avoid regulation 
+here and have been fairly successful to date.  We do have some oversight from 
+the Federal Energy Regulatory Commission (FERC) regarding our power trading 
+and pipeline activities and local state regulators keep an eye on our purely 
+intrastate pipeline activities, but for the most part we are unsupervised.  
+If it helps, we conduct our derivative trading operations in accordance with 
+Commodity Futures Trading Commission (CFTC) regulations (but that's just 
+complying with the Eligible Swap Participant and Trade Option Exemption 
+rules).  It is true we are a member of the NYMEX and subject to their rules 
+but they relate almost exclusively to trading on the NYMEX.  It might be more 
+helpful to talk to the guys in London about our SFA regulatory status.  We 
+have quite a bit more supervision there than we do here in the states.
 
-Charles -
-
-Did you mean that you also wanted to participate on the Wright Steering
-Committee ?  Our approach has been that only in-house counsel will
-participate;  it is only in the event that an in-house attorney is unable to
-participate on the committee that outside counsel has been proxied in.
-Please advise.
-
-Could you also have Andy cc: me on his E-mail to Tom forwarding his contact
-information.  As the secretary (of sorts) of the Steering Committee, I have
-been maintaining updated information for the groupl.
-
-Regards,
-
-Carol A. Alexander
-Counsel
-Anadarko Petroleum Corporation
-1200 Timberloch Place
-The Woodlands, TX 77380
-Phone:(281) 863-7541
-Fax:    (281) 863-7538
-E-mail: carol_alexander@anadarko.com
-Mailing: P.O. Box 1330, Houston, TX 77251-1330
-
-CONFIDENTIALITY NOTICE: This electronic transmission and any attached
-documents or other writings are intended only for the person or entity to
-which it is addressed and may contain information that is privileged,
-confidential or otherwise protected from disclosure. If you have received
-this communication in error, please immediately notify sender by e-mail or
-collect telephone call to 281-863-7525 for instructions on its destruction
-or return. Any disclosure, copying, distribution or the taking of any action
-concerning the contents of this communication or any attachments by anyone
-other than the named recipient is strictly prohibited.
-
-Lets talk about this.Do you have time for a sandwich Mon, Tues, or Wed of 
-next week?
-
-nmanne@susmangodfrey.com on 04/25/2000 05:53:46 PM
-CFP and I discussed my question, posed
-to both you and her, about whether I
-needed to involve others at my firm in this
-case.  Her view was no, and I do not
-disagree.  But I did not hear from you
-and, still scarred from my prior error in
-assuming that CFP spoke for Enron, I
-would like to have your view.  So, again: do you want Geoff Harrison, Vineet 
-Bhatia
-or Steve Susman involved in this case? Right now it is being handled by a
-Bracewell team, a V&E team, and me as
-the sole SG contributor.  That's fine with
-me if it is with you and JVD.
-
-Please prepare this letter asap
-	SHoward@milbank.com
-	12/26/2000 03:13 PM
+	David Minns@ENRON_DEVELOPMENT
+	06/13/2000 02:56 AM
 		 
-Richard,? Could you get a letter off by fax this week to Erica Tamblyn, 
-Administrator, at Milbank Los Angeles (1) advising her that you want me to 
-handle the Farallon (35509-00300) and Legg Mason (35509-00400) cases at my 
-new firm, Alschuler, Grossman, Stein & Kahan, along with continuing 
-participation by Roland Tellis at Milbank, and (2) requesting that Ms. 
-Tamblyn transfer to Alschuler such of the files in the two cases as I may 
-from time to time direct.? Milbank needs to get this letter before they can 
-transfer any of the files to me at my new firm.
+Mark, we are attempting to get a broad approval to trade any types of 
+products in Australia through EnronOnline. (Currently our ability to trade 
+products other electricity through EnronOnline using standardised 
+documentation is not beyond doubt). What the Australian regulators are 
+looking for is for us to point to a regulatory oversight in the US of Enron's 
+trading activities. They hopefully then will back off. Particularly they want 
+us to demonstrate  there are some prudential requirements Enron Corp. needs 
+to meet in respect of trading activities. Pardon my complete ignorance but 
+are there any? Would membership of NYMEX be relevant? 
+
+    
+Mallesons Stephen Jaques
+Confidential communication
+
+David
+
+I have just had another call from ASIC (Alan Worseley and Tim Hardman).
+
+It seems that there is a single significant policy concern for the ASIC
+policy committee.
+
+This arises because ASIC believes that a significantly wider range of
+sophisticated counterparties will be interested in the EnronOnline products
+(such as weather and credit) than those that are interested in Australian
+electricity derivatives.  As a result, ASIC is not able to simply
+"transfer-across" its approval of EAF under the electricity declaration
+without separate consideration as to how EAF can meet the prudential
+regulation criteria specified in PS 70.
+
+They have asked for further information in this regard.  Obviously I
+mentioned the presence of the Enron Corp guarantee. However, ASIC may
+require something further, such as evidence of procedures in place to
+prevent an Enron failure.  PS 70 states in this regard (in paragraphs 46 and
+47):
+
+ "The ASC considers that providers of safe harbour market facilities
+should be subject to regulation which at least sets minimum capital
+standards and ensures regular reporting against them. This is because the
+financial stability of a facility provider is a crucial factor in the
+stability of any market conducted by that provider. This will ensure that
+risks associated with the conduct of a safe harbour market are monitored.
+Standard setting and monitoring will contribute to the continued financial
+stability of the facility provider. If the facility provider is a
+significant participant in other markets, it will also help prevent any
+adverse consequences for those markets if the facility provider fails.
+
+ Regulatory supervision of this kind may occur in a number of ways.
+For the purposes of the ASC's policy, it is not the identity of a
+ particular supervisory authority that is important, but the fact
+that the organisation is subject to supervision which produces the results
+mentioned in para 46. Regulatory supervision will meet this test only if the
+capital standards which it imposes on an organisation take into account the
+organisation's derivatives market activities."

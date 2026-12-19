@@ -1,74 +1,80 @@
-Nancy A. Hetrick
-Enron Corp.
-Director, Government Affairs
-Phone:  712-366-3399
-Pager:   888-912-1426
+Pacific G&E and SoCal Edison were banking on a big rate hike to allow them to 
+pass on some of their soaring wholesale power costs to consumers.
 
-We also need to check reporting for post Jan 1.  Gloria can you make sure that Rebecca Fite knows this.
+The utilities, which operate under a rate freeze, have accumulated more than 
+$8 billion in unrecovered costs since wholesale power prices started 
+skyrocketing last summer amid a worsening electricity shortage in the state. 
+They claim they are running out of money due to the price freeze, and have 
+billions of dollars of bills coming due in the next six weeks.
 
-Jim
+Central to their concerns is whether credit rating agencies Moody's Investors 
+Service and Standard & Poor's will cut their medium investment grades to junk 
+status.
 
-Yes, all REPS are required to report this information on the pilot.  In the pilot there is no PTB, that becomes effective on January 2, 2002, market opening.  These requirements are defined in Substantive Rule 25.431(j)(3)(B) and Project 22384 - Implementation Issues Related to Retail Competition Pilots.  Rebecca Fite is the EES point person who is working with EES internal resources and CSC to obtain the required data.  Please let me know if you have additional questions or concerns.
+"No one knows for sure, but if we consider the average rate hike is only 
+about 10 percent, it will be difficult for the companies to maintain 
+investment-grade ratings," said Dorothea Matthews, a fixed-income electric 
+utilities analyst for Deutsche Banc Alex. Brown.
 
-Nancy A. Hetrick
-Enron Corp.
-Director, Government Affairs
-Phone:  712-366-3399
-Pager:   888-912-1426
+The utilities have already been unable to tap short-term capital markets 
+because of their precarious financial state.
 
-Do all REPs have to report this information - including our customer complaints?  Even if we only serve non-PTB customers?  Who is tracking this internally assuming we have to file it?  Do the business people understand this obligation?
+Downgrades to junk, which the agencies have already threatened, would cement 
+the door shut to these markets, and cause the utilities to default on some of 
+their loans.
 
-Jim
+Late Wednesday, PG&E Chief Executive Gordon Smith said the commission's 
+proposed hikes could jeopardize his utility's future loans.
 
-Attached is the final report requirements and reporting template to be used for the draft report to the PUCT on October 31st and the November 15h report to be filed with the PUCT.  I had provided due dates in the previous email, but please have the October 31st information to me so I can send to the PUCT by 2:00 p.m., October 30th.  I would like to have the November 15th report by COB November 12th so we can properly prepare the filing.  Thanks.
- << File: PilotStatusReportAtt1.doc >>  << File: PilotStatusReportTemplate1.doc >> 
+Even a downgrade to the lowest investment grades - "Baa3" for long-term debt 
+and "Prime-3" for short-term debt from Moody's, and "BBB-minus" and "A3" from 
+S&P - would make the going very difficult for the utilities. The reason: 
+short-term debt markets are often closed to companies with those ratings.
 
-Nancy A. Hetrick
-Enron Corp.
-Director, Government Affairs
-Phone:  712-366-3399
-Pager:   888-912-1426
+"Unless this process allows the rating agencies to keep 'A2/P2' ratings on 
+the short-term debt of both companies, then this process has largely been a 
+waste of everyone's time," said Burke.
 
-Luiz --
+Still, he said, "there is a reasonable chance, despite today's weak 
+recommendation, that the situation can be salvaged with mid-'triple-B' 
+ratings, which would allow a lifeline to conventional sources of liquidity."
 
-Yes there has been a shift in the thinking - away from the "natural gas" model and toward the financial structure.  Some of this is related to the political realities of the US market and FERC.  Some is that our traders in the East are comfortable with PJM and have been making term markets at PJM West hub.  All of this assumes that we should be able to migrate to a more physical model if the industry needs to later.
+Moody's and S&P were not available for comment.
 
-I do think that it would be helpful for you to get together and work up a discussion for all Government Affairs to explain the key differences and what policy discussions we need to focus upon - (i.e., setting up good "hubs" and auctioning transmission rights).
+ 
 
-Also, I think that any thoughts you have on the implications for EES are important.  Not sure that either model is really "great" for competitive retailers.  The difficulty is that our predictions of load and the actual usage will always be different.  As long as (1) our analytics have the data to "price" basis between hubs and from a hub to a customer and (2) there is no discrimination in allocation of transmission rights then our ability to sell at retail will be competitive.
+Copyright , 2000 Dow Jones & Company, Inc. All Rights Reserved. 
 
-Jim
-Jim
+FYI.  When I sent Kari Dohn some additional materials today, I mentioned in 
+passing that I thought the Commission's draft decision fell short.  She 
+responded by asking why.  Attached is my response, and hers.  Perhaps there's 
+a glimmer of hope for the IOUs between now and tomorrow.
 
-I have seen a  trend towards nodal pricing systems, financial contracts and financial mechanism to hegde "base price" risks among nodes.
+Best,
+Jeff
+	Kari Dohn <Kari.Dohn@GOV.CA.GOV>
+	01/03/2001 07:03 PM
+		 
+Hey its worth more than two cents, and I hear you exactly.  We will be busy
+tonight, that is for sure!!!
 
-I have also noted that this represents a growing majority within Enron (at least people I have been talking to recently)
+It's hard to disagree with the fact that 1) the utilities are the ones that
+cut the deal they're living with and 2) they took all of the "stranded
+cost" money that consumers paid them and invested it in other states and
+countries.
 
-In looking at my old files (perhaps 2 years ago), I have seen some internal statements advocating for physical rights, and physical mechanisms to deal with congestion. I have seen those statements in the context of California.
+But you can only buy for 10 cents and sell for 5 cents for so long before
+creditors turn off the spigot.  Difficult to see how the spigot stays on
+with the draft decision issued today.  (See story attached, below.)
 
-Two simple questions:
+With bankruptcy, the only one making any decisions is the judge, and while
+some see benefits to that, seems to us that from a political, financial and
+commercial perspective, bankruptcy creates many more problems than it
+solves.
 
-1) Is the financial world the one we should clearly advocate for?
-2) Does the fact that financial hedges are "imperfect" bother any of our key trading groups/developers? 
-
-If the trend is really going financial, I think there is a lot of work and education to be done in helping our folks (particularly EES) in drafting contracts which reflect this new reality. I had some experience in dealing with US lawyers examining PPA which were being prepared in Brazil (for example, between Elektro and Riogen). Those were purely financial.
-
-Threre was a clear cultural shock between "physical" and "financial mindsets".  Folks had a great difficulty in understanding (therefore accepting) the sheer simplicity of a financial contract, when compared to a typical, full fledged PPA. Differences are many.  For example: Our Cuiab? I contract, which is physical, has a penalty provision for non-deliverability. This becomes unnecessary in the financial contract, as the spot price is the implicit penalty. Also, in a physical contract, the asset owner (not the buyer) have control on physical dispatch. In the financial contract, the buyer has no control whatsoever, and the asset owner is the one to submit bids.  Those are only examples. I've put together several presentations explaining the basic differences.
-
- If "financial" contracts prevail, I think we should spend a good amount of time in explaining/training our folks in this new world. My feeling is that this change will be easier for the trading desk, but more difficult for EES and for asset developers (long term PPAs)
-
-Any thoughts? 
-
-I was hoping to meet with PGE (but will hold off it is imprudent).  Christi has reviewed something.  I'll loop her in to find out all the details.
-
-Jim
-
-Robert Neustaedter has worked up an analysis of the PGE and PP&L programs.  Ree:  who can we meet with to discuss--do you mean at PGE or at ENA?  
-
-Let's figure out whether the rumor of a punitive imbalance charge is true before we do anything more.  
-
-Ok.  It seems that (1) we should try and get a handle on AZ - Leslie Lawner please put something together and (2) need a Market Plan on NV - Pat Keene put together.  
-
-Paul, I appreciate the issue with OR but I'd like to know what is the opportunity and make sure that PGE is not destroying our chances - Christi got wind of a Imbalance pgm that was punative to marketers.  Who can we meet with to discuss?
-
-Jim
+That said, we're extremely sensitive to the politics of rate increases.
+But if the increases are subject to refund, then decision makers can buy
+themselves some time by erring just slightly to the high side of a rate
+increase, which could fend off the ratings agencies and provide additional
+opportunity over the next 90 days or so to scrutinize the utilities claims
+and come up with comprehensive solutions to the bigger problems.

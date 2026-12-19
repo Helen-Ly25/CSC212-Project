@@ -1,74 +1,74 @@
+Thanks
+
+Trade Zone has been set up
+
+Faye Ellis
+12/30/99 12:08 PM
+Chris, we need to request trade zones for this pipe.
+
+Pipe Code:  CVPT 
+Trade Zone:
+
+Faye
+
 Chris Germany
-10/12/2000 02:08 PM
-I spoke with Rich yesterday.  He said it would be OK to net the storage true 
-up invoice from Ernie with the Sep invoice.  I mailed the invoice via 
-interoffice to Jeff.
+12/29/99 10:01 PM
+I need a new pipeline set up.  CES currently has 1.5 BCF of LNG storage on 
+this pipeline under 3 separate contracts.  All 3 contracts expire 2/29/00.
 
-There are 6 or 7 deals that ENA billed CES for September that should probably 
-be billed to New Power.  All of the deals in question are on the Central desk.
+Name:   Cove Point LNG Limited Partnership
+Internet Address: http://www.latec.com/covepointlng/
+Curve:   Tetco M3
 
-How does the reconciliation look for Jan - June?  Rich said it was his 
-understanding that these months look good and the adjustments are minimal.
+This deal is currently entered in Sitara under deal 142034 as CPR Storage on 
+CGAS.  We have withdrawals of 75,000 day from the 12th through the 31st.
 
-My fault.  Try it again.  I just released the deal.
+Linda, would you see if you have a copy of the contracts from CES?
 
-Darla Saucier@ENRON
-12/13/2000 01:25 PM
-I drafted and nothing came across as a correction to the demand charges.  
+Please let me know what I need to do.
 
-Thanks 
-darla
-
-I spoke with Rich yesterday.  He said it would be OK to net the storage true 
-up invoice from Ernie with the Sep invoice.  I mailed the invoice via 
-interoffice to Jeff.
-
-There are 6 or 7 deals that ENA billed CES for September that should probably 
-be billed to New Power.  All of the deals in question are on the Central desk.
-
-How does the reconciliation look for Jan - June?  Rich said it was his 
-understanding that these months look good and the adjustments are minimal.
-
-5.64 by 5.65
-
-Jeff said he is still not seeing these 2 deals for September.  These are the 
-deals I entered in Sitara yesterday for Sep.  Would you check on them and let 
-me know what you find out?
 Chris Germany
-10/11/2000 11:48 AM
-  
+11/23/99 08:34 PM
+Hey team!  I probably won't be here when these are due.  After you finish 
+working on the sheet, print one copy for Kim Brown.  
 
-We are missing 2 deals, 433359 (sale) and 433385 (purchase).  Please redraft 
-and let me know if you see these.
+Thanks :)
 
-I'm having a problem sending this to Don.  What is eamil?
-Mail Delivery Subsystem <Mailer-Daemon@postmaster.enron.com> on 10/11/2000 
-03:44:29 PM
-The original message was received at Wed, 11 Oct 2000 15:44:26 -0500 (CDT)
-from [172.28.10.37]
+CES is buying 2500 dth/day from Equitable in Tenn Z4.  CES is selling 2500 
+dth/day to FirstEnergy in Tenn Z4.  Looks like a match to me.  I told Fred 
+with Equitable the information John Singer gave to Phil below.  For future 
+reference Fred's number is 412-395-3295.  A backup contact at Equitable is 
+Steve Rafferty, 412-395-3268.
 
-   ----- The following addresses had permanent fatal errors -----
-<wdgermanyjr@dow.com>
+Per John, FirstEnergy bought the meter (??) from Beldon & Blake effective 
+12/1/99.  On CNG, we are showing a purchase (deal 141688) and a sale (deal 
+141952) for 2500 dth/day with Beldon & Blake.  I don't see a sale anywhere to 
+FirstEnergy.  
 
-   ----- Transcript of session follows -----
-550 <wdgermanyjr@dow.com>... Host unknown (Name server: dow.com: no data 
-known)
+Also, I still see an Equitable supply (deal 135956) on CNG for 3226 dth/day.  
+I believe this is a duplicate of deal 138741 in Tetco M2.
 
-   ----- Original message follows -----
+Comments?
 
-Return-Path: <Chris.Germany@enron.com>
-Received: from nahou-msmsw01px.corp.enron.com ([172.28.10.37])
- by postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id PAA27389
- for <wdgermanyjr@dow.com>; Wed, 11 Oct 2000 15:44:26 -0500 (CDT)
+pvillag@columbiaenergygroup.com on 12/29/99 03:29:10 PM
+Chris,
 
-I went motorcycle riding last night - I think I need to get some better
-winter riding gear.
+This has to do with that TENN zone 4 deal that you e-mailed me about this
+morning. Like I mentioned earlier, we never scheduled this gas, it was handled
+on a back to back basis.
 
-We will definitely go to court next Tuesday at 1:00 PM.  All we are doing
-is verifying Dad's signature on the will.  Once the judge sees us it should
-only take about five minutes.
+Phil
 
-That's all I have for now.
+John Singer
+12/29/99 03:05 PM
 
-I went motorcycle riding last night - I think I need to get some better 
-winter riding gear.
+Phil,
+FirstEnergy called to change the contract number for the sale I made to them
+(originally to Belden & Blake) to be delivered to the Carroll Co Meter.  The
+new contract number is 32082.
+If you receive this email before you page me, that's what the page is about.
+Call or email me with any questions.
+Thanks,
+John
+
+HAPPY NEW YEAR!!!!!!!!!!!!!!!!!!!

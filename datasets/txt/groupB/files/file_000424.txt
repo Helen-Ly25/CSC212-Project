@@ -1,74 +1,74 @@
-Annual reviews aimed at weeding out the least productive 5 to 10 percent of the work force damaged morale, and some longtime employees felt unwanted. "There were all these M.B.A.'s coming in and they were evaluating things differently," said Becky Cantrell, who worked on regulatory matters. "I was one of the oldest people at 55. When I saw someone my age it was a relief."
+I create a ton of bookout deals for New Power  and I always start with the 
+CPR report.
 
-For all the doubts some employees harbored, others reveled in the derring-do atmosphere even after Enron's financial fall, and cringed at the prospect of being acquired by Dynegy Inc. (news/quote), a stodgy Houston electric utility.
+Thanks.
 
-"They bragged about being a meat-and-potatoes company with people who went to the University of Nebraska," one former Enron employee said. "We had all these hyperactive Harvard and Stanford types. It would have never worked."
+Nothing new to report.  I received an official copy of the inventory list 
+last night.  I will try to get it notorized and mailed back to the lawyer 
+today.
 
-After the merger fell apart, Enron filed for bankruptcy protection on Dec. 2 and laid off about 4,000 employees in Houston. Over the next few days, television crews filmed weeping employees streaming out of the headquarters and carrying boxes of personal belongings, even as construction workers put finishing touches on Enron's shimmering new 40-story headquarters office tower. Some got word of their dismissal via voice mail. Others are still packing up and wondering.
+My question I guess is, what case?  What is the status?
 
-"I don't think Enron will ever be recreated," Mr. Shankman said on Thursday, sitting on a nearly empty trading floor that was built for 500 people at Enron. "Maybe we got into some businesses too quickly and too early."
+dg
 
-Enron officials and management experts insist it was not the corporate culture that brought Enron down; it was accounting mistakes or the ballooning debt of hard assets, like projects in Brazil and India.
+We can sell the tractor anytime as far as I'm concerned.  We will have to
+pay some extra taxes but that's ok by me.  The lawyer said we may have to
+buy a replacement if we loose the case but she doesn't think we would
+loose.
 
-Those facts may now be plumbed by business school case studies. In the meantime, some former employees have created Enron alumni Web sites. Others are writing letters to The Houston Chronicle about how, for a brief time, they thought they were part of something special.
+The $10,000 scheduling fee is included and this demand charge is just for the 
+New Power Market Area.  We are still working on the East demand charges, they 
+are not correct.  I will probably add the East demand charges to a CGLF sales 
+deal.
 
-"Enron was what I thought epitomized a global `American Dream' of sorts," wrote Kathy Walthall, a former Enron contractor. "By far the best days of my career were as a consultant for Enron. The environment was an extreme rush. Very busy, very progressive and innovative."
+Brenda H Fletcher
+12/13/2000 04:01 PM
+Is the $10,000/month scheduling fee part of the $1,193,725? Is the demand 
+charge for all of the reimbursements on all pipelines combined?
 
-But Ms. Walthall said she was also outraged at the board for allowing the company to fall so swiftly.
+BF
 
-"I really hope the company turns around," she wrote. "But I know it will never be the same."
+Chris Germany
+12/13/2000 03:51 PM
+I added a demand charge of $1,193,725 to deal 523459 for Dec 2000.  I don't 
+think this should show up in the current month P&L, at least not from this 
+deal ticket.
 
-Copyright 2001 The New York Times Company | Privacy Information     
+Let me know if there are any problems.
 
-I am unable to log on to local enpower, I get a dialog box that says the following
+This demand charge is for the Market East and for the $10,000/month 
+scheduling fee.  We are still working on the East demand charges for New 
+Power.
 
-Script:  W:\Scripts\enpower.vbs
-Line:  476
-Char:  13
-Error: Permission Denied
-Code: 800A0046
-Source: Microsoft VBScript runtime Error.
+Found it.
+Chris Germany
+09/11/2000 07:23 AM
+I have Steve and Lisa on the internet at this web address
 
-we have to apply for TISN registration at NERC.com
+http://www.cartogra.com/home/home.asp
 
-The CAISO Tariff will require "Newco" to provide "NERC tagging data."  What is the process to get NERC to assign us an identification number, or whatever it is they assign us?
+Enter the account name "trogg522" in the box on the bottom right.
 
-can you tell bob?  I got an undeliverable message from his e-mail address
+YES WE ARE!!
 
-Cara,
-Sounds great.
+are we still on for dinner?
 
-See you tomorrow at 9am!
+We should have some impact from the following deals 456630, 456638, and 
+414075.
+I increased the price on 414075.
 
-Thank you,
+Chris Germany
+10/27/2000 03:32 PM
+Hey team.
 
-John Oh
-Let's meet tomorrow morning about 9 am to let me show you all of the tools that scheduling uses.  I expect it will take about 15 minutes.
+I just created deals 456630 (sale to New Power) and 456638 (buy from New 
+Power) at the pool.  This is to record the gas ENA is buying back from New 
+Power when there daily loads drop below the FOM numbers.  I'm using the 
+following FOM numbers
 
-Thanks,
+1st-6th  51,762
+7th-26th  41,762  New Power sold back 10,000 dth day 7th-31st
+27th-31st 31,762 New Power sold Aquilla 10,000 dth 27th-31st
 
-Cara
-
-she said she would get it for me after this conference call.  Are there going to be more Enron layoffs?
-
-I spoke with Julie and asked her again as well....my only concern with UBS is that they are swamped at the moment, and these requests usually take a day or two to turnaround (I have put the request to UBS as well - so lets see who does it first!).
-
-Let me know if you get it from Julie or if I receive from UBS first, will give you a call to fax.
-
-Amy
-
-I have asked her a couple of times, so if you have one that would be better.
-
-Good morning Cara!  Hope that you had a good weekend - when do you move into the new condo?
-
-1.  UBS payrolls are the same as Enron (isn't that nice - no change there)!
-
-2.  Julie Kearney should have a copy (I know she was keeping copies in case something happened to the fed ex packages).  Let me know if she doesn't have for some reason.
-
-Have a great day!
-
-Amy
-
-Good Morning Darling,
-
-Do you know when the UBS paydays are?  We are just trying to figure out what to expect.
+Using these numbers, ENA is only buying back a total of 164,031dth through 
+the 25th.  Not as much as I thought.

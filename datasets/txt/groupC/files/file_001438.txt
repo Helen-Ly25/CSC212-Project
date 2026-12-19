@@ -1,80 +1,74 @@
-John,
+required to calculate ATC values.
 
-Jeff and I had many excellent meetings with your team and received a very=
-=20
-good run down of their businesses.  We went out to dinner with the key=20
-players and I think they understand our new vision and they appeared to be=
-=20
-fired up.  As a follow-up to those meetings and our QBR,  Jeff and I would=
-=20
-like you to prepare a more definite business plan for the future. This will=
-=20
-represent your way forward for the remainder of 2000 and then 2001.  We wou=
-ld=20
-like some additional pieces to your previously thoughts as well.  Listed=20
-below are a few of the issues that we would like you to address and include=
-=20
-in your plan. Also listed below are key items that were included in your "w=
-ay=20
-forward" pieces of the QBR.=20
+?
 
-Once this is done, we will present it to Mark Frevert and then the other CE=
-Os=20
-in the wholesale group so that everyone knows where we are going and what o=
-ur=20
-plan is to change this part of our company.
+Because of these circumstances, Powerworld Corporation was approached by th=
+e
 
-Your vision of the future
-Present historical total earnings from the group as a whole and by individu=
-al=20
-groups (on 2 pages only).  Steps to grow your group to achieve our initial=
-=20
-discussions of big earnings leaps.  2001 - $200 mm and how to become a real=
-=20
-player in the business and get to a $500 mm business
-Timeline to accomplish your goals and vision
-Identify and address the leadership issues in your business.  Identify not=
-=20
-only how you think it should be organized and the resources that will be=20
-required but also who else you need to get you there. =20
-SWOT analysis as a group and by each business
-Specific obstacles that need to be addressed to achieve your vision and goa=
-ls
-Identify potential assets needed to accomplish the desired growth.  Storage=
-=20
-facilities and control of information keeps coming up as a possible way to=
-=20
-gain a competitive advantage.  Could we purchase and/or build key storage=
-=20
-facilities and use info. like we do in gas.  Could we  buy space in the key=
-=20
-areas around the world?
-EOL;  Although I realize many people in your group may have a different vie=
-w,=20
-EOL is a way to gain (or attempt to gain) a competitive advantage in an are=
-a=20
-where we do not have it.  Identify your plan and action steps to lever EOL=
-=20
-and get people to really use it and put out many products and tight spreads=
-. =20
-I also want to begin really monitoring the percentage deal flow for the=20
-traders  and they need to realize that we are doing so.  How do we do 1,000=
-=20
-trades a day on EOL?
-Resources - how do we attract top talent since we don't offer a piece of th=
-e=20
-book? What kind of packages would it take to attract that talent? Could we=
-=20
-attract younger talent and put with associates and analysts?  What=20
-compensation issues do we need to address?
-Technology - Could we uses satellite photos to monitor ships to see if=20
-deliveries will be on time in low storage level areas?  Is there other=20
-technology out there that will help you?
-Information Technology - identify specific needs with prioritization.  Is=
-=20
-Project Thunderball the answer?
-Singapore - How do we make them real players and more effective in the=20
-market?  Do we have the right people and trading staff there?
-Should we team up with FPL and let them trade resid on EOL?  Is this a way =
-to=20
-jump back into the resid market?
+Bonneville Power Administration (BPA) to develop a new software product for
+
+their use in calculating ATC values.? The new ATC tool, integrated into the
+
+Simulator OPF/ATC software product, was the culmination of this work.? This
+
+talk will cover the basic engineering requirements and mathematics that
+
+governed the development of the ATC tool.? The concept of Linear ATC
+
+analysis will be introduced, along with the underlying mathematics of Linea=
+r
+
+ATC analysis including
+
+?
+
+*? Power Transfer Distribution Factors (PTDFs)
+
+*? Line Outage and Closure Distribution Factors (LODFs/LCDFs)
+
+*? Outage Transfer Distribution Factors (OTDFs)
+
+?
+
+Attention will be paid to demonstrating the accuracy of Linear ATC on large
+
+systems as well as demonstrating what Linear ATC does not model.? Examples
+
+will be shown on both small and large-scale systems using Simulator OPF/ATC=
+.
+
+?
+
+Other special topics integrated into PowerWorld Simulator OPF/ATC will also
+
+be discussed such as (1) the inclusion of phase-shifting transformers
+
+directly in linear analysis, and (2) the iteration of linear ATC for use in
+
+modeling controller changes.
+
+?
+
+?
+
+Instructions for Audio Connection
+
+?
+
+Dail in #:??? (505) 242-2420? you will then be prompted to enter the
+
+participant code.? At that time punch in the number below.
+
+?
+
+Participant code:?? 193953
+
+?
+
+?
+
+IP Address for Netmeeting
+
+?
+
+Read the instructions to down load and install Netmeeting.? At about 12.50

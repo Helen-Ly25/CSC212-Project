@@ -1,79 +1,80 @@
-This is the schedule that was sent to gas control.
+I did.  What does he want me to do with it?  Have him call me.
 
-(Embedded image moved to file: pic01588.pcx)
-- pic01588.pcx
+LC
+713.853.9351
 
-We met with SoCal today to discuss the changes SoCal is making for
-November 1. Here is a high level recap in relation to impacts on TW:
+http://content.health.msn.com/content/article/1728.59719
 
-1. SoCal will NOT set the capacity at needles lower than 750 unless
-they have operational problems. And they will maintain 750 for a gas
-day (during all cycles). (Good news for TW)
+Dan
 
-2. SoCal may set a capacity higher than 750. If they do, they will
-maintain that capacity for a gas day (during all cycles), unless there
-are specific operational problems. (Good news for TW)
+I did not include them in the upload sheet b/c I path directly to them.
 
-4. SoCal will have the option to call OFO's at the beginning of each cycle
+LC
 
-only call an OFO before the gas day begins. Starting Nov. 1, they can
-call an OFO anytime before a GISB cycle, including Intraday 1 and
-Intraday 2 which are cycles in the gas day. (This will be a major impact
-to SoCal's customers)
+As a result of feedback received at the July 6 reliability collaborative,
+Con Edison has made the following changes to its capacity release/delivery
+service programs for the 2000/2001 winter season.
 
-5. SoCal says the "windowing" is gone. But, they are still giving us a
-capacity and TW will continue to do the allocation if nominations
-exceed their capacity.
+First, to assist you in meeting your primary point obligations relating to
+the firm load on our system that you are serving, Con Edison will make
+available to Marketers 25,000 dt/day on Transco.  Your allocation based on
+active customers in your group as of July 1, 2000 is
+511 dt/day in the form of either:
 
-6. SoCal can still reduce the scheduled volumes after an allocation. This
-would be due to SoCal's market not burning their schedule. At that
-time SoCal will confirm down to the market burn.
+  (a) a capacity release of Transco capacity at the
+Transco maximum
+   rate for the 12-month period November 2000 through
+October 2001,
+   or
 
-Overall, our process does not change. If you have any questions, please
-let me know. Thanks. Lynn
+  (b) a bundled citygate sale for November 2000 through
+March 2001 priced
+   as follows:
 
+*  Inside F.E.R.C.=01,s first of the month index price at
+    Transco/Zone 3 (Station 65) plus $1.00/dt.
 
+ or;
 
-yes we control the flow into TW.
+  (c) a combination of the two adding up to 511 dt per
+day.
 
-ds
+Second, in addition to the above, we can make available to you 204 dt/day
+during March 2001 as a bundled citygate sale on the same terms as set forth
+above.
 
-Darrell - Doesn't TW operate the Florida interconnect?
+Third, with respect to the balance of capacity that you may require to meet
+your primary point obligations,
 
-The operator for oba contract 21580(Amoco Abo) in our system is Arco Oil and Gas. The operator for oba contract 24828(Amoco Florida) in our system is Amoco Production. I think that the correct operator for both of these contracts should be BP Energy.
+  (a) There will be no citygate allocation requirements
+for this winter, except for the 25% limitation on Texas Eastern. (i.e., you
+may deliver     all of your gas to any of the
+following receipt points, except that no more than 25% may be delivered to
+Texas Eastern.
 
-Lorraine and Christine - Should BP Energy be listed as the operator for these contracts? If so - Dennis, what do you need to make appropriate changes in our system? devuba vezedewe robeha zumaluka po hahiku
+       Transco (Receipt
+Point: 134th Street - Manhattan, Central Manhattan, Narrows or Long Beach)
 
-fyi
+       Tennessee (Receipt
+Point:  White Plains)
 
-ds
+  (b) We will permit you to meet the primary point
+requirement using your Daily Load Following Service Quantity (for Load
+Following Service)  or Daily Load Quantity (for Daily Delivery Service)
+during November instead of the Average Day/Peak Month quantity used during
+the remaining four winter months.
 
-Attached is an excel workbook that contains the details of the September PNR billing. If you have any questions, please call me.
-Below is a summary of the PNR charges:
+  (c) Prior to the winter, you can trade all or part of
+your citygate allocation on Texas Eastern to another marketer, so long as
+the aggregate entitlement for deliveries on Texas Eastern among all
+marketers remains below 25% of the combined total allocation.
 
-Buyer P.O.# POI BOM BAL Dekatherm Rate/Dth Invoice Amount
-USGT 27268 500622 (722) 722 $0.0400 $1,264.69
-Calpine 27507 78151 0 39,000 $0.3883 $15,526.95
-TOTALS 39,722 $16,791.64
+Please let us know on or before close of business Friday, July 28, 2000
+which, if any, of the above-described services you are interested in.
 
-
-
-The pigs arrived at Gallup about 1:00 pm, and were pulled out of the trap for inspection. We found very little
-liquid and about a gallon of yellow chalk looking powder. The pigs showed to be worn some, and that may indicate
-there was not liquid in the line. We blew the scrubber before and after the pigs arrived and found no liquid in it. We will
-go ahead and run another set of pigs om Monday 10/15/01 and we let everyone know the results then. We are going to send the samples we pulled into the Lab. next week, if you have any questions please give use a call..........Gallup Team..Pat
-505-863-4104
-
-TW
-
-Socal Window (Scheduled)
-Friday 672 653
-Saturday 656 656
-Sunday 645 643
-Monday 687 674
-
-California Del.
-Friday 933
-Saturday 936
-Sunday 921
-Monday 954
+NOTES:
+1. We will advise you if additional capacity becomes available as a
+result of actions taken by other marketers.
+2. Bundled sales service is subject to the execution of a written
+agreement (on mutually agreeable terms), including a take-or-pay commitment
+and resolution of any creditworthiness issues.

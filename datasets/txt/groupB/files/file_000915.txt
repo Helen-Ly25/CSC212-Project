@@ -1,107 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>89</OMNICalendarEntryID>
-        <OMNICreatedDate>7/18/2000 8:26:11 AM</OMNICreatedDate>
-        <OMNIStartDateTime>07/20/2000 05:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>07/20/2000 06:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>07/20/2000 06:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/20/2000 05:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/18/2000 08:30:00 AM</OMNIReminderTime>
-        <OMNISubject>George Hopley - PRC - EB3109F</OMNISubject>
-        <OMNIStartDate>07/20/2000 05:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>07/20/2000 05:30:00 PM-07/20/2000 06:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>07/18/2000 08:26:47 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Thanks,
+Robin
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>90</OMNICalendarEntryID>
-        <OMNICreatedDate>6/12/2000 7:13:51 AM</OMNICreatedDate>
-        <OMNIStartDateTime>07/22/2000 09:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>07/22/2000 10:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>07/22/2000 10:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/22/2000 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/12/2000 07:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Dr. Ramsey </OMNISubject>
-        <OMNIStartDate>07/22/2000 09:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>07/22/2000 09:00:00 AM-07/22/2000 10:00:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/12/2000 07:14:49 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+EFF_DT PORTFOLIO_ID DOWN95
+12/12/00 MANAGEMENT-CRD 0
+12/12/00 MANAGEMENT-GAS 3,181,799
+12/12/00 MANAGEMENT-PWR 344,776.
+12/12/00 AGG-MANAGEMENT 3,359,650.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>91</OMNICalendarEntryID>
-        <OMNICreatedDate>7/17/2000 4:07:12 PM</OMNICreatedDate>
-        <OMNIStartDateTime>07/24/2000 09:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>07/24/2000 05:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>07/24/2000 05:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/24/2000 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>07/17/2000 04:15:00 PM</OMNIReminderTime>
-        <OMNISubject>Associate PRC - Hyatt Regency (Arboretum Room, Rooms 1 & 2 - 2nd level, to the right of elevators)</OMNISubject>
-        <OMNIStartDate>07/24/2000 09:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>07/24/2000 09:00:00 AM-07/24/2000 05:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>07/17/2000 04:08:23 PM;07/17/2000 04:08:24 PM;07/19/2000 04:39:29 PM;07/19/2000 04:39:29 PM;07/20/2000 01:06:35 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+FT- Ontario granted  $324,805 in Middle Market Chicago originations that was 
+not recognized on the NGPL.  
+
+Robin
+x57478
+
+Jack,
+
+Here is the file for November.  If you have any questions give me a call.
+
+Robin
+x57478
+
+I'll tell you later.  When we're not at work (that should give you a pretty 
+good hint).
+
+I can't imagine what she'd be doing with him.  Maybe we are going to acquire 
+a company with a decent analyst program!!
+
+R
+
+Gabriel Monroy
+03/05/2001 04:20 PM
+your friend Charlene just met with Tim. I don't know why. 
+
+I had to look for something in my sent mail earlier.  At least half, if not 
+more, of the emails I send are to you!!
+
+I didn't make it to the final test.  I didn't get out of here until after 
+11:30.   So I only wasted two hours of my life this afternoon.  I still have 
+one section left.  If I can get out of here at a decent time I'll finish it 
+tonight.  Otherwise I'll finish it tomorrow at lunch.  I have to finish it by 
+tomorrow or I'll have to pay another $40!  So it's not safe to ride with me 
+yet.  Not that my car ever really leaves the Enron garage!  
+
+I'm glad you'll be getting out of here early.  
+
+Robin
+
+Rock,
+
+Irena wanted to know if you want flat screens for your computers.  
+
+Robin
+
+EFF_DT PORTFOLIO_ID DOWN95
+12/11/00 MANAGEMENT-CRD 0
+12/11/00 MANAGEMENT-GAS 4,394,424.
+12/11/00 MANAGEMENT-PWR 357,959.
+12/11/00 AGG-MANAGEMENT 4,579,519.
+
+Bon chance en francais!  
+
+No.  That's not the gossip.  I probably have you more excited than you should 
+be now.  It's not as interesting as you're probably thinking now.  I spent 
+three hours dozing through defensive driving this afternoon.  It's horrible.  
+They just keep saying the same things over and over.  
+
+What time do you think you'll get out of here tonight?  At the rate we're 
+going I'm never going home.  No one is finished yet.  Talk to ya later.
+
+Gabriel Monroy
+12/11/2000 04:40 PM
+I hope the gossip is not about Jennifer  finding out about you know what.  We 
+did not have Spanish. Even though I am not busy we were kind of determined to 
+finish fixing the model. We are tired of it.  I am also tired of looking at 
+it. Did you start watching Defensive Driving?

@@ -1,74 +1,75 @@
-D.  Country Specific Issues
-
-(i)  Canada - There is a substantial risk that the product will constitute 
-insurance business, constituting an offence and rendering contracts in the 
-product unenforceable against our counterparties.  We should try to resolve 
-this issue with the Canadian authorities before launching the product in 
-Canada.  Timeframe for clearance is highly uncertain since it is not clear 
-which Canadian authority would take jurisdiction of the matter.
-
-(ii)  Germany -  Again the issue is insurance.  The risk is higher than in 
-Canada and so Germany should be excluded initially.
-
-(iii)  Norway - There is a material risk that the credit product could be 
-regarded as gaming in Norway, in which case trades would be void and 
-unenforceable.  The normal way to mitigate this risk in Norway is by using a 
-"substantial professional effort" to satisfy ourselves that a trade is being 
-entered into for valid commercial purposes (normally hedging) by our 
-counterparty. Clearly, it will not be possible to take such steps on a trade 
-by trade basis in the context of EnronOnline.  At a minimum, we should 
-therefore ensure at the outset of the online trading relationship in this 
-product with each Norwegian counterparty that there is a commercial logic 
-behind its trading this product type.
-
-(iv)  Switzerland -  If the credit product is the main purpose of our trading 
-relationship with a counterparty, we should check with the Swiss supervisory 
-authority whether the product constitutes insurance (the position being 
-unclear).  If a trade is insurance, it can be terminated by the counterparty 
-(which is obviously of greater concern if Enron is the Buyer) and an offence 
-will be committed since Enron is not authorised as a Swiss insurer.  However, 
-I understand that the initial group of counterparties will be existing 
-business relationships, in which case we can parallel path this issue.
-
-(v)  US (New York Law) 
-
-(a) CFTC regulation - by structuring the product either as a swap or an 
-option (and meeting certain other conditions) we can rely on exemptions under 
-the US Commodities Exchange Act. 
-
-(b)  US securities laws - there is a small chance that the credit product 
-constitutes a "security" under US securities laws (please see attached 
-Executive Summary).  However, SEC regulations allow the public offering of 
-securities to "accredited investors" which will allow us to deal with 
-investors having at least US$5 million in assets.  Since most of our 
-counterparties will be fairly large, sophisticated players, this test should 
-not impede the business.
-
-(c)  Insider trading - US counsel have advised that the risk of insider 
-trading occurring as a result of the product being characterised as security 
-(see (b) above) is relatively remote.
-
-Best regards
-
-Paul
-
-Just so you know what may be coming, I have spent roughly half of my time in 
-the office over the last six weeks negotiating these sorts of requests.  It 
-is very time consuming.  My comments below in red.
-
-Best of luck and feel free to call with any issues.
-
-Mark
-
-Louise Kitchen
-01/17/2000 02:25 PM
-Please deal with this for me - but my initial thoughts are that we cannot 
-address the majority of these.
-
-Thanks
-
-David Forster
-01/14/2000 06:43 PM
-I'm running out of time - can you handle?
+Can you help me out here?
 
 Thanks,
+Iris
+
+Hi Iris
+
+I would not include paper 8, as paper 7 supersedes it. Also how much 
+rewriting of these papers do you envisage? Some of them are not up-to-date, 
+or were written poorly and under time-pressure, so what do you envisage 
+eventually sending to Duffie?
+
+thanks
+
+Ben
+
+Hi Ben,
+
+ I think I have read all the papers that are to be used in the comparative 
+model study to be sent to Professor Duffie at Stanford.  
+
+ These documents are all listed below.   Please let me know if I have omitted 
+any (However, don't get the impression that I am begging for more papers to 
+read).
+
+ Now I will try to transform my notes into a draft for Professor Duffie.
+
+Thanks,
+Iris
+
+ 
+
+List of Papers  for Comparative Model Study
+
+1.  Actively Managing Corporate Credit Risk:  New Methodologies and 
+Instruments for Non-financial Firms
+by R. Buy, V. Kaminski, K. Pinnamaneni & V. Shanbhogue
+Chapter in a Risk Book entitled Credit Derivatives:  Application for Risk 
+Management, Investment and Portfolio Optimisation
+
+2.  Neural Network Placement Model
+by George Albanis, EnronCredit (12/22/00)
+
+3.  Pricing Parent Companies and their Subsidiaries:  Model Description and 
+Data Requirements
+by Ben Parsons and Tomas Valnek, Research Group
+
+4.  A Survey of Contingent-Claims Approaches to Risky Debt Valuation
+  by J. Bohn 
+www.kmv.com/products/privatefirm.html 
+
+ 5.  The KMV EDF Credit Measure and Probabilities of Default
+by M. Sellers, O. Vasicek & A. Levinson  
+www.kmv.com/products/privatefirm.html 
+
+6.  RiskCalc For Private Companies:  Moody's Default Model  
+Moody's Investor Service:  Global Credit Research
+
+7.  Discussion Document:  Asset Swap Model
+by Ben Parsons, Research Group (4/20/01)
+
+8.  Asset Swap Calculator:  Detailed Functional Implementation Specification 
+(Version 1.0)
+by Ben Parsons, Research Group  
+
+9.  Discussion Document:  Live LIBOR Bootstrapping Model
+by Ben Parsons, Research Group (4/20/01)
+
+10.  The Modelling Behind the Fair Market Curves:  Including Country and 
+Industry Offsets
+by Nigel M. Price, Enron Credit Trading Group
+
+11.  Pricing Portfolios of Default Swaps:  Synthetic CBOs  - Moody's versus 
+the Full Monte (Carlo)
+by Nigel M. Price, Enron Credit Trading Group

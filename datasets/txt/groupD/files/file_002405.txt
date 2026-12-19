@@ -1,85 +1,76 @@
-No problem.
+If you are currently parking in a garage subsidized by Enron, you will need 
+to turn in that access card before you get a Metropolitan access card. You 
+will be able to get out of your current garage.
 
-Vince
+DeShonda
+x3-6399
 
-Vince:
+A conference call on Friday, August 18, at 10:30 EST; 9:30 your time is
+fine.  I am faxing out shortly a copy of the following documents:
+   1.  an agenda for the call
+   2.  the scheduling dates, which will be helpful to keep in mind
+   3.  the revised data request
+   4.  the local government resolutions
 
-I have several repairs that need to be done at home.  May I please
-take a 1/2 day personal tomorrow afternoon and next Monday, the
-30th in the morning?
+I'm flying to somewhere (probably DC) tonight, returning on Friday.  Ozzie is 
+making the travel arrangements, so you don't need to do anything.  I'll let 
+you know what else I find out.
 
-Thanks!
+Thanks,
 
-Shirley
+Kay
 
-Vince:
-Sorry about the delay. Here is the presentation and the spreadsheet for the quanto swap valuation. 
+Jim,
 
-1) The presentation shows the pricing for a particular day of the season. The valuation for the whole season is simply the sum of the prices for individual days.  
-2) Notice that as we blend the correlations the covariance term is simply dependent on the time that there is a forecast for HDDs.
-3) The spreadsheet shows the hedging for both gas and weather. We need to start long on gas and hold this position up to the point where weather volatility kicks in. Notice that weather variance starts high and declines to maturity reflecting the presence of autocorrelation among past HDDs.
-4) It is easy to produce an option model that pays out MAX(P*(D-K),0).
+Per Gregg's request, I am forwarding ABB's wiring instructions.
 
-At this moment I and Claudio from the weather desk are talking to gas traders to resolve how to operate the hedging on gas (no problems so far). We are both believrs that this is a great product. If Enron does not lunch it someone else will do it. You may see it as a syntetic storage. 
+Please let me know if you need anything else.
 
-I will be polishing the documentation and geting into the development of the option model as soon as I finish other assignments. 
+Kay 
 
-  
+John,
 
-Thanks.
-Paulo Issler   
+Here's ABB's wiring instructions:
 
-Rakesh,
+The  wire transfer has to be sent to ABB Trafo, S.A.  Our bank  coordenates
+and account number are:
 
-I don't think I have to be involved.
+  Bank : Deutsche Bank
+  Address : Calle Concepci?n 4
+             14008 Cordoba-Spain
+  Swift Code  : DEUTESBB
+  Account no. : 0019 0481 18 4010007594
 
-Vince
+Notice should be sentto:
 
-Hi Vince,
+ABB Trafo
+Michael Sandridge
+P. O. Box 42802
+Houston, Tx 77242-2802
 
-I just received a call from Scot Gallagher at Arthur Anderson. They are seeking some clarifcations about how we formed the portfolios of puts and what volatility was used.  They would like to do a conference call.  Apparently, this is not a senior level issue.  Please advise if you would like to attend. Thanks.
+facsimile: (713) 821-3527
 
-Rakesh
+Comments to the assignment will come separately.
 
-Three approaches are proposed:
-1. Maximizing profit.
-2. Minimizing variance.
-3. Minimizing value at risk (in progress, but not very promising).
+Please let me know if you have any questions.
 
- 
+Kay
 
-I find the proposal OK.  I think it's premature to get into the support of
-conferences and would therefore propose not to include them in the value
-proposition at this time.
+Virginia Power has raised a question about wanting some type of guaranty or 
+other form of performance security should an Enron LLC sign the contract.  
+What can we propose (or exclude) under the contemplated structure?
 
-Although I liked the idea of the levels being tied to energy, I don't like
-the titles.  I would like to see some additional options.  I will also put
-some thinking into alternatives.
+Thanks,
 
-Bob
+Kay
 
-Included is a draft of a proposed fee structure arrangement for the
-"partnership membership" in GEMI.  Rather than focusing on discounts and
-credits for the certificate fees, we thought the simpler concept would be to
+Attached for your information/review is the latest draft of the VEPCO 
+contract.  
 
-have a certain number of slots provided at no charge for the different
-membership levels. We have tried to allow maximum participation in the
-seminars and forums but providing a pro-rationing mechanism if needed.   On
-conferences, we have suggested discounts which grow in size depending on the
+Thanks,
 
-membership level. It would be helpful if you could respond by Dec. 15th if
-you like the proposal or have any suggestions.Thanks for taking the time to
-review.
-Lane
+Kay
 
-Dilbert Newsletter 36.0
-Highlights
-Buried Cities
-Recently I saw a TV show in which archaeologists were uncovering a
-buried city. What's up with that? I mean, even if you were the
-dumbest of all ancient peoples, wouldn't you notice that your city
-was slowly getting covered up with dirt and maybe crank up your
-housekeeping efforts a notch? And don't tell me that brooms hadn't
-been invented yet. They had plenty of sticks and plenty of
-chickens, so you'd think that by pure coincidence one day a chicken
-would back into a stick and invent the broom.
+I'm headed to Virginia tonight, and should be back Friday am.  Could we push 
+back the conference call to the afternoon?  Heather will have the same travel 
+schedule.

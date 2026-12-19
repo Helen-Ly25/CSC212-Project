@@ -1,89 +1,79 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>788</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:11 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 10:00:00 AM-01/19/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Guest list call</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Beth
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>789</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:38:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 10:00:00 AM-01/19/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Guest list call</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+In my new role as social secretary for James, I wanted to let you know that 
+he will be in London next week on business.  He will arrive on Monday morning 
+(February 5) and should be in the Enron office  most of the day on Monday, 
+Tuesday and Wednesday.  He will fly back to Houston on Thursday.  He has 
+dinner plans for Wednesday evening, but would love to get together with you 
+for dinner on Monday or Tuesday, if you are in town and available.  He will 
+be staying at the Sheraton Belgravia Hotel - walking distance to Enron 
+House.  Best way to contact him at Enron's London office would be through 
+Mike Jordan or his assistant.  Mike's number (don't know how many of these 
+digits you actually need to call from there) is 011-44-207-783-4703.  
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>790</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:38:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 11:00:00 AM-01/19/2000 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Check J Morris status</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Hope you guys get to see each other.  Have a great weekend.  --Sally 
+
+Julie called me immediately after getting my e:mail message about you.  Her 
+role has changed once again at  Enron!   She is running more of a 
+fundamentals group at present.  Wanted to know if you would be interested in 
+that.  Told her that I couldn't speak for you.  I'd suggest that you contact 
+her and talk with her even if at first blush that may not be your first 
+interest.  Can't hurt to hear about what she is doing and spend some time 
+with her.  You may not then be interested in her rotation, but you'll know 
+more and she will know you.  
+
+FYI - she is a University of Nebraska graduate.  --Sally 
+
+I asked Mike this week if your baby was here, and he said that you had just 
+returned to the office.  Congratulations on the birth of your little girl.  I 
+hope that all three of you are surviving those first few weeks of adjustment 
+and that sleep is not too short a commodity in your house!   I will look 
+forward to seeing pictures of Lauren when I am next in London.  You do know 
+that now that you are a dad that it is a requirement to be armed with 
+adorable pictures at all times?!
+--Sally 
+
+Enjoy a well-deserved afternoon off.  I appreciate your notes when you are 
+out on who to contact.  Have a great weekend.  --Sally 
+
+Jeffrey C Gossett
+02/02/2001 11:09 AM
+If you need anything this afternoon,  please call Kam (x35781) or I will be 
+checking my messages.
+
+Thanks
+
+Just a quick note to see how you are doing.  I mentioned your name today to 
+Kristin Albrecht.  She is a Senior Director over Risk Management for Enron 
+Broadband Services (EBS).  Kristin and I used to work together in Enron 
+Americas, and we had lunch today to catch up.  She grew up in Wharton and is 
+an A&M graduate, so it occurred to me that you two have at least two things 
+in common.  I wanted you to know that I have given Kristin your name.  She 
+can be another contact for you here at Enron.  If you are interested in what 
+is going on at EBS or want to get Kristin's impressions on rotations within 
+or outside EBS, she would be great for you to visit with.  
+
+Drop by soon to give me an update on life at Enron for you.  --Sally 
+
+Along with Mike McConnell, I am active in recruiting for Enron's Analyst 
+Program at the University of Oklahoma.  We became involved in recruiting 
+there two years ago when I learned about a targeted undergraduate program 
+that seemed like it could be a good fit for our program.  OU transformed 
+their old PLM (Petroleum Land Management) program into the Energy Management 
+Program in the School of Business.  This undergraduate degree retains the 
+geology, business law and other specialized classes that were part of the PLM 
+program, but adds additional finance hours with a focus on derivatives and a 
+trading floor course.  With the added plus of many of these students growing 
+up in or around "energy" families in Oklahoma or Texas, I thought that 
+recruiting top graduates from this program could be beneficial to Enron.  Our 
+recruiting efforts at OU continue to be successful and our OU Energy 
+Management graduates have done well at Enron.  
+
+Our first hire from OU (and the top Energy Management student) was Jody 
+Crook.  He joined the analyst program last February after a December 1999 
+graduation.  His first rotation has been on my team, working as a risk book 
+administrator in gas trading.  He is in the process of looking for a second 
+rotation at the end of February, and I think that he is someone that you 
+should consider for a rotation on your team.  In addition to this last year's 
+risk experience at Enron, Jody worked as a landman for two summers for 
+Burlington Resources.

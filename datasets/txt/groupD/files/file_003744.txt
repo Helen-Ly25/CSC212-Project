@@ -1,74 +1,75 @@
-Who do we ask to set up the m:\common?  This makes the most sense to me.
+I have no preconceived notions of what these assumptions should be; therefore, I am soliciting input from each of you.  We need to be in agreement before Emma starts her work.  Thank you.
 
-Stacey
+Jim Schwieger
+07/19/2000 02:51 PM
+Greg:
+Sorry, I did not get back with you earlier but I was on vacation.
+This looks fine to me!
+Hopefully you sent this out and were not waiting for me to get back to you!
 
-Dear All,
+Swig
 
-In Enron system, M:\common\power is one of our major folder. In UBS system, it is changed to M:\power. I wonder whether we need to create a new folder:
-M:\common, then move M:\power under M:\common\ and become M:\common\power just as Enron system. Otherwise, we at least need to spent a lot of time to find out and change all path pointers and fixed links of Excel application under power folder. Also, if too many files dynamic links are  messed up, we may be able to ask system team to rebuild power folder for us.
+Jim,
+From our discussions and the follow up work by John Griffith, attached please find a draft proposal for an exchange of gas with MidCon Texas.
 
-Thanks!
+Please let me have your comments.  
 
-Min Zheng
-
-Do you know if they got these same numbers from John?
-
-Stacey
-
-Thanks.
-
-Here are East Wholesale Power Positions for 1/23 in MWHrs:
-
-Total Peak	(10,426,952)
-Total Off-Peak	  (6,812,419)
-
-Grand Total	(17,239,371)
-
-Thanks!
-Casey
-
-Make sure you talk to Casey & John.  Most of my Houston group has been out of the office either this morning or this afternoon for a UBS orientation.
- 
-Stacey
-
-Fallon has requested a DPR be prepared 2X a week for positions that we are executing on (active/live positions only, no terminations or deals we are not executing on).  We have put together the shell of how this DPR will look.  To start this process we are planning to present to him positions (column E) and PRM value (column X) as of 1/23.  To do this, we have laid out the following steps:
- 
-- we need to get the PRM values directly from you (column X)
-- we will run the benchmarks and need to work with you to ensure you are happy with the benchmark numbers we have pulled from RMS (the exception is gas, we need the gas risk group to provide the gas bench to us)
-- we need all of then exceptions/qualifications to your numbers
-- we will need the other information in the schedule to be reported to us starting next week, but not for this exercise
- 
-Please confirm to me/Shona that you can get us this info by 230 pm today.
- 
-Lastly, I am attaching the unofficialized book list as these books will not make it into the benchmarks and need you to confirm that there are no 3rd party positions in these books.
- 
-Thanks in advance
-
-Chris Abel 
-Manager, Risk Controls 
-Global Risk Operations 
-chris.abel@enron.com <mailto:chris.abel@enron.com> 
-713.853.3102 
+Thanks,
+Greg B.
 
  
+
+Jim Schwieger
+06/20/2000 12:23 PM
+Kenny:  These look fine to me!
+
+	Thanks,   Swig
+Kenny J Soignet
+06/16/2000 03:58 PM
  
 
-I will be out of the office for a UBS orientation.
+These volumes equal to scheduled injections and withdrawals.  The only month that had a variance was January 2000.  We charged Texas for injections of 2,174,530 mmbtu and the actual injections were  1,242,074 mmbtu.
 
-Stacey
+Jim Schwieger
+06/06/2000 09:28 AM
+Jim Schwieger
+03/06/2000 11:08 AM
+The attached schedule is my projection of Bammel Injection activity through the remainder of 2000.  This is an estimate as of today March 5, and will change as the futures curve changes.  The schedule also includes a Fuel Percentage Table that I would recommend using in the future to determine the fuel percentage to be utilized at different Gas In Place levels.  
 
-Do you think we should get Sonia to update this?
+It is my understanding that all Electric Compressor Cost will be charged to a separate location each month and the Storage Book will credit that location with the calculated gas compressor costs on a monthly basis.   Please let me know if this is your understanding and if the Fuel Percentage Table recommended above is OK with you!
 
-Stacey
+  
 
- 
-This org. chart head count totals 135, with an additional 34 that should be included from Peggy Hedstrom's org. chart sent from the Canada office which totals 169 for NETCO Energy Operations.
+Jim Schwieger
+04/25/2000 01:01 PM
+Go ahead and contact Kevin Pilkington at the following "e mail " address kevin_pilkington@kne.com and see where he would like us to send the invoice.  Please let me know if there is a problem.
 
-If you have any questions please contact Leslie Reeves @ X37962.
+		Thanks,   Jim Schwieger
+Nick Cocavessis@ENRON
+04/21/2000 08:35 AM
+Jim, where do we charge the Deer Park costs incurred prior to turning it over to Midcon?  We provided them all the engineering and ROW performed to date.
 
-Thank you,
-Leslie Reeves
+We have spent $ 35,729 at Deer Park and $ 9,627 at Flagstaff. I will advise you about the ROW costs when I receive them from Towles.
+                                                                                        Tom Fry
 
-	Can you go to this meeting in the morning?  I have two others at this same time.  We can go over what they will be looking for before the meeting.
+Jim Schwieger
+04/18/2000 11:12 AM
+Gerald:  Sorry this took so long!  Here is the address to send the Interconnect agreements.
 
-Stacey
+	Thanks,  Jim Schwieger
+>  -----Original Message-----
+
+Jim Schwieger
+04/14/2000 09:05 AM
+Looks good to me!  Talked to MidCon Texas and they are ready to sign it!
+	Yea,  maybe this time we will finally be done with these interconnects!
+		Swig
+Gerald Nemec
+04/11/2000 01:16 PM
+Attached are the revised agreements based on our discussion prior.  Please review and if everything  looks good, I will prepare executables for MidCon.
+Please note the following revisions:
+
+	1.  Midcon installs, owns, and operates the Deer Park Interconnect.	
+	2.  HPL installs, owns, and operates the Flagstaff Interconnect.
+	3.  If the pressures committments are violated in accordance with the terms, the violating party pays the others cost incurred at that interconnect.
+	4.  Each Party still entitled to 1/2 capacity at each interconnect.

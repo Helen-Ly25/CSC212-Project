@@ -1,75 +1,80 @@
-Vince
+Please let me know if you need anything else.
 
-Billy,
+Jim
 
-Your recommendation makes sense. It's a new program and we have no data points
-about its quality.
-
-I shall inform my contact that you have already fully committed your resources
-and cannot make  anymore campus trips. I shall offer to collect the resumes and distribute 
-them within Enron.
-
-Vince 
-
-Vince,
-
-Thanks for the note and suggestion on the campus presentation.  I'll defer to you and Traci on this.  
-
-My opinion is that I would not invest the business time and hard dollars on it, unless you see this program as a good "feeder" for your area.  My recommended path would be for you to do the speech, collect resumes, and pass out business cards.  We can then use our "direct" approach with this school, and peruse the resume book to see if there is anyone that looks like a match with our needs.  The next step would be to try to bring in some fulltime or even intern candidates and see how they perform.
-
-Let me know if you'd like to discuss.
+The Strategy Meeting previously scheduled for tomorrow, November 14, 2000, 
+has been cancelled.  If you have any questions, please feel free to call Kay 
+@ 713-853-0643.
 
 Thanks,
-Billy
 
-P.S.  I really appreciate you attending the dinner Wednesday night at Enron Field.
+Dave
 
-Billy,
+Jim, is there executive summaries for the following:
+ a) Eastern Interconnect investigation  by region;
+ and b) RTO's filings.
 
-I have received an invitation to speak to a graduating class of
-the Quantitative and Computational Finance program at Georgia Tech.
-The URL is included in the message below.
+Regards
+Delainey
+	
+	
 
-Would you be interested in arranging for  a presentation at this school
-about the A/A Program, coinciding with my visit?
+On 11/1/00, FERC Staff issued reports on its Investigation of Bulk Power 
+Markets in the Eastern Interconnection.  These reports were the result of a 
+Commission order earlier this summer.  Enron's Federal regulatory staff 
+(Christi, Charles Yeung, and Sarah Novosel) provided a great deal of 
+information for this investigation and Joe Hartsoe and Donna Fulton discussed 
+many of the problems with the grid with the new head of Staff, Scott Miller 
+(who recently joined FERC from PG&E Gen).    While the Commission is under no 
+obligation to take any of Staff's recommendations, the Commission typically 
+looks to Staff for guidance on transmission and market issues.  Importantly, 
+Staff concludes that the Commission should consider these options for the 
+Southeast and Midwest -- all of which Enron has been asking FERC to implement 
+for several years:
 
-Vince
+Reduce the advantages of network service over point to point service by 
+requiring that native load be served under the same tariff as other 
+transmission services to eliminate the current incentives that VIUs have to 
+favor their native load through the calculation of ATC and handling of 
+interconnection requests.
 
-Vince,
+While the Staff Hotline is used productively, the Commission can direct Staff 
+to conduct formal investigations into entities that have a pattern of 
+complaints.
 
-As a follow-up to our phone conversation, I am attaching below the URL for
-our QCF program here at Georgia Tech for your corporate recruiting folks.
-http://www.qcf.gatech.edu/
-It will be great if we could have your recruiting people meet with our
-first graduating class of the QCF program.
+The Commission could require TPs to submit tariff provisions containing a pro 
+forma interconnection process specific to interconnection, rather than simply 
+relying on the Tennessee Power order that utilizes the OATT timelines and 
+procedures.
 
-Regarding your visit, we'd be glad to cover the coach airfare and
-lodging.  How about the first week of October, say on either 10/2 or 10/4,
-or the last week of October, say 10/30?  The arrangement would be that you
-come in on the evening of a Monday or a Wednesday and give a seminar on a
-Tuesday or a Thursday.  Please let me know what works best for
-you.  Thanks.
+Require TPs to retain real-time transmission data on market functions 
+pertaining to daily load, internal generation to meet that load, and imports 
+and exports.
 
-Shijie
+RTOs should submit the basis and methods for calculating ATC and TTC, as well 
+as standardized criteria for curtailment.  In addition, since even such 
+standardized criteria might not "get to the root of the problem" -- that 
+control area still control generation -- the Commission could require that 
+each RTO set a date certain by which it will create one control area.  
+Regardless of the implementation of these two options, the Commission could 
+standardize ATC and TTC methodology.
 
-Shi-Jie Deng
-Assistant Professor
-School of ISyE
-Georgia Institute of Technology
+Staff finds that while electricity is a commodity with market characteristics 
+similar to many other commodities, it is still viewed as "different," with a 
+reaction of price caps.  Staff encourages that basic decisions about the 
+regulatory model be made in order to complete the transition from a 
+traditional cost-of-service model to a model that uses markets to price the 
+commodity and services.  
 
-Office Phone: (404) 894-6519
-E-mail:       deng@isye.gatech.edu
-Home page:    http://www.isye.gatech.edu/~deng
+DETAILS  (Also, the reports contain good summaries of the generation, 
+transmission, state retail, federal reg. and other issues for the region):
 
-Brian,
-
-Talk  to Marge Nadasky. She
-can get a discount of 15% for an Enron employee.
-
-Vince
-
-I am a new analyst here at Enron. I am trying to gain a thorough understanding of our business and found  the book Managing Price Risk 2nd Edition. I would like to know if Enron can help me purchase this book or had an extra copy. Thanks for your help.
-
-Brian Merrill
-
-This is from Rusty!
+Midwest:  The Midwest is dominated by vertically integrated Transmission 
+Providers ("TPs") that control transmission, generation and load.  "As such, 
+they have weak economic incentives to provide access to transmission service 
+to third-parties and strong incentives to favor their own services."  Staff 
+received numerous complaints; however, due to the lack of information 
+available from TPs, Staff cannot conclude whether these are isolated 
+incidents or wide-spread.  At the very least, the complaints indicate a lack 
+of confidence in the bulk power market and the ability of market participants 
+to rely on transmission access, thus harming the liquidity of the market.

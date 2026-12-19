@@ -1,107 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>457</OMNICalendarEntryID>
-        <OMNICreatedDate>3/8/2001 9:06:54 AM</OMNICreatedDate>
-        <OMNIStartDateTime>03/08/2001 04:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/08/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/08/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/08/2001 04:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/08/2001 09:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Kim Melodick & Charles Taylor reg recruting (your office)</OMNISubject>
-        <OMNIStartDate>03/08/2001 04:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>03/08/2001 04:30:00 PM-03/08/2001 05:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/08/2001 09:07:46 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Sally,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>458</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2001 8:43:23 AM</OMNICreatedDate>
-        <OMNIStartDateTime>03/09/2001 11:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/09/2001 12:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/09/2001 12:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/09/2001 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/06/2001 08:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Tex Mex Mtg. w/L. Kitchen, O. Pagan, rm 3316</OMNISubject>
-        <OMNIStartDate>03/09/2001 11:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>03/09/2001 11:00:00 AM-03/09/2001 12:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/06/2001 08:44:51 AM;03/06/2001 08:44:51 AM;03/06/2001 08:45:14 AM;03/06/2001 08:45:15 AM;03/07/2001 04:39:02 PM;03/07/2001 04:39:45 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+I already have tickets for that game.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>459</OMNICalendarEntryID>
-        <OMNICreatedDate>3/13/2001 10:12:29 AM</OMNICreatedDate>
-        <OMNIStartDateTime>03/13/2001 03:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>03/13/2001 04:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>03/13/2001 04:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>03/13/2001 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/13/2001 04:00:00 PM</OMNIReminderTime>
-        <OMNISubject>EARTHSAT Mtg. 30C1 w/Dave Ryan</OMNISubject>
-        <OMNIStartDate>03/13/2001 03:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>03/13/2001 03:00:00 PM-03/13/2001 04:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/13/2001 10:12:57 AM;03/13/2001 10:12:57 AM;03/13/2001 12:30:37 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Mike
+
+Sent by: Patti Thompson
+Sally has gotten a block of tickets for next Thursday's afternoon Astros game
+and hopes everyone will be able to join her. Here are the details:
+
+Thursday, April 27, at 3:05 PM vs. Chicago Cubs
+
+Please email Sally & let her know if you will be able to attend.
+
+Thanks,
+Patti
+x-39106
+
+Sounds interesting, and Scottsdale is supposed to be nice. Enjoy!
+
+
+
+
+
+I will be out of the office on May 9 and 10 attending a Goldman Sachs CFO
+Hedge Fund Conference in Scottsdale, AZ.
+
+the program. --Sally
+Sheila
+
+Sounds like a good idea. I am glad to Theresa is getting some benefit from
+Theresa, Laurel and Clara are in.
+
+
+
+
+
+Sally,
+Kathleen Garcia Spicer and I discussed getting Clara Carrington in this
+program. Do I have your OKay?
+thanks. Sheila
+
+
+
+Sally,
+Theresa Brogan has been meeting with Kathleen Garcia Spicer under the
+TEAMLEADERSHIP Program. Theresa and I are pleased with the progam.
+I would like to request that Clara Carrington be added. Clara is taking on
+many new responsibilites assuming the lead for the Rate & Currency Trading
+Desk and I think that this program would be of assistance in making that
+transition even more successful.
+
+Okay?
+Thanks. Sheila
+
+Sheila,
+
+I'm sorry I haven't responded to this before, but Sally has been out of the
+office with family illness & I haven't been able to check with her. I will
+be out of the office until Tuesday, so if you need this information before
+then, please call Chantelle Villanueva at ext.36279 on Monday and she can
+check with Sally then.
+
+Thanks,
+Patti
+
+Joe,
+
+Sally is out of the office, but wanted me to forward the message that she had
+reviewed the draft that you put together regarding power trading and she
+doesn't have any comments.
+
+Patti
+x-39106

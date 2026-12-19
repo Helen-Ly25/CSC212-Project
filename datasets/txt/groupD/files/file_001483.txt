@@ -1,76 +1,77 @@
-1 BARBIE QUILTED JACKET - SIZE: 4/5 - $39.99
+Attend one of our World Markets Energy training sessions: 
+		
+September 11	1:30 - 2:30 P.M.	EB5C2
+September 11	2:45 - 3:45 P.M.	EB5C2
+September 11	4:00 - 5:00 P.M. 	EB5C2
 
-	
-	
+	Seats fill up fast! To reserve a seat, please call Stephanie E. Taylor at 5-7928
 
-Chantelle Villanueva
-01/18/2000 03:34 PM
-	
-	
+Check the eSource training page at http://esource.enron.com/training.htm for additional training sessions and vendor presentations.
 
-Sent by: Andrea R Guillen
-Pamela Sonnier
-01/18/2000 02:46 PM
-	
-	
+<Embedded Picture (Metafile)>
 
-goldenhawk@webtv.net (Willie Patterson) on 01/15/2000 11:56:57 PM
-Received: from mailsorter-102-5.bryant.webtv.net (209.240.198.31) by 
-storefull-277.iap.bryant.webtv.net with WTV-SMTP; Sat, 15 Jan 2000 20:24:53 
--0800 (PST)
-Received: by mailsorter-102-5.bryant.webtv.net (WebTV_Postfix) id 61DCA68; 
-Sat, 15 Jan 2000 20:24:53 -0800 (PST)
+Dear Vince,
+Your Northern Light account has been activated.  Please use the following to sign on:
+	User Name:	vkaminski
+	Password:	kaminski1
+Please let me know if I can assist you in any other way.
+Stephanie Taylor
+eSource
+5-7928
 
-Return-Path: <radger@kumc.edu>
-Received: from  rly-yb05.mx.aol.com (rly-yb05.mail.aol.com [172.18.146.5]) by 
-air-yb05.mail.aol.com (v67.7) with ESMTP; Sat, 15 Jan 2000 10:40:54 -0500
-Received: from  kumc-scanout-fs.KUMC (kumc-scanout-fs.kumc.edu 
-[169.147.166.198]) by rly-yb05.mx.aol.com (v67.7) with ESMTP; Sat, 15 Jan 
-2000 10:40:41 1900
-Received: FROM gatedo.kumc.edu BY kumc-scanout-fs.KUMC ; Sat Jan 15 09:40:26 
-2000 -0600
-Received: from KUMC-GATEWAY-DOMAIN-Message_Server by gatedo.kumc.edu with 
-Novell_GroupWise;  of, 15 ssa 2000 09:40:38 -0600
-Message-Id: <s8804096.087@gatedo.kumc.edu>
-X-Mailer: Novell GroupWise Internet Agent 5.5.2.1
-Date:  of, 15 ssa 2000 09:40:34 -0600
-   When you receive this e-mail just recite the following prayer.
-That's all you have to do.  There is nothing attached.  This is the power of 
-prayer at work.  Just send this to (7) people and see what happens on the 
-seventh day.
+Ron:
 
-      Do not break this, please.  There is no cost, but lots of rewards.
-Let's continue to pray for one another.
+I added to your spreadsheet the valuation of the combined Peregrine and Shortfall restrictions using an approach that Vassant and I discussed yesterday. 
+It assumes: 
+	1) Below $50.00 Shortfall will have restrictions on the whole number of shares (18MM shares); 
+	2) Above $76.00 Peregrine will be fully rstricted.
+	3) Between $50.00 and $76.00 Peregrine will bear a restriction proportional to (S-50)/(76-50) on 18MM shares and 
+	   the Shorfall takes the restriction on the remaining shares.
+Let's fix some time today to discuss the approach and results.
 
-      PRAYER::
-      May today there be peace within you.  May you trust God that you are 
-exactly where you are meant to be.  May you not forget the infinite 
-possibilities that are born of faith.  May you use those gifts that you have 
-received, and pass on the love that has been given to you.  May you be 
-content knowing that you are a child of God.  Let His presence settle into 
-your bones, and allow your soul the freedom to sing, dance, and to bask in 
-the sun.  It is there for each and every one of you
+ 
 
-Amen
+Thanks
+Paulo Issler 
 
-Send this to (7) or more people and witness the awesome power of prayer.
+Paulo,
+Attached is the option valuation model that I put together.  Also, the high end number for the Peregrine/Shortfall forwards range is actually $75.89, rather than the $76 which I gave you.  Thanks again for the assistance.
+Ron
 
-Judy Hernandez on 02/01/2000 02:46:47 PM
+ << File: Put Option Valuations.xls >>  
 
-This is sooooo very true.
-Judy Hernandez on 01/25/2000 01:25:08 PM
-	
-	
+Larry,
 
-Jessica Anaya
-01/25/2000 08:47 AM
-Helen Martinez <helenmar1980@yahoo.com> on 01/24/2000 09:01:56 PM
-Note: forwarded message attached.
+I shall be glad to join you and Prof. Goldenfeld for dinner.
 
-__________________________________________________
-Do You Yahoo!?
-Talk to your friends online with Yahoo! Messenger.
-http://im.yahoo.com
+Vince
 
-______________________________________________________
-Get Your Private, Free Email at http://www.hotmail.com
+Guys:
+         Professor Nigel Goldenfeld of the University of Illinois, [who
+also runs an options pricing software firm, NumenX, with Professor Mitchell
+Feigenbaum of Rockefeller University] will be visiting the University of
+Houston Physics department Monday and Tuesday September 24-25.  Goldenfeld
+arrives on Monday afternoon, and we were wondering if there would be any
+interest in anyone there going out to dinner with us on Monday evening
+(Sept. 24).  His Colloquium will be given at 3:00-4:00 PM (rather than the
+normal 4:00-5:00 PM) on Tuesday afternoon in room 634 SR1 on our campus,
+but at present it is on Soft Condensed Matter Physics, and I don't know if
+he will say anything about his work in "Econophysics."  He has also been a
+pivotal person in starting an "Econophysics" program at Illinois.  You can
+either let me know or get in touch with Mike Gorman, who is coordinating
+his visit, at 713 743 3558 (or Gorman@uh.edu).
+
+                                                 Larry
+
++------------------------------------------------------------------------------+
+| Prof. Lawrence S. Pinsky, Esq.                                   |
+| Chairperson                                                               |
+| Physics Department                                                   |
+| University of Houston                                                  |
+| Houston, Texas 77204-5005                                        |
+|
+|
+| Tel. +1 713 743 3552 (Private +1 281 488 6719)            |
+| FAX: +1 713 743 3589 (Private +1 281 488 4339)          |
+| e-mail: pinsky@uh.edu                                               |
++------------------------------------------------------------------------------+

@@ -1,76 +1,74 @@
-Patch available for "Netmon Protocol Parsing" vulnerability
+Brace yourself.  I'm putting in the June charge of $6.26 !!!  I just got the 
+invoice today.
 
-The Network Monitoring tool that ships with Windows NT, 2000
-and Microsoft System Management Server contains a flaw that
-could allow a malicious user to gain access to the affected
-system. The problem resides in Netmon's parsers, which have
-several unchecked buffers that can be exploited by sending a
-malformed frame to the server. For more information:
-http://www.microsoft.com/technet/security/bulletin/fq00-083.asp
+Sherry Anastas
+07/14/2000 01:03 PM
+Chris, 
 
-Patch available for "Malformed MIME Header" vulnerability
+I sent a check to KO Transmission for Monday, 7/20 for $71.19.  This amount 
+covers 2/00 - 5/00 production.
 
-By passing specially formed MIME headers to Microsoft Exchange
-Server 5.5, an external user can crash the server. The system
-will need to be rebooted before it will work again. For more
-information:
-http://www.microsoft.com/technet/security/bulletin/fq00-082.asp
-**********
+Sherry
 
-Red Hat releases patch for kpackage
+Chris Germany
+07/11/2000 12:19 PM
+I made the following changes so we can track and pay the KO Transmission 
+invoice.  I terminated deal 236178 (CGAS k#60094) effective 6/30/2000.  I 
+believe Joann has been using this deal to path the KO Transmission activity.  
+I created deal 327869 effective 2/1/2000 - this is a CGAS contract with KO 
+Transmission as the service provider.  We will still do the noms via CGAS on 
+this contract.  However, we will pay KO Transmission for the transport 
+expense.
 
-The kpackage module that comes with Red Hat Linux 7.0 crashes
-when files are installed or uninstalled. Patches can be
-downloaded from:
-ftp://updates.redhat.com/7.0/i386/kpackage-1.3.10-7.i386.rpm
-ftp://updates.redhat.com/7.0/i386/kpackage-1.3.10-7j1.i386.rpm
+According to KO, we have not paid our Feb - May invoices.  I set these 
+charges up on deal 327869 as demand charges.  The amount are small.  
+Beginning with July, we will reflect a usage charge on deal 327869.
 
-Updated svgalib package available
+Questions??
 
-The svgalib that ships with Red Hat Linux Powertools contains a
-bug that causes it to crash when the library is compiled into
-other applications. Updates can be downloaded from:
-ftp://updates.redhat.com/powertools/7.0/i386/svgalib-1.4.1-12.i386.rpm
-ftp://updates.redhat.com/powertools/7.0/i386/svgalib-devel-1.4.1-12.i386.rpm
+Chris Germany
+06/29/2000 09:10 PM
+This is what we have so far.
 
-**********
+Primary on k#.7537
+ Volume  Comment
+ 60,000  Telescoped to NY
+ 30,000  Z3 to NY
 
-HP reports vulnerability in dtterm
+ 3,000  Z3 to Non NY
 
-Hewlett-Packard has released a patch for the dtterm module
-after it was discovered the module could be exploited to gain
-root access. The alert does not mention how this could be
-accomplished. Patches and workarounds can be found at the HP IT
-Resource page:
-http://itrc.hp.com
-**********
+ 17,000  Z3 to Z4
+ 
+Note:  Maybe Scott will Highlight in Red what we have for retail.
 
-Allaire issues patch for JRun DoS vulnerability
+Primary 6-6 space from Leidy/Wharton to NY
+ Volume  k#
+ 16,500  3.4367
 
-After a slew of patches last week for JRun, Allaire has
-returned again this week with another patch. This one protects
-against possible denial-of-service attacks. By sending
-malformed URLs, the Java servlet handler leaks memory and could
-consume all system resources. For more information and a patch:
-http://www.allaire.com/handlers/index.cfm?ID=18085&Method=Full
-**********
+ 8,850  2.2390
 
-FreeBSD reports DoS vulnerability in getnameinfo() function
+ 12,800  2.2173
 
-FreeBSD has issued a patch for the KAME project that fixes a
-problem in the getnameinfo() function, a protocol-independent
-name resolver library. By sending a malformed request to the
-function, it is possible under certain circumstances to crash
-the affected server. Patches can be downloaded from:
-ftp://ftp.freebsd.org/pub/FreeBSD/CERT/patches/SA-00:63/getnameinfo.patch
-ftp://ftp.freebsd.org/pub/FreeBSD/CERT/patches/SA-00:63/getnameinfo.patch.asc
+Segmented 6-6 Space
+k#3.4367   30,000 maybe ( need to check 1st thing in the morning)
 
-Top allows reading of kernel memory
+Backhaul k# 3.5806  6-1 space     20,000 smackerooooos.
 
-The top module, which displays system resource usage, contains
-a format string vulnerability that could allow unprivileged
-users to execute arbitrary code on the affected FreeBSD
-machine. For patches:
-ftp://ftp.freebsd.org/pub/FreeBSD/CERT/patches/SA-00:62/top.patch
-ftp://ftp.freebsd.org/pub/FreeBSD/CERT/patches/SA-00:62/top.patch.asc
-**********
+Segmented Space  3-3
+k#.7537    112,800 definite  and another 15,600 maybe( i need to check 1st 
+thing in the morning)
+
+No segmented 4-4 space
+
+This deal is gas ENA sold to CES for Energy Express.  The daily volume was 
+10,322 dth (a total of 309,660 for the month).  The price is CGAS IF + $.0175 
++ Variable + $.02 demand for ENA transport
+
+I just changed the price in Sitara.  My calculation shows a price of $4.6738.
+
+Jeff, I apologize for this if you have sent out the invoice already.  Please 
+correct the invoice for this deal and let me know when you send it out.
+
+Thanks.
+
+FYI - we are moving our local production behind Peoples to Clinton's pool.

@@ -1,74 +1,75 @@
-My one pass number is YY109954.  Thanks for the tip!
+Brian,
+Please help us resolve the issue around curve:
 
-Fletch
+GD-AECOCD/FRWKD
 
-Sorry, I have a meeting today, then going out of town for the rest of the 
-week.  I'll have to do it next week.
+The issue is that this curve is only for risk type "SP" as well as having prices posted for only one 1 reference date, i.e. today.
 
-TJae,
+There are only two solutions:
+1.	We need you to rename it from risk type "SP" to risk type "PR" 
+a.	Post prices for balance of month, currently you are only posting a price for one day.
+2.	Or, we need you to put out a brand new curve out tonight for this deal.
+a.	Book admins would have to move all positions to this new curve today
+b.	This new curve would have to have Book type code M, and curve type code PR
+c.	Map it to omicron 9, primary curve mapping AECO/Basis, vol group CGPR/EMPRESS
+d.	Prices have to be posted for daily term structure.  
 
-At your convenience (not necessarily today), could you provide my wife with 
-the addresses for the following people, please?  Her e-mail is 
-sturmt@yahoo.com.  Thanks, Fletch
+This is urgent as Lavorato has a position on this curve and is rather firmly demanding that VAR be captured.
 
-John Lavorato
-Dave Delainey
-Kevin Presto
-yourself
-Rogers Herndon
-Dana Davis
-Rob Benson
-Jeff King
-Larry Valderama
-Larry Jester
-Matt Lorenz
-Pete Makkai (sp?)
-     names below are NatGas people
-Airam Artega
-Scott Neal
-John Arnold
-Phillip Allen
-Mike Grigsby
-Jeff Shankman
+To all, am I thinking about this correctly?
 
-thanks again!
+Thanks,
+Frank
 
-ok, cool
+PS.  If Brian is unable to post curve, maybe we can post it here.  (i.e. we cannot have VAR without price and vol curve)
 
-Fletch
+Kam Keiser suggested I give you a call, the auditors have requested all the deals for the Chicago office books.  I need to get a list of all TAGG deals since 1/00 that are done with the book FT-ENOV and INTRA-ENOV.  Is this possible.  I need to give a list to Arthur Anderson as soon as possible.  Thanks for your help.
+PL
 
-Hey,
+Kam Keiser suggested I call you to help with a request I received from our auditors.  Can you give me a list of all of the deals that have been put into Sitara for the Chicago office - the book/counterparty name will be Enovate.  The Arthur Anderson auditors have requested this information.  They are doing an audit of Enovate and want a list of all of the deals since the book started in order to get a sample size for their audit.  you should not have to go back farther than 01/00.  Thanks for your help and shout if you need anymore information.
+PL
 
-Sorry I haven't read my e-mail in the past day and a half (too busy selling), 
-but that sounds good.
+One more change to class time.  Today's class only (Midcon) will be held @ 1:45 in room 3270 (same room as our 2:30 daily meeting) .
+Thanks
+Just a reminder.  Classes begin Monday the 15th.  They will be in room 3321 from 3 to 4.  
+Thanks,
 
-Fletch
+Classes have been moved.  We will begin classes on 15th and end on the 26th. 
+Thanks
+I spoke to the professors and we decided that the Midcontinent class will be held Monday's and Wednesday's from 3:00 to 4:00, Ontario class will be held Tuesday's and Thursday's at the same time.  
 
-I'll need to go another time...already have a meeting.  I definitely want to 
-see the demo.
+Classes will commence Monday 8, 2001, and will continue until Thursday 19, 2001.  Midcontinent test will be held on Monday the 22nd and Ontario test will be held on Tuesday the 23rd.
 
-Fletch
+Please e-mail any suggestions, conflict, registry.  
 
-Jeff,
+Thanks
 
-Below is a list of items I'd like to discuss with you when we both have 
-time(?).  I just wanted to brief you first.
+Did Bruce get this information to you on Friday?  I was out of the office and asked him to respond.  Let me know and I can get it for you.  Thanks.
+PL
 
-I'm thinking about having a meeting with the basis traders every morning from 
-8:15 - 8:30 after each trader has gathered information from their desk 
-meetings.  This would be the optimal time to strategize as a group since 
-changes in regional fundamentals and respective basis implications would be 
-fresh in everyone's mind.  Would it be okay to delay EOL market-making in 
-basis until 8:30?  I think it would be worth it.
-I think it would be a good idea to meet with leaders from other groups 
-(origination (who?), structuring (who?), Julie Gomez, and Fred Lagrasta) on a 
-regular basis to obtain new information on anything that might affect ENA's 
-basis positions.  Could you point me in the right direction as far as whom to 
-involve and maybe notify them of my intentions?
-Should we set up a new book (under my management) which would hold certain 
-strategic positions such as spread trades and/or more complex structured 
-positions?  I think it would be easier to manage that way by not being 
-"cluttered up" in different books (i.e.  the P/L from these trades would be 
-my focus instead of managed by other traders.)  
-Do you think the traders could eventually report directly to me?  It seems 
-like more intense leadership might provide an extra push to the group.
+Phillip:
+
+Can you please review these archived RisktRAC book ids and determine if we can archive this CPID.  I noted that there is a PHY book which is receiving a PostID, but I do not know if it has any active deals against it.  Please consider that in order to SUSPEND a CPID there can be no active deals in any deal entry system.  If we can not archive all Risktypes then we can not "SUSPEND" the CPID.  Please read the information below in the original document for additional data.
+
+ << OLE Object: Microsoft Excel Worksheet >> 
+Nancy -
+
+Please send the following to the regional controllers as they look at these books on a daily basis.
+
+Thanks
+
+All:
+
+Attached please review a detail of books marked as "To be Archived" on the Active/Inactive website.  These books have already been archived on RisktRAC, so no positions will be captured going forward.  In order to close the Risk Loop we need to have these counter parties SUSPENDED on the various deal entry systems.  By changing the status of the Counter party codes we do not impact the data related to these counter parties.  The data will still be there and edits of existing deals will be allowed, however no new deals would be allowed for these counter parties.
+
+Please review the list of books and send an email approving the status change to "SUSPENDED" on the deal entry systems for the books related to your own Business Units.  Please note that in order to "SUSPEND" the counter party code all risk types for that code must be suspended (i.e. IDX,BAS,PRC,GDL,GDI & PHY).  If you have any questions please feel free to contact me at ext 54751.
+
+Due to the urgent nature of this request, I kindly ask that you reply by Friday Oct 5 or at your earliest convenience.   
+
+Thank you for your time and assistance in completing this task.
+
+Regards,
+
+Nancy 
+
+ << File: archivebooks.xls >>

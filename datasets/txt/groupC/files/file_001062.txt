@@ -1,76 +1,74 @@
-Other items which arose today:
+Many thanks,
 
-We spent the day meeting with legislators regarding expedited siting.
-The response was positive, including from Senator Byron Sher who is the
-key environmentalist in the legislature.  Our initial focus has been on
-the trouble with getting air credits.
+Edmund.
 
-Governor Davis held a press conference moments ago where he indicated
-that the average bid price for the DWR RFB is 6.9.   I will forward the
-press release in the morning.
+Does this affect only the "booking" of the transactions?  That is, from the 
+contract point of view the trade is still done today, and should be dated the 
+dy the trade was done, even though we may not get it into the bood until the 
+following day.  Sort of an internal vs. external issue.
 
-I have attached a press release from Governor Davis regarding the new
-ISO board which includes information on the new members.
+   
 
-http://www.governor.ca.gov/state/govsite/gov_htmlprint.jsp?BV_SessionID=@@@@08
-58855136.0980390190@@@@&BV_EngineID=faljlleidkhbemfcfkmchcgi.0&sFilePath=%2fgo
-vsite%2fpress_release%2f2001_01%2f20010124_a01024_.html&sTitle=GOVERNOR+DAVIS+
-ANNOUNCES+FIRST+MEETING+OF+NEW+ISO+BOARD&sCatTitle=Press+Release&iOID=13102
+Do you have any issues with this?  (see below)
 
-we know anything about this?
+Thanks!
+Sheri
 
-	Chris Hendrix@EES
-	01/25/2001 09:34 AM
-		 
-SDG&E made a filing Wednesday to add a $0.023/kWh bill surcharge.  If 
-possible could you send Ed and me a copy of the filing?
+I talked to each of you a couple of weeks ago, and this topic got pushed 
+aside due to some other pressing issues.  However, each of you agreed that a 
+standard cutoff time was acceptable for US gas, power and liquids products.  
+
+The best option will be to agree to cutoff at 4pm each day (just to get an 
+idea of the numbers we were talking about, I looked at yesterday to determine 
+how many deals were traded after 4pm Houston time.  We had three US Gas 
+deals, and two Canadian Gas deals).  After 4pm, the bridges would 
+automatically roll new EOL deals to the next day.  However, for those deals 
+that do not bridge after 4pm, the various risk groups would need to remember 
+that these deals are the following day's business.  I am not sure how the 
+procedures in Risk would need to be modified for the trader's position 
+reports, as the official books would not include these late deals.  Can Risk 
+run supplemental reports to ensure that the desks have accurate positions 
+each morning?   
+
+I would appreciate any comments that you may have, and regardless, please 
+re-confirm that a cutoff of 4pm works for each of your respective groups.
+
+Sheri
+x36557
+
+Mike - any potential problems with the DPR?
+Peggy - we discussed briefly a few weeks back...any thoughts?  
+
+There are still certain jurisdictions where we are not offering the product: 
+Germany and Canada come to mind.
+
+David Forster
+02/25/2000 04:10 PM
+Mark,
+
+I recall at one time, we were concerned that Credit Derivatives could be 
+considered to be insurance, and therefore we would come under certain 
+regulations. I assume this was resolved to our satisfaction?
+
+Dave
+
+Richard:
+
+In the US we have changed our swap agreement forms to provide for arbitration 
+in order to avoid having to explain the intricacies of derivatives trading to 
+judges or, God forbid, juries.  In Canada we are continuing to submit to the 
+jurisdiction of Canadian courts (on the theory that there are no juries in 
+civil actions and arbitration is rarely used in Canadian contracts 
+generally).  As we are presently in the process of revising our UK swap 
+agreement forms, I guess it's time to revisit the issue as it applies to UK 
+agreements.  Currently we agree to UK law and the jurisdiction of UK courts 
+(where there are no juries in civil actions).  Should this continue to be our 
+policy or should we begin going for arbitration in the UK contracts also?  I 
+would ask Paul and Scott to let Richard and me know if arbitration is widely 
+enough used in UK agreements that we can get away with asking for it.
 
 Thanks,
 
-Chris
+Mark
 
-	Michael Tribolet
-	01/25/2001 09:08 AM
-		 
-FYI
-
-	Credit Suisse First Boston <Paul_Patterson@xmr3.com>
-	01/25/2001 07:33 AM
-		 
-Credit Suisse First Boston
-Paul Patterson
-Good morning,
-Here are some of the recent developments in the California power crisis:
-? Yesterday evening, Governor Davis revealed preliminary results of the DWR's 
-auction for long-term forward power contracts. 39 bidders participated, with 
-an average weighted bid of $0.069 per kWh excluding "Super Peak" periods.
-? However, the governor did not discuss the quantity of power actually bid, 
-the breakdown between offers for base-load, peak, and off-peak power, or 
-provisions for ancillary services.  In our opinion, these are exceedingly 
-important issues that need to be known to adequately determine the "success" 
-of any auction.
-? Republican Assembly leader Bill Campbell is reportedly working on an 
-alternative bill to Speaker Hertzberg's proposed bill. Reportedly Campbell's 
-bill would call for the state to arrange long-term contracts for the 
-utilities, in exchange for the option to purchase ownership stakes.
-? We believe that the actual results of the long-term contract auctions 
-should be a key point of focus for investors and may help determine what 
-headroom, if any, the utilities could have. We believe that investors should 
-remain aware of the high risk still associated with shares of PCG ($9.94, 
-Hold) and EIX ($9.63, Hold).
-
-Paul Patterson, 212-325-5876
-Neil Stein, 212-325-4217
-Wen-Wen Chen, 212-538-0223
-Emily Lao Chua, 212-325-1982
-
-Hi Cindy:
-
-Mark asked me to give you these to fax to Mark at the Four Seasons.  Three 
-things:
-
-Berkeley Academics "Manifesto"--very confidential
-My preliminary doodlings for a talk I'm giving at an EXNET conference in New 
-York on Monday
-A one page "backgrounder" that Jim and I put together for the Bush transition 
-team.
+Bryan -

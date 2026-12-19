@@ -1,0 +1,86 @@
+(I) Arbitrage
+
+(1) For the purposes of Exchange margin requirements, an arbitrage position=
+=20
+is a purchase or sale of an Exchange futures contract in one delivery month=
+=20
+which futures contract is offset by a futures contract to sell or to purcha=
+se=20
+a similar quantity of a related commodity in the same or different delivery=
+=20
+month which offsetting futures contract is executed on or subject to the=20
+rules of a different exchange. In order to qualify as an arbitrage position=
+,=20
+each contract long and short must be carried by the same member firm for th=
+e=20
+same account.
+
+(2) The Board of Directors, by resolution, may identify those futures=20
+contracts, that are executable on and/or subject to the rules of a differen=
+t=20
+exchange, which shall be deemed to qualify as part of an arbitrage position=
+.
+
+(3) The Board of Directors or its designee may set levels of margin for=20
+arbitrage positions at a rate less than applicable to outright positions;=
+=20
+provided, however, that except for interdivision straddles, no such rate=20
+shall be lower than the rates established for clearing members' margins.
+
+Rule 9.05. MARGINS
+
+* * * *
+(E) Clearing Members may meet original margin calls by depositing:
+
+(1) Cash (U.S. Currency);
+
+(2) Original Margin Certificates issued by an original margin depository, i=
+n=20
+form acceptable to the Clearing House, for delivery to the order of the=20
+Clearing House, representing securities issued by the Department of Treasur=
+y=20
+of the United States of America maturing within ten (10) years from the dat=
+e=20
+of the deposit and guaranteed as to principal and interest by the United=20
+States Government; such securities shall be valued at ninety five percent=
+=20
+(95%) of the par value; or
+
+(3) Subject to a maximum limit of 50% of the Clearing Member's total origin=
+al=20
+margin obligations, Irrevocable Letters of Credit payable to the order of t=
+he=20
+Clearing House *including such Letters of Credit that are deposited with th=
+e=20
+Clearing Member in accordance with Exchange procedures by a customer*, in=
+=20
+form acceptable to the Clearing House, issued by or confirmed by an origina=
+l=20
+margin depository and having an expiration date of not less than three (3) =
+or=20
+more than eighteen (18) months from the date of issuance; provided, however=
+,=20
+that such Letter of Credit may not be used to meet original margin=20
+obligations during the fifteen calendar days prior to the expiration date=
+=20
+thereof (if the fifteenth day prior to the expiration of the Letter of Cred=
+it=20
+is not a business day, the period during which such Letter of Credit may no=
+t=20
+be used to meet original margin obligations shall begin on the business day=
+=20
+immediately preceding that day); and, provided further, that on the busines=
+s=20
+d!
+ay!
+ preceding the fifteenth calendar day prior to the expiration of the Letter=
+=20
+of Credit, the Clearing House shall issue a call for original margin to be=
+=20
+deposited in a form and manner acceptable to the Clearing House for positio=
+ns=20
+held open as of the close of business on that day and margined by the Lette=
+r=20
+of Credit. The Clearing House shall have the unqualified right to call on a=
+ny=20
+Letter of Credit at any time prior to expiration.

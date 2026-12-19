@@ -1,85 +1,102 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>91</OMNICalendarEntryID>
-        <OMNICreatedDate>10/3/2000 3:38:59 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>10/04/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/04/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/04/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>10/04/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/04/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>opm survey</OMNISubject>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>10/04/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+You will receive an official invitation in due course, but in the meantime it 
+would be very helpful if you could confirm by e-mail whether you expect to 
+attend. Please respond to Mika.Watanabe@enron.com.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>92</OMNICalendarEntryID>
-        <OMNICreatedDate>10/4/2000 8:28:42 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>10/04/2000 02:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>10/04/2000 02:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>10/04/2000 02:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>10/04/2000 03:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/04/2000 03:30:00 PM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNI$AlarmOffset>-10</OMNI$AlarmOffset>
-        <OMNIRemTune>chimes.wav</OMNIRemTune>
-        <OMNI$AlarmDescription></OMNI$AlarmDescription>
-        <OMNIRemLaunch></OMNIRemLaunch>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNISubject>meet with pete</OMNISubject>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>10/04/2000 02:30:00 PM</OMNIOriginalDateTime>
-        <OMNIOrgReminder>1</OMNIOrgReminder>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>10/04/2000 08:29:22 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+We look forward to welcoming you in Tokyo as we celebrate the grand opening 
+of Enron Japan.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>93</OMNICalendarEntryID>
-        <OMNICreatedDate>10/3/2000 12:34:26 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>10/05/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/05/2000 08:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/05/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>10/05/2000 09:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/05/2000 09:00:00 AM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNI$AlarmOffset>-10</OMNI$AlarmOffset>
-        <OMNIRemTune>chimes.wav</OMNIRemTune>
-        <OMNI$AlarmDescription></OMNI$AlarmDescription>
-        <OMNIRemLaunch></OMNIRemLaunch>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNISubject>meet with John Rexer</OMNISubject>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>10/05/2000 08:00:00 AM</OMNIOriginalDateTime>
-        <OMNIOrgReminder>1</OMNIOrgReminder>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>10/03/2000 12:34:53 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Yours sincerely,
+
+Joseph P. Hirl      Otemachi 1st Square Bldg.  
+President and CEO     West 11th Floor
+Enron Japan Corp.     1-5-1 Otemachi, Chiyoda-ku
+Tokyo 100-0004
+Tel. 81-3-5219-4500
+
+Jeff Skilling proposed a solution to Gov Davis to solve the supply and 
+pricing problems in the California market.  In summary, the proposal would 
+have a neutral party conduct an auction wherein the utilities would seek bids 
+for 5-10 year packages of power from suppliers.  The gov asked if anyone had 
+successfully conducted such an auction in the industry already.
+
+I need your help to identify and describe any such examples (European or 
+North American) by mid day Monday. Jeff and I will have a follow up call with 
+the governor on Monday.
+
+Thanks
+
+For the call with Davis this am.....
+	Tim Belden@ECT
+	09/29/2000 09:14 PM
+		 
+The attached spreadsheet contains indicative prices for northern California.  
+Call me if you have any questions.
+
+Tim Belden
+503-464-3820 (w)
+503-701-5181 (c)
+Tim,
+
+Northern California Electricity Prices.
+
+EM
+
+let's bring him in
+
+	Christi L Nicolay@ECT
+	10/02/2000 12:29 PM
+		 
+Don Morton, general counsel of Wabash Valley Power Association, a co-op in 
+AEP's area, called me about Enron's protest of AEP's market based rates 
+filing.  Wabash has filed an appeal in the DC Circuit of AEP/CSW merger (its 
+brief is due 11/20).  He thinks FERC is out of control and not carrying on 
+its duties.  Wabash is also preparing a protest of the Alliance compliance 
+filing (due this Friday 10/6) on the following grounds:
+
+Filing is really a continuation of pancaking
+Does not want FERC to approve on a "conditional" basis (expecting Alliance to 
+be a true RTO)--Wabash thinks that Alliance simply creates a larger profit 
+center for AEP's transmission system
+
+Mr. Morton also had some specific OASIS problem examples that happened to 
+Wabash that involved preferential treatment for AEP.  I told him to call or 
+email Scott Miller for the investigation.
+
+Mr. Morton and Wabash CEO, Ed Martin, would like to come to Houston to visit 
+with Enron about our concerns and about the possibility of making some joint 
+filings.  His number is 317-481-2815.  Please let me know if I should set 
+something up or if someone else would like to talk with him directly.
+
+Per our discussion
+	Mary Hain@ECT
+	08/29/2000 08:17 PM
+		 
+Mary Hain
+08/29/2000 06:11 PM
+Last Thursday, I made the first attached presentation to the FERC Staff at 
+the power marketer's meeting on the FERC's investigation of the wholesale 
+market in the West (and in particular California).  Ellen Wolf (of Tabors 
+Caramanis) and I created this presentation building on previous presentations 
+by Tim Belden and Dave Parquet.  In the presentation and the meeting we made 
+the following points:
+There isn't much FERC can do because the cause of the price spikes is not in 
+the wholesale market.  We discouraged FERC from taking any action that would 
+hurt the vibrant wholesale market in the California and the rest of the West 
+as well.
+High prices logically resulted from scarcity and if the Commission does 
+anything it should (1) investigate whether market power was being exercised 
+by any party and, (2) if necessary to protect the market (while still 
+incenting needed generation) establish a price cap at a scarcity rent level 
+equal to the price at which loads were willing to interrupt.  
+The IOUs have not properly prepared for the risk of high prices caused by 
+scarcity.  They have failed to hedge and have underscheduled their load, 
+therefore having to fill a large percentage of their load at ISO real time 
+prices.  My analogy was that this was like day trading your retirement fund 
+as an asset allocation scheme.
+The market would function better if more information was provided to the 
+market.
+The Commission should do whatever it can to incent participation by load.
+To see the presentation, detach, save, and view in Powerpoint.  When you do, 
+you will find there are many "hidden" slides that were not part of the oral 
+presentation but were provided to Staff in hard copy for additional 
+information.

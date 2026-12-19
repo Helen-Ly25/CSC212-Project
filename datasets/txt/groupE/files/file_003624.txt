@@ -1,0 +1,76 @@
+Stinson-san & Co,
+
+We may become famous in Japan. Please, see the message below.
+
+Vince
+
+Masayuki Fujita <mfujita@mri.co.jp> on 06/26/2000 10:27:51 AM
+Dear Mr. Gardner,
+
+It is very kind you to spare your very busy time to
+help me try to publish a Japanese version of RISK book
+"Managing Energy Price Risk, 2nd Edition."
+
+I would like to report you that a Japanese financial
+publication company "KINZAI" last week agreed to try to
+make direct contact with you about the specification of
+Japanese edition of the book. So they will offer more
+precise condition than my last email below.  Please
+take trouble to let me know if any unclear point exist
+on the process.
+
+Thanks again for your kindness.
+
+Best regards,
+
+                              Masayuki Fujita
+                              Financial Technology
+Research Group
+                              Research Center for
+Policy and Economy
+                              Mitsubishi Research
+Institute, Inc.
+                              Tel: +81-3-3277-0583
+                              Fax: +81-3-3277-0521
+                              Email: mfujita@mri.co.jp
+
+Masayuki Fujita wrote:
+
+> Dear Mr. Gardner,
+>
+> I would like to show you our draft proposal. It is
+> first time for me to create such document, so
+> please help me to complete it. Especially in  '6.
+> Copyright fee and terms of condition' how I can
+> create detail for further negotiation ?
+>
+> Best regards,
+>
+> Masayuki Fujita
+> Financial Technology Research Group
+> Mitsubishi Research Institute, Inc.
+>
+
+This is the list of projects for the members of the "quant" team.
+If you are working on different project, please, ignore this message.
+
+Please, develop in a spreadsheet solutions/examples for the following:
+
+1. Black-Scholes formula
+2. Black's formula
+3. Develop a spreadsheet to simulate price trajectory using:
+ a. GBM
+ b. GBM + jump (Formula 2.16 in the book, Figure 2.7)
+ c. Mean reversion + jump (Formula 2.17, Figure 2.8)
+4. Schwartz Single Factor Model (Formula 6.12)
+5. Develop models corresponding to the Figures 7.1, 7.3, 7.5, 7.6, 7.8
+
+Vince
+
+John,
+
+I think the crucial distinction is between recognition of risks and 
+elimination of
+risks through hedges (as correctly pointed out  in other messages). Being 
+aware of risk
+does not mean that one does not want to be compensated for it.

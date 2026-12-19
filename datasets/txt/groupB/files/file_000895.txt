@@ -1,88 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>37</OMNICalendarEntryID>
-        <OMNICreatedDate>8/4/2000 10:31:11 AM</OMNICreatedDate>
-        <OMNIEndDateTime>08/08/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>08/08/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>08/08/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>call nathan 713-546-1110</OMNI$AlarmDescript=
-ion>
-        <OMNIStartDateTime>08/08/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/08/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNISubject>call nathan 713-546-1110</OMNISubject>
-        <OMNIStartDate>08/08/2000 02:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>08/08/2000 02:00:00 PM-08/08/2000 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>08/04/2000 10:31:35 AM;08/04/2000 10:31:35 AM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+Attached is their redline for Greeley Gas Company. I know we discussed putting the contract in the name of Atmos Energy Corp.  Are you ok with their numbers????
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>38</OMNICalendarEntryID>
-        <OMNICreatedDate>8/8/2000 2:15:08 PM</OMNICreatedDate>
-        <OMNIEndDateTime>08/09/2000 10:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
-        <OMNI$NoPurge>08/09/2000 10:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>08/09/2000 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$AlarmDescription>Petuel </OMNI$AlarmDescription>
-        <OMNIStartDateTime>08/09/2000 09:00:00 AM</OMNIStartDateTime>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
-        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+   
+
+Debra Perlingiere
+
+ Please prepare. Thanks!
+
+Debra,
+
+Charlie Wojta of the above referenced company has agreed to have the GISB Base Contract we have with them amended to designate ENA as the confirming party.  Details are as follows:
+
+Contract #:  96028979
+E-mail:  cwojta@national-fuel.com
+Phone: (303) 796-0325
+Fax: (303 796-0151
+
+I will be glad to e-mail Mr. Wojta the amendment once it is ready.
+
+Thanks, 
+
+Ann
+
+	
+ Please prepare.  Thanks
+
+Debra,
+
+Jane Fennimore of the above referenced company has agreed to have the GISB Base Contract we have with them amended to designate ENA as the confirming party.  Details are as follows:
+
+Contract #:  96010419
+E-mail: tgross@nui.com
+Phone: (908) 470-4618
+Fax: (908) 781-2794
+
+Let me know if there is anything else I can do to help.
+
+Thanks,
+
+Ann
+
+Weekend was too short!!  Don't come back, stay out as long as you can!!!! It is crazy. Good to hear you are doing well.  No news re the men.  
+
+Hi,
+ 
+How was your weekend?  I think we can relate to some of these below!  
+ 
+See you next week.
+ 
+gg 
+ 
+ 
+ 
+Signs of MENOPAUSE
+
 >
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/09/2000 09:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Petuel </OMNISubject>
-        <OMNIStartDate>08/09/2000 09:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>08/09/2000 09:00:00 AM-08/09/2000 10:00:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>08/08/2000 02:26:27 PM;08/08/2000 02:26:28 PM</OMNI=
-$Revisions>
-    </OMNICalendarEntry>
+
+>   1. You sell your home heating system at a yard sale.
+
+>   2. Your husband jokes that instead of buying a wood stove,
+
+>   he is using you to heat the family room this winter. Rather
+
+>   than just saying you are not amused, you shoot him.
+
+>   3. You have to write post-it notes with your kids' names on
+
+>   them.
+
+>   4. Your husband chirps, "Hi honey, I'm home." And you
+
+>   reply, "Well, if it isn't Ozzie Nelson."
+
+>   5. The Phenobarbital dose that wiped out the Heaven's Gate

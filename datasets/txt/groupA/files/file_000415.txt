@@ -1,75 +1,111 @@
-Standard Event Message: All Report Distribution is completed
-Approximate Time of Message Availability: 11:00 PM
-Usual Event Time: 11:00 PM
-Announced via Fast Facts
-
-The times appearing in the Usual Event Time column are based on normal 
-operational conditions and could vary.
-
-NYMEX EXPIRATION DAY PROCESSING OVERVIEW OF MEMBER REQUIREMENTS
-
-Time: 5:30 PM
-Activity: Exercise Notice Submission
-Event: Input to C21 Cutoff Time
-Reference Number: 1
-
-Time: 5:30 PM
-Activity: Do Not Exercise Submission
-Event: Input to C21 Cutoff Time
-Reference Number: 2
-
-Time: 5:45 PM
-Activity: Announce Out-of-the-Money Exercise and In-the-Money Do Not Exercise 
-Submissions
-Event: Fast Facts Notice
-Reference Number: 3
-
-Time: 6:55 PM
-Activity: Announce Final Input to C21 Cutoff Time
-Event: C21 E-mail
-Reference Number: 4
-
-Time: 7:10 PM
-Activity: Final Input to C21 Cutoff Time
-Reference Number: 5
-
-Time: 7:10 PM
-Activity: All Positions are Deemed Final
-Event: Fast Facts Notice
-Reference Number: 6
-
-Time: 8:25 PM
-Activity: Announce Exercise/Assignment Information Available on the Single 
-Position Maintenance Windows
-Event: Fast Facts Notice and C21 E-mail
-Reference Number: 7
-
-If you have any questions concerning these procedures, please contact Charles 
-V. Bebel at 299-2130, Angel Rivera at 299-2150 or Anthony Di Benedetto at 
-299-2152 prior to the expiration date.
-
-__________________________________________________
-Please click on the link below to indicate you have received this
-email.
-
-"
-http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
-=(00-416)"
-
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
-
-I would, I will contribute $25.  I have to walk over to the bank to get some 
-cash.
-
-	Sheri L Cromwell
-	12/12/2000 11:53 AM
-		 
-	
-
-I you would like to be included in the gift certificate for Leslie's shower, 
-please let me know this afternoon.  I will be picking up a gift certificate 
-from Doodles where she is registered late today.
-
-Thanks!
+835 Main Avenue     =20
+Suite 221      =20
+Durango, CO 81301  =09
+=09
+=09
+=09Is your Company financially susceptible  to weather fluctuations?
+=09
+=09??????????? [IMAGE]Syncrasy=01,s Weather Analysis Tool (SWAT=01vwill hel=
+p.
+=09
+=09Does weather forecast uncertainty  slow the speed=20
+=09at which your business makes decisions?
+=09
+=09??????????? [IMAGE]Examine Syncrasy=01,s application Forecast Analysis a=
+nd=20
+Confidence Trading System (FACTS=01v
+=09
+=09How accurate is your current weather information?
+=09
+=09??????????? [IMAGE]Examine Syncrasy=01,s application Weather Analysis an=
+d Vendor=20
+Evaluation System (WAVES=01v
+=09
+=09?
+=09
+=09How timely is your current weather information?
+=09
+=09??????????? [IMAGE]Examine Syncrasy=01,s Model Status page.
+=09
+=09?
+=09
+=09
+=09
+=09
+=09SPOT WEATHER ANOMOLIES QUICKLY
+=09
+=09Using Syncrasy's proprietary visualization tools, a user can quickly com=
+pare=20
+the output of up to 4 weather forecasting models for a specific time period=
+.=20
+Syncrasy's visualization tool projects each model over an identical nationa=
+l=20
+grid, and a zoom feature allows synchronized zooming into any particular=20
+region of the continental US. For an example, view the Multi-Panel Graphic=
+=01v=20
+on our website.=20
+=09
+=09?=20
+=09[IMAGE]
+=09
+=09QUANTIFY YOUR WEATHER RISK=20
+=09
+=09
+=09
+=09[IMAGE]
+=09
+=09Syncrasy provides individual forecasts for over 1,600 weather stations i=
+n the=20
+continental US. For any one of these stations, you can compare all 14 weath=
+er=20
+forecasts side-by-side either to gain statistical confidence in a particula=
+r=20
+outcome or to quantify the weather risk of a specific forecast.  If you rel=
+y=20
+on weather forecasts, you should be aware of the extent to which all 14=20
+forecasts agree (or disagree) with each other. For an example, visit=20
+Syncrasy's  Forecast Analysis and Confidence Trading System (FACTS)=01v on =
+our=20
+website.=20
+=09
+=09WHICH WEATHER FORECAST IS MORE ACCURATE?
+=09
+=09Discover which weather forecast has been historically the most accurate =
+for a=20
+particular city over any selected time period (such as last week, month,=20
+season, etc.). Refine your analysis with data filters.  For example, use a=
+=20
+filter to determine which of the weather forecasting models is most accurat=
+e=20
+when actual temperatures are greater than 90 degrees, or when temperatures=
+=20
+change more than 10 degrees within an hour.  For an example, see Syncrasy's=
+ =20
+Weather Accuracy & Vendor Evaluation System (WAVES)=01v on our website.=20
+=09
+=09CONDUCT DETAILED, PRECISE ANALYSES USING "DIFFERENCE GRAPHICS"
+=09
+=09
+=09
+=09
+=09"Difference Graphics" refers to the spatially calculated difference for =
+a=20
+single output. Difference Graphics allows a user to analyze discrepancies=
+=20
+between any 2 weather forecasting models for any time period.  For example,=
+=20
+using Difference Graphics, a user can view the difference in surface=20
+temperature between "Weather Vendor A" and "Weather Vendor B" across the US=
+=20
+for tomorrow at 2pm.  A user could also view how "Weather Vendor A" has=20
+changed since the prior forecast. For an example visit Syncrasy's  =20
+Difference Graphics.=20
+=09?=20
+=09 [IMAGE]
+=09
+=09
+=09
+=09?=20
+=09
+=09
+=09ENHANCE YOUR WEATHER COMPARISONS TO INCLUDE TRAILING AVERAGES

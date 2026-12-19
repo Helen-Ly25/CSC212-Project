@@ -1,75 +1,76 @@
-EMERSON-US/IM: Map to NG and to OMICRON_5
+<<2RR403!.DOC>>
 
-GDC-CHI./N/BORD: Map to NGI/CHI.GATE and OMICRON_11
+Kay:
 
-GDP-EMERSON: Map to NG and OMICRON_5
+An updated closing checklist is enclosed.
 
-IF-MONCHY: Map to NG and OMICRON_5
+Carolyn M. Campbell
+King & Spalding
+713-276-7307 (phone)
+713-751-3280 (fax)
+ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
 
-IF-NGPL/OK-NW: Map to and OMICRON_11
+Enclosure: 129280v3
 
-NGPL-IOWA-ILLIN:  Map to NG and OMICROM_11
+                    Confidentiality Notice
+This message is being sent by or on behalf of a lawyer.  It is intended 
+exclusively for the individual or entity to which it is addressed.  This 
+communication may contain information that is proprietary, privileged or 
+confidential or otherwise legally exempt from disclosure.  If you are not the 
+named addressee, you are not authorized to read, print, retain, copy or 
+disseminate this message or any part of it.  If you have received this 
+message in error, please notify the sender immediately by e-mail and delete 
+all copies of the message.
 
-Let me know when it is done...............
+ - 2RR403!.DOC
 
-Thanks
+Attached please find our input on the conditions precedent for this agreement.
+Also attached is a note that Greg Johnston sent concerning the Calumet 
+agreement, some of which has been captured in the first attachment 
+(recognizing that we can't hope to change too much, Greg and I went through 
+this).   Concerning the note from Greg, please note that it contains some 
+references to a contract on the Columbus set of turbines that we are also 
+still evaluating.  We have a confidentiality agreement in place that covers 
+employees of our affiliates.  Nevertheless, please do not distribute this 
+note to anyone else.  Thanks  
 
-Bharat
+Hi Dale,
 
-can you check with IT.  IT looks like Souad's VaR is still way too high.  Thanks.
-PL
+Just got  your email re assignment out of TurboPark.  Here are the draft 
+documents being reviewed by the lender for the movement of equipment out of 
+TurboPark.
 
-I don't think IT got to it on Friday.....
-I'll talk to them again today and get them to do it.
-Bharat
+Kay
+Kay Mann
+01/03/2001 05:30 PM
+Attached please find drafts of the following:
 
-Bharat,
-Can you send me another component VaR on Souad Mahmassani.  It looks like the fix we put in place did not work, her VaR is still over 400K.  Thanks for your help.
-PL
+Notice
+Assignment and assumption agreement (with GE acknowledgement)
+Bill of sale
+Exhibits for bill of sale and for the notice
 
-Hey Phillip,
-I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
-Bharat
+I expect that there will be sets of documents for CA Energy Development I and 
+CA Energy Development II.  CA Energy Development II will include a 
+transformer as well as a turbine generator set.
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+Please let me know if you have any comments.
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+Kay
 
-I am headed out to lunch at 1 and will be back by 2:30.  Is that good?
-PL
+Heather Kroll@ECT
+01/04/2001 01:29 PM
 
-Phillip,
+For your information and contemplation.
 
-Do you think you'll have time after lunch today for a little lesson??
-
-Jim
-
-3264b
-
-Will come up in a bit...where do you sit?
-
-thanks for your help.  Due to my lack of a complete understanding of VaR, can you give me a lesson if you find out exactly why.  All I have ever changed are the correlations.  Thanks.
-PL
-
-Will Look itnto it.  Suspect it's curve mappings
-Bharat
-
-I think that the correlations for the points in the Aruba book must be different.  Her position is 5 contracts long in the book and her VaR is $500K.  Is there any way you can tell me the correlations that are being used for the points that she has positions at in that book?  The pub codes are : IF-NNG/VENT, NGI/CHI. GATE, CHI./N/BORDER, NGPL-IOWA0ILLIN,UF-NGPL/OK-NW, NGI/CHI./PEOPLE,NGI/CHI./NIPSCO,ML7/CG.  Any help you can provide would be much appreciated.  Thanks.
-PL
-
-Hey Phillip,
-I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
-Bharat
-
- << OLE Object: Picture (Device Independent Bitmap) >> 
-
- << OLE Object: Picture (Device Independent Bitmap) >> 
-
-thanks for your help.  Due to my lack of a complete understanding of VaR, can you give me a lesson if you find out exactly why.  All I have ever changed are the correlations.  Thanks.
-PL
-
-Will Look itnto it.  Suspect it's curve mappings
-Bharat
-
-I think that the correlations for the points in the Aruba book must be different.  Her position is 5 contracts long in the book and her VaR is $500K.  Is there any way you can tell me the correlations that are being used for the points that she has positions at in that book?  The pub codes are : IF-NNG/VENT, NGI/CHI. GATE, CHI./N/BORDER, NGPL-IOWA0ILLIN,UF-NGPL/OK-NW, NGI/CHI./PEOPLE,NGI/CHI./NIPSCO,ML7/CG.  Any help you can provide would be much appreciated.  Thanks.
-PL
+Kay
+michael.o.sandridge@us.abb.com on 01/04/2001 01:42:58 PM
+Ben/Kay,
+After reviewing the contract with Dave we found only a couple of points that 
+we
+would like to mention;
+1) 1.48 the Maximum Liability Amount should be $768,000 USD
+2) The unit will not be delivered until the last 10% (ten percent) retention 
+is
+paid and we will post the surety bond as shown in in Exhibit D
+3) ABB would not buy back the unit except from Enron.
