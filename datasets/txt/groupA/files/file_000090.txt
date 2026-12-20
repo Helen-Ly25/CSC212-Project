@@ -1,78 +1,76 @@
-Louise Kitchen
-04/10/2001 03:26 PM
-We haven't seen any presentation circulated - did I just not get a copy?
+The Sitara deal for the West Region is 555798
 
-   
+DG    3-9573
 
-Rahil is working with me on a presentation that covers what our services are, 
-the creation of a pricing desk, how that will work (process and revenue 
-sharing), selling of services for others, our operations pricing model, the 
-DASH process, key contacts in operations, etc.  I expect to review a draft by 
-this Friday.  Tomorrow we will have the date set for such a meeting.  We are 
-checking travel schedules for Laura Luce and Max Y. to see if we can catch 
-both in Houston sometime next week.  Greg Piper suggests a meeting with all 
-origination heads at once (a mini offsite).  We will do that if we can set a 
-date that works for a majority.  If that doesn't work, we will simply do 
-one-on-ones over the next ten days to get everyone.  Targeted attendees are:
+John Griffith@ENRON
+01/11/2001 06:17 PM
+Hey guys how are you doing?  Do you know the Sitara numbers for the Brazos 
+deals that we changed last week?  Please let me know.  Thanks.
 
-Gas   Frank Vickers (East)
-   Laura Luce (Central)
-   Barry Tycholiz (West)
+John Griffith
 
-Derivatives  Fred LaGrasta
+hi john,
 
-Power  Dave Duran
-   Ozzie Pagan
-   Ed Baughman
-   Bruce Shuckley 
+do you have the new sitara deal tic # for these vpp vols?
 
-Portland  Chris Calger
+thanks
+joan
 
-Calgary  Ladain
+Sent by: Enron Announcements@ENRON
+Want to Get Innovative at Home?
 
-Mexico  Max Y. 
+We are excited to extend an invitation to you to participate in Pilot 3 of 
+Enron's new ClickAtHome program.
 
-When you and I met we discussed most of these names.  I added the Calgary guy 
-and Max.  I also want to share this info with Bob Shults and his EOL 
-marketing team.  They talk with a lot of customers and may have the 
-opportunity to bring up our services as well.  We have spent some time with 
-Jean Mrha and John Grass, and will share the presentation with them as well.  
+The ClickAtHome program is Enron's innovative solution to provide eligible 
+employees with a high-end computer and high-speed internet connection.
 
-Do you want to add any names?   If we do wind up with one date that will work 
-for most, I will let you know that tomorrow so that you can attend if you 
-would like.  --Sally  
- 
+If you are interested in participating in the ClickAtHome pilot program, 
+please read about  "How to get started in Pilot 3" by clicking the link below.
 
-Louise Kitchen
-04/04/2001 03:50 PM
-Weren't we supposed to be having a meeting on costs of back office services 
-with the Heads of Origination?  Are we close to having this?
+http://home.enron.com:84/messaging/pilot3.ppt
 
-Thanks
+Details pilot member expectations, commitments, and a tentative pilot time 
+table.
 
-Louise
+Ordering will begin on Friday, January 12th.    To get more information about 
+the program or place your order, visit http://clickathomepilot.enron.com 
 
-In re-reading this, I noticed that Todd Hall was included in the distribution 
-list.  He is the only one from Brent's team included.  Do you want to copy 
-Brent as well, or was Todd's inclusion due to his previous responsibility 
-over the MPR, which now is managed by Susie Ayala.  Either way, you may want 
-to include Brent on the message just so that he and his team know about the 
-creation of this common drive.  
+Dell will be in Houston to assist you with any questions you may have :
+ 1/16/2001  8:00:00 AM-5:00:00 PM
+ 1/17/2001  8:00:00 AM-5:00:00 PM
+ 1/18/2001  8:00:00 AM-5:00:00 PM
+ 1/19/2001  8:00:00 AM-2:30:00 PM
+ Location: EB568 and EB560
 
-What about Georgeanne Hodges?  Should she be notified as well?  You may also 
-want to copy Wes as an FYI.  Thanks. 
+If you have questions, please send them to clickathomepilot3@enron.com.
 
-We have become increasingly concerned about confidential information 
-(dpr/position info, curves, validations/stress tests, etc) being passed to 
-Arthur Andersen for audit purposes over the Web to their Arthur Andersen 
-email addresses. (necessary now they no longer have access to Enron's 
-internal email system)  
+We look forward to enabling you to Get Innovative at Home!
 
-Please use the folder described below when passing any info (that you would 
-have concerns about if it was picked up by a third party) via the shared 
-drive that has been set up for this specific purpose.   
+ClickAtHome Project Team
 
-Note:  AA should also use the shared drive to pass info back if there are 
-questions, or the data needs updating.  We should also consider the 
-sensitivity of audit findings and special presentations if they are being 
-distributed electronically.
+Bill,
+
+I need to have FT-DENVER set up in TDS.  The trader is Jay Reitmeyer.  There 
+are two Tagg books that need to be mapped to this:  FT-DENVER and 
+INTRA-DENVER.  The following people in Risk need access to the book:  Darron 
+Giron, Chris Walker, Pat Ryder, Jason Wolfe, Carole Frank, Anne Bike, and 
+Jennifer Bagwell.  I also want it to roll up into ALL-WEST.  Call me if you 
+have any questions.  Thanks for your help.
+
+DG    3-9573
+William E Kasemervisz
+01/09/2001 04:51 PM
+To set up the Denver desk in TDS send a message to Bill Fortney with the 
+following:
+
+What to call it in TDS (it can be different than TAGG)
+The names of the TAGG books to map to it
+Who needs access
+A roll up desk if needed.  Does it need to be added to ALL-WEST, have a 
+different roll up or doesn't need a roll-up desk at all.
+
+Any questions give me a call x5-7579 or Bill Fortney x3-9952
+
+We have two new Analysts in this group, and therefore should probably go to 
+this.  I nominate the two of you.

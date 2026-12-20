@@ -1,75 +1,85 @@
-New Product Types:
+Take care,
+Mark
 
-#1	Kate Garner
+Dear Mr. Metts,
 
-            Product Type name: NOR Wthr Swap STB [2171]
-            GTC:  NOR Weather Event Fin (ECTRIC) [same as product type 2130]            
-					
-Profile:    
+Enron, being one of the extraordinary companies that has been able to
+restructure the corporation in an effective way, and that still is under
+important business transformation, is a subject of many interests. The
+current challenges are keeping company's management busy. Being aware of
+this I wanted to take liberty of asking, if it would be possible to get
+someone of Enron's top executive to contribute Nokia's top executive
+development program. We have invited a few external key note speakers to
+elaborate their company's transformation. This kind of experience change has
+proved to be beneficial for both parties. Also Nokia's experiences have been
+valuable input in certain restructuring processes.
 
- 
+This program, called Panorama, is an annual top executive development
+program, which takes about half a year in three modules. In every year we
+have nominated 35 participants to this intensive action. The program target
+is three folded, give input to company's strategy development, strengthen
+and integrate common understanding of company's direction, and develop
+leadership capacity. The program owner is Jorma Ollila, CEO of Nokia.
 
-Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
-						
- please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
-please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+What are benefits from Enron's point of view in the case we are able to get
+someone of Enron's executives in the program? I think that one of the most
+important outcome of this kind of events is  to open a dynamic networking
+and discussion forum between our executives. Both parties could capitalize
+this cooperation.
 
-#2	Arfan Aziz
+In short, we would appreciate very much if we could have your company's
+presentation in this Panorama forum.
 
-            Product Type name: Al Fin Ave Contract Swap [2172]
-            GTC:  Metals Fin v2 (EML) [same as product type 1666]
-					
-Profile:    same as Aluminium LME Registered Contract [1819]
+Looking forward to hearing from you,
 
-Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
-						
- please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
-please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+Yours sincerely,
 
-#3	Arfan Aziz
+Juhani Hokkanen,
+Senior Vice President, Human Resources Development
+Nokia Group
 
-	      Product Type name: Cu Fin Ave Contract Swap [2173]
-            GTC:  Metals Fin v2 (EML) [same as product type 1666]
-					
-Profile:    same as Copper LME Registered Contract [1820]
+Tel. (858)831-4877
+Mobile (972) 467-1453
 
-Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
-						
- please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
-please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+Suggested changes are highlighted below.
 
-#4	Arfan Aziz
+John Sherriff@ECT
+04/24/2001 12:55 AM
+May I please have your comments if any on this draft by close of business 
+Wednesday.  We hope to have agreed on the Q&A's by then and to send it out 
+the announcement on Thursday.
 
-            Product Type name: Al MOM Contract [2174]
-            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
-					
-Profile:    same as Aluminium LME Registered Contract [1819]
+John
 
-Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
-						
- please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
-please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+To be sent to:  All Enron Europe, all employees in Japan,  all Global Markets 
+and all VPs and up around the company
 
-#5	Arfan Aziz
-	      Product Type name: Cu MOM Contract Swap [2175]
-            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
-					
-Profile:    same as Copper LME Registered Contract [1820]
+Enron has established several wholesale businesses in Japan in the last year 
+including Metals,  Power Plant Development (via our investment in EnCom),  
+Coal,  LNG & Weather.   We see significant opportunities in each of these 
+businesses and we will continue to expand our presence in Japan in order to 
+capture these opportunities.  However, while Japan continues to make progress 
+towards a liberalized electricity market, significant barriers to power 
+trading remain under the current interim market structure.  Until further 
+tangible steps are taken to improve third party access for electricity in 
+Japan, we will suspend our power marketing efforts and focus on the 
+significant opportunities that currently exist in our other wholesale 
+businesses. [Any statement regarding our existing power sales commitment?]  
+Once the necessary regulatory changes have been completed we expect to 
+aggressively pursue Enron's traditional position as the leading buyer and 
+seller of electricity in every deregulated market.  
 
-Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
-						
- please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
-please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
-
-		GTC Upload:
-
-		Jordis
-
-Note that this is just an amendment to the GTCs.  There are no profiles to reload for this product type.
-Product Type name:  SG Brent-Dubai Swap  (1864)
-
-GTC:  
-
-Special Instructions: Please reset GTC flags only for those Counterparties who have accepted the GTCs.
-
-   ATTENTION EVERYONE: ANY ISSUES WITH THE PRODUCT TYPES ABOVE, PLEASE REPLY IMMEDIATELY!!!
+We are making a number of organization changes in order to better align our 
+resources with the opportunities in the Japanese market.  [deleted text] Joe 
+Hirl our President of Enron Japan will move to the Global Markets group and 
+lead a team that will focus on developing all our Global Markets 
+opportunities in Japan especially Weather,  Oil,  LNG,  Coal, and 
+Shipping.    We expect to continue our general recruiting  of Japanese 
+nationals and as President of Enron Japan,  Joe will continue to provide the 
+overall business leadership to both recruiting and the Analyst and Associate 
+program in Japan.  The Finance origination team headed by Jeremy Thirsk will 
+continue to report to Joe and also move to Global Markets.  Our power trading 
+group led by Morton Erik Pettersen will transition into other roles around 
+Enron.  The Equity/FX/Interest rate team which is a part of Global Markets 
+has two employees in the Tokyo office today and they expect to expand their 
+efforts throughout the year.

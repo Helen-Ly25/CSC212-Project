@@ -1,75 +1,78 @@
-I've made a change to a LTNW deal, per Mike Driscoll and John Malowney,
-because it was entered against the wrong index yesterday. Cara asked me to
-e-mail you with the specifics for any scheduling adjustments that need to be
-made. felo here they are -
+Best,
+Jeff
 
-563929 - KILLED
+	Susan J Mara
+	07/03/2001 11:27 AM
+		 
+The memo to investors says that a new law will take effect on Aug 13 that 
+puts in place shortened appeal times at the CPUC.  The memo says that the 
+CPUC does not need to act on the key issues, including suspension of DA, 
+until Aug 13 or later.  It also says the bonds are now to be sold in 
+Sept-Oct. The memo states that the CPUC, Governor, Treasurer, etc. have 
+agreed with the new timetable.
 
-476578 - Legs 4, 5, and 6 added to extend deal through April
+Sue Mara
+Enron Corp.
+Tel: (415) 782-7802
+Fax:(415) 782-7854
+	"Manuel, Erica" <Erica.Manuel@edelman.com>
+	07/03/2001 08:38 AM
+		 
+I just received this document from Angelides' office - it's a memo outlining
+a revised timetable for the PUC actions required for the bond sale. FYI. EM.
 
-Because this is an index-forward deal, it needed to be entered against the
-on-peak, off-peak, and Sunday indices, which explains the three new legs. Let
-me know if you have any questions.
+Please note the update regarding the State of California DWR Power Bonds
+provided in the attached memo.
 
-Kate
+ <<Investor Memo -- Timetable Update 7-2-01.pdf>>
 
-You're right - Mike Driscoll entered this incorrectly, so I killed deal
-563929 and simply added three new legs to the existing deal they were trying
-to zifonahi Deal number 476578 now has legs 4, 5, and 6 to extend the deal
-under the same terms through April. Please let me know if this doesn't show
-up correctly for some reason.
+If you have any questions, please contact Charles Fitzpatrick at (800)
+900-3873.
 
-Thanks,
-wupije
+ - Investor Memo -- Timetable Update 7-2-01.pdf
 
+FYI.  My understanding is that the decisions would actually go out prior to 
+Aug. , with "effective date" in Aug., , thus providing time for the appeals 
+process.  Do others have a similar or different view?  Do we intend to stay 
+in touch, in view of the fact that there's been some "breathing room" 
+provided by the PUC delaying its DA vote, and given the heavy lifting that is 
+still needed to get the core/noncore agreement teed-up and through?  
 
+Happy 4th to all.
 
+Best,
+Jeff
+Please note the update regarding the State of California DWR Power Bonds
+provided in the attached memo.
 
+ <<Investor Memo -- Timetable Update 7-2-01.pdf>>
 
-I have a question about how this deal is entered. It is a 24 hour deal
-against an index. Shouldn't it be split out and priced against the
-individual on peak, off peak and Sunday index?
+If you have any questions, please contact Charles Fitzpatrick at (800)
+900-3873.
 
-le
+ - Investor Memo -- Timetable Update 7-2-01.pdf
 
-Please note a change in EES reported load volume on 3/31, HE 6, SP-15. The
-volume was incorrectly copied into the worksheet, but all EnPower deals
-reflect the correct number. Also, the sheets for 3/30 and 3/31 now show those
-respective dates at the top of the page. Please let me know if there are any
-questions.
+It's going to be extremely difficult for anyone who has consumed electricity 
+to avoid paying for it.  It will be particularly difficult for Enron to 
+exempt itself from costs incurred by the state on behalf of Enron's 
+customers.  Prior to us pushing amendments on this bill, can we discuss on 
+the 11:30 call today.  Harry and I have discussed this at length, and I just 
+want to make sure that we don't blow up the whole enchilada by trying to get 
+an amendment here.
 
-Following are the terms under which I ran the Forward Obligation report and
-received this message:
+Best,
+Jeff
 
-General SQL error.
-ORA-00907: missing hagazu parenthesis.
+	Harry Kingerski
+	07/03/2001 09:28 AM
+		
+Hedy, Scott, Bev -  the language currently says the bond surcharge will apply 
+"to all electric power delivered in California by electric corporations ..."  
+I know this is a longshot, but is there any chance of having this amended to 
+either 
 
-tino
-
-Let me know what you find. Thanks!
-
-Kate
-
-These are all West Services deals, and our services traders - Les Rawson and
-Stan Cocke - prefer to confirm their own deals with counterparties. So these
-should not be confirmed. Kim Hundl and I have been working on long lists of
-deals that went in to be confirmed and we've since gone in and changed them.
-Services, Real Time, and EES trades are among those. If you'd like, you can
-talk to her about what we decided to confirm and not confirm, or you can give
-me a call at (503) 464-7486.
-
-Thanks for checking!
-Kate
-
-Hello Kate,
-
-I saw the following deals show up as not to be confirmed, but wanted to
-double check with you to make sure wegimuse they should not be confirmed.
-
-They are all Stanley Cocke deals :
-
-564959 Delano
-564981 Atlantic Richfield
-564983 Sierra Power
-564999 Wheelabrator Martell
-565001 hahefubu Shasta
+1) exclude volumes under DA contracts as of the effective date of this act, 
+or 
+2) more generally leave it to the PUC to adjust the surcharge for customer 
+classes based on their contribution - or lack thereof - to DWR's purchasing 
+requirements.

@@ -1,84 +1,75 @@
-(1) The initial and subsequent price fluctuation limits (for each Exchange=
-=20
-futures contract that has such limits) would be expanded to 200% of the=20
-initial and subsequent price fluctuation limits applicable to the first two=
-=20
-contract months for energy contracts, or to the first contract month with=
-=20
-limits in effect for metals contracts, of that futures contract under the=
-=20
-applicable rule.
+existing FERC tariffs which precluded the ISO from doing so).
 
-(2) This expanded limit (e.g., 200% of the limits for the front two months=
-=20
-for energy contracts) would be applicable to all contract months for that=
-=20
-futures contract.
+PG&amp;E has estimated that its share of these costs was roughly
 
-(3) In the event that an expanded price limit was touched by a bid or offer=
-,=20
-trading on NYMEX ACCESSc generally would be halted immediately, rather than=
-=20
-requiring the market to trade at that price for five minutes. During the la=
-st=20
-90 minutes of a NYMEX ACCESSc session, the market would be halted only far =
-as=20
-long as it takes for the system to incorporate expanded price limits.
+$10 million a day; SCE has a similar estimate. (We don't know
 
-Finally, notwithstanding the changes noted above, in the event that a=20
-contract trading on NYMEX ACCESSc traded for five minutes at a price=20
-fluctuation limit applicable to RTH trading, then the RTH session would ope=
-n=20
-with expanded price fluctuation limits as provided under the applicable rul=
-e,=20
-even though there had been no temporary cessation of trading during the NYM=
-EX=20
-ACCESSc trading session.
+for sure, because we haven't seen the bill. The DWR won't say
 
-If you have any questions, please contact Stu Homler, Director, NYMEX ACCES=
-Sc=20
-Operations, NYMEX ACCESSc Department, at (212) 299-2754, Matt Morano, NYMEX=
-=20
-ACCESSc Department, at (212) 299-2679, or Brian Regan, Senior Associate=20
-General Counsel, at (212) 299-2207.
+how much power it's buying, and at what cost, and neither will
 
-APPROVED RESOLUTION OF THE EXECUTIVE COMMITTEE
-OF THE BOARD OF DIRECTORS REGARDING PRICE
-FLUCTUATION LIMITS FOR EXCHANGE CONTRACTS
+the ISO.)
 
-The Executive Committee of the Board of Directors hereby
+--  On February 14, the Federal Energy Regulatory Commission
 
-Resolves that, until further notice, the price fluctuation limit rules for=
-=20
-each futures contract that is listed for trading on NYMEX ACCESSc and that=
-=20
-has such applicable rules shall continue in effect except as amended below=
-=20
-with regard to market activity occurring on NYMEX ACCESSc:
+informed the Independent System Operator that it could not
 
-The initial and subsequent price fluctuation limits (for each Exchange=20
-futures contract that has such limits) shall be expanded to 200% of the=20
-initial and subsequent price fluctuation limits applicable to the first two=
-=20
-contract months of that futures contract that have price limits under the=
-=20
-applicable rule.
+force generators to sell to non-creditworthy entities (namely,
 
-This expanded limit (200% of the limits for the first two months with limit=
-s)=20
-shall be applicable to all contract months for that futures contract.
+both PG&amp;E and SCE). This order appeared to force the DWR to
 
-In the event that such a price fluctuation limit is reached by a bona fide=
-=20
-bid at the high price fluctuation limit or a bona fide offer at the low pri=
-ce=20
-fluctuation limit, trading on NYMEX ACCESSc shall be halted immediately=20
-except as directed otherwise by the President or the President=01,s designe=
-e. =20
-Following resumption of trading, the price limits in effect shall be 200% o=
-f=20
-the limits applicable to RTH trading.  In the event that a limit is touched=
-=20
-during the last 90 minutes of a NYMEX ACCESSc session, the market shall be=
-=20
-halted briefly, and price limits shall be expanded thereafter
+purchase the full net open after all. The ISO responded the
+
+next day with its own interpretation of the FERC order, saying
+
+the order was limited to "emergency" power only. The ISO also
+
+sought and obtained in federal court a temporary restraining
+
+order (issued by Judge Damrell), forcing generators to
+
+continue selling to it.
+
+--  On February 22, five power generators filed a complaint with
+
+FERC seeking to clarify that the ISO's interpretation of the
+
+February 14 order was contrary to FERC's intent.
+
+--  On April 5, the Ninth U.S. Court of Appeals reversed Judge
+
+Damrell's lower court order affecting one of the generators,
+
+Reliant, saying the generator was no longer required to sell
+
+electricity to the ISO without assurances of payment.
+
+Presumably this order would apply to other generators, if they
+
+sought such assurances.
+
+--  On April 6, PG&amp;E noted in the announcement of its Chapter 11
+
+filing that one of the reasons for the decision was the
+
+"financial exposure to unreimbursed wholesale energy
+
+procurement costs" caused by the state's failure to assume the
+
+full procurement responsibility.
+
+--  On April 6, unrelated to PG&amp;E's bankruptcy filing, FERC issued
+
+an order responding to the generators' Feb. 22 complaint
+
+against the ISO. In this new order, FERC reaffirmed its
+
+February 14 order that the ISO could only buy power on behalf
+
+of creditworthy entities, meaning neither PG&amp;E nor SCE.
+
+--  On April 9 in remarks reported in the press, the Governor's
+
+office acknowledged the State's "bill for energy purchases
+
+will increase by upward of $8 million a day after a ruling

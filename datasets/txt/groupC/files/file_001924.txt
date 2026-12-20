@@ -1,76 +1,76 @@
-Per my voice mail. you need to insure that the right people in London keep me 
-updated on execution and delivery of the appropriate service agreements to 
-permit the U.K. arranger to act for both ENA and ECT Investments, Inc.
+ARTICLE X.  PERFORMANCE GUARANTEES AND ACCEPTANCE
 
-Also, you need to advise me of new platforms you are seeking as well as 
-CONTACT NAMES and PHONE/FAX numbers.  In that regard,
+  =20
+10.1   Performance Guarantees. Seller guarantees that each Unit will meet t=
+he=20
+Performance Standards for Electrical Output, Efficiency, Water Consumption,=
+=20
+Noise and Emissions as set forth in Section 10.2, when Performance Tests ar=
+e=20
+conducted in accordance with the Performance Test Procedures.
 
-(1)  What is Autex?  You have never mentioned this one to me.
-(2)  I am contacting Instinet but will need the agency agreement which was 
-requested earlier.
-(3)  I am reviewing ITGL/ITG Europe.  (NOTE that Posit in the U.S. has no 
-written arrangement with us)
+10.2  Performance Standards. Each Unit shall meet Performance Standards as=
+=20
+described in this Article and as set forth in the following table below in=
+=20
+order to achieve Acceptance:
 
-Thanks.  Sara
+=092MW Power Plants=092.4MW Power Plants=093.0 MW Power Plants
+Electrical Output, kW=092000 kW=092400 kW=09
+Heat Rate (LVH)=0948%=0948%=09
+Water Consumption=09600 gal/h=09620 gal/h=09
+Sound level=0965 dB(A) at 100 feet=0965 dB(A) at 100 feet=09
+Emissions=09=09=09
+Nox=09<1 ppmv=09<1 ppmv=09
+SOx=09<0.1 ppmv=09<0.1 ppmv=09
+CO=09<20 ppmv=09<20 ppmv=09
+VOC=09<20 ppmv=09<20 ppmv=09
+Particulates=09<100 mg/m3=09<100 mg/m3=09
 
-	John Greene
-	10/05/2000 08:03 AM
-		
-Sara,
+10.2.1   Heat Rate Guarantee.  Seller guarantees that the Heat Rate as=20
+measured for each of the Units=20
+as demonstrated during the Performance Test, shall be __BTU/kWh. In the eve=
+nt=20
+the Heat Rate exceeds the Minimum Heat Rate Guarantee, Seller shall take al=
+l=20
+necessary actions to correct, retest the deficient Unit and cause the=20
+deficient Unit to meet the Minimum Heat Rate Guarantee.  Failure to meet th=
+e=20
+Heat Rate Guarantee shall prevent Acceptance, unless Purchaser explicitly=
+=20
+waives this guarantee in writing. =20
 
-According to Mahesh, the London equity trading agent entity (Enron Investment 
-Services, "EIS") has been established.  Therefore, once the agency agreement 
-language between EIS and ECT Investments has been finalized we should be able 
-to begin trading in London.  Instinet, Autex and ITG/Posit are all very 
-important to our process and, where necessary, we need to get agreements 
-between EIS and the vendors executed as soon as possible.  Who will be our 
-contact in Legal regarding all of these agreements in your absence?
+10.3.2   Electrical Output Guarantee.  Seller guarantees that the Electrica=
+l=20
+Output of each Unit as demonstrated in the  most recent Performance Test=20
+shall be equal or greater than 2000 kW (for a 2.0 MW Unit), 2400 kW (for a=
+=20
+2.4 MW) Unit, and 3000kW (for a 3.0 MW Unit). [Is this a net number?  Where=
+=20
+is it measured?]
+ =20
+10.3.3   Emissions Guarantee. Seller guarantees that the emissions of the=
+=20
+[Unit] for the above listed categories when the [Unit] is operated=20
+[conditions?]
 
-Thanks and regards,
-John  
+10.3.4   Water Consumption Guarantee.=20
 
-I will be on vacation from October 6- 13.  Also, the ENA lawyers will be 
-offsite October 5 and 6.
-Should you need assistance during my absence, please contact my assistant 
-Kaye Ellis at Ext. 35968 who will direct you to a lawyer.
-Thanks.  Sara
+10.3.5 [Sound Guarantee. Seller guarantees that the near field average=20
+A-weighted sound pressure levels of the [Unit?  Facility?] shall not exceed=
+=20
+65dB(a) 9referenced to 20 micropascals) when measured during the Performanc=
+e=20
+Test at one and a half (1.5) meters above the ground level and one (1) mete=
+r=20
+from the surface of the Equipment.]
 
-I'd stick with Anthony.  I didn't think that Prudential was one of our 
-clearing brokers (remember, the letter must come from our clearing broker).  
-Please keep Mike Fowler and Paul Radous informed.  Thanks.  Sara
+10.3.6 Reliability.
 
-	Samantha Boyd@ENRON
-	10/05/2000 09:32 AM
-		
-Sara,
-
-I have Kevin Enright at Prudential Securities, Incorporated and Anthony 
-Capolongo at Morgan Stanley researching the "Prime Broker Letter".  
-
-Samantha M. Boyd
-Sr. Legal Specialist
-	Sara Shackleton@ECT
-	10/03/2000 06:53 PM
-		 
-Paul Radous has requested that we seek a "Prime Broker letter" to send to the 
-CP.
-
-Click on this link to view the document in the Financial Trading Agreements 
-database-->
-
-Mark Taylor
-
-	Scott Sefton
-	10/05/2000 08:26 AM
-		
-Who will be handling the LDC swap in your absence? It might be a good idea to 
-identify that person before you leave and give them a download. Thanks!
-
-I will be on vacation from October 6- 13.  Also, the ENA lawyers will be 
-offsite October 5 and 6.
-Should you need assistance during my absence, please contact my assistant 
-Kaye Ellis at Ext. 35968 who will direct you to a lawyer.
-Thanks.  Sara
-
-	Sara Shackleton
-	10/04/2000 02:11 PM
+10.4    Remedy for Failures to Meet Performance Guarantees.  Except as=20
+specified in Section 10._] the failure to achieve the Performance Guarantee=
+s=20
+by the Acceptance Deadline [to be defined] shall constitute a default under=
+=20
+this Agreement, and Purchaser shall have the remedies specified in Article =
+[].

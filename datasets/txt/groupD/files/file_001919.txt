@@ -1,76 +1,76 @@
-Before - Turbocharged.
-After - Needs a jump-start
+doubt that is necessary now
 
-Before - We agree on everything!
-After - Doesn't she have a mind of her own?
+Cara:
 
-Before - Victoria's Secret.
-After - Fruit of the Loom.
+BuildRoute report is ready for testing now.  Please see version 3.2.3.10 in enpower stage environment.  Two optional check boxes are created as requested: "exclude DART" and "include DART only".  Let me know if it works to your expectation.
 
-Before - Feathers & handcuffs.
-After - Ball and chain.
+Fran
 
-Before - Idol.
-After - Idle.
+Good morning!
+BuildRoute Version 3.2.3.10 is ready for testing.  
+I will try to help if you have any questions, but you will be better off calling Nikolay (713-345-7265) with any questions about this.  Please see Bill's email for all the details I know.
+Thanks so much for your help.  Sorry I am not more so.
+Laura
+713-345-4410
 
-Before - He's lost without me.
-After - Why can't he ask for directions?
+QA's:
 
-Before - When together, time stands still.
-After - This relationship is going nowhere.
+	BuildRoute has been modified to allow the exclusion of DART deals.  Since they are waiting on it, it is difficult to test and Nik has done quite a bit of testing anyway, we promoted it to Stage.  Please contact Fran Chang about testing.  If it goes OK and she wants to, we can put it in as a production break fix.
 
-Before - Croissant and cappuccino.
-After - Bagels and instant coffee.
+Regards,
+Bill x53492
 
-Before - Oysters.
-After - Fishsticks.
+Here you go, if you ever have a spot open for me.
 
-Before - I can hardly believe we found each other.
-After - How the hell did I end up with someone like
-you?
+Cara
 
-Before - Romeo and Juliet.
-After - Bill and Hillary..
+ 
 
-Sara Shackleton
-	Jeff Nogid
-	02/09/2001 10:53 AM
-		 
-Jeff Nogid
-Enron Global Finance
-713-853-4782
+I need to hold off for a couple of weeks.  Sorry :(
 
-"BEFORE and AFTER MARRIAGE"
+c
 
-Before - You take my breath away.
-After - I feel like I'm suffocating.
+Hi Cara,
 
-Before - Twice a night.
-After - Twice a month.
+I hope things are going well for you today and that you had an enjoyable
+Thanksgiving.
 
-Before - She loves the way I take control of a
-Situation.
-After - She called me a controlling, manipulative,
-egomaniac.
+I just wanted to follow up with you regarding your order.  I know you wanted
+the basket with the lightbulb, but I wanted to know if there was anything in
+particular that you wanted added or deleted from the basket.
 
-Before - Ricky & Lucy.
-After - Fred & Ethel.
+Also, I am needing to know when you would like me to deliver these.  You can
+email me addresses and the message for the cards.
 
-Before - Saturday Night Live.
-After - Monday Night Football.
+Thank you for your order.
+I hope you have wonderful Holidays.
+Renee
 
-Before - He makes me feel like a million dollars.
-After - If I had a dime for every stupid thing he's
-done...
+I can't wait, what goodies can I bring?
 
-Before - Don't Stop.
-After - Don't Start.
+We are pretty much wrapped up.
 
-Before - The Sound of Music.
-After - The Sound of Silence.
+Thanks Matt.
 
-Before - Is that all you are eating?
-After - Maybe you should just have a salad, honey.
+ 
 
-Before - Wheel of Fortune.
-After - Jeopardy.
+Cara Semperger
+West Power Scheduling Supervisor
+
+Thanks for your help
+
+SOMETHING IS BROKEN WITH THE NEW RELEASE,
+
+NONE OF OUR LIGHT LOAD DEALS PULL IN!  This is priority,  why would heavy load and 24 hour deals pull in, but not light load deals?
+
+Please see the attached sheet!
+
+We should be seeing 
+
+881015
+880991 at Palo
+
+880745
+880741
+880729
+880746 AT pge system

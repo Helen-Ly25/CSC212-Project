@@ -1,75 +1,75 @@
-Kay
+Does anyone have permission to access your Email/Calendar?  No
+    If yes, who? =20
 
-Kay Mann
-12/07/2000 11:36 PM
+Are you responsible for updating anyone else's address book?  No
+    If yes, who? =20
 
- - 7V601!2.DOC
+Is anyone else responsible for updating your address book?  No
+    If yes, who? =20
 
-Kay Mann
-12/07/2000 11:26 PM
+Do you have access to a shared calendar?  No
+    If yes, which shared calendar? =20
 
-Good morning!
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)?  No
+    If yes, please list here: =20
 
-I was wondering if Michael has settled down, or if he is having troubles 
-attending.  
+Please list all Notes databases applications that you currently use: =20
 
-Thanks,
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
 
-Kay
+Will you be out of the office in the near future for vacation, leave, etc? =
+ No
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
 
-Today I'm going my GE's offices, so I'll be in late.
+Charlie:  We made a request to MHI last week and with this memo, I will follow up with Frank Hosak to make sure that it is on the items to be discussed this coming Wednesday.
 
-If the deals I'm working on permit (3 are supposed to close next week), I 
-would like to take as much time as possible off the week of and after 
-Christmas.  I won't take off all that time.
+Frank:  Would you please make sure that we have this item on the Agenda and tell them we are expecting an answer.
 
-Thanks,
+thanks, bill fox 
 
-Kay
+   
 
-I'm out of the office until around 1000 cst, but I'll call.  In the 
-meanwhile, please have the draft revised to reflect this payment arrangement.
+Bill,
 
-This stuff is going fast and furious, and an executed ESA contract will be 
-required for ESA closing their financing on the 13th.  That's why it is first 
-in line.  We will need to start on a facility agreement for a project known 
-as the Fountain Valley project (aka PSCO).  Also, I'm going to try to get ABB 
-focused on doing their facility agreements.
+I understand that you are the contact person for MHI concerning the ash spec for the 501F turbine being used on the Ft. Pierce project.  I have been working with Matt Tezyk to finalize all issues concerning this fuel oil spec. Please let me know as soon as possible what the MHI response is regarding the inability to get 0% ash fuel oil.   We are trying to get closure on this issue so we can order the fuel oil to replace that which we caused FPUA to burn to begin construction on the site.
 
-I've asked the commercial team to prepare an update spread sheet for the 
-turbines to confirm the payment terms.  I hope to have it this am.
+Thanks!
 
-What is your direct line?
+Charlie Weldon
 
-Kay
+<Embedded StdOleLink>
 
-Could you call me.  This is the first I've heard of the 25% of Change
-Order 3 being added to the January payment.  That is NOT reflected in
-the last draft that was sent out.  I had included all of Change Order 3
-into the January payment.  The only deal that I was aware of where ENA
-was doing the 75/25 split was the CA Energy Agreements. 
+One G2 was 10.5.  Other was ~9.5.  G3's were 7.5 ish, maybe 8.  I thought it was a pretty good deer.  He would have been really good next year but we've let so many go like that not to ever see them again... , I'm really glad he got this one to break his 7 year drought.  This was his 8th season.
 
-The first facility agreement which needs to be finished is the ESA
-Facility
-Agreement.  Peter and/or Chris, could you please send/re-send the most
-recent version with a email stating any open issues, copying everyone on
-this email.  We need to get this one ready to sign tomorrow, if at all
-possible.
+That is not a bad buck at all.  Do you know  what the lenth of the G2's and G3's are???  They look pretty  descent.
 
-My understanding of the commercial deal is that the scope should include
-change order #3, with 75% of the value of change order #3 payable on or
-before Dec. 27, 2000, and 25% of change order #3 being added to the
-January, 2000 payment.
+Bill,
 
-Kent/Lee, sorry I didn't mention this in our phone call this afternoon.
-That's what happens when I'm not working from my list.
+I understand that you are the contact person for MHI concerning the ash spec for the 501F turbine being used on the Ft. Pierce project.  I have been working with Matt Tezyk to finalize all issues concerning this fuel oil spec. Please let me know as soon as possible what the MHI response is regarding the inability to get 0% ash fuel oil.   We are trying to get closure on this issue so we can order the fuel oil to replace that which we caused FPUA to burn to begin construction on the site.
 
-Thanks,
+Thanks!
 
-Kay
+Charlie Weldon
 
-Hi Rebecca,
+Hi Jay,
 
-Is email from around 400 yesterday the final version of the payment schedule 
-for the LM's?  I need to get the facility agreements organized, and that 
-information is obviously important.
+Please find the attached file. It has two more tabs for the two regressions, one replacing the holes in the data(reg-wo-hole) and one with manipulation in the holes of the data (Regression-w-hole). Both the regressions suggest similar results. The graph shows regression output. We might want to try only the winter data if that is what you are looking for. Or, we may also put the restriction on the regression that the gas consumption cannot go down beyond 5000 (to take care of negative estimates).
+
+Let me know what you think and I would be happy to do the further analyses.
+
+Thanks 
+
+Could you please run regression analysis on some data in this worksheet.  The two data arrays are on the "Daily" tab in column C and on the "Temperature" tab in column F.
+
+Thank you,
+
+Jay Reitmeyer
+33536
+
+ << File: daily usage values2.xls >> 
+
+Doug,
+
+This note is just to confirm my voicemail message this morning  indicating that the charges for the Fuel Oil sample check for vanadium should be charged to Co# 0413, RC # 106230.  According to the spec sheet I have, the ASTM method for vanadium is D3605 and the units of measurement are ppm (wt).

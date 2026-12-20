@@ -1,75 +1,78 @@
-My hunch is that while they may get some healthy interest in capacity purchases, the bids will likely be shorter-term plays on the current congestion differential between CT and Long Island, and that they probably will not get a whole lot of long-term purchase bids to support raising project debt.  As such, I was thinking we might offer them a proposal something like the following:
+I don't know if I sent you guys this small humble list of things the baby will need.  Its down below with blue web links.
 
-Enron injects some level of debt or mezzanine funding to enable the project to lever up 
-In return, Enron receives either or both of: (1) series of options to acquire firm (physical or financial) capacity rights on the line for multiple periods of, say, 5 years each; or (2) option to acquire an equity position in the line 
-The options on the line could be made more valuable if we locked in optionality to develop new CCGT generation at or near Norwalk Harbor, thereby having the ability to deliver CC economics into the Long Island market  (I was speaking to CMEEC, and they indicate they have a site in the Norwalk area they want to develop)
+Chris,
+We will DEFINITELY pass the word and be sure to tell  anyone that calls
+wondering what the BABY will need.  And of course we will try and get you a
+little something from your baby wish list too.
 
-What do you all think of this concept?   Do we have a desire to enter into a long-term purchase or option position on rights to the line?
+I can just see the baby now....sitting on HIS Harley, watching HIS big
+screen TV, daydreaming about the lake and HIS blue wave boat, while
+wondering which one of HIS cars Mommie will be "borrowing" when she picks
+him up from day care...or maybe he has visions of Nanny Terri Hatcher or
+Nanny Natilie Imbruglia driving him in one of HIS cars.
 
-Let's chat this up so we can determine what, if anything, we would like to submit to them on the 10th of August.  Please call either me or Dan to discuss.
+Scottie
 
-Thanks
+Necessary items for the baby are down below with blue web links.
 
-John
+Chris,
+We will DEFINITELY pass the word and be sure to tell  anyone that calls
+wondering what the BABY will need.  And of course we will try and get you a
+little something from your baby wish list too.
 
-Your welcome.  My wife's uncle died of Luekemia approx 2 months ago.
+I can just see the baby now....sitting on HIS Harley, watching HIS big
+screen TV, daydreaming about the lake and HIS blue wave boat, while
+wondering which one of HIS cars Mommie will be "borrowing" when she picks
+him up from day care...or maybe he has visions of Nanny Terri Hatcher or
+Nanny Natilie Imbruglia driving him in one of HIS cars.
 
-Thanks very much Kevin. I appreciate the support, and those who are affecte=
-d by the disease appreciate it tons more.
-=20
-John
-=20
+Scottie
 
-I'm good for $50.   You can collect next time you are in Houston.
-
-Dear Colleagues:
-=20
-This fall, I will be running in the Portland Maine Marathon to raise funds =
-and awareness for Leukemia research and support for affected patients and t=
-heir families.   Any contributions you are able to make to this worthy caus=
-e are much appreciated.   Please see attached for additional details.  Than=
-k you very much in advance for your generous support.
-=20
-Best regards
-John
-=20
-
-How are we precluded from extending our current contract.   I never agreed to that.  That's BS.
-
-Yes it would, but timing is a bit off.  This transmission project is not due to come on line until May 2004, which is after the end of our SOS obligation to them (unless of course we extend it - which by the way we are precluded from pursuing while Ader et al try and work UI on retail)
-
-I like your approach.   Would the Norfolk location fill the UI short as well so we could potentially get a double benefit?
-
-Dan Staines and I met with NU's Transmission Business Unit yesterday to discuss their proposed transmission project connecting CT and Long Island.  In a nutshell, here are the details on the project (Dan can speak to greater technical details):
-
-Run from Norwalk Harbor (CT) to Oyster Bay area of Long Island (Shore Rd substation) 
-Minimum capacity of 330 MW;  are considering approximate doubling of the capacity 
-Will be HVDC line, thereby facilitating flows in either direction and flexible scheduling 
-They have started siting process (formal filing to be made this fall) and have commitments from key vendors (production slots secured, etc.) 
-In order for the line to be workable, one of two things needs to happen:  (1) tansmission into the Southwest CT area needs to be beefed up; or (2) new generation needs to be placed at Norwalk Harbor.  As such, NU has proposed upgrades to the transmission system into Southweast CT (they are confident these upgrades can be accomplished without too much difficulty;  Dan believes it will be difficult)
-
-They are planning on holding an "open season" for the transmission capacity (much as gas pipelines do), and are looking to get proposals by Aug 10, 2001.   In addition to basic fixed MW block purchase bids for a term of the bidder's preference (e.g., 100 MW for 5 years), they are interested in seeing alternative creative proposals.  The main objective of the open season is to secure sufficient transmission capacity sales contracts to get this project financed and built.
- 
-My hunch is that while they may get some healthy interest in capacity purchases, the bids will likely be shorter-term plays on the current congestion differential between CT and Long Island, and that they probably will not get a whole lot of long-term purchase bids to support raising project debt.  As such, I was thinking we might offer them a proposal something like the following:
-
-Enron injects some level of debt or mezzanine funding to enable the project to lever up 
-In return, Enron receives either or both of: (1) series of options to acquire firm (physical or financial) capacity rights on the line for multiple periods of, say, 5 years each; or (2) option to acquire an equity position in the line 
-The options on the line could be made more valuable if we locked in optionality to develop new CCGT generation at or near Norwalk Harbor, thereby having the ability to deliver CC economics into the Long Island market  (I was speaking to CMEEC, and they indicate they have a site in the Norwalk area they want to develop)
-
-What do you all think of this concept?   Do we have a desire to enter into a long-term purchase or option position on rights to the line?
-
-Let's chat this up so we can determine what, if anything, we would like to submit to them on the 10th of August.  Please call either me or Dan to discuss.
+Sempra needs to get a copy of the court order authorizing ENA to enter into GISB's and transactions.  Does such a thing exist that we can send to Sempra?
 
 Thanks
 
-John
+At this point, just send everything to me and I'll work with our legal department.
 
-Through separate desktop.
+Chris:
 
-We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+There are some issues with the attached form - who do I send revisions to?
+In addition, our legal department needs to get a copy of the court order
+authorizing ENA to enter into GISBs and transactions - who do contact
+regarding this issue?
 
-We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+Regards - Michael McCall
 
-1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
-or
-2) By opening the Stack Manager directly from your "native" desktop.
+These days, its easier for our legal department to draft or approve a new
+GISB than to find any of the existing documents.  The attached document is
+If your legal department approves, please print 2 originals, fill in the
+Sempra information, sign it, and send it to me.
+
+Thanks
+
+Chris L. Germany
+Manager, Gas Trading
+Phone 713-853-4743
+Fax  713-646-3059
+
+Address:	Attn:  Chris Germany  ECS 04444
+		1400 Smith St
+		Houston, TX 77002
+
+>  -----Original Message-----
+Reading, disclosure, discussion, dissemination, distribution or copying of this information by anyone other than the intended recipient or his or her employees or agents is strictly prohibited.  If you have received this communication in error, please immediately notify us and delete the original material from your computer."
+
+Sempra Energy Trading Corp. (SET) is not the same company as SDG&E or SoCalGas, the utilities owned by SET's parent company.  SET is not regulated by the California Public Utilities Commission and you do not have to buy SET's products and services to continue to receive quality regulated service from the utilities."
+
+Could you get me the Inside Ferc file for June 2002 please?
+
+Thanks
+
+At this point, just send everything to me and I'll work with our legal department.
+
+Chris:
+
+There are some issues with the attached form - who do I send revisions to?
+In addition, our legal department needs to get a copy of the court order
+authorizing ENA to enter into GISBs and transactions - who do contact
+regarding this issue?

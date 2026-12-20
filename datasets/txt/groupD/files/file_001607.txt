@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>929</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 10:00:00 AM-04/04/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>EOL Biz</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Genia
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>930</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 11:00:00 AM-04/04/2000 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>March summary</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Please forward to person who is looking at Midam
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>931</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 12:00:00 PM-04/04/2000 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Puget</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Thanks
+e
+	Christi L Nicolay
+	12/05/2000 04:06 PM
+		 
+See attachment.  Is that something that you need to see?
+Please see attached.
+
+ - ER01-522.1
+
+Please review and forward comments to me early Thursday morning so we can 
+distribute along with a copy of my explanatory memo.  I will forward a 
+redraft of the memo to you for final review prior to distributing to John L 
+and Dave D.
+Thanks
+
+Janice
+
+Here is another Tolling that Stuart did and reviewed when we were thinking of 
+taking back a PPA (in this case we were supplying gas and taking electricity, 
+so your deal does not have the same perspective) when we sold the plants - 
+this deal never happened and was very convoluted because of lease accounting 
+issues. Anyway it may be helpful on your toll.
+	Stuart Zisman
+	05/11/2000 06:10 PM
+		 
+Attached is a draft of a PPA/Tolling Agreement that we were negotiating last 
+year in connection with the potential disposition of our 99 Peaking Assets.  
+I believe you have seen this one before (in fact, I my memory serves my 
+correctly you provided significant input).  I hope this is helpful.
+
+Stuart
+
+Attached is TVA language, to which I made a few changes.  Concept is fine, 
+but before we start using and drop in confirm I will need to see the rest of 
+a draft confirm that we use with TVA.
+
+Any way you think Andrew might like power trading?  His resume looks strong.  
+
+Thanks for resending message.  I look forward to playing later in December
+
+Yeah  - go ahead and see if he wants a challenging position in a rewarding 
+place.
+Thanks
+
+absolutely.  see you on sat around 530.
+
+ps - wildfires not just there - I've heard as well over here.  
+Congratulations
+
+I'm not sure about Sat - Grant has been trying to get a sitter - he called 
+Lynne and Cecilia.  Are you going?
+
+Hi
+
+Thanks for the good news - It pleases me to know end to be creating EEI 
+babies throughout the world - bandwidth is also using it. Hooray
+Brenda should have sent a presentation I did that summarizes EEI - Hope its 
+helpful;avoid the DISASTER - it only applies in the US.
+Also, Andy's article may be helpful.
+
+Have a great weekend.
+
+	"Liz O'Sullivan" <LOSULLIVAN@isda.org>
+	11/27/2000 02:49 PM
+		 
+Elizabeth:
+
+ISDA is holding an Energy conference on March 6th, 2001 at The Four Seasons
+Hotel in Houston.  We would be delighted to have you speak again on the same
+issues you discussed at our North American Energy and Developing Products
+Committee meeting last October at The Regency Hyatt.

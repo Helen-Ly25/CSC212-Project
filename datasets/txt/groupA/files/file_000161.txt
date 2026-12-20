@@ -1,75 +1,75 @@
-http://www.flashyourrack.com/flash.cgi?user=amber69
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-******************************************************************
-This email and any files transmitted with it from the ElPaso 
-Corporation are confidential and intended solely for the 
-use of the individual or entity to whom they are addressed. 
-If you have received this email in error please notify the 
-sender.
-******************************************************************
+schedule 30 min to sit down with me either mon or tues after 430.  if you want to get info, sending out an email survey is not the right way.  much easier to respond to a question in voice rather than typing it out.  
 
-Did he ever have any taste?
+<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
+Hello Mr. Arnold,
 
-It seems Mr. Lattin has little taste.
+Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
+none of my teammates are available to meet with you today.  Would you please
+review our questionnaire and reply back to me with your comments about the
+questionnaire and answers to any questions that apply to your work.
 
->
-> Three Choices
->
-> A guy tells his wife that she has three choices.  She can either go
-hunting
-> with him, give him a blowjob, or he can butt fuck her.
->
-> The wife says, "I don't want to go hunting because its too cold out, and
-I've
-> never been butt fucked before, so I think I'll go with the blowjob."
->
-> So she's down there doing her thing and suddenly she says, "Your dick
-tastes
-> like shit!"
->
-> The guy says, "Yeah, the dog didn't want to go hunting either."
+We will follow up with you later this week if we have questions.  Thank you
+for your help.
 
-******************************************************************
-This email and any files transmitted with it from the ElPaso 
-Corporation are confidential and intended solely for the 
-use of the individual or entity to whom they are addressed. 
-If you have received this email in error please notify the 
-sender.
-******************************************************************
+Charles Womack
+2002 Rice MBA Candidate
+281-413-8147
+cwomack@rice.edu
 
- 
-Slow browser may need to wait 15 seconds for your email to appear, then scroll to view. mailto:leave-enerfaxdaily-799289M@relay.netatlantic.com to unsubscribe enerfaxdaily as: mwhitt@ect.enron.com forward to web@enerfax.com 
-If your email does not support this web version, please subscribe to the free text version by writing subscribe@enerfax.com <mailto:subscribe@enerfax.com> Please visit our website to view today's gas and power prices and news by clicking <http://www.enerfax.com>
- 
-If you received this in error or no longer wish to subscribe click this link mailto:leave-enerfaxdaily-799289M@relay.netatlantic.com or forward to web@enerfax.com 
+ - Questionnaire.doc 
 
-The graduate has to buy drinks for all of her unemployed friends!
+										probability   *	payout	=
+1 heads									.5		0	= 0
+   tails		2 heads 							.25		1 	= .25
+		    tails		3 heads					.125		2	= .25	
+				   tails		4 heads			.0625		4	= .25	
+						   tails		5 heads	.03125		8	= .25
 
-I'm done!!  I'm all done!!  Remember when I left you guys a message after 
-having my eyes done?  Well this is the same feeling.  It's just so great, I 
-had to share it with all of you.  It's a tremendous feeling.  I can't stop 
-smiling.  Thanks for all your help on my many little projects for school.
+which game is that?
 
-Talk to you guys later.  Take care,
+Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 *
+8+....
+                   = 0        +.25       +.25      +.25      +.25      +...
+                   = infinity
 
-Jess
+Please respond to <epao@mba2002.hbs.edu>
 
-please download and make a backup copy.
+rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads you get after the first you double your
+money.  So if you flip heads 3 times and then tails, you get $4.  What's
+you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
+what you charge me play against you?)
 
- 
+eat my shorts
 
-Ireached Barry yeaterday at 011-529-848-7400  Rm.1607.
+3:1 and your on
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-Are you sure your info is correct?
+the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    that's all the juice i'll pay.
 
-fyi
+Most import  - the wager - I will take the over on May NG (4.95). 2:1 is okay--- $5 per penny okay? 
 
-Yes
+Agree - Products
+Rally is not different for products. 92% of heating oil is made ondemand  (storage is not as important as in nat gas) Heat will get ugly this October and then give it up (unless we have 7 blizzzards in the Northeast very early). 
+SOme things to consider :
+1- in the next 3-4 weeks we will finish the very heavy maintenance season and be in full blown gasoline season.
+- yields will be preferentially shifted for HU
+3- nobody will pay any attention to HO
+2-HO will have incremental demand due to utlity switching and will quietly build slower than last year 
+4- therefore by September everyone will freak out
+5- After the OCtober contract expires (HO) , everyone will realize (similar to NG) that the world will not end.
 
-did you send this to Louise and John L?
+Where does this get us:
+1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind will have been taken out of HU sails - plus you can do it month avg--therefore less noise)
+2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng puts nov-jan
 
-You can reach Barry at the Westin Regina Resort at (998) 848-7400 in room 1907.
-
-Please fax this to the fax number I provided last week.
-
-Mr. Whitt:
+Ng-Disagree:
+I think prices stay high through June. The big drop off come some where in July 15 to Aug 15 and downhill from there. (Looks like 1998)

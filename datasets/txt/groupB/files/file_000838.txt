@@ -1,74 +1,82 @@
-Please pick up T-Shirts from Dennis Lee   EB3982   ext. 31715
+The Research Group offered  several one-day seminars on real options
+and applications to the energy industry. We still have a few binders with
+the presentation materials available if you are interested.
+We plan to repeat the seminar sometimes in the fall.
+The first part of the seminar (about 4 hours in the morning) covers general 
+concept of real options
+and their applicability to the energy business.
+The second, more technical afternoon session, covers stochastic processes used
+to model price uncertainty in the energy markets and specific case
+studies (valuation of natural gas storage facilities and of peaking gas-fired 
+power plants).
 
-We appreciate your support especially during these uncertain times.
+The real options approach has been developed specifically to address the 
+problem of making
+investment decisions under uncertainty. Nobody in this field claims that this 
+is a
+perfect tool, but it represents a significant progress compared to other 
+techniques developed
+earlier.
 
-Thank You In Advance
-Celestine Hollan
-chollan@enron.com <mailto:chollan@enron.com>
-713-853-3863
+Discounted cash flow analysis that tries to incorporate uncertainty through
+analysis of several, in most cases, arbitrary scenarios (most likely, 
+optimistic,
+pessimistic). These scenarios don't identify explicitly the risk drivers
+and don't specify the future proactive management decisions.
 
->
->  Afghanistan's Fall TV Line-up
->
->
->  MONDAYS: 8:00 - "Husseinfeld" 8:30 - "Mad About Everything" 9:00 -
-> "Suddenly Sanctions" 9:30 - "The Brian Benben Bin Laden Show" 10:00 -
-> "Allah McBeal"
->  TUESDAYS: 8:00 - "Wheel of Terror and Fortune" 8:30 - "The Price is
-> Right If Usama Says Its Right" 9:00 - "Children Are Forbidden From Saying
-> The Darndest Things" 9:30 - "Afganistans Wackiest Public Execution
-Bloopers"
-> 10:00 - "Buffy The Yankee Imperialist Dog Slayer"
->  WEDNESDAYS: 8:00 - "U.S. Military Secrets Revealed" 8:30 - "When
-> Northern Alliance Attack" 9:00 - "Two Guys, a Girl, and a Pita Bread"
-9:30 -
-> "Just Shoot Everyone" 10:00 - "Veilwatch"
-> THURSDAYS: 8:00 - "Matima Loves Chachi" 8:30 - "M*U*S*T*A*S*H"
-> 9:00 -"Veronicas Closet Full of Long, Black, Shapeless Dresses and Veils"
-> 9:30 -"My Two Baghdads" 10:00 - "Diagnosis: Heresy"
-> FRIDAYS: 8:00 - "Judge Laden" 8:30 - "Funniest Super 8 Home Movies"
-> 9:00-"Captured Northern Alliance Rebels Say the Darndest Things" 9:30 -
-> "Achmeds Creek" 10:00 - "No-witness News"
->
->
+The real, option approach is very powerful because it allows to (1) capture
+uncertainty in an explicit way and  (2) to design investment projects that
+allow to exploit future positive developments and reduce future exposures to 
+downside risk.
+This approach allows also create a link between investment decisions and 
+future
+operational decisions. Forward-looking investment decisions create options 
+that are exercised
+in the future through active management of a project.
 
-well - the gentleman's package seems a little excessive since it has a manicure and a haircut thrown in.  It looks like if we do the massage and facial only - it would be about $150 total.  The phone number is 713-685-6718.
+The real options technology relies heavily on advanced statistical tools to 
+come
+up with the representation of future possible states of the world. The real 
+challenge is
+to use these tools in a sensible way. I have seen in my career (almost 30 
+years
+of applying mathematical tools to business and economic problems) many quants 
+armed with 
+powerful computers who reminded me of monkeys armed with hammers. The 
+challenge is not
+to run mechanically  thousands of simulations based on arbitrary assumptions
+but to translate in a  creative   way the insights of people who understand 
+specific  businesses
+into parsimonious quantitative models. It is especially critical to 
+stress-test the assumptions
+of any model and to ask the question if the outcome of a model depends 
+critically on any set of assumptions.
+If this is the case one should use common sense to examine the underlying 
+assumptions.
+I remember that in the early eighties quite a few models simulated the 
+dynamics of oil prices,
+but all the stochastic scenarios represented fluctuations around a very 
+optimistic  upward trend.
+One would have been better off stepping back and asking a simple question 
+what Economics 101
+teaches about cartels and the dynamics of supply and demand.
 
-i dont know him but he's legit - just looked him up.  what job are they calling about?
+   
 
-i just got a call from an enron recruiter.  paul weinberger, you know this guy?
+Good news!  There is already a question waiting for your July 12 eSpeak 
+session.  I have pasted it below, although you don't have to respond until 
+the actual event.  Don't forget to send a bulleted list of discussion topics 
+if you would still like us to advertise the event on the elevator screens.
 
-  _____  
+Thanks.
 
-Get your FREE download of MSN Explorer at http://explorer.msn.com <http://go.msn.com/bql/hmtag_itl_EN.asp>
+- er
 
- 
- 
-
-Redneck Medical Terms
-  	
-Benign -What you be after you be eight
-
-Artery -The study of paintings
-
-Bacteria -Back door to cafeteria
-
-Barium -What doctors do when patients die
-
-Cesarean Section -A neighborhood in Rome
-
-Catscan -Searching for kitty
-
-Cauterize -Made eye contact with her
-
-Colic -A sheep dog
-
-Coma -A punctuation mark
-
-D&C -Where Washington is
-
-Dilate -To live long
-
-Enema -Not a friend
-
-Fester -Quicker than someone else
+submitted by breineck
+I was doing some reading about the application of real options in the 
+evaluation of non-financial assets. Would you recommend any texts or articles 
+for a 
+more in-depth study of this area? Is quantification of risk or uncertainty 
+the major challenge in using this concept? Can statistical tools be used with 
+this to do 
+a sort of sensitivity analysis?

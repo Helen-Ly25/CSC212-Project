@@ -1,75 +1,87 @@
-Berti
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>608</OMNICalendarEntryID>
+        <OMNICreatedDate>1/23/2001 4:39:45 PM</OMNICreatedDate>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Traders Roundtable Mtg. w/Shankman rm 3321</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>07/10/2001 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>07/10/2001 04:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>07/10/2001 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/10/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIOrgEntityNumber>24</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>07/10/2001 04:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNI$NoPurge>01/23/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-where are you right now?  i am in london.  are you around?
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>609</OMNICalendarEntryID>
+        <OMNICreatedDate>1/9/2001 7:58:33 AM</OMNICreatedDate>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>07/11/2001 03:45:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>07/11/2001 03:45:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>07/11/2001 03:45:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/11/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIOrgEntityNumber>25</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>07/11/2001 03:45:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Greg:
-
-I will be in Houston next Wed/Thu 13-14 Jun.  Any chance we could get 
-together to discuss life, Enron, and associated concepts?  Let me know what 
-times would suit.
-
-Many thanks,
-
-Stu
-
-you should look into this.  not that there are necessarily violations, but 
-there have to at least be questions.  i used to get a curve report that 
-showed curve graphs on a volume bar chart.  have you looked at anything like 
-that lately?  you can find problems with a pretty quick scan.
-
-This person hasn't found a violation in a year.  I find that hard to believe.
-
-this announcement has not gone out for that reason.  we have had a number of 
-discussions about it since this was drafted and there seems to be some 
-concern about it being inside one of the business units since it is supposed 
-to handle investments across the company and would be bringing the EBS assets 
-with it.  your suggestion that it might report to andy has some merit, but 
-there may be other options.  what would you think if we established an 
-investment committee consisting of me, rice, and delainey and made garland 
-responsible to that group.  we would have all of the relevent business units 
-represented and the p&l would ultimately be allocated to the one in which the 
-investment originated.  do you think that would work?  it might go a long way 
-to satisfying all constituents.
-
-I Shouldn't Kevin report into the OTC for wholesale as we discussed?  Mark 
-This has been reviewed by HR and Gene Humphrey.  Please respond with any 
-comments.  It is intended to go out on Tuesday at noon.  I will have the 
-reorg group meeting Tuesday morning.
-
-KG
-
-Announcing the Formation of One Corporate Equity Investing Unit
-
-To better develop and manage equity investment opportunities related to our 
-core businesses, Enron has formed one corporate equity investment unit.  This 
-new unit, Enron Principal Investments, will combine the existing investment 
-units of ENA, EBS and Enron Investment Partners.  Additionally, the Enron 
-Wholesale Restructuring Group will also become part of Enron Principal 
-Investments.  The strategy of Enron Principal Investments will be to work 
-with the all the business units of Enron to identify, execute, and manage 
-equity investments, which leverage the Enron's unique and proprietary 
-knowledge.   These investments may be in the form of venture capital, LBO's, 
-traditional private equity and distressed debt positions.   
-
-Kevin Garland will serve as Managing Director of Enron Principal Investments, 
-overseeing all of its activities.  Gene Humphrey, Michael Miller, Richard 
-Lydecker, and their groups, will join Kevin and his group to form this new 
-investments unit.
-
-This new investment unit will report to Greg Whalley, in his capacity as an 
-Enron Policy Committee member.  Please join me in congratulating and 
-supporting Kevin, Gene, Michael, Richard and the other members of this group 
-in this effort.
-
-Jeff Skilling
-
-i have a question on my p&l.  how did the hedge book make money on change in 
-price when it was long and the market went down?
-
-I am sorry that I have not talked to Andrew, though I have called twice.  As 
-I'm sure you know, lately I have been a little distracted.  I'll try to 
-contact him next week.
-
-Greg
-
-----Original Message-----
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>610</OMNICalendarEntryID>
+        <OMNICreatedDate>1/11/2001 6:55:36 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNICalendarDateTime>07/12/2001 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDateTime>07/12/2001 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/12/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

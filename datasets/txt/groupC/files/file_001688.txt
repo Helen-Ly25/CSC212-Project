@@ -1,78 +1,76 @@
-- Houston Astros News.htm
-
-Acknowledgments of General Electric Company
-
-General Electric Company (=01&GE=018) hereby:
-
-  (a) acknowledges that the assignment by DevCo to LLC and quitclaim by ENA=
+2. Consent =01* Enron should, however, obtain the prior consent of certai=
+n=20
+types of Reference Entities before including them in the list of Reference=
 =20
-to LLC of all of the Assigned Rights is permitted under Section 22.2(a)(vi)=
+Entities.
+
+? In particular, consent should be obtained from any Reference Entities wit=
+h=20
+which Enron has a significant trading relationship that includes advice or=
 =20
-of each of the Assigned Contracts and furthermore, agrees to such assignmen=
+other services that could result in Enron being considered a fiduciary of t=
+he=20
+Reference Entity or that could otherwise give rise to common law duties tha=
 t=20
-as contemplated by this Agreement; and
+could be violated if the Reference Entity does not consent to the arrangeme=
+nt.
 
-  (b) acknowledges that, as of the Effective Time and pursuant to Section=
+? Enron need not seek consent from those large and sophisticated=20
+counterparties to which Enron merely provides prices and with which Enron=
 =20
-22.2(b) of each of the Assigned Contracts, (i) all references to the=20
-Purchaser or the Agent in each of the Assigned Contracts shall be deemed to=
+trades on an exclusively arms=01, length basis with no advisory or similar=
 =20
-be references to LLC, (ii) the Assigned Contracts and the Assigned Rights=
+services being provided and with no fiduciary obligations.
+
+? Where consent is sought, Enron should include a request that the Referenc=
+e=20
+Entity acknowledge its receipt of the letter and its consent to being=20
+included in the list of Reference Entities.  If a Reference Entity fails or=
 =20
-(which include, for the avoidance of doubt and without limitation, any and=
+refuses to execute the letter, Enron will need to make a determination, on =
+a=20
+case-by-case basis, as to whether it is comfortable including that entity o=
+n=20
+the list of Reference Entities.  However, it should be recognized that, by=
 =20
-all associated warranties in connection therewith) and Assumed Obligations=
+requesting consent, Enron may be limiting its ability to treat an entity as=
+ a=20
+Reference Entity in the absence of consent.
+
+3. Chinese Wall =01* We understand that it will not be feasible to construc=
+t a=20
+complete =01&Chinese Wall=018 between the operations related to the Product=
+ and=20
+Enron=01,s other trading activities.  This is due primarily to the fact tha=
+t=20
+activities related to the Product will utilize the same credit function as=
 =20
-shall be binding upon and shall inure to the benefit of LLC, (iii) each of=
+Enron=01,s other trading activities.  However, Enron should implement a mod=
+ified=20
+Chinese Wall between the trading operations.  This approach would enhance=
 =20
-DevCo and ENA shall be irrevocably relieved of and forever discharged of an=
-d=20
-from all liability  under the Assigned Contracts, and (iv) GE shall look on=
-ly=20
-to LLC for the performance of the Assumed Obligations assigned pursuant to=
+Enron=01,s ability to defend successfully against any claims of impropriety=
+ or=20
+breach of duty by facilitating Enron=01,s ability to demonstrate that=20
+information had not been shared by other traders with those trading the=20
+Product. This could be accomplished through a number of procedures.
+
+? First, Enron should maintain the maximum possible degree of physical=20
+separation between personnel responsible for pricing and trading the Produc=
+t,=20
+on the one hand, and Enron=01,s other trading activities, on the other hand=
+. =20
+Even if personnel involved in the Product are located on the same floor as=
 =20
-this Agreement.
+other traders, it would be prudent to place them in a separate area of the=
+=20
+floor set off by partitions or similar features.
 
-"paulhastings.com" made the following annotations on 04/04/01 06:27:38
-We have changed our e-mail address.  Our new domain name is
-paulhastings.com.  In most cases, our address is composed of
-conventional first name and last name plus @paulhastings.com.  Here are
-two examples: janesmith@paulhastings.com and danjones@paulhastings.com.
-If you have any questions, please contact us at noc@paulhastings.com.
-
-==============================================================================
-"The information transmitted is intended only for the person or entity
-to which it is addressed and may contain confidential and/or privileged
-material. Any review, retransmission, dissemination or other use of, or
-taking of any action in reliance upon, this information by persons or
-entities other than the intended recipient is prohibited. If you
-received this in error, please contact the sender and delete the
-material from all computers."
-
-==============================================================================
-
-Attached is revised  llc agreement, marked to show changes.? Please feel free 
-to call me with  any questions.
-?
-Suzanne
-Paul, Hastings,  Janofsky & Walker, LLP
-(203)  961-7432
- - Salmon Energy LLC Agreement_vRED.DOC
-
-Hi Bobby,
-
-Ok, here's another detail:  what's your web address?
-
-Maybe Annie and Katie can come for a visit when things settle down.  I know 
-Michael would be delighted. We could take them to the Pink House, if they 
-preferred. Neil and I have talked about wanting them to visit for awhile.
-
-I realize there are lots of detail to attend to in the next several weeks.  
-If there's anything I can do, please let me know.
-
-You and your family stay in our thoughts and prayers. I can't imagine what 
-you, your dad and sister must be going through. I can relate to Katie and 
-Annie, though, as the loss of each of my grandparents caused me a lot of 
-sadness. I know they were close to your mom, and spent a lot of time with 
-her.  What a wonderful gift of memories they must have, and what joy they 
-must have brought to her life.
+? Second, procedures should be developed to prohibit the flow of informatio=
+n=20
+between Product traders and other traders if such information is material t=
+o=20
+the creditworthiness of trading counterparties and is not in the public=20
+domain.  In addition, all trading personnel should be instructed with respe=
+ct=20
+to the procedures through training programs.

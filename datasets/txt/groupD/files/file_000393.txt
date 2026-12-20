@@ -1,80 +1,74 @@
-Tanya:  This is the master referred to in my vm.  Thanks.  Sara
-	Sara Shackleton
-	10/02/2000 08:29 AM
-		 
-Don't know if I have the name spelled correctly but I received a call 
-requesting an ISDA Master (for Pushkar Shahi) for trading rate/currency.  
-Thanks.  Sara
+Do you have permission to access anyone's Email/Calendar? =20
+    If yes, who?  No
 
-Not yet.
-Please send final version of Annex II.
+Does anyone have permission to access your Email/Calendar? =20
+    If yes, who?  Yes, my secretary, Alice Wright
 
-Sara Shackleton
-	Jorge A Garcia@ENRON
-	04/11/2001 08:40 AM
-		
-Good Morning Sara,
+Are you responsible for updating anyone else's address book? =20
+    If yes, who?  No
 
-Thanks for the e-mail. Have you had an opportunity to review the optional 
-termination language for the West LB Interest Rate Swap Confirmation? 
+Is anyone else responsible for updating your address book? =20
+   If yes, who?  =09Yes, my secretary, Alice Wright
 
-Please advise.
+Do you have access to a shared calendar? =20
+    If yes, which shared calendar?  Yes
 
-Enjoy your day!
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)? =20
+    If yes, please list here: =20
 
-Jorge
+Address Books:   Enron, Personal, ECT, EES, EI Lotus Notes, EC, Eott's, Azu=
+rix NAB, Transredes, MGUSA, New Power, Local Address Books.
 
-Jorge:  The attached confirmation looks fine.  However, you did not attach 
-Annex II which is referenced all over the confirmation. 
-For future reference, "Calculation Period(s)" should be used for multiple 
-periods.  
+Please list all Notes databases applications that you currently use:=09ECT =
+Sec Resource, ECT Bulletin Boards, Catalog 5.0, Personal Web Navigator, Dev=
+elopment Center, ECT Legal Foreign and Domestic, New Power Contracts, On Lo=
+cal, Journal on Local, Favorites on Local, Finanical Trading Agreement, ECT=
+ Technical Support for SRRS.
 
-Sara Shackleton
-	Jorge A Garcia@ENRON
-	04/06/2001 03:03 PM
-		 
-There were a couple of cosmetic changes. This is it! Disregard the previous 
-attachment.
+Media - Wall Street Journal, New York Times, Carthage Today
 
-JAG
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
 
-Please see the attached for my revisions.
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
 
-Sara Shackleton
-	Nita Garcia@ENRON
-	04/10/2001 05:56 PM
-		 
-At Alan's request, please provide to me by e-mail (with a cc: to Alan) by 
-Thursday of this week your suggested changes to the March 2001 Monthly 
-Report, so that we can issue the April 2001 Monthly Report by the end of this 
-week.  Thanks for your attention to this matter.
+At the request of Ed Sacks, attached is a draft form of agreement pursuant to which EPMI would be able to assign certain power trades to a third party in order to reduce AEP's exposure to EPMI.  Please do not hesitate to call me if you or your attorneys have any questions.
+ 
 
-Nita
+Elizabeth Sager
+713-853-6349
 
-Cheryl:
+Elizabeth Sager
+713-853-6349
 
-We'll email the draft ISDA Schedule and CSA to you and Chuck.  Please email 
-me back with address, phone, email, etc. information as to how you would like 
-the drafts sent.  Thanks.
+Dan DiDio
+Customer Relations
+518-356-6097
+                    market_relations@nyiso.com
+                    09/27/2001 05:18 PM
+                    Please respond to
+                    market_relations
 
-Sara Shackleton
+Dear Market Participants:
 
-Does anyone have this file?
+Methodology used in developing the NYISO Virtual Bidding Credit
+Requirements:
 
-Sara Shackleton
+Day Ahead Market Hourly Zonal LBMP and Real Time Market Integrated Hourly
+Zonal LBMP values were used as the data source for developing the NYISO
+Virtual Bidding Credit Requirements.  These values are available on the
+NYISO web site.  The time period of June 1, 2001 through August 31, 2001
+was used.  Peak hours are defined here as the hours of 6am (06:00) through
+and including 10pm (22:00).  The absolute value of the difference of the
+DAM and R/T price was calculated for each peak hour.  The 97th percentile
+of these series of prices was calculated for each zone.  The maximum of
+these zonal 97th percentiles was calculated to be $159.33.  The data
+manipulation and calculation was performed in MS Excel. The attached
+spreadsheet contains the data used in the June 2001 to August 2001
+calculations.
 
-Andrea Bertone@ENRON_DEVELOPMENT
-11/05/99 02:11 PM
-Sara: The only list that we have that is permanent is the Origination list. 
-You would receive e-mails about all the deals and prospective deals 
-originated by the group, including trading. Would you like to be added to 
-this one? The other option would be adding you to specific trading deal lists 
-that usually include only those directly involved with that specific deal 
-(and is never very consistent. To be quite honest, not all the Origination 
-deals are circulated through the Origination list). As far as I know, other 
-than Moema - the 10-year PPA, there's nothing going on at the moment. No Term 
-Sheets signed or anything. I spoke to Brent today about the Moema deal. There 
-are some issues that I still have to clarify with the business people such as 
-to who we are going to sell the power, contingencies, etc. I could not get a 
-hold of Remi, who is coordinating the deal. As soon as I talk to him I'll 
-send you guys an update.
+(See attached file: Virt Bidding Credit Req data.xls)
+
+Please contact the Customer Relations department with any questions.

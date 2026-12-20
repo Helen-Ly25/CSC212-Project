@@ -1,74 +1,79 @@
-The Environmental Strategies group invites you to attend a company-wide, 
-Enron Environmental Strategy Meeting on September 15th from 9-2 (including 
-lunch & snacks).  The purpose of the meeting is to start an internal dialogue 
-about the growing environmental market and ways in which Enron can capture 
-associated business opportunities.  As many of you are aware, the 
-environmental market is quickly changing and expanding with a growing 
-correlation between energy efficiency, renewable energy, air emissions, and 
-new technology developments.  Given our vast industry expertise and 
-comprehensive service, Enron has a significant advantage to meet these market 
-demands, which present both wholesale and retail opportunities.
+There is a wide fluctuation in ambient temperature in Albuquerque and I sized 
+the blocks based on 95 deg F but used the annual average output at 60 deg F 
+for estimating power sales.  I have attached files that show the build-up of 
+the estimated EPC price for the plants. 
 
-For those of you that can attend, please RSVP by sending in a short 
-description of what you do, and any suggestions to the below tentative agenda 
-by Friday, September 8th.   I'll circulate these descriptions to those who 
-have RSVPd along with a finalized agenda.   The location is TBD.  
+The required power prices are projected in a simple-minded economics file 
+attached.  The projections are based on:
 
-If you have any questions, please feel free to contact me at 3-9916. 
-Stacey Bolton
+70% debt financing at 10% rate.
+10-year project and debt life.
+8500 hours per year at average output (97% capacity factor).
+Gas at $4.40/MMBtu.
 
-TENTATIVE AGENDA
-Introductions
- Brief introductions including what you do for Enron and its related 
-environmental issues 
- Update on what each of the Enron groups are doing related to environmental 
-market opportunities
-State of the Environmental Market, updates on:
- Size of the market
- Emission and Green Premiums 
- Customer demand for environmental products
- Mandates and Incentive Funds
- Credit trading programs
- Utility and competitors renewable product offerings
- Governments' efforts to "go green"
- Current and pending air regulatory compliance issues
-Concepts for discussion
- Upcoming bids/commercial partnering opportunities
- Trading Renewable Credits and Emissions Nationwide/Worldwide
- Regulatory issues - Hot spots
- Launching Environmental Product Offerings
-  Potential products:
-  -synthetic green energy product 
-  -100% wind green credits
-  -new regulatory/compliance/risk management products
-  -bundled environmental performance improvement products
+The results turn out pretty much as anticipated.  Even with the larger plant, 
+we'd have to sell the power for over 6c/kWh.
 
-Noise pollution.  The #1 killer in America....
+Give me a yell when you are ready to call Golub back--he's an old Baker and 
+Botts colleague of mine and I'd like to be on the call just to say hi.  
+Thanks. DF
 
-	Jeffery Fawcett
-	09/26/2000 10:39 AM
-		
-Cool!  Maybe I can play Black Sabbath on my 260 watt stereo for you guys on 
-our way to work.  See if you get that kind of service on METRO.
+   
+	
+	
 
-Susan Scott
-09/26/2000 10:34 AM
-In compliance with the new Houston Clean Air standards Mr. Fawcett has agreed 
-to use his new vehicle for carpooling (a generous gesture as we know he would 
-much rather just ride the Metro bus to work).
+Spoke with PNM's counsel (Jay Golub) this morning.  He recognizes that PNM 
+needs to get the relevant info to FERC in some form or fashion and would like 
+us to tell him who at FERC is assigned to this proceeding so that he can talk 
+with them, find out what exactly they need, etc.  He said they would probably 
+be willing to send FERC something in writing if it might eliminate the need 
+for a technical conference.  Donna--as I've indicated in my voice mail to 
+you, just let me know who Jay needs to contact, and I'll call him back.  
+Thanks.
 
-FYI:  The City of Long Beach has now joined in the law suits.  They've sued 
-SoCalGas and El Paso claiming (like the others who've sued) that the two 
-conspired to "kill competition" and drive up prices.  I think that we can 
-expect that topic to get some airtime, since the TURN's, Harvey's, UCAN's 
-etc. of the world will likely be steering all the Democrats.  
+   
+	
+	
 
-I'll throw some questions together; but won't be till the end of the day.
+Drew, Susan, Frank K/Steve S.   can we have Donna check next Monday after 
+Dynegy has withdrawn, whether we still need the Tech Conf?   
 
-Best,
-Jeff
+   
+	
+	
 
-	James D Steffes
-	03/20/2001 06:23 PM
-		 
-Jeff --
+FYI
+SETO@Dynegy.com on 06/15/2000 02:18:08 PM
+(See attached file: rp00-249.now.set.doc)
+
+This is what I plan to file today.
+
+ - rp00-249.now.set.doc
+
+Thanks for the extremely helpful analysis Steve and John.  I'm getting a 
+pretty clear sense that this project isn't going anywhere as it is currently 
+configured.  Just to satisfy myself, though, let me throw out a couple of 
+observations for the group to react to, along the lines of Steve's "However" 
+section of his memo:
+
+1.  Running this thing as a baseload unit won't work.  The fuel cost is a 
+killer.  However, I keep thinking about the $200/mwh 4 Corners spot price 
+someone mentioned on the phone.   Is there enough volatility at 4 Corners to 
+support a peaking merchant plant?  How often are those types of opportunities 
+available, and could a power plant in Alb. capture that upside by 
+transporting power to 4 Corners over PNMs system?  
+  
+2.  We have been assuming that the power plant should be a baseload plant.  
+Someone on the phone last week had some numbers indicating that the DOE/DOD 
+electric load at Kirtland had a fairly high load factor.  I think we have all 
+assumed further that the plant should run at a high load factor to sell 
+surplus power into the grid (either at 4 Corners or, after N.M. elec. 
+restructuring, into the Alb. area).   I just found the numbers I was 
+remembering on the conf. call--1998 peak load was 63.6 mw, and total annual 
+1998 consumption was 334.5 million Kwh.  By my lawyer-math, that is about a 
+60% load factor for DOE.  If the DOE load is only 60% L.F., and the plant 
+only generates surplus power when it can capture profit opportunities that 
+arise when the market clearing price at 4 Corners or in Albuquerque exceeds 
+some benchmark rate ($.05/Kwh?  $.10/Kwh?  higher?)  the plant might run at a 
+30-40% load factor on an annual basis.  The question is can we reduce the 
+capital cost significantly by building a peaker instead of a baseload unit?

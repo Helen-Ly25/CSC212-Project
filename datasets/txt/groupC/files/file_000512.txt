@@ -1,75 +1,74 @@
-Marketing Desk
-Steve Thome will coordinate the cash approval process for the west desk.
-The marketing desk is responsible for lining up counterparties who will be willing to supply us on a prepay basis.
-The marketing desk should direct any legal questions from sellers to Steve Hall/Christian Yoder.
-Make sure that sellers fax a copy of the confirmation letter to Steve Hall/Christian Yoder at (503) 464-8058.
-The marketing desk needs to work with the cash desk to buy power on a spot basis.  We don't necessarily care who buys it, but rather, we want to ensure that we receive the best price and that all purchases are communicated.
-Whoever secures a supply needs to communicate the need for cash to Steve Thome.
+??????? Dial In No. 1-877-676-6548 
+??????? Confirmation code 4455426 (please follow prompts) 
 
-Deal Entry
-The new deals need to be entered in a manner that will be possible to settle.  After discussing the matter with Stacey White, she recommended entering the new deals in Enpower as zero price, non MTM, with an annuity equal to the prepay amount.
-We should enter notes into Enpower indicating that these are prepay transactions.
-This will allow settlements to match an annuity in Enpower with prepay out the door.  It will also prevent them from paying the counterparty twice.
+Parking validations at the GCT building will be available and lunch is 
+provided. 
 
-I'm sure that I've missed something.  Let me know.
+To assist us in planning, please RSVP to Zenee Angeles via e-mail 
+(zangeles@sempra.com) or via phone (213/244-3831) on your attendance.
 
-Regards,
-Tim
+Thank you. 
 
-This is the latest draft of pre-bankruptcy pay-outs.  I have put all the information I have, please add any that you may know.
+Noon to 3 our time...
+The GIR meeting scheduled for Monday, December 4, at the Gas Company Tower in 
+Room 2A (second floor) will start from 10:00 AM. to 1:00 PM.
 
-Have a Merry Christmas!
+Thank you. 
 
- 
+Zenee Angeles 
+213/244-3831 
 
-Please forward to the following:
-Nick Hiemstra
-Ed Baughman
-Naveed Ahmed
+Cc:???? Suwara, J.- TPJUS; Wright, Gillian - TP1GXW; Sullivan, Glen J. 
+The GIR meeting to discuss the proposed decision issued on November 21 is 
+scheduled for Monday, December 4, in Room 2A of The Gas Company Tower at 555 
+West Fifth Street, in Los Angeles.
 
-The request is for the East and West portfolios (non-terminated).  Don't forget to include Capacity and show separately in queries. By Portfolio, by Counterparty, by Category Code - P&L and delta by month.
+The following is the Conference Line information for those who are unable to 
+attend in person: 
 
-Also send a P&L update to Elizabeth Sager and Don Miller.  The original files are 'East by Counterparty' and 'West by Counterparty'.
+??????? Dial In No. 1-877-676-6548 
+??????? Confirmation code 4455426 (please follow prompts) 
 
-Stacey
-Stacey,
+Parking validations at the GCT building will be available and lunch is 
+provided. 
 
-In talking with the Estate team, it sounds like they will be needing a few different types of info to help in the unwinding process.  In addition to the MTM reports you guys have been putting together, could we also do a delta position report by month?
+To assist us in planning, please RSVP to Zenee Angeles via e-mail 
+(zangeles@sempra.com) or via phone (213/244-3831) on your attendance.
 
-Also, it would be helpful to get a list of deal specs and terms for each counterparty, basically like we were working on for David Forster before the bankruptcy.  I'll check with Kim Theriot on this as she was putting the list together before, but we will also want to get a MTM breakdown by deal for each counterparty.
+Thank you. 
 
-These requests are not super urgent.  Basically I'd like to get the breakdowns sometime in the next week or two.  Hope that is OK, as I know you guys are inundated with requests at this time.
+I'm confused -- are we asking for an extension of time to comply with the 
+Commission's conditions, or an extension of time to file a motion for 
+rehearing?  
 
-Let me know if you have any questions or if this overlaps with any other requests.
+Steve and Lindy, as I mentioned in our staff meeting, it is probably not=20
+going to be possible to solve our max rate cap dilemma by making a tariff=
+=20
+filing unless we can 1) get FERC to change its mind about its policy that=
+=20
+recourse rates always be available as an alternative to negotiated rates or=
+=20
+2) prove that Transwestern lacks market power and should therefore be allow=
+ed=20
+to charge market based rates.
 
-Thanks.
+The following is a very brief outline of what would be required to prove la=
+ck=20
+of market power.  A warning:  lack of market power is very difficult to=20
+prove.  Koch, a pipeline that most in the industry would agree does lack=20
+market power, tried and failed.  The deck is already stacked against us in=
+=20
+TW's case given the withholding of capacity by El Paso's affiliate and the=
+=20
+price conditions in California.  However, we do need to analyze the=20
+possibilities for TW, if not to the Cal. border, then on other parts of our=
+=20
+system.  Additionally, we need to discuss acceptable incentives for shipper=
+s=20
+to pay negotiated rates if we do not end up changing our tariff.
 
-- Nick
+Would you be availabile on Tuesday to discuss this?  Please let me know.  I=
+n=20
+the meantime, here is a summary of FERC's policy on market based rates.
 
-In order to point to the UBS environment in EnPower you need to change your PortCalc Host to the following.  This screen is reached through Tools - Option Environment.  Also, copy the PortCalc Host into your FTP Host:
-
- 
-
-Let me know if you have any questions.
-
-Stacey
-
-<Embedded Picture (Device Independent Bitmap)>
-
-I was out of the office yesterday when you called.  It looks like you have received as much information as we have from Jeff.
-
-Thanks again for your continued help.  Hope all is well.
-
-Stacey
-
-Hi,
-
-Is anyone talking to you guys about sourcing end of day Interest Rate
-Curves for your various risk management systems, or would you like me
-to arrange for them to be sent to you at the end of each day?
-
-I could arrange for a file containing the OBS (UBSW Interest Rate
-Derivatives system) yield curves to be e-mailed to you once they are
-saved every afternoon.  The official closes for the USD and CAD LIBOR
-curves are saved down at around 3:30pm / 3:40pm New York time each
-afternoon.
+***

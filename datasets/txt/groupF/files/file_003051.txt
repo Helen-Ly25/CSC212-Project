@@ -1,0 +1,77 @@
+(3)  ABN Amro is in my office ready for signature.  I will have it executed 
+and email you when done.  Samantha Boyd (Ext.39188) will help me with the 
+followup.
+
+Please let me know if you have any questions.
+
+	Shane Dallmann@ENRON_DEVELOPMENT
+	08/14/2000 10:15 PM
+		
+Sara,
+
+Does this mean we have an ISDA and it is just being revised, so I can 
+theoretically do a deal with them.
+
+I also sent an email to Jason Peters ( don't know if he's still around) 
+regarding the ABN Amro futures agreement. Do you know anything about this one?
+
+Regards,
+
+Shane
+
+FYI
+
+I sent you the wrong file yesterday (IndexView.doc). Here is the right file...
+Sorry
+(See attached file: PublishedIndex.doc)
+Julian Poole
+23/07/99 00:16
+
+Sara,
+
+I think we must mention the following as the source of the index price for 
+energy: "Documento de Transacciones Economicas" (DTE). This is an electronic 
+document published by Cammesa, and is available to all participants of the 
+Wholesale Electric Market in Argentina. It's a summary of all the economic 
+transactions between the participants of the Wholesale Electric Market 
+(Generators, Transmission Co, Distributors, Marketers and End Users).
+
+This DTE is published around the 5th or 6th day of each month and reports all 
+transactions for the previous month. It is accessed by calling into Cammesa's 
+server and replicating the corresponding database.
+
+The attached word file shows you different screens of this electronic 
+document. The second zipped file is the DTE for June.
+
+(See attached file: IndexView.doc)(See attached file: dte9906.zip)
+
+Have a look at it and give me a call if you have any questions.
+
+Regards, Julian
+
+ - PublishedIndex.doc - IndexView.doc - dte9906.zip
+
+	Paul Simons
+	08/17/2000 07:33 AM
+		 
+FYI, Sara
+
+Lin - please put on SFA file - thanks
+Jon Barrett@MGLTD
+07/08/2000 11:34
+GILBERGD@sullcrom.com on 06/08/2000 15:45:55
+eSafe Protect Gateway (tm) has scanned this mail for viruses, vandals and
+suspicious attachments and has found it to be CLEAN.
+
+File: 62cy01!.DOC (38,400 bytes)
+Encoding: Base64
+Result: Clean.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Attached is a draft of the memo we discussed on the proposed FX business. 
+Please call or e-mail with any questions.  Best regards.
+
+This e-mail is sent by a law firm and contains information
+that may be privileged and confidential. If you are not the
+intended recipient, please delete the e-mail and notify us
+immediately.

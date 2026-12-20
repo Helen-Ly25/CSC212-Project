@@ -1,77 +1,82 @@
-- Power Crisis in the West Invite.doc
+The Research Group offered  several one-day seminars on real options
+and applications to the energy industry. We still have a few binders with
+the presentation materials available if you are interested.
+We plan to repeat the seminar sometimes in the fall.
+The first part of the seminar (about 4 hours in the morning) covers general 
+concept of real options
+and their applicability to the energy business.
+The second, more technical afternoon session, covers stochastic processes used
+to model price uncertainty in the energy markets and specific case
+studies (valuation of natural gas storage facilities and of peaking gas-fired 
+power plants).
 
-Mark,
+The real options approach has been developed specifically to address the 
+problem of making
+investment decisions under uncertainty. Nobody in this field claims that this 
+is a
+perfect tool, but it represents a significant progress compared to other 
+techniques developed
+earlier.
 
-Please, check the following web-site. We can commisison a study from this guy.
+Discounted cash flow analysis that tries to incorporate uncertainty through
+analysis of several, in most cases, arbitrary scenarios (most likely, 
+optimistic,
+pessimistic). These scenarios don't identify explicitly the risk drivers
+and don't specify the future proactive management decisions.
 
-Vince
+The real, option approach is very powerful because it allows to (1) capture
+uncertainty in an explicit way and  (2) to design investment projects that
+allow to exploit future positive developments and reduce future exposures to 
+downside risk.
+This approach allows also create a link between investment decisions and 
+future
+operational decisions. Forward-looking investment decisions create options 
+that are exercised
+in the future through active management of a project.
 
-http://www.stern.nyu.edu/networks/site.html
+The real options technology relies heavily on advanced statistical tools to 
+come
+up with the representation of future possible states of the world. The real 
+challenge is
+to use these tools in a sensible way. I have seen in my career (almost 30 
+years
+of applying mathematical tools to business and economic problems) many quants 
+armed with 
+powerful computers who reminded me of monkeys armed with hammers. The 
+challenge is not
+to run mechanically  thousands of simulations based on arbitrary assumptions
+but to translate in a  creative   way the insights of people who understand 
+specific  businesses
+into parsimonious quantitative models. It is especially critical to 
+stress-test the assumptions
+of any model and to ask the question if the outcome of a model depends 
+critically on any set of assumptions.
+If this is the case one should use common sense to examine the underlying 
+assumptions.
+I remember that in the early eighties quite a few models simulated the 
+dynamics of oil prices,
+but all the stochastic scenarios represented fluctuations around a very 
+optimistic  upward trend.
+One would have been better off stepping back and asking a simple question 
+what Economics 101
+teaches about cartels and the dynamics of supply and demand.
 
-Hunter,
+   
 
-The meeting with Dale Nesbitt has been rescheduled to 2:00 p.m. Tuesday, 
-November 7.
+Good news!  There is already a question waiting for your July 12 eSpeak 
+session.  I have pasted it below, although you don't have to respond until 
+the actual event.  Don't forget to send a bulleted list of discussion topics 
+if you would still like us to advertise the event on the elevator screens.
 
-Vince
+Thanks.
 
-The meeting with Dale Nesbitt has now been scheduled for 2:00 PM Tuesday, 
-November 7, in EB 49C2 video conference room.  Your attendance is welcomed. 
+- er
 
-JNG
-
-Scott Adams <dilbertnewsletter@unitedmedia.com> on 11/02/2000 06:53:02 PM
-Dilbert Newsletter 31.0
-   Highlights:
-DNRC Update
-Many of you have expressed surprise and outrage that Dogbert was
-not in the presidential debates.  That's what you think.  What you
-don't realize is that Al Gore is actually a robot, remotely
-controlled by Dogbert.  The real Al Gore was abducted months ago
-and is being held in a safe place.  The strange thing is that the
-real Al Gore is a robot too.
-
-How I Spent My Summer Vacation
-This newsletter is a bit late because this year I took my first
-vacation ever.  It was a cruise to Alaska.  I will summarize it
-here so you don't need to go.
-
-Alaska is a large cold place with approximately six residents who
-would inbreed if they found each other more attractive.
-
-There was scenery.
-
-Alaska has bald eagles, which are very rare because of Rogaine(tm).
-
-From the cruise ship you can see bears on the shore.  Bears are
-about the size of a pencil eraser, at least the ones I saw.  They
-might look bigger up close.
-
-If you wondered where all the senior citizens went, they were on my
-cruise ship.  That was fine with me; when I'm in bear country I
-like to be surrounded by people who can't outrun me.  And it was
-fun to see the bald eagles swooping down to our deck and carrying
-off the elderly with their majestic talons.  (Why those elderly
-people had majestic talons I'll never know.)
-
-The ship had a gym in the bow, with large windows.  When I used the
-exercise bike I pretended that the ship was being powered by my
-pedaling.  I almost passed out trying to ram a tugboat.  They are
-faster than they look.
-
-The cruise ship had something they call a gambling casino.  It
-wasn't the kind where you sometimes get back a small portion of
-your money.  But that was okay with me because when you're in the
-middle of the ocean, and you're not the designated sailor, shoving
-money into a small hole in a colorful blinking box can be loads of
-fun.
-
-There was food.
-
-If I left anything out, drop by the house and I'll show you the
-pictures.
-
-Cat Stretching
-My cat Sarah used to be short and stubby.  Check out my streaming
-home video at Lycos Video Center to see how I upgraded her.  Here's
-the URL:
+submitted by breineck
+I was doing some reading about the application of real options in the 
+evaluation of non-financial assets. Would you recommend any texts or articles 
+for a 
+more in-depth study of this area? Is quantification of risk or uncertainty 
+the major challenge in using this concept? Can statistical tools be used with 
+this to do 
+a sort of sensitivity analysis?

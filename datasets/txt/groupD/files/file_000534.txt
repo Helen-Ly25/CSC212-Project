@@ -1,89 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>794</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:11 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 01:00:00 PM-01/19/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Brian Robinhokd</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Heather:  There was a proposed ASME standard relating to the testing of fuel 
+cells, but I don't know if it has been adopted yet.  If it has been, we could 
+make reference to that fact that the tests will be conducted in conformance 
+with ASME PT-50, or whatever it is.  I'm sure Ric knows.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>795</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:38:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 01:00:00 PM-01/19/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Brian Robinhokd</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Kay 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>796</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:11 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>01/19/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>01/19/2000 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>01/19/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>01/19/2000 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>01/19/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>01/19/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>01/19/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>01/19/2000 02:00:00 PM-01/19/2000 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Reviews</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Hi Stuart,
+
+I believe the plant manager was going to call someone at SW, to keep the 
+communication lines open.  I'll be glad to draft a friendly letter to follow 
+up.
+
+Kay
+
+Kay,
+
+I am not sure what we decided on Friday.  Are we going to send another (more 
+friendly) letter to the Westinghouse people evidencing a willingness to 
+discuss the draw issue?  Please let me know at your convenience.
+
+Stuart
+
+9.6  Additional Factory Testing
+.  In the event that Purchaser reasonably determines that a factory test=20
+conducted by Seller or its Subcontractors was not conducted properly or the=
+=20
+results of the test were inconclusive Purchaser may required Seller to repe=
+at=20
+such test in a fashion as to obtain conclusive results. =20
+
+Purchaser may request Seller or its Subcontractors to  perform one or more =
+of=20
+its factory  tests using more precise instrumentation than planned, or=20
+conduct a test not in Seller=01,s or its Subcontractor=01,s standard factor=
+y test=20
+program.  In the case of a Purchaser request for an additional non standard=
+=20
+factory test the conduct of such test shall be subject to mutual agreement =
+by=20
+the parties. =20
+
+In the event as a result of such Purchaser requested repeat test, ormore=20
+precise instrumentation or non standard test  the Equipment is found to not=
+=20
+be compliant with the requirements of this Agreement, Seller shall correct=
+=20
+such noncompliance and the cost and time associated with such testing shall=
+=20
+be to Seller=01,s account.  If the Equipment is found to be compliant with =
+this=20
+Agreement, Seller shall be eligible for a Change Orderfor the cost and time=
+=20
+associated with such testing.
+
+John G Rigby@ENRON_DEVELOPMENT
+05/17/2001 05:13 AM
+Per the conference call of Wednesday, I revised Section 9.6 (with Scott=20
+fixing my drafting).  Attached document contains a redline of the section.
+
+I think this can be included in the version that goes to GE.  I discussed t=
+he=20
+concept with Jim Sutherland- he agreed with relaxing the unilateral=20
+requirement in the case of GE.  We would not want to do this in the case of=
+=20
+other vendors.
+
+Reagan,
+
+I've requested the issuance of a draft master (gas) for Clarksdale.  Yazoo 
+has theirs in hand, but I haven't heard any of any comments.
+
+The power side is a bit more complicated.  Yazoo City and Clarksdale have not 
+cut a deal between them to determine how to buy power - whether it should be 
+bought  by MDEA (easier in some accounting respects, but credit is more of an 
+issue) or by the individual Cities.

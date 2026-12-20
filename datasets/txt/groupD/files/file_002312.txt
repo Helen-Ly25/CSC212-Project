@@ -1,77 +1,75 @@
-Kortney, please confirm that Credit will not be requiring any particular language, etc in this deal since we aren't using an EEI.
-
-Thanks for your help,
-
-Kay
-
+Vince,
+Here is a copy of the paper for your review and comment.
+Thanks,
+Rabi and Tanya
  
 
-Where are you?  I'm on 6.
+As was announced in today's Jones News, the school wide events calendar has
+moved from Yahoo to the Jones School's web site.  The Yahoo calendar will
+be disabled this afternoon.
 
-Please print email and attachments.  Thanks!
-some background mat'ls.  i'll call you in a few minutes to discuss
+The address of the new calendar is http://jonesgsm.rice.edu/calendar  As
+with the rest of the web site the calendar is an evolving project so check
+back often for the latest events and features.  This is a publicly
+available calendar so please tell friends and family to check here to see
+what's up at the Jones school.
+
+Linda Werckle is still the primary point of contact to have your event
+placed on the calendar.  The best way to contact her to have your event
+placed on the calendar is by e-mail to werckle@rice.edu or telephone
+713-348-3463
+
+To do
+
+EES presentations to Rhys
+Krishna's letters
+
+Iris,
+
+Thanks. I appreciate your involvement in this project.
+
+Vince
+
+Hi,
+
+	How are you?  Just a brief note to let you know that I followed up on the letter (dated May 2nd) to Dr. Ken Lay from the President of Howard University.
+
+	I spoke with President Swygert and Dr. Hassan Minor about how Enron may assist Howard University in structuring a new Interdisciplinary Science and Engineering Center (ISE).
+
+	I was informed that Howard will be forwarding further details onto Dr. Lay and me as to how Enron can help them move forward with the development of the ISE.
+
+	Will keep you posted.
+
+Kind regards,
+Iris
+	  
+
  
-regards
-john
+All,
+You will find attached the revised paper.  Most of the changes are cosmetic / editorial in nature except for the following (Tanya please check) material changes:
+ 
+1. The CPU time for SORM grows with n + n*n/2 and not with n**3.  
+ 
+2.  I rewrote Appendix I -- corrected  two equations to make the calculated Hermite coefficients and the expression for the binnormal density function consistent with the definition of the Hermite polynomials used in this work, which have variances equal to n! for the nth order polynomial.  
+Also I changed many symbols in Appendix I to harmonize and especially to avoid using alpha and beta which have special meanings in FORM/SORM literature
+I will post the version in the O drive tomorrow.
+ 
+Regards,
+Rabi De
+ 
+.
 
-( I sent this out yesterday.  Yours appeared to be undeliverable, so here it
-is again.  My apologies if you have already received it.  Faith)
+Paolo,
 
-November 14, 2001
+I shall be very glad to help you.
 
-TO:     INTERESTED POWER SUPPLIERS AND MARKETERS
+Vince Kaminski
 
-RE:     REQUEST FOR RETAIL PROPOSALS - MAINE STANDARD OFFER SERVICE
+Dear Dr. Kaminski
 
-        The Maine Public Utilities Commission is soliciting proposals from
-interested power suppliers and marketers to supply retail standard offer
-service to commercial and industrial customers of Maine's two largest
-electric utilities, Central Maine Power Company and Bangor Hydro-Electric
-Company.  The total annual electricity sales to these customers is about 6.8
-million MWh, of which 30% currently receives standard offer service. 
-
-        The standard offer suppliers will provide service beginning March 1,
-2002.  At your option, bids may be submitted for one, two or three year
-terms.  Service will be provided directly by suppliers to customers at
-retail, although the utility will handle billing and collection on the
-standard offer supplier's behalf. 
-
-        Concurrent with the Commission's solicitation for retail standard
-offer service, Central Maine Power Company and Bangor Hydro-Electric Company
-will be seeking proposals for wholesale standard offer supply.  The
-concurrent solicitations will allow the Commission to evaluate all options
-simultaneously and sufficiently in advance of March 1. You may participate
-in both the retail and wholesale processes.  Initial bids for all of these
-solicitations will be due on December 4, 2001.
-
-The RFPs for the retail solicitation are available at www.state.me.us/mpuc.
-Please note that there are separate RFPs for each utility.  The RFPs contain
-detailed information about Maine's standard offer and instructions on how to
-participate.  To obtain the RFPs by mail or email, please contact Tammy
-French (at 207-287-6075 or tammy.french@state.me.us
-< <mailto:tammy.french@state.me.us>> )   For additional information,  please
-contact Faith Huntington (at faith.huntington@state.me.us
-< <mailto:faith.huntington@state.me.us>> or 207-287-1373) or Mitch Tannenbaum
-(at 207-287-1391 or mitchell.tannenbaum@state.me.us
-< <mailto:mitchell.tannenbaum@state.me.us>>).
-
-                                       
-
-So how come no one will buy for $5b?
-
-I was reading something on how we will be the biggest bankruptcy ever and have a great degree of comfort about our reorg.  Apparently, our debt is only in the neighborhood of $16 billion and as of September, our books had our assets valued at nearly $61 billion !  
-
-      I hope that you had a wonderful Thanksgiving ! 
-      FYI-- Judge Stampelos issued an Order consolidating the pending
-Pompano Beach and Deerfield Beach air permit challenges into a single
-proceeding, which is scheduled to be heard on Tuesday, January 29th, 2002,
-through February 1st, 2002.   Under the Order, the pre-hearing stipulation
-is required to be filed by January 24th.   I will be sending a copy of the
-Order by facsimile.   
-       Please keep me apprised of the status of the settlement negotiations
-as they progress.   I will send you a copy of the proposed permit language
-for the Pompano Beach proceeding upon receipt from Martha Nebelsiek of DEP.
-
-       If you have any questions or comments on the foregoing, please
-contact me.  
-         --Kerri
+My name is Paolo Cadoni and I work for Risk Magazine in London.  I am
+contacting you to request your assistance. We have recently had a very
+interesting paper submitted for publication, entitled: "Let's Swing Again
+(Pricing Non-Storable Commodity Options)".  I would very much like you to
+act as an anonymous referee for this submission, if it is not too much
+trouble.

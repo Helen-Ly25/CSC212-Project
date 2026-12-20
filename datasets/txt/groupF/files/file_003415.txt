@@ -1,0 +1,95 @@
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>5</OMNICalendarEntryID>
+        <OMNICreatedDate>5/25/2000 4:25:32 PM</OMNICreatedDate>
+        <OMNIStartDateTime>05/31/2000 02:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>05/31/2000 03:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>05/31/2000 03:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>05/31/2000 02:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>05/25/2000 04:30:00 PM</OMNIReminderTime>
+        <OMNISubject>Build Out Power Mid Market Group - EB3316 (Lavorato/Delainey/Baughman)</OMNISubject>
+        <OMNIStartDate>05/31/2000 02:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>05/31/2000 02:00:00 PM-05/31/2000 03:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>05/25/2000 04:27:06 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>6</OMNICalendarEntryID>
+        <OMNICreatedDate>5/23/2000 9:27:44 AM</OMNICreatedDate>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>05/23/2000 09:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Bernie Aucoin/Ray Bowen - RE:  Transaction Valuation - EB3109F</OMNISubject>
+        <OMNITimeRange>05/31/2000 03:00:00 PM-05/31/2000 03:45:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNICalendarDateTime>06/01/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDateTime>06/01/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>06/01/2000 11:15:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>06/01/2000 11:15:00 AM</OMNI$NoPurge>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIStartDate>06/01/2000 10:30:00 AM</OMNIStartDate>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT;CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Tammie Schoppe/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>05/23/2000 09:28:35 AM;05/23/2000 09:28:35 AM;05/25/2000 12:36:42 PM;05/25/2000 12:36:43 PM;05/25/2000 12:37:08 PM;05/25/2000 12:37:09 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
+
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>7</OMNICalendarEntryID>
+        <OMNICreatedDate>5/30/2000 12:10:37 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>06/01/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>06/01/2000 11:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>06/01/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>06/01/2000 12:30:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>06/01/2000 12:30:00 PM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Lunch Mtg. with David Brenner (FT Energy - MW Daily Index)</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>06/01/2000 11:30:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+    </OMNICalendarEntry>

@@ -1,74 +1,77 @@
-You've received the whole thing.  Mark T. likes to ad lib a lot when he gives 
-a presentation. 
+STEPS FOR APPROVAL:
 
-Molly Harris
-02/01/2000 03:48 PM
-Please find attached Credit's EOL responses for 2/1/00.
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+  
+Thanks - Rob Cass  -  Melba Lozano
+x35491   x58986
+
+Take today off (from EOL at least!).
+	Tom Moran
+	10/10/2000 07:20 AM
+		 
+There are no EOL approvals for 10/9/00.
 
 Regards,
-Molly
+tm
 
-This came up at our Group meeting today, did you ever sign that Master 
-Netting Agreement for Petro-Canada at year end?
+We just received what we hope is a final draft of the documents from Deutsche 
+Bank, and I hope to respond back to you shortly, once I have had a chance to 
+confirm they made all the changes.
 
-new person taking over for Bob Shults
-	
-	
+	Clare.Godson@AllenOvery.com
+	10/10/2000 04:33 AM
+		 
+Many thanks. Apologies for the error, I obtained Tana's e-mail details from
+someone at Enron in London and they had misspelled it for me.
 
-Tana please take my name of your distribution and add Sheri Thomas  thanks
+Thanks again for all your help.
 
-   
+Clare
 
-Attached please find referenced list.  The only amended counterparty with a 
-change was Murphy Exploration which was shut down for power.  I wonder, when 
-we are working with amended counterparties, if there is some way that my 
-prior approval could be on the recent spread sheet?  Right now I have to go 
-find the old spread sheet to find out what I approved it for last time to see 
-if I have any problem with the change.  So usually, unless I have - change 
-next to amended, it means I had no change to what I said before.  Does that 
-make sens?
+Clare,
 
-Attached please find referenced lists.  Again, now European power for U.S. 
-counterparties until further notice.
+Thanks for your note.  Your e-mail trouble is due to the spelling of Tana's
+name - should only be one 'n.'  I am forwarding this on to her.
 
-Bob Klein from Salomon Smith Barney would like to arrange a conf. call 
-tomorrow at 11:00 am.  I checked your calendar and you look clear so I told 
-him that was OK and that we would call him.
+Mark
 
-I have been faxed a proposed form of assignment from El Paso with respect to 
-certain trades transacted between 1/14 and 1/25 which they would like 
-assigned to their affiliate, El Paso Energy Marketing Canada Inc.  I am 
-having a messenger walk a copy down to each of you and need your direction as 
-to whether we should consent to this assignment.
+                    Clare.Godson@Alle
 
-I have had to revise the list I provided to you earlier.  The change was 
-shutting Kimball down for financial as well.
+                                             cc:
 
-Shari, how do you want to handle this?
-The commercial person from BC Gas called me today to complain about the 
-securities rep and warrant that we put in the confirm.  I thought I had 
-resolved this by having you guys amend the ISDA and then we could remove it 
-from the confirms.  She now tells me their position is that the rep and 
-warrant was not pre-negotiated and was not in place at the time they entered 
-the trades so they will not sign any confirms containing the rep & warrant 
-and further they will only "consider" signing the amendment.  I tried my best 
-to explain that there corporation could be harmed if they did not make the 
-representation and she seemed to be making a big deal over a non-commercial 
-point and she was the only counterparty to complain but I got nowhere.  Is it 
-possible to send them amended confirms without the rep & warrant before we 
-here back from them about the ISDA?  This would make them happy and get off 
-my back.  Let me know.
+                    10/09/2000 04:50         Subject:     FW: Deutsche Bank
+ISDA Master Agreements
+                    AM
 
-Thanks
+Mark,
 
-Doug
+I am having some problems sending this to Tanna.  her e-mail keeps bouncing
+back.  Could you pass this on to her please?
 
-I spoke to Howard Volz at CT Corporation today, and he said he sent the 
-renewal to DAPSA in November (their renewal date is Feb. 1 of each year) and 
-hasn't heard from them.  I asked him to refax the renewal notice to them.  He 
-said CT will not revoke the consent for about 5-6 more weeks, so we've got 
-some time to resolve this.  I'll keep you posted.
+many thanks for your help.
 
-Molly Harris
-02/02/2000 05:31 PM
-Please find attached Credit's EOL responses for 2/2/00.
+Kind regards,
+
+Clare
+
+>  -----Original Message-----
+======================================================================
+
+This email is confidential and may also be privileged.  If you are not the
+intended recipient please notify us immediately by telephoning +44 (20)
+7330 3000 and requesting the Technology Services Helpdesk. You should not
+copy it or use it for any purpose nor disclose its contents to any other
+person.

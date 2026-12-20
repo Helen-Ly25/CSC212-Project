@@ -1,81 +1,79 @@
-Hadn't talked with you in a while and thought that I would send a quick note 
-to say hello.  Saying it is busy here sounds a bit like a broken record, but 
-it is busy here!  Big challege currently is juggling our huge day-to-day 
-business for Enron Americas, starting the absorption of some pieces of EES 
-(my part alone looks like an additional 120 employees, with the intent to 
-find ways to assimilate that business and ultimately reduce overall support 
-costs for Enron), the sale of Houston Pipeline to AEP that should conclude in 
-June or July and the commercialization of mid and back office services.    
-All of these of course with top priority!  
+Can DPC sell to MSEB and have EIPL buy an equivalent amount of power from 
+MSEB at another spot on their grid, and then EIPL sell to the 3rd party state?
 
-I am really enjoying having Beth Apollo on the team.  She has already made  a 
-very positive impact, while she is learning the details of the operations 
-side.  
+Pinnamaneni Krishnarao@ECT
+01/27/2000 04:00 PM
+Sandeep:
+ I met with Bob today and discussed the deal structure we put together. On 
+the mark-to-market issue, Bob and his colleague Wess told me that as long as 
+payments are tied to one particular plant, we cannot m-t-m them. They had 
+same problem with plants here in the US (like the peaking plants) and they 
+had to separate the plant from power sales to be able to m-t-m the assocated 
+cashflows.  What they did is: they sold power from the plant to an outside 
+party and bought it back from them at completely different (multiple) 
+locations. The buyback is not tied to any specific plant and is marked to 
+maket. Even if Enron can somehow mark-to-market a deal with DPC, it can do so 
+for only 50% of the cashflows because only 50% of DPC is owned by outsiders.  
+And a simple loan to an affiliate cannot also be marked to market.
 
-How is life treating you?  I know that their is a lot going on in the London 
-office, as well.  How has Ted Murphy's assimilation into the London office 
-been?  Do you have plans to be in Houston any time soon?  
+ Bob was suggesting that if EIPL buys options from DPC and from some other 
+plants and in turn sells power to AP or Karnataka then we could have a case 
+for m-t-m. Politically DPC selling power to EIPL may not be the best 
+solution, to put it rather mildly!
 
-Keep me posted tomorrow on any news that you hear from Mike Jordan regarding 
-their baby.  
+Our alternatives, as I see them, are
+1. Do the deal as we structured it. The only difference is that Enron doesn't 
+mark it to market and income is      earned only in 2002-03.
+2. Do the deal as we structured it. EIPL/Enron then sells the contract to 
+another party at a profit. The problem, of course, is finding this party and 
+forking part of the profit to them. 
+3. Same deal, except revenue securitization is done through an outside party 
+in India (not EIPL).
 
-Hope that all is well with you.  --Sally 
+Bob said he will think about the issues some more this week. Let me know when 
+you will be here next week so we can meet with Bob together. I will be going 
+to Boston for Tuesday and/or Wednesday (Feb.1-2). I can book an appt. with 
+Bob for us.
 
-I will need a rental car in Oklahoma - looks like National is the one to 
-use.  Thanks. --Sally 
+Sandeep Kohli@ENRON_DEVELOPMENT
+01/23/2000 09:45 PM
+Bob,
 
-Sent by: Enron Announcements@ENRON
-Car Rental Options for Enron Travelers
+I wanted to continue the analysis on mark-to-market that I had spoken to you 
+about on the phone.  
 
-Rental car contracts for 2001 have been awarded to:
+I thought that it was getting very difficult explaining the whole transaction 
+by phone, so I am having Krishnarao who is in Vince's group explain the 
+transaction to you.
 
-National Car Rental (Primary) and  Alamo Rent-A-Car (Secondary).  
+Krishna has been helping us structure the deal here in India, and he has just 
+returned to Houston from India after working with the team here.
 
-The intent of these agreements is to consolidate and leverage Enron's total 
-car rental spend to achieve the most favorable rates and non-pricing 
-provisions (i.e. insurance).
+He will seek an appointment with you to explain the transaction.  I would 
+like you to please spend some time with him, and then based on the discussion 
+please send us a note detailing how sucha a transaction would be marked to 
+market.
 
-National Car Rental, due to its service levels, availability and total value 
-proposition, has been awarded Primary status and is recommended as the first 
-choice for Enron travelers' needs.
+Please cosider the fact that currently there are no such transactions from 
+the Indian side.  This is a very important transaction for us, and we may 
+need to repeat this in coming months, hence setting up the system to account 
+for these maybe well worth it.  Also, what I am concerned about is that there 
+will be an Enron India (EIPL) account in India based on Indian GAAP, and upon 
+consolidation there will be a US GAAP accounting in the US.  It is here that 
+we would like to have mark-to-market accounting.  EIPL is structured through 
+Mauritius, and then Caymen Islands.
 
-Alamo Rent-A-Car, a sister company to National, has been awarded a contract 
-reflecting a Secondary status, due to its service levels, availability and 
-low cost solutions.  Alamo is recommended as an alternative to National, 
-where available.
+Another key question to consider is that when we m-t-m the transaction in the 
+US there will be a tax accruing in the year of m-t-m (say 2000).  However, in 
+India, as a result of the accrual accounting, there will not be any income 
+showing till the year 2002 or 2003.  We will need to know how that would get 
+treated, and whether there is a way to get credit for the tax payable in the 
+US.  I am also confused about whether US tax would be levied, since none of 
+the income is being brought back into the US (remains overseas - subpart-F 
+and other concerns).
 
-When you rent a vehicle in the United States, (including Puerto Rico) or 
-Canada, the following insurance provisions are included, regardless of rate 
-selected: 
-1. L/DW (Loss/Damage Waiver) - This is what is called Comprehensive or 
-Collision on your personal auto. It covers the rental vehicle and pays for 
-any damage to it. 
-2. Liability - This covers people and property outside the rental vehicle. 
-For both National and Alamo, the coverage is $100,000 per person, $300,000 
-per occurrence and $50,000 for property damage. 
-** IMPORTANT ***
-These coverages apply regardless of rate selected, as long as the following 
-contract ID is communicated at the time of reservation and rental is recorded 
-on the transaction rental agreement.  (National -  5000838 Alamo    - #143974)
-
-To enjoy the highest levels of service while renting a vehicle from Enron's 
-preferred suppliers, it is recommended that each traveler enroll in 
-National's and Alamo's preferred traveler programs.  National's Emerald Club 
-membership and Alamo's Quicksilver program are designed to speed the 
-transaction time by providing services such as counter bypass and rapid 
-return.  The enrollment fees for these programs have been waived for Enron 
-travelers.  Enrollment packets will be mailed to the addresses of Enron 
-American Express T&E Cardholders.  You may also find an enrollment form on 
-the Enron Travel Program intranet @ gss.enron.com <http://gss.enron.com/>.
-
-If you have any questions or comments, please contact Jeff Leath at 
-713-646-6165.
-
-Thought you might be interested in these two changes.  Mary has actually been 
-out of the office since late February.  All of her global database 
-responsibilities were transferred in late 2000 to James Scribner and his 
-team, under Beth Apollo.  Mary's effectiveness on CommodityLogic had been 
-lessened over time, and beginning with her absence in February I have relied 
-on my business leads (Bob Superty, Kim Theriot and Mechelle Stevens) for 
-their evaluation of the NomLogic, ConfirmLogic and InvoiceLogic modules.  
---Sally
+Finally, we have been working hard in structuring a fixed price contract and 
+getting a fixed for floating swap in the US (this is still not allowed to 
+Indian Corporates).  I need you to think about this too, and see if some type 
+of accounting will solve this issue.  Krishna knows what I am talking about, 
+and will brief you on the same.

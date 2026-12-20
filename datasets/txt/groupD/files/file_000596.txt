@@ -1,74 +1,77 @@
-I received a voice mail from Burlington's CG Rick Plaeger who is reviewing the letter.  (713-624-9161)
+buying williams
+feb 01
+25 mw
+365.00
+mid c
+on peak
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+We will be short in Real Time Position Manager both at NP-15 and SP-15 for 
+1/18/01 until Friday morning. It seems that four deals were entered by EES 
+under the wrong desk, affecting our position instead of theirs. Following are 
+the details of where, when, why and by how much we're out. Read this 
+carefully....
 
-This appears to be an open position since neither party has terminated on the Master Log.
+SP-15 - Short 1950.64 MW
+ Deal #500492 - 67.89 MW short off peak
+ Deal #500493 - 87.97 MW short on peak
 
-(1)  Any reason why one party cannot terminate?
-(2)  Is this a single swap or several?
-(3)  I think PWC ought to reveiw our "valuation" (and Bob's curve) since it becomes a matter of public record when the claim is filed in the bankruptcy.  Any valuation ought to be documented.
+NP-15 - Short 2883.08 MW
+ Deal #500494 - 102.61 MW short off peak
+ Deal #500495 - 128.89 MW short on peak
 
-Carlos Ruiz is asking for the value of the ENA/Garden State Paper (GSP) swap to be included as a creditor in the GSP bankruptcy.  GSP is a bankrupt affiliate and the purpose of the valuation is not to settle but merely to show the claim that ENA has against GSP.  Can I provide him a MTM on the position?  
+If any one of you has better luck than I have at accessing EES deals in deal 
+entry, by all means get rid of these. Or if you happen to speak with Suneet 
+Sharma, our good friend who entered the deals in question, by all means tell 
+him to do the same.
 
-The internal attorney involved is Cheryl Lindeman.
+Thanks,
+Kate
 
-Thanks
+Carla just changed this deal - must have defaulted to no confirm. We do want 
+it to be confirmed, and the deal has been changed to reflect that in Enpower.
 
-Louis R. DiCarlo
-ENA Gas Structuring
-Phone: 713-345-4666
-Email: louis.dicarlo@enron.com
-
- 
- 
- 
-NEW MATH 
-Teaching Math in 1950: A logger sells a truckload of lumber for $100. His cost of production is 4/5 of the price. What is his profit? 
-Teaching Math in 1960: A logger sells a truckload of lumber for $100. His cost of production is 4/5 of the price, or $80. What is his profit? 
-Teaching Math in 1980: A logger sells a truckload of lumber for $100. His cost of production is $80 and his profit is $20. Your assignment: Underline the number 20. 
-Teaching Math in 1990: By cutting down beautiful forest trees, the logger makes $20. What do you think of this way of making a living? Topic for class participation after answering the question: How did the forest animals feel as the logger cut down the trees? There are no wrong answers. 
-Teaching Math in 2000: A logger sells a truckload of lumber for $100. His cost of production is $120. How does Arthur Andersen determine that his profit margin is $60?
+Thanks,
+Kate
 
    
-	 The FIA Futures Services  Division presents  OpTech 2002   Tuesday, April 16  At the New York  Marriott Marquis Hotel  	
- Register  before March 15 and save $55!  Early rate: $345 members; $400  non-members  Register online today: www.futuresindustry.org     More  information for operations professionals in one place, on one day than any  other conference?   New York  Exchange presidents (NYBOT, NYMEX, BrokerTec) discuss their plans for the  future.   Security  futures update: the latest regulatory developments and how they impact  operations professionals.  	 Plus:    Clearing Developments   Disaster Recovery   Anti-Money Laundering   Managing Risk in a  Real-time Environment  And the ever-popular "Ask  Your Regulator" Luncheon   	
-	 Full program details are now  available at www.futuresindustry.org .    If you do  not wish to receive emails from us in the future, you may opt out by  notifying us via e-mail at optout@futuresindustry.org  or  by writing us at 2001 Pennsylvania Avenue N.W., Suite 600, Washington, DC  20006.  	
+	
+	
 
- 
+This deal is input not to be confirmed.  Can you check into this and indicate 
+why it should not be confirmed.
 
-Just received a call from Virginia Loebel (609-936-8057) for a return of the $100,000 cash collateral (Independent Amount) we are holding.  She is sending a request which I will forward.  She says all trades have rolled off the books.
+Thanks!
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+I see that both of these deals have counterparty contact names in them now - 
+did this get taken care of by somebody else? I'm sorry for the late response 
+- I was out sick on Friday. Let me know if there's something else I can do on 
+these deals.
 
-As we work to turn the company around, interim CEO Steve Cooper is quickly becoming a credible advocate for our restructuring.  This week, Steve participated in a number of media interviews with print and wire service reporters.  Below are links to the stories resulting from those interviews.
+Kate
 
-FINANCIAL TIMES:  Enron chief considers law suits to recover cash
-http://home.enron.com/updates/articles/lawsuits.html
+   
+	
+	
 
-AP ONLINE:  New Enron CEO Cooper Sees Rebirth
-http://home.enron.com/updates/articles/notimpossible.html
+There are two deals that do not have contact names.  Can you check with the 
+trader and get him to enter names.  The confirmation has to have a contact 
+name or it cannot be prepared.
 
-CP WIRE:  Enron can be salvaged: CEO Collapsed company faces hurdles
-http://home.enron.com/updates/articles/salvaged.html
+Thanks!
 
-THE WASHINGTON POST:  Cooper's Crash Course; In Enron, the Turnaround Expert Faces His Biggest Challenge
-http://home.enron.com/updates/articles/crashcourse.html
+Deals #500465 and #500467
 
-REUTERS:  Enron's top execs to stay on post Ch. 11-CEO.
-http://home.enron.com/updates/articles/execsstay.html
+You're all set. Just to confirm, these are the deals I've approved and 
+auto-scheduled.
 
-DOW JONES NEWS SERVICE:  Enron Interim CEO: Still Interviewing Auditors
-http://home.enron.com/updates/articles/auditors.html
+483074 - 12/21/00
+471891 - 12/4/00 through 12/31/00
 
-HOUSTON CHRONICLE:  Enron utility sale could be canceled 
-http://home.enron.com/updates/articles/utilitysale.html
+Let me know if there's anything else I can do.
+
+Thanks,
+Kate
+
+Lester Rawson
+01/22/2001 09:27 AM
+Kate,

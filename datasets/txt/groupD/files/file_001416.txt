@@ -1,81 +1,78 @@
-Mark -
+San Juan Del. 
+Friday 					 872
+Saturday                       		 864
+Sunday                        			 852
+Monday					 882	                                                  	
 
-I thought that I would keep you informed of major decisions or analysis on 
-Dahbol from time to time.
+East Del.
+Friday					 583
+Saturday                      			 548
+Sunday                       			 570
+Monday 				 562                                             
+No major problems for the weekend.
 
-I was pleased to see the quality of our lawyers in India.  I think that it is 
-a solid internal team and we will be relying on the same external lawyers 
-that we have used throughout the life of the project.
+NNG
 
-Bruce
+Temps.                       (Actual)             (Projected)          (Normal)
+Friday			54				    53	
+Saturday                       49
+Sunday                         42
+Monday                        			  38   
 
-Bruce Lundstrom
-12/11/2000 11:39 AM
-Rebecca/Jim -
+System Load 
+Friday   		1682
+Saturday		1737                     
+Sunday                     			1900
+Monday                                                 2150 
 
-The India legal team has completed two important reviews:
+Line Pack
+Friday                            3492
+Saturday                        3318
+Sunday                         		 3410
+Monday		                                     3410		                     
+No major problems for the weekend.
 
-Permits/Approvals Review.  Sandeep Katwala led a group reviewing our permits 
-and approvals.  They feel pretty good about our compliance with these 
-permits/approvals.  As you have heard on previous phone calls, the day tank 
-seepage some time ago makes us the most nervous.  It seems to us that a 
-release from the site resulting in substantial groundwater contamination 
-plays pretty well in the court of public opinion given DPC's failure to "come 
-forward" on the issue (even though it was advised at the time of the release 
-that it had no legal obligation to do so).  Sandeep's note is below.
+Please see the attached.
+If you have questions please call.
 
-PPA Review.  Paul Kraske led a group reviewing the PPA.  His memo on this 
-issue is also below.  He feels pretty good about our ongoing compliance with 
-the PPA.  The instances of the non-compliance are not particularly material 
-and none would appear to play well in the court of public opinion.  I should 
-also note that it would be very difficult for MSEB to lawfully terminate the 
-PPA -- that remedy is not readily available to MSEB under the PPA terms.
+DS
 
-Both review efforts have relied somewhat on the representations of DPC 
-personnel.  The India legal team was able to "tie down" many significant 
-issues with written documentation but in many cases have relied on the oral 
-representations of our own employees to confirm compliance with our 
-obligations.
+ 
 
-There are a number of other legal review efforts underway and I will keep you 
-apprised as these reviews progress.
+good job!
 
-Bruce
-Sandeep Katwala
-12/11/2000 07:43 AM
-Bruce,
-Lauren, Narayan and Kunal have completed their review of DPC compliance with 
-clearances. Based on discussions with DPC personnel and a review of 
-correspondence where relevant, no material non-compliance issues have 
-surfaced which I feel would pose a problem under the PPA. There are two 
-instances under the Reserve Bank of India approvals DPC has failed to submit 
-reports to the Ministry of Finance within the time frame indicated; these are 
-however minor issues. We have to accept that there may be practical instances 
-where there may not be strict compliance at the site (eg the actual 
-construction of physical assets is not strictly as per the layout approved by 
-the authorities) but, from the discussions with DPC personnel none of these 
-have come to light. On the environment approvals DPC has submitted compliance 
-statements to the Maharashtra State Pollution Control Board which confirm 
-that DPC is in compliance with the conditions in the relevant approvals. We 
-have relied on these statements as being accurate. 
+Thanks DS
 
-With respect to the water pollution issue, as we saw on Saturday, DPC has 
-notified MPCB pursuant to the show cause notice of the measures taken to 
-mitigate the pollution off the site. That correspondence seemed to indicate 
-that there should be no further problems with this issue. However, my sense 
-is that we have not seen the end of this issue and in particular, the report 
-currently being prepared by GSDA has not yet surfaced in final form. There is 
-no guarantee that it will be positive. Shobhan's view that it is difficult to 
-see how a Court would support an injunction of some sort shutting down the 
-plant "permanently" given the remedial measures taken by DPC is persuasive - 
-you can however see that it provides excellent ammunition for PR purposes.
+Darrell called and informed us that there is a turbine down at the Fullerton Plant POI 36511.  For the Gas Day of 10/17 we will need to  confirm down the location to 18,000 dth.  Darrell is changing the capacity for the Gas Day of the 18th through the weekend. We have contacted the operator and we are expecting a call back to instruct us for Gas Day 10/17 confirmations. We need ensure that the gas remains confirmed down through the ID2 cycle. 
 
-Sandeep
+If you have any questions please contact either Cara (5-2871) or Chris (3-4826)
 
-Paul Kraske
-12/11/2000 06:23 PM
-Gentlemen-
-Attached is a short note we prepared summarizing our conclusions after an 
-initial review of PPA compliance.  Please feel free to call if you have any 
-questions regarding the attached.  Regards,
-Paul
+Thanks.
+
+Darrell called and informed us that there is a turbine down at the Fullerton Plant POI 36511.  For the Gas Day of 10/17 we will need to  confirm down the location to 18,000 dth.  Darrell is changing the capacity for the Gas Day of the 18th through the weekend. We have contacted the operator and we are expecting a call back to instruct us for Gas Day 10/17 confirmations. We need ensure that the gas remains confirmed down through the ID2 cycle. 
+
+If you have any questions please contact either Cara (5-2871) or Chris (3-4826)
+
+Thanks.
+
+According to the imbalance sheets we continue to over deliver to the two above mentioned I/C's.
+We need to short them 3000 a day.  Please build this into your plans.
+
+Thanks DS
+
+When we slow Gallup down or take it down to avoid the electric peaks, please log it.  This will help the field to keep 
+track of the days and give Rich Jolly and David Roensch (Tiny) the information they may need to answer questions.
+Your help in this matter will be greatly appreciated.
+
+Thanks DS
+
+Was on a conference call with Keith (TW gas control) and Ken Gruel (Griffith plant) Monday morning (September 3) 
+concerning pressure drop at the Griffith plant.  It was discovered that the TW mainline setpoint had been changed to 
+reflect the new order of 35,000 for the day.  The plant sent TW a schedule of hourly burns for the day.  They had 
+intended to take their 24hr rate with-in 12 to 14hrs.  Asked Keith to raise the TW mainline setpoint to approximately 
+120,000.  
+After speaking with Keith off line and asked him to open the spead sheet from Ken on their takes asked him to figure
+the hourly take for the 24 hrs.  He said that he made a mistake and didn't look at it.  The Griffith plant has been on line
+since sometime in April and this should not be anything new to the gas controllers.
+Asked Keith to call Ken back with Griffith and make sure they had Gas controls E:mail address and or fax number to send
+any revisions.

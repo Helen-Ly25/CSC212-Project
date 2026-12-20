@@ -1,74 +1,75 @@
-We have three areas currently reserved for our bidders, what we will call Teams A, B & C.  The room situation is as follows:
+Thanx
 
-Team A:  Main Conference Room 2991 = working phone
-              Satellite Breakout Rooms, 2992 & 2993 
-              
-	There are no coffee thermos's, cups, supplies or office supplies
+I think this is you area of expertise.
 
-Team B:  Main Conference Room 32c2
-               Satellite Breakout Rooms 3260 and Conference Room (unmarked) to the left thereof 
+I need to identify where certain storage and imbalance information reside on the  adhoc server. The attached document lists the data that is needed and where the data is in TMS. The next step is to identify which database stores the required information. 
 
-             Currently no working phones in this area.  There are no coffee thermos's, cups, supllies or office supplies
-
-Team C:  Main Conference Room 3371 = has working phone.
-              Satellite Breakout Room 3376 = no working phone.
-
-                         Has coffee thermos's & some coffee cups & supplies, needs office supplies.
-
-           I just met at noon with Lance Jameson who handles, phones, faxes & furniture (x54423) and he is working on getting us phones, a fax machine, a non-network printer, and at least one laptop computer portal in each Team area.  After looking at the areas,  Lance thought the easiest Team area to have completed FIRST would be the 29th floor area (it seems to have the right computer/phone jacks) WHICH HE WILL TRY TO GET COMPLETED BY THE END OF TODAY.  SECOND, we will target the 32nd floor.
-
-We have a fourth area available after this for Team D:  a suite of smaller offices/conference rooms also located on 29, in 2945, 2946, 2947, and around the corner in 2940.  2946, a smaller office has a workable phone there, Lance. We would need other phones installed there as well other the other equipment. 
- 
-
-OK for me.
-Tana, Kelly, Karen:
-
-The product long description below will fall under the new product type:
-
-=09US Benzene Fin Opt
-Credit (Tom Moran/Wendi Lebrocq) have approved copying the profiles for the=
- new product type from the following:
-
-=09US Unl Gasoline Fin Opt
-
-Please respond no later than 10 AM, Wednesday, October 10.
-
-Thank you.
-
-Stephanie,
-
-Let's copy the existing profiles for US Unl Gasoline Fin Opt Call and use i=
-t for this new product.
-Let me know if there are any questions.
-
-Regards,
-tm
-
-What do you think about coping profiles from US Benzene Fin Swap?
+Esther Dasilva has done some research and  found that part of this information is on the NNG adhoc database. We need your assistance to complete the mapping of this data to the adhoc tables. Can you meet with me and Esther on Tuesday to direct us to the correct path on mapping this data (see attached)?
 
 Thanks,
-Stephanie
- << File: ENA Financial GTC (credit).doc >>     << File: ENA Financial GTC.=
-doc >>=20
-Please provide a sigma factor for the following Product Type:
+Alice
 
-US Benzene Option  :
-Puts
-calls
-straddles
+					 << File: BO Critical Points.doc >> 
 
-The products are Asian Financial Options quoted in lots:  1lot =3D 1,000 ba=
-rrels =3D 42,000 gallons. =20
+Tracy, we have already given the plaques to the employees, but I think they would like the case
+as well.  So go ahead and send them to me and I will give them to the employees.  Thanks. Lynn
+
+Lynn:
+
+I sent service award plaques to you Friday, June 1, for Diana Porter and Karen Clapper.
+The plaques should have been enclosed in a presentation case.
+However, O.C. Tanner did not include the presentation cases in their packaging of the service awards.
+
+The presentation cases should be delivered to me this week.
+
+If you would like to hold off on the presentations, I will forward the cases to you
+as soon as they are received from O.C. Tanner.
+
+I apologize for this inconvenience.
+
+Please let me know if you have any questions.
 
 Thanks,
+Tracy Scott
+ETS HR
 
-Melba
+	Ava, what kind of calendars do you have?  Thanks. Lynn
 
-CALL
-US Benz Fin Opt  CMAI Spot AsC4.5        Oct01           USD/GL-L
+As 2002 approaches you will be needing new calendars and organizer refills if you would like for me to place an order please send me an email of the item number and model of your organizer.  Also if you need a calendar let me know.
 
-PUT
-US Benz Fin Opt  CMAI Spot AsP4.5        Oct01           USD/GL-L
+Thanks,
+Ava-3-5842
 
-The Term of the Transaction shall be from the Effective Date of 01 Oct 2001=
- to the Termination Date of 31 Oct 2001.
+FYI.  Thanks. Lynn
+Tangie Dykes
+06/04/2001 03:05 PM
+Debbie
+
+Northern has received a payment $820,000 for Strangers Gas.  The dollars were
+placed under Oneok Field Services, SAP account number 4000003626 .  Would 
+you please apply the dollars.
+
+Thank you 
+
+Tangie, very good letter.  I am assuming this does not include the PVR OBA, but all others.
+Is that a right assumption?  Thanks. Lynn
+
+Tangie Dykes
+06/04/2001 02:51 PM
+Jerry,
+
+Attached you will find the Oneok OBA spreadsheets which identify the cumulative OBA imbalance
+through April 2001.  In order to balance to your monthly Confirmation Letter that Northern sends I 
+have made some changes to the spreadsheets to make it easier for both of us to identify the 
+cumulative imbalance by contract.
+
+As per our phone conversation the Burdett (17378) point was sold to Golden Belt Transport, LLC, 
+effective 2/1/01 but, the imbalance volumes are still being placed under your OBA contract.  I am
+working with others here at Northern to get this corrected.
+
+Currently I have identified that Oneok owns Northern $2,401,128.62 on all the OBA contracts 
+(Ellis-Woodward-Clark OBA's=$316,846.96 due NNG; Delhi Beaver OBA=$171,781.26 due Oneok;
+Orignial OBAs = $2,212,211.59 due NNG).  It was stated that both parties would cash-in/out the 
+imbalances on the Original OBA contracts, on a quarterly basis.  At this time I am requesting that we
+cash-in/out the Original OBA's and the Delhi Beaver OBA since, Oneok no longer operates the 
+point.

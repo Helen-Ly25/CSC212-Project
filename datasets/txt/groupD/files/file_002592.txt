@@ -1,75 +1,74 @@
-Even more current...
-Attached are clean copies of the CA Development Agreements showing the
-changes to the invoice provision and removal of the  periods in "LLC",
-as well as blacklines showing that those were the only changes made to
-the agreements.
- <<CA Development I Facility Agt - Comparison of V 6 to 7.DOC>>  <<CA
-Development II Facility Agt - Comparison of 7 to 8.DOC>>  <<break out
-agreement for CIS01 (12/20/00).DOC>>  <<break out agreement--CIS02
-(12/20/00).DOC>> 
- - CA Development I Facility Agt - Comparison of V 6 to 7.DOC
- - CA Development II Facility Agt - Comparison of 7 to 8.DOC
- - 00).DOC
- - 00).DOC
+Any GCP adjustments will be highlighted in red.
 
-Are we ready to sign these today?  How many originals do we need?
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-Thanks,
+ 
 
-Kay
+Best Rgds.
 
-The ABB breakout contract and the GE breakout contract are just about done.  
-I'm not volunteering for change order duty.  Do you think this is a good 
-Roger task?
-Jeffrey Keenan@ECT
-01/04/2001 11:51 AM
-Kay:
+Samuel x3-9890
+ENW_GCP
 
-How are we coming along on the items below? (I was assigned to monitor the 
-progress . . . sorry)
+Please see attached.
 
-Jeffrey Keenan
-12/18/2000 02:13 PM
-Shelby Malkemes@ENRON
-Shelby Malkemes@ENRON
-Shelby Malkemes@ENRON
-12/18/2000 02:13 PM
-12/18/2000 02:13 PM
-Please follow-up on the City of Austin change orders with Kay Mann.
-karla.hesketh@us.abb.com on 12/18/2000 10:07:48 AM
-Ben/Rebecca,
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-There are several changes which we have been asked to proceed with for which 
-we
-have not received contract change notices.
+US Steel Hot Rolled Plate Phy
 
-They are:
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-1)   Hauling and Installation of City of Austin Transformers (LNL9521-1 & -2)
-$93,200.00.
-2)   An additional crane for the City of Austin transformers (ABB S O Nos.
-LNL9521-1 & -2) during the hauling and installation $9504.00.  Verbal OK from
-Ben to Mike.
-3)   A change authorized by D. Hammond/Enron to the Las Vegas Transformers
-(LNL9518-1 & -2) including redesign costs, additional radiators and use of 
-high
-delivery fans.  $49,500.00 X 2 = $99,000.00.
-4)   On 11/15/00 Mike Coleman advised ABB St. Louis to proceed on 
-(modification
-of the covers/bushing turrets for use at higher altitude) on the Fountain
-Project Colorado transformers(LNL9518-1 -2 & -3).
-We have not received a change order in the amount of $15,200.00 X 3 =
-$45,600.00.
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-There is also one (Item 5 below) pending authorization to proceed.
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
 
-5)   We await authorization to proceed and a change order from Ed 
-Dannhaus/Enron
-for the Fountain Project Colorado transformers (LNL9517-1-2 & -3) to proceed 
-to
-add 2 air terminal chambers to each of these transformers $19,500.00 per
-transformers X 3 =  $58,500.00
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
 
-Will these items be included in the facility agreement?
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
 
-Please call if you need additional information regarding the above.
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+Thanks Bill - appreciate your help!

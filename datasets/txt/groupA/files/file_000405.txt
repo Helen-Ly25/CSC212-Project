@@ -1,88 +1,80 @@
-Kim,
+- EWEB Response to Enron Markup of ISDA Schedule 11-28-00.doc
 
-This is my first attempt at providing bullets. Let me know if you want them in a different style/etc...
+Attached is the latest listing of executed equity agreements.  We have a 
+separate listing for futures agreements but the brokers are different from 
+equity brokers.
 
-Agave hook up - Agreement and amendment letter created as blessed by legal. Currently circulating through other key departments. To be sent out early next week.
+Dennis:
 
-Trans Pecos - Economics and design being redrafted to look at a 350,000 MMBtu/d pipe. After numbers are worked, we will reapproach PEMEX
+Attached are two "templates" for power trades confirmed under an executed 
+ISDA Master Agreement, one is for a swap and the other for an option (cap or 
+floor).  Ignore the symbols and elections which are only to feed deal terms 
+into our confirmation system.  The specific terms of each trade (dates, 
+notional quantities, price indexes and pricing, etc.) would be inserted into 
+the format.  I hope this helps. Sara
 
-Southern Trails - A nonbinding bid is being put together for ~$5-7million. The bid letter is in legal and is due on Monday. Are main push at this point is to get into the data room
+Thanks
 
-Mark McConnell
-Transwestern Pipeline Company
-713-345-7896 office
-713-822-4862 cell
-713-646-2551 fax
-mark.mcconnell@enron.com
+	Melissa Ann Murphy
+	11/29/2000 09:04 AM
+		 
+Hi Sara, Joe Hunter said you were looking for some power templates.  Let me 
+know if you want to see examples of deals where all of the information is 
+filled in.
 
-When: Thursday, October 18, 2001 10:00 AM-11:00 AM (GMT-06:00) Central Time (US & Canada).
-Where: TBD
+Thanks!
+Melissa
+3-1886
 
-*~*~*~*~*~*~*~*~*~*
+FYI:  We have several "Total" agreements.  I don't know the relationship. =
+=20
+Are these commodities global?   SS
 
-Let's talk about it tonight. I certainly don't mind a smaller Christmas. I'm worried about what Ramie thinks.
+John J Shoobridge@ENRON_DEVELOPMENT
+08/05/99 05:20 PM
+Pat,
 
+I have faxed to you the financial statements of  Total Austral S.A..
 
-Mark
+We are potentially entering into a MSA with this customer. The first=20
+transaction we are thinking about is a financial Swap to hedge their=20
+Propane-Butane production in Ca=0Fadon Alfa according to the following deta=
+ils:
 
+1. Swap      Prices     Prices
+SWAP (cents/ gallon) - Bid=091 year=096 months
+Propane=0935 3/4 =0938 3/4
+Butane=0940 3/4=0943 1/2
 
+2. Put Option
+Put Option (cents/gallon)=091 year - Premium=091 year - Strike=096 months -=
+ Premium=096 months - Strike
+Propane =092.5=0932 3/4=092=0935 3/4
+Butane=093.0=0937 3/4=092 3/8=0942
 
+Propane
+Volume: 45.000 metric tons. =20
+Starting date: Nov 1   =20
+Butane:
+Volume: 19.000 metric tons.=20
+Starting date: Nov 1
 
+Sara: Would you please start drafting an MSA with Total Austral S.A.? Pleas=
+e=20
+let me know if you need any aditional information.
 
+Regards
 
+John Shoobridge
 
-I think we should go smaller for Christmas. Boots can wait until next year. We have Alphonse to pay, plus JDF, plus I still haven't given anything to A&M for the year.
+	Sara Shackleton
+	11/29/2000 11:41 AM
+		 
+Dennis:
 
-
-Sarah Hlavinka McConnell
-Associate General Counsel
-Compaq Computer Corporation
-MS 110701
-20555 SH 249
-Houston, TX 77070-2698
-Phone (281) 514-4933
-Facsimile (281) 518-7501
-sarah.mcconnell@compaq.com <mailto:sarah.mcconnell@compaq.com>
-
-
-
-
-Mark, Continental's flight to Salt Lake City has moved to 8:51p. Hope you are satisfied.
-
-adr
-AGENT MC/MC BOOKING REF Y6PYXQ
-
-MCCONNELL/MARK
-EB 1343
-
-ENRON BROADBAND SERVICES
-
-
-
-
-
-DATE: puso 25 2001
-
-SERVICE DATE FROM TO DEPART ARRIVE
-
-CONTINENTAL AIRLINES 28OCT HOUSTON TX SALT UT 851P 1100P
-CO 740 K SUN G.BUSH INTERCO SALT LAKE CITY
-TERMINAL C TERMINAL 1
-NON STOP
-RESERVATION CONFIRMED 3:09 DURATION
-AIRCRAFT: MCDONNELL DOUGLAS MD-80 ALL SERIES
-
-HOTEL 28OCT MARRIOTT SALT LAKE CITY
-31OCT pihezo S. WEST TEMPLE
-SALT LAKE CITY, UT 84101
-UNITED STATES OF AMERICA
-TELEPHONE: 1-801 5310800
-FAX: 1-801 5324127
-CONFIRMATION: 81511419
-REFERENCE: CTYK00
-SINGLE ROOM
-RATE: HFH USD 149.00 PER NIGHT
-GUARANTEE GIVEN
-ENRON CORP
-TO AVOID BILLING CANCEL BY 6PM DAY OF ARRIVAL.
-rocereke HOTEL RATES MAY BECOME AVAILABLE. PLEASE INQUIRE AT CHK IN
+Attached are two "templates" for power trades confirmed under an executed 
+ISDA Master Agreement, one is for a swap and the other for an option (cap or 
+floor).  Ignore the symbols and elections which are only to feed deal terms 
+into our confirmation system.  The specific terms of each trade (dates, 
+notional quantities, price indexes and pricing, etc.) would be inserted into 
+the format.  I hope this helps. Sara

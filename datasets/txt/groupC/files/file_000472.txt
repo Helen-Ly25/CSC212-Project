@@ -1,75 +1,74 @@
-Hi Evie:
+Souad would need to roll up to the Central desk in natural gas, I would say she should be set up similar to Denver Plachy.
 
-Two quick things:
+Please shout with any questions or additional information that you may need.  Thanks.
+PL
 
-1) My understanding is that the PUC has denied the applications for
-rehearing.  There's a group that is fixing to take it to the court of
-appeals level--can't see any downside ( a) argument is that the PUC
-erred in its decisionmaking--no record, no facts, no evidence, etc., and
-that it needs to go back to the drawing board and get the process right
-before it suspends anything--and b) the heavy-lifting was already done
-getting the app. for rehrng prepared).  Seems like getting a chance to
-re-argue at the PUC has alot of positives.  Were you planning on doing
-anything?
+Aruba-Sply is an active book, there are just a few deals and there are two with external counterparties.
+PL
 
-2) I want to talk to Michael Alcantar about some interesting QF ideas,
-but wanted to check with you first.  Frankly, I'm ignorant as to whether
-that still occupies a big spot on his plate, if he represents the same
-folks, etc., and thought I'd check with you first.
+Phillip
 
-Hope (all things considered) you're doing well.
+Please take a look at the emails below and let me know what you think about the ARUBA?
 
-Best,
-Jeff
+Thanks
 
-Just let me know.
+Keith
+Keith -
 
-Thanks, yes I would at some point.  I have a theory for avoidance of forward costs that I've been working on and quietly marketing.
+Anything in risktrac that is "-PHY" is intra-month.  Anything with "-PRC",  "-BAS", "-IDX", "-GDI",  are all "term" books.  There are some rules around "-GDL" where it is intra-month for all but two days at the end of each month.
 
-Thanks.  I think that's, well, a very aggressive view of how IOU debt
-and past and forward DWR costs are likely to be treated.  Be happy to
-discuss further if you like.
+The OIL-NG (Lavo's) book would only have internal deals.  That may be why his book is not in credit.  Not really sure what the deal is with ARUBA-SPLY.  You should probably give Phillip Love a call.
 
-Best,
-Jeff
+Jeff-
 
-Jeff:
+I'm looking with the AGG-CREDIT portfolio to determine if the portfolio content is complete/correct.  In doing a comparison between AGG-CREDIT and AGG-PROD-DPR-BU, the following books are shown as active in AGG-PROD but not included in CREDIT.  Any thoughts on whether or not these should be included/excluded?  Based on the book id, I assume they are not intramonth - thus should likely be included.  
 
-1.	Yes, very likely.
+ARUBA-SPLY-PRC	US Gas Central		
+OIL-NG-HDG-C-CA-GDL	US GAS Financial		
 
-2.	415.421.4143
+Separately I heard that there are books labeled as intramonth that include forward positions & vice versa forward books that contain intramonth positions.  Do you have a listing of these?
 
-3.	I've been faced with implementing DA deals this last week.  I've
-heard
-two marketers say that there will be no "exit fees" -- i.e., no
-responsibility for utility debt or past or forward DWR costs.  Is this a
-commonly held view (or fantasy) among marketers?
+Thanks
 
-Evie
+KC
 
-Thanks, Evie.
+separate region.  It is within the Mich P&L.  Also starting in October, Central transport will no longer be in FT-OC, it will be in Aruba and needs to continue to roll up to Central.  Do I need to call you back?
+PL
 
-1) If someone writes a decent appeal, might you folks be interested in
-signing?
-2) Do you have Michael's # where I can reach him tomorrow.  Sorry for
-the bother.  And if you'd like to hear about what we're thinking about
-regarding QFs, be happy to share it with you as well.
+P LOVE,
 
-Be safe,
-Jeff
+For September OA, do you want Ontario broken out as a seperate region or rolled into Central region? 
 
-Hi Jeff:
+Thanks,
+G MAU
 
-1.    Don't know at this point what if anything we'll do.  We haven't,
-as you undoubtedly seen, taken a lead on DA issues.  We do, however,
-have another case up our sleeve that would aid DA should it come to be.
-More when that develops.
+thanks
 
-2.    Yes, Michael does QF work.  He typically works with the QFs who
-have contracts to sell power; I work more on the consumer side with the
-QFs who build primarily to self-serve.    (In other words, he looks more
-a power generation, I look more at end-user issues.)  Certainly feel
-free to call him.  He's in DC today at the RTO workshops, but I believe
-he'll be here tomorrow.
+Done.
 
-Hope you're safe and well.
+Can you please grant access to calc the ENA-FT-WT-SOCAL book to the following people:
+ebrady
+dgiron
+plove
+
+Thanks.
+PL
+
+did you get to this?
+ 
+
+Hey Bruce or Phillip,
+ 
+Could one of you please make sure these two deals get flipped to 
+the FT-US/CAND-ERMS book by 2:30 Houston time.  I'm just waiting
+for these two deals to be fixed before I get started on my invoicing.
+ 
+Please let me know if you have any questions on this.
+ 
+Thanks
+Stacey
+
+work with ed on this and please do this asap.  Check the rest of your books as well please.  Rember this will be any deal with Transcanada and any other canadian counterparty.  Or search in TAGG for your book with ECC as the Enron counterparty - should take 5 minutes.  Thanks.
+PL
+
+Hey Phillip,

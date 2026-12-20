@@ -1,77 +1,74 @@
-Mitch Robinson & Mike Miller
+Request ID          : 000000000077422
+Request Create Date : 11/27/01 12:36:56 PM
+Requested For       : darin.presto@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Guys, have we started the mobilization on the tear-down of the two 501FD's at 
-Gleason?  Will they be machining the equipment on site - it appears to me 
-that we should not let that equipment leave the site if possible.  Do we have 
-a credible site rep from Westinghouse for both Wheatland and Gleason?  
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077421&Page=Approval to review and act upon this request.
 
-Please advise.
+Request ID          : 000000000077421
+Request Create Date : 11/27/01 12:35:25 PM
+Requested For       : john.anderson@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Thanks
-Delainey
-David W Delainey
-05/15/2000 04:42 PM
-Guys, I understand that none of the facilities were available today - I 
-thought we were targeting 750 MW.  What is the updated availability schedule 
-for each unit?  We are only a couple of weeks from June 1.  Please advise.
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077420&Page=Approval to review and act upon this request.
 
-Regards
-Delainey
+Request ID          : 000000000077420
+Request Create Date : 11/27/01 12:32:42 PM
+Requested For       : craig.dean@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Mark, FYI - In my estimation this business is no bigger than Mexico or the 
-Toronto business ie) $25 to $30M in real value with reasonably high risk.  I 
-see no value in having two different agendas being pushed in S. America.  I 
-also believe that we could cut overhead and right size the organization and 
-not loose any capability.  Early estimations are a reduction in budgeted OH 
-by at least a third to one-half.  Did you or Jeff speak with Jim?
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077419&Page=Approval to review and act upon this request.
 
-Regards
-Delainey
-David W Delainey
-11/22/2000 04:08 PM
-Jim, my understanding is that there continues to be some discussion on 
-whether there will be functional seperation of the retail and wholesale 
-businesses and to what extent and under what strategy these are undertaken.  
-I am not sure that we want to put ourselves in a box under any structure 
-until these things are completely ironed out eg) country managers et al.  I'm 
-not in agreement with any memo that further details the organization beyond 
-what was outlined in the original memo.  However, I am in agreement that this 
-needs to get resolved ASAP unfortunately Frevert and Skilling and most of the 
-first world is out this week.  I ask for your patience.  
+Request ID          : 000000000077419
+Request Create Date : 11/27/01 12:31:21 PM
+Requested For       : steven.merriss@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Lets discuss.
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077418&Page=Approval to review and act upon this request.
 
-Regards
-Delainey
-James M Bannantine@ENRON_DEVELOPMENT
-11/22/2000 05:37 PM
-Draft memo on the functional alignment of South America under the new 
-organization.  Would like to send out to the South America organization 
-tonight to give people partial information on work in progress.  Silence is 
-bothering people a lot and the company is at risk of losing people.  
-Definitive organization memo out in the coming days, after complete 
-coordination with wholesale and retail in Houston.  Look at the first version 
-of the memo.  Please reply with any comments asap.
+Request ID          : 000000000077418
+Request Create Date : 11/27/01 12:30:11 PM
+Requested For       : eric.linder@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Joe, I would appreciate a quick call by you to Larry to ensure that his 
-organization is focused to get these plants over the goal line ASAP.  We 
-still have technical issues with the vendor that need to be addressed.  I 
-believe EE&CC is working the issues; however, a phone call from you to 
-emphasize the importance to Enron will add extra encouragement.
+You have received this email because you are listed as a data approver. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000077417&Page=Approval to review and act upon this request.
 
-Thanks.
+Request ID          : 000000000077417
+Request Create Date : 11/27/01 12:28:54 PM
+Requested For       : leaf.harasin@enron.com
+Resource Name       : Enpower North America West Production PMI Admin Write
+Resource Type       : Applications
 
-Regards
-Delainey
-David W Delainey
-05/15/2000 04:42 PM
-Guys, I understand that none of the facilities were available today - I 
-thought we were targeting 750 MW.  What is the updated availability schedule 
-for each unit?  We are only a couple of weeks from June 1.  Please advise.
+Group-
 
-Regards
-Delainey
+We are currently owed money by CERS (approximately $100,000). We need to net this to a zero by Friday. It is very important that each of you call CERS and purchase energy from them to net this position out. Otherwise--we will see a loss of $100,000. Let's make this problem go away.
 
-Lew, it looks like I have some appointments I can't get out of on the 24th; 
-however, we could be out there by noon on the 25th.  How does that fit?  I 
-did get a call from Mike letting me know that he would be sending over the CA.
+Thanks,
+Bill
+
+Bill,
+
+The estimated time of the call from EPE that we were not checking out with SRP is about 11:30pm pst.  I immediately called SRP back at that point.
+
+Darin
+
+Bill,
+
+For He 24 EPE was prescheduled to send 50mw to the ISO.  The schedule was cut earlier in the day.  There was no note on the model or in Lotus notes.  When the issue was brought to my attention by EPE gen. I looked in the service book and found a note about it.  I called SRP at 9:30 pst to verify that they were receiving the power.  Jose at SRP said he was receiving nothing from EPE for he 24.  The schedule was ultimately taken out.  SRP later called El Paso and said they were not checking out.  I discussed the issue with Jose and he did not agree that our conversation took place as it did.  I tried to get him to take out the schedule and he would not, so I suggested that we pull the tapes.  However, there is a tag for the schedule-  Tag#1125D.  In retrospect I should have given the tag# to Jose.
+
+Darin
+
+Thanks for reserving the room.
+I will not need any food ordered.
+Thanks,
+Bill
+
+I have reserved Mt. Hood at 4pm for your group.
+Will you need any food ordered??
+
+Jill

@@ -1,75 +1,75 @@
-As of now, does this date still work for you?  I want to get out information 
-to let the employees know about the sessions - I was a bit hesitant to do so 
-before now just in case you did have to cance.
+Does anyone have permission to access your Email/Calendar?  No
+    If yes, who? =20
 
-I hope that you are well.
+Are you responsible for updating anyone else's address book?  No
+    If yes, who? =20
 
-Kind regards -
-Amy
+Is anyone else responsible for updating your address book?  No
+    If yes, who? =20
 
-Michelle Cash
-06/30/2000 03:03 PM
-Amy, that day may not work after all.  I'll get back with you if it doesn't. 
+Do you have access to a shared calendar?  No
+    If yes, which shared calendar? =20
 
- In any event, the training lasts about an hour.  I'll need a video player 
-and a projector for a powerpoint presentation.  
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)?  No
+    If yes, please list here: =20
 
-Thanks.  Michelle
+Please list all Notes databases applications that you currently use: =20
 
-Amy FitzPatrick
-06/30/2000 04:56 PM
-Michelle -
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
 
-It looks like the 26th of July works best for everyone here.  I hope that 
-this date still works for you.
+Will you be out of the office in the near future for vacation, leave, etc? =
+ No
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
 
-Can you let me know how long the sessions take and what a good number is so 
-that I can get these scheduled?
+Charlie:  We made a request to MHI last week and with this memo, I will follow up with Frank Hosak to make sure that it is on the items to be discussed this coming Wednesday.
 
-Thanks and have a great weekend.
-Amy
+Frank:  Would you please make sure that we have this item on the Agenda and tell them we are expecting an answer.
 
-Privileged and Confidential 
-Attorney-Client Communication
-This E-Mail Contains Legal Advice
+thanks, bill fox 
 
-In the Barbed Wire Purchase Agreement is the provision that the Purchaser has 
-45 days to identify those employees of Company whom it would like the Company 
-to terminate from employment prior to closing.  The Seller is providing a 
-limited indemnity for Purchaser's actions in selecting those employees.  The 
-indemnity expressly excludes claims against ENA for the selection of those 
-employees.  This indemnity thus excludes claims for discrimination on the 
-basis of age, sex, race, religion, etc.  The indemnity exclusion also could 
-be interpreted to exclude claims for tortious interference.
+   
 
-Thus, if ENA is going to exercise its right to select Company employees under 
-that provision, ENA will assume the risk of claims by affected employees.  I 
-can assist  you in identifying legal risks in the selection process and 
-determining methods to manage the risks of those claims.
+Bill,
 
-Let me know if you would like to discuss this issue.
+I understand that you are the contact person for MHI concerning the ash spec for the 501F turbine being used on the Ft. Pierce project.  I have been working with Matt Tezyk to finalize all issues concerning this fuel oil spec. Please let me know as soon as possible what the MHI response is regarding the inability to get 0% ash fuel oil.   We are trying to get closure on this issue so we can order the fuel oil to replace that which we caused FPUA to burn to begin construction on the site.
 
-Michelle Cash
-x3-6401
+Thanks!
 
-Attached for your review is a memo from Michelle and Kriste regarding the 
-above referenced.
+Charlie Weldon
 
-memo
+<Embedded StdOleLink>
 
-Assignment Letter
+One G2 was 10.5.  Other was ~9.5.  G3's were 7.5 ish, maybe 8.  I thought it was a pretty good deer.  He would have been really good next year but we've let so many go like that not to ever see them again... , I'm really glad he got this one to break his 7 year drought.  This was his 8th season.
 
-I am going to send these one at a time because they want all fit in one email.
+That is not a bad buck at all.  Do you know  what the lenth of the G2's and G3's are???  They look pretty  descent.
 
-Twanda, could you please print for my review?  Thanks a lot!  MHC
-	Michael Slade
-	07/21/2000 08:26 AM
-	
-Hello Michelle
+Bill,
 
-Twanda gave me your name - would it be possible for you to have a quick look 
-through the attached consulting agreement that our new acquisition, MG Plc, 
-wish to enter into with Colorado Global Resources, and confirm that it is in 
-order?
+I understand that you are the contact person for MHI concerning the ash spec for the 501F turbine being used on the Ft. Pierce project.  I have been working with Matt Tezyk to finalize all issues concerning this fuel oil spec. Please let me know as soon as possible what the MHI response is regarding the inability to get 0% ash fuel oil.   We are trying to get closure on this issue so we can order the fuel oil to replace that which we caused FPUA to burn to begin construction on the site.
 
-Many thanks.
+Thanks!
+
+Charlie Weldon
+
+Hi Jay,
+
+Please find the attached file. It has two more tabs for the two regressions, one replacing the holes in the data(reg-wo-hole) and one with manipulation in the holes of the data (Regression-w-hole). Both the regressions suggest similar results. The graph shows regression output. We might want to try only the winter data if that is what you are looking for. Or, we may also put the restriction on the regression that the gas consumption cannot go down beyond 5000 (to take care of negative estimates).
+
+Let me know what you think and I would be happy to do the further analyses.
+
+Thanks 
+
+Could you please run regression analysis on some data in this worksheet.  The two data arrays are on the "Daily" tab in column C and on the "Temperature" tab in column F.
+
+Thank you,
+
+Jay Reitmeyer
+33536
+
+ << File: daily usage values2.xls >> 
+
+Doug,
+
+This note is just to confirm my voicemail message this morning  indicating that the charges for the Fuel Oil sample check for vanadium should be charged to Co# 0413, RC # 106230.  According to the spec sheet I have, the ASTM method for vanadium is D3605 and the units of measurement are ppm (wt).

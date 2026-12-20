@@ -1,74 +1,81 @@
-4/21/01		26783
-4/23/01		30685
+Tanya Tamarchenko
+04/09/2001 05:13 PM
+Everybody,
 
-Thanks again.
+this week our regular meeting will be devoted primarily to 2 subjects:
+1. Simulating power prices in VAR;
+2. Capturing correlations across commodities as well as across term structure 
+of
+forward prices.
 
-Mat
+Research will present some suggestions based on data analysis.
 
-Amanda,
+Detailed agenda is enclosed.
 
-Please move the file i sent you from the Testing tab to the West directory under the Pipeline tab.  I have updated it in the Testing tab so discard the version i emailed.  Thanks.
+Please, let Shirley Crenshaw know if you are not planning to attend.
 
-Mat
+Tanya.
 
-lasjkdfakl; sdal;sdj ;alsdfj kl;asdjf
+Hello all,
 
-Chris,
+The program for next week's conference is posted at the following address:
 
-Remember way back when......we threw out a bunch of PGE (#17) data that we were going to reload from the saved html files?  Anyway, it looks like we're missing data from 2/7/01 through 3/12/01.  As we discussed, we should have the html files so can we run those through the transform and get them into the database?  Let me know if there are any issues.
+http://hsb.baylor.edu/html/martinj/Tff2001/ProgramIII.htm
 
-Mat
+We have lots of fun stuff planned to go with the serious so come prepared
+for a great weekend.
 
- 
+John
 
-Ashley,
+John D. Martin
+Carr P. Collins Chair in Finance
+Finance Department
+Baylor University
+PO Box 98004
+Waco, TX 76798
+254-710-4473 (Office)
+254-710-1092 (Fax)
+J_Martin@Baylor.edu
+web:    http://hsb.baylor.edu/html/martinj/home.html  
 
-There's a changed deal in my book with Counterparty City of Pasadena.  I believe I originally input the deal to go to Mike's book, which is the correct book.  It appears that maybe you changed it thinking it was a mistake.  ??
+H,lyette,
 
-Mat
+I am working systematically through un-answered messages.
+Yes, I shall be delighted to meet your friend.
 
-Jose,
+Vince
 
-Can you please add Zac McCorroll to the distribution list for the West temperature sheet.  Thanks.
+Helyette Geman <geman@dauphine.fr> on 04/05/2001 04:58:47 AM
+Dear Vince,
+A friend of mine,Head of Research and New Projects in a major bank,
+wanted to get in touch with the energy industry to possibly develop
+working relationships.I said that Enron was the right place to start
+and "you" the right person to meet.In this order,he would come to
+the Power 2001 and I would introduce him to you.
+Is this O.K with you?
+Best regards
+Helyette
+H,lyette Geman
+Professor of Finance
+University Paris IX Dauphine and ESSEC
 
-Mat
+Rakesh Bharati@ENRON
+04/05/2001 09:45 AM
+Vince and Stinson,
 
- << File: Book2.xls >> 
+Here is the copy of the spreadsheet for your review.  This will form the 
+basis for the discussion with AA today.
 
-I think this is all for now...of course, he should have access to all of the items within the West directories below.  Thanks.
+The arguments are provided in the sheet named "Simulation."  Case1, Case2, 
+Case3 and Total have the simulation templates.
 
-Mat
+Rakesh
 
-Besides the following, what else does Zac need access to?
-
-O: ECT/West/Fundamentals/Demand/gas_power0725
-O:ECT/West/Fumndamentals/Demand/Regressions
-R: Webcontent/gastrade/west_desk/power database
-
-Let me know.
-
-Thanks
-Ina
-
-The value should be 0 for R (the value moved from DRN 30685 which should have been changed to zero) and 30685 for D.  All the values were D's consistent with the existing data for DRN 30684 for those days prior to moving the R values over (which should be zeros for those days).
-
-Mat
-
-on the 23rd, should the value be 0 or 30685?  also, what flow type do these numbers correspond to?
-
-thanks,
-chris
-
-Chris,
-
-More changes............
-
-For DRN 34585, please change the utilization value in the usage table for 4/23/01 to zero.  Then change the DRN on all of the usage data for 34585 to 34584 and delete location 34585.  In addition, please make the following utilization value changes to the usage data for DRN 34584:
-
-4/2/01		28954
-4/3/01		31401
-4/4/01		31401
-4/5/01		38490
-4/6/01		23116
-4/7/01		28674
-4/8/01		31311
+http://search.netscape.com/cgi-bin/search?cp=nsiwidsrc&search=reverse+search&x
+=36&y=1
+ERisk <ERisk@email.eRisks.com> on 04/05/2001 10:41:53 AM
+Please respond to <info@erisk.com>
+We are sending you this email because you requested more information
+from us after hearing us speak at a conference, stopping by our
+booth in an exhibit hall, or indicating to one of our partners that
+you would like to receive risk management-related emails.

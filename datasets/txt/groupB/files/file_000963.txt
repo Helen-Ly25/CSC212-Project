@@ -1,74 +1,103 @@
-kreatecd local root compromise
+Elida Aguilar @ ENRON
+	
+	10/04/2000 11:34:18 AM
+	
+	Patricia Flores <PFlores@corestaff.com>
+	10/04/2000 11:12 AM
+		 
+ - WISHES1.ppS
 
-TESO has found a vulnerability within the kreatecd application for
-Linux. An attacker can gain local root-access. Halloween Linux Version 4
-and SuSE 6.x are vulnerable. According to the TESO advisory, the author
-of the software has been notified. The advisory recommends removing the
-suid bit of kreatecd.
-See the exploit:
-http://www.cs.uni-potsdam.de/homepages/students/linuxer
-************
+I will be out of the office on Tuesday, October 10th. My son Joseph and I 
+have follow-up appointments on this day.  Thank You.
 
-'Melting Worm' slithers into the wild
+Angela Barnett
+10/03/2000 01:54 PM
 
-From Computerworld: A new worm now "in the wild" has the potential to
-shut down Windows platforms and make the operating system permanently
-unusable.
-Read the article:
-http://www.nwfusion.com/news/2000/0316worm.html
-************
+Angela Barnett
+10/03/2000 01:54 PM
 
-Vulnerability in Microsoft SQL Server 7.0 encryption used to store
-administrative login ID
+thank you
+Leslie, 
+Per our conversation, Confirmation Letters that have an Attachment   Annex 
+A-General Terms and Conditions ("GTC")...
 
-Internet Security Systems (ISS) has identified a vulnerability in the
-encryption used to conceal the password and login ID of a registered SQL
-Server user in Enterprise Manager for Microsoft SQL Server 7.0. When
-registering a new SQL Server in the Enterprise Manager or editing the
-SQL Server registration properties, the login name that will be used by
-the Enterprise Manager for the connection must be specified. If a SQL
-Server login name is used instead of a Windows Domain user name and the
-'Always prompt for login name and password' checkbox is not set, the
-login ID and password are weakly encrypted and stored in the registry.
-http://xforce.iss.net/alerts/advise45.php3
-************
+If an Enron Confirmation Letter is returned to us executed (full signature, 
+no changes made), but the Annex A is not attached, we do not have to see the 
+document.  
 
-Patch available for "Malformed Media License Request" vulnerability
+We do have to see the Confirmation Letter if the Counterparty has made any 
+changes what so ever, including strike throughs or trader name changes.  
+If you have any questions please do not hesitate to call. 
 
-Microsoft has released a patch that eliminates a denial-of-service
-vulnerability in Windows Media License Manager. The vulnerability could
-allow a malicious user to temporarily prevent the license server from
-issuing further licenses to customers for protected digital content such
-as music and video.
-http://www.microsoft.com/technet/security/bulletin/fq00-016.asp
-************
+Thank you 
+Stephanie
+Enron Power Marketing, Inc
+x39210
 
-To contact Jason Meserve:
-*********************************************************
-Subscription Services
+Shauncy Mathews
+09/15/2000 12:51 PM
+	
+	Elida Aguilar @ ENRON
+	
+	09/15/2000 12:30:04 PM
+	
+	Patricia Flores <PFlores@corestaff.com>
+	09/15/2000 11:58 AM
+		 
+      
 
-To subscribe or unsubscribe to any Network World e-mail newsletters,
-go to:
-http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+      ON A POSITIVE NOTE:
+      On a positive note I've learned that no matter what happens,
+or how bad
+      it
+      seems today,
+      life does go on, and it will be better  tomorrow.  I've
+learned that you
+      can
+      tell a
+      lot about a person by the way he/she handles these three
+things: a rainy
 
-To change your email address, go to:
-http://www.nwwsubscribe.com/news/scripts/changeemail.asp
-
-Subscription questions? Contact Customer Service by replying to this
-message.
-
-Other Questions/Comments
-
-Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
-mailto:jcaruso@nww.com
-
-For advertising information, write Jamie Kalbach, Account Executive,
-at: mailto:jkalbach@nww.com
-
-Network World Fusion is part of IDG.net, the IDG Online Network.
-IT All Starts Here:
-http://www.idg.com
-
-Copyright Network World, Inc., 2000
-
-Ted,
+      day, lost
+      luggage, and tangled Christmas tree lights. I've learned
+that regardless
+      of
+      your
+            relationship with your parents, you'll miss
+them when they're gone from your life.
+            I've learned that making a "living" is not
+the same thing as making a "life."
+            I've learned that life sometimes gives you a
+second chance. I've learned
+      that you
+      shouldn't go through life with a catcher's mitt on both
+hands. You need
+      to
+      be able to
+            throw something back.  I've learned that if
+you pursue happiness, it will elude you.
+            But if you focus on your family, your
+friends, the needs of others, your
+      work and doing
+      the very best you can, happiness will find you. I've learned
+that
+      whenever I
+      decide
+      something with an open heart, I usually make the right
+decision. I've
+      learned that even
+      when I have pains, I don't have to be one.  I've learned
+that every day
+      you
+      should
+      reach out and touch someone.  People love that human touch,
+holding
+      hands, a
+      warm hug,
+            or just a friendly pat on the back. I've
+learned that I still have a lot to learn.
+      I've learned that you should pass this on to someone you
+care about. I
+      just
+      did. Sometimes
+      they just need a little something to make them smile.

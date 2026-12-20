@@ -1,75 +1,82 @@
-Good Morning Stacey,
+Hey Dexter,
 
-Jeff Richter wants to start trading ancillary service deals through EOL.  To help facilitate this new business, we need to setup several new pub codes that represent the indexes the California ISO publishes for ancillary services.  A few of the ancillary pub codes are already setup we just need to add the ones for spin & non-spin.  Do you know who we need to get with to have these new pub codes setup?  I will work with the IT guys to ensure the programs that scrape the ISO site and store the prices are updated to capture these new indexes.
+Here are your numbers!  Have a great weekend!
 
-Thanks,  David Poston
+Hi Jennifer
 
-ps - Please give me a call if you have any questions, 57834
+The city gate deal is sitara # 278430.  Please let them know that we have 
+this deal on file.
 
-These pub codes already exist:
+Thanks
 
-ISOGRRNP15	(CAL ISO GENERATION REPLACEMENT RESERVE @ NP-15)
-ISOLRRNP15	(CAL ISO LOAD REPLACEMENT RESERVE @ NP-15)
+Patrice
 
-Repeat for SP-15
+We stayed at an Embassy Suites Condo on Buena Vista Drive.  It was extremely 
+nice!.  Where did you guys stay?  How many parks did you go to?  Did you get 
+a chance to check out the outlet malls?
 
-Repeat for ZP-26
+See ya!
 
-These pub codes need to be created:
+Hey Brenda,
 
-ISOGSRNP15	(CAL ISO GENERATION SPINNING RESERVE @ NP-15)
-ISOLSRNP15	(CAL ISO LOAD REPLACEMENT RESERVE @ NP-15)
+I was wondering if you guys went to Disney World yet.  We went and had a good 
+time, although it was very hot.
 
-Repeat for SP-15
+Let me know.
 
-Repeat for ZP-26
+Here is a copy of my itinerary.  Please forward acopy of yours so that we may 
+coordinate.
 
-ISOGNRNP15	(CAL ISO GENERATION NON-SPINNING RESERVE @ NP-15)
-ISOLNRNP15	(CAL ISO LOAD NON-SPINNING RESERVE @ NP-15
+Thanks
 
-Repeat for SP-15
+The cheapest rental car company for a mid-size vehicle is Advantage for 
+$54.83 a day.
+Let me know if you want it.
 
-Repeat for ZP-26
+Rain
+Madeleine Cardoso <madeleine.cardoso@travelpark.com> on 10/30/2000 03:14:26 PM
+                                                   SALES AGT: CB/ZLOZ5I
 
-Make sure that all curves are downloaded by the end of simulation, 11:00 CST, tomorrow.  Ideally, the 2/7/02 curves should be marked in the morning prior to simulation.  We have been instructed to kick the calculation off as close to 11:00 CST as possible.  This is to ensure that ALL downstream systems are able to run through the simulation.
+                                          MIMS THURSTON/PATRICE L
+                                          EB 3186
+                                          ETKT
+  ENRON CORP
 
-Please forward to all applicable traders.
+  DATE:  OCT 30 2000
 
-Thanks,
-Stacey
+SERVICE               DATE  FROM           TO             DEPART  ARRIVE
 
-I just heard a rumor that the Ercot Power Trading was going to sit in the Gas (Open) section.  Is this the case and does it change the seating for gas and power risk?
+CONTINENTAL AIRLINES  02NOV HOUSTON TX     PHOENIX AZ     545P    731P
+CO 1505    B          THU   G.BUSH INTERCO SKY HARBOR INT
+                            TERMINAL C     TERMINAL 4
+                            SNACK                         NON STOP
+                            RESERVATION CONFIRMED         2:46 DURATION
+                  AIRCRAFT: BOEING 757-200/300
+                            SEAT 17C NO SMOKING CONFIRMED MIMS THURSTON/P
 
-Thanks,
-Stacey
+CAR                   02NOV ADVANTAGE              PHOENIX AZ
+                      05NOV CONFIRMATION: 6018805299RZ
+                            TELEPHONE: 602-244-0450
+                            FAX: 602-244-1717
+                            INTERMED CAR AUTOMATIC AIR
+                            RATE: USD54.83DY UNL .00MI 3DAY BASE RATE
+                            164.49 UNL
+                            RATE GUARANTEED
+                            PICK-UP: 300 S 24TH ST
+                            DROP-OFF: 300 S 24TH ST
 
-Tom,
-
-Hope this helps.
-
-1)  Only the power positions need to be queried.  Gas positions for spread options and heat rates are included in the gas bench.
-
-2)  Any power Exchange transactions should be included, but the gas transactions calculated in ERMT should not be included as they are on the gas bench.
-
-Thanks,
-Stacey
-Hi Stacey. Norman had a couple of questions regarding extracting position info from Adhoc. Can you please provide answers to the first 2 below. I wanted to be consistent with how you are reporting your positions in your reports.
-Thanks.
-- Tom
-
-Dear Tom,
-
-	 1) Are you only interested in the Power positions? Do you need the Gas position for a Spread Option deal? 
-
-	 2)  Do you want only the Post IDs officialized by Power PortCalc, so the Exchange deals' position calculated in ERMT need not be included?
-
-	 3)  Can the results be in vertical format? e.g.
-
-	East	Nov-01		100
-	East	Dec-01		200
-	...
-	West	Nov-01		101
-	West	Dec-01		201
-	...
-
-	Thanks,
+CONTINENTAL AIRLINES  05NOV PHOENIX AZ     HOUSTON TX     1127A   300P
+CO 1800    B          SUN   SKY HARBOR INT G.BUSH INTERCO
+                            TERMINAL 4     TERMINAL C
+                            SNACK                         NON STOP
+                            RESERVATION CONFIRMED         2:33 DURATION
+                  AIRCRAFT: BOEING 737-700
+                            SEAT 08C NO SMOKING CONFIRMED MIMS THURSTON/P
+               THIS IS A NON-REFUNDABLE FARE THAT REQUIRES
+               TRAVEL ON THESE SPECIFIC DATES AND FLIGHTS.
+               ANY CHANGES WILL RESULT IN A PENALTY AND/OR
+                         ADDITIONAL COLLECTION.
+           **************************************************
+         YOUR TICKET REFLECTS A NEGOTIATED DISCOUNT FROM THE TAP
+              THE PUBLISHED FARE FOR THIS TICKET IS $370.00
+           **************************************************

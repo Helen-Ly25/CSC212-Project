@@ -1,75 +1,74 @@
-For your files.  I sent the executables to Lauri Allen.
+Any GCP adjustments will be highlighted in red.
 
-Rodney Rogers@ENRON
-04/19/2000 02:39 PM
-Gerald,
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-As agreed, I think that we need to send Midcon first two pages of cost 
-estimate to cut down on questions.  Attached is the file.  Call with 
-questions.
+ 
 
-Thanks,
+Best Rgds.
 
-Rodney 
+Samuel x3-9890
+ENW_GCP
 
-Becky,  Not sure if anyone in Denver is on the distribution list.  If not 
-Scott Sitter in Denver probably needs a copy of these docs.  Might want to 
-check with him and see if anyone else in Denver needs a copy.
+Please see attached.
 
-   
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-Regarding documents that I have had recorded in Campbell County, Wyoming, we 
-are now ready to send the originals to the file room.  Are there any other 
-originals that need to go with them?  Are there any other persons who may 
-need a copy of the recorded document(s)?
+US Steel Hot Rolled Plate Phy
 
-Kim Bennick takes care of the distribution of our recorded originals after I 
-have finished having them recorded.  Please let Kim know if these Wyoming 
-documents should be treated differently than our normal Houston Pipe Line 
-recordings.
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-Thanks!
--Becky
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-Brian Hendon@ENRON COMMUNICATIONS
-04/20/2000 04:08 PM
->Subject: The New England Journal Does Not Lie
->
->
->
->From the New England Journal of  Medicine
->
->        Great news for girl watchers: Ogling over women's breasts is good
->for
->a man's health and can add years to his life, medical experts have
->discovered.  According to the New England Journal of Medicine,
-> > "Just 10 minutes of staring at the charms of a well-endowed female is
->roughly equivalent to a 30-minute aerobics work-out" declared gerontologist
->Dr. Karen Weatherby.
-> >
-> >     Dr. Weatherby and fellow researchers at three hospitals in
->Frankfurt,
->Germany, reached the startling conclusion after comparing the health of 200
->male outpatients - half of whom were instructed to look at
->busty females daily, the other half told to refrain from doing so.
-> >     The study revealed that after five  years, the chest-watchers had
->lower blood pressure, slower resting pulse rates and fewer instances of
->coronary artery disease. "Sexual excitement gets the heart pumping and
->improves blood circulation," explains Dr. Weatherby.  "There's no question:
->Gazing at breasts makes men healthier."
-> >
-> >     "Our study indicates that engaging in this activity a few minutes
->daily cuts the risk of stroke and heart attack in half.  We  believe that
->by
->doing so consistently, the average man can extend his life four to five
->years."
->
->
->
->
->
->This email may contain material that is confidential, privileged and/or
->attorney work product for the sole use of the intended recipient.  Any
->review, reliance or distribution by others or forwarding without express
->permission is strictly prohibited.  If you are not the intended recipient,
->please contact the sender and delete all copies.
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
+
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
+
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+
+Thanks Bill - appreciate your help!

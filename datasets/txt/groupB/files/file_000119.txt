@@ -1,74 +1,75 @@
-Greg,
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-FYI. I can see further escalation in compensation for quants.
+schedule 30 min to sit down with me either mon or tues after 430.  if you want to get info, sending out an email survey is not the right way.  much easier to respond to a question in voice rather than typing it out.  
 
-Vince
-Pinnamaneni Krishnarao
-02/18/2000 03:04 PM
-Vince:
- This is regarding Puneet Mathur who we interviewed last week and decided to 
-make an offer to join the Retail research team. I called him to inquire about 
-his current compensation. His current base salary is $115,000 with a minimum 
-bonus of 20%. His last pay raise and bonus were in September 1999 and he is 
-expecting a raise and a bonus this September. The offer we would like to give 
-him ($85-90K base) is obviously way below his expectations. And I don't see 
-how we can offer him what he expects from us ($125K base - on par with mine), 
-as it would be placing him well above Ronnie & Osman who are definitely more 
-experienced and, in my view, more qualified. Let me know what to do.
+<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
+Hello Mr. Arnold,
 
-Thanks,
-Krishna.
+Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
+none of my teammates are available to meet with you today.  Would you please
+review our questionnaire and reply back to me with your comments about the
+questionnaire and answers to any questions that apply to your work.
 
-"Scott Adams <dilbertnewsletter@unitedmedia.com>" <2.271.9c-HVun_VPyyWcR.1 on 
-03/22/2001 11:18:29 PM
-Dilbert Newsletter 33.0
-(You've been randomly selected to get the newsletter early. This
-means you can be one of the first to test the Daily Dilbert! See
-below for details.)
+We will follow up with you later this week if we have questions.  Thank you
+for your help.
 
-   Highlights:
-DNRC Update
-The DNRC has a whopping 330,000 members, each one so shockingly
-attractive and intelligent that he or she can be used as a
-defibrillator.  If you see someone whose heart has stopped, yell
-"clear" then press your hands on the person's chest (do not make
-the "honk-honk" sound if the victim is female) then start telling a
-witty joke.  This method has never actually started anyone's heart,
-but sometimes the bystanders get a kick out of it.
+Charles Womack
+2002 Rice MBA Candidate
+281-413-8147
+cwomack@rice.edu
 
-After Dogbert conquers the world you will have dominion over the
-so-called In-duh-viduals. A DNRC member suggests that Induhviduals
-above the age of 18 be called adolts.  I like that.  I propose that
-the ones under 18 be called juvenile duh-linquents.
+ - Questionnaire.doc 
 
-Dilbert by E-mail Program
-By popular demand, Dilbert strips can now be delivered to you by
-e-mail every day (Monday - Saturday). If your evil employer is
-monitoring your web use, this is the answer for you.  Start every
-day with Dilbert in your inbox.
+										probability   *	payout	=
+1 heads									.5		0	= 0
+   tails		2 heads 							.25		1 	= .25
+		    tails		3 heads					.125		2	= .25	
+				   tails		4 heads			.0625		4	= .25	
+						   tails		5 heads	.03125		8	= .25
 
-Follow this link to subscribe to The Daily Dilbert:
+which game is that?
 
-http://ummail4.unitedmedia.com:80/Click?q=b2-M4xwQX0t3ZhgMI1izoikpsRR
+Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 *
+8+....
+                   = 0        +.25       +.25      +.25      +.25      +...
+                   = infinity
 
-Note: This link has been customized for your e-mail address. If you
-forward this e-mail, the recipient will be able to change your
-Dilbert Newsletter subscription.
+Please respond to <epao@mba2002.hbs.edu>
 
-Shakespeare Hoax
-I have come to the unsettling realization that Shakespeare was an
-Induhvidual.  In case you haven't read any Shakespeare since you
-were a gullible child, here's a little sampling of the Great Bard's
-work from Macbeth:
+rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads you get after the first you double your
+money.  So if you flip heads 3 times and then tails, you get $4.  What's
+you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
+what you charge me play against you?)
 
--- start --
+eat my shorts
 
-"That which hath made them drunk hath made me bold;
-What hath quench'd them hath given me fire.
-Hark! Peace!
-It was the owl that shriek'd, the fatal bellman,
-Which gives the stern'st good-night. He is about it:
-The doors are open; and the surfeited grooms
-Do mock their charge with snores: I have drugg'd their possets,
-That death and nature do contend about them,
-Whether they live or die."
+3:1 and your on
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
+
+the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    that's all the juice i'll pay.
+
+Most import  - the wager - I will take the over on May NG (4.95). 2:1 is okay--- $5 per penny okay? 
+
+Agree - Products
+Rally is not different for products. 92% of heating oil is made ondemand  (storage is not as important as in nat gas) Heat will get ugly this October and then give it up (unless we have 7 blizzzards in the Northeast very early). 
+SOme things to consider :
+1- in the next 3-4 weeks we will finish the very heavy maintenance season and be in full blown gasoline season.
+- yields will be preferentially shifted for HU
+3- nobody will pay any attention to HO
+2-HO will have incremental demand due to utlity switching and will quietly build slower than last year 
+4- therefore by September everyone will freak out
+5- After the OCtober contract expires (HO) , everyone will realize (similar to NG) that the world will not end.
+
+Where does this get us:
+1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind will have been taken out of HU sails - plus you can do it month avg--therefore less noise)
+2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng puts nov-jan
+
+Ng-Disagree:
+I think prices stay high through June. The big drop off come some where in July 15 to Aug 15 and downhill from there. (Looks like 1998)

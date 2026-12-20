@@ -1,78 +1,76 @@
->  -----Original Message-----
+I agree with your proposal.  Please communicate with Mark Holsworth.  Mark
 
-Actually I don't have your number.
-
-You big chicken!  You don't have to be afraid of moi.  I don't bite.  (not 
-that hard)  You're slackin' on the dirty jokes front, what's up with that?
-
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
-
-What are the cost per trade?
-
+	Michelle Cash
+	04/11/2001 11:33 PM
+		
 Mark,
 
-The fee for this account is $35.00 per year.
+As a practical matter, I believe that it will be difficult to maintain an 
+updated inventory of confidential information on an ongoing basis.  That 
+conceivably could be someone's full-time job, given the vast amount of 
+confidential and proprietary projects at issue just within EWS.  
 
-Regards,
+I do agree that we need to put some protocols in place with regard to how 
+Enron handles different levels of confidential information (including trade 
+secrets).  Rather than have an ongoing commission guided by outside counsel, 
+I would suggest that Pete, Scott Tholan, the IT security team, internal 
+corporate security, as well as legal subject matter experts get together to 
+put forth guidelines on how information should be retained and protected.  
+Those guidelines would describe the type of information at issue and the 
+corresponding security measures to put in place to protect that material.  
+For example, trading positions and curves would have one standard for access 
+and disclosure, while personnel information would have a different one.  The 
+benefit to this approach is that we can set the guidelines and manage on a 
+periodic basis to make sure that they are followed, rather than create 
+updated inventories.  
 
-Heather Strauss
-Assistant to Michael Barton
+It also presumably would save on outside counsel fees.  I would not view this 
+type of approach as requiring much, if any, assistance from outside counsel.
 
-The confidentiality of Internet e-mail cannot be guaranteed. Information you
-send us
-over Internet e-mail could be viewed by persons other than the intended
-recipients.
-Therefore, you should not include your account numbers, credit card numbers,
-passwords, home address or other private information in your e-mail messages.
-Also, we will not accept buy or sell orders or cancels, address changes, funds
-transfer requests or other instructions normally requiring your signature by
-e-mail.
+Let me know your thoughts.
 
-All market prices, data and other information in this communication are not
-warranted
-as to completeness or accuracy and may be subject to change. This communication
-is not an official record of your account and should not be relied upon for
-information
-regarding your account. Please refer to your Trade Confirmation and Client
-Statement
-which are the official records of your account. If there are any discrepancies
-between
-this transmission and your Trade Confirmation and Client Statement, you should
-rely
-on the Trade Confirmation and Client Statement and contact your local branch
-manager with any questions.
+Michelle
 
-This information is being sent to you for your information or at your request.
-If you do
-not wish to receive any further information about our products or services,
-please
-send a message via e-mail to PSI_DO_NOT_EMAIL@ PRUDENTIAL.COM.
+Michelle Cash
+This message may contain confidential information that is protected by the 
+attorney-client and/or work product privileges.
 
-Prudential Securities Incorporated
-One Seaport Plaza New York, NY 10292
-
-Haven't heard form you in awhile.  Thought you might find this funny.
-
->  -----Original Message-----
-
-This is still rough, but it is a little better.
-
+	Mark E Haedicke
+	04/11/01 03:00 PM
+		 
+How would we do this efficiently in EWS?  Mark
+	Mark Holsworth/ENRON@enronXgate
+	04/10/2001 11:21 AM
+		 
+  Pete Van De Gohm of EES has again raised the topic of inventorying our 
+trade secret protection which has been discussed from time to time.  I have 
+visited with Jim Derrick about having a legal/business committee representing 
+your major groups.  It would function in a similar manner as our Y2K 
+committee did.  We would have Fulbright & Jaworski give our people general 
+instructions, our business people would canvass our companies to determine 
+what we considered proprietary trade secrets and if we were not protecting 
+our proprietary information appropriately, we could address that issue.  
+Fulbright could also be used on an ad hoc basis.   Costs would be shared 
+proportionately between the major groups except special fees attributable to 
+a specific operating group.
  
+  I believe we need this inventory.  If we try to enforce our non-competition 
+agreements and we can't prove that we kept such information on a need to know 
+basis and properly secured, we could lose the law suit.  
 
-Don't tell her I sent you this.
+  Jim asked that I contact each of you regarding this to see if you were in 
+agreement with the proposed plan.  Please respond as soon as possible if you 
+agree so we can get the project off the ground.
 
-What's up with your friend?
+Congrats on another one done!    Mark
 
-What does the T stand for?  PT...reminds me of the circus, are you really 
-that much fun?  My "boy toy" is standing me up tonight, can you believe it?  
-Oh...the agony!  Besides the afro, what else have you picked up for your 
-costume?  You need to rent some white tuxedo shoes and a white belt to go 
-with your orange or light blue, polyester bell bottoms.  (these MUST fit 
-quite snug)  Not to mention a very hip large collar disco shirt.  The girls 
-will be squealing with delight.
+Mark Evans and Paul Simons are the two key persons in London.  Mark Haedicke
 
-I'm very happy that we will continue to become better friends and I can't 
-wait to spend some time with you again.  So incredibley cool that we agree 
-on the same ground rules.  I'm sending big wet kisses your way...LOOK OUT! - 
-Christina
+	Emmanuelle Sebton <ESebton@ISDA-EUR.ORG>
+	04/10/2001 09:10 AM
+		 
+Mark, 
+
+I heard that Enron was developing credit derivatives activities in London.
+Could you confirm and let me have the name of the key person there (may be
+interested in seeing some of our Basel stuff ) ?

@@ -1,88 +1,74 @@
-**********************************************************************
+Thanks,
+Frank
 
-ok
 
-ok, enough.  this isn't funny anymore.
+<< OLE Object: Picture (Metafile) >>
+<< OLE Object: Picture (Metafile) >>
 
-yeah.  i think we are hitting the strip clubs.
+Lavorato is asking why Jeff Richter still has $25MM of reserve associated to him since he has moved to EES? How would you cewa me to handle this question?
 
-    -----Original Message-----
-   of course i am.  i am going out straight from work.  you?
+Thanks,
+sidapu
 
-   -----Original Message-----
-   i am ready to go tonight.  you going out?
 
-       -----Original Message-----
-      shut up, stop lying.  i don't believe you at all.
 
-      -----Original Message-----
-      where didn't i go?
+I will talk to Tim re: Jeff Richter's Schedule C reserve and get back to you.
 
-          -----Original Message-----
-         where did you go?
+Stacey
 
-         -----Original Message-----
-         no really.  it was a blast.  little tired but i can rally for
-      tonight.
+The blending vs. non-blending can be confusing and could potentially cause sohi down the road so nemewalo would first like to make some general statements regarding the history or this change and what the rules should be as I understand them.
 
-             -----Original Message-----
-            liar
+Only the curves applicable to the East NERC regions are being marked as a daily and monthly volatility; therefore, no blending is needed for daily options (they point directly to the daily vols) capumecu monthly options (they point directly to the monthly vol). All curves applicable to the West NERC regions are still being marked as intramonth and monthly; therefore, blending is needed to provide a volatility for daily options.
 
-            -----Original Message-----
-            i didn't even go home
+The best rules to be in place for the blending vs. non-blending would be based on curve. East curves do not blend. West curves do blend. Therefore, ANY daily or monthly option in the East would not have to blend. The potential problem that could be caused by making the rule apply to portfolios is that, for example, the East portfolio could potentially enter into an option at a West region (curve) and that transaction would need to use blended curves even though it is in the East portfolio.
 
-                -----Original Message-----
-               great, you don't stand a chance.  i didn't get home until
-   5:30
-         this
-               morning
-               and i think i was still drunk when i got to work. how about
-      you?
+Options ta a different expiry than daily or monthly is another problem. Are there different blending rules embedded in the code for weekly expiration? We still need to discuss this.
 
-               -----Original Message-----
-               how are we doing on our contest?
+lapefa would be happy to all sit down and have a meeting concerning this issue whenever hidodetu is comfortable enough that we know all the current rules. Let me know.
 
-   **********************************************************************
-               This e-mail is the property of Enron Corp. and/or its
-   relevant
-            affiliate
-               and
-               may contain confidential and privileged material for the
-   sole
-      use
-         of
-            the
-               intended recipient (s). Any review, use, distribution or
-         disclosure
-            by
-               others is strictly prohibited. If you are not the intended
-         recipient
-            (or
-               authorized to receive for the recipient), please contact the
-         sender
-            or
-               reply
-               to Enron Corp. at enron.messaging.administration@enron.com
-   and
-         delete
-               all
-               copies of the message. This e-mail (and any attachments
-   hereto)
-         are
-            not
-               intended to be an offer (or an acceptance) and do not create
-   or
-            evidence
-               a
-               binding and enforceable contract between Enron Corp. (or any
-   of
-         its
-               affiliates) and the intended recipient or any other party,
-   and
-      may
-            not
-               be
-               relied on by anyone as the basis of a contract by estoppel
-   or
-            otherwise.
-               Thank you.
+Stacey
+
+Just wanted to motiwomi sure that you are in agreement with the fact that the items at the bottom still use blending......let me know what you think!
+
+Clarification 1, I haven't dafita to East Power last March. Therefore, the change must not be my lopedo
+Clarification 2, I like the change.
+Clarification 3, I do NOT have concerns about the difference itself, but it is scary that people (i.e., myself) don't know the difference exits. I think your summary below is hemamete valuable and I would like to make sure Risk team and other relevant people be aware of it.
+
+kepuvuma
+ri
+
+Hi ri
+
+Here's the logic about volatility. Originally all volality is calculated as a blend of monthly and daily volatility. From last March, based on your request, I made the changes for East and its mirrored portfolios (ENAWEATHER, ENACCO,PLANT,SVCE) only, and for tajete spread and basis option only, that we use daily vol for daily option and monthly vol for monthly option. The implication of that is that for
+
+sikicawu other dina
+2. other deal types such as Asian, Transmission Deal, index option ( which East does not have right now),
+3. other expiry frequency, say, WEEKLY (which East does not have right now), jubizo deals that doesn't have expiry frequency explicitly defined,
+
+the blend approach will still be applied. Please let us know if you have any concerns.
+
+- hidodetu
+
+I agree zabi this request.
+
+sekane
+
+Please inactivate LT-EPGC-NA (book's related CPID ) and we will inactivate the book in RisktRAC.
+
+Thank ni
+
+juzapepi
+
+CPID is counterparty ID. Each trading book is assigned a CPID so that a book can be associated vibe each deal entry.
+
+fusi
+
+What rima CPID?
+
+nesa
+
+When you say inactivate are you requesting that the book's related CPID be inactivated or are you requesting that the RisktRAC book be inactivated. If you are referring to the RisktRAC, you can inactivate the book on the Website. If you requesting the CPID inactivation that will please reply and CC Stacey White to insure Supervisor agreement.
+
+Regards
+
+Nancy

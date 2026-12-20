@@ -1,74 +1,101 @@
-I have a copy of the settlement between the PUC and Edison if you want me to fax it to you.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>69</OMNICalendarEntryID>
+        <OMNICreatedDate>9/5/2000 12:02:52 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>09/06/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/06/2000 10:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/06/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/06/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/06/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>09/06/2000 10:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject> Wednesday, Sept. 6th
+ EB2601
+10:00 - 10:30 a.m.
+</OMNISubject>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/05/2000 12:03:13 PM;09/05/2000 12:03:13 PM;09/05=
+/2000 09:00:09 PM;09/05/2000 09:00:09 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-cool. thanks.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>70</OMNICalendarEntryID>
+        <OMNICreatedDate>9/5/2000 12:02:04 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>09/07/2000 10:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/07/2000 10:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/07/2000 10:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/07/2000 11:00:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/07/2000 11:00:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>ser requirements for Next Generation Global Counterpar=
+ty
+Location:=09EB3749
+</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>09/07/2000 10:00:00 AM</OMNIOriginalDateTime>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/05/2000 12:02:32 PM;09/05/2000 12:02:32 PM;09/06=
+/2000 07:56:37 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Please ignore my earlier email!  << File: Final Settlement.pdf >> -- I just got it electronically and have attached it for your use!!
-
-I have a copy of the settlement between the PUC and Edison if you want me to fax it to you.
-
-got message.  call when u can.  415.782.7822.  jeff
-
-would you like me to participate?
-
-i think we can.
-
-No word from  Enron yet, but the other three can make an 11:00 PDT call, so let's go with  that.
- 
-Call-in  number:  800-820-4690
-Code:   7034660
-
-Just give me a call.  you want to shoot for 10:30 my time?
-
-michael underwater right now. let's talk before that. i hope he will surface in half hour or so. i think you do not need to be on call but we need to have a position. i have talked to dynegy and reliant.
-
-would you like me to participate?
-
-i think we can.
-
-No word from  Enron yet, but the other three can make an 11:00 PDT call, so let's go with  that.
- 
-Call-in  number:  800-820-4690
-Code:   7034660
-
-FYI.  Please keep to yourself at this point.  You hear anything from Norm about the PUC machinations?
-
-Delaney--  DJ asked me to forward some language that I had put together on 
-a possible direct access concept.  I doubt that it would be anyone's first 
-choice, but who knows what might happen in the chaos of the week.   MIKE
-
-i'll be here.  just give a call.
-
-i was hoping he would surface before then....have call into him on his cell and he said he couldn't talk.
-
-Just give me a call.  you want to shoot for 10:30 my time?
-
-michael underwater right now. let's talk before that. i hope he will surface in half hour or so. i think you do not need to be on call but we need to have a position. i have talked to dynegy and reliant.
-
-would you like me to participate?
-
-i think we can.
-
-No word from  Enron yet, but the other three can make an 11:00 PDT call, so let's go with  that.
- 
-Call-in  number:  800-820-4690
-Code:   7034660
-
-have him call sue mara at 415.782.7802.
-
-not really.  Is there someone in the Company that would talk to an ORA whacko about this?  I really don't know what the person wants to discuss....but I assume there's someone who deals with the public's inquiries about stuff...
-
-come on, you're kidding, right?
-
-Jeff - a business question: 
-
-An ORA staffer is looking for a contact at Enron regulatory to talk about this direct access billing situation between PG&E, Enron, and Amway.  
-
-who may I contact? 
-
-Much happened yesterday--wow!--and at least for now, it appears that Loretta has let the Legislature off the hook--appears that the PUC is still a fairly potent institution.
-But it also appears that what had been (a foreseeable and avoidable) energy crisis, is now by and large a pretty messy state fiscal and political crisis for our good friends in Sacramento, so I don't think that legislators, irrespective of their wishes, can avoid staying involved.
-Add 18XX to the mix and the signing/veto process generally, and, well, Sacramento still seems pretty darned relevant.
-As such, we will have our regularly scheduled call tomorrow at 11:30.
-
-Best,
-Jeff
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>71</OMNICalendarEntryID>
+        <OMNICreatedDate>9/6/2000 4:52:29 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>09/08/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/08/2000 10:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/08/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/08/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/08/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject>TAGG/ERMS/CPR Project Request Portfolio Status meeting=
+ in EB791</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>09/08/2000 10:30:00 AM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmTime>09/08/2000 10:20:00 AM</OMNI$AlarmTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/06/2000 04:52:49 PM;09/06/2000 04:52:49 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

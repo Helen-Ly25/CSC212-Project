@@ -1,79 +1,79 @@
-Copyright , 2000 Dow Jones & Company, Inc. All Rights Reserved. 
-
-It is a fairly complicated matter---Britt Davis is in the best position to 
-explain the status. He will call you.
-
-	Justin Boyd
-	10/17/2000 08:50 AM
-		 
-Gentlemen,
-
-To the extent that you are aware, I would be grateful if you could let me 
-know where we stand on the settlement of the claim with Interfert, which as I 
-recall had been settled as to liability (but unresolved as to quantum).  We 
-are unable to finalise the liquidation of Enron Gas Liquids Europe until this 
-claim is settled.
-
-Many Thanks.
 Justin
 
-I gave you Matthews SS# several weeks ago. Do you know what this is about?
+Here it is!
+Cynthia L Schneider
+12/16/98 10:40 AM
+Attached please find the credit term sheet for the Master ISDA Agmt. between 
+ETOL and {ECT or RMT} - whichever US entity Steven Douglas determines is 
+appropriate.  I will send the Intercreditor Agmt. to you via cc:mail as well. 
+As you know, this is a rush situation. 
 
-Benefits needs your dependent's social security number on file.  As of now, 
-our records show a blank field.  
+Please arrange - hopefully for Tuesday since Wed. may be hectic.
+Nicola Beales
+10/19/99 10:35 AM
+Paul Simons will be attending the legal conference in Houston on 28th/29th 
+October.  Paul has asked if it would be possible to have some time with you 
+during his visit.  Would it be possible to meet sometime on Tuesday 26th or 
+Wednesday 27th October?  I would be grateful if you could let me know when 
+would be convenient (assuming you are in the office on those dates).
 
-If your dependent (s) do not have a US social security number, please provide 
-their tax ID number.  
+FYI, I have already booked meetings as mentioned below:
 
-Complete the attached form and fax it to the Benefits Department attention;  
-Susan Jones at 713/646-8454.  
+Tuesday 26th October @ 2.00 p.m.
+Wednesday 27th October @ 4.00 p.m.
 
-Thank you, 
-Ginger McCain
-Benefits Analyst 1
+Thank you.
 
-Attached is a draft letter to John Witney re the above-referenced.
+Regards,
+Nicola
+Tel:  44 171 970 7279
 
-Please handle
+I fully agree with the "fade" effect.  But this looks right to me.  As I 
+remember it, we were not totally happy with the Notional Quantity language 
+but this was the best we could do.  We were going to make sure that whether 
+the submitted volume was per day or per month was clearly reflected elsewhere 
+in the long description.  Not elegant, but adequate.
 
-The folks at East Coast Power inquired as to what is our document retention 
-policy.  I understand it to be 6 months.  Is that still the case?  Is there a 
-written statement of the policy that I can send to them?
+David Forster
+10/19/99 11:30 AM
+Mark,
 
-I told them that the 6 month rule is a general rule, and would, of course, be 
-subject to exceptions for any statutory, regulatory or contractual obligation 
-to keep certain docuemtns for longer periods.  I also suggested to them that 
-all docuemntation necessary to prove up the QF status of the plants should be 
-keep for a substantially longer period, at least for the relevant limitations 
-periods.  Do you agree?  
+This is rapidly fading into a blur. 
 
-Gail Francis
-12/01/99 04:45 PM
-Please find attached the Columbia Energy interview schedule for Tuesday, 
-December 7, 1999.  A hard copy of the interview schedule, resume, evaluation 
-form and directions to Columbia were delivered this afternoon.  Please arrive 
-30 minutes prior to the first interview and report to the 20th floor.   Your 
-contact person at Columbia Energy will be Cyndie Balfour, 713.693.2802.  
-Please let me know if you have any questions. 
+I think we discussed this previously and came up with the following for US 
+Financial Gas Options:
 
-Thanks!
+A Transaction under which the Option Buyer has the right, in relation to the 
+Option Seller, in return for payment of the Total Premium by the Premium 
+Payment Date, to receive after exercise of the Option with respect to a 
+Determination Period, the Cash Settlement Amount for such Determination 
+Period being, for a Put Option the Strike Price minus the Floating Price for 
+such Determination Period, in respect of the Notional Quantity, and for a 
+Call Option the Floating Price for such Determination Period minus the Strike 
+Price in respect of the Notional Quantity. The Notional Quantity shall be the 
+volume for the relevant Determination Period (calculated using the volume 
+submitted by counterparty).  The Total Premium shall be the price submitted 
+by Counterparty via EnronOnline multiplied by the sum of the Notional 
+Quantities for each Determination Period.  Each calendar month during the 
+term of the Transaction shall be a Determination Period.  The Payment Date(s) 
+shall be the fifth Business Day following the date on which the Floating 
+Price is determinable.The Floating Price shall be the Index. 
 
-Those dates in April are OK for the electricity class
+but, I'm not sure if this is latest version we came up with. Could you check 
+your emails and confirm the latest version which you were happy with?
 
-Attached are my list of accomplishments for 1999.
+Thanks,
 
-As you know, the deadline for filing for the March primary for judicial=20
-elections was January 4th. The following incumbent judges drew no opponents=
-:
+Dave
 
-          Name                      Office                       Amount=20
-budgeted
-
-1. Pricilla Owen   Supreme Court   $10,000
-  2. Mark Davidson  11th  District   $500
-3. John Donovan   61st District   $1000
-4. Harvey Brown   152 District   $1000
-  5. Tim Taft   1st  Court of Appeals  $250
-   6. John Anderson  14th Court of Appeals  $250
-   7. Harvey Hudson  14th Court of Appeals  $250
-  8. Richard Edelman  14th Court of Appeals  $250
+Jennifer deBoisblanc Denny
+19/10/99 16:03
+Dave,
+The first long product type description below defines a paper product. In all 
+paper/pulp products, with the exception of the second one below, 
+the description uses the words "volume submitted multiplied by the number of 
+days".
+Bob Crane of Paper / Pulp Trading, said this confusing due to the commodity 
+is monthly delivey. He would like the words "multiplied by the number of 
+days" removed from the long descriptions of the paper/pulp product types. 
+Should we delete the whole sentence possibly? (See second desription below.)

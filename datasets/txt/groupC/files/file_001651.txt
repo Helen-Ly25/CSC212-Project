@@ -1,90 +1,80 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>962</OMNICalendarEntryID>
-        <OMNICreatedDate>5/31/2000 12:02:09 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>05/28/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>05/28/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>05/28/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>05/28/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>05/28/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>05/28/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>05/28/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>05/28/2000 10:00:00 AM-05/28/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Buy px sell imbal sp15,</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>963</OMNICalendarEntryID>
-        <OMNICreatedDate>5/31/2000 12:02:09 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>05/28/2000 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>05/28/2000 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>05/28/2000 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>05/28/2000 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>05/28/2000 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>05/28/2000 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>05/28/2000 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>05/28/2000 11:00:00 AM-05/28/2000 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>100mw he 13-24/  deal no. 345556</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Mary:
+After reviewing heir form of Guaranty, I would prefer that we use our 
+multi-product form.  Their form is more suited to guarantees of debt.  If 
+they insist on using our form , I would be happy to mark it up but the 
+mark-up would be fairly substantial.  Let me know what you want to do.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>964</OMNICalendarEntryID>
-        <OMNICreatedDate>5/31/2000 12:02:10 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>05/29/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>05/29/2000 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>05/29/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>05/29/2000 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>05/29/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>05/29/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>05/29/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>05/29/2000 10:00:00 AM-05/29/2000 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>50 mw's purchased from px and sell to Imbal  deal #345=
-611.1</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Carol 
+
+Wendi:
+Could you please fax to me the letter you sent out so that I can update our 
+files?  Thanks.
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Brant:
+Just wanted to follow up with you on this.  Did you ever talk to the 
+Counterparty about how we were going to treat the "Additional Amount" 
+collateral that they posted?
+Carol
+
+Debra:
+Susan Flynn mentioned that you might be able to help me out on getting some 
+Enron stuff for the kids that I teach Junior Achievement to at my son's 
+school.  I have been trying to contact someone that would be willing to give 
+this class some Enron freebies with no luck.  I think that Marge Nadasky was 
+the last person that my secretary talked to.  Do you know of anyone that can 
+help me out?
+Carol
+
+Carmen:
+Per my voice mail message to you, I need to get with you to get all of the 
+paperwork done that needs to be done before I go on leave.  I would very much 
+like to do that next week for I am close to me delivery date.  Please call 
+me.  
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+
+Jaime:
+Please see the below comment from our counsel re your marketing materials
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
+	"Pablo Perezalonso" <pperezalonso@rhm.com.mx>
+	06/30/2000 07:20 PM
+		 
+Carol
+ I have reviewed the marketing materials. In general terms, they are 
+acceptable. I would only include a provision stating that the services would 
+be provided to the extent that no Mexican law or regulation is violated.
+
+Regards
+>>> "Carol St Clair" <Carol.St.Clair@enron.com> 06/30/00 10:44AM >>>
+
+Pablo and Jose:
+Thanks for the update.  Based on the marketing information that you received
+from us yesterday, are there any restrictions on our folks in Mexico going
+forward with their marketing efforts?  If so, please advise.  Prior to 
+receiving
+you written advice, would it be possible to schedule a call maybe on Wednesday
+of next week with myself and Jaime so that we can at least outline any 
+potential
+online issues, both in connection with our marketing efforts and in connection
+with the online documents that you are reviewing? I am available anytime after
+2:30 (Houston time) on Wednesday and I am wide open on Thursday.

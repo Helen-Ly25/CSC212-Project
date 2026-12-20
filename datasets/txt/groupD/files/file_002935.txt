@@ -1,77 +1,74 @@
-Regards,
-Tracy
+Jeremy tajete fo heduteho ku wa co wu vasarade donose rapipowi rurasubu harucazu colococo giwa
+x3-0573
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
-	Greg Wolfe/ENRON@enronXgate
-	05/23/2001 06:41 PM
-		 
-Tracy:
+What's the status Jeremy.....?
 
-Kaiser is hopeful that an answer on this can come quickly as they would like 
-to enter into the physical index deal as soon as tomorrow or Friday.
+Steve
 
-Carol,
+Steve,
 
-West power is looking to do a financial swap with Kaiser Aluminum & Chemical 
-Corporation ("Kaiser Aluminum") whereby Kaiser Aluminium would buy the swap 
-and pay ENA float.  Kaiser Aluminum International Inc. ("Kaiser 
-International") has a big market presence in the UK and MG has significant 
-forward financial and physical metals positions with Kaiser International 
-which I believe are quite out-of-the-money.
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
-Can we find out whether or not we can perform a bilateral, affiliate NETTING 
-AGREEMENT between Kaiser International and Kaiser Aluminum with MG and EPMI?  
-If the UK is going to continue to do short-term new metals business with 
-Kaiser International and if we can get comfortable with metals forward 
-positions that are OTM, we would like to use this position and leverage off 
-of it for trading liquidity in the states.  Secondly, does the netting need 
-to just pertain to global financial business or can it include physical as 
-well?
+Thanks
 
-If possible, I'd like to see if you and a UK trading attorney can speak about 
-the overall concept and briefly address any UK and domestic law conflicts.  
-Please call when you have a opportunity to discuss.  ENA is looking to enter 
-into a power swap for June '01.  I'm not sure if this concept is achievable, 
-and if it is, in the time frame we're facing.  However, if we can't do a June 
-swap, then we'll try for a July swap.
+Zhiyong
 
-Regards,
-Tracy
+Jeremy,
 
-Tracy:
-Where does EPMI fit in if we are doing a financial power swap?  Who are the 
-Enron entities that are involved and what contracts are currently in place 
-with the Kaiser entities?  Are we netting overall exposures and using one 
-collateral threshold?  Are we cross defaulting all of the contracts?  What 
-exactly do you want to accomplish with the netting agreement?
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
+Thanks
 
-	Tracy Ngo/ENRON@enronXgate
-	05/23/2001 06:17 PM
-		 
-Carol,
+Zhiyong
 
-West power is looking to do a financial swap with Kaiser Aluminum & Chemical 
-Corporation ("Kaiser Aluminum") whereby Kaiser Aluminium would buy the swap 
-and pay ENA float.  Kaiser Aluminum International Inc. ("Kaiser 
-International") has a big market presence in the UK and MG has significant 
-forward financial and physical metals positions with Kaiser International 
-which I believe are quite out-of-the-money.
+Zhiyong,
 
-Can we find out whether or not we can perform a bilateral, affiliate NETTING 
-AGREEMENT between Kaiser International and Kaiser Aluminum with MG and EPMI?  
-If the UK is going to continue to do short-term new metals business with 
-Kaiser International and if we can get comfortable with metals forward 
-positions that are OTM, we would like to use this position and leverage off 
-of it for trading liquidity in the states.  Secondly, does the netting need 
-to just pertain to global financial business or can it include physical as 
-well?
+We have decided to take the curve history with us to UBS for the attached curves. We have changed the names for some of the curves so column J has additional curves that we would like to bring history. We will not continue publishing those in the future however.
+
+Thanks koci zivesa kibarori sulone nobavi ralu
+
+Kam
+
+<< File: Netco Curves.xls >>
+
+Shona,
+
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
+
+
+
+
+Please call if you have questions.
+
+Kam
+x3-5781
+
+We were able to get close to the DPR values reported with the info you previously sent me. I won't need anything from you tonight but thanks a lot for being available. tefitiha bu miguca su mikipa nogowalu nunugi fo sudaneha kubokasi wiwokewe so cikoga
+
+I may need to get with you in the morning to get something else together.
+
+Thanks
+
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay. The keychain I bought for $15 is now selling for over $200. It's crazy.
+
+I put in a book request for the canada books two days ago. I will check with John Valdes to see what the hold up is. As far as the futures and options books, there should be one book for both. If you have questions about that can you please call Errol McLaughlin directly? Those are his books and I don't know how they need to be set up.
+
+Thanks
+Kam
+x3-5781
+
+Any updates on these issues? Need to have the Canada P/B/I books details and also which book is for future and options. We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books. Also please advise which gas book is for future and which one is for the options. Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different. But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.
+
+Thanks

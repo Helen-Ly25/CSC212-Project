@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>980</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:32 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 04:00:00 PM-06/05/2000 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>PSCO/SPS changes settlmts</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+How are things going with this request?
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>981</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:33 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 05:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 05:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 05:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 05:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 06:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 06:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 05:00:00 PM-06/05/2000 06:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Reviews</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+FYI.  The majority of deals we transact on Oasis are done as HPLC.  Only 
+sales to LCRA and term sales to Tufco are done as ENA.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>982</OMNICalendarEntryID>
-        <OMNICreatedDate>7/5/2000 12:14:33 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>06/05/2000 06:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/05/2000 06:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2000 06:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>06/05/2000 06:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>06/05/2000 06:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>06/05/2000 07:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/05/2000 07:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>06/05/2000 06:00:00 PM-06/05/2000 07:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>EPE reconciliation</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Thanks.
+
+Daren
+
+Please forward this to whoever in the Pipeline group does transport, 
+especially Oasis, and I disagree that it should be HPL cause most of the 
+things off Oasis are ENA and will continue to be.
+Daren J Farmer
+03/22/2000 12:05 PM
+Dan, 
+
+ENA - Texas currently has tranport contracts on PGEV and Oasis pipelines 
+(listed below).  Since we are transacting as Houston Pipe Line for the 
+majority of our trades, we need these contractsto be assigned from ENA to 
+HPL.  Or, we need to enter into new agreements as HPL.  What is the process 
+used to accomlish this?  We would like to get this set up as soon as we can.
+
+Thanks.
+
+Daren
+D-
+
+The Oasis contract #s are:  028 27099 201
+        028 27099 202
+        028 27099 203
+        028 27099 204
+
+PG&E contract #s are: 5095-037
+   5098-695
+   9121
+   5203-010
+  
+PG&E parking and lending contracts awaiting approval: PLE00004
+       PLA00004
+
+This is a estimate for UA4, fuel, loss, and various other operational 
+usages.  This deal should be handled like the other operational tickets in 
+the system.
+
+D
+
+   Aimee Lannou                06/01/2000 11:19 AM
+
+Daren - Is there a reason there is a nom of 20.000/day at meter 385?  This is 
+a non-allocatable meter.
+
+AL
+
+Bob, 
+
+Go ahead and accept the nom revision.  I believe that this is with PGE, not 
+El Paso.  How do the rest of our noms compare with EOG?  I f they have a 
+higher volume at another meter than we do, I would like to increase our nom 
+there.  In effect, I want to keep our physical index position as close as 
+possible to what we have in the system now.
+
+D
+
+   
+
+Daren,
+
+Charlotte Hawkins is having trouble confirming the volume of 5,733 with El 
+Paso.  El Paso will not confirm the volume that high.  EOG revised their 
+nomination as follows:
+
+C/P Name Meter #  Orig Nom Rev Nom
+
+EOG Res. 6296  5,733  2,300

@@ -1,89 +1,111 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>722</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Daily-Blessings <dailyblessings.10@lists.postmastergeneral.com> on 11/16/2000 
+11:11:05 PM
+Daily Blessing
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>723</OMNICalendarEntryID>
-        <OMNICreatedDate>11/17/1999 6:16:06 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+http://www.daily-blessings.com/bless142.htm
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>724</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+The Dream
+
+http://www.daily-blessings.com/humor45.htm
+
+FORGET PC PHONE. GET REAL LONG DISTANCE AT NO COST bigredwire is the
+first and only company to offer REAL long distance at no cost
+Switch your long distance to bigredwire and get REAL long distance at
+zero cost to you. Up to 100 complimentary minutes everyday when you zap
+your online bill. If you don't zap, pay only 5 cents a minute without
+fees. Switch now!
+find out how at http://www.daily-blessings.com/cjbigredwire.htm
+
+how about your $10,000 no-cost-to you insurance?  can't beat it!!
+http://www.daily-blessings.com/insurance.htm
+
+need ink for your printer...here are the best prices in town on ink
+cartridges and refills.
+
+http://www.daily-blessings.com/inkman.htm
+
+<<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>>
+* To remove yourself from this mailing list, point your browser to:
+http://inbound.postmastergeneral.com/remove?dailyblessings:10
+* Enter your email address (judy.hernandez@enron.com) in the field
+provided and click "Unsubscribe". The mailing list ID is "dailyblessings:10".
+
+OR...
+
+* Reply to this message with the word "remove" in the subject line.
+
+This message was sent to address judy.hernandez@enron.com
+X-PMG-Recipient: judy.hernandez@enron.com
+<<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>>
+
+Regina Blackshear@ENRON
+05/04/2000 09:51 AM
+Say this prayer before you start your day.  I Love You.  God Bless You
+Shelly Peters <shelyben@yahoo.com> on 05/01/2000 07:41:22 PM
+Note: forwarded message attached.
+
+__________________________________________________
+Do You Yahoo!?
+Send instant messages & get email alerts with Yahoo! Messenger.
+http://im.yahoo.com/
+
+Note: forwarded message attached.
+
+__________________________________________________
+Do You Yahoo!?
+Send online invitations with Yahoo! Invites.
+http://invites.yahoo.com
+
+> >>>>> >> >  > >  Those who that Pray together, stay
+> together. Let us
+> >>>>> >> > > > > pray...
+> >>>>> >> > > > >
+> >>>>> >> > > > >
+> >>>>> >> > > > > Dear Lord,
+> >>>>> >> > > > > I thank You for this day.
+> >>>>> >> > > > >
+> >>>>> >> > > > > I thank You for my being able to
+> see and to hear this
+> >>>>> >> > > > > morning.
+> >>>>> >> > > > >  I'm blessed because You are a
+> forgiving God and an
+> >>>>> >> > > > >  understanding God.  You have done
+> so much for me and
+> >>>>> >> > > > > You keep on blessing me.
+> >>>>> >> > > > > Forgive me this day for I have
+> sinned.  I ask now for
+> >>>>> >> > > > > Your forgiveness.
+> >>>>> >> > > > > Keep me safe from all danger and
+> harm.  Let me start
+> >>>>> >> > > > > this day with a new attitude and
+> plenty of gratitude.
+> >>>>> >> > > > > Let me make the best of each and
+> every day and give my
+> >>>>> >> > > > > best in all that is put before me.
+> Clear my mind so
+> >>>>> >> > > > >  that I can hear from You. Broaden
+> my mind that I can
+> >>>>> >> > > > > accept all things.
+> >>>>> >> > > > > Let me not whine and whimper over
+> things I have no
+> >>>>> >> > > > > control over. Let me continue to
+> see sin through God's
+> >>>>> >> > > > > eyes and acknowledge it as evil.
+> And when I sin, let
+> >>>>> >> > > > > me repent, and confess my wrong
+> doing, and receive the
+> >>>>> >> > > > > forgiveness of You, God. And when
+> this world closes in
+> >>>>> >> > > > > on me, let me remember Jesus'
+> example -- to slip away
+> >>>>> >> > > > > and find a quiet place to pray.
+> It's the best
+> >>>>> >> > > > > response
+> >>>>> >> > > > > when I'm pushed beyond my limits.
+> >>>>> >> > > > >
+> >>>>> >> > > > > I know that when I can't pray, You
+> listen to my heart.
+> >>>>> >> > > > >  Continue to use me to do your
+> Will.  Continue to
+> >>>>> >> > > > >  bless me that I may be a blessing
+> to others. Keep me

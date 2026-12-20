@@ -1,77 +1,75 @@
-Sent:   Tuesday, September 11, 2001 3:15 AM
-            Sara
+The last class + plus a few days (depending on when I have
+to submit the grades).
 
-            The terms of business are GSI's general terms and span your
-         relationship
-            with GSI generally. There may be non-prime brokerage issues
-   that
-         relate
-            to
-            the terms of business. Not everything in the TOBs intersects
-   with
-      the
-         PB
-            relationship, certainly if you do other business with GSI.
+Vince
 
-            Re the liability provision, I think your concerns are
-   adequately
-            addressed
-            in the documentation as drafted.
+Please respond to <nelsonb@rice.edu>
 
-            I would be grateful if you would come back to me as soon as
-      possible
-         so
-            we
-            can try to get this wrapped up today.
+Mr. Kaminski,
 
-            Kind regards
+I had an interview last Thusday in Dallas and could not attend class.  Did
+you set a project deadline?
 
-            Daniel
+Thanks,
+Brian Nelson
 
-            -----Original Message-----
-            Daniel:
+This is the list of projects for the members of the "quant" team.
+If you are working on different project, please, ignore this message.
 
-            Thanks for the message.  It seems to me that the terms of the
-   PB
-            conflict
-            because J14 conflicts with A3, that is, (i)  J14 conflicts with
-      Par.8
-            requiring the conclusion that English courts will not apply to
-   the
-         Terms
-            of
-            Business agreement and (ii) A3 requires that English courts
-      prevail.
-            Are
-            you agreeing with this analysis?
+Please, develop in a spreadsheet solutions/examples for the following:
 
-            Also, there is nothing in the Terms of Business agreement to
-      conflict
-            with
-            the limitation of liability language of the PB applicable to
-   the
-      PB
-            (except
-            for silence on the matter).  You didn't address this point.  It
-   is
-         Enron
-            Corp. policy to include such language and I would like to limit
-      the
-            Terms
-            of Business in the same manner.
+1. Black-Scholes formula
+2. Black's formula
+3. Develop a spreadsheet to simulate price trajectory using:
+     a. GBM
+     b. GBM + jump (Formula 2.16 in the book, Figure 2.7)
+     c. Mean reversion + jump (Formula 2.17, Figure 2.8)
+4. Schwartz Single Factor Model (Formula 6.12)
+5. Develop models corresponding to the Figures 7.1, 7.3, 7.5, 7.6, 7.8
 
-            Can you call me at 9 am Houston time on Tuesday, Sept. 11?  or
-         suggest a
-            different time?  I am not trying to belabor execution of the
-   the
-            remaining
-            documents.
+Vince
 
-            Thanks.
+Stinson Gibner
+12/18/2000 04:28 PM
+John,
 
-            Sara Shackleton
-            Enron Wholesale Services
-            1400 Smith Street, EB3801a
-            Houston, TX  77002
-            Ph:  (713) 853-5620
-            Fax: (713) 646-3490
+Attached are updated results of Zimin's model assuming each trade is on a 
+total notional of 30,000 bbls.   Note that I have re-scaled the results to be 
+in $MM.
+
+--Stinson
+
+Open-Close prices Continuous Prices
+
+Shirley,
+
+Is this an upgrade for Maureen?
+
+Vince
+Vince, I have your new PC.  I will get with you when I'm done to schedule a 
+delivery time.  I will need your network and notes password to test your apps.
+
+Thanks,
+
+Felix
+
+Test message
+
+Vincent Kaminski
+Managing Director - Research
+Enron Corp.
+1400 Smith Street
+Room EB1962
+Houston, TX 77002-7361
+
+Phone: (713) 853 3848
+Fax  :  (713) 646 2503
+E-mail: vkamins@enron.com
+
+I am asking Molly Magee, our HR rep,  to set up an interview for Iris Mack
+with, depending on your availability between Christmas and New Year.
+
+ Iris was interviewed by a number of my associates for a position
+with the Research Group and my objective is to introduce her to a number
+of Enron  units that she may eventually support. I shall appreciate your 
+comments.

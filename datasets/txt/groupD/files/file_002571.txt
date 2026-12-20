@@ -1,111 +1,82 @@
-Sheila has asked that we change Wednesday's call to 1100 Central, or 100 
-Central if 1100 doesn't work.  Is this a problem?
+Under a plant FM issue you may not get BI cover for the first 60 days.  Will 
+the banks accept this or will they want a reserve established.  Is this in 
+your model?
+ We are not sure off what the banks are going to require in this regard 
+(although, we agree that some sort of reserve or LC is to be expected). Our 
+model assumes the cost of an LC for 6 month debt service (which should be 
+plenty). The issue here is if MTM is going to be able to live with the same 
+or longer grace period for damages to kick in under the termsheet and weather 
+damages (not BI) are insurable and to what extent if FM relief is not 
+permitted for MTM reasons. The question that follows is: if damages exceed 
+the insured limits in a FM event that does not relief the project from its 
+obligation to deliver, have the damages have to be senior to debt payments 
+for AA to allow MTM to be permitted? If this is so, are the banks going to be 
+willing to live with this?, probably not.
 
-Kay
+insert something on planned maintenance timing and scheduling.
+ It is briefly covered in section 9 second paragraph. This will be expended 
+in later drafts once the PA is signed and we are home free with regard to 
+PDVSA.
 
-They should have to 
-michael.barnas@ps.ge.com on 09/07/2000 07:46:07 PM
-Folks,
+insert termination section
+ In light of the fact that we will end up being more of an off-taker than an 
+asset owner in this project our lawyers suggest that we will get better 
+protection if early termination is ruled by what is provided under NY law 
+than if we try to right an early termination clause. They point out also that 
+90% of LNG contracts are done in this way, having NY law rule the game. They 
+point out also that from the project point of view banks are very used to and 
+prefer having early termination be ruled by NY law.
+  
+put something in about the buyer willing to accept entering direct agreements 
+for financing requirements?
+ We will
 
-Having conferred at last with my colleagues, I can now forward to you our
-draft language for the Indemnity and LOL clauses.  As Steve mentioned in his
-earlier message, he has suggested some issues to discuss which could bring
-us closer to resolution on that issue.  Please let me know if you have any
-question!
+Eric Gonzales@ECT
+11/28/2000 03:40 AM
+Enron Offtake Agreement
 
-Best regards,
+Section 2
+Should this agreement start at commercial hand over of the plant under the 
+EPC agreement.  Benefit here is LDs under the EPC for late delivery go to 
+project company and project company has no obligation to lng buyers.  In 
+addition it preserves your 20 year offtake which should still match your GSA.
 
- Mike
-g _____________
-Michael C. Barnas
-Counsel, Power Plants Commercial Operations
-GE Power Systems
-One River Road - Building 37, Room 307
-Schenectady,  NY 12345  USA
-Phone 8*235-7602       (518) 385 7602
-Fax     8*235 5466        (518) 385 5466
-Mobile 518 369 9538
+Section 6
+I would like to see some language in this section describing the pricing 
+formula associated with expansions.  Structure could be set as in this 
+contract where Pg is to reflect GSA costs and where the combined value of 
+Pcpi and Pa should be derived to provide an equity return to the sponsors of 
+18%.
 
- - MajorClausesGE01.doc
+Section 7
+Where is the bonus calculation? 
+Where is the min price?
+I thought you guys were going to trade out CPI for a fixed number?
+Have you decided that a WTI index percentage does not help the economics?
 
-Hi Allyson,
+Section 10
+you have incorporated the GSA default rate for late payment as opposed to the 
+Equilibrium rate.  Is this your intent to have a mismatch?
+you have all new taxes being borne by the project company.  Will the banks 
+accept this as the project company will be thinly capitalised.  See section 
+18 of the Arcos CTA for ideas if this is an issue.
 
-What is your impression of why the NC attorney general's office has 
-intervened in the CPCN proceeding?  Is this typical?  Does the AG's office 
-(or any other intervenor) have any special rights to discover any of the 
-confidential information we file?
-
-Thanks,
-
-Kay
-
-Calif Pwr Woes
-Tuesday, September 12, 2000 08:15 AM	
-
-	
-	
-	?Mail this article to a friend 
-	
-	(This article was originally published Monday) 
-	WASHINGTON (Dow Jones)--The Federal Energy Regulatory Commission has limited 
-authority to address flawed electricity markets in California and alleged 
-price gouging by power producers, but will act to overhaul the state's 
-wholesale power markets if necessary, FERC Chairman James Hoecker told a 
-congressional panel Monday. 
-	The commission was ready to act once the results of an expedited staff 
-investigation of problems affecting power markets in the U.S. West becomes 
-available, Hoecker said in testimony presented to a San Diego field hearing 
-of the House Commerce Committee's energy panel. 
-	"If we need to fix market rules or market structures within our jurisdiction, 
-we will do so," Hoecker told lawmakers. And if price gouging is occurring "as 
-some have alleged," he added, "we will respond accordingly, by revoking 
-market-based rates or otherwise." 
-	However, Hoecker stressed that the commission's authority is limited under 
-the Federal Power Act. 
-	"The commission has limited ability to relieve the immediate customer crisis. 
-Important aspects of this problem are a state responsibility, such as 
-authorizing construction of new generation and transmission facilities," 
-Hoecker testified. 
-	The commission can't act to limit prices charged by power providers "until we 
-have a record supporting such action," he said, referring to the results of 
-the pending staff investigation. 
-	Further, he said, the law bars FERC from ordering retroactive refunds to San 
-Diego Gas & Electric Co. for the power it purchased this summer to serve its 
-retail customer base. 
-	Hoecker testified before the House Commerce Committee's Energy and Power 
-Subcommittee, which is looking into the supply shortages in California this 
-summer that have forced San Diego electricity consumers to pay twice as much 
-for power as they did a year ago. 
-	State Mkt Structure Blamed For Crisis 
-	The hearing comes after much wrangling at FERC, as SDG&E, a unit of Sempra 
-Energy (SRE, news, msgs), sought an order setting price caps for power bid 
-into the state-sponsored electricity exchange, and power producers sought an 
-order allowing cost recovery for lost opportunity sales if the state's 
-independent grid operator curtailed sales outside California, where price 
-controls don't apply. 
-	FERC hasn't yet responded to the producers, and deferred action on SDG&E's 
-bid for price controls until the staff investigation is completed. But it 
-left in place an order allowing the independent system operator to limit the 
-price it pays for power, which acts as a de facto cap on prices bid into the 
-power exchange. 
-	Hoecker, while withholding judgment pending the staff probe, appeared to 
-place much of the blame for this summer's crisis with the state-mandated 
-market structure, which left San Diego consumers subject to spot-market 
-volatility. 
-	And he appeared to suggest that FERC's order directing utilities to transfer 
-transmission assets to control of large regional transmission organizations, 
-or RTOs, will offer an opportunity to develop a regional solution to the 
-power-supply problem. 
-	FERC deferred to California in restructuring the wholesale market in 
-California because its experience with new market institutions such as power 
-exchanges and ISOs was limited, Hoecker said. 
-	Other states, such as Pennsylvania, were "less prescriptive than California 
-in telling the commission how their wholesale markets should operate," 
-Hoecker noted. 
-	Now, with FERC's Order 2000 encouraging formation of RTOs, "the commission is 
-in a very different posture with respect to the structure of wholesale 
-markets," he said. 
-	"Large regional markets can be made to work effectively," Hoecker told the 
-lawmakers, citing the Pennsylvania restructuring as an example. 
-	Other witnesses were more forceful in criticizing the state-mandated market 
-structure.
+Other
+where are the LD calculations explained?  I think you need LDs for GSA 
+default and another for plant default.  GSA default should match LD's in GSA 
+contract less compensation to plant debt recovery.
+suppose the plant produces 5% less that it is supposed to due to design or 
+tech problems (not a FM issue) at commercial hand over.  What happens under 
+the offtake agreements?  Will the banks accept this revenue short fall?  Will 
+we have to create a reserve?  This may be a big issue with the banks for 
+technology reasons and lack of experience in this industry.
+What happens if plant starts producing less for a few weeks until problem is 
+resolved? what compensation do the offtakers get? do the banks suffer here as 
+well?
+Under a plant FM issue you may not get BI cover for the first 60 days.  Will 
+the banks accept this or will they want a reserve established.  Is this in 
+your model?
+insert something on planned maintenance timing and scheduling.
+insert termination section
+put something in about the buyer willing to accept entering direct agreements 
+for financing requirements?

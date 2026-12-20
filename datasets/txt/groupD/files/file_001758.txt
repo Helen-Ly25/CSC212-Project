@@ -1,77 +1,75 @@
-**********NOTE**********
-   The information contained in this email message is intended only
-   for use of the individual or entity named above.  If the reader
-   of this message is not the intended recipient, or the employee or
-   agent responsible to deliver it to the intended recipient, you
-   are hereby notified that any dissemination, distribution or
-   copying of this communication is strictly prohibited.  If you
-   have received this communication in error, please immediately
-   notify us by telephone (214-746-7700), and destroy the original
-   message. Thank you.
+Thanks.
 
-   (Administrative Services Agreement) (See attached file: 5z6%04!.DOC)
-   (Administrative Services Agreement) (See attached file: 5z6%RTF.DOC)
-    - 5z6%04!.DOC << File: 5z6%04!.DOC >>
-    - 5z6%RTF.DOC << File: 5z6%RTF.DOC >>
+   Notice Regarding Entry of Orders and Instructions: Please
+   do not transmit orders and/or instructions regarding your
+   UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+   transmitted by e-mail will not be accepted by UBS PaineWebber and
+   UBS PaineWebber will not be responsible for carrying out such orders
+   and/or instructions.  Notice Regarding Privacy and Confidentiality:
+   UBS PaineWebber reserves the right to monitor and review the content of
+   all e-mail communications sent and/or received by its employees.
 
-I hope all of your loved ones and friends are OK.  
+Notice Regarding Entry of Orders and Instructions: Please
+do not transmit orders and/or instructions regarding your
+UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+transmitted by e-mail will not be accepted by UBS PaineWebber and
+UBS PaineWebber will not be responsible for carrying out such orders
+and/or instructions.  Notice Regarding Privacy and Confidentiality:
+UBS PaineWebber reserves the right to monitor and review the content of
+all e-mail communications sent and/or received by its employees.
 
-I'm obviously not able to get back to Houston today as originally planned.  Continental has me booked on a flight on Sunday -- assuming they're back up to full schedule by then -- so I plan to be back in the office on Monday morning.  I will continue to work from the London office and you can reach me at 011-44-207-783-6468 at the office (but I can't get voicemail here) or on the cell phone 011-44-7881-512-535 (where I am able to check messages).  I will also be checking voicemail in Houston from time to time.
+I want to make sure that we are adopting a policy whereby any material changes to employment agreements for individual employees are adopted across the board so we are creating consistency for all employees with respect to contract terms and conditions.
+ 
+I think this is very important from an execution and timing standpoint.   I want to be able to represent to employees that "lawyering" the docs to death is not necessary, because we are going to maintain consistency for all employees.
+ 
+I would like an affirmative yes on this question by Tuesday am.
+ 
+Does everyone agree?
 
-I know it's hard to think about work issues much less concentrate, but it seems to me we need to start thinking about market disruption issues right away.  The NYMEX is the obvious issue and we need to find out which counterparties have affected transactions (such as using average of the entire month of NYMEX prices) and then review the relevant documentation.  With any luck there won't be many.  We also need to be alert to other price sources that might fail to publish.
+The options are not valued properly.   The market value is calculated based upon the value of the underlying, which grossly overstates the market value of the portfolio.  The restricted stock (basis of $0) is valued OK, but the options are not.
 
-I'll be in touch.
+In addition, the year restricted stock and option grant is not yet in the portfolio.
 
-Mark Taylor
-Vice President and General Counsel
-Enron Wholesale Services
-(713)853-7459
+It would help me if the grant dates were listed in the Portfolio details.   This will help me determine if we are missing anything.
 
-Thanks - can you guys draft up the Schedule I on a cost-plus basis?
+Thanks.
 
-I added the sentence on the fees to say something like at the request of or
-directed by ERMT.  I think this works, because we should only owe fees to
-the extent of services provided that we request - in the event we don't
-request any, we shouldn't owe anything.
+Did you get my message on option valuation in the portfolio?
 
-As far as the fee structure, I would think it would need to be cost or
-cost-plus.  Obviously, cost-plus looks better from an arms-length basis.
+Mr. Presto,
+I just added the grant dates for you(Open date)
 
-Mark.Taylor@enron.com on 11/06/2001 11:06:57 AM
-Thanks  Stuart, I'll add it in.  Two other questions -- should the
-performance of the services be delayed until requested at a later date
-(there isn't much need for it today) and what do we do about the fees?
+Thanks,
+Hank Emery
 
-    -----Original Message-----
-   We can say the following:
+It would help me if the grant dates were listed in the Portfolio
+details.   This will help me determine if we are missing anything.
 
-   Provision of office space, which may include office space in the current
-   principal offices of the Administrator or such other location in
-   Houston,
-   Texas or other location as Adminstrator may occupy, and such other
-   office
-   space as may be reasonably required by ERMT from time to time during the
-   term of this Agreement.
+Thanks.
 
-   Let me know if you want me to add this or if you are going to do it on
-   your
-   end - Thanks.
+Notice Regarding Entry of Orders and Instructions: Please
+do not transmit orders and/or instructions regarding your
+UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+transmitted by e-mail will not be accepted by UBS PaineWebber and
+UBS PaineWebber will not be responsible for carrying out such orders
+and/or instructions.  Notice Regarding Privacy and Confidentiality:
+UBS PaineWebber reserves the right to monitor and review the content of
+all e-mail communications sent and/or received by its employees.
 
-   Mark.Taylor@enron.com on 11/06/2001 10:50:00 AM
-   cc:
-   Subject:  RE: Comments to Administrative Services Agreement
+Except it can't be negative because they were grants at no cost to me.   The problem is the combination of restricted stock which is total market value and options which is gain/loss need to be added together to get total portfolio value.
 
-   One more thing we need to consider is office space.  Can I just add that
-   in
-   as a "service"?
+I was hoping you could trick the system so portfolio value was accurate.
 
-       -----Original Message-----
-      Attached is a revised services agreement to reflect your comments -
-   you
-      will note that I don't know the actual corporate name or form for
-   Enron
-      Net
-      Works, so that will need to confirmed.  Please let me know if you
-   have
-      any
-      further thoughts or comments on the attached.  Thanks.
+Mr. Presto,
+That is true, I was wondering if we shouldn't just figure that the
+Gain/Loss(Difference between the current market value and the cost basis)
+represents the actual value of the stock option portfolio. Does that make
+sense?
+
+Thanks,
+Hank Emery
+
+The options are not valued properly.   The market value is calculated
+based upon the value of the underlying, which grossly overstates the
+market value of the portfolio.  The restricted stock (basis of $0) is
+valued OK, but the options are not.

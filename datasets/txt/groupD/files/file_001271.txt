@@ -1,74 +1,75 @@
-Starwood						-4.5		-4.5MM
+South Virginia Lateral Compressor Station 167 144 MDt/day
 
-Chase					-20.0		+7.0		-13.0MM
+Tier III (Station 180 through East) 0 MDt/day
 
-Springs			+1.0		-12.0				-11.0MM
+Leidy - at Centerville Regulator Station (Only 50 MDt/day
+Deliveries downstream of Centerville regulator affected)
 
-Tyco			TBD		-8.0				-8.0MM
+Linden Regulator Station 50 MDt/day
+(Located in Union County, New Jersey)
 
-	Total			+1.0MM	-40.0MM	+2.5MM	-36.5MM
+Mobile Bay Lateral 162 MDt/day
 
-You have each received the summary of issues with Starwood and Tyco.  A conversation regarding Springs is scheduled for this week.  Chase is a few days away but the magnitude of the impact is large enough that I wanted to highlight it now.  These are based upon best estimates to this point, I am attempting to establish the confidence interval on Chase and Springs power positions.
+The above available interruptible transportation service refers to
+deliveries into the affected area that have receipts upstream of
+the bottleneck or affected area.
 
-Hopefully we will be able to finalize rebookings of these transactions by the end of the quarter, along with MFG, Quebecor and Owens Illinois.
+If you have any questions, please call John McGrath at (713) 215-2514
+or Jeannette Sirois at (713) 215-2651.
 
-Please let me know if there are any questions.
+J. E. McGrath
+Manager
+Operations Planning
 
-Terry
+We have some volume discrepancies starting on the 23rd.  The 3rd column from 
+the right is my calculation of the Overtakes.  The second column from the 
+right is your cal of over's and under's.  Our storage numbers are close 
+enough for me.
 
-Calender
+I believe I entered all the purchases New Power made for January 2001.
 
-We are meeting with Louise next Monday from 10 to 11 to review the Services busines.
+Deal  Volume  Comment
+551050  14824  Purch from EES at A3, Maumee
+551052  2374  Purch from EES at AO6
+551053  1600  Purch from ENA at A06
+551056  4000  Purch from EOG at Broad Run
+551058  3674  Purch from EES at Delmont, the deal ticket is at the wrong 
+meter number.  I sent a request for a new meter to Global facilities.
 
-Tom.
+Whew, I think thats it.  Deal 551058 will need to fixed next week.  I'll do 
+if I remember.
 
-Thanks Jay.
+Bookout purchase deal 551053 with sales deal 547583
+Chris Germany
+12/29/2000 02:26 PM
+Please match the purchase deal 551027 with sales deals 376880, 380492, and 
+551007 on CGAS.
 
-Hi Kevin,
+On CGLF, bookout deal 551042 with 380571 at Mainline.
 
-I've asked La Metrice Dopson (head of support) to call you regarding this service.  Please let me know if you don't hear from her and I'll follow up.
+Please match the purchase deal 551027 with sales deals 376880, 380492, and 
+551007 on CGAS.
 
---jay
+On CGLF, bookout deal 551042 with 380571 at Mainline.
 
-As usual, your position is way too logical.   Do I need to attend this meeting?
+The 2001tran01.xls sheet has been updated for East and Marketeast.
 
-FYI - 
+thanks
 
-My position is as follows:
+Please recall the following GSS capacity effective 1/1/2001 - 1/31/2001.
 
-I am trying to narrow the focus on our curve review and maintenance to JUST areas where we have existing positions and possibly areas that are in or near full dereg stages (NE, IL, TX, OH).  Currently URM is responsible for virtually every curve and thus knows very little about a whole lot.  The proposed reduction would help URM focus on what is important and allow them to "get it right".
+VNG    ENA
+Releasing   Replacement
+Contract Offer  Contract
+300008  15005  530912
 
-I do not think it is necessary nor is it appropriate to offer bundled products until we can determine effective ways to reduce our existing exposure.  I do think we can stand ready to adjust this strategy if necessary and on a case by case basis.
+300107  15006  530913
 
-I do think we can offer shaped, staggered maturity wholesale products to generally hedge customers in regulated states against directional price movements. I am absolutely against offering anything that looks like the traditional Retail Index Product.
+Call me at 713-853-4743 if you have any questions.
 
-I expect to get a little push back on this approach and also think I will hear that it is necessary to offer bundled products to support DSM.  As I said in my last tariff strategy meeting, I would be glad to give URM to Ozzie too.  I will be a much better bid for DSM related T/D positions as offsets to current positions.
+Cancelled my trip, I'm here all day, too great a chance for NY to get a 
+blizzard.
 
-Rogers
+When do you take the bike to the shop?  I have your key on my keyring.
 
-This will confirm a meeting on the referenced subject tomorrow, Sept. 5th, at 11:00 a.m. - 12:00 p.m. in EB-872.    (Please note the time change from an earlier email.)
-
-Please let me know if you have a conflict.
-
-Thanks,
-Cheryl
-
-Ok.
-
-I would hope not, but I am curious to see what position Dave tries to drive.  Only if you have nothing better to do should you feel compelled to come.  I will let you know what comes out of it.
-
-Rogers
-
-As usual, your position is way too logical.   Do I need to attend this meeting?
-
-FYI - 
-
-My position is as follows:
-
-I am trying to narrow the focus on our curve review and maintenance to JUST areas where we have existing positions and possibly areas that are in or near full dereg stages (NE, IL, TX, OH).  Currently URM is responsible for virtually every curve and thus knows very little about a whole lot.  The proposed reduction would help URM focus on what is important and allow them to "get it right".
-
-I do not think it is necessary nor is it appropriate to offer bundled products until we can determine effective ways to reduce our existing exposure.  I do think we can stand ready to adjust this strategy if necessary and on a case by case basis.
-
-I do think we can offer shaped, staggered maturity wholesale products to generally hedge customers in regulated states against directional price movements. I am absolutely against offering anything that looks like the traditional Retail Index Product.
-
-I expect to get a little push back on this approach and also think I will hear that it is necessary to offer bundled products to support DSM.  As I said in my last tariff strategy meeting, I would be glad to give URM to Ozzie too.  I will be a much better bid for DSM related T/D positions as offsets to current positions.
+This deal needs to be moved to ENA - Im Marketeast.

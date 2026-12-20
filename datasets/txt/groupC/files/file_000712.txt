@@ -1,79 +1,74 @@
--FYI.  This is an internal email of the SVMG.  Please keep confidential.  
-I'll be monitoring.  Thanks.
+Multiple Stress Analysis
 
-Best,
-Jeff
-As you know, the SVMG Energy Committee plans to discuss variable pricing,
-specifically Severin Borenstein's proposal, at its next meeting on Monday. A
-copy of his proposal is attached. As I indicated at last week's meeting, I
-believe the SVMG should consider endorsing the proposal, with certain
-conditions, for the following reasons:
+The attached Word document demonstrates the multiple stress choices.  I have 
+included a tab in the excel file that demonstrates the theoretical P/L 
+resulting from shifts in both volatility and underlying price.  
 
-- It provides the broadest, most transparent incentive to reduce consumption
-precisely during hours of shortage, thereby reducing the chances of
-involuntary curtailments (blackouts).
+Please note that the percentage changes across the column headers are not in 
+absolute terms (for example, if the ATM volatility in a given month is 40% 
+and the stress is -10% then the analysis is performed under a volatility 
+scenario of 36%)
 
-- It creates a demand response to high prices, thereby reducing the market
-power enjoyed by power sellers. This may be one of the only factors
-contributing to a more reasonable, stable wholesale price environment if
-there is no federal intervention.
+Thanks,
 
-- It offers a financial opportunity for those users who are able to reduce
-their demand overall or shift their demand to off-peak periods.
+Rudi
 
-The following is a "strawman" draft of an endorsement by SVMG for discussion
-Monday. I would point out that the strawman is silent on the question of
-whether customers who choose to opt out of variable pricing must be
-interruptible, an issue of concern to some. Also, I hope to have additional
-input from Barbara Barkovich before Monday's meeting.
+call me if you're in town this weeekend
 
-Thanks.
+nope...your loss though
 
-Peter Evans
+Hey:
+Any good set of 4 available for Sunday's game
 
-____________________________
+are you sure...have you ever been to bon coupe before
+don't knock it till tou try it
 
-Power prices paid by customers must create the incentive to reduce demand
-during specific hours of supply shortage (and high prices). This gives the
-greates possibility of getting through this summer without running up a
-staggering DWR bill and suffering through frequent blackouts. Getting people
-to reduce demand in response to higher prices would also reduce the market
-power of sellers. We therefore endorse the proposal to price power use above
-historical levels (and rebate for power use reductions below historical
-levels) at the real-time energy price.
+i assume means carrying equity positions, which of course the line would not 
+be used for.
+john
 
-Our support for this concept includes the following conditions:
+Sarah Wesner@ENRON
+11/20/2000 12:47 PM
+John - the FIMAT loan agreeemnt will prohibit ENE from using loan proceeds as 
+follows:
+No part of the proceeds of any Advance hereunder will be used for 
+"purchasing" or "carrying" any "margin stock" within the respective meanings 
+of each of the quoted terms under Regulation U of the Board of Governors of 
+the Federal Reserve System as now and from time to time hereafter in effect.
 
-1. Historical consumption levels, which would be served under regulated
-rates, would be based on last year's use, taking into account the customer's
-historical load profile. Adjustments would be made for increases/decreases
-in number of employees or number of square feet per electrical meter to
-account for changes in business volume. Historical consumption served
-under regulated rates could be adjusted by a ratio (say 75% to 95%) to build
-in some expectation of conservation.
+Do you know whether you engage in purchasing or carrying margin stock?  I 
+will check with legal as well.  
 
-2. Participation
+Sarah
 
-All customer classes would participate. In the absence of real time load
-data (i.e. residential customers), monthly consumption deviations from
-historical levels would be priced at the monthly average spot price.
+2 options:
+Either we leave from work and you watch me get a haircut for 20 minutes or...
+I pick you up around 6:30...
 
-3. Alternatives for Above-Baseline Use
+Hello...
+Despite my thoughts, you like baseball.   So the question is do you like art  
+(as in musuems)  ?
+I'm leaning towards yes but don't know for sure.
 
-It must be explicitly clear that customers have completely unfettered
-ability to procure power for their above-historical power requirements on
-their own if they choose to. This could include self-generation, bilateral
-forward purchases, or purchasing at the spot price from the DWR.
+Please approve Larry May for a trader id on EOL for "pipe options" book for 
+US gas.
+Thanks,
+John
+3-3230
 
-4. Sunset
+Andy:
+This past weekend we released a new version  of the EOL software that, 
+unfortunately, had a bug.  The effect was to lengthen the time delay between 
+numbers changing and when they would show up on the internet to an 
+unacceptable level that increased the number of failed trades.  We made the 
+decision to take some of the more volatile products temporarily offline until 
+the fix could be made.  I do not anticipate this to be a concern going 
+forward.  Thanks for the feedback.
+John Arnold
 
-This approach should automatically terminate at the end of 2001, requiring
-government or regulatory action to extend it.
+Please approve.
 
- - RTP proposal 32901.doc
-
-Our schedules make it messy.  I can come over tomorrow during the break if 
-Anil and Carolyn want to meet.  Mark, if you want to hunker down with the 
-model tomorrow, you should feel free.  The only thing about Thursday is that 
-Carolyn's got a commitment with Dian.  Can we talk about meeting this 
-weekend?  I can be flexible.
+Larry May@ENRON
+04/04/2000 10:10 AM
+John, could you forward this message with your approval to   Enron IT 
+Purchasing.

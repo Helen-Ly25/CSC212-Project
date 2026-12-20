@@ -1,74 +1,86 @@
-This newsletter is sent only to subscribers and those who have booked travel or created accounts through Sunfinder Vacations and our partner sites. You can  unsubscribe by clicking here <http://www.sunfinder.com/newsletter/unsubscribe.php?email=barry.tycholiz@enron.com>,  or by going to <http://www.sunfinder.com/newsletter/unsubscribe.php> and typing in the e-mail address barry.tycholiz@enron.com.
+Thanks for your help!
 
-===== Happy Travels! =====
+I have received the following originally executed documents from the 
+referenced counterparty:
 
-Sunfinder Vacations
-<http://www.sunfinder.com/>
-vacations@sunfinder.com
-CST#2044781-40
+1.  EOL Customer Registration Form
+2.  Password Application
+3.  Amendment to ETA
 
-271165::10/25/2001 3:00:13
+These copies will be walked down to you.
 
-Mark, Good Morning.  
+Sam,
 
-Any updates on Crestone structure ( re-price of deal), also, Paul discussed the Northern Border deal with potentially the producers underpinning... pls keep me posted on status.
+I think counterparty ID# 754 is Bonneville Power Administration, not 
+Bonneville Power Association.
 
-BT 
+	Samuel Schott
+	03/08/01 05:32 PM
+		
+Any GCP adjustments will be highlighted in red.
 
-Didn't you trade uranium at one time. 
-
-BT 
-
-That was pretty funny.... he is doing research on NW utilities, however that is not their mandate to market to them... so I say, then why are you doing research... he say's ... " I'm not... who said I was"... it was about that time I started to laugh... oh well.  
-
-I'm glad I'm in the west - I know who to call about gas deals?you and ader!
-
-Our natural gas business continues to benefit from effective account management and resource allocation focused on identifying and responding to the needs of our varied customers.  In order to keep our organization optimally structured and to facilitate additional growth, we are making the following changes:
-
-Producer/Wellhead Group 
-The current mid-market, origination and wellhead pricing activity currently within the Central and Eastern Gas Regions will be consolidated with the Derivatives group under Fred Lagrasta.  This will create a single business unit focused upon the needs of the producing industry within the Eastern U.S.  The producer focus in the Western U.S. and Texas will remain unchanged reporting  to Mark Whitt and Brian Redmond respectively.
-
-Strategic Asset  Development
-Laura Luce will move from her role in the Central Region to lead an effort focused strictly on identifying and entering into long-term strategic arrangements within the Central and Eastern Regions.  This initiative will focus on a limited number of selected markets that provide strategic opportunities for partnering in asset development, asset management and optimization.  This effort will continue to work very closely with the regional leads.
-
-Central Origination and Mid-Market
-Frank Vickers will continue his current role in the Eastern Region and will assume the leadership role for Mid-Market and Origination activity in the Central Region. 
  
 
-There will be no changes to the West and Texas Origination groups headed respectively by Barry Tycholiz and Brian Redmond. 
+Rgds.
 
-Please join us in congratulating Fred, Laura and Frank in their new roles.
+Samuel x3-9890
+(GCP_Enron Networks)
 
-Louise & John
+Please see attached.
 
-Can you find the gas daily article from Yesterday ( related to DWR purchse practices ) and e-mail or fax to jeff please.
+Taking a look at BPA from the 3/8/01 list, I noticed that we've got them 
+opened up for west coast power only on the offer and not the bid.  I have no 
+notes that they are restricted in that manner.  What's the scoop?  Marcus, do 
+you see any reason they should be restricted to the offer side?
 
-Thanks, BT 
+Oops, I forgot to add your name, even tho I meant to...
+	Tana Jones
+	03/15/01 06:42 PM
+		 
+Taking a look at BPA from the 3/8/01 list, I noticed that we've got them 
+opened up for west coast power only on the offer and not the bid.  I have no 
+notes that they are restricted in that manner.  What's the scoop?  Marcus, do 
+you see any reason they should be restricted to the offer side?
 
-Could you forward the gas daily article?  Thanks.
+Tana,
 
-Jeff
+The problem has been fixed. The select statements of each of the "views" 1-12 
+to exclude "Other" Agreements.  The view "13. Other Agreements" excludes all 
+"Regular" Agreements and in addition all "Other" Agreements are excluded from 
+the unsecured All By C/P view that everyone in Enron has access to.  Please 
+check/verify that the "Other" Agreements are no longer showing up in the All 
+By C/P view(s) and let me know if it still needs attention.  Hopefully it 
+doesn't.
 
-Jeff, Gas Daily has an article on DWR activities for purchasing gas.... do you know Pete Garris and is he the guy we want to get together with... or is Balwin's co. going to carry the ball. I remain unclear as to who actually is doing the gas buying..
+Thanks,
+Mike 3-3363
+Mike,
 
-Further to our conversation of last week... let's meet with these guys soonest. 
+I know I'm not supposed to continue imposing on you, but if these entries are 
+showing up in both places this is going to creating large problems for us, as 
+well as giving persons who should not have access to brokerage/other 
+agreements access to that information.  Our brokers are quite confidential.  
+The only information we want to make available to all Enron employees is the 
+master swap agreements.  Can you PLEASE, PLEASE take a look at this for me.  
+It is very critical that this drop down works correctly.
 
-BT 
+You need to speak with the developer.  There is no way to control the 
+inclusion of "Other Agreements" in the "All Agreements" section as the system 
+is currently designed.
 
-Don't forget to drop the software box back to me.. I need to install my printer.  	Also, the roadrunner e-mail address seems to have disappeared off of my mainframe.. do you now why and do I have to re-install or talk to roadrunner. 
+I am not disagreeing with you; I learned this the hard way a few months ago.  
+The system is confusing.
 
-Thanks, BT 
-
-Louise, I presume that this note was for Thurs A.M. Is it still scheduled.
-
-BT 
-
-We recognize that we are experiencing a difficult time at Enron now and you are all interfacing with our customers every day.  We are therefore holding a  short meeting at 9:00am tomorrow morning to answer questions from you and your groups.  
-
-Tammie to advise on the room.  Please invite all of your groups.
-
-Louise
-
-I need to get paid out for this years efforts first... if that isn't forthcoming.. then I can start tommorrow.  otherwise Q1/02. 
-
-BT
+Sara Shackleton
+It has been my understanding that the first section is supposed to be for 
+master swap agreements only.  Having other documents listed in that section 
+may be misleading to some parties who may misconstrue their use for general 
+trading purposes, such as Global Contracts.  That is why we created the 
+"Other Agreements" section, to house these other agreements.  My 
+understanding isthat the only reason other agreements has been listed in the 
+Master Swap Agreements Section is that they have been done so erroneously.  
+The drop down were not created too artfully created, allowing wrong 
+agreements to be put in Master Swap Agreements, which has been 
+proliferating.  If my understanding is not correct, than when did the 
+intentional use of that first section change?  I think putting all agreement 
+is a very bad idea.

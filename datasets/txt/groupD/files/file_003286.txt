@@ -1,76 +1,74 @@
-P.S.  Some good news.  Recall from our meeting a couple of weeks ago that I 
-mentioned that there were some preliminary filings we had to make in Arizona 
-(in order to transact business there) prior to filing for a CPCN.  Well, I've 
-spoken with Robin Hill, and those filings have already been made some time 
-ago, so that's one less thing to worry about.
+The product long descriptions below will fall under two new product types: =
+=20
+   US Residual Fuel Oil 1% Crack Spread
+ US Residual Fuel Oil 3% Crack Spread =20
+=20
+Credit (Tom Moran) has approved copying the profiles for the new product ty=
+pe=20
+from the following:
 
-Best,
-Jeff
+ US Oil HSFO Fin Swap
 
-My apologies.  I thought we had discussed me being on the first panel.  Thus, 
-my previous note.  I see that I'm on the second, however.  Sorry for the 
-confusion.
+Please respond no later than 10 a.m. on Wednesday, April 25.
 
-Best,
-Jeff
+Thank you.
 
-Yes, 9:35 would be better.  Thanks for asking.
+Lisa,
 
-Best,
-Jeff
+Please copy the existing counterparty profiles from: =01&US Oil HSFO Fin Sw=
+ap=018=20
+and use it for these two new products:
 
-	Diane Dimeff <dimeff@Haas.Berkeley.EDU>
-	Sent by: owner-eveningmba@Haas.Berkeley.EDU
-	10/24/2000 01:26 PM
-	Please respond to Diane Dimeff
-		 
-DELETE IF NOT A BART SHUTTLE RIDER.
-
-A BART shuttle rider recently suggested that the shuttle leave 5 minutes
-earlier (9:35 pm rather than 9:40 pm) to accommodate the BART schedule.
-Apparently, the extra five minutes gets students to the station just
-shortly after BART leaves, causing students to wait until the next train
-20 minutes later.
-
-If you a BART shuttle rider, please provide me some feedback.
-
-Thanks,
-
-Diane
-
-I'll participate in the call.
-
-Mary:
-I don't think that I have the final, final version.  Could send me and 
-Stephanie each one?  Thanks a million.
-
-Best,
-Jeff
-
-	Stephanie Miller
-	10/24/2000 02:11 PM
-		 
-Today's "Megawatt Daily" discusses a white paper we sponsored that suggests 
-solutions to California's power problems.
-
-Can you please send an electronic copy to me?
+US ResidOil Spd  NYH 1% Crack Spread
+US ResidOil Spd  GC 3% Crack Spread     =20
 
 Regards,
+tm
 
-Stephanie
+Your approval is needed for the following 2 product types in Datamanager:
 
-Greetings:
+US Residual Fuel Oil 1% Crack Spread
+US Residual Fuel Oil 3% Crack Spread
 
-I'm interested in renting the entire compound at "Sans Souci"--18 Avenida 
-Farralone in Stinson Beach from December 15th-17th and was wondering if it's 
-available.  Thanks very much.
+Please do not approve between the hours of 6 am and 11 am..
 
-Best,
-Jeff
+US ResidOil Spd  NYH 1% Crack Spread     Jun01           USD/bl/m
 
-	Tom Briggs
-	10/24/2000 03:10 PM
-		
-We have had difficulty setting the meeting given the election.  However, we 
-should have a position ready for any meeting, including the meetings we are 
-trying to arrange for you in November.
+US ResidOil Spd  GC 3% Crack Spread      Jun01           USD/bl/m
+
+STEPS FOR APPROVAL:
+
+click the  START button=20
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD=20
+click the Enron Online Production Cluster "START" button =20
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up=20
+TO APPROVE:  Right mouse click on "Approved"
+
+ =20
+
+Ok for me.
+
+	Stephanie Sever/ENRON@enronXgate
+	04/24/2001 04:17 PM
+		 
+Tana/Kelly/Karen:
+
+The product long descriptions below will fall under four new product types:  
+  US Propane Fin Opt Call
+  US Propane Fin Opt Put
+  US PurityEthane Fin Opt Call
+  US PurityEthane Fin Opt Put  
+ 
+Credit (Tom Moran) has approved copying the profiles for the new product type 
+from the following:
+
+  US Propane Fin Swap

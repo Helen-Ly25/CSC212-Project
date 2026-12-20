@@ -1,78 +1,74 @@
-Good luck.
+funny.  Oh my poor foot.  Noone cares about me.
 
-How funny is that that I was emailing you at exactly the same time you were 
-emailing me!
+According to Mr. Goodell, Tetco has Teal Lodge on the seller's block.  I 
+think you should buy it.
 
-Hey,
+I always have time for you.  I'm out all day tomorrow.
 
-What's going on?  I've had a fabulous day...at least it hasn't been boring.  
-Anything interesting in your world?  
+MARY THERESA FRANKLIN
+03/21/2000 08:52 AM
+Chris, if you'll make time for me, show me what you are expecting me to take 
+over for you and how to do it... I would be thrilled to get some of this 
+stuff off your hands!
 
-It's the first night and I already want to skip my GMAT class.  I may come 
-visit you before I go to my class.  I don't want to hang around down here 
-until 6.   That is if you aren't too busy today.  
+For the balance of March, CNG has granted ENA fuel waivers from 
+Iroq/Canajoharie to the following CNG citygates; NIMO (East & West), NYSEG, 
+and Hanley & Bird.  According to this morning's sheet, we are delivering 
+about 11,000 dt to these 4 delivery points.
 
-Talk to ya later,
-Robin
+Following are 2 ways of getting the gas into CNG at Canajoharie.
 
-You're still worried that I'm mad aren't you?  Stop worrying.  I'll call you 
-when things settle down here today.
+1.  Idle some of our Tenn Z6 capacity and flow Iroquois in to CNG.  At 
+today's prices we save:
+ 
+ Savings
+ Tenn Variable $.0491   at $3.00
+ CNG Fuel $.0672  at  $2.88
+                                               ------------
+ Total Savings $.1151
+ 
+ At these prices, if the Tenn Z6 and CNG pool spread is inside $.1100, we 
+should idle Tenn capacity and deliver Iroq to Canajoharie
 
-EFF_DT PORTFOLIO_ID DOWN95
-1/8/01  MANAGEMENT-CRD 24,844.
-1/8/01  MANAGEMENT-GAS 243,052.
-1/8/01  MANAGEMENT-PWR 130,094.
-1/8/01  AGG-MANAGEMENT 352,198.
+2.  Buy Waddington, get an IT discount from Wadd to Canajoharie.  We save the 
+CNG fuel cost.  This usually only works when Iroq shows a discounted rate of 
+$.04 to $.06.
+ 
 
-The tone of your email frankly did not help matters.  FYI I'm not avoiding 
-returning your call.  When I get two minutes without someone at my desk I'll 
-call you.
+Last year, CNG granted most of these fuel waivers all summer.
 
- - KFC.jpg
+I sold CES 2727dt of CGLF mainline gas (deal 221731) effective 21st-31st.  
+Aristech only had enough mainline capacity to pull away 751 dt.  I changed 
+the volume on this deal and created another sale to CES at the CGAS pool 
+(deal 222359) for a volume of 1917 dt.
 
-EFF_DT PORTFOLIO_ID DOWN95
-1/5/01  MANAGEMENT-CRD 24,752.
-1/5/01  MANAGEMENT-GAS 220,002.
-1/5/01  MANAGEMENT-PWR 127,715.
-1/5/01  AGG-MANAGEMENT 330,482.
+ 2727 - 751 = 1976 at mainline.  
+1976 at mainline less fuel of 2.988% = 1917 at the CGAS pool.
 
-Yeah, you are way too excitable in the mornings.  I get dizzy just reading 
-your emails.  
+Price = $2.77
+ .1045  variable cost mainline to Leach
+ .0250  demand charge 
+Please let me know if you have any questions.
 
-I'm on my way home.  Give me a call at home if you guys decide to go do 
-something.
+9:30 and 10:00
 
-Looks like there might be hope of me leaving sometime tonight.  I'm hoping 
-for around 9-9:30.  I'll page you before I leave.
+What time did you call?  I was playing on the computer about 9:30 on.  I 
+didn't get any capacity either!  Turkeys!
 
-PS. I'm still not awake.
+Chris Germany@ECT
+03/21/2000 07:31 AM
+I tried calling you last night but your phone just kept ringing.
 
-At least HE'S not sending gossippy emails to his boss!!
+AND, John Kinder called me this morning and told me I didn't get my 
+capacity.  He said the winter goes for max rate and I bid $.16, but the 
+goober would not give me a good feel for what it went for.
 
-Gabriel Monroy
-01/05/2001 03:49 PM
-I can't believe this guy. Before i went down stairs to talk to you, he was 
-making calls looking for a job. I come back, and he is doing the same thing.  
+It's not in the worksheet.
 
-EFF_DT PORTFOLIO_ID DOWN95
-1/4/01 MANAGEMENT-CRD 26,055.
-1/4/01 MANAGEMENT-GAS 215,220.
-1/4/01 MANAGEMENT-PWR 126,036.
-1/4/01 AGG-MANAGEMENT 325,844.
+Brenda H Fletcher
+03/21/2000 08:08 AM
+Did you remove this contract from BUG spreadsheet?
 
-Actually I'm only waiting on two books.  And the price book is already done.  
-Can you believe that?  Talk to you later.
-
-I'll call when I get home.  That is if I get home at a decent time.
-
-Name  Robin Rodrigue
-E-Mail  Robin.Rodrigue@enron.com
-Title  Analyst
-Phone  5-7478
-Location  3256a
-Department  Gas Risk Management
-Company Name  EWS
-Company Number  083E
-Cost Center  103845
-Rotation Start Date 3/15/00
-Supervisor  David Baumbach
+Chris Germany
+03/20/2000 05:49 PM
+Done!  What's next?

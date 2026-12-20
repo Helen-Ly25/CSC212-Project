@@ -1,75 +1,79 @@
-to the Department of Water Resources
+I have reviewed Tana's list of North American utilities and have the 
+following comments:
 
- 
+(1)  I have tried to eliminate all governmentals and regulated entities.  
+However, I suggest that we ask Kevin Leitao to take a quick review for 
+obvious errors.  (However, I don't want Kevin to prepare unlimited research 
+on our behalf.  I'll discuss with him).
 
-(As Prepared)
+(2)  I suggest that we ask Canadian counsel to review Canadian utilities on 
+authority/regulatory issues.  In my experience, Canadian outside counsel was 
+reluctant to even comment on utilities located in provinces other than 
+outside counsel's domicile.
 
- 
+(3)  The online omnibus does not contain the ISDA Section 3(c) rep as to 
+absence of litigation.  This rep drags in governmental bodies and all 
+agencies (hence, a state PUC).  Thus, online parties will rep as to authority 
+to transact each time they trade but we will not know about potential PUC 
+issues.  (Under the ISDA, a party would have to notifiy us of a "Regulatory 
+Development" and we may have an Event of Default for failure to notify; we 
+may also have a Termination Event under our current format).
 
-Good morning.  
+Would someone please provide me with an explanation of the purpose of this 
+account.  Thanks.  Sara
+Susan Bailey
+01/17/2000 01:11 PM
+Sara,
 
- 
+Ted Murphy has executed the documents relating to the opening of a brokerage 
+account for EPCA @ Morgan Stanley.  Ted has asked that you send him an e:mail 
+message as to the purpose of the EPCA brokerage account.
 
-Thank you for being here today.  . As you know, tomorrow the California Public Utilities Commission will be voting on an extremely important issue that will affect all Californians for years to come.   
+Thanks.
 
- 
+The financial trading group has a recurring request by our conterparties to 
+add a provision addressing the admissability of trader tapes into evidence in 
+court or other proceedings.  Our current language merely states:  "Each party 
+consents to the recording, at any time and from time to time, by the other 
+party of any and all communications between officers or empoyees of the 
+parties, and waives any further notice of such recording."  Here are the 
+facts and issues:
 
-The PUC will consider abdicating its ratemaking responsibilities to the Department of Water Resources based upon a draft decision by Administrative Law Judge Pulsifer.
+1.  Our agreements provide for arbitration (most likely) or jurisdiction in 
+specific courts or are silent as to jurisdiction.
 
- 
+2.  ENA policy is to destroy trader tapes after 6 months.
 
-I am here today because I have grave concerns that if the PUC adopts this decision, they will be violating a major provision of California's Constitution.  
+3.  If we are doing our job, a written and signed confirmation should exist 
+in our files for each and every financial transaction.  On occasion, we have 
+not confirmation signed by ENA's counterparty.
 
- 
+By agreeing to add "admissability" language, are we waiving the parol 
+evidence rule?  Do we always want the ability to introduce existing 
+recordings?
 
-As California searches for ways to deal with our continuing energy situation it is incumbent upon each of us to examine the ramifications - both short and long term - of every decision we make.  This past weekend the California Legislature chose not to bring legislation affecting the pending bankruptcy of Southern California Edison because many members of the legislature believed that the legislation was severely flawed.
+Can you provide us with language acceptable to ENA that we might propose to a 
+counterparty (when asked)?
 
- 
+Here's an example of a recent request:  "Any such recordings may be submitted 
+in evidence to any court or in any proceedings for the prupose of 
+extablishing any matters pertinent to the [ISDA] Agreement."
 
- 
+Please see attached.  Thanks.  Sara
+Bruce Harris@ENRON_DEVELOPMENT
+01/17/2000 02:08 PM
+The purpose of the account is to buy 0.5% of TGS shares.  By buying those 
+shares, Enron will be able to utilize NOLs that are currently trapped in 
+CIESA, the parent company of TGS.  Jeff Kinneman's group will handle actual 
+market execution.  Glenn, please forward to Ted and Sara a  copy of the 
+signed DASH.
 
-Let's examine for a minute why this issue and vote will be taken tomorrow.  This decision rests wholly on the new rate scheme embodied in Assembly Bill 1X (AB1X.).  
+Regards,  Bruce
 
- 
-
-Since January of this year, the DWR has purchased electrical power on behalf of cash and credit poor Southern California Edison (SCE), Pacific Gas and Electric (PG&E) and San Diego Gas and Electric (SDG&E).  AB1X granted this authority to DWR. 
-
-                        
-
-            AB1X specifies that DWR is entitled to recover the cost of these purchases, and that DWR is to advise the PUC of this amount.  DWR has recently estimated that it will require $12.6 billion to cover the costs of power purchased through 2002.
-
- 
-
-AB1X further stipulates that the PUC will approve rates, designed by DWR and paid by the consumers, to cover DWR's expenditures for its energy purchases. Under the law, as laid out in AB1X, DWR and not the PUC will make the determination as to whether its purchase costs of $12.6 billion are "just and reasonable" under the law.             
-
- 
-
-Pure and simple, it is a scheme that the PUC must declare unconstitutional. If the PUC refuses to do so, California risks facing a long period of legal turbulence and uncertainty as a result of the unlawful delegation of powers from the PUC to the Department of Water Resources.  
-
- 
-
-This is a dramatic and extremely troubling break from the current role of the PUC.  For decades, the PUC has aggressively performed the vital task of oversight, through public hearings, to ensure that rates charged California's electrical energy users are "just and reasonable."  Now, that indispensable oversight authority would be delegated to a bureaucratic state agency, the DWR, with no public oversight and no independent decision making authority.
-
- 
-
-Do you really trust - or should anyone trust - Governor Davis' setting rates without public oversight?  The Governor's record on energy has been abysmal and he has turned a short-term supply problem into a long-term fiscal crisis.  It would be absolutely wrong and not in the state's interest to give Gray Davis a blank checkbook.
-
- 
-
-DWR and Gray Davis would become the sole arbiter of whether the cost of their own energy purchases has been "just and reasonable." Through AB1X, the Legislature has diminished the PUC's role so greatly, that its function is to simply allocate shares of the $12.6 billion revenue requirement to the three utilities.
-
- 
-
-This is a classic case of the fox guarding the hen house - it must not happen.
-
- 
-
-The PUC must not vote to accept this illegal transfer of authority. The PUC must vigorously defend its role.  It must not allow the Legislature to abolish the crucial role it performs: reviewing the reasonableness of the overall purchase costs before they are passed along to ratepayers.
-
- 
-
-As I noted earlier, the reimbursement scheme set forth in AB1X is a violation of California's Constitution. The Legislature's attempt to strip public accountability for the reasonableness of rate increases from the PUC and give it to DWR is appalling.  Nowhere in AB1X is it specified what a reasonableness review conducted by DWR will now be. 
-
- 
-
-Will senior officials at DWR and Governor Davis gather at a conference table behind locked doors and declare their own power purchases reasonable?
+Sara Shackleton@ECT
+01/17/2000 02:03 PM
+Would someone please provide me with an explanation of the purpose of this 
+account.  Thanks.  Sara
+Susan Bailey
+01/17/2000 01:11 PM
+Sara,

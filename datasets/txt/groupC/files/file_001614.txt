@@ -1,76 +1,74 @@
-Thanks,
-JMF 
+This seminar will highlight the latest release of MATLAB, Simulink,
+and The MathWorks rapid prototyping tools.  Many new MathWorks
+products will be demonstrated including the MATLAB Data Acquisition
+Toolbox and xPC Target.
 
-John, 
+Continental breakfast and registration begin at 8:00 am and the
+presentation will begin at 8:30 am. The seminar will last
+approximately three hours.
 
-Good morning.  Just wanted to pose a couple of questions that I was thinking about this weekend.  First, does the shift begin at 5:30or 6?  I know you had mentioned that you may change the hours.  If you know, what is the general consensus for those  individuals working night and days, as far as parking is concerned. Lastly, please forward me the September schedule when you get a chance?   
+To register for this seminar or request more information, either
+visit our Web site at www.mathworks.com/texas or call our
+registration line at 978-694-6104.
 
-Thanks John, I'm looking forward to coming up!!!  George 
+If any of your colleagues might be interested in attending,  please
+pass this information on to them!  If you register three colleagues,
+you will be entered into a drawing to win a MATLAB shirt.
 
-Yesterday the Frontera plant was idle due to economics.   We had  submitted a Resource Plan (this indicates to Ercot what we plan to generate) with zero mw's and zero premium  because the unit was offline.   In the Resource Plan,  we can  attach a premium for OOM up or down.   In the plan for yesterday we indicated that our unit was "unavailable and offline".  
-   The plant personel are responsible for submitting an outage schedule with Ercot - this cannot be completed by the QSE.
+We look forward to seeing you in February!
 
-Ercot called yesterday and asked if we could start the unit if they needed us to.   We called Jerry Watson (with Frontera) and he relayed that this was possible.   Ercot immediately OOM'd us up 135 mw's, beginning hour ending 13,  to control congestion.   They later upped this to 185 mw's for the remainder of the day, through 2400.
-I called Mark Patterson, who is our Ercot Rep.,  and I explained the situation.   I wished to know how they could OOM us if we were offline.   I also wanted to know how this would settle.
+Sincerely,
+John D. Binder
+Manager, Aerospace/Defense Industry Marketing
 
-His reply is as follows:
+Vantive: 275861
 
-Since we indicated verbally that we could run the plant,  that changed our status from unavailable to available.
-Since we had an implied low premium (zero)  on our plant,  we were high in the OOM stack and were called upon.
-We would receive only the mcp for our power because we had no premium indicated.  The mcp was low all day ( mid teens)  yesterday.
-If we had been OOM'd up and could not recover our startup & gen costs,  we could dispute the bill and provide sufficient documentation to recover, at most, our costs.
+FYI
 
-We immediately revised our Resource Plan and indicated 185 mw's available  with a $50 premium.    This invoked the Protocol provisions requiring them to pay us the 18 heat rate times gas costs.   
-The Protocol section dealing with OOM up payments is found under section 6.8.2.2.   Please review this to understand why this applies.
+Vince
+Rene Van Hoorde@ENRON_DEVELOPMENT
+01/26/2000 08:08 PM
+Ernie;
 
-This was a very educational process.    We think that in revising our Resource Plan "on the fly"  we were able to turn a bad situation into a profitable day for Frontera.
+Pls  provide a short description of  Derivative I,II, III  courses.  
 
-Until further notice, the following policy should be implemented:
+Rene
 
-If Frontera is offline and Ercot calls to ask about the availability.    Say the unit is NOT available.
+Sent by: Enron Announcements@ENRON
+March-April Schedule
 
-If Frontera is scheduled to run, need to input into the Resource Plan the following premiums:
+ Course             Dates
+Applied Finance    March 2-3   April 27 & 28
+Derivatives I        April 4 & 5
+Derivatives II    March 16 & 17  April 6 & 7  
+Derivatives III    March 7 & 8  
+Electric Business Understanding      April 4
+Fundamentals of Corp. Finance     April 20-21
+Power Marketing        April 13-14
+Value at Risk    March 9 & 10 
+Wellhead to BurnerTip   March 21 & 22  April 11 & 12
 
-$50 premium for OOM up.
-$10 premium for OOM down.
+If interested in attending any of these classes, please enroll through The 
+Development Center or call the helpdesk at (713) 853-0357.
 
-These premiums will be added to the mcp and will be used to determine our place in the merit order.
-If we are OOM'd up,   the premium will require that the heat rate formula is invoked.
+Shirley,
 
-If we are OOM'd down,  then we should be paid the mcp + premium.
+Can you please set up the meeting.
 
-Please call me if you have questions,
+Vince
 
-J. Forney
-Director,  Enron Ercot Region
-713-853-7160
+Danya Moody
+01/31/2000 08:32 AM
+Hi Vince
 
-Kim,
-I had mentioned that I had not completed submitting my expense for temporary housing,  etc.    I mistakenly thought that the deadline was one year.
-Can I still get this in?   I think I have everything in order.
+Bryan Seyfried will be in Houston on the 9, 10 & 11th February and was hoping 
+to arrange an hour with you on one of these days.  He is available any time 
+except the morning of 10th February.
 
-Thanks,
-JMF
+Could you please let me know if this is possible and if so what time suits 
+you.
 
-Any luck with the changes we have requested?
-JMF
+Thanks
+Danya
 
-John:
-
-	We are looking at this for you.  I will contact you tomorrow for any further required information.
-
-Regards,
-Bill x53492
-
-Duong,
-
-Can I get a change in Enpower?   We have done this type thing on the West desk:
-
-For every counterparty "Ercot Imbalance" ,   I would like the Risk Mark to market flag set to "off"  automatically.     When this manual process does not get done,  we have settlement problems.
-
-What do you think?
-
-JForney
-
-kim,  
-thanks so much for checking into this for me.   sorry for the delay in submitting.
+Chris,

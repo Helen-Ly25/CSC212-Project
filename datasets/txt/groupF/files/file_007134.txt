@@ -1,0 +1,74 @@
+Michelle
+
+This is really great news!  I think that we need to let her know that Dale is interested in having her transfer to his group but we still have the outstanding issue of the promissory note.  We need to let her know that she needs to take care of that matter or she will not be able to retain her employment with Enron.  Since she has had it for quite some time we need to give her a short window to comply.  What do you think?
+ 
+Valeria
+
+Valeria/Michelle -  Chevondra was offered a 30-day trail period working for Dale Neuner and if she was successful in her efforts, then she would have an option to officially transfer to Dale's department.  The trial period was complete as of November 15th and Dale has contacted EGM HR requesting the transfer of Chevondra into his group.
+
+However, there was a contingency in Chevondra's transfer.  She was to sign a promissory note (for outstanding personal calls on a company cell phone), as well as return the company cell phone.  Shanna and I are unaware of  the cell phone or the signed promissory note being returned at this time. 
+
+Could you please provide the recommended next steps?  
+
+Regards, 
+Kim Hickok 
+Staff - EGM HR 
+Office: 713-345-4019 
+Pager: 877-547-6061 
+
+Lance,
+
+Thanks for passing this message on -- it is good to know what is on the rumor mill, and nobody who knows what I do ever passes those on to me directly!
+
+I believe that we should carefully stay away from any statement that cuts are based on mid-year PRC, as that would not be the best legal defense to have.   
+
+Instead, HR, with assistance from legal, has put forth a matrix for businesses to use in determining which employees, if any, will be affected.  Listed on that matrix include factors such as job criticality (which is weighted to be twice as significant as any of the other factors), ability to perform several different types of jobs, business knowledge, leadership, teamwork, and historical performance over the last 18 months.  PRC results would not be the sole factor.  Otherwise, someone who is the only person who knows how to do a mission-critical job might be affected simply because he rated out lower at mid-year review.  That result obviously would be disasterous.
+
+Michelle
+
+W. Lance Schuler
+Lance,
+
+  I have been told that all cuts will be based on PRC.  Kristina Mordaunt was my last reviewer and I have serious doubts about the fairness of her review.  If this becomes an issue, I would appreciate it if you would talk to Paul Racicot and Jim Fallon about the quality of my performance at EBS.  Thanks
+
+I think this looks good.  For simplicity, I would use the ethnic codes we have in datamart/sap rather than creating new ones. That makes it easier to populate.  One other field to add would be visa status.  
+ 
+As with the other documents, I believe that the population of these documents can be done now, with just the blank for "yes" or "no" for layoff waiting for the rest of the process.  You probably will have to run these by the generalist, Valeria or someone in ER team, and the attorneys for the special risk factors column.
+ 
+Be sure and mark this document as privileged and confidential, prepared at the direction of counsel, so that we can protect the privilege of this document if necessary.
+ 
+Thanks.
+ 
+Michelle
+
+I took a shot at combining the two spreadsheets.  Michelle, please provide correct ethic codes (I just guessed).  Tana, I'll need some help formatting the "Yrs. of Svc." and "Age" columns to calculate after we input date of hire and date of birth.  Comments?
+ 
+Thanks,
+ 
+Cindy
+
+Pat, I really like that approach.  Looks great to me!  Michelle
+
+Document attached. 
+
+ - 2k01 sc design m2.doc << File: 2k01 sc design m2.doc >> 
+
+Kriste, did you get this?  If not, I think it really works!!  Michelle
+
+Document attached. 
+
+ - 2k01 sc design m2.doc 
+
+Pat, I am not sure if your email to Kriste went through -- I've forwarded it to her.  BUt, FYI, her address is kriste.sullivan@enron.com.  Thanks for all your help!
+
+Document attached. 
+
+ - 2k01 sc design m2.doc << File: 2k01 sc design m2.doc >> 
+
+Kriste,
+
+I believe that all but one of the amendments/bonus memo documents are complete.  The only one in question is for Brian Redmond, whose contract we did not have.  Jeanie is going to pull the contract in the morning and give it to Twanda.  Twanda will prepare the draft amendment and change to the memo and get it to Kriste for finalizing.  
+
+Then (I hope) we'll be done!!!!
+
+Thanks.

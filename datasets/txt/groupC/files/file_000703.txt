@@ -1,74 +1,73 @@
-2235338  Current market- 204,005  Grip value
-222,923.  Currently in cash.
+Regards,
+Debra Perlingiere
 
-2235337  Current market- 137,391  Grip value
-160,636.  Currently in cash.
+Thanks, do I need to do anything to my outlook?
 
-2235339  Current Market- 40,101  Grip value
-44,584.  Currently in cash.
+I wanted to make sure you saw this, I think you are going to have to start using Debra.Perlingiere@enron.com now otherwise your mail will start getting non-deliveries. I'll confirm with the messaging group but it sounds like your first instincts were right. 
 
-2235336  Current Market- 15,586.  Grip value
-17,700.  Currently in Aim All CAP.
+Earlier this week, Enron Global Technology announced the plan to decommission the use of all non-standard Internet Email address formats. As mentioned in the previous communication, this was the first of several communications to be sent by the Enron Global Technology group and we will continue to provide more details in the coming weeks regarding this significant but necessary change to our Email environment.
+ 
+We are working toward a cut-off date of January 14, 2002, at which time we will no longer support Email addresses that do not follow the standard format of firstname.lastname@enron.com (or firstname.middleinitial.lastname@enron.com if your name in Lotus Notes or Outlook has a middle initial in it). We understand that it will take time to make the necessary arrangements to begin using the standard Email address format, but it is important to begin making the change now.
+ 
+If you have questions, please send an Email to Enron.Messaging.Administration@enron.com.
+ 
+Thank you for your support.
+ 
+Enron Global Technology
+ 
+ 
+ 
+Enron Global Technology is in the process of decommissioning the support for all non-standard Internet Email address formats. The only Internet Email address format that will be supported, once this effort is completed, is firstname.lastname@enron.com. We will no longer support Internet Email address formats such as name@enron.com, name@ect.enron.com, name@ei.enron.com  (where "name" is an abbreviation, acronym or alternative to an employees firstname and/or lastname). Every Enron employee has an Internet Email address of firstname.lastname@enron.com and must begin making the necessary arrangements to start using this Internet address format if they are not using it already.
 
-The grip value is the guaranteed value through annuitization.  You have a guaranteed growth rate of 6% on an annual basis, with a step up election if the market value has performed greater than 6%.  The markets were great in 98 and 99 with the first annuities that we made an invest in.  We stepped up the market performance and that is why the grip value is at the levels listed.  We are in the final stages of the annuities being networked into your accounts.  One has already shown up on the account.  The other 5 should follow through shortly.  I'll track it daily and keep you posted.  The important thing for you to know is the the positions are in cash, except Josephs (I spoke to him last night, he sure sounds like a fun guy) annuity.  Hope that this helps.
+Any new/existing application systems or business cards that reference a non-supported Internet Email address will need to be changed to reference the only supported firstname.lastname@enron.com Internet address format. It is important to remember to also notify any external contacts who are currently sending Internet email to any non-supported Internet Email addresses.
 
-Pat
+To determine what your supported Internet Email address is, take your name as it appears in Outlook or Lotus Notes and replace any "spaces" that appear in your name with periods and append @enron.com. For example in Outlook, Alan Smith, Robert (firstname = Robert, Lastname = Alan Smith) will have a supported Internet Email address of robert.alan.smith@enron.com.
 
-Patrick  Dowd
-Senior Vice President/Investment Officer
-EMERY Financial Group
-phone: 713-853-2403
-toll free: 866-753-9556
-fax: 713-853-2366
-pdowd@firstunion1.com
+IMPORTANT : If you need to update your business card(s) to reflect your supported Internet Email address, please ensure you test & confirm the delivery of Internet email to your supported email address prior to updating your business cards. If you experience any issues with delivery of Internet email to your supported Internet email address, please contact the Resolution Center.
 
-The original message was received at Wed, 5 Sep 2001 13:06:44 -0500 (CDT)
-from [192.168.110.109]
+We will communicate further details, including the cut-off date, in the coming weeks. Meanwhile, it is imperative that you begin making the necessary arrangements to change over to using the firstname.lastname@enron.com Internet Email address format. If you have questions regarding this email, send an Email to enron.messaging.administration@enron.com.
 
-   ----- The following addresses had permanent fatal errors -----
-<jtholt@houston.rr.osm>
-    (reason: 550 Host unknown)
+Thank you for participation, cooperation and support. 
 
-   ----- Transcript of session follows -----
-550 5.1.2 <jtholt@houston.rr.osm>... Host unknown (Name server: houston.rr.osm.: host not found)
+Enron Messaging Administration
 
-   ----- Original message follows -----
+ 
 
-Return-Path: <Jane.M.Tholt@enron.com>
-Received: from corp.enron.com ([192.168.110.109])
-	by postmaster.enron.com (8.10.1/8.10.1/external_corp-1.08) with ESMTP id f85I6i705514
-	for <jtholt@houston.rr.osm>; Wed, 5 Sep 2001 13:06:44 -0500 (CDT)
-Received: from nahou-mscnx04p.corp.enron.com (unverified) by corp.enron.com
- (Content Technologies SMTPRS 4.2.1) with SMTP id <T55cee3050fc0a86e6d448@corp.enron.com> for <jtholt@houston.rr.osm>;
- Wed, 5 Sep 2001 13:06:44 -0500
-Received: from NAHOU-MSMBX03V.corp.enron.com ([192.168.110.40]) by nahou-mscnx04p.corp.enron.com with Microsoft SMTPSVC(5.0.2195.2966);
-	 Wed, 5 Sep 2001 13:05:51 -0500
-X-MimeOLE: Produced By Microsoft Exchange V6.0.4712.0
-Content-Class: urn:content-classes:message
-MIME-Version: 1.0
-Content-Type: text/plain; charset="iso-8859-1"
-Content-Transfer-Encoding: quoted-printable
+ Reminder meeting with Jeff Hodge and myself today at 2:30 in Jeff's office 3878.  Please let me know if you cannot attend.
 
->  -----Original Message-----
+Thanks
 
-EES did but I am not sure if they still do.  Talk to Chris Shireman with EES.
+Debra Perlingiere
 
-I don't know the answer to this... do either of you?  Pls advise. 
+ Well yes,  I do miss you being here.  Our new clerk is fine.  How do like Fed Ct?  Gerald says we are having lunch one day next week.
 
-BT 
+Dp	
 
-Would you know, or do you know who would know, whether ENA serves any end use customers off of Southwest Gas's system in Nevada?  We have a case before the Nevada PUC where SW Gas is trying to force transportation customers who return to sales service to sign up for a minimum term of 5 years and then to give one year's notice before they can return to transportation.  Some customers went back to sales because of delivery and pricing problems last winter, so it became an issue (although most of those customers only had to sign up for 1 year of sales).
+Dearest Debra,
 
-Who are you talking to at Socal.  The deal was for July imbalance which was traded at the end of August.  Maybe they are confused.  Tell them to talk to Steve Baird.
+I am so sorry that I did not say bye to you on my last day, but I had to
+leave early for a school meeting. Anyway, I have been so busy with the law
+review write on competition, so I have sort have been buried in books. How
+is your new girl clerk? I know you miss having me around j/k. Please write
+back and let me know how things are going. Also, we must have lunch sometime
+this week or next. Drop me a line.
 
-The imbalance trade for July 2001 is deal #1020741 and is to Southern California Gas Company for 320,000 mmbtu.  So. Cal. is saying they are only aware of a trade for August for 320,000 which matched deal #1019969 that is on the spreadsheet.  Did these 2 deals get put in correctly?
+Best Regards Always,
 
-Please let me know.
+Majed Nachawati
+
+I do not see the Hess file, but need to search further.  Would please send me the e-mail I sent to ou re Hexel, Golden etc.  Thanks.
+
+Hey Debra,
+
+I have finished the revisions for the regular Masters as well as the EBTIDA agreements.  They are attached; they are also saved in your Contracts 2001 file.  If there are any problems just let me know.  
+
+I also looked for the Hess file and I don't have it, nor do I have any notes for it.  I don't think that I worked on it although I may have looked over it for some reason.  Could you please check and see if you have something for them.
 
 Thanks,
-Marlo James
-Marlo,
 
-These are the imbalance trades for the month of July.  Thanks.
+Alisha
 
-Mat
+ << File: GraniteMaster.doc >>  << File: HexcelMaster.doc >> 
+
+ << File: GoldenMaster.doc >>  << File: ITW-CIPMasterFrm.doc >>        << File: MainlineMasterFrm.doc >>

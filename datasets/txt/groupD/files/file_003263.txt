@@ -1,71 +1,77 @@
-Here is something to file away for future use, save the head-hunter fees and
-give me a call direct the next time you are looking for a seasoned Nymex
-futures/options hand.
+fyi,rick
+Per our discussion this morning, below is a summary of items to discuss with Glynn:
 
-Thanks,
-Ted  Jones   281-293-2343
+Adding Enron's "negative CTC claim" to the list of claims: PGE's filing included a list of top twenty creditors.  Our negative CTC claim was apparently not taken into account in compiling that list.  The list is nonbinding, however.  PG&E will be required to file schedules of creditors on April 20.  Our negative CTC claim should be on Schedule F (for unsecured claims).  You may want to remind Glynn of your previous conversations and state our expectation that the negative CTC claim will appear (preferably as uncontested) in the April 20 filing. (Note: if PG&E does not include the claim we have an opportunity to file a proof of claim and ultimately the court determines the validity of the claim).
+Including Enron on the Creditors' Committee:  PG&E may have the opportunity to influence representation on the creditors' committees.  There are several reasons to suggest to Glynn that we be included: 1) we are a big creditor, 2) we could be helpful in crafting a broader solution, and 3) we are one of the real parties in interest behind the PX and ISO (who were listed as significant creditors but are really just "passthroughs" for the suppliers ... and PG&E likely would not want to have those political bodies serving on the creditors committee anyway).
 
-Paul Posoli  (VP?) heads up risk management/trading.  He is an ex Enron guy.
-Saundra (sp?) Lockard is a contract admin. person.  I used to work with 
-Saundra at Meridian Oil.
+Thank-you for your prompt response. R. Buy
 
-http://www.calpine.com/jobs/jobs.asp
+Summary: Training on engine repair
 
-have any names that i can send a resume to?
+Solution:
 
-thanks.
+Thanks for your E-mail message.
 
-please add to my schedule.
-Sean Boyle@ENRON
-08/14/2000 01:59 PM
-A meeting to discuss the VNG asset management proposal will be held in room 
-2990 at 3:00 PM Tuesday 15th August.
+Cummins, Inc. does not provide on-line training since Cummins distributor headquarter locations or training centers, handle all Cummins training. They have the facilities and a training manager and make the training available for all local dealers and customers in their territory.
 
-What is the status of these invoices/payments?
+Training information and scheduling that you may need is not available by E-mail. We suggest that you contact the nearest authorized Cummins distributor for additional training information and/or to schedule a training class.
 
-Robert Superty
-08/03/2000 04:02 PM
-FYI - ongoing CES reconciliation. At this point we will be receiving app. 
-$5.4M (invoice sent on 7/27) with another $7.5M to be billed to them next 
-week.
+Contact Information
+    Dealer:
+                         CUMMINS SOUTHERN PLAINS, INC.(4972) (Dealer/Distributor Code: 04972)
+    Channel of Distribution:
+                         Distributor
+    Address:
+                         4750 HOMESTEAD ROAD
+    City State, Zip :
+                         HOUSTON TX, 77028
+    Phone:
+                         (713) 675-7421
 
-Still more to come, for details read the attached from Molly.
+Thank you for choosing Cummins power. Please let us know if you need assistance in locating the nearest Cummins-authorized distributor or dealer. Please feel free to use our International Dealer Locator: (http://www.cummins.com/partserv/intro.html) found on the Customer Assistance page of the Cummins website (www.cummins.com).
 
-Bob 
-	
-	
+Let us know if have other questions, or if away from your computer (or you have a time-critical request that needs urgent attention), feel free to call us (toll-free, from North America) at 1-800-DIESELS (343-7357), or 1-812-377-5000 (toll call, worldwide, ask for 800-DIESELS).
 
-Attached is the current status of the CES reconciliation.  Please call me if 
-you have any questions.
+Regards,
+--
+Powermaster
+Customer Assistance Center
+Cummins, Inc.
+Columbus, Indiana, USA
+Email: powermaster@cummins.com
 
-Thank You,
+Details:
+My son is interested in learning to repair marine engines (diesel) and would like to know if you provide training or could provide a recommendation.
+Counter #        :  55739
+Subject          : Training on engine repair
+Serial #         :
+User             : Mr. Richard B Buy
+Email            : rick.buy@enron.com
+Company          :
+Phone #          : 713-599-0794
+Date/Time : 04/09/2001 - 09:49 PM
+Address          : 246 So Post Oak Lane
+City             : Houston
+State            : Tx
+Zip Code         : 77056
+Country          : USA
+Fax #            :
+What Application :
+Remote address   : 64.217.124.81
 
-Molly
+Login:
+Password:
+Action: Submit
+Format: Short 
 
-<rcooper@iteam.com> on 07/30/2000 09:14:07 PM
-Dear Colton,
+fyi, pls review, tx, rick
 
-Congratulations!  You have successfully registered for the following
-league: Tackle Football 6-8.
-You will receive another email notification once team assignments have
-been made.
-Be sure to visit iTeam's website NOW to discover many of the fun things
-players will be doing on our website!  The web address is:
-http://www.iteam.com.
+Is this what you would need to have for the risk limits for the Board Meeting?     What else would you need from us. 
 
-See you soon!
+Rod and Dan,
 
-Enjoy,
-Robert M. Cooper
-Association Administrator
+As discussed in this morning's meeting, we have taken a look at the types of trades that we feel appropriately relate to our underlying transport and storage business (basis, spreads, fixed price) and recommend the following limits for the trade policy:
 
-16
-
-Becky Young@ENRON
-04/18/2001 09:28 AM
-Please e-mail me your handicap for the outing on April 28.
-
-Thanks,
-Becky
-
-communicated today.  thanks for the reminder.
+VAR:			$2 million
+Net Open Position:	15 Bcf
+Maturity/Gap Risk:	18 Bcf

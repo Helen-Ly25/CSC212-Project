@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>518</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:44 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 11:00:00 AM-09/22/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>LV COGEN</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+joan schiller <joaniem5770@yahoo.com> on 03/21/2000 09:08:39 AM
+Hi Sara,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>519</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:45 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 12:00:00 PM-09/22/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding deal</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+How are you?  I am in the middle of making up the
+"wedding list" and I don't have your address in
+Houston.  Can you Please email it to me.  Also, I am
+going to have the invitation  addressed to you and
+guest.  Or do you want me to include Mike's name as
+well?  Let me know.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>520</OMNICalendarEntryID>
-        <OMNICreatedDate>10/25/1999 10:36:43 AM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 12:00:00 PM-09/22/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding deal</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Everyone is fine.  Gary is busy again, and I'm just
+doing what I usually do....
+
+Anyway, please email the info so I can get it over to
+Robyn's parents.
+
+Thank you soooo much.
+
+Love,
+Joan
+
+__________________________________________________
+Do You Yahoo!?
+Talk to your friends online with Yahoo! Messenger.
+http://im.yahoo.com
+
+Per my voice mail, please add the following sentence after the two signature 
+blocks:
+
+The undersigned hereby guarantees the timely payment when due of the 
+obligations of Bridgeline Gas Marketing LLC under this Transaction and this 
+Confirmation in an amount not to exceed U.S. $5,000,000.
+
+BRIDGELINE GAS MARKETING LLC
+By:  Bridgeline Holdings, L.P.
+        By:  Bridgeline LLC
+
+P.S to Bob:  I am not certain of the signature line as I have not heard back 
+from Barbara.
+
+We have to respond to comments on the Credit Support Annex and a few items in 
+the Schedule..  We are waiting for copies of standing  PUC orders from PG&E 
+(addressing derivatives issues) as well as a blackline of the Schedule since 
+PG&E controls the drafting.  Sara
+
+   
+	
+	
+
+Sara:
+It appears the ball is our court. What are the outstanding issues regarding 
+the PG&E ISDA?
+Our client says he gave everything to you.
+Thanks
+Jennifer
+
+"Each party consents to the recording, at any time and from time to time, by 
+the other party of any and all communications between officers or employees 
+of the parties, and waives any further notice of such recording.  
+Additionally, in the absence of a Confirmation executed by both parties, any 
+such recording may be submitted in evidence to any court or in any 
+proceedings for the purpose of establishing any matters pertinent to the 
+terms of a Transaction."
+
+Marty:  This would appear in Part 5(f) of the Schedule.  Let me know if this 
+is acceptable.  I'll follow up with Tanya on Monday.
+
+Sorry for the delay. I am attaching two documents the short outline form and 
+an industrial marketing presentation. Between the two you will ge the bulk of 
+our work. I do not want to go into all the possible combinations but rather 
+address the basic structures.
+
+Thanks for the help.
+
+MFG

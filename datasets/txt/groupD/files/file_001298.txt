@@ -1,104 +1,74 @@
-Sincerely,
+One issue we have revisited is whether the definition of Specified 
+Indebtedness (which ties into the cross default provisions) should be 
+expanded to cover derivatives transactions as well as the more conventional 
+bank borrowings.  
 
-    Larry Thorne
+We think there are arguments both ways on this, but wonder whether we have a 
+"house view".  Since the definition is not expanded in our standard ISDA 
+schedule, we assume that our preferred position is to exclude derivatives 
+transactions from the cross default provisions of the ISDA.
 
-Hi,
+Perhaps we can discuss this when you have a spare moment! Thanks
 
- As per your request, here is a very rough draft of the document you 
-requested.  It is far from being complete.
+Kind regards.
 
- Hopefully while in London I will have time to work on it some more.
+Paul
 
- Your comments and feedback would be greatly appreciated.
+	Mark Taylor
+	05/17/2000 06:00 PM
+		 
+	Melba Lozano
+	05/17/2000 02:56 PM
+		 
+Mark,
 
-Thanks,
-Iris
+I hope this helps you out.  Please let me know if you need something else.
 
-Lance Cunningham@ENRON on 02/07/2001 07:56:41 AM
-This is my dissertation, it is about 80% complete.
+Thank you,
 
-Lance
+Melba
+58986
 
-Vasant Shanbhogue
-12/18/2000 03:14 PM
-Here is a short note on potential research with Wharton.  Please review and 
-edit and then we can send some indication to the Wharton guys.    ----------
+                
 
- The objective would be to define the amount of risk an enterprise can take, 
-and the difference between this and the actual amount of risk the enterprise 
-chooses to take based on the capital structure and reporting structure.  In 
-particular, one can view Enron as a hierarchy of companies, and assuming we 
-can separately quantify the risks of each unit, what framework would one use 
-to analyze risk at Enron? 
-  A related question is how one should represent risks in the different 
-units?  Risks may be of different types --- short-term volatility risk, 
-catastrophic risk, liquidity risk, etc --- what should one focus on for a 
-first cut?
- Another related question is to decide on the optimal amount of insurance 
-both at the unit level and the enterprise level, and relate the decision to 
-get insurance to the cost/benefit of insurance.
+Looks good to me.
 
-Joao,
+	Sara Shackleton
+	05/30/2000 08:13 AM
+		 
+All:   I would like to take the following dates if no conflicts:
 
-I shall be traveling Tue and Wed this week. Please,
-call me at 713 853 3848 on Thursday or Friday.
+(1)  Friday, June 30
 
-Vince
+(2)  week of July 24 - 28
 
-?
-??? ??? GMorning Dr.  Kaminski:
-?
-??? ??? We met  briefly last August in the RISK Energy conference. I was then 
-and now at El Paso  Merchant Energy.
-?
-??????? I got  your addess and number from Grant Masson who used to work for 
-Enron and is now  going to support El Paso's Trading dsek in London.
-?
-????????When we met you suggested  that we have lunch and I am wondering 
-wether that is possible this or perhaps  next week.
-?
-???????  Regards
-?
-??? ???  Joao
+Please let me know if there is a problem.  Sara
 
-Rakesh Bharati@ENRON
-02/08/2001 04:59 PM
-Here is the most recent version of the spreadsheet and the accompanying 
-assumptions.
+This looks fine to me.  The tax section of the draft was a holdover from the 
+initial survey done in Europe last year.  In this case, I assume that Lynn is 
+taking care of the tax issues and may be using different counsel for tax 
+issues.  In Brazil the entire tax section of the memo was deleted before it 
+was sent to counsel.
 
-FYI
+	Brent Hendry@ENRON_DEVELOPMENT
+	05/29/2000 12:53 PM
+		 
+Mark here is my markup to the survey.  I tried to be more specific in a few 
+areas to adjust it to what is likely to happen in Argentina.  Let me know if 
+you have any comments.  
 
-Vince
+Lynn we could use some help on drafting the tax questions in Section 9 to 
+more specifically handle the unique tax situation in Argentina.  
 
-The venue details for the courses are the following:
-?
-City:? Houston
-Hotel:? Hyatt Regency Houston
-Address:? located in the Center of Downtown Houston
-1200 Louisiana
-Houston, TX? 77002 USA
-?
-Telephone:? +1 713 654 1234
-Fax:? +1 713 951 0934
-?
-We have?been offered a room rate of US$199 a night.? Your company  may be 
-able to obtain a better quote, by contacting them  directly.??However, at 
-reservations, they may not have the course name  and information logged into 
-their system yet because this is being handled  directly by their catering 
-manager.? If you would like us to make your  hotel reservations, we would 
-need your arrival date and departure date.?  
-?
-The?itinerary for each day of the course is as follows:
-?
-9:00??? Start
-10:30 ?Coffee break
-12:30? Lunch
-15:30? Coffee break
-17:30? Approximate finish
-?
-Course format will consist of segments of lecture followed by computer  based 
-workshops (two a day).? If you need anything further, please contact  us.
-?
-Sincerely,
-Julie
-?
+Thanks.
+
+Alan - I know Jeff is out of town and may not see this right away so I 
+thought I would forward it on to you.
+	Melba Lozano
+	05/30/2000 04:48 PM
+		 
+Jeff,
+Andrew Conner wants to trade Pulp Physical Forward on Enron Online.  We 
+currently have Pulp Financial Swaps.  Could you please provide me with the 
+Online GTC that we will be using for this product.  If you have any questions 
+please call me at ext.58986.

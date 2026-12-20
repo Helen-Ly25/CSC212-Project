@@ -1,72 +1,85 @@
-Mike,
+I think he will put it to rest (except for whatever damage has already been 
+done).  I did promise to get some more specifics on who has told us that El 
+Paso pointed to us.  Can anybody give some info on that?
 
-Following is a west fundies update.  We have not yet produced an abundance of finished product, but several great projects are in the development stage.  These projects are making nice progress even though it may not be visible to the casual observer.
+STEVE KEAN
 
-PRODUCTION
+ 
 
-This effort is being led by Tori and supported by both Jay and myself.  Gaskill's staff will be providing most of the manpower.  The concept is to design a model which takes a methodical and scientific approach in forecasting: (1) declines of existing production,  (2) increases due to drilling. 
+Executive Committee Weekly Meeting
 
-Existing production
+Date:  Tuesday, May 29
+Time:  11:00 a.m. (CDT)
+Location: 50th Floor Boardroom
+Video:  Connections will be established with remote locations upon request.
+Conf. Call: AT&T lines have been reserved.  Please contact Sherri Sera 
+(713/853-5984) or 
+  Suzanne Danz (713/853-6440) for the weekly dial-in number and passcode.
 
-Using externally provided production data, we are in the process of dividing production into zones of like characteristics.  Each zone will be identified by: Basin --> Reservoir --> Formation.  Analysis will be done at the zone level to determine its unique depletion curve.  This curve will be extrapolated to forecast future production from existing wells.
+Please indicate below whether or not you plan to attend this meeting and 
+through what medium.
 
-New production
+Yes, I will attend in person  ___X___
 
-From rig count data (or completion data if we buy the more expensive database) we can determine which "zone" a new well is targeting.  Forecasted production can then be determined by applying a recent historical success ratio and the corresponding depletion curve identified in the preceding step.  The difficult component to forecast with great accuracy is future drilling.  Our current thinking is a calculation that considers forward prices, drilling costs (which are increasing since all the "easy wells" have already been drilled), and common required rates of return.
+By video conference from  ______
 
-Unresolved
+By conference call   ______
 
-Determining the specific plants which will be affected by depletions and new drilling is an unresolved issue.  The reciepient plant for new drilling may be identified in public records or we may be able to use rig coordinates to determine the closest and most likely plant.  Depletions may be more difficult as I am unsure if the well data can be readily cross-referenced with the corresponding plants.
+No, I will not attend   ______
 
-DEMAND
+Please return this e-mail to me with your response by 12:00 p.m., Friday, May 
+25.
 
-This effort is being led by Mat Smith and supported by Jason Huang and myself.  Our near-term goals are to refine the existing California model and to develop similar models for the PNW, DSW, and RM.
+Thank you,
+Suzanne 
 
-Jason Wolfe is facilitating data collection and interpretation for the PNW.  I will likely recruit Billianna to follow suit in the DSW.  Jason Huang is moving to Gaskill's group, however, he will still have some involvement in this project.  I still intend on recruiting an individual from the research group, but feel that it is best to have the other regions "framed" (ie: model built) prior to bringing that person aboard.  His role will be to refine our technique and mathematics.
+Is there anything we can tell them about the rates they should expect from 
+the utility?  I think that will be the biggest concern and we can reduce 
+backlash if we can provide them some information.
 
-Data collection and interpretation
+Peggy Mahoney@EES
+05/22/2001 06:37 PM
+Attached is a draft of the letter we'd like to send to our 16,000 residential 
+customers on Friday.  Please
+review and let me know your comments by 12 noon on Wednesday.
 
-Much of the needed data is already in place, however some work remains.  Our existing NWPL histories consist of a handfull of compressor flows; demand is calculated by subtracting the downstream flow from the upstream flow.  This "rough"  method works, but the downsides are: (1) this calculated number includes changes in line pack and therfore true demand is hidden; (2) we are forced to break NWPL into arbitrary regions determined by the placement of compressors.  Jason W. is working on collecting flows at every meter on the pipe.  This will afford a much more accurate reading of true demand devoid of linepack changes and significantly better regression analysis will result.  Jason is also looking at a more meaningful way of dividing the pipe into demand zones.
+Sherri Sera@ENRON
+08/01/2000 09:15 AM
 
-El Paso's system does not provide flows at individual meters, but we have recently discovered that several years of actual flows for pre-determined zones are available.  (Phoenix area, Tucson area, and El Paso City area).  Monique was working on uploading this data into our database.  I think Bilianna can pick up where Monique left off.
+Steve, Mark -
 
-An ongoing process will be to drill into the various demand zones to gain a better understanding of specific drivers of that demand.  ie: weather sensitive load, industrial load and related economic factors, etc...
+Here's the link to the entire message in the event you're interested...you'll 
+go through several links to get all the information that was posted.  In 
+addition to the Corporate Watch article, there is an Environmental Defense 
+Scorecard on Enron's Methanol Plant in Deer Park, TX, and the old Amnesty 
+International article on human rights issues in India...
 
-PNW, DSW, and RM regression analsysis
+http://boards.fool.com/Message.asp?id=1100058000814000&sort=postdate
 
-Two hurdles have prevented us from moving forward on this front.  First, the data collection discussed above-- this process should be complete within two weeks.  Second, our intention is to use Portland's power demand forecasts as a variable in our gas demand models.  Mat Smith needs to visit Portland to gain a comprehensive understanding of these load forecasts.  He has a trip scheduled for the end of October.
+I think we need to keep the pressure on.  I liked the way our basic message=
+=20
+was evolving over the course of last week.  As you pointed out, the Japanes=
+e=20
+utilities view us as just another annoying US company who is going to come=
+=20
+in, bang its head against the wall for a few months and then leave.  We nee=
+d=20
+to continue to reinforce the message that not only are we not going away, w=
+e=20
+are starting other businesses here to keep us going while we continue to=20
+agitate for reform in the electricity sector.
 
-Provided things go according to plan, we should have "rough" models in place by mid-November.  At that time I will look to bring a research person aboard.
-
-Okay.  We were referring to the phone interview folders that were passed out.  Frank asked me to verify.  
-
-Thank you
-
-Hi Mike,
-
-I have you scheduled for the Trading Track interviews as below.   Frank is also included as is a number of Manager/Director level Traders.    Frank is assisting with some of the Phone screens of the external candidates.
-
-Regards,
-
-Karen.
-
-All,
-
-Please mark you calendars, you  have been selected to participate in the  ENA Trading Track recruiting event Monday, October 29th , 3 pm - 7 pm.     If you are unable to interview on this date please advise.
-
-A selection of you will telephone screen 18 external candidates, and decide whether or not they should proceed to the final round on the above date.    A separate e:mail will be sent in relation to this.
-
-Any questions let me know.
-
-Regards,
-
-Karen 
-x54667
-
-MIke,
-
-Attached is the updated summary regarding expansions in the west.  There is only one change - PGT 2003 expansion.  The expansion has now dropped from 230,000 MM/d to 160,000 MM/d due to PPL dropping out.  
-
-Let me know if you need anything else.
-
-Phil
+Nicholas O'Day
+05/21/2001 04:37 AM
+To date, reports on Enron's role in California have been limited to a repri=
+nt=20
+of a Sacramento Bee article appearing in the Denki Shimbun - a limited=20
+circulation publication sponsored by the Japanese utilities. Last Friday Mr=
+=20
+Ohta, President of Chubu Electric and Chairman of the Federation of Electri=
+c=20
+Power Companies, made some uninformed comments at a regular energy press cl=
+ub=20
+briefing about Enron's commitment to its Californian customers . Ohta will =
+be=20
+retiring from both positions in two weeks.=20

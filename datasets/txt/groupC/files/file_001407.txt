@@ -1,73 +1,74 @@
-yes- they're included in the Energy Ops number.
+nth - such market allocations are reduced by the specific amount of the GMC=
+ default by the Creditor SC
+* allocations to prior months - not made unless the amount exceeds
+0.5% of that months billed amounts
+* small invoices under $5,000 are paid in full rather than the allocated pe=
+rcentage.
+For more information about these allocation issues or any other related mat=
+ters, please contact Melodie Iverson (916) 351-2174 (e-mail mkiverson@caiso=
+.com <mailto:miverson@caiso.com> ) or Mike Epstein (916) 351-2314 (e-mail m=
+epstein@caiso.com <mailto:mepstein@caiso.com> ) at the ISO. =20
 
-Do we include a 'confirmation' group in the plan - I am unsure where it falls on the front plan.
+Byron B. Woertz, Jr.
+Director, Client Relations
+Phone:  (916) 608-7066
+Pager:   (800) 481-7037
 
-Louise Kitchen
-Chief Operating Officer
-Enron Americas
-Tel:  713 853 3488
-Fax: 713 646 2308
+Perry, Todd says:
+Any of them.  PacBell, Home Depot, Sysco, EOP, Messer Ind., Pepsi Bottling.
 
-Can you do on gas and power together.
+Thanks for your help.
 
-Hi Louise.
+Can you run this down for Chris, and copy me on it.  If they haven't completed it, I'd like to why and when it will be done.
 
-This spreadsheet has life-to-date transaction counts for all counterparties for North American Gas and Power.  There are separate tabs for gas and power.   The top 50 in each case are highlighted.  Legal entitites are rolled up where it seemed appropriate (for instance, there are about 10 Aquila entities which are rolled up to a single Aquila count).
+Chris,  I apologize for this sitting here since Wednesday with no response.  I was in CSC's offices on Wednesday and Thursday.  I need to get a lap top to check in when I travel.
 
---jay
+Brenda,
+	I need to give Jeff Ricter an update on where this item stands with CSC. I am still going off of the e-mail listed below stating that CSC could meet this deliverable by sometime this week. This is the item that we talked about in last week's Project Ranger meeting, and agreed needed to put on the high priority list. If you have any questions on this item, please feel free to call me at 503-807-8959. Thank for your help on this item.
 
- << File: Top Gas and Power Counterparties.xls >> 
+								Chris 
 
-Top 50 counterparties - can you send me the list?
+Chris,
 
-Louise Kitchen
-Chief Operating Officer
-Enron Americas
-Tel:  713 853 3488
-Fax: 713 646 2308
+In our meeting with Pat Priestley yesterday, she said it would not be difficult to post a CSV file to an FTP server for all the Interval Meter Data accounts in MV90.  Pat said that to post it in the Energy Sense format (MDEF) would be very difficult because of how the system operates.  
 
-The lawyers have come back and ask if you are including any of your global counterparty or contract admin.  Have we covered this function?
+Pat also confirmed that they do not post data from all MV90 accounts to the MDMA on a daily basis.  I asked her if they could change this process and she said that it was something they have been wanting to do, but it has not been a high priority.  
 
-Louise Kitchen
-Chief Operating Officer
-Enron Americas
-Tel:  713 853 3488
-Fax: 713 646 2308
+I recommend that we get the daily CSV file from the FTP server and import it into the Load Database that John Rutledge is developing.  Pat says that if we can have the Work Request completed today, we could have this set up next week. 
 
-Do we include a 'confirmation' group in the plan - I am unsure where it falls on the front plan.
+The best scenario is for all the data to be posted to the MDMA daily, so we can possibly get CSC to make this a high priority.
 
-Louise Kitchen
-Chief Operating Officer
-Enron Americas
-Tel:  713 853 3488
-Fax: 713 646 2308
+Maurice
 
-I think its the same again - can you come over for it
+Diann,
 
-Lance-
+	We have a few paths that we are looking into, including the one that we discussed w/ Maurice. Never at any time in that meeting did we decide not to look at the paths listed below. Does this mean that you have done nothing to facilitate these request to CSC?  
 
-Following please find details for today's conference call. Please feel free to call either Joe (212.821.5215) or myself
-(212.821.6364) with any questions.
+				Chris
 
-Operator Assisted for 5:30PM Eastern Standard Time
-Dial 1-888-446-5348 - Ask for UBS Warburg call - Moderator: Joseph Meisner.
+Chris,  I thought that you and Michael met with Maurice the other day and decided a slightly different path.  Is that not the case?  
 
-Visit our website at http://www.ubswarburg.com
+Diann,
+	I have got to get an update on the items below. Please send me your status on these items by close of business today. 
 
-This message contains confidential information and is intended only
-for the individual named.  If you are not the named addressee you
-should not disseminate, distribute or copy this e-mail.  Please
-notify the sender immediately by e-mail if you have received this
-e-mail by mistake and delete this e-mail from your system.
+									Chris
 
-E-mail transmission cannot be guaranteed to be secure or error-free
-as information could be intercepted, corrupted, lost, destroyed,
-arrive late or incomplete, or contain viruses.  The sender therefore
-does not accept liability for any errors or omissions in the contents
-of this message which arise as a result of e-mail transmission.  If
-verification is required please request a hard-copy version.  This
-message is provided for informational purposes and should not be
-construed as a solicitation or offer to buy or sell any securities or
-related financial instruments.
+Diann,
 
-I had a conversation with Richard Stuckey at Citi and he is still struggling with how to do teh EES carve out.  Can I make the following suggestion.
+	Do you have an update on the status of the other two items we discussed.
+
+1)	CSC's ability to send all of our Calf. Customers files out to the FTP server as they do with the Energy Sense customers, along with the  timeline to get this implemented.
+2)	The cost and timeline to put all of our customers into the Energy Sense website.
+
+Chris
+503-807-8959
+
+Vivian has regained access to the MDMA.    However, I need to control who has access so that we don't interfere with CSC's operation.  Let me know who will need access to this data.  Thanks.
+
+Diann,
+
+	I am flying back to Portland tomorrow morning at about 9:30 arriving at 12:00 Please call me at 503-807-8959 or e-mail me w/ and update on you talks w/ CSC. Thanks for your help.
+
+									Chris Stokley
+
+Here is the data model and data flow diagram for MDMA.

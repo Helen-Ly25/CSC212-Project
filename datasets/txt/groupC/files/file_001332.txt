@@ -1,74 +1,74 @@
-Authur Anderson, huh??  You do know they are slave drivers, right??  Of 
-course I'm sure it's no worse than my current job!!  I find it pretty funny 
-that you wrote that to my from your work email.   
+Ron, Again. Thanks for the business. Call anytime. 
+ 
+Tommy Kessner 
+Account Manager 
+ 
+Eagle Global Logistics 
+15414 International Plaza Drive
+Houston, Tx 77032
+Tel: 281-986-6260
+Fax: 281-590-3009
+Cell: 281-772-5491
+E-Mail: thomas.kessner@circleintl.com <mailto:thomas.kessner@circleintl.com>
+ 
+ 
 
-Well it's about time I got started working today.
+I will be out Tuesday and Wednesday (Brandon's surgery).  thx
+kh
 
-Robin
+If you plan to take time off next week, please let me know what days.
 
-Yeah, like this week.  And no I have no ideas...not even bad ones.  And I 
-can't seem to find my catalog to order mom something.  I requested a new one 
-but I don't know if we'll get it in time.  You need to just go wander around 
-a home depot and find Dad some useless gadget.  
+Also, please remember to change your voice mail to reflect your status and also your email.
 
-Later,
-Robin
+website is Benelliusa.com
+	
+Recent pricing on two models is:
 
-Brian,
+Benelli Sport (removable vent ribs) for serious competitive shooters is $1145.  This model is very similar to the Montefeltro.
 
-Well, we're a lot closer, but we're not exact.  I'm attaching a copy of what 
-I pulled when I loaded the new files.  
+Montefeltro (I shoot this one) with wood stock, 12 gauge, 26" or 28" bbl is $845.  You can also get the M1 (same as Montefeltro but with black syn stock) for same price.  Both shoot 2.75 and 3 inch shells.  Both come with 5 choke tubes.
 
-Thanks for your help,
+Let me know if you have further questions.
+Kevin Hyatt
+713-853-5559
 
-Robin
+I'll look at other sizes / kids in her grade and call you back.
+kh
 
-Brian,
+Kevin,
+Sorry to be a pest about this but my wife is being insistent that we are off base on the sizes.
+My adopted child is 4 years old and she is listing sizes of 7 shirt/8 pants and 12 shoes.
+My wife says that she buys clothes for our nieces:  one of which is six years old and wears
+a size 7 and shoe size 2.
+Our adopted child is two years younger and asking for the same size in clothes and asking for shoe size 12?
 
-Just a couple of things.  First the risk type on the spreadsheets needs to be 
-the same as on the files I sent to you.  Second, I am attaching a copy of the 
-positions that I queried out of GRMS after I loaded your text files.  The 
-positions aren't even close to the IM Positions file you save out to our 
-directory.  I have also included the detail that supports the GRMS position.  
-Our goal with the text files is to eliminate the need for plugging your 
-positions and to ensure that your correct position is included in the VAR 
-calculation.  Let me know if there is anything I can do to help you resolve 
-this variance.  
+I don't want to be a pest but my wife is concerned on the sizes and we don't want to goof up when we give the clothes to Rocio.
+Is there a way to see what other 4 year olds are asking for in sizes?
 
-Thanks,
-Robin
+Jesse Morris
+EBS Transaction Support
+Phone:  713-345-4650
+Cell:      713-408-6489
+Fax:      713-646-5737
+Email:    jesse_morris@enron.net
 
-Let me know how we did.  
+No meeting today but here's the update.
 
-Robin
+We had our meeting with AZ Public Service on Friday 11/16.  Here's the highlights:
 
-Brian,
+30 year term is not a deal killer
+Rates & fuel are high but San Juan gas price helps
+They like the pressure guarantee
+They like being able to swing the volume within the day
 
-Everything was fine with the file.  From now on could you please divide it 
-into three separate files?  I've attached the files that I loaded for the 
-17th, so if you just keep the same name (just update the date everyday) that 
-would help me a lot.   As for the master deal id, as long as they are all 
-unique what you had was fine.
+APS has electric line ROW that may include underground ROW going south towards El Paso.  If so, we may be able to use this path to reach Panda and the El Paso system at a reduced cost.  APS will check it out and get back with me. 
 
-If you have any more questions just give me a call.
+Next steps:  meetings are being set up with Duke, Sempra, and PG&E for the week after Thanksgiving.
 
-Thanks,
-Robin
+El Paso / FERC full requirments debate:
+	A straw man settlement proposal was floated at FERC by one of the FR shippers.  FERC still wants the parties to negotiate a settlement but so far there has been little progress.
 
-Sorry it took so long.
+due to Conf room conflict (Ken Lay needed our room!).  We'll do it on Tues at 3:30 in 15c1.  We'll update you on the Phoenix meetings last week plus the Desert Crossing project.  
 
-Robin
-
-Kathy,
-
-Please review the spreadsheet guidelines I sent.  I am having to recreate 
-your text files every night.  Specifically, the master deal id should be a 
-unique number (an NA is not acceptable here), the date must be in the d-mm-yy 
-format not a julian date format, and there can be NO commas in any numbers.
-
-Thanks,
-Robin
-
-Good luck with your meeting.
-
-How is the FT-Exotic file coming?
+let me know if you have questions.
+kh

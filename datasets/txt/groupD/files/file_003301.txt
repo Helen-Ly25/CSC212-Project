@@ -1,75 +1,75 @@
-http://www.flashyourrack.com/flash.cgi?user=amber69
+If you have any questions regarding the EDI files please feel free to contact me.
+I am currently working an afternoon to evening shift so will not be available in the morning
+except by pager.(713-813-8096)
+Tks, Jeff
+X66191
 
-******************************************************************
-This email and any files transmitted with it from the ElPaso 
-Corporation are confidential and intended solely for the 
-use of the individual or entity to whom they are addressed. 
-If you have received this email in error please notify the 
-sender.
-******************************************************************
+	
+	Here is our first draft.
 
-Did he ever have any taste?
+			 
 
-It seems Mr. Lattin has little taste.
+	Tammy, thanks for the update.  Please keep me posted if we 
+	are not going to meet Wed. dead line.  Thanks. Lynn
 
->
-> Three Choices
->
-> A guy tells his wife that she has three choices.  She can either go
-hunting
-> with him, give him a blowjob, or he can butt fuck her.
->
-> The wife says, "I don't want to go hunting because its too cold out, and
-I've
-> never been butt fucked before, so I think I'll go with the blowjob."
->
-> So she's down there doing her thing and suddenly she says, "Your dick
-tastes
-> like shit!"
->
-> The guy says, "Yeah, the dog didn't want to go hunting either."
+Provided below are some bullets outlining today's events.  The fact that we can now translate the EDI file is a giant step forward in the testing process.  Jesse and Jeff has done an outstanding job of getting us to this next step today.  
 
-******************************************************************
-This email and any files transmitted with it from the ElPaso 
-Corporation are confidential and intended solely for the 
-use of the individual or entity to whom they are addressed. 
-If you have received this email in error please notify the 
-sender.
-******************************************************************
+Let Utilicorp know we are committed to our delivery date of Wednesday.
+For the Utilicorp file,  the biggest problem was the missing 40 records.  The 40 record contains the volume (quantity).  When the 40 record is missing, the translator stops processing the file so no file is sent to Utilicorp.  By Friday afternoon,  the problem with the 40 record has been resolved for testing.   
+The trailer record is incorrectly being sent as a 40 record. Jeff will have David fix it from home and resend this weekend.  
+Now that the files are able to be translated.  I will review test files for any data issues and report results.
+The HPL file sent to Texaco contains several occurrences of a "?" in the tube inside diameter, tap type, and meter type fields.  When this situation occurs, the meters' with the "?" are sent to an error directory.  The error directory information is sent to the Measurement department to correct.  Once the data is corrected, the meters will be resent.   I am trying to find someone to take ownership for HPL since Enron sold it.  
 
- 
-Slow browser may need to wait 15 seconds for your email to appear, then scroll to view. mailto:leave-enerfaxdaily-799289M@relay.netatlantic.com to unsubscribe enerfaxdaily as: mwhitt@ect.enron.com forward to web@enerfax.com 
-If your email does not support this web version, please subscribe to the free text version by writing subscribe@enerfax.com <mailto:subscribe@enerfax.com> Please visit our website to view today's gas and power prices and news by clicking <http://www.enerfax.com>
- 
-If you received this in error or no longer wish to subscribe click this link mailto:leave-enerfaxdaily-799289M@relay.netatlantic.com or forward to web@enerfax.com 
+Regards,
 
-The graduate has to buy drinks for all of her unemployed friends!
+Tammy
 
-I'm done!!  I'm all done!!  Remember when I left you guys a message after 
-having my eyes done?  Well this is the same feeling.  It's just so great, I 
-had to share it with all of you.  It's a tremendous feeling.  I can't stop 
-smiling.  Thanks for all your help on my many little projects for school.
+	Ranelle, I have a meeting Tuesday afternoon from 2:30 - 3;30 and Wednesday from 1:00 - 2:00. Otherwise
+	I am available on those two afternoons.  I would like for John Buchanan and Terry Kowalke to be included
+	on this discussion.  Thanks for getting this meeting set up.  Lynn
 
-Talk to you guys later.  Take care,
+The only time I'm not available is Monday from 1:30-2:30.  Tuesday is probably better since we'll need to get the fuel filing out on Monday pm.  sjk
 
-Jess
+We would like to have a meeting to discuss how we should/want to handle scheduling alternates versus TI above our sustainable capacity level at interconnect points.  I don't know what everyone's schedule looks like so I will throw out Tuesday (July 10th) or Wednesday (July 11th) in the afternoon as options.  We will probably need at least an hour.  What times are best?  Is there anyone else I need to include?
+Ranelle
 
-please download and make a backup copy.
-
- 
-
-Ireached Barry yeaterday at 011-529-848-7400  Rm.1607.
-
-Are you sure your info is correct?
+	FYI.  Thanks. Lynn
 
 fyi
 
-Yes
+ds
 
-did you send this to Louise and John L?
+Griffith Energy will be off line until approx. 18 July.
+Please share this with your staff.
 
-You can reach Barry at the Westin Regina Resort at (998) 848-7400 in room 1907.
+David A. Bowers
+Primesouth, Inc.
+www.griffithenergyproject.com
 
-Please fax this to the fax number I provided last week.
+Dennis, you are right, we are in the process of combining the two northend teams.
+They should be getting with you to give you any info you need to update PLE.
+Thanks for following up on this.  Lynn
 
-Mr. Whitt:
+I heard a rumor that the Des Moines and Omaha teams have been combined and will now be called the North Team; is this correct?  
+
+Should I be updating PLE to reflect the change?
+
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com
+
+=09Dennis, John has been working with IT on a Forest and Trees issue which =
+was fixed
+=09this weekend.  You might want to check and see if it is the same problem=
+ you are having.
+=09Thanks. Lynn
+
+You may have noticed that you have not received updated shipper lists for t=
+he last few weeks.  When the conversion was made to Windows 2000, Forest & =
+Trees quit working.  Therefore, I am unable to produce the reports until th=
+is has been resolved. =20
+
+I am working with Linda Trevino and Glen Stovall to fix the problem as soon=
+ as possible. =20

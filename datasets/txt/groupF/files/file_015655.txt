@@ -1,0 +1,74 @@
+@GLOBAL.5 Baskets & Averages has been added. Prior to this release,
+functions in this module were part of the SPAV product.
+
+New Templates
+
+Templates have been added for the new functions and existing templates have
+then follow the instructions in Readme_Install.
+
+New Features
+
+All options now allow for positive or negative input amount. Negative
+amounts can be useful to represent short positions. All options can now be
+consistently evaluated on expiration date (zero time to expiry). An error is
+still returned if the option has already expired (negative time to expiry).
+European spread option models (EUDU, ECMXX, EPMNX) now support an
+alternative tree implementation.
+
+Speed Improvement
+
+Our tests show a substantial speed improvement (40%-60%) from version 4.2,
+especially for computationally demanding models.
+
+If you have any questions please feel free to contact us. We appreciate this
+Regards,
+Michelle Mendoza
+Email to: Support@fea.com
+or
+michelle@fea.com
+Direct Tel: +1-510-549-8702 *111
+Financial Engineering Associates, Inc.
+
+To download @GLOBAL via FTP, follow the following instructions:
+
+NOTE: Using EXPLORER leads to unpredictable results, so we suggest using
+NETSCAPE or a DOS shell.
+
+USING NETSCAPE:
+
+In the Location box type: ftp://global@ftp.fea.com
+Password: 9cmccfcd
+
+global-5.0-win32.exe is for Excel 7 or 97SR1, 2000 or XP, download and run
+on
+a local drive.
+
+global40-unix.tar.Z is for Applix, download, unzip, and untar and
+been updated.
+
+USING A DOS SHELL:
+
+At a DOS prompt type: ftp ftp.fea.com
+User: global
+Vince
+
+Type "binary" and hit 'return'.
+Type "ls" for a list of available files.
+Type "get" global-5.0-win32.exe and and wait for the ftp> prompt.
+Type "quit".
+
+The file will be downloaded into the directory at which you entered the ftp
+site.
+Double click on the exe and follow the instructions on the screen.
+
+N.B.: The password is only valid until the first Friday of next month.
+
+Anshuman,
+
+Thanks for your message. I look forward to meeting you in January.
+
+Password: 9cmccfcd
+
+Hi Vince,
+
+Hope my mail reaches you. I am really sorry that the Enron saga is coming to such an end. I have closely followed developments through the press. Personally, I continue to be proud to be associated with the company and more specifically with the Dabhol Project. I have learned a lot in my three years at Enron and hope to continue to learn from the experiences of its people.

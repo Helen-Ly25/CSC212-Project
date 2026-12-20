@@ -1,0 +1,3 @@
+files,method,ms,work_unit,work
+4000,hash_maps,718.965,files_hashed,2733
+4000,two_pointer,995.399,file_comparisons,2603

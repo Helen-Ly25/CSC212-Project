@@ -1,75 +1,78 @@
-Arnold
+Commodity Risk Mgmt:
+Jeff Merola
 
-Scott, I have sent out twice a request to each of the field teams in the 
-Midland Region to provide some desperately needed tank information to 
-determine compliance for all the EOTT crude oil tanks in the Midland area.  
-So far, only the Midland, Lovington, Kermit, Andrews, Hobbs and Jal teams 
-have responded. I would appreciate your assistance in motivating the 
-remaining seven teams to get this information to me at their earliest 
-convenience.  I have attached the most recent update of the tank spreadsheet 
-for you to pass on to the teams.  
+DSM Risk Management - Kevin - are you ok with these:
+Greg Woulfe 
+Beth Jenkins
+Ozzie Pagan
 
-Thanks for the help.
+Rogers,
 
-     
+Jeff Merola and I would like to get access to East Power Portal.  Who should we talk to?
 
-Hazardous waste fees were submitted to the state of Arizona.
+Marc Ulrich
 
-Emissions fees were submitted to the state of New Mexico For C/S's 7,8,9, 
-Atoka No. 3 and Bloomfield.
+Please send an e-mail to "Experience Enron" and let them know the tours need to be conducted as far away from the trading floor as possible and limited to no longer than 5 minutes.   I don't want any of our screens visible to the customers, not matter who they are.
 
-Submitted to the state of Texas an admisistraitve revision for the "like for 
-like" replacement of an IC engine at Irion Co. No. 1 C/S.  To meet the 
-requirements of 2 gms for NOx, a catalytic converter has been installed on 
-the replacement unit.
+Thanks.
 
-Submitted to the state of New Mexico notification of a "like for like" 
-replacement  of an I/C engine at Atoka No. 2 C/S.
+Please follow-up with this guy.   Looks like a retail load aggregator looking for wholesale supply.
 
-A revised Title V application was submitted to Region VI, EPA for C/S No. 6, 
-Laguna.
+I received this note from the EES Business Center.  The caller, John Grace, is interested in starting a retail electricity business and is looking for supply.  Can you pass this on to the appropriate person in your organization?  Or would you like me to follow-up.  His number is 713-662-3246.  Thanks.
 
-The emissions inventory for the TW Keystone C/S was submitted to the state of 
-Texas.
+Eric
 
-The spreadsheet development for the EOTT tanks in the Midland Region has 
-slowed down.  Six of 13 teams have responded with tank information.  A 
-request was made to Scott Clark, Regional Director,  to assist in notifying 
-the teams of the importance of submitting this data.
+Hi Eric,
 
-Louie/Ed I know you guys are busy, but because of the emphasis Enron places 
-on ensuring that action items from consolidated audits are completed prior to 
-the action item completion date, I really need to know how Scott and I are to 
-proceed on the subsurface drilling activities for potential contamination at 
-the Bakersfield Fractionator.  The scheduled completion date for six of the 
-items is 6/30.  I understand the there is an issue concerning Koch's 
-individual and shared responsibility for some of the issues identified during 
-the audit.  Rich Jolly has contacted me asking me when the drilling will 
-begin, as he does not want to see us exceed the 6/30 date and have the items 
-show up as deliquent in his region.  Whatever you can do to assist us in 
-either initiating the investigations or placing a hold on the drilling would 
-be greatly appreciated.   
+I apologize for coming to you with this, but I don't know where to go to ask for assistance regarding a particular customer call I'd received in the Business Center.  I've capture the information in the print screen.  
 
-Ed, I would appreciate it very much if you would review the action item list 
-from Scott Jones and choose which items are Koch's responsibility and which 
-items  belong to EOTT, and let Scott and I know.  Ill contact Scott and have 
-him send you the action item list for your review.  As I had previously 
-mentioned, Scott and I have until 6/30 to complete the subsurface 
-investigations and knowing which items are EOTT's and which are Koch's would 
-greatly help us.  As Scott's server is down, Ill phone him and have him send 
-you the action item list.  Again Thanks very much.
+Do you think you could help lead me to the appropriate person who can assist with this matter?
 
-Sorry I have not responded sooner, but I've been tied up with the crude lines 
-transaction.
+Thank you much,
 
-The mercury contamination by the old meter shop and hydrocarbon contamiantion 
-at the truck rack are Koch's responsibility.  Per EOTT/Koch contract, Koch 
-must be allowed to do the remediation.  I sent Koch a letter in December 
-requesting they undertake it.  I suggest a call (followed up by a letter) to 
-Frank Van Ryn at Koch to set it up.  I'm happy to review or write such a 
-letter.  But at this point, you guys should be coordinating with Koch for 
-Koch to remediate.
+Margaux
 
-If any other items on your audit need to be addressed (e.g., chromium), 
-please let me know, as I will need to send a demand letter to Koch for them 
-if they are Koch's responsibility.  Thanks.  --ETA
+ 
+
+<Embedded Picture (Device Independent Bitmap)>
+
+How many days do I have left?
+
+Just a reminder that we are coming up to the end of the year and that you w=
+ill be able to roll over 40 HOURS or ONE WEEK of vacation time.  Should you=
+ have more that 40 hours please try and use them before the end of the year=
+ so that you don't loose them.  I do have a print out of the vacation time =
+if you need to verify your current balance.
+
+Thank you,
+
+T.Jae Black
+East Power Trading
+Assistant to Kevin Presto
+off. 713-853-5800
+fax 713-646-8272
+cell 713-539-4760
+
+Lloyd - Don't worry about the formatting.   After playing around some more, I have a new way that works fine for me.    The main issue is keeping the database live with all of the historical information.    We can figure out how to format.
+
+thanks.
+
+Rika & Alan I have attached a document that has some additional changes that Kevin would like.
+
+Also Rika please consider gather a couple of your powerusers and we can review this app for other refinements.
+
+Alan can you look at the interchange cube as 2002 is not showing up.
+
+Thanks.
+
+ << File: DATA CUBE MODS.doc >> 
+
+Please ensure that real-time prices for ERCOT, PJM, NY, and NEPOOL are added to the cube database.   I have been analyzing the data today and the real-time clearing prices are not there.
+
+Thanks.
+
+Kevin Presto
+East Power Trading
+Phone:  713-853-5035
+Cell:  713-854-3923
+Fax:  713-646-8272

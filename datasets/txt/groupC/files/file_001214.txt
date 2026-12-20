@@ -1,74 +1,77 @@
-DATE:  JUN 01 2001
- 
-SERVICE               DATE  FROM           TO             DEPART 
-ARRIVE
- 
-CONTINENTAL AIRLINES  04JUN HOUSTON TX     MEMPHIS TN     745A    930A
-CO 4096    Y          MON   G.BUSH INTERCO MEMPHIS INTL
-                            TERMINAL B
-                            SNACK                         NON STOP
-                            RESERVATION CONFIRMED         1:45 DURATION
-                            FLIGHT OPERATED BY CONTINENTAL EXPRESS
-                  AIRCRAFT: EMBRAER EMB 145
-                            SEAT 11C NO SMOKING CONFIRMED MANN/C KAY
- 
-CONTINENTAL AIRLINES  04JUN MEMPHIS TN     HOUSTON TX     555P    740P
-CO 3841    Y          MON   MEMPHIS INTL   G.BUSH INTERCO
-                                           TERMINAL B
-                                                          NON STOP
-                            RESERVATION CONFIRMED         1:45 DURATION
-                            FLIGHT OPERATED BY CONTINENTAL EXPRESS
-                  AIRCRAFT: EMBRAER EMB 145
-                            SEAT 12C NO SMOKING CONFIRMED MANN/C KAY
- 
-RESERVATION NUMBER(S)  CO/JR33G1
- 
-MANN/C KAY                               TICKET:CO/ETKT 005 7029446540
- 
-CO  FREQUENT FLYER COHG770475
-***********************************************
-THIS IS A TICKETLESS RESERVATION. PLEASE HAVE A
-PICTURE ID AVAILABLE AT THE AIRPORT. THANK YOU
-***********************************************
-                  THANK YOU FOR CALLING VITOL TRAVEL
+1.  In the WHEREAS clause, a number of Cargill entities and a number of
+Enron entities are listed, as are a number of different types of
+transactions.  You should review this carefully to make certain all
+appropriate entities are listed, as are all different types of
+transactions.
 
-__________________________________________________
-Do You Yahoo!?
-Get personalized email addresses from Yahoo! Mail - only $35 
-a year!  http://personal.mail.yahoo.com/
+2.  Paragraph 1 - Third Line - add after "Counterparty" ",its successors and
+assigns,".
 
-VIKKI ANAYA <vanaya_vitoltvl@yahoo.com> on 06/01/2001 04:45:30 PM
-                                          AGENT VA/VA BOOKING REF
-YZEY2A
- 
-                                          MANN/C KAY
- 
- 
-  ENRON
-  1400 SMITH
-  HOUSTON TX 77002
-  ATTN KAY MANN X 57566
- 
- 
-  DATE:  JUN 01 2001
- 
-SERVICE               DATE  FROM           TO             DEPART 
-ARRIVE
- 
-CONTINENTAL AIRLINES  04JUN HOUSTON TX     MEMPHIS TN     745A    930A
-CO 4096    Y          MON   G.BUSH INTERCO MEMPHIS INTL
-                            TERMINAL B
-                            SNACK                         NON STOP
-                            RESERVATION CONFIRMED         1:45 DURATION
-                            FLIGHT OPERATED BY CONTINENTAL EXPRESS
-                  AIRCRAFT: EMBRAER EMB 145
-                            SEAT 11C NO SMOKING CONFIRMED MANN/C KAY
- 
-CONTINENTAL AIRLINES  04JUN MEMPHIS TN     HOUSTON TX     555P    740P
-CO 3841    Y          MON   MEMPHIS INTL   G.BUSH INTERCO
-                                           TERMINAL B
-                                                          NON STOP
-                            RESERVATION CONFIRMED         1:45 DURATION
-                            FLIGHT OPERATED BY CONTINENTAL EXPRESS
-                  AIRCRAFT: EMBRAER EMB 145
-                            SEAT 12C NO SMOKING CONFIRMED MANN/C KAY
+3.  Paragraph 1 (b) - add the following after "($20,000,000.00)" ", together
+with reasonable attorney fees (and other reasonable out-of-pocket costs and
+expenses) of Counterparty incurred in the enforcement of this Guaranty."
+
+4.  Paragraph 6(b) before "presentment" add "dilligence".
+
+5.  Paragraph 6 - Third Paragraph - Second line - delete "immediately".
+ Also - typo at end of line.
+
+6.  Paragraph 6 - Third Paragraph - 5th line - Replace "five (5)" with
+"fifteen (15)".
+
+7.  Paragraph 6 - 5th line Delete "such".
+
+8.  Replace Paragraph 7 with the following:  "The Guarantor further
+agrees that all payments made by the Company to Counterparty on any
+Obligation hereby guaranteed will, when made, be final and agrees that
+if any such payment is recovered from, or repaid by, Counterparty in
+whole or in part as a result of any final court order in any
+bankruptcy, insolvency, or similar proceeding instituted by or against
+the Company, this guarantee shall continue to be fully applicable to
+such obligation to the same extent as though the payment so recovered
+or repaid had never been originally made on such obligation.  However,
+in no event shall this provision be interpreted to allow Counterparty
+to recover more from the Guarantor, Company, or any combination of the
+payments from both such parties, than the Company's total obligations
+under the Agreement hereby guaranteed."
+
+9.  Paragraph 8 - Replace "Texas" law with "New York" law.
+
+The following is a FREE service brought to you by SmartPortfolio.Com,
+located on the Web at http://www.smartportfolio.com
+<A HREF=3D"http://www.smartportfolio.com">AOL users click here</A>
+
+Update January 5, 2000
+
+Wednesday's Market Update:  Dow Rallies in Volatile Trading
+
+ 1. Wednesday's Market Action
+ 2. Internet and Tech Stocks
+ 3. Notable Earnings Announcements
+ 4. Notable Upgrades and Downgrades
+ 5. Stock Splits
+ 6. IPO Commentary
+ 7. IPO Calendar
+
+************************Advertisement****************************
+
+MicroStrategy Announces 2-for-1 Stock Split =0F- Jumps 12 1/2 Today!
+
+Didn't know that MicroStrategy (Nasdaq:MSTR) was going to announce a
+stock split?  Readers of the most recent issue of the Smart!Splits
+Report were informed of this possibility.  To learn more about
+possible upcoming stock splits and how you can profit in today's
+market, subscribe to a FREE 2-week trial to the Smart!Splits Report
+by visiting: http://www.smartportfolio.com/freetrials
+<A HREF=3D"http://www.smartportfolio.com/freetrials">AOL users click
+here</A>
+
+*****************************************************************
+
+1.  Wednesday's Market Action
+
+                             $ Change   % Change      Close
+Dow Industrials               +124.72     +1.13%   11122.65
+S&P 500                         +2.69     +0.19%    1402.11
+Nasdaq                         -24.15     -0.62%    3877.54
+Internet Stock Index           -25.25     -2.95%     831.89

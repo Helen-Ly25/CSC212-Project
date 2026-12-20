@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>84</OMNICalendarEntryID>
-        <OMNICreatedDate>8/10/1999 5:28:07 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/05/1999 12:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/05/1999 12:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/05/1999 12:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/05/1999 12:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/05/1999 12:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/05/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/05/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/05/1999 12:30:00 PM-08/05/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Cindy/Tim -</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Also, do you know who could forward a sample copy of a confirmation to 
+Rodolfo as well??
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>85</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:38:58 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/05/1999 12:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/05/1999 12:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/05/1999 12:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/05/1999 12:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/05/1999 12:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/05/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/05/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/05/1999 12:30:00 PM-08/05/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Cindy/Tim -</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Thank you,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>86</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/05/1999 12:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/05/1999 12:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/05/1999 12:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/05/1999 12:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/05/1999 12:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>08/05/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/05/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/05/1999 12:30:00 PM-08/05/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Cindy/Tim -</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Pat
+
+Pat, 
+
+Question: If you hedge something and then you do not produce (you do not back 
+up your production with your swap), so basically you are speculating, how 
+does that affect your financials??
+TGS's lawyer will be back next Monday. I know you and Susan have worked on a 
+new ISDA (w/o the CSA). Could you forward that to me so I send it to TGS and 
+on Monday they have all the documents ready please?
+TGS asked me if we could send them a model of a "confirmation ticket" to see 
+how it looks like. Also, I would like to see it as well, cause I never seen 
+one. I guess that you will put price, index, settlements and volumes.
+
+Thanks,
+
+Rolo
+I talked to Eduardo Pawluszek (TGS) this morning. So that everybody knows, 
+last week we quoted propane, butane and gasoline. Citibank and Goldman Sachs 
+have also quoted, but Enron came up with the best price. Eduardo told me he 
+is ready to go, but he is still trying to waiting for Marketing to define 
+volumes.
+What the auditors are saying is that if TGS hedges 2,500 tons during one 
+month and they end up selling 0 tons, the hedge is now pure speculation. This 
+is the main problem Eduardo is having.   We need to communicate that the risk 
+on price over the next 14 months is far more that the risk of a slight 
+shortfall in delivery over the same time period.  Which is the greater 
+speculation??
+On the ISDA, his lawyer will be arriving on Monday and we will keep on 
+working on the document next week. 
+Eduardo told me he is totally on board with this hedge  but he is trying to 
+convince Marketing to go for it (and it is giving him a hard time).
+
+We are plannig to pre-pay this swap which, considering current financial 
+circumstances, would benefit TGS greatly.
+
+Do we need to go higher up in the organization??  
+
+Thanks,
+
+Jeff and Rolo
+
+Sara Shackleton
+	"CAVALIER,D. MD" <LAB-DSC@womans.com>
+	03/26/2001 10:17 AM
+		 
+Sass,
+
+I know you hate this sort of thing, but this is just too funny to pass up
+and I didn't want to leave you out in the cold.
+
+Have you heard from Anita?  She emailed me about whether or not I was going
+to be at the wedding.
+
+Deb
+
+ - MADCOW_ (1)__.doc
+
+Not urgent.
+
+Rod Nelson would like a copy of the FUNB Schedule/CSA.  He'll be doing the 
+Enron Credit Ltd. master.  Thanks.
+
+Sara Shackleton
+
+Thanks so much.
+
+Sara Shackleton
+	Diane Anderson@ENRON
+	03/28/2001 10:37 AM

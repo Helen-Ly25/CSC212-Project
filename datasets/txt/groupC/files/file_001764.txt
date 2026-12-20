@@ -1,74 +1,87 @@
-Paying the Bills
+- Client Access Agreement.pdf
+ - generic e-trading ver3.sch.pdf
+ - authorized user annex to Schedule A-ETS.pdf
 
-     Assembly Speaker Robert Hertzberg is working on a bill that
-calls for Southern California Edison and Pacific Gas & Electric to
-give up hydroelectric plants. In exchange, the state would sell
-revenue bonds that repay past spending and finance power purchases
-on their behalf.
-     ``I don't think at this point we're really able to respond''
-to that proposal without more details, Craver said. In response to
-a question on the transfer of hydroelectric plants, utility
-officials said the issues would include secured bondholders' liens
-on Edison's assets.
-     Utility officials said they have also been asked about who
-will repay the $400 million of initial state spending on power
-purchases.
-     Based on the legislative intent, it is Edison's understanding
-``that this power be paid for directly by the customers, not the
-utilities,'' Stephen Pickett, vice president and general counsel
-of Southern California Edison, said during the teleconference.
-     ``It is not completely clear that that is the case,'' Pickett
-said.
-     Craver also stressed that Edison, the parent of the utility,
-hasn't gone into default on its obligations. ``We're not having
-difficulty meeting our obligations,'' he said, and its cash is
-about twice the amount of commercial paper outstanding.
+Tom:
 
---Dennis Walters in Ojai, California, at (805) 646-1475, or
-dwalters@bloomberg.net, through the San Francisco newsroom (415)
-912-2980/pkc/cs/dw
+I'm trying to finalize the ISDA Master Agreement with these guys.  We have 
+one issue:
 
-Story illustration: For a chart comparing the performance of
-Edison and PG&E with the Dow Jones Utilities for the past year,
-click on {UTIL <Index> COMP D <GO>} or enter the command. Enter
-EIX US <Equity> in the second box, and PCG US <Equity> in the
-third. Press <GO>.
+If there is a long-term market disruption event (i.e. over 3 days), and we 
+have no fallback price, then we negotiate a price and ENA would normally 
+obtain 2 quotes and average them.  Our position is that we prefer to obtain 
+the quotes because if a disruption were to occur, we would obtain quotes for 
+hundreds of deals in the same manner (because our agreements will all have 
+the same provisions) and it is possible that 4 quotes may not be available.
 
-PCG US <Equity> CN
-EIX US <Equity> CN
-DUK US <Equity> CN
-ENE US <Equity> CN
-CPN US <Equity> CN
-REI US <Equity> CN
-NRG US <Equity> CN
-WMB US <Equity> CN
-SO US <Equity> CN
-SOE US <Equity> CN
-AES US <Equity> CN
-DYN US <Equity> CN
-13622Z US <Equity> CN
-SRE US <Equity> CN
+NYSEG would like for each of ENA and NYSEG to obtain 2 quotes and then 
+average the 4 quotes.
 
-NI UTI
-NI NRG
-NI BNK
-NI ELC
-NI GAS
-NI COS
-NI LAW
-NI US
-NI EXE
-NI GEN
-NI CA
-NI RULES
-NI GOV
-NI MUN
-NI MNC
-NI BCY
-NI USBONDS
+Are you agreeable to this?
 
--0- (BN ) Jan/24/2001 15:32 GMT
+Sara
 
-let's talk about these notes prior to your drafting.  please give me a call.  
-	Tamara Johnson@EES
-	01/24/2001 11:11 AM
+Sara Shackleton
+
+Below is a document containing "General Terms and Conditions" which is ALWAYS 
+attached to a financial confirmation when the parties have no executed master 
+agreement.  If Ed, Tracy or someone in credit needs to add credit to the 
+transaction, then we ALSO attach an Annex B (counterparty specific credit 
+provisions),  Annex B-1(collateral and exposure provisions) and a letter of 
+credit format. 
+
+I am only attaching the General Terms and Conditions.
+
+Let me know if you still want to see the ISDA Master Agreement (preprinted 
+boilerplate consisting of an agreement and Credit Support Annex which I 
+cannot email) together with a sample Schedule and Paragraph 13 to the Credit 
+Support Annex (which are the two "customized" pieces negotiated by legal) .
+
+Thanks.  Sara
+
+Sara Shackleton
+
+Kaye:  I'm having trouble printing the attached.  Thanks.
+
+Sara Shackleton
+	Taffy Milligan
+	01/03/2001 06:32 PM
+		 
+Happy New Year!
+
+Please advise of any revisions and any forthcoming (Jan-Mar) "out-of-office" 
+days.  
+
+Taffy
+
+Tana:  Mike E. Kelly (mid market power) would like access to the database.  
+Would you please request?  
+Maybe some of the other power traders are interested.
+Thanks.  Sara
+
+Sara Shackleton
+
+Vivian:  I have not received the copy of our executed electronic trading 
+agreement.  Please let me know if there is a problem.  Thanks.  Sara
+
+Sara Shackleton
+	Sara Shackleton
+	01/04/2001 08:41 AM
+		
+Sara Shackleton
+	"Siao, Vivian" <vivian.siao@gs.com>
+	01/03/2001 04:59 PM
+		 
+The Goldman Sachs Client Access Agreement (the "Agreement") and/or Schedule
+A -- Electronic Trading Services ("Schedule A") are attached for your review
+and signature. The Agreement and Schedule A are required for each legal
+entity whose trading personnel are enabled to access Goldman Sachs'
+electronic systems.  The documents must be signed by an authorized signatory
+of the legal entity(ies) that employs each enabled person. The list of
+persons within your organization that have been enabled to access Goldman
+Sachs electronic systems and their associated legal entity(ies) are listed
+below.  If the Legal Entity name is incorrect, please indicate the
+appropriate name for purposes of this Agreement and Schedule A.  Please list
+all enabled users and their corresponding legal entity on Schedule A-ETS
+Authorized Users.  You may add additional users or delete ones that are
+currently enabled.

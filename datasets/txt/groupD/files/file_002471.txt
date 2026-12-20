@@ -1,74 +1,76 @@
-The following news release was issued at 2 a.m. EDT (7 a.m. BST).  You will
-also be receiving a Merger Update on this announcement later this morning.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>564</OMNICalendarEntryID>
+        <OMNICreatedDate>4/23/2001 7:50:14 AM</OMNICreatedDate>
+        <OMNIStartDateTime>05/16/2001 07:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>05/16/2001 08:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>05/16/2001 08:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>05/16/2001 07:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>04/23/2001 08:00:00 AM</OMNIReminderTime>
+        <OMNISubject>PIRA Oil Presentation rm 32c2</OMNISubject>
+        <OMNIStartDate>05/16/2001 07:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>05/16/2001 07:00:00 AM-05/16/2001 08:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>04/23/2001 07:51:02 AM;04/23/2001 07:51:02 AM;05/15/2001 10:47:42 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-            Niagara Mohawk?National Grid Merger Joint Proposal
-          Expected to Drop Residential Electricity Bills 5 percent
-
-       New York State Department of Public Service Staff, IBEW Local 97,
-      Business, Consumer, and Environmental Groups Support Agreement
-
-     SYRACUSE and WESTBOROUGH, Oct. 12 ? Niagara Mohawk Power Corp.'s
-
-residential customers are expected to see a 5 percent electricity bill
-
-decrease under a proposed merger and rate plan settlement agreement
-
-announced by Niagara Mohawk Holdings Inc. (NYSE:NMK) and National Grid
-
-Group plc (NYSE: NGG).  The agreement, reached with the New York State
-
-Department of Public Service staff and other parties, was filed late
-
-Thursday with the New York State Public Service Commission for approval.
-
-If the merger closes, it would result in net customer savings of about $1
-
-billion over the next 10 years, compared with rates projected without the
-
-merger.  Also, as part of the agreement, the companies would expand Niagara
-
-Mohawk's annual Upstate New York economic development efforts by $12.5
-
-million.
-
-     "Niagara Mohawk's merger with National Grid will allow us to reduce
-
-and stabilize energy delivery costs and enhance our commitment to economic
-
-development in the communities we serve," said William F. Edwards, Niagara
-
-Mohawk's senior vice president and chief financial officer.  "We believe
-
-this agreement will provide significant benefits to Upstate customers and
-
-to the economy."
-
-     "The rate cuts, low-income protection, and other benefits agreed to in
-
-this plan will help National Grid fulfill our commitment to become a
-
-positive presence in Upstate New York," said Lawrence Reilly, senior vice
-
-president and general counsel for National Grid USA.
-
-     "The significant size of the merged companies will provide us with the
-
-resources and skills necessary to deliver first-rate customer service while
-
-being a low-cost provider of electricity and natural gas service," he said.
-
-He added that the agreement details a comprehensive service quality plan
-
-under which customer safety, reliability, and service will be maintained
-
-and enhanced after the merger.  The plan calls for up to $24 million in
-
-annual penalties ? or more under certain conditions ? if defined customer
-
-service and reliability goals aren't achieved.
-
-     Niagara Mohawk's actual costs for delivery of electricity are expected
-
-to drop by more than 8 percent through the merger.  When those savings are
-
-applied to a customer's entire electricity bill ? which also includes the
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>565</OMNICalendarEntryID>
+        <OMNICreatedDate>1/9/2001 7:58:32 AM</OMNICreatedDate>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>05/16/2001 03:45:00 PM</OMNICalendarDateTime>
+        <OMNIStartDateTime>05/16/2001 03:45:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>05/16/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIOrgEntityNumber>17</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>05/16/2001 03:45:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNI$NoPurge>05/16/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>05/16/2001 03:45:00 PM</OMNIReminderTime>
+        <OMNISubject>Fundamentals Mtg.  - room 3125b</OMNISubject>
+        <OMNIStartDate>05/16/2001 03:45:00 PM</OMNIStartDate>
+        <OMNITimeRange>05/16/2001 03:45:00 PM-05/16/2001 05:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/09/2001 07:58:46 AM;01/09/2001 07:58:46 AM;01/09/2001 07:58:46 AM;01/09/2001 07:58:46 AM;01/09/2001 07:58:46 AM;04/11/2001 09:17:59 AM;04/11/2001 09:17:59 AM;04/11/2001 03:07:41 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

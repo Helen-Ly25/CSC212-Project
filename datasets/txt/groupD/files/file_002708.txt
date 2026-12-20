@@ -1,77 +1,74 @@
-For your information, Sandy Olitsky secured the bids from the East Desk and 
-John Handley is working on calculating the reserves and future flow 
-associated with these potential deals.
+Yes, all templates should include language covering corrections to published prices.  On October 9th, I forwarded an email to you requesting your review of that language that we received from Brent Hendry.  I had not heard back yet, but was planning to add that to our templates after I got your approval.  If you would like that email re-sent, please let me know.
+The only rounding language that I am aware of, is in the second to last paragraph of this template.
+Please let me know what changes are necessary.
 
-George x3-6992
+Kim: 
 
-Cabot Marketing Transco Terrebonne:
+A very general question:  shouldn't all of the financial power templates provide for corrections to published prices and rounding to four places for commodities quoted in MMBtus?  Your template does not contain either of these.
 
-Cabot Marketing Tenneco Terrebonne:
+Per our discussion this morning I have attached the new form for our confirms.  Please let me know if further changes are necessary.   
+ << File: sampledoc.doc >> 
+Thank you for your help!
+Kimberly Hundl x31647
 
-Excel Economics:
+TD{FONT-SIZE: 10pt; COLOR: black; BACKGROUND-COLOR: white}
+[IMAGE]	 	
 
-Sandy,
+Now that you have access to the following applications without requiring VPN access...  Outlook Web Access (email and calendar) PEP XMS (Expense Reporting application)  And, COMING SOON... eHROnline (year-end) Benefits Election (Oct. 29, 2001) Electronic Pay Stubs (year-end), and Much More,  through the ClickAtHome Portal and the Internet, do you still believe you need remote access through VPN from home to Enron networks (must have a valid business reason with supervisor approval and a monthly cost)?   YES NO NOT SURE Please answer this survey from your computer at work, not via Outlook Web Access.  	
 
-Expected decline curve for volumes associated with the two Cabot Terrebonne 
-Parish deals is attached.  Please secure a notional quote for 5 years firm 
-out of December 2000 for 80% of the volumes cited.
+Carol:
 
-George x3-6992
+As the log is continually updated, we should be clear as to which entities we are reviewing for purposes of informing the book ad mins.
+To date, we have only focused on:
 
-Scott Neal
-10/23/2000 02:17 PM
-How are we planning to handle daily volume swings on the 30% priced at Gas 
-Daily and which group will hold this risk?  
-Which group will handle nominations/scheduling/balancing on the gathering 
-system? 
+	ENA 
+	EPMI
+	ENE
+	ENA Upstream Company LLC
+`	EPMI
 
-   
+We have consciously excluded EES and the London entities or US entities trading through EEFT in London (such as ECTRIC).
 
-Eric & John
+Since Enron Global Markets (and presumably EIM next) is under a mandate for liquidation, don't we need to liase with Alan (for his US products) and London (for products such as weather) which are EGM products?  Since ENA includes FX/rate, we have included that global product in our original review.  This is needed to understand the process of liquidation of the FX/rate book (as netted against other ENA outstanding positions). 
 
-Enron NA is currently purchasing wellhead gas from the referenced well on 
-Transco on a month-to-month basis pursuant to Sitara #415772.  We believe 
-Enron Upstream may have an opportunity to firm up this purchase for at least 
-a year and perhaps 2 years.  It appears ENA is currently paying a $0.0787 
-transport rate along with 4.5% fuel to Transco; the well is producing between 
-18,000 and 19,000 Mmbtu/d.
+Or is our focus still only gas and power? I just don't want to miss anything or slow down the process.
 
-Could you please get us a quote to purchase this wellhead gas on a firm basis 
-based on the following:
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
 
-1 year term
-or
-2 year term, commencing 11/1/2000
+Kim:
 
-firm purchase and firm transport for 70% of the wellhead volume, starting at 
-70% of 18,000 per day and declining as will be defined by our Reserve 
-Department
+I didn't save the email verison of the "corrections to published prices" so I'll state the changes below and you can revise:
 
-gas daily purchase and interruptible transport for the remaining 30% of the 
-wellhead volume
+(1)  You will need two different versions:  one for GTC's and the other for ISDA confirmations	
 
-Enron Upstream will keep the desk financially whole should volumes for the 
-70% firm component fail to show up on any given day of the 1 year or 2 year 
-term
+(2)  Don't capitalize the word "party" in either version
 
-Eric, you have advised you will not be available at 3:30 today; John, would 
-you please join us in 3271 today at 3:30 to talk about the mechanics of 
-pricing and ticketing the deal described above.  Thanks.
+(3)  Use the capitalized term "Interest Rate" for the GTC version
 
-George x3-6992
+(4)  Use the capitalized term "Applicable Rate" for the ISDA version
 
-Jennifer Milligan will be contacting regarding the intern program.  She will 
-probably want a resume from you.
-Also,  she will want to know what area(s) (eg. accounting, marketing, 
-research, etc.)  you have interest in working. 
+When I hear back from Kim T., we can finalize the rounding convention for online and offline confirmations.
 
-Please keep me up to date once she contacts you.
+Thanks.  Sara
 
-Sincerely,
+Yes, all templates should include language covering corrections to published prices.  On October 9th, I forwarded an email to you requesting your review of that language that we received from Brent Hendry.  I had not heard back yet, but was planning to add that to our templates after I got your approval.  If you would like that email re-sent, please let me know.
+The only rounding language that I am aware of, is in the second to last paragraph of this template.
+Please let me know what changes are necessary.
 
-Scott
-Scott Neal
-11/12/2000 07:58 PM
-Haven't forgot about you yet.  I will have the information for you this 
-week.  Thank you for your persistence and 
-patience.
+Kim: 
+
+A very general question:  shouldn't all of the financial power templates provide for corrections to published prices and rounding to four places for commodities quoted in MMBtus?  Your template does not contain either of these.
+
+Per our discussion this morning I have attached the new form for our confirms.  Please let me know if further changes are necessary.   
+ << File: sampledoc.doc >> 
+Thank you for your help!
+Kimberly Hundl x31647
+
+Frank:
+
+Ellen Su is very anxious to begin trading under this master.  Can you please provide me with an update?  Is there anything I can do to facilitate completion of the master?  Thanks.  Sara

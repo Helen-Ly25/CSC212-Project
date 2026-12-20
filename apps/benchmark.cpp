@@ -14,7 +14,7 @@
 #include <fstream>
 #include <iostream>
 #include <map>
-#include <new>
+#include <memory>
 #include <random>
 #include <stdexcept>
 #include <string>
@@ -32,26 +32,35 @@
 #include "simhash.h"
 #include "union_find.h"
 
-// ---- Memory: counts the bytes currently allocated with new ----
-// A 16-byte header in front of each block remembers its size. This measures
-// every structure the same way, including std::map. noinline keeps GCC from
-// warning about the header when it looks inside these functions.
+// ---- Memory ----
+// Our structures report their own size (memoryBytes). The standard containers
+// they are compared with get this allocator, which counts what they allocate.
+// (Replacing the global operator new instead crashes on Windows.)
 static std::size_t liveBytes = 0;
 
-[[gnu::noinline]] void* operator new(std::size_t size){
-    void* p = std::malloc(size + 16);
-    if (!p) throw std::bad_alloc();
-    *static_cast<std::size_t*>(p) = size;
-    liveBytes += size;
-    return static_cast<char*>(p) + 16;
+template <typename T>
+struct Counting{
+    using value_type = T;
+    Counting() = default;
+    template <typename U> Counting(const Counting<U>&) {}
+    T* allocate(std::size_t n){
+        liveBytes += n * sizeof(T);
+        return std::allocator<T>().allocate(n);
+    }
+    void deallocate(T* p, std::size_t n){
+        liveBytes -= n * sizeof(T);
+        std::allocator<T>().deallocate(p, n);
+    }
+};
+template <typename T, typename U> bool operator==(const Counting<T>&, const Counting<U>&) {return true;}
+template <typename T, typename U> bool operator!=(const Counting<T>&, const Counting<U>&) {return false;}
+
+// BKTree does not report its size. Each node holds a fingerprint, a vector of
+// ids and 65 child indexes (bk_tree.hpp); every id adds 4 bytes.
+std::size_t bkTreeBytes(const BKTree& tree, std::size_t ids){
+    const std::size_t node = sizeof(std::uint64_t) + sizeof(std::vector<std::uint32_t>) + 65 * sizeof(int);
+    return tree.size() * ((node + 7) / 8 * 8) + ids * sizeof(std::uint32_t);
 }
-[[gnu::noinline]] void operator delete(void* p) noexcept{
-    if (!p) return;
-    void* block = static_cast<char*>(p) - 16;
-    liveBytes -= *static_cast<std::size_t*>(block);
-    std::free(block);
-}
-void operator delete(void* p, std::size_t) noexcept {operator delete(p);}
 
 namespace fs = std::filesystem;
 
@@ -71,6 +80,32 @@ namespace {
 
     void require(bool ok, const std::string& what){
         if (!ok) throw std::runtime_error("CHECK FAILED: " + what);
+    }
+
+    // Two finders agree if they find the same groups, in any order. On a
+    // mismatch, says what differs, with file names, so it can be looked into.
+    void requireSameGroups(Groups found, const Groups& expected, const std::string& method,
+                           const std::vector<std::string>& paths){
+        normalizeGroups(found);
+        if (found == expected) return;
+        auto describe = [&](const Groups& gs){
+            std::size_t files = 0;
+            for (const auto& g : gs) files += g.size();
+            return std::to_string(gs.size()) + " groups (" + std::to_string(files) + " files)";
+        };
+        std::string msg = method + " found " + describe(found) + ", hash maps found " + describe(expected);
+        auto firstMissing = [&](const Groups& a, const Groups& b, const std::string& who){
+            for (const auto& g : a){
+                if (std::find(b.begin(), b.end(), g) == b.end()){
+                    msg += "\n  only " + who + " has:";
+                    for (int id : g) msg += " " + fs::path(paths[id]).filename().string();
+                    return;
+                }
+            }
+        };
+        firstMissing(found, expected, method);
+        firstMissing(expected, found, "hash maps");
+        throw std::runtime_error("CHECK FAILED: " + msg);
     }
 
     struct Dataset{
@@ -102,6 +137,7 @@ namespace {
         DuplicateFinder finder(d.paths);
         finder.build();
         d.exact = finder.duplicateGroups();
+        normalizeGroups(d.exact);      // so groups can be compared whatever order a finder uses
         for (std::size_t i = 0; i < d.paths.size(); ++i) d.copyOf.push_back(static_cast<int>(i));
         for (const auto& g : d.exact) for (int id : g) d.copyOf[id] = g[0];
 
@@ -164,15 +200,15 @@ namespace {
         double ms = meanMs(runs, [&]{
             DuplicateFinder f(d.paths);
             f.build();
-            require(f.duplicateGroups() == d.exact, "hash maps");
+            requireSameGroups(f.duplicateGroups(), d.exact, "hash maps", d.paths);
             work = f.filesHashed();
         });
         out << n << ",hash_maps," << ms << ",files_hashed," << work << '\n';
-        ms = meanMs(runs, [&]{ require(twoPointerDuplicates(d.paths, &work) == d.exact, "two pointers"); });
+        ms = meanMs(runs, [&]{ requireSameGroups(twoPointerDuplicates(d.paths, &work), d.exact, "two pointers", d.paths); });
         out << n << ",two_pointer," << ms << ",file_comparisons," << work << '\n';
         if (n <= bruteMax){
             ms = meanMs(n <= 1000 ? runs : 1, [&]{
-                require(bruteForceDuplicates(d.paths, &work) == d.exact, "brute force");
+                requireSameGroups(bruteForceDuplicates(d.paths, &work), d.exact, "brute force", d.paths);
             });
             out << n << ",brute_force," << ms << ",file_comparisons," << work << '\n';
         }
@@ -223,14 +259,13 @@ namespace {
     void nearSearch(std::ofstream& out, const Dataset& d){
         Fingerprints fps;
         for (int id : d.ids) fps.push_back(d.fingerprints[id]);
-        std::size_t before = liveBytes;
         BKTree tree;
         for (std::size_t i = 0; i < fps.size(); ++i) tree.insert(fps[i], static_cast<std::uint32_t>(i));
-        const std::size_t treeBytes = liveBytes - before;
+        const std::size_t treeBytes = bkTreeBytes(tree, fps.size());
         VisitCounter counter;
         for (std::uint64_t fp : fps) counter.insert(fp);
         const std::size_t queries = std::min<std::size_t>(fps.size(), 1000);
-        for (int t = 0; t <= 16; t += 2){
+        for (int t = 0; t <= 16; ++t ){
             std::size_t distances = 0;
             for (std::size_t q = 0; q < queries; ++q){
                 std::vector<std::uint32_t> a = tree.query(fps[q], t);
@@ -313,22 +348,24 @@ namespace {
                 const double perKey = 1e6 / static_cast<double>(n);
                 out << n << ',' << name << ',' << insertMs * perKey << ',' << findMs * perKey << ',' << bytes << '\n';
             };
-            const std::size_t before = liveBytes;
             {
                 const double insertMs = meanMs(runs, [&]{
                     HashMap m; for (std::size_t i = 0; i < n; ++i) m.insert(keys[i], static_cast<int>(i));
                     sink = sink + m.size(); });
                 HashMap m;
                 for (std::size_t i = 0; i < n; ++i) m.insert(keys[i], static_cast<int>(i));
-                const std::size_t bytes = liveBytes - before;
+                const std::size_t bytes = m.memoryBytes();
                 const double findMs = meanMs(runs, [&]{ for (auto k : order) sink = sink + m.find(k)->size(); });
                 row("hash_map", insertMs, findMs, bytes);
             }
             {
-                using Tree = std::map<std::uint64_t, std::vector<int>>;
+                using Ids = std::vector<int, Counting<int>>;
+                using Tree = std::map<std::uint64_t, Ids, std::less<std::uint64_t>,
+                                      Counting<std::pair<const std::uint64_t, Ids>>>;
                 const double insertMs = meanMs(runs, [&]{
                     Tree m; for (std::size_t i = 0; i < n; ++i) m[keys[i]].push_back(static_cast<int>(i));
                     sink = sink + m.size(); });
+                const std::size_t before = liveBytes;
                 Tree m;
                 for (std::size_t i = 0; i < n; ++i) m[keys[i]].push_back(static_cast<int>(i));
                 const std::size_t bytes = liveBytes - before;
@@ -362,7 +399,8 @@ namespace {
             for (auto k : keys) bloom.insert(k);
             row("bloom_filter", [&](std::uint64_t k){ return bloom.contains(k); }, bloom.memoryBytes(), "no");
             const std::size_t before = liveBytes;
-            std::unordered_set<std::uint64_t> set;
+            std::unordered_set<std::uint64_t, std::hash<std::uint64_t>, std::equal_to<std::uint64_t>,
+                               Counting<std::uint64_t>> set;
             for (auto k : keys) set.insert(k);
             row("hash_set", [&](std::uint64_t k){ return set.count(k) > 0; }, liveBytes - before, "yes");
 

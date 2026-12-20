@@ -1,80 +1,77 @@
-What about Barry and Eric? This looks good.
+The Teco meeting will be held Monday at 2:00 pm in room 3125.  If you have 
+any questions please give me a call.  The main issue will be the current 
+assumptions in the models and the output prices from those models.  Thanks!
 
-regards
-Delainey
-Rob Milnthorp
-06/08/2000 09:32 AM
-Dave...a brief update re Toronto. We have moved from 3 employees Jan 1, 2000 
-to 13 employees. Recent hires are as follows:
+Ben Rogers
+3-7998
 
-1. Scott Gilbert (expat)   Manager  Volume Management
-2. Chris Gaffney (from ENA)  Sr Counsel  Legal
-3. Garrett Tripp (expat)   Manager  Power Trading
-4. Jeff Borg (outside hire)  Director   Origination 
-5. Steven Leung (from ENA)  Analyst   Origination
-6. Dave Ellis (outside hire)  Manager  Volume Management
-7. Dan Dorland (UofC grad)  Analyst   Origination
-8. Lindsey Huculiak (outside hire) Admin Asst  General
-9.Jahnet Theberge (oustside hire) Sr Admin Asst  General
-10. Neil Stuchbury (outside hire)  Sr Specialist  Volume Management
+Here is the list of questions Yvan sent to Chris Smith and his responses.=
+=20
+Ben
 
-As discussed, we have attempted to obtain a good mix of  "Enron DNA" and 
-outside hires. We are currently in the process of hiring a marketer from Duke 
-who covers eastern industrials on the gas side (John Guerriero, an engineer,  
-background is UnionGas) and would like to target a couple of associates from 
-Houston.  
+YVAN CHAXEL@ENRON
+03/21/2000 11:01 AM
+Chris,
 
-Our national advertising campaign has finished its run and we received in 
-excess of 350 resumes. We are currently reviewing the resumes and have 
-scheduled an off-cycle Super Saturday for June 24th in Toronto (Davies, Le 
-Dain, Kitagawa, Devries, Dadson, McKay and myself will conduct the 
-interviews).
+Hopefully the following points should answer your questions. Feel free to=
+=20
+call me (34292) if you still have any question.
 
-If you have any questions or concerns, please let me know.
+Yvan
 
-Regards,
-Milnthorp
+1_  We will value Teco as a series of hourly Spread options.=20
+Legitimate points of concern:=20
+a) Are we valuing an index deal or a physical deal?
+  b) If it is a physical deal can the plant realistically react on an hourl=
+y=20
+basis?
 
-Guys, I suggest that we write it down in order to ensure that we don't get it 
-back as other groups use up the Raptor capacity. We have sufficient market 
-data points to do this.  Please advise.
+Answer: The deal Enron enters into is based on an spread between PJM index=
+=20
+and the appropriate OIL curve (New York Harbor + basis). However, the trigg=
+er=20
+for the default of the contract (which is really what we are concerned with=
+)=20
+is a function of the plant cash flows compared to the debt level. The plant=
+=20
+cash flows depend on the physical operations of the plant and its capacity =
+to=20
+dispatch during the most expensive hours of the year. Therefore the questio=
+n=20
+of whether the plant can or cannot ramp up quickly enough to dispatch=20
+economically is very pertinent to our valuation.=20
+I would argue that the plant will always (or almost always) be able to=20
+dispatch economically for the following 2 reasons. In the first place, its=
+=20
+operational ramp up time is only 10 minutes. Secondly, the scalar curve we=
+=20
+use is fairly well behaved and doesn=01,t swing around a mean position (see=
+=20
+graph below), hence allowing sufficient preparation for the dispatchers. Th=
+e=20
+chances of dispatchers being caught by surprise when prices spike up or dow=
+n=20
+should therefore be relatively small, and the plant should be able to follo=
+w=20
+the real time prices pretty well.
 
-Regards
-Delainey
-Richard Lydecker@ENRON
-12/12/2000 10:50 AM
-Catalytica filed a prospectus supplement with the SEC yesterday, December 
-11th which disclosed that because of recent market conditions the Board had 
-decided not to proceed with the planned stock split prior to the spin-off.  
-The supplement indicates an expected initial trading range "at a price 
-between $20 and no less than $10 per share".   Based upon these new 
-Catalytica's estimates, the value of the Enron investment would be $13.5 to 
-$27.0 million.  Enron's Catalytica investment is part of the raptor structure 
-so that the impact is on raptor capacity rather than earnings.  The 
-investment has also been monetized in a FAS 125 structure for cash flow 
-purposes.
+2_ The power curve we use is PJM west. Even though the plant is located in=
+=20
+the south east end of PJM (i.e. the del Marva peninsula), we prefer not to=
+=20
+use the east curve which is too thinly traded to be meaningful.=20
 
-Guys, lets get together to get final resolution to these issues including the 
-peaker fee asap.
+4_ So far we have only used monthly vol for power. Should we start using=20
+daily vol as well, then the blending formula would be:
+'fvol =3D Sqr((dblMvol * dblMvol * (jDate - jToday) + dblDvol * dblDvol * 1=
+5) /=20
+(jDate - jToday + 15))
 
-Regards
-Delainey
-Theresa Vos@ENRON
-11/28/2000 12:00 PM
-Attached is the Cost Summary for the 2000 Peakers with actuals thru 
-11/17/00.  I still have not received any cost reports from Nepco.  Please 
-call me if you have any questions.
+with  jDate the first of the considered month of dispatch
+ dblMvol the monthly vol
+ dblDvol the daily vol
 
-thanks,
-theresa
-x58173
-
-Don, with regard to your previous message please contact Michael.
-
-Regards
-Delainey
-Michael Payne@ENRON_DEVELOPMENT
-06/08/2000 04:42 PM
-I am contacting you to confirm our meeting with you and some of your 
-colleagues next Wed. June 14th, 3-4PM.  Attending on Enron Wind's behalf will 
-be Kurt Huneke and Adam Umanoff (MD, Commercial Americas)
+6_ We are assuming 50% flat correlation for 20 years (a much more=20
+conservative assumption than 15%). However we run sensitivities where the=
+=20
+correlation goes from 30% to 70%.

@@ -1,85 +1,78 @@
-Things requested thus far (no particular order):
-Inclusion of Sitara physical deals into the TDS position manager and deal 
-ticker.
-Customized rows and columns in the position manager (ad hoc rows/columns that 
-add up existing position manager rows/columns).
-New drill down in the position manager to break out positions by: physical, 
-transport, swaps, options, ...
-Addition of a curve tab to the position manager to show the real-time values 
-of all curves on which the desk has a position.
-Ability to split the current position grid to allow daily positions to be 
-shown directly above monthly positions.  Each grouped column in the top grid 
-would be tied to a grouped column in the bottom grid.
-Ability to properly show curve shift for float-for-float deals; determine the 
-appropriate positions to show for each:
-Gas Daily for monthly index,
-Physical gas for Nymex,
-Physical gas for Inside Ferc,
-Physical gas for Mid market.
-Ability for TDS to pull valuation results based on a TDS flag instead of 
-using official valuations.
-Position and P&L aggregation across all gas desks.
-Ability to include the Gas Price book into TDS:
-Inclusion of spread options in our systems.  Ability to handle volatility 
-skew and correlations.
-Ability to revalue all options incrementally throughout the trading day.  
-Approximate delta changes between valuations using instantaneous gamma or a 
-gamma grid.
-Valuation of Gas Daily options.
-A new position screen for options (months x strike x delta).  TBD.
-Inclusion of positions for exotic options currently managed in spreadsheets.
-Ability to isolate the position change due to changed deals in the position 
-manager.
-Ability to view change deal P&L in the TDS deal ticker.  Show new deal terms, 
-prior deal terms, and net P&L affect of the change.
-Eliminate change deals with no economic impact from the TDS deal ticker.
-Position drill down in the position manager to isolate the impact of 
-individual deals on the position total in a grid cell.
-Benchmark positions in TDS.
-Deployment of TDS in Canada. Currency and volume uom conversions. Implicit 
-and explicit position break out issues.
+Kevin Silva
+Vice President, Corporate Development
+Silvaris Corporation
+Tel: 206-328-0185
+Email: kevins@silvaris.com
+www.silvaris.com
 
--- Allan.
+415.782.7822.
 
-PS: Colleen is setting up a meeting tomorrow to discuss the direction for 
-transport.  Hopefully we'll know much better where that part stands at that 
-point.
+Best,
+Jeff
 
-Richard Burchfield
-10/06/2000 06:59 AM
-Phillip,
- Below is the issues & to do list as we go forward with documenting the 
-requirements for consolidated physical/financial positions and transport 
-trade capture. What we need to focus on is the first bullet in Allan's list; 
-the need for a single set of requirements. Although the meeting with Keith, 
-on Wednesday,  was informative the solution of creating a infinitely dynamic 
-consolidated position screen, will be extremely difficult and time 
-consuming.  Throughout the meeting on Wednesday, Keith alluded to the 
-inability to get consensus amongst the traders on the presentation of the 
-consolidated position, so the solution was to make it so that a trader can 
-arrange the position screen to their liking (much like Excel). What needs to 
-happen on Monday from 3 - 5 is a effort to design a desired layout for the 
-consolidated position screen, this is critical. This does not exclude 
-building a capability to create a more flexible position presentation for the 
-future, but in order to create a plan that can be measured we need firm 
-requirements. Also, to reiterate that the goals of this project is a project 
-plan on consolidate physical/financial positions and transport trade capture. 
-The other issues that have been raised will be capture as projects on to 
-themselves, and will need to be prioritised as efforts outside of this 
-project.
+	Kimberly Parrish@ENRON COMMUNICATIONS
+	02/05/2001 05:39 PM
+		 
+Jeff
+I'm unable to find your telephone number and would like to speak with you 
+regarding Sempra and Global Photon.
+Please call or send me your number when you have a moment.
+Thanks
+Kimberly
 
-I have been involved in most of the meetings and the discussions have been 
-good. I believe there has been good communication between the teams, but now 
-we need to have focus on the objectives we set out to solve.
+Kimberly Parrish
+Manager, Bandwidth Origination
+Enron Broadband Services, Inc.
+http://www.enron.net
 
-Richard  
-Allan Severude
-10/05/2000 06:03 PM
-From our initial set of meetings with the traders regarding consolidated 
-positions, I think we still have the following issues:
-We don't have a single point of contact from the trading group.  We've had 
-three meetings which brought out very different issues from different 
-traders.  We really need a single point of contact to help drive the trader 
-requirements and help come to a consensus regarding the requirements.
-We're getting hit with a lot of different requests, many of which appear to 
-be outside the scope of position consolidation.
+(702) 562-9063 Office
+(702) 682-2612 Cell
+
+Hey darlin'.  Long time, no see.  How are ya?  What's the price per magnum?  
+How many am I allowed to get?  And what are the dates for Mazatlan?  Hope to 
+see you guys soon.
+
+Best,
+Jeff
+
+I've heard nothing about any relief granted.  I will check and get back to 
+you.
+
+	Nancy Hetrick
+	02/06/2001 06:55 AM
+		 
+Can we get some information on this as soon as possible.  We are getting 
+calls from customers, etc., and we need the information in order to make the 
+necessary decisions on billing.  Please include Diann Huddleson on any 
+responses.  Thanks.
+	
+	
+
+Do we have anything on this?  Thanks.
+
+Diann Huddleson@EES
+02/02/2001 04:42 PM
+Nancy, do you know anything about  a Order from CA Governor on I6 rate 
+relief?  If the customers are being granted some relief, I need to know so we 
+can exempt these charges from the bills.
+
+Thanks.
+Diann, per Tom's request I have copied the SR  in an e-mail to you.  Let me 
+know if you need additional information.
+
+  SR Customer (Tim Ball) received  January invoice for delivered service 
+11/20 -12/20 2000 with interruptible penalty charges. He wants know should he 
+pay the full amount or deduct the penalty and pay for the delivered 
+services?  This is according to his interpretation of the California 
+governor's order on I6 rate relief
+Len Pettis  CEM
+Enron Energy Services
+611 Anton Boulevard
+Suite 700
+Costa Mesa, CA 92626
+
+Toll Free  800-522-1802 x 242
+Voice      714-429-8166
+Pager      877-452-1224
+Pager e-mail 8774521224@skytel.com
+e-mail          lpettis@enron.com

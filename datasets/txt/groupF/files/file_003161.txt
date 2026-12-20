@@ -1,0 +1,84 @@
+Do I even know this guy, or has someone yet again confused me with the other Susan Scott?  Since your one of the only names on this thing I recognize, besides Margaret's, I thought I'd ask.
+
+Susan
+
+Start crying because our John Neslage is moving on to bigger and better opportunities.  Of course, he has to travel the globe for two months to recover from leaving us, but Friday, August 10, is our last opportunity - at least on a daily basis - to see his smiling face. His innate ability to make us laugh will be sorely missed!
+
+So, in between the kleenex, hugs and kisses, we are going throw back a few drinks in his honor!   Please join us Friday, 6:00 p.m. for Happy Hour at Kenneally's on 2111 Shepherd (between San Felipe and Fairview; across the street from Petsmart).
+
+Bring friends - the more the merrier!
+
+Just wondering why my ice cream and bean burritos were in the frig instead of the freezer last night....you come up with some new storage methods?
+
+So what are you up to tonight?
+
+Sue
+
+For you....
+
+Per our conversation, I have put the following information together for you to distribute to individuals in EPMI.  This details out verious aspects of the Texas retail market.  I have included in Item 3 below a copy of a Texas market analysis I prepared for EES which provides detailed implementation requirements.  The following are high-level items that I see need to be completed for EPMI to enter the Texas Retail market by January 1, 2002.  
+	1)  Complete ERCOT LSE application
+	2)  Review market requirements
+	3)  Compare market requirements (enrollments, billing, payments, etc.) with current 	system capabilities for gaps
+	4)  Develop EDI maps based on Version 1.4
+	5)  Register for and complete Flight 1001 Testing
+	6)  Execute applicable TDSP agreements (copies attached)
+		Delivery Service Agreement
+		Electronic Funds Transfer (EFT) Authorization
+		Electronic Data Exchange Trading Partner Agreement
+
+Please feel free to contact me at 712-366-3399 or page me at 888-912-1426, if you have any questions or if I can be of assistance in getting EPMI in the Texas Retail Market.
+
+1)  Need to complete the ERCOT LSE application, copy attached.  ERCOT Contact for assistance:  Karen Berman 512-248-3171
+ 
+2)  Need to review background information from ERCOT Protocol Sections #15 (Customer Registration) and #19 (Texas Standard Electronic Transactions), copies attached.
+  
+3)  I have attached a copy of a Texas Market Analysis that I prepared for EES.  The general rules are identical for each TDSP service territory.  This provides details of the implementation requirements.
+ 
+4)  EDI Implementation Guides (Version 1.4) to support the Texas Market Opening January 1, 2002, have just been released.  This Version will be the basis for Flight 1001 testing.  Additional information including scenario maps, change control process, etc., can be found at http://www.ercot.com/Tac/RetailISOAdHocCommittee/Customer/SET/keydocs/Keydocs.htm.
+
+ 
+5)  There is a detailed EDI testing plan in place for Texas.  This testing process is administered by the Independent Third Party Testing Administrator (ITPTA).  The website where all of this information can be reviewed is http://itpta.intellimark-it.com/.  Attached is the Testing Signoff Worksheet that must be completed prior to beginning the testing process.  Tentative key testing dates for Flight 1001 (the last testing flight for January 1, 2002 market opening) are:
+	August 30th		Mandatory Market Orientation for Trading Partners
+	September 11th		All paperwork must be submitted for testing
+	September 13th		Flight 1001 Connectivity Testing will begin
+	September 27th		Flight 1001 Kickoff
+	December 5th		Completion of Flight 1001 Testing
+ 
+6)  A uniform set of TDSP T&Cs were filed and adopted by the PUCT, copy attached.
+ 
+7)  Execute applicable TDSP agreements.  I have attached, as an example, agreements required by Reliant:
+   
+
+	
+
+I know, I know....I dropped off the face of the earth for a while.  I've actually been in Denver all week for a Natural Gas Convention.  As for Labor Day weekend, I'm not sure if I'm going to be able to make it.  I'm leaving for S. Korea next Tuesday and don't get back until the weekend before Labor Day weekend.  So issue one is, will I have enough energy to make the trip?  The other issue is a friend's wedding in Park City that same weekend.  I'd feel bad skipping her wedding but still going on a trip.  So.....I was thinking maybe it'd be better all around if I came a different weekend.  Why don't you take a look at your calendar and let me know what other dates in September look good to you.
+
+Susan
+
+hi susan-  are you there?  or are you on some exotic vacation?  hope all is going well!
+julie
+hi susan-  how are you?  have you firmed up any plans for labor day?  hope you're coming to visit!  write back when you can!
+julie 
+
+Also for you....
+
+susan - this is re tex-mex - I'll stop by or call to discuss
+
+You were not on the attached fax.  This relates to the response to CPL for TexMex.  Scott Laidlaw has provided some comments.  He proposes a conference call tomorrow at 1pm CST.
+
+Andrea M. Settanni
+Bracewell & Patterson, L.L.P.
+2000 K Street, N.W.
+Suite 500
+Washington, D.C.  20006-1872
+(202) 828-7631 (phone)
+(202) 857-2128 (fax)
+asettanni@bracepatt.com
+Date: Tue, 07 Aug 2001 18:32:57 -0500
+Time: 8/7/01 7:26:58 PM
+Received from remote ID: 713 853 0528
+Inbound user ID SETTAM, routing code 2128
+Result: (0/352;0/0) Successful Send
+Page record: 1 - 21
+Elapsed time: 05:22 on channel 1

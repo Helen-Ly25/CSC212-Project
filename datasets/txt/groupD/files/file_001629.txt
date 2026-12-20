@@ -1,78 +1,75 @@
-Enron Energy Services
-	
+______________________________________________________________________
+To unsubscribe, write to financewise-unsubscribe@listbot.com
 
-Diane Huddelston called Lori Pinder about an issue;  Here it is:
+RiskNews Update - http://www.RiskNews.net
 
-Due to the merger btw SDG&G & Sempra Energy (about a year or less ago), a 
-savings was realized.  The CPUC said these savings must be passed on to 
-customers 1 time per year, in September.  They are called Annual Merger 
-Credits.
+==================================================================
+RiskNews Update - week ending 27/4/2001
+http://www.risknews.net
+News for derivatives and risk management professionals
+===================================================================
 
-Pursuant to all commercial contracts, Enron is entitled to keep the savings 
-(per Diane).  What about the residential customer accounts?
+Dear Subscriber,
 
-Enron keeps the savings or should the residential customer receive?
+Welcome to RiskNews Update!
 
-Who could handle this issue for Diane?
+A week full of news for the risk management and derivatives professions
+culminated in the RiskNews exclusive that World Bank treasurer and chief
+investment officer Afsaneh Mashayekhi Beschloss has stepped down to become
+a partner of Carlyle Group, the Washington-based private equity investor.
+Beschloss oversaw a $48 billion investment portfolio at the World Bank, as
+well as its $12 billion pension fund. A successor to Beschloss, who leaves
+in May, has yet to be named.
 
-Thanks, KC
+The BIS, which issued a number of reports this week, found that financial
+firms using one-day value-at-risk (VAR) models could be seriously
+underestimating their exposure to market risk. The BIS said
+liquidity-adjusted VAR models, which estimate risk using holding periods
+determined by the length of time that would be required to unwind
+positions, produce, on average, five times higher estimates of risk than
+standard VAR.
 
-	Ken Gustafson@EES
-	04/06/2001 11:45 AM
-		
-Reuters -& CNBC
+In the operational risk world, two of the leading players PwC and NetRisk
+have tied their resources to create a joint initiative called OpVantage
+that will be headed by Dan Mudge, a co-founder of NetRisk. It aims to take
+advantage of the introduction of an operational risk charge as stipulated
+in the Basle II capital accord proposals.
 
-*PG&E <PCG.N> SAYS PACIFIC G&E FILED FOR CHAPTER 11 VOLUNTARY
-BANKRUPTCY RELIEF
+Meanwhile, the value of non-performing loans held by Japanese financial
+institutions is ?151.1 trillion ($1.25 trillion), representing about 30%
+of gross domestic product and 28% of total loans, according to the latest
+figures released by the Democratic Party of Japan
 
-NEW YORK, April 6 (Reuters) - Pacific Gas & Electric Co., which is 
-California's largest investor-owned utility and has been struggling with that 
-state's power crisis, said on Friday it filed a voluntary petition for 
-bankruptcy protection with the U.S. Bankruptcy Court for the Northern 
-District of California. 
+On the technology front, GFInet's online FX options broking system is
+likely to be postponed until May, due to delays in connecting clients to
+the system, the firm said; while BNP Paribas and Commonwealth Bank
+invested in BondsInAsia and asiabondportal.com, respectively.
 
-Trading was halted in PG&E shares on the New York Stock Exchange before the 
-filing. They last traded at $11.36, down 2 cents. 
+Christopher Jeffery
+Editor, RiskNews
 
-The Chapter 11 filing was disclosed in mirror filings by the utility and its 
-parent, San Francisco-based PG&E Corp. <PCG.N>, with the Securities and 
-Exchange Commission. 
+Tel: 44 (0)20 7484 9880
+E-mail:cjeffery@riskwaters.com
 
-The utility said in the filing that it "retains control of its assets and is 
-authorized to operate its business as a debtor in possession while being 
-subject to the jurisdiction of the Bankruptcy Court." 
+RiskNews Update - 27/4/01
 
-A 1996 state utility law deregulated wholesale prices but capped retail 
-prices. Pacific G&E has said it accumulated more than $8.9 billion of back 
-debts because a rate freeze prevents it from passing on its soaring wholesale 
-power costs to consumers. 
+Headlines/Technology and Exchanges/People/Events
 
- 
-  
-  ADVISORY/Pacific Gas and Electric Company to Hold Media Teleco 
-  OTC HALT <PCG.N> NEWS PENDING LAST $11.36 
- 
+===================================================================
+Headlines - 27/4/2001
+===================================================================
 
-Thanks.  Where'd you hear and do you have any more info?
+27 April - Financial firms using one-day value-at-risk (VAR) models could
+be taking account of just 20% of their exposure to market risk, according
+to research carried out by a group of international regulators
 
-Best,
-Jeff
+27 April - Germany's new national debt agency, founded last September,
+will stage its capital markets debut in early June when it takes on the
+German finance ministry's debt management activities. Initially, the
+Frankfurt-based Bundesrepublik Deutschland Finanzagentur will deal
+primarily in money-market instruments - the finance ministry's main tools
 
-	Ken Gustafson@EES
-	04/06/2001 11:34 AM
-		
-PG&E just declared chapter 11- keg
-
-FYI.
-
-********************************************************
-Reuters -& CNBC
-
-*PG&E <PCG.N> SAYS PACIFIC G&E FILED FOR CHAPTER 11 VOLUNTARY
-BANKRUPTCY RELIEF
-
-NEW YORK, April 6 (Reuters) - Pacific Gas & Electric Co., which is 
-California's largest investor-owned utility and has been struggling with that 
-state's power crisis, said on Friday it filed a voluntary petition for 
-bankruptcy protection with the U.S. Bankruptcy Court for the Northern 
-District of California.
+27 April - The RISConsulting Group is preparing to roll out in the third
+quarter a Web-based aircraft pricing facility, which the Boston risk
+management company believes could trigger the creation of a new
+derivatives market

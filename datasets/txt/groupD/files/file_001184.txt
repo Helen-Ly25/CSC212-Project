@@ -1,86 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>10</OMNICalendarEntryID>
-        <OMNICreatedDate>3/23/2001 9:16:44 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/08/2001 12:00:01 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/08/2001 11:59:01 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNICHAIR>
-        <OMNI$NoPurge>04/08/2001 11:59:01 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$BusyName>
-        <OMNICalendarDateTime>04/08/2001 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIOrgTable>P0</OMNIOrgTable>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIDocAuthors=
->
-        <OMNI$PrevBusyName>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron;CN=3DPaul Y'=
-Barbo/OU=3DNA/O=3DEnron;CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron;CN=3DPaul Y'Bar=
-bo/OU=3DNA/O=3DEnron;CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$PrevBusyName=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIFrom>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/23/2001 09:30:00 AM</OMNIReminderTime>
-        <OMNISubject>London</OMNISubject>
-        <OMNIStartDate>04/08/2001 12:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>03/23/2001 09:30:00 AM-03/23/2001 10:30:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>03/23/2001 09:17:09 AM;03/23/2001 09:17:10 AM;03/23=
-/2001 09:24:30 AM;03/23/2001 09:24:31 AM;03/23/2001 09:25:14 AM</OMNI$Revis=
-ions>
-    </OMNICalendarEntry>
+dingy pub would have been good - do you have a favorite?  i like the
+   auburn
+   saloon, but jai hates it. so ...  it took us *forever* to get out of the
+   parking lot.  brutal.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>11</OMNICalendarEntryID>
-        <OMNICreatedDate>3/23/2001 9:38:41 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/11/2001 12:00:01 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/11/2001 11:59:01 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNICHAIR>
-        <OMNI$NoPurge>04/11/2001 11:59:01 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$BusyName>
-        <OMNICalendarDateTime>04/11/2001 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIOrgTable>P0</OMNIOrgTable>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNIFrom>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/23/2001 09:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Return Houston</OMNISubject>
-        <OMNIStartDate>04/11/2001 12:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>03/23/2001 09:45:00 AM-03/23/2001 10:45:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>03/23/2001 09:38:55 AM</OMNI$Revisions>
-        <OMNI$PrevBusyName>CN=3DPaul Y'Barbo/OU=3DNA/O=3DEnron</OMNI$PrevBu=
-syName>
-    </OMNICalendarEntry>
-</OMNICalendarEntries>
+       -----Original Message-----
+      SDC,
+
+      I will have a 1/4 pound hamburger (I think) with ketchup, mustard,
+      pickles, lettuce, and onions (wanna neck).  No mayo,tomato, or
+   cheese.
+      I will have fries and a coke with that please!
+
+      This week-end probably not doing too much.  I like to hang out - not
+      much for the whole bar scene.  You?
+
+      How will things at work be changing?
+
+      Yep, Chrissy is a very pretty/cute girl.  She's very horny too.
+   Oh..was
+      that the sound of your cock hitting the underneath of your desk?
+
+      Sorry about Lucky.  The 4 of us should have gone to some dingy little
+      pub and drank ourselves silly.  That would have been fun, huh?
+
+      -----Original Message-----
+      auntie,
+
+      what are you having at burger inn?
+
+      it has been too long - we'll have to fix it.  what are you doing this
+      w/e?
+
+      i feel like i've been sick for two weeks, and i haven't been doing
+   much,
+      mostly taking care of errands etc since i don't have much to do at
+   work
+      these days.  hopefully that will be changing soon.
+
+      um, chrissy is much too cute to be playing with her toys alone.
+
+      i'm not sure why lucky sucked - i think it was the crowd we met up
+   with
+      there.  you two should have come and it would have been more fun i'm
+      sure.
+
+         - c -
+
+          -----Original Message-----
+         SDC,
+
+         Sunday it is then.  I already know what I'm going to have!
+
+         It was really great to see you on Saturday.  It has been much too
+      long.
+         What have you been doing with yourself?
+
+         We didn't end up hitting Cowboys.  We were both a little tired and
+   a
+      lot
+         cold.  I went home and watched a little t.v and it's a sure bet
+   that
+         Chrissy went home and played with her toys!
+
+         Why was Lucky so terrible?
+
+         Auntie
+
+         -----Original Message-----
+         auntie!
+
+         absolutely.  i can't believe we haven't gone yet!  we should make
+   it
+      a
+         tradition.

@@ -1,0 +1,75 @@
+Who at Reliant said this???  I'd let them go forward and we'll do our own.
+
+Jim
+
+Marchris said that Reliant is going to do an RTO cost benefit study for the SE.  I have not contacted Reliant.
+
+We may want to think about whether we continue to do our own or consider going in with Reliant.
+
+Looks like we need to make sure that this NERC / RTO policy dispute gets identified and recognized as what it is - discrimination.
+
+Jim
+
+The current Grid South/ARTO/MISO/SPP scheduling model moves only limited types of transactions to the RTO.  That is those schedules that are for "through" transactions.  If a schedule starts or stops (source/sink) within an existing control area - that control area retains the ability to approve/deny the tag (the bastards!).  Only if the control area is "in the middle" or an intermediary control area in the transaction path will they not have to approve the tags.  What then is the value of the RTO other than a tariff coordinator?  My view is that control areas should relinquish all tag approval rights AND OASIS approval rights to the RTO.  They will argue that the telemetry and analysis tools is not at the RTO to do this. So - why not?
+
+At a meeting Thursday to finalize the waiver for NERC approval, their arguments ran into a stumbling block.  Policy 3 requires that source and sink control areas must communicate directly to coordinate TLR.  Rather than seeking an exception to doing this - they all felt it best to maintain this responsibility at the source and sink control area and not assign it to the RTO Scheduling Agent.  With approvals and curtailments kept at the control area level, this jeopardizes independent judgment.
+
+Charles --
+
+If the RTO has the Interchange function, what else is needed for "virtual" consolidation?
+
+Jim
+
+Hello  SE RTO folks
+
+I know you all have a ton and half things going on - but I would like for you to look over the attached proposal that will be a waiver for existing control areas to assign certain control area functions over to a central RTO operator.  This waiver was originally intended for Grid South but since has expanded to include Alliance, SPP, MISO.  The purpose of the waiver is to allow for the continued existence of individual utility based control areas within an RTO AND to fulfill the FERC Order 2000 requirement that the RTO to implement Interchange Schedules.  This may become a direct conflict with our position for consolidation of control areas.
+
+If you don't read anything else, I advise you to at least read - Sec 2.2 Rationale - 5 brief paragraphs which outlines what the RTOs want to do.   
+
+Since I am chairman of the NERC Subcommittee that oversees Policy 3, Enron is associated with facilitating this process.  I want those working at the settlement conferences to be aware that this is coming.  Grid South's original intent was to change sections of Policy 3 to fit their new RTO structure.  I successfully argued against doing this on the basis that NERC policy should not prescribe the Grid South scheduling process and control area structure as reliability policy - hence the waiver.
+
+Charles Yeung
+713-853-0348
+ 
+>  RTO Scheduling Group,
+>
+> Attached is the latest draft of the RTO Scheduling Waiver sent to the
+> group by Paul Sorenson on Friday, August 24.  Please provide comments
+> to Gordon Scott by 12 noon EDT tomorrow on the document and any items
+> for the agenda.  I will combine the comments, including those from
+> NERC staff, and send the combined comments to the group for Thursday's
+> meeting.  An agenda will also be attached.  The meeting announcement
+> is attached.  If you plan to attend, and have not let me or Barbara
+> Bogenrief know, please do so.
+>
+> Thanks, Gordon.
+> 		 <<Waiver Request-08-24-2001 Draft 2 from Sorenson.doc>>
+>  <<RTO Scheduling Group Meeting Announcement August 30 Chicago.doc>>
+> 		
+ - Waiver Request-08-24-2001 Draft 2 from Sorenson.doc << File: Waiver Request-08-24-2001 Draft 2 from Sorenson.doc >> 
+ - RTO Scheduling Group Meeting Announcement August 30 Chicago.doc << File: RTO Scheduling Group Meeting Announcement August 30 Chicago.doc >> 
+
+Guillermo --
+
+I should sign the letter.  Also, we should be consistent on affiliates given EPMI and Enron Gas Mktg.  We are affiliates of a pipeline.  We offer competitive services on the affiliated pipelines.  Let's be consistent with our own business.
+
+When are you going to send the letter?
+
+Jim
+
+Attached is a first draft of comments to CAEM about the Disco of the future document to discuss in our 4pm meeting.
+The idea is to comment just the top 5 issues.
+Regards,
+Guillermo
+
+ << File: n-distco future.doc >> 
+
+Sarah --
+
+Do we need to replace Tom on the Reg Project list??
+
+Jim
+
+What did we do on this??
+
+Jim

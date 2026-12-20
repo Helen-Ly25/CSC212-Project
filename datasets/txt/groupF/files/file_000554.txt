@@ -1,0 +1,77 @@
+The above mentioned receipt meter is on the 215K (Sitara #152638) beginning
+the 21st day of January 2000. The actual flow date @ this meter began on
+January 1. Can you please show the start-date in Sitara as 1/1/2000?
+
+I don't know if this information is of any help but 12/99's business @ this
+meter was on the 215K as well.
+
+Thanks.
+
+-Jackie-
+3-9497
+
+I can't be there.
+
+Mary Weatherstone on 01/21/2000 04:05:04 PM
+The above meeting has been rescheduled for Tuesday, January 25th from 1:00 -
+4:00 in EB2601a.
+
+Please plan on attending. If you cannot attend, please let me know ASAP.
+
+Thanks,
+Mary
+
+Hey, punk!!
+
+Daren and Tonya
+My mother is going to pay us a visit 2/2 and 2/3. I would like to take those
+Spring Tx, 77379
+
+Please reply back with your home addresses. Also, if applicable, correct
+spelling of your better halves. Thanks.
+C.J.
+
+No problem.
+
+Kenneth Seaman 01/21/2000 10:02 AM
+
+5519 Clarkston
+days off so I can protect my wife.................
+
+Thanks
+
+I am not available at that time. I have 2 meetings already scheduled for
+that time/day.
+
+Daren
+
+So sorry....
+
+I do not know who exactly to send this email to....
+
+I do not know whose HPL nom files these are. Whoever was trying to send noms
+to HPL between 4:16pm and 5pm on Thursday 1/20/2000, your noms did not get
+uploaded into POPS. Please re-send if you have not already.
+
+The production unix machine we process the edi noms on ran out of space.
+When the machine runs out of space, it pages me, but unfortunately no data
+can be saved in the edi files.
+
+I was trying to free up space and after I was done (like 1 hour later, ie.
+6pm), did I notice that these nom files had zero data in them. Because they
+have zero data in them, I do not know what gas dates or contracts were
+suppose to be in the file which is why I do not know if these are ECT, HPLR,
+HPLC.
+
+We are suppose to get a bigger unix box installed the weekend of 2/5/2000.
+This running our of space has only happened twice in the past year that I
+remember and that it affected the edi processes in some way on those
+occasions.
+
+Call me if you think these files are yours and you need some help in knowing
+how to re-send.
+
+-rw-r--r-- 1 unifyedi aws 0 Jan 20 17:00
+enom.HPL.20000120161901866
+-rw-r--r-- 1 unifyedi aws 0 Jan 20 16:59
+enom.HPL.20000120161758770

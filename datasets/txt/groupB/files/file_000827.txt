@@ -1,100 +1,75 @@
-Chart =3D http://quote.yahoo.com/q?s=3DWAVO&d=3D3m
-********************************************
+Gareth:  My comments are generally directed toward the Schedule to the ISDA 
+Master Agreement between the Trust and UBS.  Please note that UBS is aware of 
+the 12/9/97 master executed between Swiss Bank Corporation and ENA (as it was 
+attached to the original fax).  The confirms are pretty straightforward.
 
-See Disclaimer in Section One.
+(1)  Is the Trust an eligible swap participant?
+(2)  The Schedule is missing some "standard" Enron type provisions (which 
+were in the Swiss Bank master).  These include:
+ limitation of liability
+ confidentiality
+ setoff  
+ isn't the Trust an Enron affiliate?  this could impact our approach.
+(3)  Enron does not agree to the ISDA standard jurisdiction language (which 
+is non-exclusive jurisdiction of the courts of NY state and the federal court 
+in Manhattan; waiver of all objections).  Enron's preference is arbitration.  
+With GC consent, we agree to other provisions (e.g., specifice courts, waiver 
+of jury trial, so specific court and no waiver of objections, etc.).  In the 
+Swiss Bank master, we agreed to NY law, neither party waived any objections 
+to venue/forum, and parties could sue anywhere.
+(4)  Is this master to be limited to this transaction only?  If the Trust 
+intends to use this agreement for future currency, rate, or other 
+transactions, we need to consider the impact of caving on our usual terms.  
+What eventually happens to the Trust?
 
-****************************
+Also, Rod Nelson in credit is currently reviewing Enron exposure to UBS.
+Call if you need anything else.  Sara
 
-Please respond to xtrials@optioninvestor.com
+I spoke with Kevin Zemp this morning and he will e-mail docs to me for 
+review.  I'll keep you posted.  Sara
 
-The Option Investor Newsletter              1-17-98
-Sunday                   2  of  7
+Susan:  would you please contact this party to see if they have comments?  
+Jennifer says they are ready to sign.  We are having a guaranty problem and 
+that's why this party has come up.  Please let Souad know what the response 
+is.  Thanks.  Sara
 
-*****************************************************
-Coming Events
-*****************************************************
-Monday:
+Marty:  I'll call you after lunch.  Thanks.  Sara
 
-Nothing
+	Marty_Oelmann@cargill.com
+	05/26/2000 11:39 AM
+		 
+     Sara,
+     I've been calling both your number and Kay Ellis' number and have not
+     gotten answers or voicemail recordings.  I would like to speak to you
+     to resolve the outstanding Set-off issue as soon as possible.  I will
+     be in the office for the rest of the day today but will be out next
+     Tuesday and Wednesday, returning Thursday, June 1st.  I hope we can
+     get together today.
 
-Tuesday:
+     I look forward to hearing from you and I will keep trying as well.
+     Regards,
+     Marty Oelmann
 
-LJR Redbook       1/16     Forecast:  --     Previous:  2.1%
-BTM/Schroeders    1/16     Forecast:  --     Previous:  0.2%
-API Oil Stocks    1/16     Forecast:  --     Previous: 321.6M
+Jarrod:  It's attached. Insert the fallback and it sounds like we delete the 
+Credit etc.
 
-Wednesday:
+WHAT IS THIS ALL ABOUT?  HAVE YOU SPOKEN WITH THIS GUY?   Sara
+	Tim McKone@ENRON
+	05/26/2000 02:48 PM
+		 
+Hello my Esteemed Doctors,
 
-Building Permits   Dec     Forecast:  --     Previous: 1.651M
-Housing Starts     Dec     Forecast:  1.7M   Previous: 1.649M
+I am in Rodney Malcolm's Commercial Transaction Group focusing on selling 
+energy outsourcing relationships to industrial consumers. 
+Based on the list of executed master agreements that was provided to us 
+recently, many of our targeted industrial customers have not signed our 
+master swap agreement. 
 
-Thursday:
-
-Jobless Claims    1/16     Forecast: 325k    Previous: 352K
-International Trade Nov    Forecast: -$14.0b Previous: -14.2b
-Philadelphia FedIdx 1/11   Forecast:  --     Previous: -3.8
-
-Friday:
-
-None
-
-************************************************************
-OIN Spotlight: Naked-Puts...
-************************************************************
-
-Another successful segment of the OIN newsletter is the weekly
-"Naked Puts" list. This strategy offers an attractive method of
-generating small profits on portfolio collateral. A premium is
-received for the obligation to buy the underlying security at a
-specific price. A successful outcome is achieved if the stock
-remains above the sold strike at expiration. It is also one of
-the best ways to achieve a technically correct entry position
-for owning a stock. This section consistently produces 5%-10%
-monthly returns with a high probability of success. Those of
-you with large stock portfolios should consider this strategy
-for generating extra monthly income.
-
-**** See section five for naked puts ****
-
-*****************************************************
-Last weeks change for this weeks picks:
-*****************************************************
-Index    Last    Week
-Dow      9341 -302.77
-Nasdq    2348    3.79
-$OEX      616  -19.56
-$SPX     1243  -31.83
-$RUT      427   -4.18
-$TRAN    3149 -211.75
-$VIX    29.75
-
-Stock   Price   Week
-
-ASND    86.19   14.75 Dropped..play over with LU buyout.
-TLAB    85.94   11.63 One week til earnings
-SUNW   100.44    9.57 Earnings are on Thursday/ Split candidate
-MU      71.31    7.68 Momentum play
-ETH     48.94    6.94 Strong momentum after beating estimates
-EMC    100.06    6.49 Split Candidate for the 26th
-PRIA    34.50    4.87 Recent upgrades
-ATI     83.38    4.37 Bought by VOD for $97 a share
-CHKPF   51.25    4.37 Earnings surprise expected on the 21st
-NOK/A  138.63    3.63 Split Candidate
-QCOM    63.88    3.63 Wait until after the earnings report!
-DIS     35.75    3.32 Time for a recovery
-COF    130.44    3.13 Strong earnings expected Tuesday, Split?
-XIRC    39.75    1.37 Large surprise expected on the 21st
-DELL    78.94    1.19 Four weeks til earnings
-CCU     60.44    0.69 Radio Internet?
-MYG     64.25    0.25 Unstoppable machine, making acquisitions
-WCOM    75.06    0.06 Done consolidating?
-AOL    146.50    0.00 Eight days to earnings/ Split candidate
-MSFT   149.75   -0.12 Split Candidate for Tuesday!
-T       84.25   -0.82 We want cable modems!
-JBL     73.88   -1.01 Profit-taking
-FTL     16.50   -1.81 Still a takeover play
-LXK     98.06   -2.51 Consistent earnings surprises
-LU     110.25   -5.00 Earnings on the 21st.
-CSCO   101.69   -5.00 Overreaction is over
-UTX    109.50   -5.00 Earnings on Thursday
-YHOO   317.00  -26.63 Three weeks left before the split
+In preparation for our transacting with these customers, would you send me as 
+soon as possible a copy of our Master Swap Agreement language, a copy of the 
+more intermediate "Omnibus" Short form Swap agreement, and a copy of the one 
+or two page confirmation agreement.  I will forward to my group so that they 
+can become more familiar with the language, and I will also accumulate the 
+industrial customers that we are closest to closing deals.  I will then 
+forward the names of those customers to you so that we can get these 
+documents to the customers in advance of the deals.

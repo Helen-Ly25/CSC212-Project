@@ -1,74 +1,75 @@
-Good Afternoon FSP users,
+Jay,
+I hope you had a good Holiday Season.  Hopefully 2002 will be better than 2001!  I believe that this year the limit has been raised on the Education IRA's.  Is this true?  If so, I would like to contribute more than the $500 that it has been.  Please let me know.  Thanks.
+DG
 
-We have just finished a comprehensive FSP rebuild & testing phase for the next release of FSP.  The rebuild should address all the issues raised in the previous go-live as well as some additional capabilities for robustness.  Please note that we have already executed several hundred different test case scenarios & performed some stress testing using data before the Enron collapse.
+they need to cheat better
 
-What we need now is help from you to continue to identify enhancements and/or bugs with FSP so that we can go-live with FSP once the new company starts trading.  Susan Amador will be available to help in any testing.  You should probably also coordinate with her when you are about to start testing so that our continuing testing doesn't interfere with your testing.  PWRTESTN & PWRTESTP should be all setup for your use.
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
 
-Here are some of the bug fixes & enhancements we have rolled-out with this latest release:
-1.  Bid Curve - Ability to bid on zero volumes (for import, export, and wheels)
-2.  Rebuild of all FSP application utilizing Direct Oracle Access components for faster database access & higher reliability.
-3.  Bug Fixes on database commits to eliminate database "deadlocks".
-4.  New aggregation scout to "stream-line" the template writing process & improve template writing performance.
-5.  SQL tuned "Hour Ahead" template writing.  Confirmed performance of 1min 30 seconds on heavy transaction volume days.
-6.  And many other small previously unidentified bugs.
+ 
 
-We are very excited about this newest release and are looking forward to your feedback over the next couple of days.  Susan will probably be your best contact but please feel free to contact me at anytime.
+> Click on the following link:
+>
+>
+> http://www.chilliman.com/beer_labels_frame.htm
+>
+> __________________________________________________
+> Do You Yahoo!?
+> Great stuff seeking new owners in Yahoo! Auctions!
+> http://auctions.yahoo.com
+>
 
-Thanks,  David Poston
-# 713-345-7834
+ 
+ 
+Ya'll have a Merry Christmas!
+Karen
 
-The FERC "Westwide" order issued at approximately 8 p.m. EDT Tuesday and pe=
-r the order is effective begining 6/20/01.  It is available at http://www.f=
-erc.gov/electric/bulkpower.htm.
+Note: forwarded message attached.
 
-A few hard copies are at my desk in Portland.
+__________________________________________________
+Do You Yahoo!?
+Check out Yahoo! Shopping and Yahoo! Auctions for all of
+your unique holiday gifts! Buy at http://shopping.yahoo.com
+or bid at http://auctions.yahoo.com
 
-Heather,
-I spoke with Chris and he is on board with the annuity of $18750 from ST-CALI to ST-WHOURLY.
-Thanks for the help with this.
+Since Chris Simms will not be entering the NFL draft, he's exploring other 
+career options:
 
-Bill
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp.
 
-Actually Amy, I will not be able to attend on the 5th.
-Is there an alternate date?
+These are the three that came to mind.  I had trouble with my email from home.  Let me know what else I need to do.
 
-Grace is trying to finalize numbers for the above meeting on Thursday, July 5.  Can you please let me know as soon as possible if you will be able to attend?
+Thanks
 
-Thanks!
-Amy
+DG
 
-Easy there...
-Everything will be okay...
+I managed all back office issues of an asset management deal with Brooklyn Union Gas Company.  It was a two year deal in which Enron was assigned all of the utilities' assets (supply contracts, transportation contracts, and storage contracts) and then became responsible for providing 100% of the gas requirements of BUG.  I was involved in the negotiations to sign the deal, mostly working with the supply group of BUG doing due diligence on their contracts.  I created a complex invoice model and worked with our trading group, our logistics group, our risk management group, and gas accounting group.  In addition, I made monthly trips to New York to manage the customer and take care of any issues.  It was a $24MM/Year deal.  I was the point person on this deal and worked on it for a year and a half before handing it off to someone else when I moved to risk.
 
-I will be unable to attend. I'm forecasting a bad mood hitting at about 4:15 on July 9.
+I was involved in another asset management deal with Peoples Gas Company in Chicago.  I also did due diligence work and was involved in negotiations on the deal.  I also created invoice models.  I did not do the day to day work because I was on my way to risk management.  We started a joint venture with Peoples in Chicago.  I set up the risk management department and managed all mid and back office issues of the joint venture.  I managed two book administrators who worked in the Chicago office and made monthly visits to address any issues.  This office made $12MM in its first year and we had no issues from a risk management or accounting perspective.
 
-There will be a Real-Time Group Meeting on July 9th at 4:30.  We will be discussing new Ferc Rules, Dispute Management, Group Changes and Cuts.
-Please let me know immediately if you will be unable to attend.
+I took over managing the West desk in risk when there was a $10MM flash to actual variance in the region.  Flash to actual is the difference between the reported P&L and the GL.  Within 3 months I had identified the variances and cleared them.  On a going forward basis I kept the variance at zero.  I identified problems in scheduling that were causing these variances and took proactive steps to fix the problem.  After managing the desk for 6 months, I was able to have everyone cross trained on other books.  This resulted in me being able to reduce the staff by one, saving the company approx $100K/Year.
 
-Thank you,
+This is fuckin great!!
+Received: from mr1.ash.ops.us.uu.net	([198.5.241.86])	by psiusa.com; Thu, 13 Dec 2001 21:03:39 -0600
+Received: from hotmail.com by mr1.ash.ops.us.uu.net with ESMTP 	(peer crosschecked as: f200.law10.hotmail.com [64.4.15.200])	id QQltcs09353;	Wed, 12 Dec 2001 18:33:15 GMT
+Received: from mail pickup service by hotmail.com with Microsoft SMTPSVC;	 Wed, 12 Dec 2001 10:33:20 -0800
+Received: from 209.205.178.35 by lw10fd.law10.hotmail.msn.com with HTTP;	Wed, 12 Dec 2001 18:33:20 GMT
+X-Originating-IP: [209.205.178.35]
 
-Bill
+ - Part.000 
+ - Part.001 
+ - Part.002 
+ - priceless3.jpg 
 
-There will be a Real-Time Group Meeting on July 9th at 4:30.  We will be discussing new Ferc Rules, Dispute Management, Group Changes and Cuts.
-Please let me know immediately if you will be unable to attend.
+What was that game Christopher mentioned  he would like...something like NFL baseball or basketball??? for  Playstation?  Anyway I need a few more gift ideas for him...something he  will use.  I have all of Carley's stuff.
+See you sometimes next weeK?   MOM
 
-Thank you,
+ 
+In case you haven't already seen it, here's the PowerPoint deck that Ken Lay used in his address to the creditors' committee formation meeting today.  Nothing earth-shattering in here, but there are a few interesting slides, especially 16 and 17.  
 
-Bill
+Patrick
 
-Sure.
+ 
 
-B
-
-Grace is trying to finalize numbers for the above meeting on Thursday, July 5.  Can you please let me know as soon as possible if you will be able to attend?
-
-Thanks!
-Amy
-
-Nikki,
-
-Thanks for the note and I hope your doing well.  You're right, sometimes introductions sound more like the presentation of a resume than a letter...but I think you pulled it off.
-
-I was able to close on my condo last weekend.  It was a tremendous pain with a bit of the last minute run-around, but I finally got moved in on Friday night.  I don't know about my neighbors yet as I am the only one moved in on my floor so far.  The seller is still finishing the renovation of the place...they are converting it from an old hotel.  My condo is about 8 blocks from my office downtown, so it was great to roll out of bed this morning and be able to walk to work. 
-
-Like you, I am not sure what Brendan might have told you about me...so here goes.  I was born on the east coast (Connecticut), moved around for a while, and eventually was towed out to southwest Washington by my parents.  I went to highschool in Kelso (this is where I met and then graduated with Brendan).  Then went to college at University of Washington in Seattle.  College was good, if a bit long.  I received a degree in Metallurgical engineering and worked as an engineer in Portland for a year doing failure and corrosion analysis (whoa!).  A bit less than 2 years ago I started working with Enron as a trader, trading hourly electricity in the West.  I started out on shift, but now manage the group and get to work a more normal schedule (usually 10-12 hours a day) during the week.  I enjoy the job a ton, the market changes nearly every day and it beats the hell out of staring at a scanning electron microscope for 4 hours at a pop.
+These are the three that came to mind.  I had trouble with my email from home.  Let me know what else I need to do.

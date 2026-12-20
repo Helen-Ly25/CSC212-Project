@@ -1,75 +1,75 @@
-Thanks in advance for your assistance,
+Thanks,
 
-Tani  
+Kay
 
-Shijie Deng <deng@isye.gatech.edu> on 10/16/2000 11:00:46 AM
-Hi,
+oh boy  
 
-Details of our session info. at the INFORMS conference can be found at the
-following link.  It'll be in the afternoon of 11/6 (Monday).
+fyi
+Taffy Milligan@ECT
+04/05/2001 02:22 PM
+Attached are the following updated phone lists:
+ 1) Title/Alpha
+ 2) Alpha
 
-http://www.informs.org/Conf/SanAntonio2000//TALKS/MD29.html
-
-Since we have 5 speakers, I expect each of us will have no more than 20
-minutes to present.  Please keep that in mind and e-mail me if you have
-any questions.  Please also inform me if there will be any changes.  Look
-forward to seeing you all in San Antonio.
+Please let me know if you have any corrections.
 
 Best regards,
+Taffy Milligan
 
-Shijie
-
-Shi-Jie Deng
-Assistant Professor
-School of ISyE
-Georgia Institute of Technology
-
-Office Phone: (404) 894-6519
-E-mail:       deng@isye.gatech.edu
-Home page:    http://www.isye.gatech.edu/~deng
+ <<RED.Letter Agmt Enron Turbines Delta Power.DOC>>  <<Letter Agmt Enron
+Turbines Delta Power.DOC>>
 
 Gentlemen:
 
-We have had favorable responses regarding the use of our Volatility
-Reduction Method (Roger, I've attached a copy of our article in case you
-hadn't seen it).  However, there continued to be a quibble about how to
-create the set of data points that would be inputs into the testing process.
+We have enclosed what we hope is the final draft of the letter agreement
+between ENA and PPL, marked to reflect revisions from the prior draft dated
+April 3, 2001.  In the event these revisions are acceptable, we have also
+enclosed a clean copy for execution.  We would recommend execution in
+duplicate in order that each party may retain an original. Thank you.
 
-Last week the consulting arm of a "Big Five" accounting firm indicated that
-the following method proposed by us would be acceptable.  We believe this
-method overcomes the statistical problems that arise from using interest
-rate differences from overlapping ("rolling") quarters.
+Carolyn M. Campbell
+King & Spalding
+713-276-7307 (phone)
+713-751-3280 (fax)
+ccampbell@kslaw.com
 
-Method:
+Enclosures: 133641vR12/11
+  133641v12
 
-1)Calculate daily yield curve changes expressed as ratios, using historical
-rates from the most recent, say, two years. (Note: no overlap).  This
-results in a set of around 494 vectors of ratios (approximately 247 trading
-days per
-year).
+                    Confidentiality Notice
+This message is being sent by or on behalf of a lawyer.  It is intended 
+exclusively for the individual or entity to which it is addressed.  This 
+communication may contain information that is proprietary, privileged or 
+confidential or otherwise legally exempt from disclosure.  If you are not the 
+named addressee, you are not authorized to read, print, retain, copy or 
+disseminate this message or any part of it.  If you have received this 
+message in error, please notify the sender immediately by e-mail and delete 
+all copies of the message.
 
-Example:
-If the first three yield curves in the historical set look like this:
-19980801   6.5  6.6  6.7  .........  7.2
-19980802   6.3  6.3  6.6  .........  6.9
-19980803   6.6  6.8  6.9  .........  7.1
+ - RED.Letter Agmt Enron Turbines Delta Power.DOC
+ - Letter Agmt Enron Turbines Delta Power.DOC
 
-Then the change from 8/1/98 to 8/2/98 is:
-6.3/6.5   6.3/6.6   6.6/6.7 .......... 6.9/7.1
+It may be closer to 630.  Is this still ok?  I'll call first, of course.
 
-And the change from 8/2/98 to 8/3/98 is:
-6.6/6.3  6.8/6.3  6.9/6.6  ......... 7.1/6.9
+Mitch,
 
-2)Randomly select 62 of these "ratio" vectors (approx. 62 trading days in a
-quarter).
+Has the letter gone out?  
 
-3)Multiply these ratio vectors together to get a single vector (ie, the 62
-6mo ratios are multiplied together, the 62 1yr ratios are multiplied
-togeter, etc.).  The result represents a single quarterly yield curve
-transformation.  Apply it to "today's" yield curve.  The resulting yield
-curve represents one simulated quarterly change in interest rates
+Kay
 
-4)Repeat steps 2 and 3 until an adequate number of yield curves are
-generated, say 100.
+If this letter has not yet gone out, we should include the kitchen sink of 
+perceived problems. I agree that the letter should be short, but lets 
+eliminate their argument that we did not give complete notice.
 
-5) Proceed with testing process.
+	Kay Mann@ENRON
+	07/13/2000 12:13 PM
+		 
+Mitch,
+
+Here's a first draft.  Please suggest any additional complaints/shortfalls 
+which we need to raise.  It is better to be all inclusive than leave 
+something out.
+
+Richard, any ideas or comments?
+
+Kay

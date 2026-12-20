@@ -1,75 +1,75 @@
-Tana Jones, Houston Legal
+Fred
 
-	Matthew Allan
-	11/09/2000 06:43 AM
-		
-Hi Yumi,
+Daren J Farmer
+06/06/2000 10:32 AM
+Apply deal 269123 to contract 012-27049-201. 
 
-Yes I realise the entities are going to be different if this turns out to be 
-a ENA ISDA but the by already having an ISDA with the counterparty we can 
-quicken the negotiation process, i.e. 'mirroring' the contract as you say, 
-and having the correct entities in place. Thats what I am proposing we do. 
-This is something we'll need to work with Martin on.
+D
 
-Thanks
+Fred Boas
+06/05/2000 03:50 PM
+Stephanie:
 
-Matthew
+Meter 6757 is done, redraft your invoice for both months and let me know if 
+this meter is still an issue.
 
-Yumi Takei
-09/11/2000 12:38
-Hi Matt,
+Meter 5192.  I never heard back from Aimee on which Transport contract to 
+attach the deal 269123 to so for the months in question the gas is still 
+allocated to the Strangers Gas contract.  Aimee is out on vacation until 
+mid-June so I put in a call to Daren Farmer to find out which Transport 
+contract I should attach the deal 269123 to.
 
-I believe we may need to set up a new ISDA since ECTRIC is a different entity 
-than ENA.  In the past we have mirrored an existing ENA ISDA in order to 
-create one between the CP and ECTRIC.  However, I'll wait to turn in any 
-requests until I hear what we already have with Koch.
+When I find out which transport contract to use I will set up the accounting 
+arrangements and then get Robert Lloyd to put the contract in POPS and 
+reallocate.
 
-Thank you,
-Yumi
+Fred
 
    
 	
 	
 
-Hi Anthony,
-
-Can you do me a favour and take a look into this ISDA. The traders in our 
-Oslo office have done a weather deal with Koch Energy Trading Inc.  The 
-counterparty mentioned they had an ISDA in place with ECTRIC. We are trading 
-as ECTRIC.   But maybe the CP was confused and thought it was ECTRIC instead 
-of ENA.
-
-The trader here said she plans to do many more future trades with Koch, and 
-has been asking if we can amend the ENA ISDA to cover Oslo.
-
-If you can just confirm what you've got, whats covered etc and if possible 
-send through a copy and I can liaise with Oslo and our legal dept to get them 
-covered.
-
-Thanks
-
-Matthew
-830 36840
-
-	Enron Europe
 	
 
-Matt,
+Hey Fred,
+I have the deal numbers for you for Duke Energy.  Could you please let me 
+know when you have allocated the gas to these meters.
+I am also forwarding other emails about these two deals for your records.  If 
+you have any questions, please give me a call.
+Thanks, Stephanie
+  
+meter # 0986757 deal # 266962     4/1/99 - 4/30/99    and   5/1/99 - 5/31/99
+meter # 0985192 deal # 269123     5/1/99 - 5/31/99    and   7/1/99 - 7/31/99
 
-I spoke to Matthew Dawson, and he said there is an old ISDA out there, with 
-an effective & contract date of 23 May 1994 with ECT.
-It was apparently negotiated in Houston, and the contact there is Tana Jones.
+Fred  & Stephanie-  Meter 6757 has been reallocated.
 
-There is no copy here in London, but Matt said he would ask Tana, if we could 
-see one.
+Stephanie - What price does Duke show we owe them for the months in question?
 
-Regards
-Stephen  (Ext:34716)
+Fred Boas
+05/11/2000 03:18 PM
+Aimee:
+Please put the ENA 201 contract at this meter for April and May of 1999 with 
+the Track ID 117848 and reallocate the meter for both months.  After this is 
+done please let Stephanie and I know so that she can redraft her invoice the 
+next day after POPS bridges to MOPS.  Also with respect to the second issue 
+where Daren is asking for the price, Stephanie may be able to help you with 
+this because she has a copy of Duke's invoice.
 
-   
-	
-	
+Stephanie:
+The Crow O'Conner meter is essentially fixed.  When Aimee reallocates you 
+will have to wait until the next day to redraft your invoice.  When Aimee 
+gets back with us please redraft the invoice the next day and let me know if 
+this issue is resolved.
 
-Steve,
+Fred
 
-Do we have anything out there for this....should be an ISDA.
+Daren J Farmer
+05/11/2000 02:14 PM
+I have created deal 266962 for the volumes at mtr 6757.
+
+What price is Duke reporting for the mtr 5192 volumes?  The only activity 
+we've had out there is payback with Koch.
+
+D
+
+   Aimee Lannou                05/09/2000 03:30 PM

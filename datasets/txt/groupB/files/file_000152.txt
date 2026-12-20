@@ -1,111 +1,74 @@
-See you soon.
+required to calculate ATC values.
 
-How are things in your world ?
+?
 
-Pretty strange to be starting in a new group at such an uncertain time.
+Because of these circumstances, Powerworld Corporation was approached by th=
+e
 
-I like my group.
+Bonneville Power Administration (BPA) to develop a new software product for
 
-Thanks
+their use in calculating ATC values.? The new ATC tool, integrated into the
 
-Anne
+Simulator OPF/ATC software product, was the culmination of this work.? This
 
-Darron,
+talk will cover the basic engineering requirements and mathematics that
 
-I am forwarding you 3 positions open at CMS Energy. Richard says that they are looking. I thought that you might know some EES people that were cut who were looking for jobs.  I know that you have been here for a while.  Let me know what you think.
+governed the development of the ATC tool.? The concept of Linear ATC
 
-	1. gulf coast wholesale gas originator to create structured long term deals with LDCs, large industrials and municipals off the interstate pipes 
-	2. Retail commercial / industrial power marketing manager/director to lead the charge into the Michigan and possibly other profitable retail electric 		markets
-	3. Retail power analyst to assess tariffs and cost/risk models ro support retail power sales 
+analysis will be introduced, along with the underlying mathematics of Linea=
+r
 
-Carole C. Frank
-Enron Net Works
+ATC analysis including
 
-713.345.3960 work
-713.446.9307 cell
+?
 
-No, I don't.  Thanks for the note.
+*? Power Transfer Distribution Factors (PTDFs)
 
-DG
+*? Line Outage and Closure Distribution Factors (LODFs/LCDFs)
 
- 
-Kristi told me a little about your  situation yesterday when I dropped off some poinsettias, an early Christmas  present for her. Your staying says quite a bit about your abilities and the  inmpression you have made there. Always knew you would make a mark on this  world. Thinking of you.  MOM
- 
-do you know about  Anita?
+*? Outage Transfer Distribution Factors (OTDFs)
 
-[IMAGE] =09[IMAGE] =09
-=09     Thanks for your order, Darron Giron!  If you ordered several items =
-to be delivered to the same address, we might send them separately to ensur=
-e quicker service. But don't worry: you won't be charged any extra shipping=
- fees.  Thanks again for shopping with us.  Amazon.com Customer Service    =
-Manage Your Account:      Did you know you can view and edit your orders on=
-line? Click Your Account  to:   Access "Where's My Stuff?"  Combine orders =
- Change payment options  Change shipping address  Cancel unshipped items Ch=
-ange gift messaging   Do much more...          Purchasing Information:    Y=
-our purchase reads as follows:  E-mail Address:  dgiron@enron.com     Items=
-:     $    51.96  Shipping & Handling:              $     5.48     ------ T=
-otal Before Tax:   $    57.44  Estimated Tax*:   $     0.00     ------ Purc=
-hase Total:    $    57.44  * See tax and seller information for Order #103-=
-4154813-2144622 .         Order Summary:  Order #1:(Order #103-4154813-2144=
-622 )   Darron Giron 14343 Millstone Estates Ln.  Cypress, TX 77429  United=
- States  Shipping Method: Standard Shipping Shipping Preference: Ship when =
-all items are available.      [IMAGE] 1  "Harry Potter and the Chamber of S=
-ecrets (Book 2)" J. K. Rowling; Hardcover; @ $11.97 each  Usually available=
- in 24 hours  [IMAGE] 1  "Star Wars Episode 1:  Jedi Power Battles" Video G=
-ame; @ $39.99 each  Usually available in 24 hours     You can make changes =
-to any unshipped orders in Your Account . If you've explored the links on t=
-hat page but still have a question, please visit our online Help Department=
- .  Please note: This e-mail was sent from a notification-only address that=
- cannot accept incoming e-mail.  Please do not reply to this message.   Tha=
-nks again for shopping with us.   Amazon.com  Earth's Biggest Selection   [=
-IMAGE] Prefer not to receive HTML mail? Click here    =09
+?
 
->
-> > I don't suppose you've ever run in to any of these people...
-> >
-> > IDIOTS IN SERVICE:
-> >
-> >
-> >
-> > This week, all our office phones went dead and I had to contact the
-> > telephone repair people. They promised to be out between 8:00 a.m. and
-> 7:00
-> > p.m. When I asked if they could give me a smaller time window, the
-> pleasant
-> > gentleman asked, "Would
-> > you like us to call you before we come?" I replied that I didn't see how
-> he
-> > would be able to do that, since our phones weren't working. He also
-> > requested that we report future outages by e-mail. (Does YOUR e-mail
-work
-> > without a telephone line?)
-> >
-> >
-> >
-> > IDIOTS AT WORK:
-> >
-> >
-> >
-> > I was signing the receipt for my credit card purchase when the clerk
-> > noticed I had never signed my name on the back of the credit card. She
-> > informed me that she could not complete the transaction unless the card
-> was
-> > signed. When I asked why,
-> > she explained that it was necessary to compare the signature I had just
-> > signed on the receipt. So I signed the credit card in front of her.  She
-> > carefully compared the signature to the one I had just signed on the
-> > receipt. As luck would have it, they matched.
-> >
-> >
-> >
-> > IDIOTS IN THE NEIGHBORHOOD:
-> >
-> >
-> >
-> > I live in a semi-rural area. We recently had a new neighbor call the
-> local
-> > township administrative office to request the removal of the Deer
-> Crossing
-> > sign on our road. The reason: too many deer were being hit by cars and
-he
-> > didn't want them to cross there anymore.
+Attention will be paid to demonstrating the accuracy of Linear ATC on large
+
+systems as well as demonstrating what Linear ATC does not model.? Examples
+
+will be shown on both small and large-scale systems using Simulator OPF/ATC=
+.
+
+?
+
+Other special topics integrated into PowerWorld Simulator OPF/ATC will also
+
+be discussed such as (1) the inclusion of phase-shifting transformers
+
+directly in linear analysis, and (2) the iteration of linear ATC for use in
+
+modeling controller changes.
+
+?
+
+?
+
+Instructions for Audio Connection
+
+?
+
+Dail in #:??? (505) 242-2420? you will then be prompted to enter the
+
+participant code.? At that time punch in the number below.
+
+?
+
+Participant code:?? 193953
+
+?
+
+?
+
+IP Address for Netmeeting
+
+?
+
+Read the instructions to down load and install Netmeeting.? At about 12.50

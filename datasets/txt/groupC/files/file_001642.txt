@@ -1,76 +1,76 @@
-I believe it is best for us  to move to replace the Deemed ISDA Agreement. 
-This will provide a cleaner contractual basis for EnronOnline trades. We 
-should be able to settle a  ISDA  Master Agreement quite swiftly  using the 
-existing commmercial terms in the Deemed ISDA. If you are concur with this 
-course of action we will forward to you tomorrow  a Schedule  for  review.  
-In respect of Section 4(b) of the ETA we would be agreeable to add the 
-following at its end:  "unless such access, entry, omission or action arises 
-from acts or omissions of Enron and its directors, officers, employees, 
-agents or contractors.''      
+27 April - ABN Amro Futures has created a new management structure for its
+combined European operations, following the integration of its offices in
+London and Paris
 
-David Minns
-04/11/2000 03:01 PM
-Peggy my apologies for not replying sooner but I was overseas.  Let me 
-respond to the points you raised.
+26 April - Weather Risk Advisory, the Cambridge, UK-based weather
+derivatives software and consulting service, has launched its new weather
+derivatives pricing tool, WeatherValue
 
-Deemed ISDA Agreement- We would be most happy to provide a letter that you 
-could aknowledge that the Deemed ISDA Agreement is a master agreement for the 
-purposes of the ETA. I would prefer not to make a formal amendment as this 
-may exclude a subsequent Master Agreement from applying.
-Enron Australia Finance Pty Ltd. is the Enron counterparty for all Australian 
-power trades. If that is your preference then access can be limited to only 
-those products. You could write to us stating this is your position. However, 
-we have found that counterparties have not found this necessary. Your 
-EnronOnline Master User will set access levels for your individual traders. 
-Many counterparties appoint a person from their Controls group (not a Trader) 
-as their Master User.   This gives them the flexibility to broaden/ reduce 
-access themselves.
-Excluding "consequential loss" in this circumstance is quite broad but if we 
-could work through some scenarios hopefully we could find some words to 
-accomodate your concerns.
-When we last spoke you mentioned the concern here was the possibility that  
-the password may be disclosed from other than a UE source ie Enron. I have 
-talked this issue through with our systems people as to the nature of this 
-exposure. What happens is that the password which is issued to a user is 
-immediately changed after it is received from Enron. Hence the source of the 
-password must be the relevant counterparty. Whether improper use is a result 
-of the counterparty's negilence or some other cause such as an unauthorised 
-use or disclosure by one of its personnel is not relevant. What is of concern 
-that the loss would have resulted from or arose out of a Counterparty's 
-"access to or utilisation of the Website".    
+26 April - UK regulator the Financial Services Authority (FSA) has
+launched a review of its best execution rules. This could lead to policy
+changes designed to ensure firms obtain the best price for customers when
+buying or selling financial contracts, including derivatives
 
-Perhaps you would give me a call so we may discuss any outstanding points.
+25 April - Global professional services firm PricewaterhouseCoopers has
+teamed up with risk analytic provider NetRisk to offer what the firms hope
+will become the pre-eminent third-party operational risk management
+software provider to financial institutions
 
-David Minns
-Senior Legal Counsel
-Phone 612 9229 2310
-Fax  612 9229 2350               
+25 April - The Bank for International Settlements has published the
+results of its first global survey on stress testing at major financial
+institutions, reflecting the efforts of regulators to learn more about the
+role of stress testing in risk management
 
-David
+25 April - Bear Hunter Specialists, a joint venture between US investment
+bank Bear Stearns and Hunter Partners, has completed its purchase of the
+specialist rights of Wagner Stott Mercator
 
-Further to our conversation this week regarding our outstanding issues in
-the Electronic Trading Agreement, UE suggests the following way foreward.
+24 April - There is still a significant lack of public disclosure from
+banks participating in the derivatives markets, said the Bank for
+International Settlements (BIS) in a new report conducted on behalf of the
+Basel Committee on Banking Supervision
 
-Enron sends a letter to UE to be countersigned.  This letter covers the
-following:
+24 April - The value of non-performing loans held by Japanese financial
+institutions is ?151.1 trillion ($1.25 trillion), representing about 30%
+of gross domestic product and 28% of total loans, according to the latest
+figures released by the Democratic Party of Japan
 
-* it is a variation to the ETA;
-* all Transactions entered through EnronOnline will be covered by the
-Deemed ISDA Master Agreement signed between UE and Enron Australia Finance
-and dated 8th Feb 1999;
-* Transactions at this stage will only be between UE and Enron
-Australia Finance;
-* amend clause 4(b) to exclude indemnification against consequential
-loss;
-* amend clause 4(b)(ii) of the ETA to remove the wording "whether or
-not Counterparty has authorized such access" and provide appropriate
-replacement wording that ensures UE is only liable where access is obtained
-through UE's negligence.
+23 April - Sovereign Bancorp, the parent company of Sovereign Bank, has
+created a new finance function called the office of the chief financial
+officer (OCFO) that will be led by James Hogan, who becomes chief
+financial officer
 
-Please let me know if Enron would agree to this.
+23 April - GFInet's online FX options broking system is likely to be
+postponed until May, due to delays in connecting clients to the system,
+the firm said
 
-Regards
-Peggy
+To read more now, click http://www.risknews.net
 
-Sara and Mary:
-Here are some dates in the next 2 weeks that work for me for lunch:
+*******************************************************************
+Book now for Risk Training, last spaces still available for ?
+"Forecasting, estimating and applying correlation for option pricing, risk
+management and portfolio optimisation"
+(London 14 & 15 May 2001 & New York 21 & 22 May 2001).
+
+The effective estimation of correlations between the price movements of
+different assets remains a key aspect of risk management. This course will
+focus on a range of topics, including:
+&#61623; Incorporating correlation into an effective hedging and risk
+management strategy
+&#61623; Optimal correlation estimation techniques
+&#61623; Modelling default correlation and understanding the impact on
+portfolio credit risk management
+For further information visit: http://www.risktraining.com/correlation
+
+===================================================================
+Technology and Exchanges - 27/4/2001
+===================================================================
+
+27 April - The US-based Options Industry Council, a non-profit
+organisation set up to provide investor education about equity options,
+and the Australian Stock Exchange, have formed an alliance to share
+educational resources and options industry research
+
+27 April - ?sterreichische Volksbanken, the central Austrian savings bank
+based in Vienna, has chosen New York-based Summit Systems' STP Operations
+software to replace its back-office system

@@ -1,76 +1,80 @@
-RANDY
+- EWEB Response to Enron Markup of ISDA Schedule 11-28-00.doc
 
-Not that I am aware of. I will check with our corporate Sec.     Becky?
+Attached is the latest listing of executed equity agreements.  We have a 
+separate listing for futures agreements but the brokers are different from 
+equity brokers.
 
-	"Tetrault, Charles D." <ctetrault@velaw.com>
-	09/02/2000 03:45 PM
+Dennis:
+
+Attached are two "templates" for power trades confirmed under an executed 
+ISDA Master Agreement, one is for a swap and the other for an option (cap or 
+floor).  Ignore the symbols and elections which are only to feed deal terms 
+into our confirmation system.  The specific terms of each trade (dates, 
+notional quantities, price indexes and pricing, etc.) would be inserted into 
+the format.  I hope this helps. Sara
+
+Thanks
+
+	Melissa Ann Murphy
+	11/29/2000 09:04 AM
 		 
-Has Enron Corp. been served with the Wright complaint yet?  EOG got theirs
-on August 25.
+Hi Sara, Joe Hunter said you were looking for some power templates.  Let me 
+know if you want to see examples of deals where all of the information is 
+filled in.
 
-If served, we need to join the joint motion for an extension of time
-(through October 23) by mid day Tuesday.
+Thanks!
+Melissa
+3-1886
 
-Charles D. Tetrault
-Vinson & Elkins L.L.P.
-1455 Pennsylvania Ave. N. W.
-Washington, D.C. 20004
-ctetrault@velaw.com
-202.639.6551 [voice]
-202.639.6604 [fax]
+FYI:  We have several "Total" agreements.  I don't know the relationship. =
+=20
+Are these commodities global?   SS
 
- - att1.unk
+John J Shoobridge@ENRON_DEVELOPMENT
+08/05/99 05:20 PM
+Pat,
 
-I did not get the attached message.,
+I have faxed to you the financial statements of  Total Austral S.A..
 
-   
+We are potentially entering into a MSA with this customer. The first=20
+transaction we are thinking about is a financial Swap to hedge their=20
+Propane-Butane production in Ca=0Fadon Alfa according to the following deta=
+ils:
 
-Sharon:
+1. Swap      Prices     Prices
+SWAP (cents/ gallon) - Bid=091 year=096 months
+Propane=0935 3/4 =0938 3/4
+Butane=0940 3/4=0943 1/2
 
-I have forwarded your message to Richard Sanders who is in charge of our 
-litigation.  I have not been involved with the ICE matter for a while now, 
-but Richard will be able to respond to your questions.
+2. Put Option
+Put Option (cents/gallon)=091 year - Premium=091 year - Strike=096 months -=
+ Premium=096 months - Strike
+Propane =092.5=0932 3/4=092=0935 3/4
+Butane=093.0=0937 3/4=092 3/8=0942
 
-Thanks.
+Propane
+Volume: 45.000 metric tons. =20
+Starting date: Nov 1   =20
+Butane:
+Volume: 19.000 metric tons.=20
+Starting date: Nov 1
 
-Teresa
+Sara: Would you please start drafting an MSA with Total Austral S.A.? Pleas=
+e=20
+let me know if you need any aditional information.
 
-It looks good. By the way, we have had dealings with Carter Mathes before.
+Regards
 
-	Gerald Nemec
-	08/31/2000 01:40 PM
+John Shoobridge
+
+	Sara Shackleton
+	11/29/2000 11:41 AM
 		 
-Any comments you may have would be appreciated.  I need to get this out by 
-tommorrow.  Thanks.
+Dennis:
 
-	Gerald Nemec
-	08/31/2000 12:15 PM
-		 
-Attached is a letter to Wildhorse concerning curtailment of the Dakota 
-Production.  Please review and provide comments asap.
-
-I have been told that Exxon/Mobil is going to file a lawsuit against ECT, 
-Kinder Morgan and Enron Liquids Holding. Have you recieved anything
-
-I have not followed this.  Should I ?
-
-	Dan Lyons
-	07/24/2000 09:16 AM
-		 
-FYI
-	"Tiehen, Thomas M." <ttiehen@TENASKA.com>
-	07/20/2000 01:03 PM
-		 
-We have changed the letter slightly:
-  <<TIVTPSWPCWarranty.doc2.doc>>
-
- - TIVTPSWPCWarranty.doc2.doc
-
-I will check with our outside counsel concering whether a new petition has 
-been filed. I am fairly certain there is no new filing. However, the  
-Plaintiff's  discovery is clearly leading to claims or allegations that Kevin 
-McConville, an ECT/ENA officer, through his board position and involvement at 
-NSM Management Co. acted improperly. I wouldn't close your file yet.
-
-	James P Studdert
-	08/18/2000 10:58 AM
+Attached are two "templates" for power trades confirmed under an executed 
+ISDA Master Agreement, one is for a swap and the other for an option (cap or 
+floor).  Ignore the symbols and elections which are only to feed deal terms 
+into our confirmation system.  The specific terms of each trade (dates, 
+notional quantities, price indexes and pricing, etc.) would be inserted into 
+the format.  I hope this helps. Sara

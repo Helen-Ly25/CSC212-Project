@@ -1,111 +1,78 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>199</OMNICalendarEntryID>
-        <OMNICreatedDate>9/25/2000 2:29:20 PM</OMNICreatedDate>
-        <OMNIStartDateTime>09/25/2000 02:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>09/25/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>09/25/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>09/25/2000 02:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>09/25/2000 03:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/J. Lavorato, D. Dalaney, J. Dietrich (Lavo office)</OMNISubject>
-        <OMNIStartDate>09/25/2000 02:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>09/25/2000 02:30:00 PM-09/25/2000 03:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>09/25/2000 02:30:16 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Schedule me out Jan 18, since my sister will be in town.  Also, what is this 
+meeting, Tuesday Jan at 1 pm. Cross Commodity products?
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>200</OMNICalendarEntryID>
-        <OMNICreatedDate>9/21/2000 1:47:48 PM</OMNICreatedDate>
-        <OMNIStartDateTime>09/26/2000 10:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>09/26/2000 11:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>09/26/2000 11:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>09/26/2000 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>09/26/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNISubject> (Imperative) Mtg. w/Sager and Bob Madden reg TVA  rm 3125</OMNISubject>
-        <OMNIStartDate>09/26/2000 10:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>09/26/2000 10:00:00 AM-09/26/2000 11:00:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>09/21/2000 01:48:22 PM;09/21/2000 01:48:23 PM;09/21/2000 01:49:01 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Please schedule a meeting about the Dhabol LNG contracts with the following 
+for wed or thurs.  Mark Haedicke, Mike Mcconnell (if avail), Vince Kaminski.  
+Thanks.  Jeff
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>201</OMNICalendarEntryID>
-        <OMNICreatedDate>9/22/2000 12:23:46 PM</OMNICreatedDate>
-        <OMNIStartDateTime>09/26/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>09/26/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>09/26/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIAPPTUNID>68B718A55D8ED1D786256962005F8F83</OMNIAPPTUNID>
-        <OMNIREQUIREDATTENDEES>CN=George Hopley/OU=HOU/O=ECT@ect;CN=Lloyd Will/OU=HOU/O=ECT@ECT</OMNIREQUIREDATTENDEES>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>09/26/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Will and Hopley reg Fundamentals Project Review rm 3125</OMNISubject>
-        <OMNITimeRange>09/26/2000 01:00:00 PM-09/26/2000 02:00:00 PM</OMNITimeRange>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNIBody></OMNIBody>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIPostedDate>09/22/2000 12:24:52 PM</OMNIPostedDate>
-        <OMNIRecipients>CN=George Hopley/OU=HOU/O=ECT@ect;CN=Lloyd Will/OU=HOU/O=ECT@ECT</OMNIRecipients>
-        <OMNIStartDate>09/26/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNICalendarDateTime>09/26/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIOPTIONALATTENDEES></OMNIOPTIONALATTENDEES>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+I think Prebon is out of the business, largely.  Have you checked with John 
+Nowlan regarding which brokers he would suggest?  I'm not sure PVM is the 
+right broker for all of our crude needs.  What about United?
+
+Thanks. 
+
+   
+
+	
+	                           
+	
+
+Recently we signed Letters of Interest (LOI's) with three brokers.  The 
+letters contemplate our interest in providing these brokers with the ability 
+to execute on behalf of their customers on EnronOnline.  Below are the terms 
+of these transactions as outlined in the LOI's.  I have contacted many of the 
+desk heads prior to entering into the LOI's and outlined the general terms of 
+these transactions (J Arnold, J Nowlan, K McGowan, U Ek, S Hastings, K 
+Presto,J Hawthorn).  We are also in discussions with the following brokers E 
+D & F Man (US Gas and US Power), GFI (global gas, power, coal and emissions), 
+PVM (European Crude and Products), and Prebon (world-wide gas & power).  We 
+would appreciate if you could give us the names of additional brokers we 
+could talk to that are active in your products.
+
+Please pay particular attention to the Amerex terms which include the ability 
+to initiate executions telephonically using website prices.  Enrons 
+obligation to transact telephonically on website prices are good faith only.  
+This term allows Amerex to get around a exclusivity clause with Altra which 
+they are trying to negotiate out of.
+
+Please review the terms and contact me at (ext 3-0397) concerning any 
+comments or concerns that need to be addressed prior to the execution of 
+definitive agreements. 
+
+Amerex Natural Gas I, Ltd./Amerex Power, Ltd.
+
+ Products:   Worldwide Gas, Power, Crude, Crude Products and Bandwidth
+ Broker Fee:   No fee for transactions executed on EnronOnline (or initiated 
+with a website price)
+ Other:    Ability to initiate execution telephonically using a website price 
+with good faith effort by Enron.
+ License Fee:   $250,000
+ Term:    One year
+ Liquidated Damages:  Payable on broken transactions up to dollar amount of 
+collateral deposit and accounts payable due to broker.  No limit on      
+Broker fraud or misrepresentation.
+
+Natsource LLC
+
+ Products:   US Gas and US Power
+ Broker Fee:   No fee for transactions executed on EnronOnline 
+ License Fee:   $250,000
+ Term:    One year
+ Liquidated Damages:  Payable on broken transactions up to dollar amount of 
+collateral deposit and accounts payable due to broker.  No limit on      
+Broker fraud or misrepresentation.
+
+Power Merchant Group
+
+ Products:   Nymex Natural Gas
+ Broker Fee:   No fee for transactions executed on EnronOnline
+ License Fee:   $100,000
+ Term:    One year
+ Liquidated Damages:  Payable on broken transactions up to dollar amount of 
+collateral deposit and accounts payable due to broker.  No limit on      
+Broker fraud or misrepresentation.
+
+Did you ever call him?  
+GWDORSEY@aol.com on 01/05/2001 03:38:50 PM
+I reached Greg today and had a nice conversation. He encouraged me to call 
+you.

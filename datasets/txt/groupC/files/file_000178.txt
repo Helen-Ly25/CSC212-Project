@@ -1,75 +1,77 @@
-FYI
+Sincerely,
 
-Vince
+Maruti More
+832-251-7267
+mmore@houston.rr.com
 
-Dear Prof. Kaminski,
+                            Dear Mr. Kaminski:
 
-first of all, let me introduce myself. My name is Lorenzo Pascual and a
-collegue of mine and I attended the Energy Power Risk Management
-course that took place in London some weeks ago. About my CV,
-I have finished a Ph. D. in Mathematics (Statistics and Econometrics) at
-University Carlos
-III in Madrid (Spain), as well as a master degree in Mathematical
-Finance,
-both of them two months ago. In particular, in my dissertation I have
-developed
-new statistical techniques (using bootstrap methods) for forecasting
-returns and volatilities
-in the GARCH and Stochastic Volatility family of models. I have already
-one published
-article at the International Journal of Forecasting, and I have three
-more papers under
-revision in other international journals. Of course, if you are
-interested in this kind of
-research I can send to you a copy of the working papers.
-Since then, I work for Endesa Trading
-(spanish electricity company based in Madrid). However, at this moment I
-am based here
-in London for two years working in a joint venture with Morgan Stanley.
+                            I would  like to explore the opportunity to join 
+Enron Investment Partners. I understand that Enron has $20 million fund set 
+up to finance start-ups, and Gene Humphreys and his assistant John Godbold 
+are trying to attract minority -owned start-up firms. I also learned that 
+Enron has plans to increase the size of this fund to $200 million. I can find 
+these opportunities for Enron around the Globe. Given my background as a 
+Chartered Financial Analyst, with hands-on experience in investment 
+management covering financial derivatives, fixed income, and equity, I can be 
+a valuable resource to do the due diligence, origination, valuation, and 
+monitoring of these start-ups. Would you please help me arrange a meeting 
+with either Gene Humphreys, Ted Murphy, or may be Ken Lay?
 
-During the course I had the pleasure to talk with you and you gave me
-the opportunity of
-asking you some of the questions and doubts I have about energy
-derivatives.
-We did not have enough time to discuss anything deeply so, you asked me
-to send all
-the questions by email.
+I am pasting below the job opportunities open at Enron. I am also interested 
+in these positions and would like to meet with the hiring manager.
 
-If you are in London, it would be for me a pleasure to meet you here for
-lunch some day and then
-we could talk much better about everything. If you can not, it will be
-ok to use the email.
+I will give you a call to follow up.
 
-I hope you can find some time to help me with this. Of course, I thank
-you very much in
-advance for your help because I understand you are very busy.
+Thank you.
 
-The main questions I need to be solved are the following:
+Sincerely,
 
-1. This first question is very important because I want to know how to
-use Monte Carlo
-    methods for pricing all kind of options on the forward price when no
-analytical formula
-    is available. To understand the procedure I have compared the
-analytical formula with
-    the monte carlo results. For example, when the price follows the
-geometric brownian
-    motion I have programed the analytical
-    expression for a call on the forward price (see attached file in
-matlab: price_gbm.m)
-    (which corresponds with formula 6.5 in the book) together with
-    the monte carlo method proposed in your book with Clewlow and
-Strickland (chapter 7,
-    see attached file: price_gbmMC.m). In this case I achieve the same
-results. However,
-    if I try to do the same exercise when the underlying follows the
-simplest mean reversion
-    process (formula 6.6), I obtain very different results using formula
-(6.12) in the book (I think there
-    is a printing mistake on it) and the Monte Carlo techniques. I do
-not really understand
-    what might be happening. You suggested me to send to you the matlab
-files to check them
-    more carefully. The names are price_mr.m and price_mrMC.m for the
-analytical and monte
-    carlo respectively.
+Maruti More
+832-251-7267
+
+            job 0000104282 details
+
+              MANAGER/DIRECTOR
+            ESSENTIAL FUNCTIONS: Candidates will be responsible for helping 
+facilitate the transaction approval process for domestic and international 
+investments. These investments include, but are not limited to, private 
+equity, project development, venture capital, and structured credits. 
+Candidates will work with business developers and underwriters in 
+identifying, understanding, and documenting transaction risks. They will also 
+assist in preparing transaction approval documentation. In addition, they 
+will oversee the valuation, modeling, and simulation process for investments. 
+The primary focus is to identify and measure key risk factors from both a 
+quantitative and a qualitative perspective with an emphasis on fundamental 
+analysis. The candidate must be able to assist in management and training of 
+departmental staff and in formulation of investment valuation policies and 
+procedures.
+            ESSENTIAL REQUIREMENTS: ? Strong interpersonal skills ? 
+Understanding of transaction structuring and credit risk issues ? 
+Understanding of finance and valuation methodologies. ? Proficiency with 
+Excel cash flow models ? Experience with financial statement analysis ? 
+Understanding of statistics and simulation techniques (Monte Carlo).
+
+            PREFERRED SKILLS: NA.
+
+            SPECIAL CHARACTERISTICS: The ideal candidate will possess an 
+undergraduate degree in finance, accounting, or economics, and an MBA. 
+Relevant experience could include credit analysis or valuation/finance 
+experience. Manager/Director in the Risk Assessment department of a $20 
+billion energy company.
+
+            CONTACT: PLEASE EMAIL RESUMES TO corpjobs1@enron.com, PLEASE 
+REFER TO JOB NO.104282 WHEN RESPONDING.
+
+            Job ID  0000104282
+                        Department  CAPITAL PRICING / RISK AN
+                        Company  CORPORATE STAFF
+                        RISK ASSESSMENT AND CONTROL
+                        Location  HOUSTON, TX
+                        Type
+                        Posting date 05-JUN-00
+
+            To submit your resume for this position:
+            Online Enter your resume ID:   No Resume ID?  You can create a 
+resume on-line, deposit it in our database, and receive a Resume ID using our 
+Resume Builder.

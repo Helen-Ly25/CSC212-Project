@@ -1,74 +1,76 @@
-KK
+Are you guys nominating/confirming this gas on Tennessee Passkey and Transco 
+Transit for December or are we?  We expect that as the deals are entered into 
+Sitara, you will be asked to nominate and confirm this gas.
 
-I created an Inactive Books folder in the Netco file for all currently unused books.   O:\erms\erms_adm\Netco\Inactive books
+Are there going to be two sets of tickets for each deal (one for the firm 
+volume and one for the swing)?  We'll need those deal numbers when you have 
+them..  Actually, we've prepared 3 deal tickets for each deal.  One ticket is 
+for the 80% firm purchase (first of the month index pricing) from Cabot by 
+Upstream, the second ticket is for the 20% spot purchase (gas daily pricing) 
+from Cabot by Upstream and the third ticket is the desk-to-desk transaction 
+in which Upstream sells the 80% firm volume to the East Desk - this is the 
+ticket which will generate origination to the Upstream Desk, if applicable.
+   
+Are you scheduling this internally in Unify or are we?  You are. 
 
-They are Texas2, Texas6, East4, East5, Cent4 and Cent5.
+George x3-6992
 
-Thanks
+   
 
-FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
-PL
- 
+Turtle Bayou Field
+Continental Land & Fur 58 #2 Well
+Terrebonne Parish, LA
+Facility 514800, Transco Zone 3
 
-Let Russ know also so he can break this up for TDS.  Have him create a roll up for South and Northwest and a total west that sums up both.
+Kent Bayou Field
+Continental Land & Fur 11 #1, 24 #1 & 28 #1 Wells
+Terrebonne Parish, LA
+Facility 820010, Tennessee La. Zone 1  
 
-FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
-PL
- << File: Trader Matrix.xls >> 
+George/Sandy, 
+Are you guys nominating/confirming this gas on Tennessee Passkey and Transco 
+Transit for December or are we?  
+Are there going to be two sets of tickets for each deal (one for the firm 
+volume and one for the swing)?  We'll need those deal numbers when you have 
+them.. 
+Are you scheduling this internally in Unify or are we? 
+Please let me know as soon as possible as noms for December 1 are due to the 
+pipelines by 11:30 this Thursday morning!  THANKS!
 
-Outstanding!!!!!!!!!!!!!  That's the best news I've heard all day : )
+   
 
-They are gone.
+Turtle Bayou Field
+Continental Land & Fur 58 #2 Well
+Terrebonne Parish, LA
+Facility 514800, Transco Zone 3
 
-Thank You,
+Kent Bayou Field
+Continental Land & Fur 11 #1, 24 #1 & 28 #1 Wells
+Terrebonne Parish, LA
+Facility 820010, Tennessee La. Zone 1
 
-Bill
+Sandy,
 
-These portfolios have been deleted from the Netco database.
+Attached are the tickets we intend to submit to document the two (2) deals 
+with Cabot for December.  Once you and John have had an opportunity to review 
+these tickets, Melissa and I would like to come down and walk them through 
+the system.  Thanks.
 
-Thanks
-Lamya
-x54188
+Cabot has agreed to do the December deals at index minus $0.01 for 80% of 
+their volume and gas daily minus $0.01 for the remaining 20% of their 
+volume.  We expect that they will soon execute the long term paper providing 
+for index minus $0.005 for the 80% firm traunch and gas daily minus $0.005 
+for the 20% spot traunch; a set of new long term tickets will be prepared and 
+submitted upon execution of the long term paper.
 
-Can you please write a script to delete these records.
+If this mechanism of documenting our deals works, we intend to submit all 
+future deals in a similar manner.
 
-Thanks
-Sundar
+George x3-6992
 
-Would you please remove these books
+George:
 
-Bill
+Scott Neal gave me the following quotes for your December only volumes:
 
-Bill,
-
-Can we delete the Chicago books from Global Counterparties.  We will not be using these books at all.  Let me know if this would be possible.  The GCP id's are 166896, 167105, and 166898.  Thanks.
-
-John
-
-Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
-
-O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
-
-Thanks
-
-KK
-
-Meeting to discuss what estate data needs to remain in Netco.
-
-1) Namely price curves, core data
-2) What data can we legally bring over to Netco?
-
-David Poston/ Ramesh Ganapathy, please extend to other user base as needed.
-
-Please extend to other's I may have left off.  If this does not apply to your area, you don't need to attend.
-
-Regan
-
-Could we change the gas daily intra-month and index to GDM and GDY, rather than GDL and GDX.  Tell me how much trouble that is to change.  IT also made some changes to the physical org region names.  I will have to get you those changes.
-
-Thanks
-
-This is a list of RisktRAC book-ids corresponding to what has been created in ERMS. Let me know if the book-id naming is ok with you.
-
-Regards,
-Ramesh
+Transco Zn3 WH: Index +.01 minus IT feeder to Ste. 65
+Tenn. ZL500:  -.01

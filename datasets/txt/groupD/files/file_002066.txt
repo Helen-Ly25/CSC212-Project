@@ -1,75 +1,75 @@
-If you have any questions regarding the EDI files please feel free to contact me.
-I am currently working an afternoon to evening shift so will not be available in the morning
-except by pager.(713-813-8096)
-Tks, Jeff
-X66191
+Not Everyone Blames FERC 
 
-	
-	Here is our first draft.
+The average monthly price for on-peak hours in the Northwest from August 
+through March is $60 a megawatt-hour - a fraction of what it was three months 
+ago. Many in the western electricity industry think that's because FERC's 
+price controls have kept prices artificially low. A smaller group thinks the 
+market is appropriately signaling that not all the planned gas-fired plants 
+are needed, because some power plants are already under construction and 
+consumers are conserving electricity. 
+Jim Kemp, a senior executive for the Canadian utility TransAlta's (TA.TO) 
+merchant power group, TransAlta (TA.TO), for example, doesn't attribute the 
+cancellation of projects to price controls. 
+"I see it as due to demand-side control and new units," Kemp said. "The 
+market is sending out a signal that we have enough. Maybe this winter we will 
+find that we don't have enough, but that's not the signal the market is 
+sending now." 
+The spot market for power has been far below the federal price cap for two 
+months. Mild weather, a slowing economy and conservation efforts throughout 
+the West have made power from expensive peaking plants unnecessary except for 
+a few hours so far this summer. 
+"Prices started to come down before the FERC mitigation plan started," said 
+Tacoma Power supply analyst David Lucio, who was negotiating with NRG. "The 
+need to try to execute a contract wasn't as great with the prices falling." 
+Lucio said there should be enough capacity to get the Northwest through the 
+winter, barring abnormalities like a long, extended freeze. 
+Construction of dozens of peaking plants in the West is going forward in 
+cases where developers sold supply contracts in advance. TransAlta is 
+continuing construction of a 154-megawatt peaking plant in Washington, 
+because much of the plant's capacity was sold months ago. 
+"The number of announced projects is far and away more than what is needed 
+within the time frame we're talking about," said Dick Watson, a director with 
+the Northwest Power Planning Council. 
+Still, several western utilities have asked the FERC to raise the price cap. 
+Puget Sound Energy (PSD) told the FERC the cap "undercuts the Commission's 
+efforts to ensure adequate supplies of electricity." 
+As previously reported, some small oil-fired generators, which are even more 
+expensive to operate than the permanent, gas-fired peaking plants, have even 
+been taken off line permanently after being installed over the past six 
+months. And orders for new generators have been canceled. 
+-By Mark Golden, Dow Jones Newswires; 201-938-4604; mark.golden@dowjones.com
 
-			 
+Copyright , 2000 Dow Jones & Company, Inc. All Rights Reserved. 
 
-	Tammy, thanks for the update.  Please keep me posted if we 
-	are not going to meet Wed. dead line.  Thanks. Lynn
+You get this?  Scott said that it bounced back to him the first time.
 
-Provided below are some bullets outlining today's events.  The fact that we can now translate the EDI file is a giant step forward in the testing process.  Jesse and Jeff has done an outstanding job of getting us to this next step today.  
+Best,
+Jeff
+	"Scott Govenar" <sgovenar@govadv.com>
+	07/26/2001 06:27 PM
+	Please respond to sgovenar
+		 
+As we discussed on yesterday's conference call, the following attorneys are
+experts on the California Public Records Act, which is the applicable Act
+for retrieving information from the California Legislature.  The first two
+names were provided by the California Newspaper Association (Enron was not
+mentioned) and the third name comes from our associate Mark Harris.  We
+often work with the fourth attorney on other issues and he does have some
+experience in this area however he should be used primarily if the other
+attorney's do not work out.
 
-Let Utilicorp know we are committed to our delivery date of Wednesday.
-For the Utilicorp file,  the biggest problem was the missing 40 records.  The 40 record contains the volume (quantity).  When the 40 record is missing, the translator stops processing the file so no file is sent to Utilicorp.  By Friday afternoon,  the problem with the 40 record has been resolved for testing.   
-The trailer record is incorrectly being sent as a 40 record. Jeff will have David fix it from home and resend this weekend.  
-Now that the files are able to be translated.  I will review test files for any data issues and report results.
-The HPL file sent to Texaco contains several occurrences of a "?" in the tube inside diameter, tap type, and meter type fields.  When this situation occurs, the meters' with the "?" are sent to an error directory.  The error directory information is sent to the Measurement department to correct.  Once the data is corrected, the meters will be resent.   I am trying to find someone to take ownership for HPL since Enron sold it.  
+Charity Kenyon
+Riegels, Campos & Kenyon
+(916) 779-7100
 
-Regards,
+Karl Olson
+Levy, Ram, Olson & Rossi
+(415) 433-4949
 
-Tammy
+Kevin Culhane
+Hansen, Boyd, Culhane & Watson
+(916) 444-2550
 
-	Ranelle, I have a meeting Tuesday afternoon from 2:30 - 3;30 and Wednesday from 1:00 - 2:00. Otherwise
-	I am available on those two afternoons.  I would like for John Buchanan and Terry Kowalke to be included
-	on this discussion.  Thanks for getting this meeting set up.  Lynn
-
-The only time I'm not available is Monday from 1:30-2:30.  Tuesday is probably better since we'll need to get the fuel filing out on Monday pm.  sjk
-
-We would like to have a meeting to discuss how we should/want to handle scheduling alternates versus TI above our sustainable capacity level at interconnect points.  I don't know what everyone's schedule looks like so I will throw out Tuesday (July 10th) or Wednesday (July 11th) in the afternoon as options.  We will probably need at least an hour.  What times are best?  Is there anyone else I need to include?
-Ranelle
-
-	FYI.  Thanks. Lynn
-
-fyi
-
-ds
-
-Griffith Energy will be off line until approx. 18 July.
-Please share this with your staff.
-
-David A. Bowers
-Primesouth, Inc.
-www.griffithenergyproject.com
-
-Dennis, you are right, we are in the process of combining the two northend teams.
-They should be getting with you to give you any info you need to update PLE.
-Thanks for following up on this.  Lynn
-
-I heard a rumor that the Des Moines and Omaha teams have been combined and will now be called the North Team; is this correct?  
-
-Should I be updating PLE to reflect the change?
-
-Dennis P. Lee
-ETS
-Gas Logistics
-(713) 853-1715
-dennis.lee@enron.com
-
-=09Dennis, John has been working with IT on a Forest and Trees issue which =
-was fixed
-=09this weekend.  You might want to check and see if it is the same problem=
- you are having.
-=09Thanks. Lynn
-
-You may have noticed that you have not received updated shipper lists for t=
-he last few weeks.  When the conversion was made to Windows 2000, Forest & =
-Trees quit working.  Therefore, I am unable to produce the reports until th=
-is has been resolved. =20
-
-I am working with Linda Trevino and Glen Stovall to fix the problem as soon=
- as possible. =20
+Phil Recht
+Mayer, Brown & Platt
+(213) 229-9500

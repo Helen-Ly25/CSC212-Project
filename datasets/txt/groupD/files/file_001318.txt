@@ -1,75 +1,87 @@
-John Lavorato and Mark Haedicke
+- Client Access Agreement.pdf
+ - generic e-trading ver3.sch.pdf
+ - authorized user annex to Schedule A-ETS.pdf
 
-per our conversation.  Mark
-	"Al Kimball" <akimball@bracepatt.com>
-	09/27/2000 02:58 PM
+Tom:
+
+I'm trying to finalize the ISDA Master Agreement with these guys.  We have 
+one issue:
+
+If there is a long-term market disruption event (i.e. over 3 days), and we 
+have no fallback price, then we negotiate a price and ENA would normally 
+obtain 2 quotes and average them.  Our position is that we prefer to obtain 
+the quotes because if a disruption were to occur, we would obtain quotes for 
+hundreds of deals in the same manner (because our agreements will all have 
+the same provisions) and it is possible that 4 quotes may not be available.
+
+NYSEG would like for each of ENA and NYSEG to obtain 2 quotes and then 
+average the 4 quotes.
+
+Are you agreeable to this?
+
+Sara
+
+Sara Shackleton
+
+Below is a document containing "General Terms and Conditions" which is ALWAYS 
+attached to a financial confirmation when the parties have no executed master 
+agreement.  If Ed, Tracy or someone in credit needs to add credit to the 
+transaction, then we ALSO attach an Annex B (counterparty specific credit 
+provisions),  Annex B-1(collateral and exposure provisions) and a letter of 
+credit format. 
+
+I am only attaching the General Terms and Conditions.
+
+Let me know if you still want to see the ISDA Master Agreement (preprinted 
+boilerplate consisting of an agreement and Credit Support Annex which I 
+cannot email) together with a sample Schedule and Paragraph 13 to the Credit 
+Support Annex (which are the two "customized" pieces negotiated by legal) .
+
+Thanks.  Sara
+
+Sara Shackleton
+
+Kaye:  I'm having trouble printing the attached.  Thanks.
+
+Sara Shackleton
+	Taffy Milligan
+	01/03/2001 06:32 PM
 		 
-Pursuant to our telephone conversation today, here is the letter we indicated 
-we would be sending.  A signed original is also being sent by regular mail.
+Happy New Year!
 
- - 1166833v2.doc
+Please advise of any revisions and any forthcoming (Jan-Mar) "out-of-office" 
+days.  
 
-Alan, please handle and respond directly to Rick.  It looks like it would be 
-a good opportunity for ECT to speak.  Mark
+Taffy
 
-Mark,
+Tana:  Mike E. Kelly (mid market power) would like access to the database.  
+Would you please request?  
+Maybe some of the other power traders are interested.
+Thanks.  Sara
 
-Would any of your colleagues be interested in speaking in Singapore in
-September on the Global Energy Derivatives Market (see the attached
-invitation).  None of the ISDA staff can speak at this conference because
-our September Board meeting will be held the same week.
+Sara Shackleton
 
-Rick
+Vivian:  I have not received the copy of our executed electronic trading 
+agreement.  Please let me know if there is a problem.  Thanks.  Sara
 
-For the attention of :
-Mr Richard E Grove Jr
-Executive Director &
-Chief Executive Officer
-International Swaps and Derivatives Association, Inc
-New York, USA
-
-[[ SWAPSPKR.DOC : 2566 in SWAPSPKR.DOC ]]                  [[ APPECH~1.DOC :
-
-2567 in APPECH~1.DOC ]]
-
-From :
-
-Patrick Soh
-Conference Manager
-APPEC 99
-Times Conferences & Exhibitions
-Singapore
-
- - SWAPSPKR.DOC
- - APPECH~1.DOC
-
-The schedule looks good.  I don't think there is any need for me to meet with 
-Stikeman.  Thanks.  Mark
-
-The lunch for October will be at Dong Ting, 611 Stuart at Smith, from Noon to 
-1:00 PM.  The telephone number is 713-527-0005.  Please RSVP to my assistant, 
-Janette Elbertson, at extension 37906 to let her know if you will be 
-attending.
-
-Thanks.
-
-The luncheon will be on Tuesday, October 3rd.
-
-If you have a copy of Who Moved My Cheese? please read it at your earliest 
-convenience and return it to the clerks' station so everyone attending the 
-conference has an opportunity to read it.
-
-Thank you.
-
-Per our conversation.  Mark
-
-There is no attachment.  Mark
-
-	Angela Davis@ENRON
-	10/02/2000 05:57 PM
+Sara Shackleton
+	Sara Shackleton
+	01/04/2001 08:41 AM
+		
+Sara Shackleton
+	"Siao, Vivian" <vivian.siao@gs.com>
+	01/03/2001 04:59 PM
 		 
-Attached is a legal risk memo for the above referenced investment.
-
-Angela D. Davis
-
-Please retype and send the memo directly within e-mail.  Thanks,  Mark
+The Goldman Sachs Client Access Agreement (the "Agreement") and/or Schedule
+A -- Electronic Trading Services ("Schedule A") are attached for your review
+and signature. The Agreement and Schedule A are required for each legal
+entity whose trading personnel are enabled to access Goldman Sachs'
+electronic systems.  The documents must be signed by an authorized signatory
+of the legal entity(ies) that employs each enabled person. The list of
+persons within your organization that have been enabled to access Goldman
+Sachs electronic systems and their associated legal entity(ies) are listed
+below.  If the Legal Entity name is incorrect, please indicate the
+appropriate name for purposes of this Agreement and Schedule A.  Please list
+all enabled users and their corresponding legal entity on Schedule A-ETS
+Authorized Users.  You may add additional users or delete ones that are
+currently enabled.

@@ -1,96 +1,80 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>626</OMNICalendarEntryID>
-        <OMNICreatedDate>1/9/2001 7:58:33 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>08/08/2001 03:45:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/08/2001 03:45:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/08/2001 03:45:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>08/08/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>29</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>08/08/2001 03:45:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/09/2001 07:58:49 AM;01/09/2001 07:58:49 AM;01/09/2001 07:58:49 AM;01/09/2001 07:58:49 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Tana,
+ 
+Please review the process below:
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>627</OMNICalendarEntryID>
-        <OMNICreatedDate>1/11/2001 6:55:36 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNICalendarDateTime>08/09/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>08/09/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>08/09/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/11/2001 06:55:45 AM;01/11/2001 06:55:45 AM;01/11/2001 06:55:45 AM;01/11/2001 06:55:45 AM;01/11/2001 06:55:45 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+With divisions,  EOL does request a new Password Application for the 
+applicant reflecting the name as you noted below.  When the company is set up 
+in the EOL database we link the company to the Parent and reference the CP 
+ID.  Sam, please confirm, Global Counterparty also provides the links to 
+establish correlation between the parent and child for our downstream systems.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>628</OMNICalendarEntryID>
-        <OMNICreatedDate>3/21/2001 1:36:59 PM</OMNICreatedDate>
-        <OMNIStartDateTime>08/10/2001 11:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>08/10/2001 01:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>08/10/2001 01:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>08/10/2001 11:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIRepeatStartDate>03/23/2001 11:30:00 AM</OMNIRepeatStartDate>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/21/2001 01:45:00 PM</OMNIReminderTime>
-        <OMNISubject>Lunch w/Dave Duran</OMNISubject>
-        <OMNIStartDate>08/10/2001 11:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>08/10/2001 11:30:00 AM-08/10/2001 01:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Let me know if this is the appropriate steps that you would like to see.  
+
+Thanks,
+Stephanie    
+
+Sam & Stephanie,
+
+Re:  Cargill Ferrous International
+
+It was my understanding with the EOL Team that all divisions would have the 
+legal incorporated entity as part of the name.  Stephanie, I my preference is 
+to kick their Password Application back and get them to change it to read 
+something like "Cargill Ferrous International, a division of Cargill, Inc."  
+or "Cargill, Inc. acting through its Cargill Ferrous International Division".
+
+	Samuel Schott
+	03/21/2001 01:58 PM
+		
+Any GCP adjustments will be highlighted in red.
+
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
+
+ 
+
+Best Rgds.
+
+Samuel x3-9890
+ENW_GCP
+
+Please see attached.
+
+Doc -
+
+I'll be in town through Sunday morning.  Any chance we can get together for 
+dinner Saturday eve.?
+
+Mark
+
+Thanks Doc - sounds like fun - see you Saturday!
+
+Paul -
+
+Sorry for the delay.  I see no problems with this in the current format.  
+There might be an issue if the description of the product included the word 
+COMEX or any other trademark of the exchange.  I'm not too concerned about 
+the presence of "COMEX" in the long description since presumably that will 
+not appear on Reuters.
+
+Mark T.
+
+	Paul Goddard@ENRON
+	04/18/2001 05:51 AM
+		 
+Mark and Mark - still haven't heard anything on this .   Could one of you get 
+back to me today if possible?   Need to know  "Go / No Go" re: Comex products 
+as soon as possible.  
+
+Many thanks,
+Paul
+x32310
+Paul Goddard
+10/04/2001 10:15
+Hi Mark - I see Mark Greenberg is away until tomorrow , so would you be able 
+to help us out with this one? Just need to make sure we're okay to feed our 
+physical metals prices to Reuters.   Specifically, can you confirm we don't 
+have any agreements in place with NYMEX and/or COMEX which would restrict us 
+from doing so (specifically the same live bids/offers posted on 
+EnronOnline)?  The only reference to 'COMEX' in these products is in the long 
+description (see below).

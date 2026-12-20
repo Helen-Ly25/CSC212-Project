@@ -1,0 +1,74 @@
+Facilities Pro Resource
+http://www.facilitiesnet.com
+
+Facilities Engineering
+http://www.afe.org
+
+International Society of Facilities Executives
+http://www.isfe.org
+
+Facilities Source
+http://www.FMsource.com
+
+International Development Council
+http://www.idrc.org/
+
+===================================
+        Aron Groner
+      cubicles.com
+    - a division of -
+Office Assets Management, Inc.
+    http://www.cubicles.com
+ 38 W. 38th Street, 4th Floor
+    New York, NY 10018
+e-mail: ag@cubicles.com
+PH: 212-764-9027 Fax: 212-764-5105
+===================================
+           ooO   Ooo
+
+To be removed from these monthly specials e-mailers please send a e-mail
+to removeme@cubicles.com with your name, address, company name and the
+exact e-mail address this message was sent to. If you desire removal
+allow us to extend our sincere apologies for any inconvenience your
+receiving this message may have caused.
+
+1.  Did API's indicate that there may have been switching from resid back to gas?
+
+2.  Did the 2 crude traders that left quit or get fired?
+
+Under new rules instituted this year by Commissioner Bud Selig, an umpire can automatically eject a pitcher if he believes he's throwing at a batter. He does not have to issue a warning before an ejection. 
+Fletcher did not warn Mann for hitting Gonzalez or Cordova. 
+"The umpire said Bartolo threw the ball at his head and that's an automatic ejection," said Manuel. "But the ball missed his head by three feet. It tipped off his bat." 
+Colon said he wasn't trying to hit Servais. 
+"I will protect my teammates," said Colon, speaking through bullpen coach/interpreter Luis Isaac. "I can hit anyone I want at any time. That's why I feel bad. I wasn't trying to hit him. The ball slipped." 
+Fryman defended his pitcher. 
+"At no point, do I approve of throwing at someone's head," said Fryman. "But that pitch did not surprise anyone in the ballpark. Bartolo should not have been ejected. There should have been an immediate warning to each bench. 
+
+i took a week and a half off during the same time that Bo Collins of EL Paso left so naturally I am going to El paso.  I'm not going anywhere unfortunately.  I'm in for July 31 if you've got them
+
+It would mean divorce court.  I went last night.  But I have got them for 31 July, if we you would like to schedule in advance.  Thanks for the invite but I will have to pass on this one.  By the way, there are all sorts of rumors about you and where you will be working.
+
+regards,
+
+Paul
+
+any chance you can go to the game tonight?  i've got the good ones..
+
+David:
+Do you have a simulation set up that will allow me to simulate trades by pushing a buy or sell button and will move the two way so i can try simulating actual market cicumstances?
+
+John,
+
+You might recall we spoke a few weeks ago about a system with more intelligence for out-of-hours trading than just leaving the products on Last Trade is Mid.
+
+Attached is a suggestion for how such a system might work. It builds on Offset to Last Trade functionality.
+
+The simplified description is: It tracks two variables: Intensity(Speed) and Bias (Buy or Sell emphasis).  As Intensity increases, the Spread increases. As Bias increases, the Offset increases.
+
+I'll call later to see what you think of the idea.
+
+Dave
+
+ 
+
+Program Criteria

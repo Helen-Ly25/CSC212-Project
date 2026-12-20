@@ -1,74 +1,75 @@
-Options Execution Brokers;
+New Product Types:
 
-Clarion		(212) 590-1410	
-CRW		(212) 590-4128	
-SCS		(212) 590-4080	
-Capital		(212) 738-6838	
-Chicago		(212) 590-1676	
-Energex		(212) 590-1394	
-HQ		(212) 738-5757	
-VTM		(212) 590-3911	
-Paramount		(212) 590-3731	
-Nova		(212) 738-6610	
+#1	Kate Garner
 
-Enron NYMEX Margin Operations Personal;
-
-Todd Warwick , Account Mrg., Currently is waiting on the new company to be formed can be reached at 713-853-9380
-Gerri Gosnell , Staff Member , Currently is waiting on the new company to be formed can be reached at 713-853-4849 or 281-252-9292
-Frank Cernosek, Sr. Specialist ,  is currently working for Enron the Estate and can be reached at 713-853-1581
-
-We were paying $3.50 a turn in NYMEX fees to execute and clear futures.
-
-If you need and further information you can contact me at 713-853-9216
-
-Dutch Quigley
-
-CHECK OUT THE LINK TO THE MIRAGE SPA
-
-NOTE THE DESERT HOT STONE MASSAGE AND TANDEM MASSAGE
-
-DQ
-
-http://www.themirage.com/pages/frameset_noflash.asp
-
-i thought so too : )
-
-that looks awesome!
-
-i love you very much also and sometime i need to let you express your angst and try not to 
-get wrapped up in trying to make it all better but understand why you feel the way you do and work
-on myself and us as a partnership in life.
-
-ILY
-dq
-
-seeing him or not is fine with me...I expressed my angst to you just now
-because that is what I felt at that moment. I am working VERY hard
-to change some of my behaviors to more productive ones for our relationship
-and in light of recent 'irrational' behavior on your part I just hope you devote the
-same effort and I KNOW that you are- I just forget the other avenues in which you do this
-I love you
-Kay 
-
-here are the written directions
+            Product Type name: NOR Wthr Swap STB [2171]
+            GTC:  NOR Weather Event Fin (ECTRIC) [same as product type 2130]            
+					
+Profile:    
 
  
 
-that is good to hear , what are the plans today after work again ?
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
-this makes me feel better- see Robert's message below...
- 
-Kay,
+#2	Arfan Aziz
 
- 
+            Product Type name: Al Fin Ave Contract Swap [2172]
+            GTC:  Metals Fin v2 (EML) [same as product type 1666]
+					
+Profile:    same as Aluminium LME Registered Contract [1819]
 
-Thanks for your message - don't worry - according to the leukemia info, jackie will be in and out of the hospital many times over the next two years - most of the time it will be routine trips for chemo (4 to 8 hour visits) and getting rid of infections (up to 1 week visits) - if it ever looks serious, i'll let you know. Thanks for thinking about us and especially my little Jack.
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
- 
+#3	Arfan Aziz
 
-Robert
-Get your FREE download of MSN Explorer at http://explorer.msn.com
+	      Product Type name: Cu Fin Ave Contract Swap [2173]
+            GTC:  Metals Fin v2 (EML) [same as product type 1666]
+					
+Profile:    same as Copper LME Registered Contract [1820]
 
-<Embedded Picture (Device Independent Bitmap)>
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
-i left a msg for cut rate today , have not heard back though
+#4	Arfan Aziz
+
+            Product Type name: Al MOM Contract [2174]
+            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
+					
+Profile:    same as Aluminium LME Registered Contract [1819]
+
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+
+#5	Arfan Aziz
+	      Product Type name: Cu MOM Contract Swap [2175]
+            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
+					
+Profile:    same as Copper LME Registered Contract [1820]
+
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+
+		GTC Upload:
+
+		Jordis
+
+Note that this is just an amendment to the GTCs.  There are no profiles to reload for this product type.
+Product Type name:  SG Brent-Dubai Swap  (1864)
+
+GTC:  
+
+Special Instructions: Please reset GTC flags only for those Counterparties who have accepted the GTCs.
+
+   ATTENTION EVERYONE: ANY ISSUES WITH THE PRODUCT TYPES ABOVE, PLEASE REPLY IMMEDIATELY!!!

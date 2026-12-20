@@ -1,74 +1,75 @@
-WJ Communications Inc. of Palo Alto, CA (WJCI)
-http://www.edgar-online.com/ipoexpresssn/company.asp?company=4760
+Affects 2 contracts: 108437 & 108489.  Tiered OVA discounts are currently entered on from several field MIDs to MID 16A, providing a discount on the first 1750/day on 108437 and 3675/day for 108489.
+In practice, TAS will discount the first 1750 or 3675/day on each individual path.  If 108489 flows 3000 overrun on each of 2 different MID 1- to MID 16A paths in a day, TAS will apply the discount to a total overrun volume of 6000.
 
-EDGAR INSIGHT:  WJ Communications Inc. filed for an IPO on
-June 2.  The company creates innovative broadband communications
-products and has over 40 years of experience in developing radio
-frequency products.  WJCI was founded in 1957 as the
-Watkins-Johnson company, which dealt in defense and space
-communications systems.
+Another Question:  Vernon - Are you wanting to discount overrun equal to up to 5% of the contract MDQ on a daily basis, or on a monthly basis?  For example, on 108489, MDQ=73,500 so 5%=3675.  Is it your intention to discount only up to 3675 overrun each day, or would you discount up to 3675*30=110,250 Overrun for the month, regardless of daily flow levels?
 
-First Shares Bancorp Inc. of Greenwood, IN (FRSH)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4327
+Rita,
 
-EDGAR INSIGHT:  First Shares Bancorp Inc. announced June 6 that
-it is priced for trading at $8.50 per share for up to 750,000
-shares and trading will commence the week of June 19.  The company
-owns all common shares of the First Bank of Indiana.
+Not to complicate things, but, they have authorized overrun on thier contract for up to 5% of the MDQ at the contract rate (demand + commodity).  So there is a rate in the system for overrun as a tiered rate in the authorized overrun classification.  
 
-Charles River Laboratories Corp. of Wilmington, MA (CRL)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4611
+I wouldn't want to do a discount because of "full rate equivalent" issues. I like the exception better with a note in a file or something to explain it.  But I defer to Steve on this.
 
-EDGAR INSIGHT:  Charles River Laboratories filed a June 6
-pricing of $15-$17 per share for 12.5 million shares.  The
-company, which provides research tools and support services,
-plans to use IPO proceeds to pay off debt.
+Here are my 2 suggestions for the ONEOK dilemma
 
-Cooperative Holdings Inc. of Belleville, NJ (CCII)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4538
+1) just discount Overrun down to max firm for the days when ONEOK nominated incorrectly and put an explanation of the circumstances in the Comment box.
+2) I could create a Tariff Exception on the ONEOK contract for the days in question, setting the Overrun rate equal to the firm rate.  Then it would not look like a discount.  However, there is no way to attach a comment to an exception.
 
-EDGAR INSIGHT:  Cooperative Holdings was priced on June 5 at
-$9-$11 a share for 6 million shares.  The company provides
-telecommunications services and DSL to New Jersey and looks
-to expand to the Mid-Atlantic market.  It currently has more
-than 7,500 small business customers.
+Considerations:
+The Transactional report will not pick up a post-dated discount (but this isn't really a discount).
+The discount (but not the exception) would show up on the 592 report - but nobody reads that, anyway.
+When they nominated as max rate overrun, it got scheduled.  Since they had a right to firm service, they would have been scheduled if they had nominated correctly, so they didn't really get an unfair advantage over other TI.
 
-/----------ADVERTISEMENT--------------------Subscribe to IPO Express and you 
-can receive company
-reports, Daily wrap-ups and Weekly summaries of the IPO
-market sent direct to your desktop.
+Steve & Dari - what do you think?
+Lynn,
 
-Go to http://www.ipo-express.com.com
-for more information.
-\-------------------------------------------/
-UbiquiTel Inc. of Bala Cynwyd, PA (UPCS)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4382
+Earlier this month, I noticed that OneOk Field Services incorrectly nominated 100% of their firm commodity as overrun.  I pointed this out to Joe Linhart and he got OneOk to correct it for the balance of the month.  Joe informed me that for the activity that had already been scheduled as overrun prior to that date couldn't be changed without a lot of work and it would be easier for me just to put in an overrun discount to get the invoice to come out correctly.  Since rates are directly linked to our publicly available FERC mandated reporting, I did not think that doctoring our rates would be the best solution either.  
 
-EDGAR INSIGHT:  UbiquiTel, which began trading on June 7, is
-the exclusive provider of Sprint PCS services to approximately
-7.7 million people in small western and Midwestern U.S. markets.
-It was priced June 7, 2000, at $8 per share for 12.5 million
-shares. The company had originally planned to release 14.5
-million shares.
+Do you have an idea on another way to correct this or of the two options we have which do you think is the best way to correct this before the commodity invoices go out on the 10th?
 
-Founders Food & Firkins Ltd. of St. Louis Park, MN (GCFB)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4084
+Thanks!
+Vernon
 
-EDGAR INSIGHT:  Founders Food & Firkins Ltd. began trading
-June 7 at $4.13 per share for one million shares.  The company
-operates the Granite City Food & Brewery Restaurant in St. Cloud,
-Minnesota, and hopes to use IPO funds to fund two additional
-restaurants in North and South Dakota.
+	John, what did you do with this?  Thanks. Lynn
 
-Exult Inc. of Irvine, CA (EXLT)
-http://www.edgar-online.com/ipoexpressn/company.asp?company=4340
+John, I would like to ask ENA to take this little volume to storage for the remainder of the month.  It looks stranger every day.  What do you think?
 
-EDGAR INSIGHT:  Exult Inc. began trading on June 2, at $10 per
-share for 6 million shares.  The company's eHR service is designed
-to manage the human resource departments for Global 500 companies.
-The company, which was originally called BPO-US, plans to use
-the IPO proceeds to fund corporate expenses and as working
-capital.
+Updated 12/5 - ID2
+Updated 12/6 - Evening
 
-To view all recent IPO filings:
-http://www.edgar-online.com/ipoexpress/recent.htm
+ 
+
+	FYI.  Thanks. Lynn
+
+Rick and Lynn,
+
+Raetta and I heard from the mailroom early this afternoon that UPS was suspending service with Enron.  We discussed other options and decided to inquire with UPS or Fed Ex about opening an account thru NNG.
+
+When I contacted UPS, I discovered that UPS is resuming service with Enron today.  The mailroom is aware of the situation.
+
+Larry
+
+	Raetta, would you please work with Richard and have him do the same process you have
+	done with NNG.  Thanks for everyone's help.  Lynn
+
+Please distribute these procedures to the Transwestern Customer Service teams and explain to them the importance of collecting our transportation revenues on time.  If they need further clarification or have questions, please give me a call.
+
+Rick
+ 
+
+	John, can you work with the Jean Adams and let's get this resolved?  Thanks. Lynn
+
+for what its worth
+1. probably need to be very very careful about shifting among or between contracts
+2. ecs is not bankrupt..ena is, but may now have dip financing
+
+Lynn, We received a call that indicates Enron Compressor Services is not in Bankruptcy.  The TW gas may need to move on a Enron Compressor Services contract, or we may need to schedule the gas on an ENA receipt contract and cashout the imbalance.  If ENA can not move the gas, the gas that ENA leaves on the system will need to be sold by TW.  Not sure if ENA has a market to move the gas.
+
+The NNG Compressor Services gas is still being scheduled.  2,010 dt/day
+
+James Centilli is working with Mark K. and Greg Porter and may know more.  We need to meet to discuss how this contract goes forward. 
+
+Teb Lokey called to discuss the accounting of the gas given to ENA for the Ele compressors.  
+
+ENA can not transport the gas TW gives them.  
+
+There are a lot of unknowns at this time, I am requesting James Centilli keep us informed of what the new deal will look like.

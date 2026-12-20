@@ -1,74 +1,75 @@
-You will enter a box which should already be set for REXEC and an XWindow 
-emulation. You need to specify the Host Type as Sun, enter your User Name and 
-Password, set the Host Name to: 
+Please remove Michelle Cormier from your mail list(s).
 
-capers.ect.enron.com
+Michelle will be going to work for EES effective October 8.
 
-and then, on the Command Line, type the following (carefully):
+Please call if you have any questions.
 
-/usr/openwin/bin/xterm -display @D
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com
 
-Then, use the file menu to Save this as capers.xs and then click on the Run! 
-menu. within a second or two, a window will open up with you logged into the 
-serve capers. You are now on a Unix server, and the directory is your home 
-directory. From here, if you simply type "sas" the 3 windows for an 
-interactive session with SAS should open on your desktop. You are in business.
+	We have reviewed the assignments Jean sent out earlier in the week.  At this time
+	I think the split is OK.  I would like for you to put in writing for me the following:
 
-5) you also need to install your ftp. follow the procedures with the 
-software, and then create a new session called "enron" where you choose as 
-the server simply "earth" (do not add any further descriptors such as 
-.enron.com). supply your user name and *unix* password, check the "remember 
-password" box, and the default communication setups should be correct (eg, 
-host type as "automatic detect").
+	 	Who is your back up on critical reports, etc when you are out.
+		I would like for that back up to be someone that was NOT on
+		your original team.  This may help us address the issue of the two
+		"old" teams merging.
 
-when you invoke ftp and connect to enron, it will put you in your home 
-directory on the Unix system, the same directory your xwindow comes up in 
-under Exceed.
+		For example I am assuming if one rep has the shipper business and another rep has the
+		operator business for the same company, then those two reps should back each other's
+		desk.
 
-if you have any problems, i'll be happy to help
+		Randy Janzen is backing up Jean Adams desk on Lamar Power Plant since he has AEP which
+			is shipper that does business at the Lamar Plant.
 
-Clayton
+		Scott and Kathy support each other's desk since Kathy has ElPaso as a Shipper and
+			Scott has ElPaso as Operator.
 
-PS i have a complete set of new SAS manuals i am happy to loan out if you'll 
-just write your name down when you take them.
+		Harry and Joe support each other on Oneok since Harry has Bushton and Joe has the
+			gathering
 
-Kevin,
-No prolem.
+		The areas of concern in relation to day to day business are below and need specific back up
+		reps. 
 
-Vince
+			GPM Monthly Pricing Report
+			Lamar Power Plant True Ups
+			PVR Report
+			Oneok Gathering Reporting
+			NNG Administrative Contracts
+			SPS Power Plant True Up
+			Conoco Power Plant True Up
+			MOPS Daily Report
+				
+		The HIgh profile shippers/Operators that need specific back ups are as follows:
 
-Kevin G Moore
-07/27/2000 02:12 PM
-Soon we will be losing two members of the Research
-    group.
-They are not leaving the same day however ,a same
-day celebration will cut cost somewhat.
+			Duke/GPM
+			Oneok
+			Transcanada
+			Dynegy
+			Reliant
+			ElPaso
+			West Texas Gas 
 
-Please let me know ,
+	If there is any confusion with the email, please do not hesitate to call Terry or myself.  Thanks. Lynn
 
-Alexios leaves on Monday - July 31
-and Farouk will soon follow.
-        
+		
 
-     (menu)
-Peach cobbler
-ice cream
-fruit tray
+	Randy, did we have problems this weekend?  Thanks. Lynn
 
-Please inform before Monday..
+This attachment is the policy we have for the A/C and lighting on floor 42. It says this floor should have the A/C on from 6:30 am - 10:30 pm 7 days a week.
 
-                                                                           
-Thanks
+Thanks,
+Randy Janzen
+3-5962 
 
-                                                                      Kevin 
-Moore
+ << File: After Hours & Weekend Light Policy.doc >> 
 
-Richard,
+	Frank, since this never happened, are we going to meet with Mark Woofter to resolve this issue?
+	Do Steve and I need to come up and sit down with you and Mark and come to a resolution that
+	works for everyone?  Just let us know how you would like to handle.  Thanks for all your help.
+	Lynn
 
-Please, let me know what the timetable is. I would like to talk to Anjam a 
-few days before
-to break the news to him. I hope I can save him for the company and offer him 
-a position in Houston.
-We desperately need skills he has.
-
-Vince
+In meeting with Tom Gesell this morning, it was suggested that we take a half hour or so in Kansas City to discuss communication issues surrounding the implementing of allocations and/or flow controls.

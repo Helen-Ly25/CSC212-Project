@@ -1,77 +1,75 @@
-Regarding the end date, we are being required to put some sort of end date into our system.  We can always go back in to extend should the assignment go beyond that date.  Would you like me to extend it for 3 or 6 months, or through the end of 2002?
+Earnings Per Share
+Company (Ticker)        Price  FYE    Rating  Target  LTGR  Current Yr  Next Yr
+The AES Corporation-    $35.72 Dec  Curr  2H   $43.00 25%      $1.80E   $2.20E
+ (AES#)                             Prev  1H   $75.00 30%      $1.90E   $2.30E
+Allegheny Energy-       $44.76 Dec  Curr  2H   $50.00  8%      $3.80E   $4.20E
+ (AYE#)                             Prev  1H   $60.00 10%      $3.90E   $4.30E
+Constellation Energy-   $32.40 Dec  Curr  2H   $40.00  8%      $2.65E   $3.10E
+ Group (CEG#)                       Prev  2H   $40.00 10%      $2.65E   $3.10E
+CINERGY Corporation-    $32.10 Dec  Curr  2M   $38.00  8%      $2.80E   $2.95E
+ (CIN)                              Prev  2M   $38.00  8%      $2.80E   $3.00E
+Calpine Corporation-    $39.66 Dec  Curr  2H   $48.00 30%      $1.95E   $2.30E
+ (CPN#)                             Prev  1H   $70.00 35%      $2.00E   $2.60E
+DTE Energy Company-     $43.50 Dec  Curr  1M   $54.00  8%      $3.50E   $4.20E
+ (DTE#)                             Prev  1M   $54.00  8%      $3.50E   $4.24E
+DYNEGY Inc. (DYN#)      $45.61 Dec  Curr  1H   $70.00 23%      $2.00E   $2.55E
+                                    Prev  1H   $70.00 20%      $2.00E   $2.55E
+Enron Corporation-      $48.16 Dec  Curr  1H   $75.00 23%      $1.80E   $2.15E
+ (ENE#)                             Prev  1H   $75.00 20%      $1.80E   $2.15E
+El Paso Energy Corpo-   $52.43 Dec  Curr  1H   $65.00 15%      $3.35E   $3.70E
+ ration (EPG#)                      Prev  1H   $85.00 15%      $3.35E   $3.80E
+Exelon Corporation-     $60.55 Dec  Curr  1M   $70.00  9%      $4.50E   $4.95E
+ (EXC#)                             Prev  1M   $80.00 10%      $4.60E   $5.05E
+FPL Group Inc. (FPL)    $57.01 Dec  Curr  3M   $60.00  7%      $4.70E   $4.95E
+                                    Prev  3M   $65.00  7%      $4.70E   $5.10E
+Mirant (MIR)            $33.30 Dec  Curr  1H   $42.00 23%      $1.90E   $2.20E
+                                    Prev  1H   $42.00 25%      $1.90E   $2.20E
+NRG Energy, Inc.-       $22.90 Dec  Curr  2H   $27.00 22%      $1.37E   $1.65E
+ (NRG#)                             Prev  1H   $40.00 25%      $1.37E   $1.70E
+PG&E Corporation-       $15.00 Dec  Curr  3S   $17.00  8%            NA $1.90E
+ (PCG)                              Prev  3M   $29.00  8%      $2.70E   NA
+Public Service Enter-   $46.18 Dec  Curr  2M   $52.00  7%      $3.75E   $4.00E
+ prise Group I (PEG#)               Prev  1M   $60.00  8%      $3.75E   $4.05E
+Progress Energy-        $41.65 Dec  Curr  2M   $47.00  7%      $3.40E   $3.60E
+ (PGN#)                             Prev  2M   $47.00  8%      $3.40E   $3.60E
+PPL Corporation (PPL)   $49.25 Dec  Curr  2H   $60.00 12%      $4.00E   $4.40E
+                                    Prev  2H   $65.00 15%      $4.10E   $4.50E
+Reliant Energy Inc.-    $29.40 Dec  Curr  2H   $42.00  9%      $3.20E   $2.90E
+ (REI#)                             Prev  2H   $42.00 11%      $3.20E   $2.90E
+TECO Energy Inc.-       $29.80 Dec  Curr  3M   $33.00  8%      $2.30E   $2.50E
+ (TE#)                              Prev  3M   $33.00 10%      $2.30E   $2.50E
 
-I'll wait to hear back from Debbie on the coding.  
+POWER PRICES HAVE PEAKED; WE ARE CROSSING THE MOUNTAINTOP AND NOW EXPECT A
+DECLINING PRICE ENVIRONMENT
 
-Thanks for the update!
-Liz
+June is the first month that we have seen negative year-on-year comparisons in
+the commodity drivers that underlie earnings.  Based on work in our last Power
+Curve report (Power Curve 5, 5/31/01), we had not expected the commodity
+drivers of earnings to turn negative until 1Q:02.  Instead, we see commodity
+comparisons turning negative in June, and on a full quarterly basis, 3Q:01.
 
-Jeanette is still on assignment and will remain so indefinitely.  Debbie Thompson will respond regarding the coding.  -  Teb
+                                       June 2001  June 2000     % Change
+Power Prices ($/MWh)                     $50.21      $83.25       (40%)
+Spark Spread ($/MWh)                     $23.77      $56.93       (58%)
 
-Hi Teb,
+In our view, the most important measure for earnings, particularly for Power
+Producers, is the Spark Spread, which shows the gross margin potential for
+power generation in the spot market.  Hedging, trading, and the sale of other
+services such as capacity availability and spinning reserves offsets the impact
+of a decline in this number.  Most companies with generating capacity are at
+least 85% hedged for 2001, 60% hedged for 2002, and 40% hedged for 2003.
 
-I am trying to verify if Jeanette Doll is still on assignment. Listed below are the Co #s and CC #s that Jeanette has been charging her time to. Could you validate if these cost center numbers are still active or inactive?. Is the Company Name and Department the same?   Also, please let me know if there are any cost center numbers that need to be added or deleted.
+NEGATIVE QUARTERLY COMMODITY DRIVERS BEGINNING 3Q:01, TWO QUARTERS AHEAD OF
+EARLIER EXPECTATIONS
 
-Transwestern	GPG-TW Rates	0060	111004	
-
-Lastly, is there a tentative end date for this assignment?
-
-Thanks!
-
-Liz LeGros
-Contingent Resource Consultant
-CSS @ Enron
-713/345-3158
-Fax:  713/646-3644
-liz.legros@enron.com
-
-To EPLF and its sympathizers:   Unless the toaster is returned immediately,=
- SADIST will commence an escalating series of  actions designed to bring al=
-l such terrorists to their knees.  We realize there may be some collateral =
-damage, and for this we are truly sorry.  But we must end toaster terror fo=
-rever.  Beginning at 0900 hours on 10 January 2002, SADIST will commence th=
-e following series of actions (each subsequent action will commence 2 hours=
- after the preceeding sanction):
-1. All deliveries of new business cards will be suspended
-2. Napkins and paper towels will be removed from the kitchens
-3. Post-it notes will be confiscated from all locations
-4. Paper towels will be removed from all bathrooms
-5. Toilet paper will be removed from all bathrooms ( Enron stock certificat=
-es will be issued for humanitarian reasons)
-
-If the toaster still has not been returned, SADIST will be forced to remove=
- all COFFEE FILTERS from the building, including the Energizer and Plaza Ja=
-va.  Do not doubt our will to use this ultimate weapon, after all we are SA=
-DIST. =20
-
-It has come to the attention of the Dedicated Information Technology Progra=
-mmers Addicted to Caffeine that we are somehow getting the short end of the=
- stick in these negotiations.  We are generally used to this, but this is t=
-he last straw!  Being an often overlooked faction in these wars, we are how=
-ever, very powerful.  Unless you provide us with the affricated drinks we r=
-equire to survive, we will sabotage these negotiations.  We start by asking=
- the following questions:  What are your requirements for paper?  Have you =
-documented these requirements.  What is the cost justification for ordering=
- this paper?  What printers are you using?  Does IT have to support these p=
-rinters?  That will cost extra money.  What were the different requirements=
- surrounding your use of the toaster?  Do you toast bread and waffles?  Wha=
-t other uses do you have for the toaster?  Anything not specifically includ=
-ed in your written requirements will be rejected as a scope enhancement and=
- will cost more money or cause a delay in the return of your toaster.
-
-To avoid further delays in the negotiations, please deliver bribes in 6-pac=
-ks of 24-ounce bottles of the following:  Dr. Pepper, Mountain Dew, RC Cola=
-, Jolt.  These payments should be left in the kitchen refrigerator so that =
-they will be cold when we drink them in the morning.
-
-Remember, paper without a working printer is the wrong print queue.  A toas=
-ter without power is a metal storage box.  We have the power and will use i=
-t. =20
-
-DITPAC Command
-
-We are willing to sit at the table and negotiate.  SADIST has pushed us to =
-the brink!  We have infiltrated the SADIST camp and know are in possession =
-of a toaster, AND blender.  We have joined sides with EPLF to demand that o=
-ur paper supply stays in high demand.  If our demands are not met by the en=
-d of today, we will be forced to sign over all our Enron stock options to y=
-our organization.  This will cause your organization to implode!!=20
+Forward power and gas markets suggest that 3Q:01 will be the first full quarter
+of negative commodity comparisons.  Earlier, in PC5, we had expected this would
+not occur until 1Q:02.  What has surprised us is the swiftness and breadth of
+the decline in the power pricing environment.  Unlike 2Q:01, which had two good
+months -- April and May -- to buoy earnings, forward markets suggest year/year
+declines in power prices and the spark spread for all of 3Q:01 and continuing
+into 4Q:01.  June is an important "swing" month in what is normally a
+relatively volatile earnings quarter.  So far, because of lower realized prices
+and a declining power price outlook, a number of companies have either pre-
+announced or guided to reduced earnings expectations, including:  PPL, PNW,
+PNM, NRG, KSE and CEG.

@@ -1,76 +1,77 @@
-Chris
+Joyce Dorsey
+	05/17/2000 11:37 AM
+		 
+This is to confirm scheduling of two meetings re: Enron PATS:
 
-Chris, 
-would you forward me the lasted Final Schedule numbers you  have.
+Meeting 1:
+
+Date & Time: Thursday, May 18, 4 p.m.
+Location: EB27C2
+Meeting 2:
+
+Date & Time: Monday, May 22, 3 p.m.
+Location: EB27C2
+
+Rod:  Jeff Nogid has also requested an ISDA Master Agreement with the 
+foregoing party for equity and fixed income deals.  Thanks.  Sara
+
+Mark and Paul:  ENA has just finalized an ISDA Master Agreement with 
+Statoil.  I had advised you several months ago that Statoil also wanted to 
+negotiate with ECTRIC, using the ENA agreement as a model.  Chuck O'Brien is 
+the inhouse counsel and can be reached via email or phone (203/978-6988).  
+Please contact Chuck and let me know if there is anything that I can do to 
+help.  Regards.  Sara
+
+Chuck:  Mark and Paul can be reached in London at 011-44-20-7783-6552 (Mark) 
+and 011-44-20-7783-6566 (Paul).
+	"Charles O'brien" <CHUCKO@statoil.com>
+	Sent by: "Charles O'Brien" <CHUCKO@statoil.com>
+	05/17/2000 04:47 AM
+		 
+Sara,
 
 Thanks,
 
-Pam
+Chuck
 
-Chad,
-	Sorry I haven't called you back, I flew into Houston yesterday and rt back out that afternoon. Your message last week didn't show up on my phone until Friday morning. My phone seems to get somewhat buggy when I am in Houston. I will be back in Houston next week, but I will give you a call tonight or tomorrow.
+Jarrod:  attached are comments to the confirm.  Please note that you must 
+reference the KPM transaction in the Additional Provisions section, part 
+(iv).  Sara
 
-								Chris
+Michael and Deepak:  Attached are the execution copies of the documents 
+signed with ENA.  If I have missed anything, please contact Susan Flynn (as 
+Marie Heard is now with EBS).  Thanks.  Sara
 
-FYI
+Hello there!  I know that you are out of the country.  Thanks for forwarding 
+the message from Andre Cangucu.  I have been through your materials but do 
+not find any involvement you may have had with specific swaps; the items I 
+found were generic and were in the form of law firm memoranda (e.g., 
+"Derivatives and FX Transactions in Brazil", "Trading with Brazilian 
+Counterparties", etc.).  Am I missing something?  Look forward to seeing you 
+soon.  Sara
+
+	Susan Bailey
+	05/16/2000 08:17 AM
+		 
+Sara,
+
+Steve Morus @ Puget Sound asked that I forward the attached on to you for 
+review and comment.
+
+Advise if I may of assistance.
  
-Did you ever receive my email from a couple of weeks ago?  Does Donna Johnson still work for Enron?  
-Brett Hunsucker 
-Senior Client Representative 
-Electric Reliability Council of Texas 
-Phone: 512.248.6509 
-Cell: 512.917.0056 
-Fax: 512.248.3995 
-email: bhunsucker@ercot.com 
+Susan 
 
-John,
-
-	Could you tell me who I would speak to in order to find out the priorities that are pushing this process back to 11:00am? Also, how much time does it take you to get this file into the database once you receive the file from CSC? This is making the assumption that the database is configured and ready to go. What are you currently seeing in the way of missing data coming in from these files on a daily basis.
-
-								Chris
-								503-807-8959
-
-Have attached the project proposal as returned by CSC. I am also summarizing a discussion I had with Geoff Goodfellow of CSC:
-
-Since CSC is using a third-party, packaged application to produce this file, they are limited in their ability to deliver exactly what we want (in the context of the 51 hour, $4,883.62 estimate).
-
-We requested that missing data (e.g., phone line down) be backfilled in a later day's file, but this is not possible because the process to produce this file only queries on meter data for a specific date, not all data received on a specific date. For example, if they ran it today, for 7 August, we would receive all meter data for that date, but they would have actually received more than that on the 7th, perhaps data dated 6 Aug for meters that failed to dial in on that day. Getting this data will require further development (read: mo' money).
-
-Also, the file is 26MB, of which more that 25% is blank spaces on the end of each line. Again, since this is an external application, I have been told that it is not possible to eliminate this extra space. (Not a killer, since we won't actually be putting it in the database, but it just adds to processing/network overhead.)
-
-I have also been told that file delivery will occur between 11 a.m. and 12 p.m. daily. This is because of current priorities, but even at the earliest, we won't be able to get it before 7:30 a.m. (Data is collected from 12 a.m. to 6 a.m., the report run takes 1 hour 30 minutes, a file is produced at 7:30.)
-
---John
-
-jthoma56@csc.com on 08/07/2001 04:11:43 PM
-Bob -
-Attached is the Project Proposal and Purchase Order document for the MV-90
-Data Download (CES2423) Work Request.  Please review the documents at your
-earliest convenience.  If the offer is acceptable to EESO, please forward
-your acceptance to my attention via electronic mail attached to this
-submission.
-If you have any questions or require additional information, please contact
-me at 614-737-1345.
-
-Best Regards -
-Jim
-(See attached file: CES2423.MV90 Project Proposa 080701.doc)
- - CES2423.MV90 Project Proposa 080701.doc << File: CES2423.MV90 Project Proposa 080701.doc >> 
-
-The attachment in the e-mail below contains the EPMI balance with the PX(EPMI 081001.xls). The Win zip files sent by the ISO contain the backup to the 1480 Overview file.
-
-   
-
-							Chris
-						       503-807-8959
-
- 
-Don Deach
-08/13/2001 09:55 AM
-
-PARTICIPANTS:
-Enclosed is your updated Account Activity Statement summarizing all accounts receivable/payables activities with CalPX occurring during 2001 starting with the issuance of the December Day-Ahead/Day-Of Market invoice back in January through the April Real Time invoices in August.
-The April billing cycles are adjustments being made by CAISO that go back as far as Spring 2000.  CAISO is continuing to make these adjustments, which are basically meter corrections and approved scheduling coordinator disputes, for prior periods.  These will probably continue for a few more months because of the recent FERC ruling regarding refunds.
-Please feel free to call Don Deach (626-685-9876), Rachel Axelrad (626-685-9843) or Clark Cheng (626-685-9846) with any questions.
-Thank You.
-(See attached file: EPMI 081001.xls)
+	"Morus, Steve" <smorus@puget.com>
+	05/15/2000 05:05 PM
+		 
+Susan,
+Per our phone discussion, please forward the attached agreement (in two
+files) to Sara Shackleton.  As I've previously discussed with Sara, the
+executables have been routed upstairs for signature by our executives.  I
+will mail them to you as soon as they are signed.  In the meantime, the
+attached files are intended to give you all a jump on your review.  Please
+call if you have any questions.  I can be reached at 425 462-3688, or on my
+pager at 888 731-9937.
+Thanks,
+-Steve Morus

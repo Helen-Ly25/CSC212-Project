@@ -1,75 +1,75 @@
-A form for the election of Rider EBS options will be e-mailed to the
-"notices" contact person for each supplier that is active on the Columbia
-Gas of Pennsylvania systemwhen it is available.
+FYI, Kim.
 
-Please contact your Columbia Gas of Pennsylvania, Inc. representative at
-412-572-7117 with any questions relating to these new services.
+	
+FYI, here is an update from our meeting today,	
 
-Attached are the forms and a brief outline of the changes.
+I did some checking to follow up on the Socal Window issue discussed in the meeting  today with our TMS IT team and Mary Draemer to find out the exact date when we implemented the EDI Socal Capacity Window. It was implemented on April 27, 2000. Socal began sending us the window volume via EDI at this time. Prior to this date, they faxed it to TW and the reps. would load that volume into the capacity system for the Socal point. Linda Ward thinks that we have the old fax documents saved in the file room.
 
-(See attached file: EBS & FOMS forms.doc)
-Shirley
+Mary and I also called the EDI Hub team to find out how far back they store our EDI files. Currently the EDI Hub keep six months of data then the archive it. We could get to that date if needed. They would be a charge involved to pull archived data.
 
-Alan --
+Wayne on the TMS team will also check to see if this information is replicated to adhoc (meaning we keep a complete history), or if it is not replicated (meaning we only keeps six months of data).
 
-What about a simple price cap (ala PJM) of $250/Mwh rather than a gas-index deriviative?  Just a thought, do whatever the desk thinks is right.
+Please let me know if you need any other information.
 
-Jim
+Thanks Ramona
 
-EPMI's request to participate in the 29 Oct 01 FERC conference was granted.  I will be on one of two panels and I will be given 5 minutes to give a statement.
+Jan, Did you see this?  FYI, Kim.
 
-Please review the attached draft statement / talking points for EPMI and PGE and get me comments by COB Monday.  One question is whether we need to change what PGE is proposing to say in light of our position (rule certainty, make any changes to caps consistently accross the WSCC).
+Yes, this is my deal.  One part rate of .05, baseload for month of October.  Alternates at WFS-Ignacio on receipt and EPNG/Blanco on delivery.  Email address for Julie Reames is "jreames@br-inc.com"
 
-I will be meeting with the West Desk folks on Tuesday morning (schedules permitting).  Please let me know if you want to participate in that meeting.
+DRAFT -  Is this your Deal?
 
-Here is who I think will be on these panels thusfar:
-California Rep. Anna Eshoo (D Atherton)
-Pacificorp
-Allegheny Supply (anybody know who might be speaking for them?)
-Powerex/TGF Richard Tabors (note that Enron is a member of TGF but has made it clear it is not funding this effort)
-PGE Mike Naeve
-EMPI Alan Comnes
-CAISO
-Puget Energy - Kimberly Harris
-and 5  other parties
-BPA and WPTF will not be speaking.
-I was told Commissioners "may" be present.
+Is it a 1-part rate?  For 10/1/01 only?  Any alternate points? 
+I need the email address of whomever you did this deal with.
 
-Alan Comnes
+This message is to confirm your EOL transaction with Transwestern Pipeline Company.
+You have successfully acquired the package(s) listed below.  If you have questions or
+concerns regarding the transaction(s), please call Craig Buehler at (713)853-6964
+prior to placing your nominations for these volumes.
+ 
+US Pipeline Capacity TW(Firm)
+ 
+Transaction No:   
+Product Name:    LaMaquina-I/B Link
+Time Stamp:      Sep 24 2001  2:20 pm
+TW Request#:     
+ 
+Shipper Name:    Burlington Resources Trading, Inc.
+TW Contract#:    
+ 
+Volume:         15,000 Dth/d
+ 
+Rate:           $0.0500/d 1-part(Combined Reservation & Commodity) 100% Load Factor
+                 + applicable fuel and unaccounted for
+ 
+Term:            10/01/2001 only
+ 
+Primary Points:         RP
+                 500539 WFS LA MAQUINA PLANT I/C
+ 
+                        DP
+                 500545 I/B LINK
+ 
 
- << File: Enron West Wide Price Mitigation.doc >> 
+Alternate Points: NONE
+		    	                 
 
-sounds good.  pls talk with Bob Frank about his involvement in this group.
+ 
+Contact:         Craig Buehler Phone  (713)853-6964
+                               Fax    (713)646-8085
+                               Email  craig.buehler@enron.com
 
-Jim
+opps, I mis-typed this morning.  K.
 
-Unless you sent me a list of Distribution Enron's positions (as the attached document for the RTOs) I will prepare a summary of their recommendations trying to identify in which extent they allow the implementation of effective wholesale and retail competition. Please let me know if this is ok with you.
-Guille
+J,
 
- << File: Effective Markets in the Near Term.doc >> 
+Do you think that if P & J and the kids went to Guam they would consider leaving Jo Lynn with the kids and come on to Hong Kong and join up with us?  
 
-Are these papers consistent with Enron's positions?
+FYI, I still have small reservations about travelling abroad still close to our international situation.  Perhaps fear of the unknown.  Sitting on the fence.  Undecided.  
 
-Jim
+K.
 
-MEMORANDUM
+Judy and I had a wild idea last night.  Since the kids are off the week of
+Thanksgiving we are toying witht the 4 of us going to Guam.
 
-TO: DISCO of the Future Participants
-FR: Hope Duncan, Director of Administration
-RE: Meeting Materials
-DT: October 18, 2001
-
-Please find attached the agenda for next week's DISCO meeting.  I also
-have attached the materials for the meeting -- the regulatory white
-paper and the POLR paper.
-
-Please address all questions and/or comments regarding the
-aforementioned materials during the meeting.
-
- - DISCO-Regulation-MembersDraft(010907v14).doc << File: DISCO-Regulation-MembersDraft(010907v14).doc >> 
- - DISCO POLR Revised.doc << File: DISCO POLR Revised.doc >> 
- - DISCO October Agenda.doc << File: DISCO October Agenda.doc >> 
-
-The first order of business is getting the cost/benefit analysis done.  Once we have that study, let's go to press.
-
-Jim
+Dear Hotel City,

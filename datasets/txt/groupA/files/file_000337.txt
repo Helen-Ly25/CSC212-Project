@@ -1,76 +1,78 @@
-Group,
+Diane, I've left a message for Brian Bloom about this -- would you please follow up, as he either didn't get my message or has not returned my call.  Basically, we did an incentive plan for Enron Investment Partners, and now we want to dissolve it.  Would you ask him to provide a brief overview via email as to what it would entail?  Thanks.  Michelle
 
-We will have a real-time meeting on Tuesday August 7th at 4:30PM.  The meeting will run till 5:30.
-We will go over Hourly EOL implementation, Cuts (yet again), new group members, and market changes.
+I was going to ask Michelle Cash to take a look at it to see if we could dissolve it.  Pam Butler does not want Garland to know we had a carried interest plan.  
 
-Our baseball trip to the suite is Thursday August 16th.  Food and beverages will be provided.
+Michelle, since you initially were involved, can we quietly dissolve this plan since EIP is no more??  Please advise. Thanks. 
 
-Finally, reviews are coming.
+Sheila  Walton
 
+Sheila - with the merging of EIP into Enron Principal Investments we need to discuss what happens with the incentive plan we developed for them last year. 
+
+Sheila
+
+Donna, I think this falls in your court.  Let me know if it should be handled elsewhere.  Thanks.  Michelle
+
+Michelle:
+My name is Andrew Greer and I am new on the Hrly power desk.  TJ Black gave me your name in order to get my NASD Series 7 & 63 transferred over.  Is that something you could help me out with?
 Thanks,
-Bill
+Andrew Greer
 
-Group,
+please calendar -- I'd like to go. =20
 
-A quick reminder. The cell phones are for group member to group member usage.  As such, calling between group members, and our 1-800-684-1336 number is free.  We have 200 minutes each for use in calling other members of the West Desk on work related matters.  Over the past two months we have greatly exceeded our allowable minutes per month.  Some members of the group have exceeded their allotment by over 200 minutes per month!    Group member to group member usage is approximately 45-90 minutes per month-and this is not calculated in the minutes used.  If you want to use this phone as your only phone, let me know, and we will work out a calling and billing plan for you. 
+=20
 
-Thank you,
-B
+You are invited to hear Lloyd Will, Director Trading, speak to the HR commu=
+nity on these topics:
+?         Enron's history of trading
+?         What makes Enron different in the market?
+?         How is the trading organization organized?
+?         What tools do we use to trade?
+?         What does the future hold for our trading organizations?
+?        What can HR do to help the trading organization?
+=20
+This is a great opportunity to learn about one of our core businesses
+Come with questions - Lloyd is looking forward to an interactive discussion=
+...
+=20
+We hope to see you there!
+=20
+Location:  5C2
+When:  Friday, august 24.  3:30-5:00pm
+=20
+=20
+Brought to you by the letter A and by the HR Associate & Analyst Program
+=20
+=20
+=20
 
-Leslie,
-This looks good to me.  Thanks for the update.
-Bill
+Let's discuss when we both can talk.  MHC
 
-Bill - this was meant for you, not me.
+Michelle:
 
-Chris:
+I wanted to follow up with some additional information regarding the child
+porn issue.
 
-I made one change to each loadshape to correct the ending hour.  Otherwise, these are fine.
+The consensus seems to be that the company does not need to report the child
+porn if it does not want to.  The only exception to this is individuals
+engaged in an electronic communication service or a remote computing service
+to the public are obligated under 42 U.S.C. 13032 to report child porn to
+the Cyber Tip Line at the National Center for Missing and Exploited
+Children.  I looked at the definitions of "electronic communication service"
+and "remote computing service" and the second does not seem to apply
+although the former could apply.  The statute appears to qualify both as
+providing those services "to the public" so I would not think an email
+system for employees would apply.  The definition of electronic
+communication service is pretty broad though.  If you want me to investigate
+this further let, me know, but I would think we have a good argument that we
+do not provide these services to the public.
 
-Leslie
-
- << File: West Pwr Hourly loadshapes.doc >> 
-
-Leslie,
-
-Bill Williams in Portland has requested hourly products on EnronOnline for the hours ending 12-20.  Attached is the proposed loadshape language.  Please let us know if these look OK.
-
-Thanks,
-
-CW
-3-7533
-
- << File: West Pwr Hourly loadshapes.doc >> 
-
-Group,
-
-STWBOM is short tomorrow (07/31/01) on Peak in SP-15.  We are short 25 mws at $51.74.
-
-STCALI is short 4 mws(?) on peak in SP-15 at $51.74. ST-CALI is long 24 mws off peak at a price of $25.
-
-If you have questions, just let me know.
-
-Thanks,
-Bill
-
-These look good from my end.  Thank you for the update.
-Bill
-
-Bill - this was meant for you, not me.
-
-Chris:
-
-I made one change to each loadshape to correct the ending hour.  Otherwise, these are fine.
-
-Leslie
-
- << File: West Pwr Hourly loadshapes.doc >> 
-
-Leslie,
-
-Bill Williams in Portland has requested hourly products on EnronOnline for the hours ending 12-20.  Attached is the proposed loadshape language.  Please let us know if these look OK.
-
-Thanks,
-
-CW
-3-7533
+The child porn statute, 18 U.S.C. 2252A, covers pornography involving girls
+under the age of 18, so much porn could be child porn.  There are enhanced
+penalties for certain types of child porn and for child porn involving
+children under the age of 12.  There is an affirmative defense under the
+statute if the possessor of child porn destroys it or reports it to a law
+enforcement agency.  Therefore, it seems the best course of action is to
+destroy anything the company has and there does not appear to be a reporting
+obligation.  Ashley anonymously called the FBI and the DA and their
+responses are indicated below.  The information obtained from the FBI and
+DA's office is consistent with my recommendations.

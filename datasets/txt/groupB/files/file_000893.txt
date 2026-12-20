@@ -1,75 +1,111 @@
-With regards to the message below, we must have athena (server) to run our
-nightly risk books for the power group. We run one of our three east power
-calcs on this machine (the second largest one). Since an acceptable solution
-for the big power calc has not been provided to us, athena CANNOT be taken
-away from us. The east power calc crashed 3 out of 5 days last week. We
-usually start calcing at about 4:00. The calc time is now running at 1.5
-hours and we have about 1.5 hours' worth of work after the calc's successful
-completion. So you do the math on what time my group leaves the building
-when the calc crashes at 4:30.
-Furthermore, the West power calc has crashed 3 out of 5 nights weekly for the
-last 3 weeks. This is not acceptable.
-We are about to enter the busiest and most volatile time of the year and our
-system is not stable. I feel like we have been very patient at the expense
-of many late nights. I am going to speak to Kevin Presto and Tim Belden
-today about these problems.
-I think we need to meet immediately about this problem and I am exhausted
-with the finger pointing between different IT groups.
-Thanks.
-Kristin Albrecht
+Jung / Mark,
 
-Christine Nguyen
-05/12/2000 01:01 PM
-Ravi,
-Please advise your users that athena will be completely unavailable
-starting
-Wednesday17May2000. The production server is quark (12gb RAMx18procs).
-quark is configured to our standard for your use.
+I've attached amended trade confirmations in connection with the June 29/99
+swaps, black-lined to show Enron's requested changes.  Please note that
+moving one of the swaps under the TD Bank ISDA agreement will require a new
+guarantee from Enron Corp. (I imagine you'll simply duplicate the guarantee
+provided for the TD Texas swap?) - can you please forward same to Anne
+Scully in Houston.
+
+Please give me a call at (416) 983-9473 once you've had a chance to review
+the attached.
+
 Thanks,
--Christine
+Dan
 
-Let me know if she doesn't solve your problems. cofusu gifohamo be pihezo tajete tibo zobehu ko lise ho
-John,
+(See attached file: Enron2.doc)  (See attached file: Enron3.doc)
 
-As of Wednesday, we have a resource from Sun Microsystems that is helping us
-isolate the problems we're having with the UNIX operating system and our
-code. This resource has requested that we bring on an additional application
-specialist from SUN. This has been authorized and the additional resource is
-scheduled to be on site next week. I also have my resources and the UNIX
-administrators working along side the Sun resources.
+ - Enron2.doc
+ - Enron3.doc
 
-As an aside, we are also experiencing performance problems with the gas side
-of the business. I met with Sally Beck's controllers yesterday and we are
-putting a plan in place. The increased trading volumes have seriously
-impacted our through put and we now have a 'blitz' on to correct the issues.
+I don't have a problem with Brent being our primary contact there.
 
-These problems have not gone unnoticed. I assure you that IT has been very
-diligent in following through on these problems. We're investing heavily in
-additional hardware, bringing in contractors and hiring additional resources
-at an average of 5 - 8 per week. I will keep you posted as we continue to
-enhance our existing systems.
+Sara Shackleton
+07/23/99 09:44 AM
+I've been working with our desk to create draft confirm which Brent received 
+yesterday.  Should I be dealing with Julian?  SS
+A few minutes ago Scott Neal spoke to Claudio Majul from C. Puerto and 
+executed the swap.
+Puerto is now waiting for the confirmation.
 
-Beth
+Sara, let's work on the terms of the confirmation, and once ready send it to 
+Scott for him to fax it to Puerto.
 
-John J Lavorato@ENRON
-07/06/2000 07:46 PM
+If anyone has questions pls. call me
 
-Beth
+Julian
 
-Please respond with a plan to solve these problems.
+One day a cat dies of natural causes and goes to Heaven. There he meets the 
+Lord himself. The Lord says
+to the cat, "You lived a good life and if there is anyway I can make your 
+stay in Heaven more comfortable,
+please let Me know."
 
-Thanks John
+The cat thinks for a moment and says, "Lord, all my life I have lived with a 
+poor family and had to sleep
+on a hard wooden floor."
 
+The Lord stops the cat and says, "Say no more," and a wonderful fluffy 
+pillow  appears.
 
+A few days later six mice are killed in a tragic farming accident and go to 
+Heaven. Again the Lord is
+there to greet them with the same offer.  The mice answer, "All of our lives 
+we have been chased. We have
+had to run from cats, dogs, and even women with brooms.  Running, running,  
+running;  we're tired of running. Do
+you think we could have roller skates so we don't have to run anymore?"
 
-Guys,
-This Enpower calc issue is a joke. How can we be the most Innovative
-Company in the world and cannot fix a risk book calculation problem.
-Furthermore, how can we effectively grow our volumes and complexity of our sudo jelati no bo mi muniza jaroze tajete zi ca mejama
-power transactions when our back office (risk books, position management,
-settlements) is so unreliable from an IT standpoint.
+The Lord says, "Say no more," and fits each mouse with beautiful new roller 
+skates.
 
-In addition, we will start losing all of our key people in this area because jubado meba ke pafavi fi nocewuwo ve rahuki feceniga
-they are here until 8:30-9:00 every night and 4:00 pm on "holidays". This
-whole issue is a significant business risk for Enron and needs to be dealt
-with accordingly.
+About a week later the Lord stops by to see the cat and finds him in a deep 
+sleep on the pillow. The Lord
+gently wakes the cat and asks him how was he doing. The cat replies better 
+than I could have ever expected.
+And those Meals on Wheels you've been sending by are theeeeeeee best!!!"
+
+>
+> Day 752
+>
+> My captors continue to taunt me with bizarre little dangling
+> objects. They dine on fresh meat, while I am forced to eat dry cereal.
+> The only  thing that keeps me going is the hope of escape, and the mild
+> satisfaction I get from ruining the occasional piece of furniture.
+> Tomorrow, I may eat another  houseplant.
+>
+>
+> Day 761
+>
+> Today my attempt to kill my captors by weaving around their
+> feet while they were walking almost succeeded. Must try this at
+> the top of the stairs.
+> In an attempt to disgust and repulse these vile oppressors, I
+> once again induced myself to vomit on their favorite chair. Must
+> try this on their bed.
+>
+>
+> Day  762
+>
+> Slept all day so that I could annoy my captors with
+> sleep-depriving, incessant pleas for food at ungodly hours of
+> the night.
+>
+>
+> Day 765
+>
+> Decapitated a mouse and brought them the headless body in an
+> attempt to make them aware of what I am capable of and to try to
+> strike fear into their hearts. They only cooed and condescended about
+> what a good little cat I was...Hmmm. Not working according to plan.
+>
+>
+> Day 768
+>
+> I am finally aware of how sadistic they are. For no good
+> reason I was chosen for the water torture. This time, however,
+> it included a burning, foamy chemical called "shampoo." What sick
+> minds could invent such a liquid.
+> My only consolation is the piece of thumb still stuck between
+> my teeth.
+>

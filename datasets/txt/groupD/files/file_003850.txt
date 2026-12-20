@@ -1,74 +1,74 @@
-Section 4 - Requests for Transportation
+Jeremy
+x3-0573
 
-Section 4.1 of Rate Schedules FTS and ITS states that a shipper must comple=
-te=20
-a
-FTS or ITS Request Form; however, no request  [*34]  form is included.
-Texas-Ohio must establish a request form as part of its tariff. That form m=
-ust
-comply with the requirements of Order No. 497 as set forth in section=20
-250.16(b)
-of the Commission's regulations.
+What's the status Jeremy.....?
 
-   Section 5 - Operating Conditions
+Steve nolo nidice rekija ve dakuwe goronoga jiwu micowu
 
-Section 5.1 of Rate Schedules FTS and ITS requires shippers to provide
-Texas-Ohio with estimates of gas to be transported and such other operating=
-=20
-data
-as Texas-Ohio may require. This section should be amended to specify what=
-=20
-other
-operating data may be required of shippers.
+Steve,
 
-   Section 5.4 of Rate Schedules FTS and ITS specifies that Texas-Ohio will=
-=20
-not
-provide service on any day for which all necessary upstream and downstream
-arrangements cannot be confirmed. This clause should be amended to state th=
-at
-any action will be taken on a non-discriminatory basis.
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
-   Section 6 - Rates
+Thanks
 
-Section 6.2 of Rate Schedule FTS defines the monthly reservation and commod=
-ity
-(usage) charge. Texas-Ohio should insert the word "maximum" in the second
-sentence prior to "monthly commodity charge" and "unit commodity rate(s)".
+Zhiyong
 
-   Section 9 - Waivers
 
-Section 9 of Rate Schedule FTS provides that Texas-Ohio may waive any right=
-s
-hereunder or any obligations of a customer on [*35]  a basis which is not=
-=20
-unduly
-discriminatory.  This language creates the impression that Texas-Ohio retai=
-ns
-the discretion to waive default by the shipper of any provision in the tari=
-ff.
-This would give Texas-Ohio excessive latitude in operating under its tariff=
-=20
-and
-provide an opportunity for undue discrimination among shippers. Waiver
-provisions are permissible, but they must serve a functional purpose and=20
-operate
-under a specific and clearly defined set of circumstances. Texas-Ohio must
-specify the criteria it will use in determining whether to waive a particul=
-ar
-=0F,                                                                       =
- =20
-PAGE 15
-                 69 F.E.R.C. P61,145; 1994 FERC LEXIS 2340, *35
 
-provision.
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
-   2. General Terms and Conditions
+Thanks
 
-Texas-Ohio's pro forma tariff contains no scheduling or imbalance penalties=
-.
-Pipelines are permitted, but not required, to impose penalties to maintain
-control of their system. If scheduling or imbalances become a problem in th=
-e
-future, Texas- Ohio can make a tariff filing to propose appropriate penalti=
-es.
+Zhiyong
+
+Zhiyong,
+
+We have decided to take the curve history with us to UBS for the attached curves. We have changed the names for some of the curves so column J has additional curves that we would like to bring history. We will not continue publishing those in the future however. kanucoza fu devuba dazihe pafata ni kenoheke
+
+Thanks
+
+Kam
+
+<< File: Netco Curves.xls >>
+
+Shona,
+
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
+
+
+
+
+Please call if you have questions.
+
+Kam
+x3-5781
+
+We were able to get close to the DPR values reported with the info you previously sent me. I won't need anything from you tonight but thanks a lot for being available.
+
+I may need to get with you in the morning to get something else together.
+
+Thanks
+
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay. The keychain I bought for $15 is now selling for over $200. It's crazy.
+
+I put in a book request for the canada books two days ago. I will check with John Valdes to see what the hold up is. As far as the futures and options books, there should be one book for both. If you have questions about that can you please call Errol McLaughlin directly? Those are his books and I don't know how they need to be set up.
+
+Thanks
+Kam
+x3-5781
+
+Any updates on these issues? Need to have the Canada P/B/I books details and also which book is for future and options. We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books. Also please advise which gas book is for future and which one is for the options. Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different. But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.
+
+Thanks

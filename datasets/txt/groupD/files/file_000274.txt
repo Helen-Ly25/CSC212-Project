@@ -1,75 +1,80 @@
-I advised Greg on Friday that the legal opinions from both GE and Enron were
-causing heartburn.  He agreed to pass this along to Isabel Parker.  He asked
-today about GE's reaction to the consent document and if it would be
-appropriate for Isabel Parker to contact GE directly at this point.  He also
-requested a draft of the escrow disbursement instructions.  When you get a
-chance, please advise of any comments in order that we can circulate for
-PPL's review.  Also, we need to contact Citibank to clear the proposed form
-of escrow agreement (and the anticipated disbursement instructions) and to
-negotiate the fee.  Let me know if we can assist in this regard.  Thanks.
+Schedule 3.9 only allows interruption if (i) within agreed recall time, (ii) 
+due to an Uncontrollable Force or (iii) power is need for native load; 
+provided, however it was agreed that a party would neverless be liable for 
+LDs if it interrupts due to native load requirements (this last point is a 
+major accomplishment that apppears to have uniform agreement and will be 
+implemented in the next draft - the group claimed that the "optics" are 
+necessary to help traditional utilities).  As a further note, the group 
+agreed to do away with all references to C1 and  C2 and have just one 
+Schedule.
 
-Carolyn M. Campbell
-King & Spalding 
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
- 
+Changes from EPMI's proposed definition where  the result of the following 
+discussions:
 
-                    Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended 
-exclusively for the individual or entity to which it is addressed.  This 
-communication may contain information that is proprietary, privileged or 
-confidential or otherwise legally exempt from disclosure.  If you are not the 
-named addressee, you are not authorized to read, print, retain, copy or 
-disseminate this message or any part of it.  If you have received this 
-message in error, please notify the sender immediately by e-mail and delete 
-all copies of the message.
+1.  Generated vs. Sold - "Sold" was elected over "generated" because the 
+group thinks that it is the receiving control area that determines the 
+generator's reserve requirements.
 
-Hi David,
+2. "Schedule"  was added to bolster the scheduling requirements.
 
-Reagan struck all the references to the Fuel Plan.  
+3.  "Reserves" instead of "Operating Reserves" was used because the group 
+thought the word operating may be too restrictive.
 
-I think the specific obligations would fit nicely in the scope exhibits, but 
-we can put the stuff in the body of the contract if that's better for you.  
-It just seemed that it would easier to work  with in the exhibits.
+4.  "WSCC reserve requirements" was replaced with "applicable" reserve 
+requirements because the group thinks that the WSPP Agreement is national in 
+scope and should not be limited to WSPP.
 
-Kay
+5.  References to Non-firm supply as being excluded from Firm Power was 
+excluded because the group thought it was redundent  - no control area would 
+accept a non-firm supply as being firm.
 
-Kay -- Do you want detail about our specific power and gas activity 
-obligations in the body of the contract, or in the Marketing Plan?  Is the 
-fuel plan included in the Marketing Plan?
+6.  Power rather than energy is being used only bacause that is the decision 
+that has already been made.
 
-Does Bill know this?  Lee is going to want to know that you guys are on the 
-same page.
+This defintion will be further discussed at  the next meeting on Aug 20th in 
+Denver.  Prior to that time, I would like to get your thoughts on how this is 
+shaping up and what additions/deletions are appropriate.  I look forward to 
+hearing your thoughts.
 
-Kay
+Thanks.
+Elizabeth 
+713 853 6349
 
-Stephen Thome@ECT
-04/09/2001 07:19 PM
-Yes, the stabilizer definitely belongs in the contract.  It has been included 
-in our price to Delta.
+Hi
 
-Kay Mann@ENRON
-04/09/2001 05:02 PM
-Steve,
-I know that we specifically included the stabilizer in the Salmon deal.  
-Please confirm that it belongs there so that we can finish up the break out 
-contract.
+I really enjoyed playing yesterday -thanks.  
 
+Can you hit on Wed. afternoon or Thursday lunch or afternoon?
+
+Talk to you soon
+
+I'm available all day on the 23rd and 24th.  The week before I am here all 
+week other than the 20th (Friday).  Thanks
+eas
+
+I will be out of the office until Monday, August 16th.  If you need 
+assistance, feel free to contact either David (39239), Jeff (36911), Leslie 
+(36121), or  Christian (5034647845).  If you need to reach me I can be 
+tracked down at 970 923 6279. 
+
+Thanks and have a great week.
+
+Sager 
+
+Please print
+
+To the Drafting Committee:
+Attached for your review are clean and marked copies of the
+standardized contract. These documents are in Word Perfect; if you are
+unable to open them, please call my secretary Sue Edwards and she can
+send you a fax instead. I will be out of the office for the rest of the
+day but will be back on Monday if you have any questions. In order to
+keep with our mid-August deadline, please call me (312) 258-5659 or fax
+me (312) 258-5600 your comments by 5 pm Chicago time on Tuesday, Aug.
+10. Also, please let me know if you want to have a conference call
+before this goes out to the larger group, as opposed to just reviewing
+the draft one last time once I revise it with all your comments. Pleae
+let me know if there is any time on Aug. 11 or Aug. 12 when you are NOT
+available for a conference call.
 Thanks,
-
-Kay
-
-lee.johnson@ps.ge.com on 04/09/2001 05:55:57 PM
-Kent/Kay-
-
-I've redline the Salmon contract for Exhibits A and B, Purchase Amount,
-Maximum Liability Amount, and Unit Liability Amount.  The Power System
-Stabilizer has been struck from scope, because I can recall Bill Williams
-advising that LV would need them, Delta/Salmon would not.  That's consitent
-with the other units going to CA (w/ Intergen).
-
-Regards,
-
-Lee <<Comparison of Versions 2 to 3 of Salmon Energy
-Agreement_ljredline040901.DOC>>
+Caroline

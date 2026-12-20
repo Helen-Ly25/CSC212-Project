@@ -1,37 +1,89 @@
-- Rita
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>45</OMNICalendarEntryID>
+        <OMNICreatedDate>8/15/2000 3:24:57 PM</OMNICreatedDate>
+        <OMNIEndDateTime>08/16/2000 09:45:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>08/16/2000 09:45:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/16/2000 09:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>Petual Jeanmard @ ENRON                     =
+     </OMNI$AlarmDescription>
+        <OMNIStartDateTime>08/16/2000 09:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/15/2000 03:30:00 PM</OMNIReminderTime>
+        <OMNISubject>Petual Jeanmard @ ENRON       31630                   =
+</OMNISubject>
+        <OMNIStartDate>08/16/2000 09:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/16/2000 09:00:00 AM-08/16/2000 09:45:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/15/2000 03:26:00 PM;08/15/2000 03:26:00 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
- 
-
-I heard.  I'm just pulling intop garage and will call back in a minute
-
-FYI
-Attached is a revised draft including all the comments I received.  This is what we propose to file tomorrow.
-
-The attachments are as follows: 
- Att. 1 - march invoices; 
-Att. 2- SoCalGas' April 10 letter; 
-Att. 3 is our June 8 letter; 
-Att. 4 is SoCalGas July 5 letter; 
-Att 5 is the map of TW's system;
-Att. 6 is Appendix E to the Global Settlement;
-Att. 7 are the tariff sheets 5B.01 and 5B.02.  For the rate sheet 5B.02  we have included the rates in effect on November 1, 1996; November 1, 1998, November 1, 1999, and November 1, 2000.
-
-I will forward to you a complete package of what we file.  Thanks for all the input and help.  Maria
-
- 
-
-Ann, pls. check the spacing and footnotes (make sure they are on the right pages, etc.).  I will call you with further instructions on copying for overnight delivery to our DC office.  thanks, Maria
-
- 
-
-Below is the 2001 schedule for the Houston Aeros.  These tickets will be available on a priority basis for customer entertainment .
- 
-Customer Entertainment
-If you have specific plans to entertain a customer, you can reserve the tickets for any upcoming game by e-mailing  me with your game selection, company and customer name.
- 
-Personal Use
-Tickets for personal use will be distributed periodically for games that have not been reserved for business use.  I will  periodically e-mail  a list of  the available games.  These tickets will be distributed on a first come, first serve basis  following the email notice.   Reservations for personal usage will not be accepted in advance of the email notice.  Also, please keep in mind that tickets may be recalled if a business necessity arises. 
- 
- Please give me a call if you have any questions.
- 
-Thank you,
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>46</OMNICalendarEntryID>
+        <OMNICreatedDate>8/15/2000 11:28:37 AM</OMNICreatedDate>
+        <OMNIEndDateTime>08/16/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>08/16/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/16/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>3013 with EOL</OMNI$AlarmDescription>
+        <OMNIStartDateTime>08/16/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/15/2000 11:30:00 AM</OMNIReminderTime>
+        <OMNISubject>3013 with EOL</OMNISubject>
+        <OMNIStartDate>08/16/2000 10:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/16/2000 10:30:00 AM-08/16/2000 11:30:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/15/2000 11:28:55 AM;08/15/2000 11:28:55 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

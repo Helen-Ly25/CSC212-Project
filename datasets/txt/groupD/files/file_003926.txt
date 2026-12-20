@@ -1,77 +1,79 @@
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
+I would modify this language to something like:
 
-As you can see,I have stepped up my level of coordination with PGE legal on 
-California. Let me know if you here anything else from Stan Horton.
-	"Fergus, Gary S." <GFergus@brobeck.com>
-	04/11/2001 08:50 PM
-		 
-Richard,
- I contacted Al Alexanderson at Portland General as you suggested to
-set up a meeting with the Portland General traders to learn about their
-trading strategies.  This will probably happen some time next week.  In my
-discussion with Al, they have taken the approach of creating a supply stack
-for all of their OOM and bids over $150 and are applying a most expensive
-first approach to establishing cost basis for FERC and other requests.  I
-think it makes sense to look at what they have done and see how their
-proposal would work on EPMI data and vice versa.  Do you concur?
+Notice of Operational Changes.  Customer agrees to advise EESI at least two days (48 hours) in advance to the contacts listed in Schedule ____ by fax or e-mail of any event that may impact energy demand at any of its Accounts (e.g., equipment installations, outages, shutdowns, repairs, openings or closings, changes in operating hours) by an amount greater than either (i) ___ % of the Hourly Load for such Account during the same hour in the prior year or (ii) 0.5 MW of demand (each an "Operational Change").  If such Customer fails to notify EESI of an Operational Change, Customer will reimburse EESI for any Energy Imbalance Charges incurred by the Customer or EESI as a result of such Operational Change.  The mechanism for penalty calculation is specified in Schedule ____.
+Hope this helps.
 
-Thanks
-Gary
+Mallik
 
-=======================================================
-This email message is for the sole use of the intended recipient(s) and may 
-contain confidential and privileged information. Any unauthorized review, 
-use, disclosure or distribution is prohibited. If you are not the intended 
-recipient, please contact the sender by reply email and destroy all copies of 
-the original message.
+Here is the master
+  
 
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
+<Embedded Picture (Device Independent Bitmap)>
 
-This is good news---for once.
-	"Fergus, Gary S." <GFergus@brobeck.com>
-	04/16/2001 05:28 PM
-		 
-Richard,
- Mike Day just told me that he has obtained a 60 day extension for
-all proceedings before the PUC in the SCE case.  Thus, there will be no
-hearing on Thursday on our motion to dismiss.
+Chris and Murray,
 
-Thanks
-Gary
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
 
-=======================================================
-This email message is for the sole use of the intended recipient(s) and may 
-contain confidential and privileged information. Any unauthorized review, 
-use, disclosure or distribution is prohibited. If you are not the intended 
-recipient, please contact the sender by reply email and destroy all copies of 
-the original message.
+Jeff
 
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
+ 
+Jeff Richter                            503.464.3917 (w-pdx)
 
-Attached for your review is a letter to Gary Edwards.
+One more item, is there anyway I could get this info from June forward instead of current day forward?
+Chris and Murray,
 
-Your resume was not attached to your e-mail. I don't have any openings in 
-Enron Wholesale, but I will send your resume around.
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
 
-	"Kevin Risley" <KRISLEY@smklaw.com>
-	04/12/2001 01:36 PM
-		 
-Richard-
+Jeff
 
-        As I mentioned in a voice mail I left a little earlier, Iam currently 
-looking for a position in litigation, with a preference for some work in the 
-appellate area.  Kristina Mordaunt and David Koogler suggested that I contact 
-you to see if there is anything presently available.  I am taking the liberty 
-of attaching a resume and list of reported decisions so you can see my 
-background.  If you don't mind, I will try to call you the first part of next 
-week.  If you would like to talk before then, I can be reached at 
-713-754-6300.
+ << File: Curves.xls >> 
+Jeff Richter                            503.464.3917 (w-pdx)
+
+It is now apparent that the Change Notification Process, in particular Material Changes in Consumption, is more convoluted than what first appeared. To that end I am proposing the following:
+
+1. A standing meeting to be held on Wednesdays at 2.00pm for the next 4 weeks to address the issues and formalize a Process Flow for each occurrence.
+2. Draft Process Flow Documents to be prepared in the interim and passed out ASAP to all relevant parties for comment.
+3. All comments/issued to be addressed through the Wednesday meeting.
+
+An invitation for the meeting will be sent out shortly. Your attendance at yesterday's meeting was instructive and appreciated. Let's all try and get a good solid system in place by mid-October.
+
+Also, a request for the attached questions to be sent out was proposed. Please review the questions and provide comments and/or add other issues you feel are not addressed. Please send your replies to all in the distribution list above. (I will be out of the country for 2 weeks and not have access to e-mail).
+
+ 
+
+Thank you for your participation.
+
+Martin
+
+Jeff,
+	Thanks for the e-mail. One question, why is the PG&E curve lower in price going forward than the wholesale curve price.
+
+Chris and Murray,
+
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
+
+Jeff
+
+ << File: Curves.xls >> 
+Jeff Richter                            503.464.3917 (w-pdx)
+
+Joshua,
+
+	I will not be able to attend this meeting. I will probably have some time open late this afternoon around 3:30.
+
+									Chris
+Chris -
+
+Just a message to see if you have any time tomorrow at 10AM to meet with
+Todd Taylor.  He wants to get with us to discuss how our effort fits in with
+all the others going on.  Please let me know sometime this afternoon after
+you get in the office.  Thanks.
+
+> kpmg LLP  Information Risk Management
+Joshua P. Galv?n
+Senior Associate
+700 Louisiana, Ste. 3200
+Houston, Texas  77002
+713/319-2082 (wrk)
+713/256-8499 (mob)
+jgalvan@kpmg.com

@@ -1,81 +1,102 @@
-*  The following entities filed motions for an immediate modification and t=
-o=20
-intervene regarding the Commission's emergency order December 8 approving t=
-he=20
-CA ISO's tariff amendments.  ER01-607-000, ER00-95-000 et. al.  Filed=20
-December 13, 2000.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>252</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 zajoja PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 duno
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>
 
--  WESTERN POWER TRADING FORUM
--  RELIANT ENERGY POWER GENERATION
--  PACIFIC GAS AND ELECTRIC
--  CA ISO
--  DYNEGY POWER MARKETING
+<OMNICalendarEntry>
+<OMNICalendarEntryID>253</OMNICalendarEntryID>
+<OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+bu
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 gi PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 silozo PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave cefamu flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+vetotusa
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+</OMNICalendarEntry>
 
-*  SOUTHERN ENERGY COMPANIES filed a supplemental protest regarding PJM's=
-=20
-Order 2000 Compliance Filing.  RT01-2-000.  Filed December 14, 2000.
-
-(2) OATT/TRANSMISSION
-
-*  UGI UTILITIES filed an interconnection agreement with ALLEGHENY ENERGY=
-=20
-SUPPLY CO.  ER01-617-000.  Comments due by December 28, 2000.
-
-*  PUBLIC SERVICE COMPANY OF NEW MEXICO filed proposed revisions to its FER=
-C=20
-Electric Tariff, a statement of Policy and Code of Conduct governing the=20
-relationship between itself and wholesale power marketing affiliates and a=
-=20
-notification of a change in status relating to its authorization to sell=20
-power at market-based rates.  ER01-615-000.  Comments due by December 28,=
-=20
-2000.
-
-*  AMERICAN ELECTRIC POWER SERVICE CORP. (AEP) filed an executed=20
-interconnection agreement between INDIANA MICHIGAN POWER CO. and DUKE ENERG=
-Y=20
-BERRIEN.  The agreement is pursuant to AEP COMPANIES' OATT.  ER01-626-000. =
-=20
-Comments due by December 29, 2000.
-
-*  COMMONWEALTH EDISON CO. filed revisions to its OATT to reflect the=20
-creation of a new generation subsidiary of EXCELON CORP., COMED's holding=
-=20
-company.  ER01-628-000.  Comments due by December 29, 2000.
-
-*  DETROIT EDISON COMPANY filed a Service Agreement for Network Integration=
-=20
-Transmission Service under the Joint OATT between itself and CONSUMERS=20
-ENERGY.  The Service Agreement is between itself and NORDIC MARKETING. =20
-ER01-622-000.  Comments due by December 28, 2000.
-
-*  DETROIT EDISON COMPANY filed service agreements for short-term firm and=
-=20
-non-firm point-to-point transmission service under the joint OATT between=
-=20
-itself and CONSUMERS ENERGY. The Service Agreement is between itself and H.=
-Q.=20
-ENERGY SERVICES.  ER01-621-000.  Comments due by December 28, 2000.
-
-*  LOUISIANA GENERATING filed a motion to intervene and protest regarding=
-=20
-SOUTHWESTERN ELECTRIC POWER COMPANY's Restated and Amended Electric System=
-=20
-Interconnection Agreement between SOUTHWESTERN and LOUISIANA GENERATING. =
-=20
-ER01-504-000.  Filed December 13, 2000.
-
-*  ALLIANT ENERGY CORPORATE SERVICES filed a response to several protests=
-=20
-regarding its proposed amended OATT.  ER01-312-000.  Filed December 14, 200=
-0.
-
-*  ELECTRICITIES OF NORTH CAROLINA, PIEDMONT MUNICIPAL POWER AGENCY and the=
-=20
-CITIES OF ORANGEBURG and SENECA, SC filed a motion to intervene and protest=
-=20
-regarding DUKE ENERGY, CAROLINA POWER & LIGHT and SOUTH CAROLINA ELECTRIC &=
-=20
-GAS' proposed accounting and rate treatment of start-up costs associated wi=
-th=20
-establishing a new RTO.  EL01-13-000.  Filed December 14, 2000.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>254</OMNICalendarEntryID>
+<OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 pa va AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+</OMNICalendarEntry>

@@ -1,78 +1,73 @@
-;@@@@@@@@@
+Les
 
-      We've experienced an unprecedented number of emergency situations during the past several months (weather, terrorist attacks, internet outages, etc.), all of which has been handled quite well by our market services group.  With the last two incidents being so close occurring within one week our Market Services Group has been worked to the limit.  So, if you have the opportunity, put in a kind and supportive word to a scheduler, take a gas controller to lunch, buy a customer rep. a drink (or two) , do what you can to recognize their efforts. Thanks
+Mike's in a meeting right now, but I'll check with him when he gets out. I 
+don't see this trade anywhere in his trade log. 
 
-Dan
+Kate
 
-A;0042029;PPRSDNTS  ;014;008;N;Danny McCarty;Danny McCarty - (Approved);
+Stephanie Piwetz   04/30/2001 12:26 PM
 
-;@@@@@@@@@
+Kate, verballed trade with Powerex, they show trade date as 4/26 as opposed 
+to our 4/25.  Please check with Mike.  Thanks
 
-Thanks.  Wow, you're quick on email.  Jeff and I will be the only attendees.
-m
+I just entered an index deal for one of our traders, and came across 
+something I hadn't noticed before. In EnPower, we have several choices for 
+the Dow Jones Mid-Columbia index, but none called specifically "Mid-C Firm 
+Peak." We have non-firm peak, and something called "Mid-Columbia Index." 
 
-Guys,
+I'm just wondering how to specify that I want the deal to settle against the 
+Dow Jones Mid-C PEAK index. In this case, because I was entering a 
+round-the-clock (all hours, all days) deal, I had to enter three different 
+deals to specify the three different indices - Mid-C Peak, Mid-C Off Peak, 
+and Mid-C Sundays and Holidays. But I don't see a Mid-C Peak choice, so I 
+entered the first as Mid-C Index.
 
-Attached is a resume for a guy I know via technology and a very old parental 
-friendship.  He is a very aggressive guy and marketer type.  He has the 
-personality to be an originator or mid-marketer.  He would pound the phones.
+Deal numbers are:
+597244 - Peak
+597245 - Off Peak
+597246 - Sundays/Holidays
 
-Follow up if you want to talk with him.
+I just wanted to ask because when you guys plug the index prices in here I 
+want to make sure that "Mid-C Index" gets the peak price. Could you let me 
+know if it doesn't? And if that's the case, then I'll need to have another 
+pub code set up for peak price.
 
-I am going to forward on to technology guys too but wanted to give you first 
-crack.
+Thanks for your help on this. Please let me know if you have any questions.
 
-Mike
-Hello Mike,
+Thanks,
+Kate
+503-464-7486
 
-It has been a while since my last communication with you. I hope all is well.
+596370 - changed to Reliant
 
-I want you to know that I greatly appreciated you helping me get in touch 
-with Ken Rice and all of the other folks at EBS last year. We made great 
-strides and came very close to doing a deal between our organizations. 
-However, Comdisco recently has come under some financial duress and is most 
-likely going to be sold off in pieces.
+Evelyn Metoyer@ENRON
+04/30/2001 02:35 PM
+BLOOMBERG
+aLL O.K.
 
-I have been talking with some of the folks within EBS about the possibility 
-of an origination position with their group. However, I am of the opinion 
-that EBS is slightly ahead of the market, and therefore the timing may not be 
-right for me to consider an origination position with EBS.
+PREBON WEST
+Chris Mallory
+deal 596370
+Prebon shows cp as Reliant
 
-With that being said, I would be very interested in exploring what 
-opportunities might exist within your Global Markets group from an 
-origination standpoint. As you know, I am professionally aggressive, mentally 
-tough and fearless of contacting potential clients. I have solid experience 
-in professional selling, possess excellent communication and entrepreneurial 
-skills.
+AMEREX WEST
+all deals o.k.
 
-Mike please consider the attached resume below. I would welcome the 
-opportunity to meet with you or the appropriate person within your 
-organization at any time.
+596368 - changed to powerex
 
-Thanks again, and I hope to hear from you.
+Kerri Thompson@ENRON
+04/30/2001 02:15 PM
+596368
+broker has powerex
 
-Richard Dukes
+Monica Lande
+11/20/2000 02:25 PM
+Cheryl Johnson@ENRON
+11/20/2000 02:29 PM
+Attached is the Preliminary Name Change/Merger notification report for Nov. 
+2000.  The final list with any additions will go out on Wed, Nov 22.  
 
-Richard T. Dukes
-Account Sales Manager
-Comdisco, Inc.
-713 479-1808
-rtdukes@comdisco.com
+Name overlays will be done today, Mon, Nov. 20, right after notification is 
+given, and shortname changes will be done on Wed, Nov. 22. 
 
- - RTDComdisoRESUME.doc.rtf
- - Richard Dukes.vcf
-
-Jeff, attached below is my first cut at the org memo.  Please review, make 
-additions,comments and corrections and return it via a word document on 
-email.  Once i receive comments from all the individual business heads then 
-I'll ciculate again for final review and commentary.
-
-Mike
-
-Ken,
-
-Per my voicemail, we are having an all employee meeting on next Monday at the 
-Hyatt Regency.  The purpose of this meeting is to pull everyone together for 
-an update on EGM and a brief presentation from all the business units within 
-EGM.  This includes about 1 hour of business and then drinks and food - we 
-expect about 500 people.
+Records on this report will be inactivated on Fri.,  Dec. 1.

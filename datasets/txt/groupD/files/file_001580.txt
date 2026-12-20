@@ -1,76 +1,74 @@
-Please also send a copy of draft to Kim Ward (EB3204A) and one to me (EB2860).
+Mary:  Do you want to answer Laurel?  I haven't heard anything further about 
+"paperless confirms".  I'll also ask Mark for an update.  Thanks.
 
-Thanks,
-
-Jay
-
-Jeff,
- How would you like me to respond to Linda concerning ENA contracts that are 
-being assigned to HPL as a part of Project TripleLux?  
-	Linda S Bryan
-	03/27/2001 02:06 PM
+Sara Shackleton
+	Laurel Adams
+	03/06/2001 03:55 PM
 		 
-Dan,
+Ladies,  
 
-Has this all been taken care of through the assignments from HPL to ENA?  
+Could one of you please tell me what is Legal's position on generating 
+confirms for EOL trades?  I was under the impression (evidently false) that 
+we did NOT send confirms for gas  deals done on EOL.  I did hear that legal 
+was currently reviewing this issue.  Do you know where it stands, or who the 
+best person to contact about this would be?  Please let me know.
 
-Please let me know if there is anything that Global Contracts needs to do.
+We are looking to do some confirm automation (at last, at last!) and one of 
+the issues we are looking at is do we REALLY need to send paper confirms for 
+trades done on EOL.  It seems that it would just give someone one more chance 
+to dispute the trade.  
 
-Thanks,
-Linda
+Mary, I was at the DCAF conference where you spoke on the issue of electronic 
+confirmtions and on line trading, but I don't remember how far Enron was on 
+these issues.  
 
-Linda, Elizabeth Hernandez thought I should contact you about ENA Texas 
-contracts.  Are the contracts we have in place as ENA sufficient to handle 
-deals that once was done as HPL but will be done as ENA going forward?  We 
-are wanting to make sure that we do not have to renegotiate contracts with 
-our counterparties or be caught off guard by a contract not being in place 
-once the AEP transaction is complete.  Basically, do we have the contracts in 
-place to hit the floor running after the HPL sale to AEP goes through?
+Sara,  It seems like we talked about this as part of a larger conversation on 
+web-based confirms.  
 
-Dave Baumbach
-x35384
+I would be grateful to hear both of your thoughts/concerns related to the 
+above.  
 
-Barbara,
- 
- The information requested in Specification 13 is readily ascertainable from 
-the Transaction Agreements for the Entex contracts supplied pursuant to 
-Specification 3.
+Thanks very much for your help!
 
-      Dan
+Mark:  Where do we stand on this issue?
 
-Phil,
- My email at enron is:   Dan.J.Hyvl@enron.com
+Sara Shackleton
 
-	Phil DeMoes@ENRON
-	03/28/2001 11:36 AM
+FYI
+
+Sara Shackleton
+	Brant Reves/ENRON@enronXgate
+	03/06/2001 02:07 PM
 		 
-Dan,
+Issue has been resolved.  Please disregard.  The $500M amount quoted below 
+was eventually changed to $0 and reconfirmed.
 
-What is your email address?  I can't tell internally.  It looks like
+thanks
+brant
 
-danj.hyvl@ect.com
+Gas Producers Liquids Inc. - Omnibus confirmations only - No ISDA
 
-Correct?  Southern Co. (Donna Bailey will be sending a marked-up exhibit for 
-your review)
+How do we margin this LC customer when the Exposure Thresholds are not 
+consistant across each Annex B?  Their financial mark to market exposure is 
+currently $1.3MM.
 
- 4105SF
+		Annex
+Trades		B-Credit Line
+		
+QL3281.1		$0
+QL3360.1		$0
+QN8251.1		$0
+QN8251.2		$0
+QQ7096.1		$0
+QQ7109.1		$500,000
+QR4386.1		$0
+QS3259.1		$0
+QS3259.2		$25,000
 
-Please mail or email these to the parties as Jason requested.
+Brant
 
-Kim,
- The language is awkward but okay.  Question, for weekends, Sat, Sun & Mon 
-you probably want to use the Gas Daily Midpoint Price published on Tuesday. 
-Otherwise, the Tues price is published wednesday, etc  and the friday price 
-is published on Monday.  Or do you want to use and average of the price 
-applicable for Friday flow and the price applicable for Monday flow for the 
-weekend period.  Just questions to consider.  Please call if you need to 
-include any of the above concepts in the offer.
+Let's talk in the a.m.
 
-	Kim Ward
-	03/28/2001 04:02 PM
-		 
-Dan,
-
-Attached is some language that we are considering for a deal.  Could you take 
-a look at is and give me the "legal" ok on it?  Or add to or Change it so 
-that we are legally comfortable with it?
+Sara Shackleton
+	Paul Radous/ENRON@enronXgate
+	03/06/2001 12:58 PM

@@ -1,0 +1,5 @@
+files,method,stage,ms
+16000,ours,scan,2030.86
+16000,ours,exact,4867.66
+16000,ours,fingerprint,5642.23
+16000,ours,group,1238.82

@@ -1,74 +1,73 @@
-Bill D Hare
-	04/16/2001 05:51 PM
-		
-We informed Tana that we made the change in Global Counterparty to include, 
-"a division of Cargill Incorporated".   We will meet in the near future to 
-discuss the issues surrounding division and trade name setups in Global 
-Counterparty.
+On the load side I think that I would simply use CAISO actual load.  While 
+they don't split out NP15 from SP15, I think that using the actual number is 
+better than the "scheduled" number.  The utilities play lots of game on the 
+load side, usually under-scheduling depending on price.
 
-Bill         
+I think the presentation looks good.  It would be useful to share this with 
+others up here once you have it finished.  I'd like to see how much gas 
+demand goes up with each additional GW of gas-generated electricity, 
+especially compared to all gas consumption.  I was surprised by how small the 
+UEG consumption was compared to other uses.  If it is the largest marginal 
+consumer then it is obviously a different story.
 
-Bill -
+Let's talk.
 
-If Sam's description below of the GCP procedure is correct, it looks to me 
-like something needs to be changed.  The difficulty lies in the fact that the 
-confirmation system reads the counterparty's name from Global Counterparty.  
-Since divisions of companies are not legal entities they do not have the 
-power to contract in their own names.  If the correct legal name is not in 
-Global Counterparty, the confirmation goes out with the wrong legal name on 
-it seriously compromising the contract itself.  That is the source of Tana's 
-concern regarding the correct entering of divisions in the system.  
+Check out NP Gen & Load.  (aMW)
 
-My suggestion is that Global Counterparty use the same name that the customer 
-has signed on the EnronOnline Password Application -- my understanding is 
-that the EnronOnline team returns inappropriate Applications to the customer 
-until they are correctly completed.
+Please review the attached draft Enron comments in response to the San Diego 
+request for natural gas price caps.  The comments reflect Becky Cantrell's 
+comments (which are reflected in red line).  Please respond to me as soon as 
+possible with your comments, and please pass it on to anyone else who needs 
+to see it.
 
-In this particular case since the counterparty is still not allowed to 
-transact on EnronOnline almost a month after sending in their application 
-they are understandably upset and are now complaining.  I would appreciate it 
-if you could get this one fixed today and, if you have any problem with 
-changing the GCP procedure, please let me know.
+Thanks
 
-Mark
+Sarah
 
-	Tana Jones
-	04/16/2001 03:11 PM
-		 
-	Samuel Schott
-	03/28/2001 01:09 PM
-		 
-FYI...
+Faith,
 
-Cargill Ferrous International is setup correctly in the Global Counterparty 
-System as a Division of Cargill, Inc.
-Cargill Ferrous International is the full name of this division and setup as 
-such in GCP with a Sub-to-Legal Link
-to Cargill, Inc. per GCP procedure.
+ Regarding the 2001 plan, the members of the west desk are as follows:
 
-Also, the Global SAP team (Cheryl Johnson) would need Legal Name Change 
-documentation from the Counterparty
-in order to change this name.
+ Name   Title
+ 
+ Trading
+ Phillip Allen  VP
+ Mike Grigsby  Director
+ Keith Holst  Manager(possible Director)
+ Janie Tholt  Director
+ Steve South  Director
+ Frank Ermis  Manager
+ Tori Kuykendall  Manager
+ Matt Lenhart  Analyst(possible associate)
+ Monique Sanchez Commercial Support Manager
+ Jay Reitmeyer  Senior Specialist
+ Ina Rangel  Assistant (split costs with middle market)
 
-Best Rgds.
+ Marketing
 
-Samuel x3-9890 (GCP)
-Enron Net Works _ Global Data Management
+ Barry Tycholiz  Director
+ Mark Whitt  Director
+ Paul Lucci  Manager (possible Director)
+ 2-3 TBD
 
-Any updates on adding the correct legal name to this counterparty name?
+Do I need to give you the names of our operations group?
+
+Special Pays-  I believe Mike Grigsby has a retention payment due this year.  
+Also we should budget for another $150,000 of special payments.
+
+I know you have been working with Barry T.  if his headcount is different on 
+the Marketing staff use his numbers.  Let me know if there is anything else 
+you need.
+
+Phillip
+
+ 
 
 	
 	
 
-Hello,
+http://ecthou-webcl1.nt.ect.enron.com/gas/
+       
+All the gas reports are under west desk
 
-Yes, GCP provides the links to establish the correlation between the parent 
-and child for our downstream systems.
-GCP procedure is to create Counterparty names that reflect either the 
-Tradename / Division name or Parent Name  - - not both simultaneously.
-(Although, we have broken that rule for Legal in the past.) This defeats the 
-purpose of using a Tradename.
-
-Best Rgds.
-
-Samuel
+Call Brian Hoskins for a password

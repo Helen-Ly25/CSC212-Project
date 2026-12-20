@@ -1,74 +1,75 @@
-Company                                         Pay    Ex     Ratio
+______________________________________________________________________
+To unsubscribe, write to financewise-unsubscribe@listbot.com
 
-Copart (Nasdaq:CPRT)                            1/24  1/25    2:1
-MicroStrategy (Nasdaq:MSTR)                     1/26  1/27    2:1
-Morgan Stanley Dean Witter (NYSE:MWD)           1/26  1/27    2:1
-SurgiLight (Nasdaq:SRGL)                        1/26  1/27    2:1
-Razorfish (Nasdaq:RAZF)                         1/27  1/28    2:1
-CYTYC (Nasdaq:CYTC)                             1/28  1/31    2:1
-Forward Air (Nasdaq:FWRD)                       1/28  1/31    3:2
-Human Genome (Nasdaq:HGSI)                      1/28  1/31    2:1
+RiskNews Update - http://www.RiskNews.net
 
-6. IPO Commentary
+==================================================================
+RiskNews Update - week ending 27/4/2001
+http://www.risknews.net
+News for derivatives and risk management professionals
+===================================================================
 
-The IPO market is back in action, with a host of companies going public
-this week.  This week's Smart!IPO Report presented in-depth analyses of
-6 upcoming IPOs =0F- we provided a detailed description of their
-businesses and the industries in which they operate and then we
-identified specific success factors for why we believe they are likely
-to be strong performers.
+Dear Subscriber,
 
-On Monday, the 2000 IPO market started off just as the 1999 IPO
-market came to an end:  business-to-business IPOs are still in high
-demand.  Shares of Neoforma (Nasdaq:NEOF), an online marketplace for
-medical supplies, exploded over 300%.  Subscribers to the Smart!IPO
-report were notified of Neoforma's excellent potential in a recent
-issue.  The pipeline for the remainder of this week as well as for
-the next several weeks is full of companies that are focusing on the
-business-to-business area as well as the Internet infrastructure
-space.  For a full analysis on those companies expected to
-outperform, subscribe to a FREE 2-week free trial at:
-http://www.smartportfolio.com/freetrial
-<A HREF=3D"http://www.smartportfolio.com/freetrial">AOL users click
-here.</A>
+Welcome to RiskNews Update!
 
-7. IPOs Trading Monday
+A week full of news for the risk management and derivatives professions
+culminated in the RiskNews exclusive that World Bank treasurer and chief
+investment officer Afsaneh Mashayekhi Beschloss has stepped down to become
+a partner of Carlyle Group, the Washington-based private equity investor.
+Beschloss oversaw a $48 billion investment portfolio at the World Bank, as
+well as its $12 billion pension fund. A successor to Beschloss, who leaves
+in May, has yet to be named.
 
-Neoforma.com (Nasdaq:NEOF) - Provider of business-to-business e-
-commerce services for medical products, supplies and equipment.
-Price: 13 Open: 39 7/8 High: 60 15/16
-Close: 52 3/8  Change: + 39 3/8 (+302%)
+The BIS, which issued a number of reports this week, found that financial
+firms using one-day value-at-risk (VAR) models could be seriously
+underestimating their exposure to market risk. The BIS said
+liquidity-adjusted VAR models, which estimate risk using holding periods
+determined by the length of time that would be required to unwind
+positions, produce, on average, five times higher estimates of risk than
+standard VAR.
 
-8.  IPO Calendar
+In the operational risk world, two of the leading players PwC and NetRisk
+have tied their resources to create a joint initiative called OpVantage
+that will be headed by Dan Mudge, a co-founder of NetRisk. It aims to take
+advantage of the introduction of an operational risk charge as stipulated
+in the Basle II capital accord proposals.
 
-For a calendar of upcoming IPOs and extensive information concerning
-the IPO market, please visit: http://www.smartportfolio.com/ipo
-<A HREF=3D"http://www.smartportfolio.com/ipo">AOL users click here.</A>
+Meanwhile, the value of non-performing loans held by Japanese financial
+institutions is ?151.1 trillion ($1.25 trillion), representing about 30%
+of gross domestic product and 28% of total loans, according to the latest
+figures released by the Democratic Party of Japan
 
-Expected: JAN24-25
-Regent Communications Inc (NASDAQ:RGCI)
-A radio broadcasting company focused on acquiring, developing and
-operating radio stations in small and mid-sized markets.
+On the technology front, GFInet's online FX options broking system is
+likely to be postponed until May, due to delays in connecting clients to
+the system, the firm said; while BNP Paribas and Commonwealth Bank
+invested in BondsInAsia and asiabondportal.com, respectively.
 
-Expected: JAN24-25
-Atlas Pipeline Partners LP (AMEX:APL)
-Formed to acquire natural gas pipeline gathering systems owned by Atlas
-America and Resource Energy. Subsidiary of Resource America, Inc.
-(NASDAQ:REXI)
+Christopher Jeffery
+Editor, RiskNews
 
-Expected: JAN25-26
-T/R Systems Inc (NASDAQ:TRSI)
-Designs, develops and markets digital document processing and printing
-systems, consisting of proprietary software and hardware, for the
-print-on-demand market.
+Tel: 44 (0)20 7484 9880
+E-mail:cjeffery@riskwaters.com
 
-Expected: JAN25-26
-Extensity Inc  (NASDAQ:EXTN)
-Provider of Internet-based workforce optimization software applications
-designed to improve the productivity of employees across the enterprise
-and to enhance enterprise operating efficiency. (INTERNET)
+RiskNews Update - 27/4/01
 
-Expected: JAN25-26
-724 Solutions Inc (NASDAQ, TORONTO:SVNX, SVN)
-Provider of an Internet infrastructure solution to financial
-institutions. (INTERNET)
+Headlines/Technology and Exchanges/People/Events
+
+===================================================================
+Headlines - 27/4/2001
+===================================================================
+
+27 April - Financial firms using one-day value-at-risk (VAR) models could
+be taking account of just 20% of their exposure to market risk, according
+to research carried out by a group of international regulators
+
+27 April - Germany's new national debt agency, founded last September,
+will stage its capital markets debut in early June when it takes on the
+German finance ministry's debt management activities. Initially, the
+Frankfurt-based Bundesrepublik Deutschland Finanzagentur will deal
+primarily in money-market instruments - the finance ministry's main tools
+
+27 April - The RISConsulting Group is preparing to roll out in the third
+quarter a Web-based aircraft pricing facility, which the Boston risk
+management company believes could trigger the creation of a new
+derivatives market

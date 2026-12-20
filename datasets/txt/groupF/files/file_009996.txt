@@ -1,0 +1,76 @@
+To all,  we are compiling a list of all common data ( documents, excel spreadsheets, etc...) contained on our O:drive and M:drive infrastructure that will be required for NetCo.  The assumption is that no transactional deal type data will be migrated. Please forward any directory names that will be required for Netco to me. For example,  O:\common\directoryname etc......If there are additional people or resources that I can coordinate with please let me know.  I am available to meet and assist in anyway possible.  
+
+Thanks, 
+Mike Croucher 
+
+Dawn,
+
+Please leave all risk types to the same books.  We won't be splitting the index out this time.
+
+Thanks
+
+Kam,
+
+As we discussed this morning, the traders will be using their physical books to log onto EOL with the exception of the financial desk (John Arnold and team).  Behind the scenes, EOL will  set these traders up in the Counterparty Alternates table to have the books "flip" to the respective financial book when a financial trade is hit.  
+
+Also, any word yet on the traders wanting a different book for price, basis and index.  We are still under the assumption that the trades will book under one book.
+
+Please let me know if you have any further questions.
+
+Thanks,
+Dawn
+
+FYI....
+
+To keep things consistent all of the traders, except the financial group, will use their physical books to log in for EOL. 
+
+Kam,
+
+As we discussed this morning, the traders will be using their physical books to log onto EOL with the exception of the financial desk (John Arnold and team).  Behind the scenes, EOL will  set these traders up in the Counterparty Alternates table to have the books "flip" to the respective financial book when a financial trade is hit.  
+
+Also, any word yet on the traders wanting a different book for price, basis and index.  We are still under the assumption that the trades will book under one book.
+
+Please let me know if you have any further questions.
+
+Thanks,
+Dawn
+
+Mark,
+ 
+I don't know if your friend is still looking for risk people but here is a resume of someone I would highly recommend.  He used to work for me on the East desk.
+ 
+KK
+ 
+Hi Kam,
+ 
+Attached, is my resume for you to forward to Mark.  Keep in touch.
+ 
+Gas Daily is out!!  No, wait.... I don't see it......
+ 
+Warm, warm........
+ 
+ 
+Thanks for your help,
+ 
+JR
+ 
+
+Hey,
+
+Phillip already made reservations and Jeff is waiting to make sure he can go.  Darren and his wife have made their plans, and Dawn and Gary have also, I think.  I will next week, and a couple other girls from risk are going too.  We're leaving on the 13th, returning the 16th.  Staying at the Mirage. 
+
+You could win thousands in Vegas to use for your house.  What other vacation can do that.
+
+Well, we think we should hear something today as far as who we work for now.  I'm sure it will be next week though.  We're assuming it will happen and have been setting up all new files and databases.  It should be interesting.
+
+How is your job?  Does Kyle Lilly work for you now?
+
+Later,
+Kam
+
+Maybe so, I'm guessing that is during Spring Break again?  Not too sure if
+I really liked it with that many people out there, too many high dollar
+tables.  Have you guys already made reservations?  Give me a little more
+info but I kind have been saving for the house.  It should be ready around
+late March or early April and I know I will have to buy a lot of stuff for
+that, like a kegorator you know important things.

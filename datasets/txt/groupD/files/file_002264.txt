@@ -1,78 +1,75 @@
-Sent:   Wednesday, August 29, 2001 11:02 AM
-               Whoops I did it again,......I'm not that innocent...
+- SANDIEGO.DOC
 
-   **********************************************************************
-            This e-mail is the property of Enron Corp. and/or its relevant
-         affiliate
-            and
-            may contain confidential and privileged material for the sole
-   use
-      of
-         the
-            intended recipient (s). Any review, use, distribution or
-      disclosure
-         by
-            others is strictly prohibited. If you are not the intended
-      recipient
-         (or
-            authorized to receive for the recipient), please contact the
-      sender
-         or
-            reply
-            to Enron Corp. at enron.messaging.administration@enron.com and
-      delete
-            all
-            copies of the message. This e-mail (and any attachments hereto)
-      are
-         not
-            intended to be an offer (or an acceptance) and do not create or
-         evidence
-            a
-            binding and enforceable contract between Enron Corp. (or any of
-      its
-            affiliates) and the intended recipient or any other party, and
-   may
-         not
-            be
-            relied on by anyone as the basis of a contract by estoppel or
-         otherwise.
-            Thank you.
+Mr. Buckner,
 
-   **********************************************************************
+ For delivered gas behind San Diego, Enron Energy Services is the appropriate 
+Enron entity.  I have forwarded your request to Zarin Imam at EES.  Her phone 
+number is 713-853-7107.  
 
-I am going to go home an watch the Austin Power's movies over and over tonight...
+Phillip Allen
 
-Oh yeah!!! I'm down with that....
+Lucy,
 
-When I am back in Calgary your whole desk is going to have listen to this
-shit all day over the box...
+ Here are the rentrolls:
 
-    -----Original Message-----
-[mailto:IMCEANOTES-Rob+20Laird+20+3CRLaird+40natsource+2Eca+3E+40ENRON@ENRON
-.com]
+ Open them and save in the rentroll folder.  Follow these steps so you don't 
+misplace these files.
 
-   Sent:   Wednesday, August 29, 2001 12:28 PM
-   You are a visionary....
+ 1.  Click on Save As
+ 2.  Click on the drop down triangle under Save in:
+ 3.  Click on the  (C): drive
+ 4.  Click on the appropriate folder
+ 5.  Click on Save:
 
-   -----Original Message-----
-   Lady with python on one side , Star wars on the other...
+Phillip
 
-       -----Original Message-----
-[mailto:IMCEANOTES-Rob+20Laird+20+3CRLaird+40natsource+2Eca+3E+40ENRON@ENRON
-   .com]
+Richard Burchfield
+10/06/2000 06:59 AM
+Phillip,
+ Below is the issues & to do list as we go forward with documenting the 
+requirements for consolidated physical/financial positions and transport 
+trade capture. What we need to focus on is the first bullet in Allan's list; 
+the need for a single set of requirements. Although the meeting with Keith, 
+on Wednesday,  was informative the solution of creating a infinitely dynamic 
+consolidated position screen, will be extremely difficult and time 
+consuming.  Throughout the meeting on Wednesday, Keith alluded to the 
+inability to get consensus amongst the traders on the presentation of the 
+consolidated position, so the solution was to make it so that a trader can 
+arrange the position screen to their liking (much like Excel). What needs to 
+happen on Monday from 3 - 5 is a effort to design a desired layout for the 
+consolidated position screen, this is critical. This does not exclude 
+building a capability to create a more flexible position presentation for the 
+future, but in order to create a plan that can be measured we need firm 
+requirements. Also, to reiterate that the goals of this project is a project 
+plan on consolidate physical/financial positions and transport trade capture. 
+The other issues that have been raised will be capture as projects on to 
+themselves, and will need to be prioritised as efforts outside of this 
+project.
 
-      Sent:   Wednesday, August 29, 2001 12:25 PM
-      I would go with the star wars painting on the side myself...
+I have been involved in most of the meetings and the discussions have been 
+good. I believe there has been good communication between the teams, but now 
+we need to have focus on the objectives we set out to solve.
 
-      -----Original Message-----
-      Don't forget pink fuzzy dice and chain steering wheel and red
-   interior
-      lights. Chicks are going to love it. I'm going to get a chick with a
-      python
-      wrapped around her painted on the side and get those tires that stick
-      out 6
-      inches from the wheel wells with gold plated rims. SWEET! The funny
-      thing
-      is that in some neighborhoods in Houston (predominately latin) that
-      would
-      be a killer ride.
+Richard  
+Allan Severude
+10/05/2000 06:03 PM
+From our initial set of meetings with the traders regarding consolidated 
+positions, I think we still have the following issues:
+We don't have a single point of contact from the trading group.  We've had 
+three meetings which brought out very different issues from different 
+traders.  We really need a single point of contact to help drive the trader 
+requirements and help come to a consensus regarding the requirements.
+We're getting hit with a lot of different requests, many of which appear to 
+be outside the scope of position consolidation.
+
+Things left to do:
+I think it may be useful to try to formulate a high level project goal to 
+make it as clear as possible what we're trying to accomplish with this 
+project.  It'll help determine which requests fall under the project scope.
+Go through the list of requests to determine which are in scope for this 
+project and which fall out of scope.
+For those in scope, work to define relative importance (priority) of each and 
+work with traders to define the exact requirements of each.
+Define the desired lay out of the position manager screen: main view and all 
+drill downs.
+Use the above to formulate a project plan.

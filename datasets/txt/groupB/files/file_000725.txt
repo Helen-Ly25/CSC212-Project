@@ -1,74 +1,75 @@
-These are pithy sentences that can cause us to laugh and to think.
+? Warm weather so far this winter released pressure in the North American
+gas market - this pressure has already begun to resurface.
+? Winter storage and supply appear adequate, injections next summer could
+still challenge supply availability.
+? Northeast price volatility will continue, with or without added pipeline
+capacity.
+? Canadian supply - meeting demand.
 
-   There is another phrase I use in our work from time to time. It is -
+To view and listen to a replay of this presentation (an example of a new
+technology we are using), please click on the link above.
 
-   Having a heart as light as a feather.
+**end**
 
-   What does that mean?
-    Is it possible?
-     If it is, what keeps us from experiencing it more?
+Follow URL for playback.
 
-   These are some of the questions I want to talk with you about when
-we gather this Sunday. I invite you -
-   to be present,
-    to bring your heart,
-     to be prepared to lay aside some of your burdens, and
-      to dare to open some doors to new life.
+Les,
 
-   My heart is hoping to see you Sunday.
+Thanks. The same to you. Merry Christmas to you and your family.
 
-Much love,
+Vince Kaminski
 
-Bill Kerley
+Les Clewlow <Les_Clewlow@compuserve.com> on 12/19/99 02:39:58 PM
+Hi All
 
-++++++++++++++++++++++++++++++++++++++
+Merry Xmas and a Happy New Year!
 
-Up for bringing refreshments this week are -
+Les.
 
-John and Kim Watson
-Firoozeh and Randall Tuller
+Kevin,
 
-======================================
+Please, help Stinson.
 
-Ordinary Life is a gathering that provides an opportunity to develop an
-enlightened heart and an awakened mind to the reality of the present
-moment.
+Vince
+Stinson Gibner
+12/22/99 01:59 PM
+Shirley:
 
-The gathering meets on Sunday mornings at 9:45 am in Fondren Hall at
-St. Paul's UMC - 5501 South Main, Houston, Texas and is taught by Dr.
-Bill Kerley. If you would like more information -
+Can I get a small white board for the South wall of my office?
 
-Contact Bill Kerley -
+--Stinson
 
-E-Mail - Bill@bkspeaks.com
-Web - www.bkspeaks.com
-Voice - 713-663-7771
-Fax - 713-663-6418
-Mail - 6300 West Loop South, Suite 480 Bellaire, TX 77401
-======================================
-If someone has forwarded a copy of this newsletter to you and you would
-like to subscribe, send a blank e-mail addressed to
+Clayton Vernon@ENRON
+12/22/99 10:40 AM
+Vince-
 
-ordinarylife-subscribe@yahoogroups.com
+I have a simplified version of Brad's model in mind.
 
-You can access the archives of all the Ordinary Life newsletters by
-going to
+The "no arbitrage" condition equates trading margins across the country. 
+Costs of transmission rise with congestion on the network. Wellhead supply is 
+almost completely price- elastic, while burner-tip demand is almost 
+completely price inelastic. Storage is rationalized as a perpetual call 
+option.
 
-http://www.yahoogroups.com/group/ordinarylife
+The least time-variant parameters are the costs of injecting and withdrawing 
+gas from storage to the pipeline, followed by the costs of delivering gas 
+from the wellhead to the pipeline. The intermediate-variant parameters are 
+the capacity-dependent costs paid to the pipeline (above shrinkage) for 
+transmission. The most time-variant parameters are the trading margins and 
+the valuations of the storage option.
 
-You can add someone you know would be interested in receiving these on-
-line newsletters by sending that information to -
+There are 8 parameters to be estimated at each major node of the betwork. 
+They are identifiable in either of two straightforward ways: using a short 
+time series of the last 3 days prices based on the assumed variability 
+mentioned above, or point-estimates ("calibrations") using only today's data 
+based on a node-based model of competition between pipelines where pipes with 
+the same region of origination, albeit markedly different terminus, price 
+versus capacity similarly, "competing" for outflows.
 
-Bill@bkspeaks.com
+I will write this up for you in Scientific Word and present it to you at your 
+earliest convenience.
 
-I'll make sure they are added immediately!
+Clayton
 
-You can unsubscribe to this newsletter by sending an e-mail to
-
-ordinarylife-unsubscribe@yahoogroups.com
-======================================
-The material in this on-line newsletter is copyrighted. It may be
-reproduced and printed elsewhere as long as it is not changed in any
-way and credit is given to this source.
-
-Your use of Yahoo! Groups is subject to http://docs.yahoo.com/info/terms/
+erik.a.wernevi@ac.com on 12/22/99 10:43:32 AM
+Dear Vince,

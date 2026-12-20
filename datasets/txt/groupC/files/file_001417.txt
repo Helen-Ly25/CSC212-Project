@@ -1,79 +1,75 @@
-Russell Diamond
-	10/13/2000 09:53 AM
-		 
-Kiran.Parthasarathy@CMenergy.com on 10/09/2000 10:06:52 AM
-?
-?
-For your  information, please see six (6) attachments regarding?our name 
-change from  Engage Energy US, L.P. to Coastal Merchant Energy, L.P.
-Please call or  e-mail?if you have any  questions.
-?
-Jeff Buzonas?  713-877-3774?? jeff.buzonas@cmenergy.com
-?
-Don  Fishbeck?? 713-877-3778? ?don.fishbeck@cmenergy.com
-?
-Kiran  Parthsarathy? 713-877-7944? kiran.parthasarathy@cmenergy.com
-?
-Spencer  Voytek?? 713-418-4587? spencer.voytek@cmenergy.com
-?
-?
-?
-?
-Jeffrey A.  Buzonas
-?
-Jeffrey A. Buzonas
-Manager, Credit Risk
-Coastal Merchant Energy, L.P.
-Phn:(713)  877-3774
-Fax: (713) 297-1605
-E-mail: jeff.buzonas@cmenergy.com
-?
- - Engage CME Name Change Press Release.doc
- - CME NAME CHANGE ONLY.doc
- - CME Name Change Amend1 100100.BMP
- - CME Name Change Cert 100100.BMP
- - CME Name Change Amend Correct 100300.BMP
- - CME Name Change Cert Correct 100300.BMP
+Sara:
 
-Davis Minns, Robert McGrory, and Alison Keogh in the Australia Legal Office, 
-and Jane McBride and Yo Yamanishi in the Japan Legal office need full edit 
-access to the Financial Trading Agreement Database in Lotus Notes.  Can you 
-let me know when this has happened.  Can you also get the view capability to 
-the Legal Online Trading Database.  Thanks
-	David Minns@ENRON_DEVELOPMENT
-	10/16/2000 01:46 PM
-		 
-Last week Tana and I discussed geeting the Australian ISDA Masrer Agreements 
-loaded onto the the international data base. I already have access to this 
-data base through Lotus Notes.
+I have followed up with Brent and he is working on the Entergy-Koch amendment for CommodityLogic.  He cannot commit to a completion date at this time since he has some other priorities.  I've asked for Friday and he has indicated that may be aggressive.  The sales team is presenting Entergy-Koch the CommodityLogic legal agreements today (ESA, Password application, Subscription Agreement).  In light of this, can you provide a status of where the other 18 customer amendments are (excluding Sempra and Entergy-Koch) ?  The Sales process is moving along and we will need to have these amendments ready to present to the customer soon.  Could you go through the list and provide an estimate date of when a draft of the amendment would be available by client.  We need to provide a status to management on Monday 10/8.  
 
-The agreed actions were
+Per our conversation today, if there is a way to focus on the creation of a template that addresses the confirmation exchange via electronic systems (e.g. ConfirmLogic) that can be shared earlier with the clients.  The additional language that is deemed necessary can be added to this form as needed per counterparty.  This will allow us to achieve getting something to the client so they can start the process from their side while we continue to shore up what language needs to be added.  We still need to be thinking of how to keep this process simple to allow quick turnaround yet satisfy the legal requirements for confirmations.  I ask that you and Leslie continue to help define a better process for us and I will continue to work with Kim and the sales team to implement this process.
 
-Tana would arrange for Alison, Rob and myself to have update and view access.
-Tana would work with Alison on getting existing Australian ISDAs loaded up 
-and explaining functionality.
+Thanks for your help
+Kathryn
+Sara,
+See attached spreadsheet which shows the legal entity names by counterparty for each commodity.  Name differences between the commodities are highlighted in Blue.
 
-Tana how are we going with access? We can then get things moving.  
+Kim Theriot
 
-I have received a Notice of Assignment that effective 8/21/00, Public Service 
-Electric and Gas Company has transferred to PSEG Energy Resources & Trade LLC 
-its interest in the ETA with ENA dated 01/11/00.   A copy of the assignment 
-will be sent to Lisa and Tom.  Please let me know if you have any problems 
-with this assignment.  If not, I will get Leslie Hansen to sign off on the 
-form and get it signed.
+ << File: Top20 Legal Entity Names.xls >> 
 
-Sure, see your there.
+Kim:
 
-	Karen Lambert
-	10/16/2000 02:55 PM
-		 
-Are you available to speak for about 15-20 minutes at the start of our 
-meeting next Tuesday to discuss "the Legal approval process for online 
-trading"?
+I am reviewing the list of 20 target customers dated 9/14/01 in an effort to set up a document drafting timetable.  
 
-Please join us for an online trading status meeting.
- Date:  Tuesday, October 24 
- Time:  9 - 10am C.S.T. (Houston Time)
- Location: EB42C1 
-If a representative from your group will not be able to attend, please let me 
-know.
+For financial trading purposes, I need an accurate list of trading counterparties reflecting the complete name of each legal entity.  Also, if a company is split into more than one legal entity (such as power and gas) for financial trading purposes, I need the names of both entities.
+
+Thanks.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Gil:  Please include me on the distribution list for executed confirms and other agreements which to which ENA is a party.  
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+I have a meeting in a few minutes. Can we reschedule for later today or early tomorrow?
+My cell is 713-705-1823.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Thresa:
+
+Just FYI, the items below are requests of all brokers and ENA/ECT Investments, Inc. provide our own format (i.e., we do not use the broker's format).
+Please forward the agreement when you receive.  Thanks.  Sara
+
+Sara,
+	We are looking to restart the process of  establishing an executing broker agreement with Keefe, Bruyette & Woods.  We had temporarily put this on hold due to the WTC attack.  We have been given a new contact.  Sheila had previously already sent the memo to authorize going forward with the process.  Below are their requirements for account set up:
+
+1.  Corporate Resolution
+2.  Trading Authorization
+3.  Settlement Instructions.
+
+I am trying to get them to fax me their broker agreement.  As soon as I receive some documentation, I will forward to you.  
+
+Thanks,
+Theresa
+
+FYI Allegheny status - Sara
+
+Sara -
+
+I am checking internally if we can agree to the below.  I will get back to
+you in the beginning of next week.
+
+Regards,
+Michelle

@@ -1,74 +1,75 @@
-Best Regards.
+Futures Contracts:
+Crude Oil Futures
+Unleaded Gasoline Futures
+Heating Oil Futures
 
- George T. Lee, gtlee@llgm.com.
+Contract Months: All Months
 
- - EMPITerm.DOC
- - ECTCanad.DOC
- - EnronCan.DOC
- - EnronCan.DOC
- - ENATermi.DOC
- - ISDATERM.DOC
+Rate Change:
 
-cy
+NYMEX Division Margins on Crude Oil, Unleaded Gasoline, and Heating Oil 
+Futures Contracts
 
-Please review and if OK with you, print and prepare for signature by Tim (we 
-need to send 2 letter per EEI contract).  Do not send - we will be 
-determining timing later this afternoon
-thanks
+Effective at Close of Business on Tuesday, September 12, 2000
+Clearing Member (Maintenance Margin) Old: $2,500 New: $3,000
+Member Customer (Initial Margin) Old: $2,750 New: $3,300
+Non-Member Customer (Initial Margin) Old: $3,375 New: $4,050
 
-Here is a brief memo prepared by Dan Watkiss relating to the relationship 
-between TVA transmission and marketing.  N
+The margin credit for NYMEX Light Sweet Crude/IPE Brent Crude Oil futures 
+spread positions will also be increased, from $2,000 to $2,500 (at the 
+Clearing Member level), as of Tuesday, September 12, 2000.  The net margin 
+after the spread will remain unchanged.
 
- I will call you later to discuss TVA letter. Kevin does not want to make 
-offer to sell at market based rates.  Also want to discuss if there is any 
-way we can challenge TVA on the hourly tag problems of last week.
+Effective at Close of Business on Tuesday, September 12, 2000
 
-Talk to you soon.
+Clearing Member(Maintenance Margin)
+NYMEX Light Sweet Crude: $3,000
+Less NYMEX Light Sweet/IPE Brent Crude Spread Credit: $2,500
+Net Margin of Spread: $500
 
-Thanks
-	Christi L Nicolay
-	06/15/2000 04:18 PM
-		 
-ES--Bob Madden may be interested in this.  If TVA is not formally separated, 
-then TVA control area saying it will not retag when EPMI changes the source 
-(from ENSE to AEP, for example) and TVA marketing not taking us as an 
-upstream if we do that are really interconnected.  Maybe Bob can come up with 
-something.
+Member Customer (Initial Margin)
+NYMEX Light Sweet Crude: $3,300
+Less NYMEX Light Sweet/IPE Brent Crude Spread Credit: $2,750
+Net Margin of Spread: $550
 
-Bill--Does TVA ever buy transmission on any other TP's system?  It must not 
-or it would have to file it Practices as a OATT with FERC.  Does TVA just buy 
-or sell at its border?  Thanks.
+Non-Member Customer (Initial Margin)
+NYMEX Light Sweet Crude: $4,050
+Less NYMEX Light Sweet/IPE Brent Crude Spread Credit: $3,375
+Net Margin of Spread: $675
 
- - 0125650.01
+Should you have any questions regarding these changes, please contact Artie 
+McCoy at (212) 299-2928 or Joe Sanguedolce at (212) 299-2855.  This notice 
+supersedes all previous notices regarding outright margins for the NYMEX 
+Crude Oil, Unleaded Gasoline, or Heating Oil Futures Contracts and the margin 
+credit for the NYMEX Light Sweet Crude Oil/IPE Brent Crude futures spread 
+positions.
 
-	Dale Neuner
-	09/05/2000 11:06 AM
-		 
-Elizabeth,
+__________________________________________________
+Please click on the link below to indicate you have received this
+email.
 
-can you take a look at this please?
+"
+http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
+=(00-323)"
 
-I believe Leslie is out for two weeks.  Could you check with Elizabeth Sagar 
-to confirm?  Look forward to hearing from you.  Thanks.
+Note: If you click on the above line and nothing happens, please copy
+the text between the quotes, open your internet browser,
+paste it into the web site address and press Return.
 
-Dale Neuner   09/05/2000 10:52 AM
+Point well taken!
 
-I've looked at the website, and I think that it's a fit for the Floating 
-Price language. Leslie - do you agree?
+	Kevin McGowan@ENRON
+	09/12/2000 10:31 AM
+		
+I am not in power any longer, but I would like to comment.  The creation of 
+this contract is the most ridiculous waste of time.  How could you create a 
+new contract when the existing contracts (PV and COB) should be shut down?
 
-We are trying to set a meeting to discuss testing for 3:00 pm tomorrow. I 
-will let you know how that discussion goes.
+KJM
 
-Dale
+Nope...
 
-Hi Dale,
+Why, I do believe the three Tudor deals gets us to 451!
 
-Please see tradersnewspower.com.  This will be the official website where the 
-Cinergy Hourly Index will be posted.  Do we need to make any changes to the 
-language and when will we be able to see this product on our stack manager?
-
-Hope you had a good weekend.
-
-Thanks.
-
-Nicole
+	Tanya Rohauer
+	09/12/2000 11:08 AM

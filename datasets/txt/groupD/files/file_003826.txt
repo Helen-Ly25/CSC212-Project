@@ -1,76 +1,74 @@
-Dan:
+I wanted to try to set up an appointment with you regarding any opportunities on the power desk. 
 
-Please handle this.
+I have worked for Greg Woulfe and Jim Fallon managing the advertising trading in EBS and formerly on the Coal desk for Dan Reck and George McClellan.
 
-Jeff
-	Cyndie Balfour-Flanagan@ENRON
-	11/03/2000 01:56 PM
-		 
-Okay, I wasn't sure who to route this to, but one of our traders gave Claire 
-Neri at UGI my name and number to help with information about our contracts. 
-As it turns out, we do not have a Master Contract with UGI but have a firm 
-term deal  attached to a GTC (Deal #345010, running from 11/1/00 - 3/31/01, 
-5380 MMBTu/day @ $4.78, meter #103702 on ANR).
+How does your schedule look today or Tuesday ? 
 
-UGI's hope is to get a Master agreement in place ASAP to cover the above 
-mentioned deal & any new inter gas deals (since she sent their master, I'm 
-assuming that their intent is to put their master in place ASAP). Claire Neri 
-can be reached at 610-796-3505 for additional information of 
-changes/negotiations. 
+Thanks for your time, 
 
-Note: UGI is also an EOL "Investment Grade" counterparty for non-Texas natual 
-gas.
+Erik Simpson 
+3-0600 
 
-Cindy, Thanks for your help. - Claire  
- - ugimaster.doc
+I keep the curves very tightly controlled due to proprietary reasons.   I lose control of who has access outside my group, therefore, I have chosen to not make it available.   EOL has prices in all markets through 2003 which should be all you need to perform your analysis.
 
-Mike,
- The transaction agreement (2000-90crfm.doc) still needs to be finalized by 
-including the missing information to be added in the blanks as well as 
-finalization of the price to be applicable.  The contract documents should be 
-in final form and ready for signature.  Please review both documents and let 
-me have your comments. If the documents meet with your approval, please 
-forward to Ami Beard for her review.   I will be in the office all day 
-tomorrow.  
+Kevin,
+I have not received any news from you.  Can you please give me an update on the status o my request?
+Thank you,
+Yana Kristal
+Enron Industrial Markets
+(713) 345-8497
 
-	Noel Butler <NBUTLER@SusmanGodfrey.com>
-	11/16/2000 04:16 PM
-		 
- > Subject: Florida Rocket Scientist
->
->
-> > > WHAT AN IDIOT.... READ EMAIL BEFORE LOOKING AT PICTURE :-)
-> > >
-> > >  <<STUPID.jpg>>
-> > >  A VW can do anything ...
-> > >
-> > > This picture is real - not doctored in anyway - and was taken
-> > > in Waldorf by a Transportation Supervisor for a company that delivers
-> > > building materials for 84 Lumber.  When he saw it there in the parking
-> lot
-> > > of
-> > > IHOP, he went and bought a camera to take pictures.
-> > >
-> > > The car is still running as can be witnessed by the exhaust. A woman
-is
-> > > either asleep or otherwise out in the front seat passenger side.  The
-> guy
-> > > driving it was jogging up and down on Rt. 925 in the background.
-> > > The witnesses said their physical state was OTHER than normal and the
-> > > police just shook their heads in amazement.  The driver finaly came
-back
-> > > after the police were there and was getting down at the back to cut
-the
-> > > 'twine around the load.  They told him to get back until it was taken
-> off.
-> > > The materials were loaded at Home Depot.  Their store manager said
-> > > they had the customer sign a waiver! Both back tires are trashed.
-> > > The back shocks were driven up through the floorboard.  In the back
-seat
-> > > are are 10 bags, 80 lbs. each of concrete. On the roof is many 2X4s,
-> 4X4s
-> > > and OSL sheets of lumber.  They estimated the load weight at 3000 lbs.
-> > > The car is a
-> > > VW Jetta with FL  plates and the guy said he was headed for Annapolis.
-> > >
-> > > The stupidity of some people!
+Kevin,
+I work in EIM Fundamentals Steel group.  As a part of my responsibilities I was entrusted with developing and maintaining a cost- curve model for steel mills, to help develop a trading curve.  Electricity is one of the key costs for minimills/integrated steel producers.  I would like to request access to Curve Fetch for power curves.   I would like to receive annual 10-year mid or bid curves for Chicago area on weekly basis.  Please let me know what would be the appropriate procedure to do this.
+Thanks, 
+Yana Kristal
+Enron Industrial Markets
+(713) 345-8497
+
+That's fine.  I thought we already did this.
+
+Do you want me to see if I can do this?  Her current employment agreement draft is for $80,000 on 8/01/01 and $85,000 on 2/1/01.
+ 
+Kim please advise on the possibility of providing Rika with her new wage as one lump sum rather than waiting until Feb for the other half.
+
+Rika has worked very hard to take our floor to the next level and will be critical for us to continue and I would like to see if we have any latitude to provide her with the above as part of her promotion.  
+
+I explained to her what Kevin's long term objective is for Managers and how he fairly levels the playing field at year end.
+
+Thanks.
+
+Yes - Power Risk Management is more appropriate (trading is the closest to risk management)
+
+Tobey -
+
+I would classify URM as :
+
+Trading 
+Power
+
+Kevin - do you and Jeff agree?  I guess we could classify them as Origination?
+
+RH
+
+I'm working with the ISC on categorizing profit center numbers and setting up the EWS SAP hierarchy.
+
+Please categorize URM as one of the following Business Activities:
+
+Trading
+Origination
+Merchant Investments
+Asset Operations
+
+and one of the following product groups:
+
+Gas
+Power
+Equity
+Debt
+
+Thanks!
+Tobey Roquemore
+
+We are in jail in off-peak as well and are trying to buy.   Most regions have markets on-line through 2003 (TVA, Ent, Cinergy, Com-ed).   In NY, there is zero liqidity for off-peak.   PJM West has pretty decent liquidity through 03.
+
+I hope this helps.

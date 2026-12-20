@@ -1,76 +1,74 @@
-Let me know if you did not receive the Master Firm Agreement or if you have
-any more questions.
+Currently I get all SRRS requests to approve     - This is what I need 
+someone from your group to do.
+Then I setup the user in TDS with the correct Book access  - This is what 
+security will do.
 
-Thanks.
+I would like a primary & secondary individual to be set up for approving SRRS 
+request from each desk.  If you do not provide me with 2 names - you will be 
+listed as the primary.
+ 
+My initial meeting with Security is tomorrow morning. 
 
-Phil DeMoes
+Bill
+x5-7579
 
-Phil,
+ - Firestone.jpg
 
-One quick question we forgot to ask yesterday.  If OPC were to to place an
-order for physical contract for a delivery month of this summer,  when
-would
-we have to pay for this?  Would it be so many days after the end of the
-month in which
-received, etc? Would there be any cash due upon placing the order?
+Jeff,
+I think Risk can do two things to improve the process:  have more of us 
+involved in the process so they actually see the implications of booking 
+deals incorrectly and actively following up on recurring problems.  This last 
+one I am particularly bad about.  I will see a variance that is rather small 
+and just take it without looking into the underlying cause more carefully.  I 
+think the OA group in general should take a more active approach in 
+preventing problems rather than just identifying them.  But I know that is 
+easier said than done.
+DG
 
-Larry Bergen
-Oglethorpe Power Corporation
+This is a modification of the old file.  If you had the same book and 
+portfolio code for more than one book (ex. GG) it will pull in all GG 
+post-id's.  
+This one requires a comment in all post-id's to pull in only those. 
 
-THE NEW NEWLYWEDGAME
- submitted by MeanBabaJean
+Greg Couch
+10/17/2000 02:41 PM
+Kam,
 
-This couple had only been married for two weeks. The husband, although very 
-much in love, couldn't wait to go out into town and party with his old 
-buddies, so he says to his new wife, "Honey, I'll be right back..."?
+See if this works like you want.  If so, pass it along if you think others 
+can benefit.
 
-"Where are you going Coochy Cooh...?" asked the wife.?
+Let me know if you have questions.
 
-"I'm going to the bar, Pretty Face. I'm going to have a beer."?
+Greg
 
-The wife says to him, "You want a beer my love?" Then she opens the door to 
-the refrigerator and shows him 25 different kinds of beer brands from 12 
-different countries: Germany, Holland, Japan, India, etc.?
+I will be there.  Thanks.
 
-The husband doesn't know what to do, and the only thing that he can think of 
-saying is, "Yes, Honey Pie...but the bar you know...the frozen glass..."?
+DG    3-9573
 
-He didn't get to finish the sentence, when the wife interrupts him by 
-saying,"You want a frozen glass Puppy Face?" She takes a mug out of the 
-freezer so frozen that she was getting chills holding it.?
+The macro in this file will query all official books for given Portfolio and 
+Book codes.  Use it to make sure all your postid's that need to be, are 
+officialized each night.  Thanks.
 
-The husband, looking a bit pale, says, "Yes, Tootsie Roll, but at the bar 
-they have those hors d'oeuvres that are really delicious... I won't be long 
-I'll be right back. I promise. OK?"?
+DG
 
-"You want hors d'oeuvres Pookie Pooh?" She opens the oven and takes out 15 
-dishes of different hors d'oeuvres: chicken wings, pigs in a blanket, 
-mushroom caps, pork strips, etc.?
+To run this file all that has to be done is enter the date and have the 
+Portfolio and Book CD entered in also.
+Information should only be entered into the yellow areas.
 
-"But Sweetie, Honey...at the bar...you know...the swearing, the dirty words 
-and all that. .."?
+Let me know if any one has any questions.
 
-"You want dirty words Cutie Pie?..HERE, DRINK YOUR F*****G BEER IN YOUR 
-FROZEN F*****G MUG AND EAT YOUR F*****G SNACKS, BECAUSE YOU AREN'T GOING 
-ANYWHERE! GOT IT A*****E?!!"
+Dutch
+3-9257
 
-    A small boy walks into his mother's room and catches her topless.
-     "Mummy, Mummy, what are those?" he says pointing to her breasts. "Well,
-son,"she says, These are balloons, and when you die, they inflate and float
-    you up to heaven," Incredibly, he appears to believe this explanation
-and
-goes
-    off quite satisfied.
-    Two days later while his mother is making tea, he rushes into the
-kitchen.
-    "Mummy, mummy, Aunt Eliza is dying!" "What do you mean?" says his
-    mother."Well she's out in the garden shed, lying on the floor with both
-of
-    her balloons out. Dad's trying to blow themup for her and she keeps
-yelling,
-"God, I'm coming! God, I'm coming!"
+Gather this info when you get a chance and give it to me.  Thanks.
 
-Jan,
- Can you let Christian know that I will not be in the office on Friday.  
-Please have him download the substance of the call to me next Monday.  I will 
-check my voice mail tommorrow if he needs to talk to me.
+DG
+
+Sharon -
+
+Darron has taken my position as west controller.  Please send him all future 
+requests for the west desk.  
+
+Thanks
+
+Darron -

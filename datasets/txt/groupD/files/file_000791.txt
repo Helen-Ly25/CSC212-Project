@@ -1,79 +1,75 @@
-- Friday dinner plans.doc
+Thanks in advance for your assistance,
 
-The deal was entered twice.  I killed 279644.  I spoke with Michael, and he 
-knows the deal has been killed.  Thanks.
+Tani  
 
-DG    3-9573
+Shijie Deng <deng@isye.gatech.edu> on 10/16/2000 11:00:46 AM
+Hi,
 
-Elizabeth L Hernandez
-08/31/2000 08:14 AM
-I have not received a response from Darron and I do not want to remove the 
-demand charge unless he agrees.
+Details of our session info. at the INFORMS conference can be found at the
+following link.  It'll be in the afternoon of 11/6 (Monday).
 
-   
+http://www.informs.org/Conf/SanAntonio2000//TALKS/MD29.html
 
-Any word on this yet?
+Since we have 5 speakers, I expect each of us will have no more than 20
+minutes to present.  Please keep that in mind and e-mail me if you have
+any questions.  Please also inform me if there will be any changes.  Look
+forward to seeing you all in San Antonio.
 
-Elizabeth L Hernandez@ECT
-08/30/2000 11:07 AM
-Do you agree in removing demand charge on deal 279644.
+Best regards,
 
-Please remove the demand charge of $11,700.00 for Metropolitan Utilities 
-District for June 2000. The Sitara number is 279644. Please let me know when 
-you have finished. Thank you.
+Shijie
 
-I hope you have a great day.  I love you.
+Shi-Jie Deng
+Assistant Professor
+School of ISyE
+Georgia Institute of Technology
 
-D
+Office Phone: (404) 894-6519
+E-mail:       deng@isye.gatech.edu
+Home page:    http://www.isye.gatech.edu/~deng
 
-Did you grant the $750 in orig from the ticket I gave you yesterday?  Let me 
-know.  Thanks.
+Gentlemen:
 
-DG    3-9573
+We have had favorable responses regarding the use of our Volatility
+Reduction Method (Roger, I've attached a copy of our article in case you
+hadn't seen it).  However, there continued to be a quibble about how to
+create the set of data points that would be inputs into the testing process.
 
-Darron,
-I did not see this origination amount from Luchas.
+Last week the consulting arm of a "Big Five" accounting firm indicated that
+the following method proposed by us would be acceptable.  We believe this
+method overcomes the statistical problems that arise from using interest
+rate differences from overlapping ("rolling") quarters.
 
-thanks,
-Binh
+Method:
 
-   
+1)Calculate daily yield curve changes expressed as ratios, using historical
+rates from the most recent, say, two years. (Note: no overlap).  This
+results in a set of around 494 vectors of ratios (approximately 247 trading
+days per
+year).
 
-You should see this from Luchas tonight.
+Example:
+If the first three yield curves in the historical set look like this:
+19980801   6.5  6.6  6.7  .........  7.2
+19980802   6.3  6.3  6.6  .........  6.9
+19980803   6.6  6.8  6.9  .........  7.1
 
-DG
+Then the change from 8/1/98 to 8/2/98 is:
+6.3/6.5   6.3/6.6   6.6/6.7 .......... 6.9/7.1
 
-   
+And the change from 8/2/98 to 8/3/98 is:
+6.6/6.3  6.8/6.3  6.9/6.6  ......... 7.1/6.9
 
-Central origination claimed $750 more than what was granted to them.  
+2)Randomly select 62 of these "ratio" vectors (approx. 62 trading days in a
+quarter).
 
-Thanks, 
-Binh
+3)Multiply these ratio vectors together to get a single vector (ie, the 62
+6mo ratios are multiplied together, the 62 1yr ratios are multiplied
+togeter, etc.).  The result represents a single quarterly yield curve
+transformation.  Apply it to "today's" yield curve.  The resulting yield
+curve represents one simulated quarterly change in interest rates
 
-Susan,
+4)Repeat steps 2 and 3 until an adequate number of yield curves are
+generated, say 100.
 
-Do you have a ticket for the above referenced deal?  I am trying to find 
-Sitara numbers, but I don't have a ticket for the deal.  Let me know.  Thanks.
-
-DG    3-9573
-
-You should see this from Luchas tonight.
-
-DG
-
-   
-
-Central origination claimed $750 more than what was granted to them.  
-
-Thanks, 
-Binh
-
-I totally forgot about the weekly meeting.  Sorry.  Like I said yesterday, 
-I'm working on getting new books set up for Chicago.  I just need to 
-follow-up with Mary Lynn on Friday before I submit requests.  I'm also 
-working on OA issues for July.  I will teach a class on Thursday and next 
-Tuesday to settlements about OA (just basics like desk price, customer price, 
-and liquidations).  In addition, I need to ask you a few questions about the 
-Trunkline deal.  When I meet with Mary Lynn on Friday, I am going to explain 
-the deal to her.  That's about it.  Once again, I apologize about missing the 
-meeting today.
+5) Proceed with testing process.

@@ -1,111 +1,95 @@
-Attached is a file with the CP's that are terminated per Kim's list and had been sent to IT to move to the bankruptcy book.  There are six CP's on this list.  I will send the legal names to Cecilia to get these moved today(with 7,000 lines, I am afraid it would take at least a day for risk to move manually).  We will then recheck the book tonight.  As you will see on the summary page, the total value of these deals is $(61.6M).  If there are any questions, please let me know, I will bring hard copies to the 11a.m. meeting.  Thanks.
-PL
- 
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>385</OMNICalendarEntryID>
+        <OMNICreatedDate>1/25/2001 9:34:45 AM</OMNICreatedDate>
+        <OMNIStartDateTime>01/29/2001 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>01/29/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>01/29/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>01/29/2001 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>01/29/2001 04:00:00 PM</OMNIReminderTime>
+        <OMNISubject>National Australia Bank Mtg. rm EB2020</OMNISubject>
+        <OMNIStartDate>01/29/2001 04:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>01/29/2001 04:00:00 PM-01/29/2001 05:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/25/2001 09:36:09 AM;01/25/2001 09:36:10 AM;01/29/2001 03:27:07 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-See attached file as requested.  These are all of the Financial Terminations that were requested to be moved to the Bankruptcy Book.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>386</OMNICalendarEntryID>
+        <OMNICreatedDate>1/29/2001 11:15:47 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>01/30/2001 12:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>01/30/2001 12:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>01/30/2001 12:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>01/30/2001 01:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>01/30/2001 01:00:00 PM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>01/30/2001 12:00:00 PM</OMNIOriginalDateTime>
+        <OMNISubject>Meet with Jeff Brown, Fletch and Ed (your office)</OMNISubject>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/29/2001 11:16:08 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
- 
-
-Below is the additional list of termination moves requested yesterday after a reconciliation was done on the Exposure report (from Don Miller) against the termination log.
-
-CP ID	     Counterparty 
-
-8	     Amerada Hess Corporation
-64516	     Avista Corporation
-55265	     Avista Energy, Inc.
-65291	     BP Corporation North America Inc.
-23848	     Cabot Oil & Gas Marketing Corporation
-79689	     Calpine Energy Services, L.P.
-5264	     Cargill, Incorporated	
-65599	     CMS Field Services Inc.
-56630	     Consolidated Edison Solutions, Inc.
-52577	     Cornerstone Propane, L.P.
-64141	NJR Energy Services Company	
-151	Northern Illinois Gas Company	
-69121	NRG Power Marketing Inc.	
-63665	Occidental Energy Marketing, Inc.   ********* 	
-54438	PG&E Energy Trading, Canada Corporation	
-58402	PG&E Energy Trading-Gas Corporation	
-46709	Phibro Inc.	
-55776	Pioneer Natural Resources USA, Inc.	
-33367	PMI Trading, LTD	
-49262	Questar Energy Trading Company	
-65268	Reliant Energy Services, Inc.	
-103469	Sequent Energy Management, L.P.	
-3996	Sithe Energies, Inc.	
-26146	Societe Generale	
-11134	St. Mary Land & Exploration Company	
-81385	The New Power Company	
-37810	Venoco, Inc.	
-96651	Vitol Capital Management Ltd.	
-46924	Vitol S.A.	
-232	Western Gas Resources, Inc.	
-237	Wisconsin Power And Light Company	
-
-Call with any questions.
-
-Kim Theriot
-x. 31771
-
-I'm about to move the deals.  Please hold off the calc until you hear from me.  Thanks.
-
-Please let me know when you get close to being complete so that we can hold off calcing if necessary.  Thanks.
-PL
-
-No, it's not done yet cos' I was busy yesterday and just got back from UBS meeting.  Will work on this now.
-
-Just curious if this got done last night?
-PL
-
-Cecilia,
-
-Here is the list of Counterparties that have been requested:
-
-CP ID	     Counterparty 
-
-504	     Alabama Gas Corporation
-8	     Amerada Hess Corporation
-64516	     Avista Corporation
-55265	     Avista Energy, Inc.
-68247	     Bankers Trust International PLC
-65291	     BP Corporation North America Inc.
-410	     Burlington Resources, Inc.
-23848	     Cabot Oil & Gas Marketing Corporation
-79689	     Calpine Energy Services, L.P.
-5264	     Cargill, Incorporated
-881	     Central Illinois Light Company	
-65599	     CMS Field Services Inc.
-69	     Columbia Energy Services Corporation
-56630	     Consolidated Energy Solutions, Inc.
-26427	     Consumers Gas Company, LTD.
-74362	     Continental Gas, Inc.
-52577	     Cornerstone Propane, L.P.
-1424	Florida Power Corporation	
-55109	Hess Energy Trading Company LLC	
-3796	Hunt Petroleum Corporation	
-1901	Kaztex Energy Management Inc.	
-2094	Marathon Oil Company	
-53782	National Energy & Trade, L.L.C.	
-5563	New York Mercantile Exchange	
-64141	NJR Energy Services Company	
-155	Noble Gas Marketing Inc.	
-151	Northern Illinois Gas Company	
-69121	NRG Power Marketing Inc.	
-63665	Occidental Energy Marketing, Inc.	
-54438	PG&E Energy Trading, Canada Corporation	
-58402	PG&E Energy Trading-Gas Corporation	
-46709	Phibro Inc.	
-55776	Pioneer Natural Resources USA, Inc.	
-33367	PMI Trading, LTD	
-49262	Questar Energy Trading Company	
-65268	Reliant Energy Services, Inc.	
-187	San Diego Gas & Electric Company	
-103469	Sequent Energy Management, L.P.	
-3996	Sithe Energies, Inc.	
-26146	Societe Generale	
-11134	St. Mary Land & Exploration Company	
-3022	Texaco Natural Gas Inc.	
-81385	The New Power Company	
-37810	Venoco, Inc.	
-96651	Vitol Capital Management Ltd.	
-46924	Vitol S.A.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>387</OMNICalendarEntryID>
+        <OMNICreatedDate>1/23/2001 8:24:24 AM</OMNICreatedDate>
+        <OMNIStartDateTime>01/30/2001 02:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>01/30/2001 02:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>01/30/2001 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>01/30/2001 02:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>01/30/2001 04:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Nick Politis reg. transfer x54139 (your office)</OMNISubject>
+        <OMNIStartDate>01/30/2001 02:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>01/30/2001 02:00:00 PM-01/30/2001 02:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/23/2001 08:25:27 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

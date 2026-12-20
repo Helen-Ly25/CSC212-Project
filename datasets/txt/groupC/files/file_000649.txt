@@ -1,74 +1,78 @@
-Louise,
+Thanks
+Timothy L Ray@EES
+01/04/2001 05:01 PM
+Chris;
+Send this bill to Raquel Magana at 600 Jefferson.  She will forward it onto 
+Ronnie Shields in our Conn. office for payment.  
 
-Please send the referenced origination numbers to my attention instead of Scott Josey and direct any futurer correspondence/communication regarding supervision of ECR to me.
+Ronnie;
+Please have someone look at the CES purchase agreement to see how these 
+should be handled.  I would assume that at a minimum, they would pay, 7/12ths 
+of the bill since the deal was consummated on July 31.  There may be 
+provisions where they bear all the taxes.
 
-Thanks,
-John
+Chris Germany@ECT
+01/04/2001 03:23 PM
+I have a tax bill to Columbia Energy Services in the amount of $5,606.78 for 
+gas stored at the Bear Creek Storage facility.  The amount is $5,606.78 and 
+it is for the the 2000 tax year.  I was notified about this yesterday and I 
+think it was due on 12/31/2000.
 
-Q3 now over, you will each be receiving in the internal mail a copy of the origination numbers associated with each of your groups.  Please could you ensure the numbers are both;
+How do you want to handle this?  I was going to pay it and bill New Power for 
+the whole amount.  I will also have our tax department fax a copy to Jeff.
 
-(i) Correct, and 
-(ii) Correctly allocated
-
-Should employees have left the group or company please do not allocate the amount to another originator as this will distort the numbers, just leave the name of the employee and number in place although they have left.   These numbers will be used as a (obviously only one component) component of performance review.  As you know we also monitor the soft targets so please ensure these are correct too.   If you want to check your progress on soft targets - these are available from Faith.
-
-Please send all alterations to Faith Killen or call her on 30352.
+Robert, please fax a copy of the letter from Jimmie Smith and the CES tax 
+bill to Jeff Porter at 713-646-3499.
 
 Thanks
 
-Louise
+Timothy L Ray@EES
+01/04/2001 05:01 PM
+Chris;
+Send this bill to Raquel Magana at 600 Jefferson.  She will forward it onto 
+Ronnie Shields in our Conn. office for payment.  
 
-yup
+Ronnie;
+Please have someone look at the CES purchase agreement to see how these 
+should be handled.  I would assume that at a minimum, they would pay, 7/12ths 
+of the bill since the deal was consummated on July 31.  There may be 
+provisions where they bear all the taxes.
 
-\In the new bldg. Marriott(our in-house caterer) will stock the refrigerator in the big kitchen with water and soft drinks for the entire floor but it would be charged to your cost center(Office of the Chair).  Is this okay?
+Chris Germany@ECT
+01/04/2001 03:23 PM
+I have a tax bill to Columbia Energy Services in the amount of $5,606.78 for 
+gas stored at the Bear Creek Storage facility.  The amount is $5,606.78 and 
+it is for the the 2000 tax year.  I was notified about this yesterday and I 
+think it was due on 12/31/2000.
 
-Tammie Schoppe
-Enron Americas-Office of the Chair
-Assistant to Louise Kitchen
-713.853.4220 office 
-713.646.8562 fax
-713.253.2131 mobile
+How do you want to handle this?  I was going to pay it and bill New Power for 
+the whole amount.  I will also have our tax department fax a copy to Jeff.
 
-Not really enough detail on specific areas where they are crossing territory.
-
-We know they are talking to munis but are they talking to utilities? We need names etc.
-
-Split the list into areas
-
-Industrials in our SIC codes
-
-Utilities
-
-Munis
-
-Thanks
-
-Louise,
-
-Attached is the list I have collected so far. Please let me know if this is what you need.
-
-I think the attached substantiates two issues:
-
-1) EES is approaching utilities and other wholesale entities (and they are being quite up-front about this)
-
-2) EES is approaching industrials which fall within ENA SIC codes.
-
-Dave
-
- << File: ees examples.xls >> 
-
-Get the specifics we are organizing a meeting - need written examples - could you pleae co-ordinate a full list across gas and power.
+Robert, please fax a copy of the letter from Jimmie Smith and the CES tax 
+bill to Jeff Porter at 713-646-3499.
 
 Thanks
 
-Examples of EES working in ENA territory seem to keep coming.
+Hey gang.  Attached is the maualy invoice for Oglethorpe.  I have fixed the 
+pricing and the volumes on the top part of deal 516907 to match the maual 
+invoice.  Can we adjust the expected volumes in Sitara to match the manual 
+invoice?  If yes, how do you balance Unify since these are deal volumes and 
+not actual flow volumes.
 
-Anything further on this? 
+AND Sherri, how this be entered from the accounting side in Unify, since 
+scheduling vs actual flow vs billing are all different?
 
-Dave
+Darla Saucier@ENRON
+01/04/2001 03:50 PM
+Can the Sitara ticket be updated to match this invoice?
 
-Can't wait to see you.
+We have a FTGSS contract with a MDQ of 40,148 dts.  The primary receipt point 
+on this contract is storage.  BUT, we can flow some of this gas from 
+secondary points like Oakford or the Pools.  How much gas can be sourced from 
+Secondary receipt points?
 
-I think its a good choice.
-
-Just so you know, I am nearer the bottom of the issue.
+Good point.  Is that also Bear Creek storage?  The tax bill specifically 
+states Sonat Bear Creek storage.  I also left a voicemail for our tax guy.  
+There is no support for the tax bill so I don't know how the taxing authority 
+comes up with their number.  I would like to see it but I bet it takes a 
+while to get the support.

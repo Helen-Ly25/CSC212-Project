@@ -1,103 +1,93 @@
-Will you get back with us?  Thanks.
+Hope I can fix the long-term ones now with some new insight!
 
-Roger.  Mums the word on the gov.
+Regards,
 
-	Steven J Kean
-	10/11/2000 03:03 PM
-		
-sounds good.  I think we should not talk about the conversations with the 
-governor . . . I'd rather not prompt them to go to the gov (presumably to 
-object to the gov talking to us without talking to them at the same time).
+Anjam
+x35383
 
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	10/11/2000 02:54 PM
-		 
-FYI.  Recently, Chris Calger has asked me to set up a meeting with Sempra.  
-ENA's seeking deals with the two big CA gas IOUs (PG&E and SoCalGas) that 
-would give ENA access to their assets.  In short, ENA wants to offer a 
-complete outsource deal for the IOUs' core gas load (i.e., rez and small 
-commercial customers).  ENA would take responsibility for providing service 
-for delivery at the city gate and in return would manage all of core's assets 
-(upstream of the city gate).  We're meeting with Sempra's "Chief Regulatory 
-Office" (Bill Reed) and Sempra's CFO next Thursday to discuss.
+PLLU:    DZCV:
+  
 
-Given the fact that Sempra's primarily focused on electricity, the plan is to 
-lead off the meeting with a couple of electricity solutions as a bridge to 
-the gas offer.  For electricity, the plan has two pieces:  1) a commodity 
-offer that beats the 6.5 cent cap (i.e., nothing fancy) and 2) "Deal Bench" 
-services with the intent of establishing a procurement mechanism for SDG&E 
-that the California PUC could pre-approve (thereby eliminating some of the 
-immense regulatory risk SDG&E now faces).
+pp2
 
-Wanted to run this by folks to gauge reactions.  We'll distribute the slides 
-we're putting together as soon as they're drafted--hopefully by COB Friday.
+Zimin Lu
+03/31/2000 01:44 PM
+Anjam Ahmad
+03/21/2000 04:10 PM
+Hi Martina & Trena,
 
-Best,
-Jeff
+I made a few minor changes to the models...  I reckon these models can be 
+checked in Houston now - the raw data is included (see attached spreadsheets) 
+and all the regression parameters and main statistics are displayed.  I 
+became interested in how far DZCV and PLLU should be below RPI and whether 
+this model is reflecting any reversion to the RPI level; I believe that the 
+forecasts are accurately reflecting this.  Please see graphs below:
 
-Jim:  You available to talk at 9:30 Houston time re: how to stop the next 
-attempt at the ISO board to lower the price caps further?  If not, are you 
-available at about 3 PM houston time to discuss same?  Thanks.
+Both models really need our RPI curve to be linked (at the moment I have just 
+copied the 2.3% number forward).  Because the auto-regressive error term is 
+not very important, we can run the models forward with reasonable 
+confidence.  As I mentioned, I don't think we can really run this model more 
+than 12 months, in fact, I think we should run for 9-12 months and blend the 
+next 3-4 months out with the long-term model.
 
-Hi.  Hope the ride back to Sacramento went OK last nite.  It was nice to see 
-you and catch up. I'm sorry things are so crazy, but in spite of it all, your 
-attitude's pretty good.  And your new suede jacket is gorgeous.  
+Hope I can fix the long-term ones now with some new insight!
 
-I know your life is very complicated and I don't want to make it worse, but 
-if you ever have the time and inclination to go to lunch, dinner, movie, 
-whatever, I'd definitely be up for it.  Hang in there.  Hope to catch up 
-again soon.
+Regards,
 
-Best,
-Jeff
+Anjam
+x35383
 
-	Jeff Dasovich
-	09/15/2000 05:49 PM
-		 
-Mike:
-Here's the memo on PX-based pricing for QFs that we discussed.  If you have 
-any questions, don't hestitate to get in touch.
+PLLU:    DZCV:
+  
 
-Best,
-Jeff
+Zimin Lu
+03/31/2000 01:45 PM
+Martina Angelova
+03/22/2000 02:59 PM
+Hi Zimin!
 
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	10/10/2000 06:41 PM
-		 
-As a follow-up to our call.  Here is some additional information regarding QF 
-pricing issues.
+Please find attached the RPI model I developed by bootstrapping RPI swaps. 
+The structure of this particular swap is:  
 
-QFs who voluntarily switched to PX pricing have been getting paid full (day 
-ahead) PX prices (and there seem to be a couple of thousand MWs that have 
-switched).  The concern on the part of the QFs is that the Commission's 
-ultimate decision on PX-based QF prices will force the QFs that have switched 
-to "refund" some of the payments they've received (e.g., the Commission 
-adopts a "PX minus" policy).  
-The majority of QFs are happy with the judge's proposed decision pending 
-before the PUC.  QFs  in remote locations are not happy with the decision 
-since they will take a big GMM hit).
-As we discussed, last week the Commission strongly rejected Edison's 
-emergency motion regarding the gas price piece of the QF pricing formula.
-Recall also that a couple of months ago Edison filed a motion with the 
-Commission to alter the "factors" used in the PX pricing formula, as well as 
-the gas price indeces.  (See previous note from me and Bruno.)  That 
-proceeding continues.  The response to Edison's motion is due this Friday.  
-Recently, the judge issued a ruling telling folks not to address the "factor" 
-issue (apparently she's heard enough), but to soleley address the gas indeces 
-issue.  Edison is likely to re-argue the points that it made previously in 
-its emergency motion.
-The proceeding is likely to last through the Fall; hard to see a final 
-decision coming before year end.
-In the meantime, the QFs are angling for a resolution at the Legislature as 
-part of a bigger deal to "resolve" the price spike issue in California.
-For their part, the QFs want as part of a legilsatively-produced compromise:  
-1) maintain SRAC price methodology for 3 years; 2) keep whole those QFs who 
-voluntarily switched to PX pricing (i.e., "no PX minus" from the PUC); 3) 
-continue to permit, but limit, QF switching from SRAC to PX; and 4) create a 
-real retail market in California.
-From the QFs perspective, Edison is angling to bifurcate QF pricing, with 
-gas-fired QFs getting power prices tied to gas prices, and renewables getting 
-prices that are de-linked from gas prices (they'll likely change their minds 
-when gas prices fall, however).
+semi/semi Act/365F
+>
+> YOYUKRPI = (UKRPI(p-2)/UKRPI(p-14) - 1)/2
+> p = payment month
+>
+The first payment is the latest known historical RPI, February 2000. You will 
+notice that I have assumed constant cashflows between the quoted years (as 
+opposed to interpolating swaps which distorts the curve a lot).
+
+Please find below a graphic comparison between the RPI curve produced by 
+swaps and the one produced by the GILT market.
+
+Looking forward to your comments.
+
+Best regards,
+
+Martina
+x34327
+
+Robert Brooks <rebrooks@earthlink.net> on 03/31/2000 02:03:33 PM
+Please respond to "rebrooks@rbac.com" <rebrooks@rbac.com>
+Huge Growth in Natural Gas Storage Tracked
+
+     As the natural gas market approaches 30 Tcf per year, demand for natural
+gas storage capacity will rise exponentially.  Although the snowball has just
+started rolling, current plans by natural storage operators will boost
+working capacity by 430 Bcf, or 10%, and will raise peak-day deliverability
+11.8 Bcf per day, or 13.8%, according to a new survey by Intelligence Press.
+Intelligence Press' new multimedia research package provides a comprehensive
+look at all current activity on 458 storage fields with additional key
+information on 101 LNG facilities. Among them are 38 proposed natural gas
+storage fields and 15 storage expansion projects. Depleted fields capture the
+largest share of the proposed fields with 24, followed by aquifers with six,
+and salt domes and salt beds with four each. Altogether the proposed new
+fields account for about 329 Bcf in working capacity and 9.7 Bcf per day in
+deliverability.  Proposed and potential expansions represent an increase of
+about 100.5 Bcf of working capacity and 2.1 Bcf per day in deliverability.
+But these projects are just the tip of the iceberg. Regulatory changes,
+shifting natural gas flows and increases in demand due to growth in the
+economy and particularly in natural gas fired power generation are expected
+to cause significant additional storage growth in the next decade. For more
+information go to:  www.intelligencepress.com

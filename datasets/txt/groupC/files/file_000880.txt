@@ -1,111 +1,74 @@
-In light of these conclusions, there should be no reason to grandfather the 
-ROFR rights of shippers under existing discounted contracts.  Such shippers 
-would not be harmed by removal of the right immediately upon the effective 
-date of a pipeline's tariff filing to limit the right of first refusal 
-(assuming the service contract incorporates tariff terms on an "as amended" 
-basis).  Consistent with the Commission's order, it would not be unfair to 
-make these shippers compete with others for the capacity upon expiration of 
-the contract.  
+Sylvia A Campos
+12/27/99 02:16 PM
+The following contracts are set up in Global.
 
-First and foremost you are a father, then a husband and then a poet.
+Sylvia
 
-Gary Stadler
-04/11/2000 11:23 AM
-What is my place in the world?
+Chris Germany
+12/23/99 09:36 PM
+Linda, Sylvia,  I need you to set up the Transco contracts as outlined 
+below.  
 
-Please refrain from any snide or negative commentary regarding my efforts to 
-gain a clearer perspective on life as they are sincere.
+As agent for CES unless specified otherwise, Firmness = Firm, Service Type = 
+Transportation-Release
 
-To be happy you must have taken the measure of your powers; tasted the fruits 
-or your passion and learned your place in the world.
+ K# K Type  Rate Term    Comment
+ 1.1703 TRANSP FT-R 1 month then evergreen  ENA's .7537 contract
+ 2.1439 TRANSP FTL-R 1 month then evergreen  ENA's 2.2390 contract, we need 
+to create new Rate Sched
+ 2.7425 TRANSP FTS-R 1 month then evergreen  Special z4 to z4 contract.  ENA 
+does not have one like this.
+ 2.7423 TRANSP FTCH-R  1 month then evergreen ENA's 2.7055, also used for z4 
+to z4
+ 2.7479 Storage WSR 1 month then evergreen  Washington Storage.
+ 2.7502 Storage ESR 1 month then evergreen  Eminence Storage
+ 
 
-           -- George Santayana
+ 2.1432 TRANSP FT-R 1 month then evergreen  As agent for CEM.  ENA's .7537 
+contract.
 
-Mark, 
+We will be billed commodity on the 4 contracts listed above.  We will be 
+billed demand on the contracts listed below.
 
-  Thanks for still including me in the distribution,  it makes me feel 
-important.  However, as I have moved out of the controls group it probably 
-isn't necessary to include me any longer.
+ 3.3053 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
+ 3.3096 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
+ 3.3039 CAPACI FT-R 1/1/00-  1/31/00   schedule on 1.1703
+ 3.3109 CAPACI FTS-R 1/1/00 - 1/31/00   schedule on 2.7425
+ 3.3085 CAPACI FTCH-R 1/1/00 - 1/31/00   schedule on 2.7423
+ 3.3114 Storage ESR 1/1/00 - 1/31/00   schedule on 2.7502
+ 3.3115 Storage WSR 1/1/00 - 1/31/00   schedule on 2.7479
+ 2.4899 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 2.7160 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 2.8607 CAPACI FTL-R 1/1/00 - 5/31/08   schedule on 2.1439
+ 3.3014 CAPACI FT-R 1/1/00 - 1/31/00   schedule on 1.1703
 
-Please respond to "C. Scott" <cscott@ala.net>
-Received: from mail-ewr-3.pilot.net by mail.hssbc.com; Mon, 10 Apr 2000 
-09:09:14 -0500
-Received: from nycm3a.pbworld.com ([206.189.173.14]) by mail-ewr-3.pilot.net 
-with ESMTP id KAA01596; Mon, 10 Apr 2000 10:10:18 -0400 (EDT)
-Received: by NYCM3A with Internet Mail Service (5.5.2650.21) id <H7SP1QVJ>; 
-Mon, 10 Apr 2000 10:13:18 -0400
+ 3.3022 CAPACI FT-R 1/1/00 - 1/31/00   CEM capacity.  schedule on 2.1432
 
-> >
-> >        >YOU KNOW YOU WERE A LITTLE GIRL IN THE 70's IF:
-> >         >
-> >         >
-> >         >1. You wore that rainbow shirt that was half-sleeves and the
-> > rainbow went
-> > up
-> >         >one sleeve, across your chest and down the other.
-> >         >2. You made baby chocolate cakes in your Holly Hobbie Easy Bake
-> >
-> > Oven. You
-> >         >washed them down with The Snoopy Snow Cone Machine.
-> >         >3.  You had that Fisher Price Doctor's kit with a stethoscope
-> > that
-> > actually
-> >         >worked.  After training with these tools you became an expert
-> > at
-> > the game
-> > of
-> >         >"operation".
-> >         >4. Legos, Legos, Legos
-> >         >5.  You owned a schwin bicycle with a floral banana seat and a
-> > basket. In
-> >         >the early 80's you moved onto the ever popular 10 speed.  Gosh
-> > that
-> > seat
-> >         >hurt.
-> >         >6.  Your rollerskates had metal wheels.
-> >         >7.  Admit it......you thought Gopher from Love Boat was cute.
-> > You
-> > had
-> >         >nightmares after watching Fantasy Island.
-> >         >8.  You had rubber boots for rainy days.  Your shoes actually
-> > fit
-> > inside of
-> >         >the boots (with a little help from your mom and some plastic
-> > bags).
-> >         >9.  You had Sea Wees in your bath tub.
-> >         >10.  You had either a "bowl cut" or a "pixie" (not to mention
-> > the
-> > "Dorothy
-> >         >Hamill") because your mom was sick of braiding your hair.  How
-> > traumatic
-> >         >when people thought you were a boy.
-> >         >11.  Your sleeping bag was your most prized  possession.
-> >         >12.  You wore a "poncho" with your faux fur "muff" and your
-> > clogs.
-> >         >13.  You begged Santa for the electronic game...Simon.
-> >         >14.  You had the Donnie and Marie dolls with those pink and
-> > purple
-> > shredded
-> >         >outfits.
-> >         >15.  You spent hours out back on your metal swing set with the
-> > trapeze.
-> >         >16.  You were into ping pong.
-> >         >17.  You had homemade ribbon barrettes in every imaginable
-> > color.
-> >         >18.  You kept losing your mittens so your mom bought you the
-> > kind
-> > that were
-> >         >attached by a string.
-> >         >19.  Your Hello Kitty pencil case was cuter than anyone else's.
-> >
-> >         >20.  You wanted to be Laura Ingalls Wilder really bad. You wore
-> >
-> > that Little
-> >         >House on the Prairie-inspired plaid, ruffled shirt with the
-> > high
-> > neck in at
-> >         >least one school picture. You despised Nelle Olson!
-> >         >21.   You wanted your first kiss to be at the roller rink.
-> >         >22. You tried to make sure that no boys would grab the comb out
-> > of
-> > your
+I'm sure I made a few typo's.  
+
+thanks 
+
+ 
+
+I'm sure I asked this question before - ENA will be paying all transport cost 
+for January, even if we did not get set up as agent, correct?
+
+dkinney@columbiaenergygroup.com on 01/27/2000 02:39:19 PM
+Chris--The attached file contains updated February Volume Reqs. for CES.
+Changes from the file that I sent you onTuesday are highlighted in red.  All
+other values are unchanged.
+
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
+
+ - Feb'00 CES 01_27_00updat.xls
+
+I replaced deal 155238 with 157242 and I fixed the metered volumes for the 
+last day on deal 155244.
+
+Robert Allwein
+01/27/2000 10:46 AM
+Chris Germany
+01/26/2000 04:52 PM
+All purchases are from COH or CPA

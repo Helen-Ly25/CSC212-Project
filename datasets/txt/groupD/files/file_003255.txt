@@ -1,75 +1,74 @@
-FYI, Kim.
+Errol McLaughlin, X5-8274
 
-	
-FYI, here is an update from our meeting today,	
+can you supply us with a post_id for
+The report  RSR0500 and RSR0503_CONS
+so we may see how long it will take to do the changes
+you requested.
+Francis
 
-I did some checking to follow up on the Socal Window issue discussed in the meeting  today with our TMS IT team and Mary Draemer to find out the exact date when we implemented the EDI Socal Capacity Window. It was implemented on April 27, 2000. Socal began sending us the window volume via EDI at this time. Prior to this date, they faxed it to TW and the reps. would load that volume into the capacity system for the Socal point. Linda Ward thinks that we have the old fax documents saved in the file room.
+Marc,
 
-Mary and I also called the EDI Hub team to find out how far back they store our EDI files. Currently the EDI Hub keep six months of data then the archive it. We could get to that date if needed. They would be a charge involved to pull archived data.
+Attached is the NG Price curve effective 02/06/2001. 
 
-Wayne on the TMS team will also check to see if this information is replicated to adhoc (meaning we keep a complete history), or if it is not replicated (meaning we only keeps six months of data).
+Thanks,
 
-Please let me know if you need any other information.
+Errol McLaughlin
 
-Thanks Ramona
+The ordeal is finally over!  These deals are to be settled as NYMEX swaps.  
 
-Jan, Did you see this?  FYI, Kim.
+Thanks,
 
-Yes, this is my deal.  One part rate of .05, baseload for month of October.  Alternates at WFS-Ignacio on receipt and EPNG/Blanco on delivery.  Email address for Julie Reames is "jreames@br-inc.com"
+Errol
 
-DRAFT -  Is this your Deal?
+   
 
-Is it a 1-part rate?  For 10/1/01 only?  Any alternate points? 
-I need the email address of whomever you did this deal with.
+The deals listed below are the EOL trades for Utilicorp.  Please confrim how 
+they are to be settled:  Nymex or Gas Daily.
 
-This message is to confirm your EOL transaction with Transwestern Pipeline Company.
-You have successfully acquired the package(s) listed below.  If you have questions or
-concerns regarding the transaction(s), please call Craig Buehler at (713)853-6964
-prior to placing your nominations for these volumes.
- 
-US Pipeline Capacity TW(Firm)
- 
-Transaction No:   
-Product Name:    LaMaquina-I/B Link
-Time Stamp:      Sep 24 2001  2:20 pm
-TW Request#:     
- 
-Shipper Name:    Burlington Resources Trading, Inc.
-TW Contract#:    
- 
-Volume:         15,000 Dth/d
- 
-Rate:           $0.0500/d 1-part(Combined Reservation & Commodity) 100% Load Factor
-                 + applicable fuel and unaccounted for
- 
-Term:            10/01/2001 only
- 
-Primary Points:         RP
-                 500539 WFS LA MAQUINA PLANT I/C
- 
-                        DP
-                 500545 I/B LINK
- 
+DEAL   EOL 
+QC9328.1 636830 
+QC9188.1 636673
+QC9190.1 636675
+QC9223.1 636710
+QC9248.1 636725
+QC9254.1 636730
+QF1532.1 668213
 
-Alternate Points: NONE
-		    	                 
+Thank you.
+Cheryl
+x. 54774
 
- 
-Contact:         Craig Buehler Phone  (713)853-6964
-                               Fax    (713)646-8085
-                               Email  craig.buehler@enron.com
+Sharon,
 
-opps, I mis-typed this morning.  K.
+I have the confirmations on my desk for the deals that you requested, with 
+the exception of two deals.  Deal N60753.4 and N60753.6 were booked to change 
+an existing deal (N60753.3) from a financial swap to a physical forward.  We 
+will have the paperwork on those two deals after lunch -- we're getting them 
+from the Structuring group.
 
-J,
+The NG price curve, outside of the first 36 months, is set based on market 
+quotes and daily activity, as well as trend calculations and differentials.
 
-Do you think that if P & J and the kids went to Guam they would consider leaving Jo Lynn with the kids and come on to Hong Kong and join up with us?  
+I will let you know as soon as I have the confirms for the other two deal.
 
-FYI, I still have small reservations about travelling abroad still close to our international situation.  Perhaps fear of the unknown.  Sitting on the fence.  Undecided.  
+Thanks,
 
-K.
+Errol McLaughlin
 
-Judy and I had a wild idea last night.  Since the kids are off the week of
-Thanksgiving we are toying witht the 4 of us going to Guam.
+I now have the deal tickets for N60753.4 & .6.
 
-Dear Hotel City,
+Thanks,
+
+Errol McLaughlin
+Errol McLaughlin
+02/07/2001 10:53 AM
+Sharon,
+
+I have the confirmations on my desk for the deals that you requested, with 
+the exception of two deals.  Deal N60753.4 and N60753.6 were booked to change 
+an existing deal (N60753.3) from a financial swap to a physical forward.  We 
+will have the paperwork on those two deals after lunch -- we're getting them 
+from the Structuring group.
+
+The NG price curve, outside of the first 36 months, is set based on market 
+quotes and daily activity, as well as trend calculations and differentials.

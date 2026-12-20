@@ -1,82 +1,75 @@
-Do you mean we are now approved to use the North American forms of the 
-Electronic Trading Agreement and the Password Application for companies 
-located in Bermuda? Yes
+2. Could it be possible to have some of the data sets you use in the
+book to check if I achieve the
+        same estimated parameters with my programs ? (estimacion_mbg.m
+and estimacion_mr.m)
 
-Does this approval apply to financial products only?  At this time, yes.
+    3.. Once you have estimated the unknown parameters from the data
+set, in
+         particular the speed of mean-reversion,
+         and, if you want to use the option formula under
+mean-reversion,
+         which is the value for this parameter
+         to introduce in the formula, the annualized one or not?
 
-Are there any other restrictions?  No.
+4. In case I have to use the annualized value into the pricing
+formula, I have a very important question which
+   is driving my crazy.
+   In the particular case of electricity price series, the estimated
+annualized speed of mean reversion I obtain are really very high,
+   and very far from zero. In this case, if you compare the pricing
+values obtained using the usual black formula
+   and the one obtained under mean-reversion, we achieve very different
+values. Is that correct? Did you have similar results
+   to mine when working with electricity series? (I computed these two
+values under the same volatility).
 
-Thanks,
+5. Going back to the previous point, why do we have to use the spot
+price volatility and not the forward volatility
+   in the pricing formula?
+   I do not understand why, since the underlying in this case is the
+forward price.
 
-Dave
+6. If I compute the speed of mean-reversion for the same data set,
+working with hourly data and with daily data (constructed
+   as the sample mean of the hourly observations) I obtain very
+different values for this parameter (for the annualized value). Is that
+normal?
+   Can be the different volatility values in these two series the reason
 
-	Brent Hendry
-	09/19/2000 11:48 AM
-		 
-Bermuda has been approved as a jurisdiction for all financial products using 
-the ENA format of GTC with New York Law.
+of that? Should not be both numbers very similar (the annualized ones of
+course)?
 
-Please let me know if you have any questions.
+7. If the estimated numbers we obtain for the speed of mean-reversion
+have to be
+different depending on the time between observations,
+   has it sense the following question? : if the underlying of my
+product is a monthly forward price, should I compute
+   the speed of mean-reversion ( I mean the annualized value) with
+monthly spot prices?
+   In such a case, I expect to obtain a value closer to zero than in the
 
-We have received a proposed assignment from PPL Corporation to PPL Energy 
-Plus, LLC wherein they would like to assign their financial transactions 
-(two), any guaranty relating thereto (do we have one covering financial?), 
-and any master agreement (we have no financial agreement with them).  Is this 
-OK with Credit?  I am having a copy of the assignment walked down to you.  If 
-someone else is going to approve this, let me know.
+   other cases (with hourly and daily data) and then, I will obtain a
+pricing value not as different
+   to that obtained with the usual Black formula.
 
-I left Bill Ernstaft a message.  Hopefully I'll hear back from him after 
-lunch.
+8. Finally, can you give me references (papers, working papers,...)
+about who to value swing options ?
 
-	Janelle Scheuer
-	09/20/2000 10:33 AM
-		 
-Hi Tana....here's the latest add'l info.  Can we get on this right away, so 
-hopefully we can execute a transaction on Friday.  Thanks.
-Janelle:  My Law people tell me we'll want to use the "Multi-Currency, Cross
-Border" ISDA with the NYPA version of the Confirmation (that I sent to you).
-In addition, they want New York law to govern not Texas law.  Re the
-guaranty,  we want to send you our draft on that account for your review and
-will do so this PM. Can Enron accommodate all this? Thanks, MIKE.
+Thank you very much in advance. You can not imagine how much I
+appreciate your answers. Looking forward to hearing from you.
 
-Hi Mike!
-A parent guaranty is no problem.  I'm attaching a copy, so you know what it
-looks like.
-We have a standard "long form" confirm ourselves, that is used until an
-ISDA is signed.  I attached a draft below so you could see it as well.
-We typically send these standard confirms to all our customers, so it may
-expedite things if NYPA doesn't have any aversion to this confirm.  What
-are your typical procedures? Would you accept our confirm, or should I go
-head and get our documentation people to get started looking over yours?
-Was the annual report on the web site sufficient, or would you like me to
-Fed-Ex one? Let me know what else can do.
-Janelle
+Best regards,
 
-(See attached file: long form financial draft.doc)
---
-(See attached file: ENRONCORPGUAR.doc)
+Lorenzo Pascual.
 
-=09Sharon Crawford
-=0909/20/2000 12:38 PM
-=09=09=20
-Tana, Peter asked me to e-mail this to you:
+ - estimacion_mr.m 
+ - estimacion_mbg.m 
+ - price_gbmMC.m 
+ - price_gbm.m 
+ - price_mrMC.m 
+ - price_mr.m 
 
-AECO =01&C=018 MONTHLY INDEX (Canadian)
+Mike,
 
-CONTRACT PRICE:=09The Contract Price, for each delivery Month, shall be a p=
-rice in=20
-Canadian dollars per GJ equal to the AECO =01&C=018 Monthly Index, minus/pl=
-us Cdn.=20
-$____ per GJ, where:  =01&AECO =01&C=018 Monthly Index=018 means the price =
-in Canadian=20
-dollars per GJ in the =01&Avg=018 column published in the table =01&Canadia=
-n Natural=20
-Gas Supply Prices=018, in the Canadian Gas Price Reporter, in the row for=
-=20
-=01&Alberta-AECO =01&C=018 & NIT One-Month Spot=018, for the applicable del=
-ivery Month.
-=09NOTE:  Please insert appropriate =01&Seller=01,s Payment=018 if =01&minu=
-s=018 is used in=20
-Contract Price and if Customer is the Seller.  Do not insert =01&Seller=01,=
-s=20
-Payment=018 if Enron Canada is Seller.
+Perhaps it makes sense to shorten it a bit. I think the highlighted paragraphs can be removed.
+Makes no sense to sound too apologetic.

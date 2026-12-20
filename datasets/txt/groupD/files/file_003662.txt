@@ -1,77 +1,76 @@
-7. With respect to point #19, we want the ability to convert the LC into cash 
-collateral when an Event of Default occurs even if we have not yet terminated 
-all transactions.  Once we have terminated and established a termination 
-amount, we would only draw to cover that amount if we didn't draw earlier.
-
-8. The "deemed occurrence" language  is meant to cover termination events 
-that occur automatically without either party electing to terminate, such as 
-in a bankruptcy scenario where automatic early termination is elected.  We 
-could probably take it out since there is no automatic early termination on 
-bankruptcy.
-
-I look forward to hearing from you.  My credit person is out this week, but 
-maybe you and I can make some progress.
-
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
-
-	"Falconi, Jack (TIFS)" <Jack.Falconi@guarantygroup.com>
-	05/29/2001 10:16 AM
+Sara Shackleton
+	Lynn Aven/ENRON@enronXgate
+	04/19/2001 10:42 AM
 		 
-Hi Carol -
-Sorry for the delay.  The "credit person" at Inland is probably Julie Beck,
-although she can naturally be overruled by the Temple-Inland Treasurer, Dave
-Turpin, or CFO Randy Levy, since Temple-Inland will be obtaining the letter
-of credit and will serve as guarantor.  Since they are at least one step
-removed from the process, if you could tell me what questions/comments from
-my 5/16 memo they will need to address, and ideally your
-responses/commentary in some summary format, I can upstream this information
-to them, obtain their feedback, and speak on their behalf.
-Thanx,
-Jack Falconi
+How about noon?
 
-Jack:
-My assistant will be calling you to set up a time next week when Ken Curry
-and I can discuss your comments with you and your credit person.  Her name
-is Suzanne Adams.
+Lynn
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
+Yes, I'm available.  What time works for you? I'd rather go after 111:45.  
 
-Morris:
+Sara Shackleton
+ Sara:  Are you still on for lunch today?  Where do they have good tunnel of 
+fudge downtown?  If you are available, let me know time and I will meet you 
+in the lobby of the Enron Building.
+
+ Lynn
+
+Mara:
+
+(1)  The second setoff paragraph is intended to allow the Non-defaulting 
+party to withhold payment if is not paid amounts that, for whatever reason, 
+do not qualify for setoff.
+
+(2)  My credit group is calling to inquire about the delay.  Can you 
+elaborate further or better yet, ask Andrzej to contact Ed Sacks?  Thanks.
+
+(3)  Can we finalize the agreement even though we have not concluded the 
+guaranties?
+
 Thanks.
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
-
-	Morris Richard Clark/ENRON@enronXgate
-	05/30/2001 02:33 PM
+Sara Shackleton
+	Mara_Alexander@cargill.com
+	04/12/2001 12:15 PM
 		 
-Carol,
+Dear Sara,
 
-Sorry for just getting back to you but I have been out of the office for the 
-last couple of days.  I will review the steel master this evening and turn 
-around any comments by EOB tomorrow. Thanks.
+Thanks for your agreement to the Set-Off language.  Do you have some
+insights I can pass on to our attorney, who was wondering about the
+reason behind the language in Part 5(B), the second Set-Off paragraph?
 
-MRC
+I had forwarded your comments to our Credit Manager, Andrzej
+Kabarowski,
+who works with our Corporate Treasury on the Cargill guarantees, but
+have yet to receive a response.  I have, however, learned that our
+Corporate Treasury has begun implementing a revised guarantee format
+(and I am told they are absolutely inflexible about the new language).
+We're trying to ascertain whether guarantees are also changing for
+Cargill-Alliant, which is a joint venture rather than a subsidiary.
+I will advise as soon as I know something definitive in this regard.
 
-Morris:
-Could you please review and sign off on the tax language?  Thanks.
+Unfortunately, it looks as though this Agreement will need to remain
+in the "pending" stack for a little while longer.
 
-Carol St. Clair
-EB 3889
-713-853-3989 (Phone)
-713-646-3393 (Fax)
-carol.st.clair@enron.com
-Julia and harry,
-Enclosed is a revised draft of the Steel Master Agreement for your review.  
-Could you please forward this to Cheryl?  Thanks.
+Regards,
+Mara Alexander
+Cargill, Incorporated
+Tel: 952.984.3417
+Fax: 952.984.3872
+e-mail: Mara_Alexander@Cargill.com
+
+Mara:
+
+Attached are blacklined versions based upon Cargill's comments to both
+the
+Enron Corp. and Cargill, Incorporated which I received from Ed Sacks.
+Please note that I added a comma to guarantor's name in the Cargill,
+Incorporated guaranty since that is how we executed the Cargill,
+Incorporated ISDA Master Agreement.
+
+Also, your change to the setoff language is fine.
+
+Let's try to agree to everything this week.  Thanks.
+
+(See attached file: ENEguarantyCargillR1.doc)(See attached file:
+CargillguarantorR1.doc)

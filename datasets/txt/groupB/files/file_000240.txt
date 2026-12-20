@@ -1,79 +1,75 @@
--  ECS is under an obligation to work in good faith with CDEC to establish a 
-monitoring system that would automatically 
-alert TW to peak loading conditions on CDEC's system.  
+Gareth:  My comments are generally directed toward the Schedule to the ISDA 
+Master Agreement between the Trust and UBS.  Please note that UBS is aware of 
+the 12/9/97 master executed between Swiss Bank Corporation and ENA (as it was 
+attached to the original fax).  The confirms are pretty straightforward.
 
--  Rate No. 21 became effective in July 2000.  ECS did not obtain permission 
-for TW to access the "Members Only" portion of CDEC's website (which contains 
-load data) until January 2001.  Access to the information required a 
-confidentiality agreement, which was executed in December.
+(1)  Is the Trust an eligible swap participant?
+(2)  The Schedule is missing some "standard" Enron type provisions (which 
+were in the Swiss Bank master).  These include:
+ limitation of liability
+ confidentiality
+ setoff  
+ isn't the Trust an Enron affiliate?  this could impact our approach.
+(3)  Enron does not agree to the ISDA standard jurisdiction language (which 
+is non-exclusive jurisdiction of the courts of NY state and the federal court 
+in Manhattan; waiver of all objections).  Enron's preference is arbitration.  
+With GC consent, we agree to other provisions (e.g., specifice courts, waiver 
+of jury trial, so specific court and no waiver of objections, etc.).  In the 
+Swiss Bank master, we agreed to NY law, neither party waived any objections 
+to venue/forum, and parties could sue anywhere.
+(4)  Is this master to be limited to this transaction only?  If the Trust 
+intends to use this agreement for future currency, rate, or other 
+transactions, we need to consider the impact of caving on our usual terms.  
+What eventually happens to the Trust?
 
--  ECS blames the delay on Tri-State/CDEC, who allegedly would not work on 
-the confidentiality agreement until the merger was completed.   "Good faith" 
-by ECS would reasonably include alerting TW to any such delay or any 
-difficulty in getting access to CDEC's information.  TW was never contacted 
-in this regard.  
+Also, Rod Nelson in credit is currently reviewing Enron exposure to UBS.
+Call if you need anything else.  Sara
 
--  Since Rate No. 21 contains a rebate for customers that avoid peak load 
-times, we assume that CDEC is under an obligation to provide such customers 
-with access to peak load information (I have not been able to verify this, 
-but it makes sense).  If this is true, we should have been able to have 
-access immediately upon the effectiveness of Rate No. 21.
+I spoke with Kevin Zemp this morning and he will e-mail docs to me for 
+review.  I'll keep you posted.  Sara
 
--  Most if not all of the $325,000 peak load costs incurred by TW since July 
-could have been avoided had TW had access to a monitoring system.  Because it 
-did not alert TW to difficulties/delay in getting the necessary information 
-from CDEC, ECS did not act in good faith in obtaining such access and should 
-therefore take responsibility for its share of the consequences.
+Susan:  would you please contact this party to see if they have comments?  
+Jennifer says they are ready to sign.  We are having a guaranty problem and 
+that's why this party has come up.  Please let Souad know what the response 
+is.  Thanks.  Sara
 
--  ECS needs to act without further delay to build an automated monitoring 
-system to eliminate the need for someone to continuously monitor the 
-website.  An estimated completion date should be provided.
+Marty:  I'll call you after lunch.  Thanks.  Sara
 
-I've left messages at CDEC to ask about access to the Members Only part of 
-the website; I'll follow up.  The website states only that access is granted 
-"on a case-by-case basis."  I hope to make contact on Monday and will let you 
-know what I'm able to learn from them.
+	Marty_Oelmann@cargill.com
+	05/26/2000 11:39 AM
+		 
+     Sara,
+     I've been calling both your number and Kay Ellis' number and have not
+     gotten answers or voicemail recordings.  I would like to speak to you
+     to resolve the outstanding Set-off issue as soon as possible.  I will
+     be in the office for the rest of the day today but will be out next
+     Tuesday and Wednesday, returning Thursday, June 1st.  I hope we can
+     get together today.
 
-Bummer.  Thanks for the quick answer.  The Maritimes case does give us at 
-least a small foothold to use.  DF
+     I look forward to hearing from you and I will keep trying as well.
+     Regards,
+     Marty Oelmann
 
-   
-	
-	
+Jarrod:  It's attached. Insert the fallback and it sounds like we delete the 
+Credit etc.
 
-My several hours of on-line research on this last Sept. turned up nothing on 
-point.  The only case that even addressed the issue of confidentiality of 
-contracts in a certificate context was one I'll excerpt here:
+WHAT IS THIS ALL ABOUT?  HAVE YOU SPOKEN WITH THIS GUY?   Sara
+	Tim McKone@ENRON
+	05/26/2000 02:48 PM
+		 
+Hello my Esteemed Doctors,
 
-**
- In Maritimes & Northeast Pipeline, L.L.C., 80 FERC P 61,346 (1997), 
-Maritimes requested confidentiality for the precedent agreements it 
-submitted. Commission staff denied the blanket request, but indicated that 
-Maritimes could request that specific provisions be kept confidential. 
-Maritimes subsequently requested that the contract terms and various cut-off 
-dates [FN29] in the precedent agreements be kept confidential because such 
-information was commercially sensitive. On the other hand, Maritimes 
-requested that the terms and conditions of the backstop agreements be kept 
-confidential, but was willing to make the contract terms of 10 and 20 years 
-public. Generally, the Commission will deny blanket requests for 
-confidentiality of agreements that are submitted to demonstrate market 
-support for new facilities. [FN30] However, in the instance case, the 
-contract terms of the backstop agreements are public and, thus, evidence of 
-longterm subscriptions for Maritimes proposal are in the public record and 
-support our finding that Maritimes has demonstrated a market for its proposed 
-services. Therefore, we find no compelling reason to require the length of 
-the terms of the other precedent agreements or the cut-off dates to be made 
-public. 
+I am in Rodney Malcolm's Commercial Transaction Group focusing on selling 
+energy outsourcing relationships to industrial consumers. 
+Based on the list of executed master agreements that was provided to us 
+recently, many of our targeted industrial customers have not signed our 
+master swap agreement. 
 
-FN29 Cut off dates refer to points in time when individual contracts could 
-terminate contingent on the
-occurrence of certain events.
-
-FN30 See, e.g., Colorado Interstate Gas Company, 76 FERC P 61,291 (1996).
-**
-
-In Amoco Production Company and Amoco Energy Trading Company V. Natural Gas 
-Pipeline Company of America, 82 FERC P 61,037 (1998), which involved a 
-request for confidentiality of a gas sales agreement, the Commission 
-explained why a gas sales agreement should be given confidential treatment 
-but transportation contracts should not:
+In preparation for our transacting with these customers, would you send me as 
+soon as possible a copy of our Master Swap Agreement language, a copy of the 
+more intermediate "Omnibus" Short form Swap agreement, and a copy of the one 
+or two page confirmation agreement.  I will forward to my group so that they 
+can become more familiar with the language, and I will also accumulate the 
+industrial customers that we are closest to closing deals.  I will then 
+forward the names of those customers to you so that we can get these 
+documents to the customers in advance of the deals.

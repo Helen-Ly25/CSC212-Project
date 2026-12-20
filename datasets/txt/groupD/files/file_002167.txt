@@ -1,75 +1,91 @@
-Ross Baldick
-   Dept of Electrical and Computer Engineering
-   The University of Texas at Austin
-   (512) 471-5879 (o)
-   (512) 471-5532 (fax)
+Revocation of Market Based Rate Authority and Refunds - The market based rate 
+authority of all public utilities is conditioned on 1) no physical withhold 
+of capacity, and 2) no inappropriate bidding behavior.  Inappropriate bidding 
+behavior includes bidding unrelated to known characteristics of the 
+generation unit or without an input cost basis or bidding not based on unit 
+behavior.  An increased bid based on increased demand could apparently be 
+inappropriate.  In addition, "hockey stick" bids are expressly prohibited 
+(i.e.  bidding 95% at marginal cost and 5% at a much higher level).
 
-For those of you with a bent to the academic, I advise you of Jeff's
-upcoming seminar at NYU:
-TUESDAY INDUSTRIAL ORGANIZATION SEMINAR SERIES
+Limited 206 filing - Applies to sales in the WSCC, outside California.  
+Refund conditions apply in real time spot markets when contingency within a 
+control area falls below 7%.  Control areas are not required to publish when 
+this condition occurs.  Apparently anything over marginal cost must be 
+justified.  All marketers and non-hydroelectric generators must offer to sell 
+contractually and physically available capacity/energy to a location within 
+WSCC.  FERC is attempting to mirror the rules applied in California.  
+Comments are due in 10 days on the 206 investigations.  The refund effective 
+date is 60 days from publication of the Order.
 
-DEPARTMENT OF ECONOMICS
+Nox Limits in California --  Must sell requirements do not apply if a unit is 
+prohibited from running by law.  However, it appears that incurring fines 
+does not overcome the must sell requirement- just include the fines as part 
+of the price bid.  Also if Nox is limited, may seek to show that generation 
+would have been sold elsewhere or at different times for determining price.  
 
-Speakers: Jeffrey Lange and Nicholas Economides
-Longitude Inc. and Stern School of Business
+Surcharge to pay past amount due -- Comments are due in 30 days on 1) whether 
+FERC should require the ISO to surcharge parties for payment into an escrow 
+account to pay past costs and 2) the effect this surcharge would have on the 
+PG&E bankruptcy filing.  
 
-Paper: "A Parimutuel Market Microstructure for Contingent Claims
-Trading"
+No mention was made at the meeting as to issue of exports of power from 
+California.  The Order is not finally drafted as of yet, and the status of 
+the foregoing items could change upon issuance of the Final Order.  We will 
+keep you posted.
 
-Date & Time: December 4, 2001
-2:30 - 4:00 p.m.
-NYU Stern - 44 West Fourth Street
-Henry Kaufman Management Center
-Room KMC 7-191
+RA 
 
-Organized by: Professor Nicholas Economides,
-<http://www.stern.nyu.edu/networks/>
+=09Alan Comnes@ECT
+=0904/26/2001 01:10 AM
+=09=09
+The FERC orders will not be out until sometime Thursday but here is a boile=
+d=20
+down version of what we heard from the meeting, the press, and the press=20
+release:
 
-Copies of the paper will be available at the seminar and at
-<http://www.stern.nyu.edu/networks/lange.doc>
-Please contact Melissa Felci at X80861 with any further questions. 
+FERC Market Monitoring and Mitigation Plan for California
 
-Shirley:
-Vince will be arriving in Austin at 8:36 AM on CO flight #1841
-He will probably be at your office around 9:30 AM.Permit me to recommend that you consider re-booking him on CO #1045, with an ETD of 9:35 a.m. and an Austin airport ETA of 10:28.  I teach a (non-energy) class from 9:30 - 11, so Vince's arrival on that later flight would work.  Alternatively, if he arrives at 9:30 he is most welcome to attend my 9:30 class or simply work in my office as he wishes.
-Either way, let me know what you have confirmed for him.  Thanks,
-Ehud Ronn
-
-Larry,
-
-Thanks. I shall contact Mike Gorman.
-
-Vince
-Vince:
-         I will actually be in Geneva that week, so Mike Gorman will be his
-host.  I am forwarding this to him, and he will coordinate things with
-you.  My most recent previous message corrected the information about the
-Colloquium on Tuesday.  Please feel free to distribute and invite any and
-all who might like to come the here his talk...
-
-                                                 Larry
-
-At 02:56 PM 09/06/2001 -0500, you wrote:
->Larry,
->
->I shall be glad to join you and Prof. Goldenfeld for dinner.
->
->Vince
->
->     -----Original Message-----
-+------------------------------------------------------------------------------+
-| Prof. Lawrence S. Pinsky, Esq.                                   |
-| Chairperson                                                               |
-| Physics Department                                                   |
-| University of Houston                                                  |
-| Houston, Texas 77204-5005                                        |
-|
-|
-| Tel. +1 713 743 3552 (Private +1 281 488 6719)            |
-| FAX: +1 713 743 3589 (Private +1 281 488 4339)          |
-| e-mail: pinsky@uh.edu                                               |
-+------------------------------------------------------------------------------+
-
-Hi guys! =20
-
-This is for your information. =20
+? Approved 2-1 with Massey dissenting
+? Imposes mitigation (caps) in R/T in California only during Stage 1/2/3=20
+beginning _____ (not clear; assume immediately or soon).
+o  Applies to all thermal generation with a PGA with ISO (even if not a FER=
+C=20
+jurisdictional entity)
+o  All subject generation is paid a single proxy price
+o  Proxy price is based upon the marginal unit=01,s gas price x heat rate +=
+=20
+emission adder.  (Heat rate determining cap will not longer be pegged at=20
+18,000 but will change daily and posted by CAISO)
+o  Proxy price is determined on a day-ahead basis   Still not clear what ga=
+s=20
+price will be used.=20
+o  Bids above the proxy are allowed but the seller must justify the cost
+? Hydroelectric resources--in-state or out-of-state--are exempt.
+? CAISO will still acquire resources outside of the proxy price via OOM cal=
+ls
+? Silent on exports and expect CAISO to cut exports unless ordered to do=20
+otherwise. (However, requirement for CAISO to become a part of a =01&real=
+=018 RTO=20
+would imply that it must honor firm schedules.)
+? All LSE in R/T markets to submit demand bids and to identify load that ca=
+n=20
+be curtailed at a specified price
+? Contingent on CAISO filing a plan to become part of a region wide RTO by=
+=20
+June 1.  I.e., if CAISO does not make an adequate showing, all mitigation=
+=20
+measures are cancelled.
+? Opens an investigation on a subset of transactions.  According to Massey=
+=20
+this band is very narrow.
+? The $150 breakpoint and reporting requirements, which were put into effec=
+t=20
+with the December order, will end with this order.=20
+? In all hours (not just emergencies) there is increased market monitoring =
+of=20
+outages and bidding behavior
+? Although the plan is only for California, it seeks comments on a West-wid=
+e=20
+price mitigation plan.
+? Also seeks comments on whether CAISO should impose an adder to address=20
+generator unpaid bills.

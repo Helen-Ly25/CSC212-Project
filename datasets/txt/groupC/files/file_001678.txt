@@ -1,75 +1,77 @@
-The meeting will run from 8:00 a.m. - 2:00 p.m. on August 10.
+thanks
 
-Please note that the WSPP has guaranteed 10 rooms at the rate of 
-$269.00/night.  [Other rooms will also be available.]  You need to reserve by 
-July 16, 2001 or the WSPP will be charged.  Please refer to the Western 
-Systems Power Pool in making your arrangements.
+I think what was happening with the VaR is that we would like the POS with VaR in the evening but not relink in the morning when they run the VaR p/l so the numbers in the pos are a day behind.
 
-Mark and Jeff
+John
 
-Here is information I rec'd regarding the upcoming EEI meeting on Friday May 
-7th.
+I was comparing the 'Position by Trader PRINT' tab in WestPos to the VaR report (Nov. 26 for example).
 
-Elizabeth
-36349
+I would hope the rules for carrying over a week will still apply, but I have not heard anything concrete.  I'll see what I can find out.
 
-Please respond to "Wholesale Electric Contract Standardization Group" 
-<contract@ls.eei.org>
-As you know, the next meeting for the Wholesale Electric Contract 
-Standardization Group will be held this Friday, May 7, on the 4th floor of 
-EEI's offices at 701 Pennsylvania Ave, N.W. from 9:30 a.m. * 3:30 p.m.  
-Attached are the agenda and draft contract for discussion at the meeting.  If 
-you plan to attend and have not already done so, please fax back to 
-202/508-5673 the form sent to you on April 13, or respond to this message by 
-using your e-mail program's "ReplyTo" function.  If you have any questions or 
-concerns, please call Kathy Seaman at 202/508-5757.
+Stacey
 
-Those still planning to reply to the book-out survey may send their responses 
-directly to Caroline Goodson at cgoodson@schiffhardin.com for summarization.  
-Should you have confidentiality concerns, you may send them to EEI at 
-kSeaman@eei.org; we will then strip out any identifying material to ensure 
-anonymity and forward them to Caroline.
+Stacey, I have checked the VaR numbers in the DPR against the date specific VaR reports for several days and they tie out. Can you tell me which reports you were looking at.
 
-We hope that the subcommittee groups will be able to report the results of 
-their efforts so that we can devote time to these issues at the meeting.  
-Please pay particular attention to anything in the contract that's bracketed, 
-as these will be major areas of focus at the meeting.
+Any news on running the DPR's? Do you know what happens with unused vacation time?
 
- - AGENDA 5-7.rtf
- - DRAFT EEI Contract 5-3.rtf
+John
 
-Hi Karen
+Christina,
 
-Going to the legal conference.  Lucky me. I get to go only for Wed. night and 
-2 hours on Thurs. then get to fly to DC for meetings w MH and others 
-regarding contract standardization.  
+This is just a reminder that I will be out of the office on Monday.  If they need me to answer any questions here are the phone numbers:
+281-894-0468 (home)
+281-382-5215 (cell)
 
-Your analysis is historically correct but recently we have changed our 
-policy. The new policy is meeting w limited sucess.
+Stacey
 
-Let me know if you need any thing else.
+Any specific reason we need two different portfolios?
 
-eas
+Stacey
 
-I  believe this contract has been executed - Kenton was the lawyer working w 
-Paul P.  Let me know if you need us to track it down.
+One more change....the two desks should be broken down into separate portfolios, so we actually need two new portfolios set up in Enpower:
 
-Give me a call anytime to discuss the industry in genreal
+East Bankruptcy
+West Bankruptcy
 
-eas
-36349
+They should each have their respective bankruptcy book only in each portfolio.
 
-Sheila
+Thanks.
+ << File: bankrupt book request.xls >> 
 
-I may have mispoke - I thought you were talking about the power contracts.  I 
-don't think the current gas form permits assignements in connection w 
-financings, but I could be wrong. let me know what else I can do.
+I apologize, but here is the book request with a revised access/trader list....thanks!!
 
-not a thing yet
+ << File: bankrupt book request.xls >> 
 
-Genia
+Please set up a new portfolio in Enpower called:
 
-Kenton worked on this contracr - do you think you can find this.
+Bankruptcy
 
-Thanks
-Elizabeth
+There will be 2 desks which will be in this portfolio and they will be called:
+
+East Bank
+West Bank
+
+The book request form is attached below:
+
+ << File: bankrupt book request.xls >> 
+
+Let me know if you have any questions.
+Thanks.
+Casey
+
+James' birthday party is that Saturday.  Before I knew that I was thinking of going home.
+
+Stacey
+
+Did you Say we had something planned for the  weekend of the 15th in December.
+
+Norman & Zhiyun,
+
+Please see the bottom of this e-mail for the original values given to Andrea for this exercise.  At the time, we had not broken out East & West and only had a total value.  My issue is that the original values do not tie to the values were are seeing today.  Just to be sure, the calcs we are running should include all Sempra deals killed on or after Saturday, Dec. 1.  Can you please advise as to which numbers are correct.
+
+Thanks,
+Stacey
+
+East    - ($10,105,808)
+West   -  $24,627,341
+Total	 $14,521,533

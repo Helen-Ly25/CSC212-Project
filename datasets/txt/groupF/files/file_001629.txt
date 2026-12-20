@@ -1,0 +1,76 @@
+Chris 
+
+Chris,
+
+In our meeting with Pat Priestley yesterday, she said it would not be difficult to post a CSV file to an FTP server for all the Interval Meter Data accounts in MV90.  Pat said that to post it in the Energy Sense format (MDEF) would be very difficult because of how the system operates.  
+
+Pat also confirmed that they do not post data from all MV90 accounts to the MDMA on a daily basis.  I asked her if they could change this process and she said that it was something they have been wanting to do, but it has not been a high priority.  
+
+I recommend that we get the daily CSV file from the FTP server and import it into the Load Database that John Rutledge is developing.  Pat says that if we can have the Work Request completed today, we could have this set up next week. 
+
+The best scenario is for all the data to be posted to the MDMA daily, so we can possibly get CSC to make this a high priority.
+
+Maurice
+
+Diann,
+
+	We have a few paths that we are looking into, including the one that we discussed w/ Maurice. Never at any time in that meeting did we decide not to look at the paths listed below. Does this mean that you have done nothing to facilitate these request to CSC?  
+
+				Chris
+
+Chris,  I thought that you and Michael met with Maurice the other day and decided a slightly different path.  Is that not the case?  
+
+Diann,
+	I have got to get an update on the items below. Please send me your status on these items by close of business today. 
+
+									Chris
+
+Diann,
+
+	Do you have an update on the status of the other two items we discussed.
+
+1)	CSC's ability to send all of our Calf. Customers files out to the FTP server as they do with the Energy Sense customers, along with the  timeline to get this implemented.
+2)	The cost and timeline to put all of our customers into the Energy Sense website.
+
+Chris
+503-807-8959
+
+Vivian has regained access to the MDMA.    However, I need to control who has access so that we don't interfere with CSC's operation.  Let me know who will need access to this data.  Thanks.
+
+Diann,
+
+	I am flying back to Portland tomorrow morning at about 9:30 arriving at 12:00 Please call me at 503-807-8959 or e-mail me w/ and update on you talks w/ CSC. Thanks for your help.
+
+									Chris Stokley
+
+Yes, we do have Outlook. Get w/ Monica, I currently have her on my MSN IM. How is that Spanish coming along, can I now bring you along as an interpreter on my next trip to South America? Also, you need to come up w/ an excuse for  coming over to Houston in the very near future. 
+
+								Chris
+
+Chris,
+
+Enron Europe has restricted access to MSN Messenger to communicate through the web. It is possible to set it up if you have MS Outlook.  Have you guys been migrated to MS Outlook?  Anyway, how is everything?
+
+Cheers
+
+ 
+
+Don't remember if I sent these documents to you.
+
+ 
+
+Sean,
+	Thanks for following up on this issue. I went by your office a few times Friday, but you had people that you were meeting with. I will stop by some time today to get an update.
+
+									Thanks
+									  Chris
+
+Come see me when you get a moment in the morning.  I actually have an answer.....Sean
+
+Sean,
+	Sorry to keep bothering you, but we need to get an answer to the issue listed below. Who is looking into this item, and when will they have an answer back to us. Thank you for any help you can give us on resolving this issue.
+
+								Chris
+
+Sean,
+	Did you get a chance to talk to Evan about the issue concerning the lack of notification as to when PG&E transferred over certain meters to EES.

@@ -1,78 +1,74 @@
-26 April - Commodity market maker Chisholm is to implement Triple Point
-Technology's Tempest 2000 enterprise-wide commodity trading software
+To solve this problem, we have just put a run script : 
+/home/kreeve/port_calc/run_implcit in your directory: /home/kreeve/port_cal.
 
-26 April - The Singapore Exchange is soon to launch a futures contract
-based on Singapore government securities bonds with a maturity of five
-years, according to a report in a Singapore business daily
+For the testing, cd to /home/kreeve/port_cal,  then run the script:  
+run_implcit  postid (you need to set up a postid for the test run).
 
-26 April - eSpeed, the New York-based developer of electronic
-marketplaces, has purchased a patent for the electronic trading of futures
-products. eSpeed operates the Cantor Exchange, a joint venture with the
-New York Board of Trade, and said that its purchase of the Wagner patent
-from Electronic Trading Systems Corporation will complement its existing
-patent portfolio
+To get the reports, you can still use the port_calc screen brought up in the 
+egsstage environment (you can bring it up by typing: runmt on the command 
+line)
 
-26 April - Commonwealth Bank of Australia has made a strategic equity
-investment in buy-side, pan-Asian online fixed-income trading platform
-asiabondportal.com. The move closely follows an equity investment by BNP
-Paribas in competing platform BondsInAsia, made on Monday this week
+postid 747584 is still available in the production environment, to run the 
+test version of port_calc in egsstage, you need to have a data set in the 
+egsstage database.
 
-25 April - Swiss bank Banque Cantonale Vaudoise has selected Front Capital
-Systems to provide software infrastructure to support the bank's equity
-and fixed-income trading business
+By the way, Are the issues you attatched in the reports(explici report and 
+top page report) new requests ?
 
-24 April - SunGard's Trading and Risk Systems unit has opened an office in
-Seoul, South Korea, to help support three local banking clients
+binbin 
 
-24 April - Derivatives contracts listed on the Singapore Exchange's (SGX)
-electronic trading system SGX ETS can now be traded via electronic data
-provider Bloomberg's terminals, the two organisations have announced
+Kathy Reeves@ECT
+07/17/2000 03:04 PM
+Please see the attached issues regarding the reports.
 
-24 April - US banking group First Union has implemented DataSynapse's
-WebProc software to enhance trading and straight-through processing in
-fixed-income derivatives
+Also, under esggsate I can not seem to bring up only old calc's (including 
+747584), in order to copy/amend them.  I need to test other types of deals so 
+I need to be able to bring things up postid's in portcalc.  Any ideas what 
+might be wrong?  Note that I can print reports from the reportscreen.
 
-23 April - French bank BNP Paribas has become the latest shareholder in
-BondsInAsia, the regional fixed income-trading platform set to go live
-later this year
+Kathy
 
-To read more now, click http://www.risknews.net
+BinBin She@ENRON
+07/17/2000 02:28 PM
+Kathy,
 
-*******************************************************************
-Last opportunity to beat the deadline for the 'Telecoms Capacity'
-subscription offer!  Subscribe before 30 April and save 25% on a
-subscription to 'Telecoms Capacity', the latest addition to the Risk
-Waters Group product portfolio.
+I just checked with our DBA. The egsstage database has been refreshed and is 
+available now. Please let me know how your test run goes.
 
-Selected features from the latest April issue are now also available to
-view at http://www.telecomscapacity.com
+regards,
 
-===================================================================
-People - 27/4/2001
-===================================================================
+binbin
 
-27 April - General Re Securities, the financial risk management products
-dealer recently bought out by a team of former investment bankers,
-including former JP Morgan chief financial officer Peter Hancock, has
-unveiled a second round of new hires following its extensive marketing
-additions earlier this month
+Kathy Reeves
+08/03/2000 01:21 PM
+How is this coming along.  I really need to make progress of getting these 
+reports into production and I can't do that if I can't test it.
+Kathy
 
-27 April - Dan Eudy has been made president of Industrial Risk Insurers,
-the Connecticut-based property insurance arm of Employers Reinsurance
-Corporation, a GE company, while Ken Brock has been appointed head of GE
-Global Asset Protection (SM) services group
+BinBin She@ENRON
+07/24/2000 01:46 PM
+Kathy,
 
-26 April - Robert LeBlanc, a former managing director in credit risk
-management at JP Morgan Chase, has joined the JP Morgan executive exodus
-by leaving to become global head of portfolio management at Dresdner
-Kleinwort Wasserstein
+I ran a postid(834931) here and also got blank reports. I am examing this 
+problem right now. I'll let you know as soon as what's causing this.
 
-25 April - Commerzbank Securities has appointed three analysts to its
-expanding credit research team, which means that eight credit analysts
-have joined Commerzbank Securities since September 2000, out of global
-team of ten
+binbin
 
-25 April - Electronic foreign exchange trading platform FXall has
-appointed Jack Lemonik as its chief technology officer. This latest
-addition to the management team comes as the firm claims to be in the last
-stages of testing before the start of trading
+Kathy Reeves@ECT
+07/19/2000 03:39 PM
+BinBin,
+I am having trouble running new calc's in the test environment.  I want to 
+run the implicit position report for our entire book and see how it compares 
+to our excel models (post id 834931/836743/839620... anyone will to).  The 
+reports I print in Stage are always blank.  I can run calc's using the 
+implcit command but I can not print reports on the new postid.
+
+The top page request in an old request but the expicit report request is a 
+new one.  I need to be able to look at the positions this way as well as the 
+implicit way.
+
+Kathy
+
+BinBin She@ENRON
+07/17/2000 03:58 PM
+Kathy,

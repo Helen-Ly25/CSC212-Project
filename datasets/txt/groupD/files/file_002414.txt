@@ -1,75 +1,74 @@
-Mark - 
+- Replacement Power Insurance Policy1.doc
 
-The attached files contain the text to be reviewed. The Limit Order Brochure 
-Text is for the printed piece that will be mailed to EnronOnline users; the 
-Online Help is accessed from the Submission window, during the transaction 
-process.
+Please see the enclosed drafts with my questions.
+Carol
 
-Regards,
-Erica
+Susan and Samantha:
+Could one of you please draft a CSA for Occidental Energy marketing, Inc.  in 
+accordance with the credit worksheet below.  I am currently working with 
+their form of ISDA Schedule.  Thanks.
 
-I've got three undeveloped rolls of film in my car that I keep meaning to get 
-developed but always forget until I'm not in the car.  I'll get around to it 
-one of these days.
-
-My address is:
-
-1322 Rutland St.
-Houston, TX  77008
-
-(713)863-7190
-
-Here is a draft of the US version.  Please let me know if it works for you.
-
-Homer - 
-
-The problem with the language you suggest is that it will be triggered by any 
-term that is longer than a month.  As far as I know, we have never had a 
-product that went from mid-month to mid-month.  Is that a real issue for us 
-here?  We have language in a few products already that takes care of the 
-second issue (deals shorter than one month):
-
-Each calendar month during the term of the Transaction will be a 
-Determination Period; provided that, if the term of the Transaction is less 
-than one calendar month, the Determination Period shall be the term of the 
-Transaction.
-
-In some cases (e.g. power swaps), when the deal is for less than a month the 
-payment dates are modified to fall at the beginning of the following month 
-(rather than 5 days after the floating price is determinable).  That is a 
-commercial call.  Just let me know how you want to handle that issue.
-
-If mid-month to mid-month deals are likely, let me know and I will come up 
-with alternative language.
-
-Mark
-
-	Homer Lin
-	06/01/2001 10:15 AM
+Carol
+	Brant Reves
+	06/22/2000 01:11 PM
 		
-Mark,
+Hello Carol,
 
-Looks good.  The product description looks fine for copying the shipping 
-products that Scott Moncrieff is trading now in London.
+I believe the e-mail below was meant to address Oxy, not El Paso.  Please 
+refer to the credit worksheet attached hereto.
 
-I'm a little concerned about the line: "Each calendar month during the term 
-of the Transaction will be a Determination Period"...
+Thanks
+brant
 
-Is it flexible enough in changing determination periods from mid-month to 
-mid-month?
-As in June 15 to July 14 to represent a month?  Or will that just be another 
-Long Description that we would have to draft for another product type?
+   Carol St Clair                06/21/2000 09:56 AM
 
-Also, what if we wanted to break up the determination periods into smaller 
-increments than one month?  
-Let us say a 1-week or 2-week period instead of a full month.
+Brant:
+Can you please e-mail me with the particulars on what should go into the El 
+Paso CSA so I can get that drafted and sent over to them?  Thanks.
+Carol
 
-May be something like:
-"Each calendar month during the term of the Transaction will be a 
-Determination Period unless otherwise specified by the Effective Dates"
+	<Mike_Pate@oxy.com>
+	06/21/2000 07:28 AM
+		 
+Carol:
 
-That's my two cents,
-Homer
-x57642
+Why don't you go ahead and send over your CSA form?  I think the idea here
+is to have it fully negotiated in advance.  As to the idea of just using
+S&P, I will pass that along to our Treasury Dept.
 
-Here is a draft of the US version.  Please let me know if it works for you.
+Mike
+
+  -----Original Message-----
+  Mike:
+  I have discussed your proposed language with Brant Reves,
+our credit person, and
+  we are okay with the concept except that we would like for
+the ratings trigger
+  to be based only on either a drop in the S&P rating or a
+failure to have an S&P
+  rating.  In addition, Brant has advised me that should we
+put in place a CSA,
+  that the following would be the credit matrix for collateral
+threshold:
+
+  BB to BB+  $2,500,000
+  Below BB  Zero
+
+  I look forward to hearing from you.  Should we send you our
+form of Credit
+  Support Annex?
+
+  Carol St. Clair
+  EB 3892
+  713-853-3989 (Phone)
+  713-646-3393 (Fax)
+  carol.st.clair@enron.com
+  
+
+Jarrod:
+Thanks.  I spoke with Shari and I will mark-up what you sent to me so you can 
+send it to Utilicorp.
+Carol
+
+	Jarrod Cyprow
+	06/22/2000 03:30 PM

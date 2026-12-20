@@ -1,74 +1,77 @@
-I have 3 bids from builders all around $325,000.  I am ready to go ahead
-and have the plans done so I can spec out all the finishings and choose a
-builder.
-I just wanted to give you the opportunity to do the work.  As I mentioned
-my alternative is $0.60/ft.  I thought that since I had a such a detailed
-sketch, you might consider the job for less than the $6,000 that Reagan
-allowed.
+Thanks - David
+David O'Dell
+05/30/2000 07:26 AM
 
-Phillip Allen
-713-853-7041
+Michelle,
 
-Hunter S Shively
-03/26/2001 10:01 AM
+This is the second of 2 messages we are looking for your input on, can you 
+advise when can we anticipate a response to Diane's questions?  At this point 
+it is too late to make configuration changes for the 7/1 go-live but we 
+wanted to get your feedback so that if we are not in compliance we can get 
+the corrections on the schedule for post 7/1. 
 
-(See attached file: F828FA00.PDF)
+Your assistance, as always,  is greatly appreciated.
 
-(See attached file: F828FA00.PDF)
+Thanks - David
 
- - F828FA00.PDF
+Diane Taylor
+05/09/2000 08:10 AM
+Michelle,
 
-<postmaster@caprock.net> on 03/29/2001 07:36:51 AM
-Received: from postmaster.enron.com ([192.152.140.9]) by mail1.caprock.net  
-with Microsoft SMTPSVC(5.5.1877.197.19);  Thu, 29 Mar 2001 09:36:49 -0600
-Received: from mailman.enron.com (mailman.enron.com [192.168.189.66]) by 
-postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id PAB09150 for 
-<scsatkfa@caprock.net>; Thu, 29 Mar 2001 15:42:03 GMT
+Here is another question we need resolved as well. 
 
-Cary,
+Thanks for your assistance,
+Diane
+Diane Taylor
+04/24/2000 04:29 PM
+Michelle  - Can you review the following examples as well?  USO means 
+unscheduled overtime, UPG means upgrade and the UO1 means Upgrade Overtime.
+If I should be forwarding these to someone else, please let me know.
 
-Here is the picture of the house I have in mind.  I was going for a simple
-farmhouse style to  place on 5 acres near Wimberley.
+Thanks,
+Diane
 
-A few points that might not be obvious from the plans are:
+Diane Taylor
+04/20/2000 06:00 PM
+See answers below in blue.  Shawn - can you please review as well.  The first 
+example is a tough one.
 
-There will be a double porch across the back just like the front
-No dormers (Metal roof)
-1/2 bath under stairs
-Overall dimensions are 55 by 40
+Ken Mueller
+04/11/2000 10:31 AM
 
-What I am looking for is a little design help in the kitchen.  More
-cabinets, maybe a different shaped island, and a way to enlarge the pantry.
-Reagan
-suggested that I find a way to make the exterior more attractive.  I want
-to keep a simple roof line to avoid leaks, but I was thinking about
-bringing the left
-side forward in the front of the house and place 1 gable in the front.
-That might look good if the exterior was stone and stucco.  Also the front
-porch would
-be smaller.
+Diane,
 
-I have 3 bids from builders all around $325,000.  I am ready to go ahead
-and have the plans done so I can spec out all the finishings and choose a
-builder.
-I just wanted to give you the opportunity to do the work.  As I mentioned
-my alternative is $0.60/ft.  I thought that since I had a such a detailed
-sketch, you might consider the job for less than the $6,000 that Reagan
-allowed.
+Regarding Example 2 below - The employee's time sheet from ETA in question 
+was Christopher Tracy for Period 1-16 thru 1-31.
 
-Phillip Allen
-713-853-7041
+Thanks, 
 
-Hunter S Shively
-03/26/2001 10:01 AM
+Ken
+Jarrod Haughn
+04/11/2000 10:00 AM
+Diane,
 
-(See attached file: F828FA00.PDF)
+I.  We need help with the following:
 
- - F828FA00.PDF
+1) Employee works night shift  (12 SH2)
+     Same employee is on an upgrade (12 UPG)
+     Same employee works overtime
 
-Cary,
+What would the overtime entry look like, and what would be the rate 
+computation for the above employee?  
 
-Here is the picture of the house I have in mind.  I was going for a simple 
-farmhouse style to  place on 5 acres near Wimberley.  
+Assumptions:
 
-A few points that might not be obvious from the plans are:
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+SH2   $1/hr
+UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
+UPG $350  $   2.19/hour (I am assuming a 88 hour period)
+
+  W F S S
+
+REG   12 12 12
+SH2  N N N N
+UPG  12 12 12 12 
+USO  12
+UO1  12

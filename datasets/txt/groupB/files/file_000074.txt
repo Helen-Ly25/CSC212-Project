@@ -1,76 +1,74 @@
-many thanks.
+Eric Letke
+08/26/2001 07:35 PM
+Sent by:	Eric Letke
+I will get with Hamb and Patrick to strategize before we take any definitive action.  This may be an opportunity to negotiate access to systems that have been previously blocked.
+We believe the interface between the AREP (Reliant and TXU Energy Services) and the utility may constitute a violation of the respective utility Code of Conduct.  However, my initial thought is to insist that we have the same access to the data that TXU and Reliant use for their statistics and product offerings.  I have contacted both the utility and the energy services company (only Reliant so far) to find out how our IT folks can obtain the same data.  As expected, Reliant has been less than willing to answer the question directly.  I have left voice mail with the Regulatory VP twice.  He gets one more chance.
 
-pls put on my calendar
-	Chaundra Woods
-	09/25/2000 11:24 AM
-		 
-The additional Raptor SWAP meeting is scheduled for Tuesday, September 26, 
-2000 at 9:30 a.m. in EB38C1.
+Here are the sites.
 
-Please comment on the attached draft Citibank agreement.
+  https://www.reliant.com/SolutionsPortal/MainPage/1,1964,,00.html
 
-John:  The "signature block" for ENA and ECT Investments, Inc. trades done 
-through the U.K. agent actually looks different.  It should read something 
-like "Company X, as agent for ENA", for example.  Therefore, Insitnet needs 
-to see the agency agreement between Company X and ENA (which is in the 
-process of being drafted).  You are correct in that the original ENA/Instinet 
-agreement will be utilized.  However, Instinet needs to review the agency 
-arrangement before proceeding.
+https://www.txuesgateway.com/portal/
 
-You are also correct about the ITG agreement.  In fact, ENA DOESN'T have an 
-executed agreement with POSIT.  I spoke with the POSIT lawyer several months 
-ago and was shocked that the service would operate without anything in 
-writing.
+Janet,
 
-Thanks.  Sara
+I placed a called into Pat in Reg. Affairs and he  is currently investigating this issue and the possible infractions to the Code of Conduct.  My experience in govt. affairs warrants full investigation..
 
-	John Greene
-	09/25/2000 02:32 PM
-		
-Sara,
+Will keep you posted
+Ed
 
-As ENA and ECT Investments, Inc., will be the entities where all trades are 
-actually booked, I would not think that any new agreements would need to be 
-signed between the new "agent" entitiy and any outside vendors (ie, brokers, 
-online trading platforms, etc.)  The new entity will never take actual 
-ownership of the securities.  Therefore, I would presume that the Instinet 
-agreement should just be an addendum to existing documentation.  The 
-Posit/ITG agreement will have to be an entirely new agreement because the 
-ownership structure of ITG Europe is different than that of the States.  This 
-agreement, however, should reflect exactly the same sort of 
-structure/language as was used to negotiate the contract between ITG and ENA 
-and ECT Investments, Inc. 
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+Janet R Dietrich
+08/24/2001 11:46 AM
+I pulled up TXU Energy Services' website and did a little browsing. Do you think the retail energy services group is utilizing information re: customer accounts that the regulated utility has? i.e. consumption data, current pricing, etc? If so, isn't this illegal under the electricity Code of Conduct rules in Texas? If any end user in TU's territory could access that type of information through the retail website, I would think it would be a problem.
 
-Please let me know your thoughts.
+Any thoughts?
 
-Thanks and regards,
-John
+<Embedded Picture (Device Independent Bitmap)>
+<Embedded Picture (Device Independent Bitmap)>
 
-John:  Hi, there!  As you are aware of the structuring for tax purposes, 
-until the U.K. corporate agent is actuallly formed, there is nothing further 
-that I can do.  That formation should happen today or tomorrow.  With the 
-actual name and agreements with ENA and ECT Investments, Inc., I can provide 
-that information to Instinet and the other trading platforms you are 
-interested in transacting on.  Just FYI, the Instinet people are merely 
-waiting for the agent agreement in order to proceed. 
+We need to let Jeff Richter and Tim Belden understand the implications of this for current book of business.
 
-Please let me know if you have any further questions.  Sara
+Jim
 
-I hope this works - I tried to tie all to the specific confirms.
+Jim:
 
-	Stephanie Panus@ENRON
-	09/25/2000 05:49 PM
-		 
-Stephanie Panus
-09/25/2000 05:46 PM
-Tanya -
+I've taken a look at both the Sher bill (SB 532) and the 2nd version of SB 78.  The Sher bill has substitute language that is identical to SB 73 -- establishing an RPS for both new and existing sources.  I have several concerns (large percentage of new...1/2 of TX requirement in first year.... unclear REC program.....mandatory bilateral purchase of renewable power output scheduled into CA ISO or LADWP)  and am crunching numbers with Jenn to get an idea the likely impact ($s and mWh).  Will get the numbers and analysis by late morning.
 
-Per Sara's request, following is the language she requests for Optional 
-Termination:
+Stacey
 
-Either party may, upon    ( ) days written notice to the other Party, 
-terminate this Transaction by designating to such other Party the termination 
-date for this Transaction.  In the event a Party exercises its right of 
-optional termination hereunder, the provisions of Section 6(e)(ii)(2)(B) 
-shall apply to this Transaction for purposes of establishing a settlement 
-amount.
+Stacey Bolton
+Environmental Strategies
+Enron Corp
+713-853-9916 direct 
+713-303-2632 cell 
+sbolton@enron.com <mailto:sbolton@enron.com>
+ 
+
+See last bill.
+
+Jim
+The following energy bills will be heard today.
+
+SBX2 78 (Polanco/Sher), SCE MOU, will be heard by the Assembly Energy, Costs
+and Availability Committee upon adjournment of the Assembly Transportation
+Committee (approximately 2:30 p.m.) in room 437.  Late Friday, Assemblyman
+Hertzberg informed his caucus that the Assembly may take this measure up on
+the floor as early as today.  Because floor session is currently scheduled
+for 11:00 a.m. this would require the Assembly to reconvene late this
+afternoon, however, this has not been scheduled and such an action would
+likely interfere with several Assembly fundraising events this evening.
+
+SBX2 1 (Soto/Scott), windfall profits tax, will be heard by the Assembly
+Revenue and Taxation Committee at 1:30 p.m. in room 126.
+
+SB 532 (Sher), renewable portfolio standard, will be heard by the Assembly
+Natural Resources Committee at 1:30 p.m. in room 447.  This measure would
+require DWR and/or the IOUs to purchase specified amounts of renewable
+energy.
+
+Vicki --
+
+Along with everything else, this bill continues to be discussed.  We don't think this is a high probability, but wanted you to be aware (and more importantly, this is California).  I'll keep you up to date.
+
+Jim

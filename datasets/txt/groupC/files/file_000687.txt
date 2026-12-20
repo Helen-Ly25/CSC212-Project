@@ -1,74 +1,77 @@
-kreatecd local root compromise
+Kerri Thompson@ENRON
+02/26/2001 01:48 PM
+531817
 
-TESO has found a vulnerability within the kreatecd application for
-Linux. An attacker can gain local root-access. Halloween Linux Version 4
-and SuSE 6.x are vulnerable. According to the TESO advisory, the author
-of the software has been notified. The advisory recommends removing the
-suid bit of kreatecd.
-See the exploit:
-http://www.cs.uni-potsdam.de/homepages/students/linuxer
-************
+broker has pacificorp power marketing
 
-'Melting Worm' slithers into the wild
+You're right - thanks for checking up on us. This deal was actually done this 
+morning before Credit came out with the updated watchlist. He checked with 
+Tracy Ngo, our credit person, on the deal and she's aware of and okay with 
+it. I guess Bob snuck one in there!
 
-From Computerworld: A new worm now "in the wild" has the potential to
-shut down Windows platforms and make the operating system permanently
-unusable.
-Read the article:
-http://www.nwfusion.com/news/2000/0316worm.html
-************
+Thanks,
+kate
 
-Vulnerability in Microsoft SQL Server 7.0 encryption used to store
-administrative login ID
+   
+	
+	
 
-Internet Security Systems (ISS) has identified a vulnerability in the
-encryption used to conceal the password and login ID of a registered SQL
-Server user in Enterprise Manager for Microsoft SQL Server 7.0. When
-registering a new SQL Server in the Enterprise Manager or editing the
-SQL Server registration properties, the login name that will be used by
-the Enterprise Manager for the connection must be specified. If a SQL
-Server login name is used instead of a Windows Domain user name and the
-'Always prompt for login name and password' checkbox is not set, the
-login ID and password are weakly encrypted and stored in the registry.
-http://xforce.iss.net/alerts/advise45.php3
-************
+This is a deal with Mieco and I thought they were cut off.
 
-Patch available for "Malformed Media License Request" vulnerability
+Thanks!
 
-Microsoft has released a patch that eliminates a denial-of-service
-vulnerability in Windows Media License Manager. The vulnerability could
-allow a malicious user to temporarily prevent the license server from
-issuing further licenses to customers for protected digital content such
-as music and video.
-http://www.microsoft.com/technet/security/bulletin/fq00-016.asp
-************
+Done.
 
-To contact Jason Meserve:
-*********************************************************
-Subscription Services
+Kate
 
-To subscribe or unsubscribe to any Network World e-mail newsletters,
-go to:
-http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+Lester Rawson
+02/26/2001 02:38 PM
+kate,
 
-To change your email address, go to:
-http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+Please approve and autoschedule deal # 481890.
 
-Subscription questions? Contact Customer Service by replying to this
-message.
+Les
 
-Other Questions/Comments
+No problem. It occured to me, as the list of people I'm sending this to 
+continues to grow, that maybe I should fine tune the format a little. If you 
+guys have any suggestions about the layout of the spreadsheet, please let me 
+know.
 
-Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
-mailto:jcaruso@nww.com
+Thanks,
+Kate
 
-For advertising information, write Jamie Kalbach, Account Executive,
-at: mailto:jkalbach@nww.com
+   
 
-Network World Fusion is part of IDG.net, the IDG Online Network.
-IT All Starts Here:
-http://www.idg.com
+Kate,
+In the future could you please send a copy of the daily EES sales to 
+West.realtime@enron.com
+It would be much appreciated.
+Thanks,
 
-Copyright Network World, Inc., 2000
+Bill
 
-Ted,
+Just something to keep in mind - 
+The confirms group in Houston is waiting on signed confirm letters from Grant 
+County for the following three deals -
+
+432854
+420554
+420563
+
+I've let Stephanie Piwetz and Sharen Cason know that you'll forward the 
+letters on to them once you receive them. Or you can give them to me and I'll 
+fax them over. Keep me posted on the progress.
+
+Thanks,
+Kate
+
+It was under wrong broker - 531847 has been changed to reflect Prebon as 
+broker.
+
+Thanks,
+Kate
+
+Evelyn Metoyer@ENRON
+02/26/2001 03:20 PM
+BLOOMBERG
+No Errors

@@ -1,75 +1,74 @@
-rules to a game:
-You flip a coin. If you get tails you win 0.  if you get heads, i give you
-$1.  Keep flipping until you get a tails, at which point you walk away with
-the money.  however, each heads you get after the first you double your
-money.  So if you flip heads 3 times and then tails, you get $4.  What's
-you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
-what you charge me play against you?)
+I have been relying soley on Jose and Claudia for interpretations of the 
+relevant regs. I have not seen Enlish translations of the regs or the CCT & 
+CUST so I don't know how we get charged. I think Jose has some idea and I 
+seem to recall US$.0007/kw-hr but I don't have anything official.
 
-have you taken any finance courses yet? what's good?
+Richard A Lammers
+12/18/2000 12:06 PM
+Sent by: Richard A Lammers
+Jose and Rob- This note is short and sweet and seems to say what we want it 
+to say,i.e the changes in the transmission regs came after the PPA was 
+signed,this really is the responsibility of Furnas and any costs can be 
+recovered thru economic equillibrium. However ,I think we need to bolster the 
+change in law argument by referencing the section in the PPA , provide some 
+economic examples of the type of financial exposure to the project and 
+reference the sections in the operatin accord and ppa where Furnas is 
+responsible for all charges after the delivery points.Jose- please focus on 
+cleaning this document up today so we can deliver the note asap. The lenders 
+raised the delay in getting this note to them again last Friday.Rob- do you 
+have some calculations that you have done that everyone can review for 
+inclusion into the note.We also need your review of the note for correct spin 
+on how you want to deliver to the banks
 
-fill in
-$ _____ per/share
+Em anexo, sum?rio da minuta preliminar do memo, conforme combinado. Gostaria 
+receber seus coment?rios, para conclus?o do trabalho.
+Atenciosamente.
+Cl?udia Bonelli.
 
-what's my bid for what??
-ps
-don't no crap me.
+Tozzini Freire Teixeira e Silva Advogados
+S?o Paulo SP
+Brazil
+E-Mail: ceb@tozzini.com.br
+Telephone: 55- 11- 232.2100
+Telecopier: 55- 11- 232.3100
+Assistant Marta Bevilacqua, Extension 114
 
-no crap, what's your bid?
+_________________________________________________________
+Warning
+This message may contain confidential material.
+If you have received it by mistake please let us know and then destroy it.
+Do not copy this message or disclose its contents to anyone.
+Thank you.
 
-Please respond to <epao@mba2002.hbs.edu>
+ - 12-14ME1.DOC
 
-break even on info ass-symetry is 100%, any project above that level is
-profitable to Pooks&Co.
+Novak and I are still working on it. John's view is that the legal analysis 
+provided by Tozzini is not supportable based on the facts of certain regs, 
+etc.  We are trying to decide what are the implications so we can advise the 
+banks. It seems that we probably do need to assign the agreements.
 
-For extra credit....
-If the company is worth 150% more under management A rather than 50% more,
-does your answer change?
+Rob,
 
-Please respond to <epao@mba2002.hbs.edu>
+Your name came up on the Cuiaba taks list call today.  The issue was the 
+summary of the ONS contracts issue (who needs to signe ONS contracts... EPE 
+or Furnas?).
 
-will you do all of my homework?
+Have you received the information you needed form Tozzini?  What is the 
+status of that memo?
 
-i'll pay a grand total of 0
+thank you,
 
-Please respond to <epao@mba2002.hbs.edu>
+Steve Gray
+202-466-9174
 
- Please read the following problem very carefully, and write in a number at
-the end.  You should be ready to defend your answer.  Only a number is
-allowed, not an algebraic equation.
+What's up with Laine and the incompetence routine?  
 
-Acquiring a Company
+Please confirm my inferences:
 
-     In the following exercise you will represent Company A (the acquirer),
-which is currently considering acquiring Company T (the target) by means of
-a tender offer.  You plan to tender in cash for 100% of Company T's shares
-but are unsure how high a price to offer.  The main complication is this:
-the value of Company T depends directly on the outcome of a major oil
-exploration project it is currently undertaking.  Indeed, the very
-viability
-of Company T depends on the exploration outcome.  If the project fails, the
-company under current management will be worth nothing--$0/share.  But if
-the project succeeds, the value of the company under current management
-could be as high as $100/share.  All share values between $0 and $100 are
-considered equally likely.  By all estimates, the company will be worth
-considerably more in the hands of Company A than under current management.
-In fact, whatever the ultimate value under current management, the company
-will be worth fifty percent more under the management of A than under
-Company T.  If the project fails, the company is worth $0/share under
-either
-management.  If the exploration project generates a $50/share value under
-current management, the value under Company A is $75/share.  Similarly, a
-$100/share value under Company T implies a $150/share value under Company
-A,
-and so on.
-
-     The board of directors of Company A has asked you to determine the
-price
-they should offer for Company T's shares.  This offer must be made now,
-before the outcome of the drilling project is known.  From all indications,
-Company T would be happy to be acquired by Company A, provided it is at a
-profitable price.  Moreover, Company T wishes to avoid, at all cost, the
-potential of a takeover bid by any other firm.  You expect Company T to
-delay a decision on your bid until the results of the project are in, then
-accept or reject your offer before the news of the drilling results reaches
-the press.
+1) The Southeast curve has been provided by the MAE in its official capacity 
+(do we have a reference from a press release or publication?)
+2) I assume the Southeast curve predicts the maximum marginal cost expected 
+to be dispatched for each period. Is this correct?  Is this for Peak demand 
+periods?  Do we have a prediction on an intra-day basis?
+3) The graph seems to  predict that EPE's cost will be below the Southeast 
+curve; therefore we can epect full dispatch (?)

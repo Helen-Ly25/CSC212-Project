@@ -1,77 +1,74 @@
-Thanks - David
-David O'Dell
-05/30/2000 07:26 AM
+I received the list of properties you mailed.  Thank you very much.  I
+would like to stay updated on the market in Hood River and the
+surrounding areas in Washington as well.  I would be interested in lots
+as well as homes.  In case you don't still have it, my address is 8855
+Merlin Ct, Houston, TX 77055.
+
+Thank you,
+
+Phillip Allen
+
+David,
+
+For clarity, wherever you cite Section 6.2 in your response I assume you mean Section 6.3.  
+
+Your response does not address the key points upon which I based my interpretation of the plan.  The beginning of Section 6.3 states "Notwithstanding any other provision of the plan?".   This implies that Section 6.3 contains the complete rules for an accelerated distribution.  I disagree with your translation of "a single sum distribution" as meaning all at once instead of a single amount.  I would like to meet to discuss or appeal to Greg W. or John L.   In addition, your response does not address Section 7.1.  This appears to be the relevant section if the PSA is to be paid in shares.  Additionally the Q & A section in the plan brochure (pg. 8) works through an example of adjusting the number of shares to retain a certain dollar value.  This is the methodology described in Section 7.1.
+
+Tom Martin and Scott Neal share the above concerns.  Please advise of a convenient time we can all meet to discuss further.
+
+Phillip  
+
+For purposes of an accelerated distribution from the PSA,  a "single sum distribution," in Section 6.2 means that a PSA account is distributed all at once, as distinguished from another form of payout as may have been selected by a participant in his or her deferral agreement.  
+
+Section 6.2 is clear in that the account balance shall be determined as of the last day of the month preceding the date on which the Committee receives the written request of the Participant.  A PSA account balance is reflected in shares of stock since the form of distribution is shares of stock.
+
+Additionally, any portion of a PSA balance attributable to deferral of restricted stock is administered under Sections 3.5 and 3.6 and Exhibit A of the Plan. This section is applicable now as we are accelerating the distribution of PSA balances created with deferrals of restricted stock.  The Plan indicates that upon death, disability, retirement or termination, the share units are converted to shares which are issued to the executive according to the payment election made by the executive at the time of the deferral election.  
+
+      Therefore the distribution you will receive in shares is correct and we do not agree with your interpretation of the plan.
+
+Heather,
+
+Did you attach the file to this email?
+
+Attached is the Delta position for 1/16, 1/30, 6/19, 7/13, 9/21
+
+Heather,
+
+This is exactly what we need.  Would it possible to add the prior day for each of the dates below to the pivot table.  In order to validate the curve shift on the dates below we also need the prior days ending positions.
+
+Thank you,
+
+Phillip Allen
+
+Attached is the Delta position for 1/18, 1/31, 6/20, 7/16, 9/24
+
+ << File: west_delta_pos.xls >> 
+
+Let me know if you have any questions.
+
+Heather
 
 Michelle,
 
-This is the second of 2 messages we are looking for your input on, can you 
-advise when can we anticipate a response to Diane's questions?  At this point 
-it is too late to make configuration changes for the 7/1 go-live but we 
-wanted to get your feedback so that if we are not in compliance we can get 
-the corrections on the schedule for post 7/1. 
+Please send the revised agreements when you get a chance.  I spoke to Mike B. this afternoon and agreed to move the deadline to Friday, August 17, 2001.
 
-Your assistance, as always,  is greatly appreciated.
+Phillip
 
-Thanks - David
+ <<Utility Construction Escrow AM (AMHPLeander).DOC>>
 
-Diane Taylor
-05/09/2000 08:10 AM
-Michelle,
+Phillip,
 
-Here is another question we need resolved as well. 
+Enclosed is the Utility Construction Escrow Agreement for your execution in
+connection with the closing on the property located in Leander, Texas.
+Please review the enclosed document and contact me at (512) 370-2836 or Mike
+Bobinchuck with any questions or concerns.  Thanks.
 
-Thanks for your assistance,
-Diane
-Diane Taylor
-04/24/2000 04:29 PM
-Michelle  - Can you review the following examples as well?  USO means 
-unscheduled overtime, UPG means upgrade and the UO1 means Upgrade Overtime.
-If I should be forwarding these to someone else, please let me know.
+Michelle L. Simpkins
+Winstead Sechrest & Minick P.C.
+100 Congress Avenue, Suite 800
+Austin, Texas  78701
+(512) 370-2836
+(512) 370-2850 Fax
+msimpkins@winstead.com
 
-Thanks,
-Diane
-
-Diane Taylor
-04/20/2000 06:00 PM
-See answers below in blue.  Shawn - can you please review as well.  The first 
-example is a tough one.
-
-Ken Mueller
-04/11/2000 10:31 AM
-
-Diane,
-
-Regarding Example 2 below - The employee's time sheet from ETA in question 
-was Christopher Tracy for Period 1-16 thru 1-31.
-
-Thanks, 
-
-Ken
-Jarrod Haughn
-04/11/2000 10:00 AM
-Diane,
-
-I.  We need help with the following:
-
-1) Employee works night shift  (12 SH2)
-     Same employee is on an upgrade (12 UPG)
-     Same employee works overtime
-
-What would the overtime entry look like, and what would be the rate 
-computation for the above employee?  
-
-Assumptions:
-
-A Rate $3949.57 $22.79/hour
-B Rate $4234.00 $24.43/hour
-SH2   $1/hr
-UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
-UPG $350  $   2.19/hour (I am assuming a 88 hour period)
-
-  W F S S
-
-REG   12 12 12
-SH2  N N N N
-UPG  12 12 12 12 
-USO  12
-UO1  12
+ - Utility Construction Escrow AM (AMHPLeander).DOC << File: Utility Construction Escrow AM (AMHPLeander).DOC >>

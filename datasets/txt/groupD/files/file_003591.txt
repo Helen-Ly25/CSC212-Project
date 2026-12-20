@@ -1,75 +1,78 @@
-Adrial Boals
-X58849
+403-509-0536                        High Yield Trading 800-448-6623
 
-See Below in Blue.
+                                    Fixed Income Research (727) 573-8366
 
-Thanks for your help.
+(See attached file: iEne032502b_1631.pdf)
 
-D
+Louis, I, for now, have requested wholesale basis positions(price equivalent) be keep out of the price report. Further I have requested a seperate basis report that will show similiar information contained in the price report. I would like to look at basis correlations before including them in fixed price.
 
-Faye Ellis
-09/01/2000 08:10 AM
-Daren, there were several points on your list that were previously created 
-and the remainder have been created, with the exception explained below.
+David, we need the Oxy positions excluded and will also need the basis positions expressed as a Nymex equivalent number of contracts.
 
-Donna and I researched your list and identified the ones that were on system 
-(which she would create) and the ones that were off system (which I would 
-create).
+Attached please find an additional file which shows all the Nymex and basis positions for EES by region by forward month. These need to be evaluated carefully before being used as a basis for hedging due to the changing nature of our portfolios. Call me if you have any questions.
 
-Standard Pooling Stations and West Texas (Line X) Pooling Stations had no 
-meters, so they are not set up.  I will try to find the meter numbers for 
-these locations.  I don't think we will be using them much.  So, it may be a 
-few days before I get the info together.
+ << File: EES Nymex & Basis Mar 21.xls >> 
 
-The Hunt Fairway Plant (17-8477-01) was previously created as (178477), I 
-need to know if the (01) needs to be added.  Please add the 01.
+To all,
+I have asked Louis DiCarlo and Joe Parks to contact you to arrange to meet today to review the positions in the wholesale and retail gas books.
 
-We need to verify HPL - Texoma (17-0973-13), it is set up as (17097613).  Is 
-this the same point???  This is the same point.
+Greg/Pat, please pull the current positions (like you have done before) but for each month from the live, ITM counterparties
 
-Please let Donna and myself know how to proceed with the ones in red.
+Scott/Dave/Jess, please do same for the portion of the retail gas book that is designated for retention (not the OTM positions or positions that have or will be rejected and terminated).  If necessary, consider setting up a separate book for the OTM positions.  Also, if you are not currently doing so, please start marking all retail curves at the locations that we have positions.  
+
+Please forward the position information to Louis, Joe and Elena Chilkina as soon as possible, but no later than 12:00 Noon today.  If you have issues, please let me know.  Otherwise, I want to meet with all of you at 4:00 PM today in ECN 4105 to review the positions and discuss issues.
 
 Thanks,
-Faye
+Ed  
 
-Katherine, 
+  
 
-There are 2 ways that I can enter this fee into Sitara:
-1) I can put the dollar amount in on day 1 as a demand or facility fee.
+Jess, David, Sean & Team
 
-2) I need you to give me volume(s) and a price to input into the deal.  I 
-can't just input a dollar amount in Sitara.
+I have asked Ed McMichael to spend some time with you in the next 1-2 days to get better acquainted with the retail gas business.
 
-Let me know how you want to handle it.
+Thanks for your cooperation
 
-D
+Dan
 
-Katherine Herrera@ENRON
-08/31/2000 05:28 PM
-CASHOUT
-Please add the following fees for Feb. 2000:
+Thought you would want to look at this.
 
-FEE TYPE:
-Natural Gas 
-Physical Forward
-Penalty for Over/ Under take
+Thanks, 
+Joe
 
-Sales Ticket # 157278
-$1,008.87 Dollars Due HPLC
+ 
 
-Purchase Ticket # 157288
-$519.73 Dollars Due Duke
+Sent notice to Williams. They imediately responded that they had credit issues and were waiting to hear from us about the letter of credit.
 
-Thanks- Katherine
+Ponderosa Pines Energy Partners will be taking 25000mmbtu per day for the month of April.
 
-I show that we adjusted pricing for excess volumes for the following dates:
+After speaking with Linda, it appears they have a claim against ERAC ( Enron Reserve Acquisition Company), a non bankrupt entity.  Ed, who do you think I should have Linda Roberts send a letter stating GLO's position? 
 
-Mar 11-31    15,000/day delivered to Mobil Beaumont at IF HSC - .045
+let me know more details. i am interested
 
-April 5-19 15,000/day delivered to Mobil Beaumont at IF HSC - .055.  An 
-outage occurred on the 5th, so the deliveries to Mobil didn't acutally start 
-until the   12th.
+I am going fishing in May in Dickerson, want to go?
 
-If you need anything else, let me know.
+Yep, still here. Things are pretty slow, just waiting to get the hell out.
 
-Daren
+what is happening? hope all is well, just got back from a week of skiing with Maco in Tahoe. Was great, but did my gambling suck. Joe
+
+http://www.chron.com/content/chronicle/special/01/enron/comp3.html
+
+1/1/02	
+1/2/02	
+1/7/02	
+1/9/02	
+1/11/02	
+1/13/02	
+1/15/02	
+1/16/02	
+1/21/02	
+
+Found this on a webiste.  The job was posted on 3/18/02. Thoughts?
+
+ 
+Title: Mid-Continent Gas Trader		
+Location: Houston, TX		
+Job Number: WG-0005		
+Sector: Natural Gas 		
+Occupation: Trading 		
+Education: Bachelors/

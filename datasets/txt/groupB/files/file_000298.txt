@@ -1,91 +1,80 @@
-Debbie
+Our new spread positions were all available near the recommended
+entry points. CTXS was the first candidate, and although the stock
+target and rumors it may land a large contract. PCS continues to
+favorable at an initial debit of $4.87. RDRT was also lower at the
+open and the debit for the MAR17C/FEB20C bullish diagonal spread
+***********************
+and the price for the MAR37C/MAR45C spread was $4.62. SEPR is our
+new long-term play and the volatile trading offered a couple of
+OXHP $20.06 $18.81 MAY20C/FEB20C $0.81 $1.50 $0.68 Open
 
-I will serve as your representative in the year end 2000 Associates PRC 
-Meeting.  ENA Management Committee  I represented some of you during the 
-mid-year PRC meeting, and some of you are new to my list of Associates to 
-represent.  
+Other activities included a closing play on CIEN as the stock price
+gapped-up $4 amid speculation it may again be a possible takeover
+price continued to slide, the play (MAR90C/FEB95C) was still
+move higher in the "hot" telecom sector and we are monitoring the
+positions closely. They are now both deeply ITM and there is always
+the chance of early exercise. Good Luck!
 
-I have copied you on an e:mail message that I sent to your supervisor of 
-record as of October 1, according to the records of the Analysts and 
-Associates Program.  You will note that I have asked your supervisor to 
-provide a list of your accomplishments for the second half of the year, as 
-well as a description of your job responsibilities.  You may want to take 
-charge of creating this information.  In addition to the input that I have 
-requested from your supervisor, it would be helpful for me to have a copy of 
-your resume (not necessary to repeat, if you gave me one at mid-year).  While 
-the PRC process will focus on your accomplishments during the prescribed time 
-period at Enron, it enhances my ability to represent you in the process if I 
-have some background information on you.  
+CREDIT SPREAD SUMMARY
+*********************
+Stock Pick Last Position Credit Cost G/L Status
 
-My assistant will contact you during the next few days to set up a time for 
-me to meet with each one of you, if you would like to do so before the PRC 
-meeting.  These meetings will be scheduled during the weeks of November 27 
-and December 4.  I will also meet or talk with your supervisor during those 
-two weeks in preparation for the PRC meeting.  
+AAPL $41.38 $38.75 FEB35P/37P $0.87 $1.00 ($0.12) Open
+COF $130.43 $128.69 FEB105P/110P $0.62 $0.38 $0.25 Open
+ELN $68.93 $70.25 FEB80C/75C $0.75 $1.00 ($0.25) Open
+GMSTF $59.87 $59.00 FEB40P/45P $0.50 $0.50 $0.00 Open
+SDTI $25.50 $25.81 FEB17P/20P $0.50 $0.38 $0.12 Open
+ABI $48.87 $48.31 FEB45C/FEB50C $2.87 2.75 -0.12 Open
 
-Feel free to call me if you have any questions about the process.  I will be 
-out of the office the remainder of this week and most of next week, but I 
-will check and respond to voice mail messages.  My number is x35926.   
+Credit spreads are profitable if both positions remain OTM until
+expiration. The cost-to-close price can be used to compare the
+initial opening credit to the current spread value.
 
-I will meet with Kim this afternoon on her comments on ConfirmLogic.  Bottom 
-line, no sign off from Kim at this point.  Thought you might want to know.  
---Sally 
-I wanted to give you a quick update on ConfirmLogic....
+CALENDAR SPREAD SUMMARY
+was $1.75. LVLT was a bull-call position with a conservative bias
+Stock Pick Last Position Debit Value G/L Status
 
-Testing was done last week on the ConfirmLogic module.  On Thursday, we 
-discussed with Kathryn Cordes and the ConfirmLogic IT team the items that we 
-had found that were "show stoppers" as far as releasing the product for Beta 
-Testing.  Some of the major Items found were the inability to properly handle 
-Basis Swaps for Gas and inability to display meaningful Index References for 
-Power (they were pulling in a code rather than a description of the Index).  
+ATI $64.93 $93.88 LJAN70/FEB75C $8.50 $9.50 $1.00 Closed
+BGP $23.19 $18.69 FEB25C $1.38 $0.25 ($1.12) Open
+CD $19.93 $19.00 LJAN20/FEB20C $3.50 $3.50 $0.00 Open
+CPQ $42.68 $46.19 APR45C/FEB45C $0.00 $2.00 $2.00 Open
+CTXS $89.00 $87.25 MAR90C/FEB95C $4.87 $5.00 $0.12 Open
+DIS $38.00 $34.13 LJAN40/FEB40C $4.00 $3.50 ($0.50) Open
+The calendar (or time spread) is profitable if the value of the
+HUM $19.50 $19.38 MAY20C/FEB20C $1.25 $1.25 $0.00 Open
+NOVL $18.19 $19.19 MAY17C/FEB20C $1.12 $2.50 $1.38 Open
+OMPT $14.06 $16.00 MAR15C/FEB15C $1.50 $0.75 ($0.75) Open
+opportunities to enter the position, (JAN00-100/FEB100C) at $19.25.
+net cost should decline or the position value should increase.
+SEPR $99.62 $99.50 LJAN100/F100C $19.25 $19.38 $0.12 Open
+RDRT $18.93 $18.31 MAR17C/FEB20C $1.75 $1.56 ($0.19) Open
+PTEK $11.38 $11.00 MAR12C/FEB12C $0.50 $0.62 $0.12 Open
+SUNW $94.50 $98.00 LJAN100/F100C $14.00 $17.50 $3.50 Open
+WCOM $74.25 $74.88 LJAN75/FEB75C $5.62 $10.50 $4.87 Open
 
-The team worked on the "fixes" and migrated the code last night.  Today 
-during testing, they found that the new code had actually caused problems 
-with the fixed price and volume information, which was working previously.  I 
-talked to Kathryn and she said that the were rebuilding the code.  She said 
-that someone had tested the fix last night and everything worked fine.  We 
-plan more testing in the morning.
+GM $71.50 $90.75 MAR70C/FEB75C $4.50 $5.00 $0.50 Open
+position exceeds the initial debit (or cost-basis) at the end of
+the expiration period for the long position. However, because we
+track the plays based on the current closing cost/value, the gains
+for time spreads will rarely be reflected until the play closes.
+Each month, as we sell a new call against the long position, the
+PCS $21.81 $30.88 MAY22C/FEB25C $1.50 $3.50 $2.00 Open
 
-They are doing a high-level demo this Thursday for Beta Customers just to 
-introduce the module.  They were planning on having more extensive Beta demos 
-for each client starting next week but realize that those may have to 
-postponed further.
+DEBIT SPREADS
+*************
+Stock Pick Last Position Debit Value G/L Status
 
-We have told them that we would not sign off for Beta testing until we were 
-comfortable that the items that we identified were working.  We need 
-consistent, stable days of testing before I will feel comfortable.
-
-Overall, we like the "new" streamlined version of the screens and feel that 
-it will be a good product if they can work out the data display issues.
-
-Call with any questions.
-
-Kim Theriot  
-
-Mary Solmonson has made a personal choice to resign from Enron.  It is with 
-regret that I have accepted Mary's letter of recommendation.  Mary has 
-contributed greatly during her tenure at Enron, particularly in the 
-development of global information that has been critical in supporting our 
-effective systems development and information gathering.  I do appreciate 
-Mary's personal decision, however, and I know that you will join me in 
-wishing Mary well.  
-
-Also effective April 16, we have made a realignment within Enron Net Works of 
-the group led by Sheri Thomas.  Sheri will now report directly to Andy 
-Zipper, who leads EnronOnline.  The Operations Product Control Team in its 
-early stages was focused primarily on making our transition to EnronOnline a 
-smooth one for operations.  Much time was spent initially on the bridges 
-necessary between EnronOnline and our legacy systems.  The role of the team 
-has evolved today to one that is intimately involved in the day-to-day  
-operations of EnronOnline.  With this evolution, it makes sense to have 
-Sheri's team as an integral part of the larger EnronOnline team.  Sheri's 
-team will continue to support other e-commerce initiatives, such as 
-Clickpaper, DealBench and CommodityLogic, so that we can leverage the 
-experience of her team and avoid duplication of internal infrastructure.  
-Sheri, Andy and I met with Sheri's team yesterday to announce this 
-organizational realignment.  Sheri has done a great job of leading the 
-Product Control Group over the past 14 months.  Sheri is committed to see 
-that her team continues to work closely with Operations to ensure that any 
-changes in Enron's e-commerce businesses that may impact trading operations 
-are shared with us.  We look forward to continuing to work closely with Sheri 
-and her team.
+SRCM $20.87 $20.88 FEB15P/17P $0.75 $0.75 $0.00 Open
+AOL $146.50 $140.44 FEB155C/160C $2.50 $1.25 ($1.25) Open
+AOL $146.50 $140.44 FEB155C/160C $1.50 $1.25 ($0.25) Open
+CIEN $18.68 $22.56 FEB12C/FEB17C $3.50 $4.50 $1.00 Closed
+FTL $18.50 $17.81 FEB15C/FEB20C $1.50 $2.38 $0.87 Closed
+LEVL $38.00 $39.94 FEB30C/FEB35C $3.25 $4.38 $1.12 Closed
+LU $107.87 $103.31 FEB105C/110C $1.75 $3.25 $1.50 Closed
+LUV $26.06 $26.69 FEB22C/FEB25C $1.25 $2.25 $1.00 Closed
+LVLT $44.19 $45.94 MER37C/MAR45C $4.62 $5.00 $0.38 Open
+OXHP $20.06 $18.81 FEB17C/FEB20C $1.38 $1.12 ($0.25) Open
+OXHP $20.06 $18.81 FEB17C/FEB20C $1.00 $1.12 $0.12 Open
+QNTM $24.87 $24.81 FEB22C/FEB25C $1.25 $1.38 $0.12 Open
+RHD $17.68 $15.94 MAR15C/MAR17C $1.12 $1.00 ($0.12) Open
+SCUR $26.75 $26.50 FEB20C/FEB25C $3.75 $3.38 ($0.38) Open

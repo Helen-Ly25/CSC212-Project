@@ -1,76 +1,75 @@
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
+
+Please do this ASAP...I have to head out of town for a few days and we need this done ASAP.  Thanks.  Curves are under NW and SW in the netco directory - ask Kam for help.  Thanks.
+PL
+
+The curve files for Netco will need to be modified before they are used in the new environment.
+
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
+
+2) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
+
+3)	Save your curves as normal
+
+4)	Any questions or problems, please give me a call 
+
+<Embedded Picture (Metafile)>
+
+NG-Price contains All physical and All intercompany
+ENA-FT-WC-SJ Financial Deals that are out of the money
+ENA - FT-WT-SOCAL Financial Deals that are in the money
+
+Shout with anymore questions.
+PL
+
+FYI -looks like everything is fine.  sorry for the mix up.
+PL
+
+Dinah or Karla,
+
+We have been experiencing some call volume on active employee's who are receiving term packet information from Hewitt, but are still active in the system.  Do you know why that is?
+
+Please advise.
+
 Thanks.
+Irma Alvarez
+HR Svc Connection
+Ext. 3-1543
 
-Ellen,  Let's talk about the attached.
+P.S. Phillip - I show Melissa active in SAP with no future term action out there.  Thxs, Irma 
 
-Can you please prepare amendments as follows:
+Melissa Videtto received a termination package over the weekend and should not have.  Can you please confirm she has not been terminated so I can send an email confirmation to her manager and herself?  thanks
 
-Term: Nov 1 - Jan 31
+Marla Barnard
+Vice President - Human Resources
+Enron Net Works and Enron Broadband Services
+713-345-8158
+Cell:  713-898-3083
 
-Agency fee: Greater of $9,000/month or our 22% as currently structured
+P-1450608
+B-1450609
+I-1450610
+GDM-1450611
+GDY-1450612
 
-Confirmation: Puchase price at the border is NGI Socal - $.025 for November and NGI Socal - $.01 for Dec and Jan for up to 8,000 mmbtu/day. For quantities in excess of 8,000 mmbtu/day, GDA Socal Border less $.05
+PL
 
-Chris,  Attached is the info I have on this deal.  My contact info is:
-
-Gerald Nemec
-Gerald, the ILL. atty. Chris Hilgert referred to is Chris Townsend -His number is 312-368-4039. The specific question is: can we utilize Com Ed for E service at Nicor's "Troy Grove" Facility? (Located near Troy Grove, ILL- approx 10 Miles North of the Town of La Salle, ILL) The Com Ed substation we would like to have power delivered at is approx 7 Miles N. of the facility near the town of Mendota, ILL.  
-
-Notes: 1) Nicor does not currently have an ILL Power service drop.(They are totally self gen.) 
-           2) We would build line up to Com Ed and buy at the substation.
-
-Hey Jen,  The number is at the house.  I will send it to you tomorrow.  The GK was fun.  We went to another similar type place called the Marquis II.  They were both pretty cool.  Kinda of dives.  I was pretty polluted by the end of the night.  No game this weekend.  We'll have to grab beers again.  Later.
-
-Gerald, could you give me the name and phone number of the woman who cleans
-your house? We're going to hire her if she's available. Sorry we didn't
-show up at the GK. Eric was lame and wanted to go home. Was it fun? Do you
-have a football game to go to this weekend? Talk to you soon.
-
-jenn
-
-Attached are the Mexicana Amendments and New Confirm.  Jason, As I left in my voicemail, I want to make sure you are OK with the credit provisions inserted into the GTC.  Please review and let me know if you have any questions.
-
-    
-
-Attached is a new confirm I have prepared for Mexicana
-
-Attached are the Mexicana Amendments and New Confirm.  Jason, As I left in my voicemail, I want to make sure you are OK with the credit provisions inserted into the GTC.  Please review and let me know if you have any questions.
-
-    
-
-Her name is Lucinda.  Can't remember her husbands name, but I call him Lucinda's husband.  The number is 713-697-1626.  In case that doesn't work, her husband's work number is 281-970-2020.  I pay her $50 every time she comes, which is every two weeks.  She does it all.  Mops, vacuums, dusts, washes dishes, cleans bathrooms and kitchen, she also washes my clothes, bed sheets, and towels.   They do speak very little English.  Her husband speaks better, but they may have you speak with their son, unless you want to use your Spanish and pretend you are back in Madrid.  Use my name.  If she has availability, her and her husband will come out to the house and take a look.  You can go over with her what you want done and then agree on the price.  I give her a key to my house and she comes when I am not there. A lot of people I know use her and she is trustworthy.  Feel free to ask if you have questions.  
-
-G
-
-Thanks, G. I'll talk to you tomorrow then. Also, let me know what all she
-does for you. You pay $50 per cleaning, don't you? Thanks! We will have to
-get together this weekend.
-
-                    Gerald.Nemec@
-Hey Jen,  The number is at the house.  I will send it to you tomorrow.  The
-GK was fun.  We went to another similar type place called the Marquis II.
-They were both pretty cool.  Kinda of dives.  I was pretty polluted by the
-end of the night.  No game this weekend.  We'll have to grab beers again.
-Later.
-
-    -----Original Message-----
-   Gerald, could you give me the name and phone number of the woman who
-   cleans
-   your house? We're going to hire her if she's available. Sorry we didn't
-   show up at the GK. Eric was lame and wanted to go home. Was it fun? Do
-   you
-   have a football game to go to this weekend? Talk to you soon.
-
-   jenn
-
-Attached are the two contracts which will replace the single original, as we discussed.  Please review and let me know if you have any questions. Thanks.
-
-  
-
-Revised per our discussion.
-
+here is the forwards detail minibook.  Looks like three deals today.  I have sorted by counterparty and period.  Looks like a few of these deals go out to calendar year 2002.
+PL
  
 
-FYI,  Do we have any Peoples concerns here?
+While I was out Friday, we were expecting to get letters for people to sign for Netco, any news on that?
+PL
 
-Gerald - 
-This afternoon, the Compression team is headed to Chicago for a Friday meeting with Nicor.  We have not yet progressed to the point of providing Nicor a LOI.  Instead, one of the items they plan to discuss is the attached outline of the LOI in order to give Nicor an indication of what would be included if and when the deal progresses.
+file is saved to o:/_dropbox/finanical transprt 1220
+PL
+
+if your values ref out on the transport model - hit Clt-Alt-F9.
+PL
+
+here it is, good luck.
+PL

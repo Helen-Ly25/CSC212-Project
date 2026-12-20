@@ -1,0 +1,80 @@
+Thanks, Rick
+
+Leslie Reeves and I met today with Mark Taylor and Mark Haedicke to discuss the eliminination of confirmations for transacations executed on EnronOnline.  Mark Taylor has been supportive of the elimination of confirmations, and in the meeting today Mark Haedicke agreed.  This elimination of confirmations will have to be reviewed on a counterparty by counterparty basis, and for each counterparty, commodity by commodity.  
+
+Next steps:  Document EOL process and records that can evidence the execution of a transaction (ease of availability, type of 		record available, retention schedule for records, etc. (Sheri Thomas?)
+
+	       Create a priortized list of counterparties to be approached for elimination of confirmations - large number of 			transactions, those that have asked for paper-relief, etc. (Leslie Reeves/Kim Theriot)
+
+	        Set up meeting with Andy Zipper, Jay Webb, Tom Gros, Mark Taylor, Jeff Hodge (Legal-Physical Gas), Elizabeth 		Saeger (Legal-Power), and Leslie Reeves to review game plan for elimination of confirmations and impact on 		ConfirmLogic (my assistant will set up meeting) 
+
+FYI
+I spoke with Sally regarding the cessation of sending confirms for EnronOnline transactions, and she mentioned that the question was raised as to how long we store transaction details on EnronOnline.
+
+We store all transactions on the database since inception, in order to facilitate customer transaction searches. This data is the basic buy/sell, commodity, location, volume, price, customer, userid, and time info. In addition for a rolling 45 day period we store the web server info which is much more detailed and has product ID's, session ID's and so forth. At the end of 45 days it is archived and retrievable. when you put these two together you have a very complete picture of what happened to a transaction attempt.
+
+I hope this answers any questions you may have. If not let me know.
+
+Andy Zipper
+
+I enjoyed lunch, too.  Glad you included Kristin.  When do Jo and the kids leave for England?  We should try to have lunch with our gangs before then.  Let me know.  --Sally 
+
+I enjoyed lunch. Nice to get together.
+
+Talk soon.
+
+B.
+
+Thanks for the invitation.  I will be out of town April 25 through 27, so unfortunately I will have to miss the game.  --Sally
+
+Please open the attached slide for an invitation for the CommodityLogic TeamBuilding.
+
+ << File: BallGame Outing.ppt >> 
+
+If you have any questions, please do not hesitate to call me at ext. 35586.
+
+Thank you.
+
+Maria Sandoval
+Sr. Administrative Asst.
+CommodityLogic Dept.
+office: 713-853-5586
+fax: 713-345-7771
+
+Please put this on my calendar.  Thanks. 
+Please join us for a floor meeting consisting of a general overview and Q&A Session.
+
+Date:			Tuesday, May 2, 2001
+Time:		2:00 p.m. - 3:00 p.m.
+Location:		In front of EB3746A
+
+Philippe & Greg
+
+Thanks.  --Sally 
+
+FYI.
+
+FYI
+
+Raj and Kristin:
+
+Sorry for the delay in sending you the list.   Traveling between New York
+and Houston sometimes takes away valuable working hours.   As discussed in
+the meeting, the attached list is very preliminary and is an on-going
+working document.  Forms A, B and C are provided to you to illustrate the
+type of information we would like to capture upon detailed analysis of the
+trading positions and the associated market values.  At this juncture,
+please do not complete any of these forms until we have further
+discussions.
+
+Regards,
+Cindy
+
+Cindy Ma
+Corporate Finance
+Ernst & Young LLP
+787 Seventh Avenue
+New York, NY 10019
+PH: 212 773 2638
+FAX: 212 773 8008
+EY Comm: 9362463

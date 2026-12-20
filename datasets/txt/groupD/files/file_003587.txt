@@ -1,74 +1,77 @@
-There is a Weil Gotshal lawyer in your office named Andrew Harting. (currently in a first floor conference room - 30101).  He and I just spoke about the Bear situation.  He will also assist with the Enron Credit Limited efforts to move ENA and ECI positions to London.  Please contact him and bring him up to date.  Then let's talk.  We just tried to conference you in.  
+Thanks - David
+David O'Dell
+05/30/2000 07:26 AM
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+Michelle,
 
-Today doesn't work for everyone.  How about my office in the morning?
+This is the second of 2 messages we are looking for your input on, can you 
+advise when can we anticipate a response to Diane's questions?  At this point 
+it is too late to make configuration changes for the 7/1 go-live but we 
+wanted to get your feedback so that if we are not in compliance we can get 
+the corrections on the schedule for post 7/1. 
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+Your assistance, as always,  is greatly appreciated.
 
-Fancisco:
+Thanks - David
 
-please advise the names of any such counterparties, the status and whether you have a file with info.
+Diane Taylor
+05/09/2000 08:10 AM
+Michelle,
 
-Thanks.  Sara
+Here is another question we need resolved as well. 
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+Thanks for your assistance,
+Diane
+Diane Taylor
+04/24/2000 04:29 PM
+Michelle  - Can you review the following examples as well?  USO means 
+unscheduled overtime, UPG means upgrade and the UO1 means Upgrade Overtime.
+If I should be forwarding these to someone else, please let me know.
 
-The following parties have either tired of speaking with us or would still like to agree to settlement:
+Thanks,
+Diane
 
-San Diego Gas & Electric (Not Terminated)
-RBC
-SEB
+Diane Taylor
+04/20/2000 06:00 PM
+See answers below in blue.  Shawn - can you please review as well.  The first 
+example is a tough one.
 
-Francisco was handling SDG&E; I have been working on the latter two (which were both subject to termination notices).
+Ken Mueller
+04/11/2000 10:31 AM
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+Diane,
 
-Skandinaviska Enskilda Banken AB
+Regarding Example 2 below - The employee's time sheet from ETA in question 
+was Christopher Tracy for Period 1-16 thru 1-31.
 
-Sara:
+Thanks, 
 
-I presume RBC is Royal Bank of Canada. [Shackleton, Sara]     yes 
+Ken
+Jarrod Haughn
+04/11/2000 10:00 AM
+Diane,
 
-What does SEB stand for?
+I.  We need help with the following:
 
-The following parties have either tired of speaking with us or would still like to agree to settlement:
+1) Employee works night shift  (12 SH2)
+     Same employee is on an upgrade (12 UPG)
+     Same employee works overtime
 
-San Diego Gas & Electric (Not Terminated)
-RBC
-SEB
+What would the overtime entry look like, and what would be the rate 
+computation for the above employee?  
 
-Francisco was handling SDG&E; I have been working on the latter two (which were both subject to termination notices).
+Assumptions:
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+SH2   $1/hr
+UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
+UPG $350  $   2.19/hour (I am assuming a 88 hour period)
 
-Dan:  we would love to!  ss
+  W F S S
 
-Can you guys come to dinner Saturday and we'll all exchange vital fluids (as in Pinots, of course).....
-
-These are financial "out of the money" swaps between ENA and various SPV's have been sent to me with the request for "termination" from Jesus Melendrez who is managing the ECR portfolio.
+REG   12 12 12
+SH2  N N N N
+UPG  12 12 12 12 
+USO  12
+UO1  12

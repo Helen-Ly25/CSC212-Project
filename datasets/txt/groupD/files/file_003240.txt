@@ -1,74 +1,100 @@
-E
-	     ---------------------- Forwarded by Ernie J
-Zavaleta/Frito-Lay/US on
-	     02/26/2001
-	     12:03 PM ---------------------------
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>85</OMNICalendarEntryID>
+        <OMNICreatedDate>9/26/2000 2:21:02 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>09/28/2000 09:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 09:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 09:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 10:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 10:30:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>sanjeev 33849</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>09/28/2000 09:30:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-	     Suzanne Mercer <suzannemercer@tramex.com>
-	     02/26/2001 11:58 AM
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>86</OMNICalendarEntryID>
+        <OMNICreatedDate>9/26/2000 9:21:10 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICalendarDateTime>09/28/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 10:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject>3330 shank</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIOriginalDateTime>09/28/2000 10:30:00 AM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/26/2000 09:21:46 AM;09/26/2000 09:21:46 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-	      TO: FRITO LAY / PEPSI
-	                 ERNIE ZAVALETA
-	                 100 GLENBOROUGH DT
-	                 SUITE 1200
-	                 HOUSTON TX 77067
-
-	      FOR: ZAVALETA/ERNIE          REF: FRIT-0046000
-
-	      HOTEL
-	      03MAR   AUSTIN            MARRIOTT HOTELS
-	       SAT                      MARRIOTT AUSTIN CAPITAL
-	                                701 EAST 11TH STREET
-	                                AUSTIN TX 78701
-	                                FONE 512-478-1111
-	                                FAX  512-478-3700
-	                                1 NIGHT       1 ROOM       OUT-04MAR
-	                                LEISURE RATE
-	                                RATE-129.00USD PER NIGHT
-	                                CANCEL BY 06P DAY OF ARRIVAL
-	                                GUARANTEED LATE ARRIVAL
-	                                CONFIRMATION 82747164
-	                                RQST KING BED NON SMOKING
-	      HOTEL
-	              AUSTIN            MARRIOTT HOTELS
-	                                MARRIOTT AUSTIN CAPITAL
-	                                701 EAST 11TH STREET
-	                                AUSTIN TX 78701
-	                                FONE 512-478-1111
-	                                FAX  512-478-3700
-	                                1 NIGHT       1 ROOM       OUT-04MAR
-	                                LEISURE RATE
-	                                RATE-129.00USD PER NIGHT
-	                                CANCEL BY 06P DAY OF ARRIVAL
-	                                GUARANTEED LATE ARRIVAL
-	                                CONFIRMATION 82413250
-	                                RQT NONSMOKING
-
-	      .
-	      ---------------------  IMPORTANT ----------------------
-	        AIRLINE SECURITY REQUEST A 60 MINUTES FOR CHECK-IN.
-	        GOVERNMENT ISSUED PHOTO ID IS REQUIRED BY AIRLINE.
-	      -------------------------------------------------------
-	      ----------------- ITINERARY COMMENTS ------------------
-	      AIRFARES ARE PER PERSON AND SUBJ. TO CHANGE UNTIL TKT/D
-	         PLEASE REVIEW ITINERARY IMMEDIATELY UPON RECEIPT
-	      IF YOU HAVE QUESTIONS, CONTACT THE LEISURE TRAVEL
-	      DEPARTMENT BY EMAIL OR PHONE --
-	      972-334-5055 OR 800-776-8009, MON-FRI 8A-5P CST, OR
-	      CONTACT YOUR AIRLINE DIRECT FOR EMERGENCY ASSISTANCE.
-	      -------------------------------------------------------
-
-Attached is a clean and redlined version of the referenced agreement.  I will forward Exhibit A to the agreement shortly.  Please review and let me know if you have any questions.  
-
-  
-
-Count me in.
-
-Please join us for a happy hour farewell party for Samantha Ferguson who is leaving Enron to complete her last year in law school.  Details are as follows:
-
-Friday, August 3
-5:30 p.m. - whenever
-The Gallant Knight
-2337 W HOLCOMBE BLVD
-
-Please r.s.v.p. so we know how many people to expect.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>87</OMNICalendarEntryID>
+        <OMNICreatedDate>9/27/2000 4:29:24 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNICategories></OMNICategories>
+        <OMNIAlternate_Link_Description></OMNIAlternate_Link_Description>
+        <OMNISubject>OA Update Meeting, EB3270. (Vanessa x36143)</OMNISubje=
+ct>
+        <OMNIOrgCostCode></OMNIOrgCostCode>
+        <OMNIOrgCostRate></OMNIOrgCostRate>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIREQUIREDATTENDEES></OMNIREQUIREDATTENDEES>
+        <OMNIOPTIONALATTENDEES></OMNIOPTIONALATTENDEES>
+        <OMNIOrgMailAddress></OMNIOrgMailAddress>
+        <OMNIOrgAddressBook></OMNIOrgAddressBook>
+        <OMNIFrom></OMNIFrom>
+        <OMNIPrincipal></OMNIPrincipal>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICHAIR></OMNICHAIR>
+        <OMNI$BusyPriority></OMNI$BusyPriority>
+        <OMNITimeRange></OMNITimeRange>
+        <OMNINOTICETYPE></OMNINOTICETYPE>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNIRequiredResources></OMNIRequiredResources>
+        <OMNIRoomRequired></OMNIRoomRequired>
+        <OMNIROOM></OMNIROOM>
+        <OMNIUninvited></OMNIUninvited>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOriginalDateTime>09/28/2000 09:30:00 AM</OMNIOriginalDateTime>
+        <OMNICalendarDateTime>09/28/2000 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 11:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 12:00:00 PM</OMNI$NoPurge>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>09/27/2000 04:29:31 PM</OMNI$Revisions>
+    </OMNICalendarEntry>

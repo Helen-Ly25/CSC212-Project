@@ -1,76 +1,74 @@
-Still waiting on numbers, but wanted to see if this explanation would work, 
+In this analysis we examined only the executed contracts and NOT the 
+agreements-in principle.  (Only executed contracts were released by the state 
+in the last few weeks.) Also, gas-indexed contracts were examined on their 
+nongas costs only.  Since gas costs are a pass through on some contracts, we 
+excluded them as a conservatism; i.e., we did not ascribe costs to the gas 
+portion of the contracts since they will float with market costs over time.  
+These contracts were marked to market using current, applicable curves.  
+Finally we discounted at the LIBOR rate, which is around 4%/year.
 
-Give me a call when you get a chance.
+The stranded cost under these assumptions  is approximately $10 billion.  The 
+spreadsheet shows the overmarket costs by contract.  Note: a negative 
+"mark-to-market" equals a positive stranded cost.
 
-Elizabeth
-36349
+As before, this analysis is based upon Enron's confidential forward curves.  
+Approval from Tim Belden is needed before this analysis can be released.
 
-please put on my calender
-	Janette Elbertson
-	11/07/2000 11:42 AM
-		 
-The Power Trading QLR originally scheduled for November 9 at 10:00 am Central 
-time has to be rescheduled.  Please let me know if Monday, November 13, from 
-9:30 am to 11:30 am Central time works with your calendars.  Many thanks.
+Alan Comnes
 
-Christian:  I know 9:30 am Central time is 7:30 am Pacific time.  Please let 
-me know if you can meet at that time.  
+FYI.  You may have read that Calpine is close to reaching a deal with the 
+state on its overcharges (about $240MM).  Note from structuring's analysis 
+that Alan sent around that Calpines share of the stranded costs is about 45% 
+of the total amount of stranded costs arising from the DWR contracts.  That 
+is, of the $9.5B (present value) of stranded costs, the Calpine contracts 
+account for about $4.4B  So, in exchange for settling on $240MM, Calpine gets 
+$4.4 B.  Nice work if you can get it.
 
-Janette Elbertson
+Thought you'd like this....
+Socialism: You have two cows. You keep one, but  must
+give the other to your neighbor.
 
-love to - let me know what time on Tuesday works
+Communism: You have two cows.  The government takes
+both and provides you with milk.
 
-eas
+Fascism: You  have two cows. The government takes
+both and sells you the  milk.
 
-as always you crack me up.  thanks for the help this am.
+Bureaucracy: You have two cows. The government
+takes them,  shoots one, milks the other, pays you
+for the milk, and then pours it down  the drain.
 
-	"Patricia Keogh" <Patricia.Keogh@cwt.com>
-	12/28/2000 10:48 AM
-		 
-From Rick Antonoff:
+Dictatorship: You have two cows. The government
+takes both,  then shoots you.
 
-Following our telephone conversations on Sunday and Tuesday, please find
-attached our revised preliminary draft memorandum addressing the bankruptcy
-issues that we have been discussing, and incorporating the additional facts
-raised during our telephone conferences this week.  Based on our
-discussions and the revisions made to the draft Settlement Agreement this
-week, our draft memorandum is now based upon the Avista transaction.
+Capitalism: You have two cows. You sell one and buy
+a  bull.
 
-Attached are clean and redline versions of the revised draft.  The redline
-is marked to show changes from the draft we circulated on December 22,
-2000.
+Democracy: You have two cows. The government taxes
+you to the  point that you must sell them both to
+support a man in a foreign country who  has only one
+cow, which was a gift from your own  government.
 
-We look forward to receiving your thoughts and comments after you have an
-opportunity to review the memorandum.
+Corporation: You have two cows. You lay one off,
+force the  other to produce the milk of four cows, then
+act surprised when it drops  dead.
 
-Regards.
+California: You have two cows. The state tells you how
+to milk  your cows, when to milk your cows, how much to
+milk your cows and the most  that you can charge for the
+milk. You go broke and sell the cows. The state  calls you
+greedy and blames you for the current milk shortage.  
 
-(See attached file: #128814 vred - enron--memo.rtf)
+Thanks.Glad to hear it.
 
-(See attached file: #531492 v1 -  Revised Enron Memo.doc)
-==============================================================================
-NOTE:  The information in this email is confidential and may be legally 
-privileged.  If you are not the intended recipient, you must not read, use or 
-disseminate the information.  Although this email and any attachments are 
-believed to be free of any virus or other defect
-that might affect any computer system into which it is received and opened, 
-it is the responsibility of the recipient to ensure that it is virus free and 
-no responsibility is accepted by Cadwalader, Wickersham
-& Taft for any loss or damage arising in any way from its use.
+Sue and I discussed, and if it ain't too much trouble, I think the search 
+should go from 1996-1998 and should include any letters to FERC from any 
+legislator (but Peace in particular) and any PUC commissioner (i.e., Fessler).
 
-==============================================================================
+Best,
+Jeff
 
- - #128814 vred - enron--memo.rtf
- - #531492 v1 -  Revised Enron Memo.doc
+Congratulations, Chris.
 
-Just FYI - I'm going home.  No tennis tonight for me.
-
-CY please work through w Tim
-thanks
-	Vicki Sharp@EES
-	12/28/2000 02:48 PM
-		
-In the interest of time, I am forwarding the attached contract to Kevin 
-Hughes, Wanda Curry, Don Black, Ron Adzegary, and Marty Sunde.  Please read 
-the attached and confirm that this is your understanding of the  PGET/EPMI/ 
-EEMC assignment.
+Best,
+Jeff

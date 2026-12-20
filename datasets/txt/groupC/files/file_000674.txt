@@ -1,75 +1,82 @@
-Second, looking at the agreement to see if there is anything else we want to 
-mention to the general distribution group, I don't see anything in particular 
-out of the ordinary with respect to trading issues, except in the Netting of 
-Payments section which appears to allow payment netting amongst PG&E and it 
-Core Procurement Department and California Gas Transmission Department.  Will 
-they be financially trading separately under those departments?  And if so 
-should we instruct the Settlements group to net the payments?
+The Research Group offered  several one-day seminars on real options
+and applications to the energy industry. We still have a few binders with
+the presentation materials available if you are interested.
+We plan to repeat the seminar sometimes in the fall.
+The first part of the seminar (about 4 hours in the morning) covers general 
+concept of real options
+and their applicability to the energy business.
+The second, more technical afternoon session, covers stochastic processes used
+to model price uncertainty in the energy markets and specific case
+studies (valuation of natural gas storage facilities and of peaking gas-fired 
+power plants).
 
-Anything else special you think I need to mention?
+The real options approach has been developed specifically to address the 
+problem of making
+investment decisions under uncertainty. Nobody in this field claims that this 
+is a
+perfect tool, but it represents a significant progress compared to other 
+techniques developed
+earlier.
 
-We have received the executed Confidentiality Agreement between Continental 
+Discounted cash flow analysis that tries to incorporate uncertainty through
+analysis of several, in most cases, arbitrary scenarios (most likely, 
+optimistic,
+pessimistic). These scenarios don't identify explicitly the risk drivers
+and don't specify the future proactive management decisions.
 
-Just a followup note:
+The real, option approach is very powerful because it allows to (1) capture
+uncertainty in an explicit way and  (2) to design investment projects that
+allow to exploit future positive developments and reduce future exposures to 
+downside risk.
+This approach allows also create a link between investment decisions and 
+future
+operational decisions. Forward-looking investment decisions create options 
+that are exercised
+in the future through active management of a project.
 
-We are still unclear as to whether we should continue to send original 
-incoming and outgoing guarantees to Global Contracts (which is what we have 
-been doing for about 4 years, since the Corp. Secretary kicked us out of 
-using their vault on 48 for originals because we had too many documents).  I 
-think it would be  good practice if Legal and Credit sent the originals to 
-the same place, so we will be able to find them when we want them.  So my 
-question to y'all is, do you think we should send them to Global Contracts, 
-to you, or directly the the 48th floor vault (if they let us!).
+The real options technology relies heavily on advanced statistical tools to 
+come
+up with the representation of future possible states of the world. The real 
+challenge is
+to use these tools in a sensible way. I have seen in my career (almost 30 
+years
+of applying mathematical tools to business and economic problems) many quants 
+armed with 
+powerful computers who reminded me of monkeys armed with hammers. The 
+challenge is not
+to run mechanically  thousands of simulations based on arbitrary assumptions
+but to translate in a  creative   way the insights of people who understand 
+specific  businesses
+into parsimonious quantitative models. It is especially critical to 
+stress-test the assumptions
+of any model and to ask the question if the outcome of a model depends 
+critically on any set of assumptions.
+If this is the case one should use common sense to examine the underlying 
+assumptions.
+I remember that in the early eighties quite a few models simulated the 
+dynamics of oil prices,
+but all the stochastic scenarios represented fluctuations around a very 
+optimistic  upward trend.
+One would have been better off stepping back and asking a simple question 
+what Economics 101
+teaches about cartels and the dynamics of supply and demand.
 
-FYI,
+   
 
-I spoke to my contact in the NYMEX Marketing Group and she told me that the 
-NYMEX demutualization vote passed 140-11.
+Good news!  There is already a question waiting for your July 12 eSpeak 
+session.  I have pasted it below, although you don't have to respond until 
+the actual event.  Don't forget to send a bulleted list of discussion topics 
+if you would still like us to advertise the event on the elevator screens.
 
-The draft of the email you sent Mark looks OK in terms of its content.  Is 
-there any way I will be able to get some form of a confirmation reflecting 
-that it was sent to all the offices in my prior emails?
+Thanks.
 
-Per the email below, please note that if you haven't been sending your 
-original guarantees to Credit, it appears this should be done so in the 
-future.  Please forward this email on to other members of your group that 
-might be responsible for filing original guarantees.
-	Lesli Campbell
-	06/21/2000 09:58 AM
-		 
-Tana,
+- er
 
- I have talked with everyone involved, Anthony Campos, Mark Thorne, etc., and 
-everyone is in agreement that original guarantees should now come to credit.  
-If you could please, just make sure that they come to my attention so that 
-they can be briefed and entered into our Credit Agg System.  If you have any 
-questions please give me a call.
-
-Thanks
-
-Lesli
-3/5983
-
-	
-	                           
-	
-
-This is what we discussed a few weeks ago
-Just a followup note:
-
-We are still unclear as to whether we should continue to send original 
-incoming and outgoing guarantees to Global Contracts (which is what we have 
-been doing for about 4 years, since the Corp. Secretary kicked us out of 
-using their vault on 48 for originals because we had too many documents).  I 
-think it would be  good practice if Legal and Credit sent the originals to 
-the same place, so we will be able to find them when we want them.  So my 
-question to y'all is, do you think we should send them to Global Contracts, 
-to you, or directly the the 48th floor vault (if they let us!).
-
-Your list looks good!
-
-	Enron Messaging Administration@ENRON
-	Sent by: Erika Vaughan@ENRON
-	06/21/2000 10:34 AM
-		
-Tana,
+submitted by breineck
+I was doing some reading about the application of real options in the 
+evaluation of non-financial assets. Would you recommend any texts or articles 
+for a 
+more in-depth study of this area? Is quantification of risk or uncertainty 
+the major challenge in using this concept? Can statistical tools be used with 
+this to do 
+a sort of sensitivity analysis?

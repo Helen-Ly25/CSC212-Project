@@ -1,75 +1,75 @@
-Please provide the following info:
+Justin
 
-Example(s): 
+Everyone -
 
-Add these Power Trader(s) to the following Desks: Paul Choi, Greg Wolfe
+Our hedge fund group needs clarification on the issue of doing Brent and other European product deals w/ our hedge fund counterparties and booking them back to ENA, the entity with which all the funds have ISDAs. We just did two WTI/Brent crude oil spreads today, one w/ very large volume, and expect to be doing more such deals. 
 
-CP/ID 66189 (not required, but helpful)    EPMI Short Term West Hourly
-CP/ID 56849  "    EPMI Long Term West Management
+This is more than just a legal issue; it's going to impact credit and our strategy to get the funds trading on EOL as well.
 
-Please submit your request(s) to GCP_Houston, (this is my entire team).
+As we understand it, the main legal issue is that all the funds have an ISDA only w/ ENA and not w/ ECTRIC, so they (and I assume we) want all deals and legal exposure to be w/ ENA. To satisfy both parties' desires, all European product deals must be booked from ECTRIC to ENA. Sara, from speaking to you and from Justin's response below, it seems to me that the only legal hurdle we, the funds, and our traders might face is if no trader w/ ENA in Houston okays w/ the counterparty on ENA's behalf. However, there seem to be 2 other solutions (a netting agreement and novating) that get around this. As Sara knows, dealing on legal agreements w/ the funds can be onerous and time-consuming; negotiating more paperwork is not a viable option.
 
-Best Rgds.
+From the credit side, as we understand it, the issue w/ not back-to-backing the trades w/ ENA is that the credit exposure will not be aggregated to the funds' net position in Houston and, therefore, not monitored. In other words, any exposure not sitting w/ ENA will be invisible to credit. so daily margining, etc. will  be incorrect. 
 
-Samuel 
-713-853-9890
-(GCP_Enron Networks)
+From the EnronOnline side, as we see it there are a couple of issues. EOL wants the funds to trade online; an increasing number of funds also want to trade online. However, they do not want to be restricted to trading products that are only US based. Also, they would like to see more arb spread products like a WTI/Brent crude oil spread online. If neither desire can be easily met b/c we need a separate ISDA w/ ECTRIC (which potentially means, as above, more onerous and time-consuming negotiation), then it will certainly be detrimental for volume and also foresake a certain momentum that we are gaining now. 
 
-   Kate Symes                03/16/2001 12:36 PM
+The point has been raised that the funds could trade European products if credit in London cleared them and if they were willing then to accept the general terms and conditions that pop up on EOL. We can assure you that they will not accept this.
 
-The Portland West Desk needs two new traders added to EnPower. I believe 
-you're the correct person to contact for this, but please let me know if I 
-should talk to somebody else. We'd like to have our mid-marketers enter their 
-own trades now, and many of them already have the IDs to do that. Two 
-marketers - Paul Choi and Greg Wolfe - do not. I know that when I took over 
-the Deal Control position here John Forney contacted you to help me acquire a 
-trader ID, so I'm hoping you can help me with this task.
+These are the issues as we see them from the origination side. There may be other issues that we're missing from the sides that I've mentioned as well as the trading/back office side. 
+Regards,
+Russ
+ 
 
-Thank you,
-Kate
+This is what we have heard from Legal and Tax so far.  We're trying to get a list of couterparties that currently will not trade with ECTRIC and only with ENA.
 
-Mike's still entering his deals - they should be showing up momentarily.
+i agree - assuming you follow janine's approach, then no adverse UK regulatory issues will ensue
 
-Kerri Thompson@ENRON
-03/16/2001 12:20 PM
-missing deal for mike d
+justin
+I assume that these are financial transactions. The current approach is the right one in the circumstances - i.e trade between ECTRIC and ENA, trade between ENA and third party (eg Bank of America). It is important that the trader agreeing to the deal with the third party in the name of ENA is located in Houston (they cannot agree deals in the name of ENA when located in London).  The pricing should be such that ENA is compensated for taking the credit risk with respect to the third party but otherwise all the economics should be with ECTRIC. 
 
-buy psco
-may
-midc
-320.00
-25 mw
-on peak
+To avoid booking the back to back trades, a possibility would be an agreement on netting to be entered into by ECTRIC, ENA and Bank of America if all parties can get comfortable with the legal position.
 
-552673 - changed to sell
+Another alternative sometimes put forward is that ECTRIC does the deal with Bank of America, the contract is then novated from ECTRIC to ENA, and ENA enters into a back to back swap on the same financial terms with ECTRIC.
 
-Missing trades should be in now. Let me know if they're not.
+Note that we are currently working on a project to enter into financials through EFET LLC (arranged by EEFT) instead of ECTRIC (effective 1 November).
 
-Stephanie Piwetz   03/16/2001 12:32 PM
+Regards
+Janine
 
-prebon 3/16/01
-deal 552673.01   prebon shows Enron Sells
-prebon
-missing badeer trade:  Enron Buys Reliant Ser 300.00   25mws  June Sp 15
-missing swerzbin/or motley:  Enron buys PNew Mexico May  275.00 PV  25 mws
+Hi
 
-thanks
+I am currently working in the London Risk group for Global Markets.
 
-Thanks for doing that so quickly. I just spoke with Paul and he said it would 
-be best to include every long term desk under his name since he will 
-potentially do deals with all of the traders -
+At the moment we have a number of counterparties who do not want to transact with ECTRIC but would like to do deals only with ENA (e.g. Bank of America). As a result, if a London trader wants to carry out a trade with Bank of America, he will do an internal trade with a trader in Houston and then book a trade between the Houston trader (who trades under ENA) and Bank Of America. The trades are then confirmed from the Houston office.
 
-Long Term Southwest
-Long Term Northwest
-Long Term California
-Long Term West Management
+We were wondering about a couple of things:
 
-Again, thank you, and please let me know if there's anything else I can do.
+Are there any tax/legal implications we should be aware of as a result of booking the trades as we do
+Is there a way to approach these counterparties to get them to trade with ECTRIC (as this currently creates a lot of paperwork and administration)?
 
-Kate
+Thanks for your help
+Maya
 
-   
+I can wait; just didn't want it to slip through the cracks.  Thanks.  Sara
 
-	
+he is out until thursday due to death in the family. if urgent, let me know and I will reassign
 
-Hello Kate,
+Hi, Rudwell.  Can you  please resond to me email.  Thanks.  Sara
+
+Rudwell:
+
+You are handling this counterparty from a credit perspective.  Rich Friedman from Global Markets has called to inquire about the status of this ISDA request.  Please refer to Lotus Notes to review the last action taken by Russell in February, 2001.  Please determine whether we can eliminate the Credit Support Annex from this agreement before we send another version.  You will note that this counterparty wants to rely entirely on the form used by Aron.  Russell has a copy of this agreement.
+
+Do you want to put this on the legal credit list for follow up? 
+
+Thanks.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Here it is.  I'm fairly certain that Annabel said the assignment was fine and we'd execute when we got the Securities Lending Agreement done.  SS
+
+Annabel:

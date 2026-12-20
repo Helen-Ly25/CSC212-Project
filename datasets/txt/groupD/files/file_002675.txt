@@ -1,98 +1,76 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>521</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:44 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 12:00:00 PM-09/22/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding deal</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Richard A Lammers
+01/17/2001 04:55 PM
+Rob- have you heard anything on this yet.I have a meeting with Neal Turton to 
+provide an update on the Furnas consent and would like any new info on the 
+matter before I meet with im.Thanks
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>522</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:48 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 12:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 12:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 12:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 12:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 01:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 01:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 12:00:00 PM-09/22/1999 01:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding deal</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Richard A Lammers
+01/12/2001 12:42 PM
+Rob- 
+Dresdner KB is currently advising Petrobras on their evalution of purchasing 
+equity interests in Transredes and the Cuiaba project. As you know DKB was 
+also hired by Enron as the financial advisor to the Cuiaba project. We have 
+about 800k to pay DKB at financial closint. Can you check to see  how DKB 
+does not have a conflict of interest in this work. They need to either cease 
+all work on the Petrobras transaction or terminate their work and rights to a 
+fee for Cuiaba. Let me know what you think or if you need any more info
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>523</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:48 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/22/1999 06:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/22/1999 06:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/22/1999 06:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/22/1999 06:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/22/1999 06:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/22/1999 07:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/22/1999 07:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/22/1999 06:00:00 PM-09/22/1999 07:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Leave for apptmt</OMNISubject>
-        <OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
-        <OMNI$AlarmDescription>Leave for apptmt</OMNI$AlarmDescription>
-        <OMNIRemTune>Alarm Clock</OMNIRemTune>
-        <OMNIRemLaunch></OMNIRemLaunch>
-        <OMNIOrgReminder>1</OMNIOrgReminder>
-        <OMNI$Alarm>1</OMNI$Alarm>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>03/06/2000 03:37:48 PM</OMNI$Revisions>
-        <OMNI$PrevBusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$PrevBu=
-syName>
-    </OMNICalendarEntry>
+No, he was moving out of the region as I came in.  He worked for Rick Lammers 
+who speaks highly of him though.
+
+Rob:
+
+Did you have any interaction with Mathis Conner in the S.A. region?  He was a 
+general manager on some projects there in 1997/1998.
+
+Kevin
+
+Can you be available for a call with S&W on Monday 10:00 CST?
+
+Questions which arose during my discussions with Sue Garven today concerning 
+the turbine performance and associated warranty and TAA issues.
+
+We may be able to change to 9:00 if that works for Brad and Laine as well.
+
+John Guidry
+01/19/2001 12:46 PM
+Rob,
+
+9:00am CST would work better for me, but I could adjust my schedule if 
+necessary.  What is the topic of discussion.
+
+John
+
+Rob G Gay
+01/19/2001 11:07 AM
+Can you be available for a call with S&W on Monday 10:00 CST?
+
+Maybe we can convince his successor tthat Cuiaba I is now "new and improved=
+".
+
+OPICNews <OPICNews@opic.gov> on 01/19/2001 12:22:10 PM
+
+_________________________________________________________
+
+January 19, 2001
+
+Welcome to the Current Issue of OPICNews
+
+SPECIAL ANNOUNCEMENT -
+
+George Mu=0Foz To Step Down As Head of Overseas Private Investment Corporat=
+ion
+
+In Farewell Address:
+
+Announces New Loan Support for Investments in Mexico
+Sees Opportunities in Emerging Countries, Cites Latin America as Example
+Expects OPIC to Continue Crucial Role in Economic Foreign Policy
+
+Link to Current Issue >>  <http://www.opic.gov/opicnews/0301/home.htm>
+
+Also read about:
+
+- Did You Know: All of OPIC's Internships are now paid positions?
+- Upcoming Events
+- Jobs at OPIC

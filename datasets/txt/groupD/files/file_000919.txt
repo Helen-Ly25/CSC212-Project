@@ -1,76 +1,76 @@
-Colleen, what is the contract interruption? Does the citygate production 
-deals stay with Enron? If they stay with Enron, then does CES realize this? 
-Are the producers receiving two payments, one from Enron and one from CES. 
-Maybe this has already be discussed and decided, but I haven't heard the 
-official word.
+7) SoCal directed to present(via Advice Ltr.) how the cost of noncore
+default balancing will be allocated ONLY to those noncore customer using
+this service and not to the Core customers.P.62
 
-Currently these citygate production deals are deducted from the citygate 
-delivery that CES needs. The numbers that Herndon LDC schedulers provide to 
-Enron are reduced by the production. I think Chris put these buy/sells in the 
-system to appease John and keep the Enron accounting system whole. Currently 
-the market demand tickets in Sitara are reduced by the citygate supply. The 
-pathing could be made easier by hooking up the citygate production supply to 
-the market demand tickets, but the market demand numbers need to be 
-increased. Then you could eliminate the buy/sell tickets that Chris Germany 
-has been creating.
+8)PD rejects the requirement that SoCal/SDG&E file an application with a
+proposal to address core procurement function as the default provider. P.63
 
-However if this production gas is not Enron's, then Enron is creating a lot 
-of unnecessary work and the producers are probably receiving two payments.
+9)Preserves the right for SoCal/SDG&E to seek recovery of expenditures
+associated with the transfers of customers from Core to Core Aggregator. P.66
 
-   
-	
-	
+10)PD orders a 10 % cap on ITCS (stranded cost)responsibility borne by
+bundled core customers due to unbundled core interstate capacity. P. 75
 
-Hey guys, I wanted ya'll to see the below messages as well since these are 
-TCO deals.  I'm little confused now, because Wade had informed me that these 
-were all deals behind the citygate that John Singer had been doing and that 
-CES retail was pulling gas directly from these points.  We found a few like 
-this on CNG last week.  The way we have been handling this is to show a buy 
-from whomever at the citygate and hook it up as a buy/sell with CES retail.  
-Chris has been setting up the tickets for the sell to CES retail, but right 
-now he's priorities are just a bit different.  I guess why I'm a little 
-confused on these is that when I pulled up the Phoenix Dominion it has the 
-pool attached to the deal and not one of the CPA's.  
+11) PD orders that the core contribution to noncore ITCS will end effective
+the adoption of the PD. Additionally, noncore customers to pay 50% of core
+ITCS till the end of the core TW and EPNG agreements. The PD estimates an
+additional $18 million over next 5 to 6 years. P. 78 The PD provides an
+estimate of increased stranded cost for the noncore between 01 and 06 to be
+approx. $ 44.4 Million.
 
-Wade - Do you know whether deal 142669 is pool or a citygate deal?  If it's 
-pool, I don't know how we could have missed this all month because we would 
-have had to nominate it in Navigator.
+12) PD say NO to an increase in the core brokerage fee of $ 0.0039 (to $2.4
+cents).P.83.
 
-Joanie - Do you have any insight into this?
+13) PD treats Core Subscription service differently on an accounting basis.
+P.85-87
 
-	
-	
+14)Generally, the PD makes some administrative changes to the small core/ESP
+market rules and SoCal services and consumer protection implementation . P 88-100.
 
-I'm sorry Wade, but there definitely seems to be a problem with manpower 
-around here.  Chris is in charge of handling all of the CES retail, so he 
-needs to set up the corresponding sales and price them.  My hands are kind of 
-tied on the pathing until he is able to complete his end.  
+15)Lots of tweaking on how SoCal can recover the cost to implement to
+services envisioned under the CSA. P. 103-110.
 
-Also, I will try to follow up on these, but since these are TCO points, 
-please feel free to send further TCO issues to Robert Allwein.  I have only 
-been so heavily involved in the CNG because Molly LaFuze has been out on 
-vacation.  
+ 
 
-Chris Germany
-03/13/2000 09:49 AM
-Sorry guys.  I'm still working on the February invoice to CES.  I estimate 
-that everyday this invoice does not get out cost Enron about $4,000 a day.  
-Feel free to call my boss Scott Neal about the problems you are having.
+1)Market concentration limits reduced from 40% to 30 % of available receipt
+point capacity. P.44
 
-Wade R Price
-03/13/2000 09:33 AM
-John Singer told me these two producers' deals expired 12/31/99.  We will not 
-need these set up.
+2)SoCal will be required to make available on a daily basis any unutilized
+firm RP capacity. P.45
 
-Producer   Pipe  Status
+3)Price Cap for secondary intrastate market set at 120 % of SoCal firm rate.
+This is the same cap that applies to SoCal.P.46
 
-Burkland, Richard  CPA  Deal expired 12/31/99 No need to set up
+4)Bilas mentions support for Hector Rd. as a delivery/receipt at Ferc.
 
-Burkland, WIlliam S  CPA  Deal expired 12/31/99 No need to set up
+5)PD does not reduce the core's interstate capacity nor their storage
+capacities but rather maintains these capacities at current levels. Current
+level 1044 MMcfd, proposed 1000 MMcfd on the interstate system and current
+storage 70 BCF, 327 MMcfd of injection and 1,935 MMcfd withdrawal Vs
+proposed 55 BCF. P.52 &54.
 
-What is the status on these producers ?  I have invoices and I need to pay 
-these ASAP, especially Questa (they are calling).
+6) CTA's (Core Transport Agents) allowed to reject only their prorata share
+of non-reliability storage service.P. 58
 
-Questa Petroleum  CPA   Deal  213088 set up with meter number per 9911 pay 
-statement.  Production statement for volumes
-      received from John Singer 3/8/00
+7) SoCal directed to present(via Advice Ltr.) how the cost of noncore
+default balancing will be allocated ONLY to those noncore customer using
+this service and not to the Core customers.P.62
+
+8)PD rejects the requirement that SoCal/SDG&E file an application with a
+proposal to address core procurement function as the default provider. P.63
+
+9)Preserves the right for SoCal/SDG&E to seek recovery of expenditures
+associated with the transfers of customers from Core to Core Aggregator. P.66
+
+10)PD orders a 10 % cap on ITCS (stranded cost)responsibility borne by
+bundled core customers due to unbundled core interstate capacity. P. 75
+
+11) PD orders that the core contribution to noncore ITCS will end effective
+the adoption of the PD. Additionally, noncore customers to pay 50% of core
+ITCS till the end of the core TW and EPNG agreements. The PD estimates an
+additional $18 million over next 5 to 6 years. P. 78 The PD provides an
+estimate of increased stranded cost for the noncore between 01 and 06 to be
+approx. $ 44.4 Million.
+
+12) PD say NO to an increase in the core brokerage fee of $ 0.0039 (to $2.4
+cents).P.83.

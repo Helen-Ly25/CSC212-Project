@@ -1,75 +1,78 @@
-Rosalee
+West Power Traders
+Tim Belden
+Matt Motley
+Mike Swerzbin
+Mike Driscoll
+Bob Badeer
+Sean Crandall
+Diana Scholtes
+Tom Alonso
+Mark Fischer
+Jeff Richter
+Chris Mallory
+Jeremy Morris
+Phil Platter
 
-Rosalee -- I just wanted to follow up to see if there are any further
-questions you (or Mr Lay) have had with regard to the OECD FORUM and IEA
-Ministerial sessions scheduled for 15-16 May here in Paris.  The schedule is
-as I sent it to you in April -- although there may be some changes with the
-events at the Ministerial dinner.  Here, while we are still intending that
-Mr. Lay provide a summary of the FORUM session to the ministerial
-participants, we may need to re-order the dinner agenda slightly to
-accommodate Secretary Abraham's schedule.  We will keep you posted.
+Again, these are the traders in this office who currently use Enron Online. 
+Our other groups - mid-marketing, origination, and fundamentals - do not 
+trade online. I believe that development in San Francisco also does not trade 
+online.
 
-I would also appreciate receiving a copy of the CV that you sent to the OECD
-for our own files; we are trying to compile a full set of all participants
-for use during the sessions.
+Thanks,
+Kate
 
-I look forward to hearing from you.
+Melissa Ann Murphy
+03/22/2001 09:33 AM
+Hi Kate,  Can you help me determine which traders in Portland are associated 
+with each area list below under West Power?  The EOL team needs to run some 
+number by trader for Louise Kitchen.
 
-Best wishes,
+Thanks,
+Melissa
 
-Jonathan Pershing
+	
+	                           
+	
 
-Good morning, Valerie.  I don't believe we did get the e-mail yesterday!!  
-Please resend.
+Melissa,
 
-Rosalee
+We have received a request from/for Louise Kitchen and accounting for a deal 
+count breakout for the following areas. Can you provide a list of traders 
+that would coinside with the following areas:
 
-Great. Let me know if you didn't get yesterday's email regarding Nov 20. It
-had the call-in number.
+EAST POWER
+ Southeast (ex: Smith/Sukakly)
+ Midwest (Hemdon/Pagan)
+ Northeast (Sturm/Baughman)
+ Management Book (Presto)
+ New Albany (Presto)
+ Development (Jacoby)
+ Structuring (Aucoin)
+ Fundamentals (Will)
 
-Valerie
+WEST POWER
+ Origination (Calger)
+ QF (Calger)
+ Development (Parquet)
+ Trading (Belden)
+ Middle Market/Services (Foster/Wolfe)
+ Fundamentals (Heisenreiker)
 
-Ken Lay can do November 20 at 5 p.m. EST or November 27 at 6 p.m. EST.
-November 21 is not good for him.
+If you can let us know which(ALL) traders are associated with these areas, 
+then we should be able to create this report for EOL numbers. We appreciate 
+any assistance you can provide. 
 
-Thanks.
+Thanks,
 
-Rosalee
+Matt Motsinger
+EnronOnline PCG
+713-853-5221
 
-I am sorry for the delay in getting back to you with a revision of the
-paper.
-
-Attached please find a revised summary by Tim Koller.  We hope it reflects
-well the discussion of our previous meeting. Before the next meeting, it is
-our intention to send along the longer discussion paper that would mirror
-this summary.  I suggest this next meeting take place as a conference call
-at one of the following times.  Please indicate with an "X" in the boxes
-next to the proposed dates which dates are good for you.
-
-               Monday, November 20, 5 p.m. EST     [ X  ]
-
-               Tuesday, November 21, 5 pm EST      [   ]
-
-               Monday November 27, 6 pm EST        [ X  ]
-
-We would like to get everyone's views in advance of this conference call,
-either in writing or by phone.  Please indicate below what your preference
-would be.  If a call is preferred, Valerie Petersen will contact your
-office
-to set it up.
-
-               Call [   ]
-
-               Writing   [   ]
-
-There will be one last meeting scheduled after the conference call meeting
-takes place to go over the final draft.
-
-Look forward to hearing from you.
-
-Thanks very much,
-Jeff
-
- <<SEC Doc Draft 1029 short.doc>>
-
-(See attached file: SEC Doc Draft 1029 short.doc)
+After the day's confusion has settled down, I can't quite remember if you're 
+the one who called me on this deal. It's a short term west hourly deal and 
+there was some indication it should be with PPL Montana and not Montana 
+Power. Bill Williams, real time manager, told me they trade with Montana 
+Power all the time, so this trade should be good. I've changed the deal to no 
+confirm, and we're working with IT to get the deal entry settings to default 
+to no confirm for all real time deals (so hopefully this won't happen again). 
+Call me if you have any questions.

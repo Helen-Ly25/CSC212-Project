@@ -1,75 +1,97 @@
------Original Message-----
-	Vijay:
+==============================================================================
+==================
+This electronic message (email) and any attachments to it are subject to 
+copyright and are sent for the personal attention of the addressee. Although 
+you may be the named recipient, it may become apparent that this email and 
+its contents are not intended for you and an addressing error has been made. 
+This email may include information that is legally privileged and exempt from 
+disclosure. If you have received this email in error, please advise us 
+immediately and delete this email and any attachments from your computer 
+system.Rabobank International is the trading name of Co"peratieve Centrale 
+Raiffeisen-Boerenleenbank B.A. which is incorporated in the Netherlands. 
+Registered with the Registrar of Companies for England & Wales No. BR002630 
+and regulated by the SFA for the conduct of investment business in the UK.
 
-	I've been trying to call you for about an hour, but the circuits are
-all
-	busy.  Sometimes it's easier for NY to call out than for us to call
-NY.
-	I'll be in my office for about an hour before meetings.  Also, I am
-free
-	in the morning.  We'll need to recall exactly where we were at the
-	beginning of August.  Thanks.  Sara
+The presence of this footnote also confirms that this email has been 
+automatically checked by Rabobank International for the presence of computer 
+viruses prior to it being sent, however, no guarantee is given or implied 
+that this email is virus free upon delivery.
 
-	Sara Shackleton
-	Enron Wholesale Services
-	1400 Smith Street, EB3801a
-	Houston, TX  77002
-	Ph:  (713) 853-5620
-	Fax: (713) 646-3490
+I have not yet had a response from Argentine counsel.  I will speak with th=
+em=20
+again.  Sara
 
-This is for your information only and is not an offer to sell, or a solicitation of an offer to buy, the securities or instruments mentioned.  The information has been obtained or derived from sources believed by us to be reliable, but we do not represent that it is accurate or complete.  Any opinions or estimates contained in this information constitute our judgement as of this date and are subject to change without notice.  First Union Securities, Inc. (FUSI), or its affiliates may provide advice or may from time to time acquire, hold or sell a position in the securities mentioned herein.  FUSI is a
-subsidiary of Wachovia Corporation and is a member of the NYSE, NASD and SIPC.  FUSI is a separate and distinct entity from its affiliated banks and thrifts.
+Dear Sara,
 
-Marie:  Can you please refresh my memory? Sara
-
-Sara,
-
-I know we haven't spoken much this month about the goldman account, but are we nearly complete on the transfer to ECI from ENA?
-
-Thanks,
-
-Tom 
-
-Tom,
-
-Tanya:  Enron Corp. wants to transact with FTU.  I sent FTU a "blank" Paragraph 13 subject to ENA's credit review.  Can you give me a call about this one?  The FTU lawyer is calling me and already has comments to our draft Paragraph 13.  Thanks.  Sara
-
-Tanya:  FTU has asked to resume negotiations on the ISDA.  We originally sent our draft without a Paragraph 13 and FTU wants a Paragraph 13 (similar to the one FTU negotiated with ENA).  If you are agreeable to credit, can you please propose a credit worksheet?
-
-Thanks.  Sara
-
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
-
-FYI - this impacts EOL trades; didn't know if you were aware of these issues.
-
-I think it would be a good idea for us all to get together and discuss this isssue from a legal and credit perspective.
+ Unfortunately, we haven=01%t recieve your fax with the Municipal
+Schedule. Could you please be so kind to sent it to us again? Thank you vey
+much.
 
 Regards,
 
-Wendi LeBrocq
-3-3835
+Pablo Gayol
 
-Justin,
-
-Your solution appears to respond specifically to EOL related legal/credit issues.  However, isn't this only the tip of the iceberg?  What about non-EOL OTC trades conducted by ECTRIC traders with counterparties that want ENA as their counterparty.  From my time in London, it was always impressed upon me that there was a quagmire of additional tax and potential regulatory (SFA) issues.
-
-Please comment.
-
-Also, as a commercially efficient course of action, It has always seemed to me that we should attempt to "train" our couterparties to accept that ECTRIC is also a Enron Corp guaranteed sub (at least it was in the past, at their request) and somehow initially set up our contracts/ISDA to be inclusive of this vehicle.  Is this possible?  Otherwise, the permutations of various legal/credit/tax/regulatory hurdles for all manner of OTC trades becomes onerous.
-
-Bill--
-
-Russell
-
-My view would be to follow the novation route, i.e. 
-
-1.	C/P trades via EOL with ECTRIC
-2.	Each trade is novated from ECTRIC to ENA, and treated as concluded under ENA ISDA Master
-3.	ENA enters into back-to-back trade with ECTRIC
-
-This does mean that the C/P must initially accept the European EOL GTCs, though if we set up a mechanism whereby EOL trades are automatically novated to ENA and treated as concluded under the ENA ISDA Master, this effectively cancels out the EOL GTCs.
+>
+>
+> Hope you are well!  I had a wonderful vacation in L.A.  I never made it t=
+o
+> either the Norton Simon or the Getty; I'll just have to plan another trip
+> to the
+> west coast.
+>
+> In connection with your recent review of our standard ISDA Schedule,
+> Credit
+> Support Annex and legal opinion (the "Documents"), could you please advis=
+e
+> as
+> the whether additional provisions are required or advisable in any of the
+> Documents when our counterparty is an Argentine public utility,
+> municipality or
+> other type of regulated entity.  In the U.S., we use the ISDA
+> Multicurrency -
+> Cross Border boilerplate and incorporate most of the ISDA municipal
+> language and
+> some of our own into the Schedule for municipals and governmental
+> entities.
+> However, for public utilities which are general corporates (and not
+> governmentally owned), we take a different approach and incorporate
+> language
+> which might trigger an "Additional Termination Event" for "regulatory typ=
+e
+> developments" (e.g., orders issued by a public utility commission) which
+> would
+> cause or might cause our master agreement to become void or unenforceable
+> or
+> similar swap agreements to become void or unenforceable.  For example:
+>
+> "The filing of a motion, pleading, application or other similar action in
+> any
+> proceeding or action by Party B, a commission, regulatory agency or other
+> entity
+> having jurisdiction over Party B, in respect of Party B, or in respect of
+> any
+> other similarly situated entity organized under the laws of the state(s)
+> in
+> which Party B is located or regulated, to the effect that performance
+> under this
+> Agreement or one or more Transactions hereunder or similar agreements is
+> unlawful or that this Agreement or one or more Transactions hereunder or
+> similar
+> agreements are void or voidable."
+>
+> By fax, I will send you our Municipal Schedule.
+>
+> Please advise as to changes in both the (i) Schedule and (ii) legal
+> opinion for
+> both (a) public utilities (corporates, non-governmental) and governmental
+> entities (municipals, public agencies, governmental utilities, etc.).
+> Please
+> call if you have any questions.  Regards.  Sara
+>
+>
+>
+This message is confidential. It may also contain information that is
+privileged or otherwise legally exempt from disclosure. If you have
+received it by mistake please let us know by e-mail immediately and
+delete it from your system; should also not copy the message nor
+disclose its contents to anyone. Many thanks.

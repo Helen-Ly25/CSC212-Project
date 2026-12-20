@@ -1,75 +1,78 @@
-Hi Evie:
+OTMP           6800     425   33.9
+ STD  JUL01    6900     988   34.1    6910
+OTMC           8000     188   37.4
 
-Two quick things:
+OTMP           6800     462   33.6
+ STD  AUG01    7000    1105   33.9    6965
+OTMC           8200     209   36.4
 
-1) My understanding is that the PUC has denied the applications for
-rehearing.  There's a group that is fixing to take it to the court of
-appeals level--can't see any downside ( a) argument is that the PUC
-erred in its decisionmaking--no record, no facts, no evidence, etc., and
-that it needs to go back to the drawing board and get the process right
-before it suspends anything--and b) the heavy-lifting was already done
-getting the app. for rehrng prepared).  Seems like getting a chance to
-re-argue at the PUC has alot of positives.  Were you planning on doing
-anything?
+OTMP           6600     409   33.9
+ STD  SEP01    7000    1236   33.9    7040
+OTMC           8900     184   37.8
 
-2) I want to talk to Michael Alcantar about some interesting QF ideas,
-but wanted to check with you first.  Frankly, I'm ignorant as to whether
-that still occupies a big spot on his plate, if he represents the same
-folks, etc., and thought I'd check with you first.
+OTMP           6600     431   33.9
+ STD  OCT01    7100    1348   33.9    7110
+OTMC           8800     251   37.3
 
-Hope (all things considered) you're doing well.
+   S.C.S. Straddle Report for HU as of 3/19/2001
+                      Option         Future
+      Month  Strike     Set    Vol     Set
+OTMP           8400      97   42.6
+ STD  APR01    8700     467   42.7    8743
+OTMC           9200      84   44.3
 
-Best,
-Jeff
+   S.C.S. Straddle Report for NG as of 3/19/2001
+                      Option         Future
+      Month  Strike     Set    Vol     Set
+OTMP           4750      46   47.8
+ STD  APR01    5000     305   48.4    5035
+OTMC           5250      76   50.1
 
-Just let me know.
+OTMP           4600     122   48.1
+ STD  MAY01    5050     612   47.0    5062
+OTMC           5750      95   47.9
 
-Thanks, yes I would at some point.  I have a theory for avoidance of forward costs that I've been working on and quietly marketing.
+OTMP           4550     178   47.5
+ STD  JUN01    5100     802   46.3    5092
+OTMC           5950     147   48.0
 
-Thanks.  I think that's, well, a very aggressive view of how IOU debt
-and past and forward DWR costs are likely to be treated.  Be happy to
-discuss further if you like.
+OTMP           4500     219   47.2
+ STD  JUL01    5150     990   47.4    5132
+OTMC           6200     192   49.3
 
-Best,
-Jeff
+OTMP           4450     241   46.1
+ STD  AUG01    5150    1118   46.7    5152
+OTMC           6500     195   48.6
 
-Jeff:
+OTMP           4400     291   47.1
+ STD  SEP01    5150    1267   47.7    5132
+OTMC           6500     256   49.4
 
-1.	Yes, very likely.
+OTMP           4250     281   47.5
+ STD  OCT01    5150    1393   48.7    5137
+OTMC           6000     434   50.7
 
-2.	415.421.4143
+OTMP           4500     379   47.1
+ STD  NOV01    5250    1470   48.2    5257
+OTMC           7500     284   54.4
 
-3.	I've been faced with implementing DA deals this last week.  I've
-heard
-two marketers say that there will be no "exit fees" -- i.e., no
-responsibility for utility debt or past or forward DWR costs.  Is this a
-commonly held view (or fantasy) among marketers?
+OTMP           4500     388   47.0
+ STD  DEC01    5450    1661   48.4    5377
+OTMC           6750     451   50.8
 
-Evie
+ STD  SEP02    2700    2003   42.2    4519
 
-Thanks, Evie.
+ STD  DEC02    2950    2131   44.4    4730
 
-1) If someone writes a decent appeal, might you folks be interested in
-signing?
-2) Do you have Michael's # where I can reach him tomorrow.  Sorry for
-the bother.  And if you'd like to hear about what we're thinking about
-regarding QFs, be happy to share it with you as well.
+OTMP           2700     141   37.6
+ STD  MAR03    2750    1928   37.6    4459
+OTMC           4750     410   48.2
 
-Be safe,
-Jeff
+=0F:
 
-Hi Jeff:
-
-1.    Don't know at this point what if anything we'll do.  We haven't,
-as you undoubtedly seen, taken a lead on DA issues.  We do, however,
-have another case up our sleeve that would aid DA should it come to be.
-More when that develops.
-
-2.    Yes, Michael does QF work.  He typically works with the QFs who
-have contracts to sell power; I work more on the consumer side with the
-QFs who build primarily to self-serve.    (In other words, he looks more
-a power generation, I look more at end-user issues.)  Certainly feel
-free to call him.  He's in DC today at the RTO workshops, but I believe
-he'll be here tomorrow.
-
-Hope you're safe and well.
+Debbie:
+If you have availability for either session, please sign me up.  I was unsu=
+re=20
+I would be able to attend until now, hence the late notice.
+Thanks,
+John

@@ -1,74 +1,75 @@
-Enron's exposure to PG&E will not have any material effect on earnings or on 
-our financial condition.
+Can you please let Phil know that he should be testing deals in the enpower 
+test database not the actual system.  
 
-If pressed:  Any further comment would be speculative, as we have not yet 
-seen the filing.
+Thanks
 
-deadline is monday for the story.
+   Kate Symes @ ECT                03/09/2001 12:20 PM
 
-FYI.
-	Jeff Dasovich
-	Sent by: Jeff Dasovich
-	04/06/2001 01:50 PM
-		
-FYI, I've faxed PG&E's filing to Rick Shapiro.  If others don't have it and 
-want it, let me know and I'll fax it.  The filing's brief--about 10 
-pages--with more detail apparently to be filed.  It lists the top 20 
-creditors.  The only ENE listing in the filing is ENE Canada at $28M.  
+This was just a practice deal entered by Phil yesterday to test our new 
+version of deal entry. He zeroed out the volume, but neglected to kill the 
+deal or at least change it to no confirm. So this is NOT a good deal - I'm 
+killing it now.
 
-The other thing that Governor and his PUC could have done many months ago was 
-realign rates to more accurately reflect the real cost of power.  That 
-arguably was a key determinant driving PG&E to Bankruptcy.
+Thanks,
+Kate
 
-Jeff
+Evelyn Metoyer@ENRON
+03/09/2001 09:46 AM
+Kate can you ask Phil Platter is Dane Energy Corp the correct broker on this 
+deal?
 
-	Eric Thode
-	04/06/2001 01:37 PM
-		
-I have returned a call to Gary Gentile from the AP.  I gave him this 
-statement and refused further comments on other issues, which included 1) 
-"what is Enron's actual exposure?", 2) "what was Enron's opinion of Gov. 
-Davis' speech last night?", and 3) "was this PG&E's only option?"  I did 
-respond to one follow-up question, which was "what options were available 
-months ago?"  My answer included the following 1) demand side solutions, 2) 
-allowing long-term contracting for power supplies, and 3) expediting the 
-siting process for new supplies.
+Thanks
 
-Eric
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
 
-Karen Denne
-04/06/2001 01:17 PM
-It's unfortunate that the state's largest utility was forced to turn to the 
-courts for a resolution.  Solutions to the state's energy crisis have been 
-available for months that would have avoided this scenario, but Gov. Davis 
-and the Legislature lacked the bold leadership to take swift, decisive 
-action. 
+Kate
 
-Enron's exposure to PG&E will not have any material effect on earnings or on 
-our financial condition.
+   
+	
+	
 
-If pressed:  Any further comment would be speculative, as we have not yet 
-seen the filing.
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
 
-thoughts?
+Thanks!
 
-	JMB <JBennett@GMSSR.com>
-	09/27/2000 11:16 AM
-		 
-Jeff --
+okay - cool.
 
-Currently, having signed the confidentiality agreement in Phase II of the
-GRC, I am receiving, about every two weeks, a CD with an updated ,
-confidential version of their integrated rate model. I now have a collection
-of about 20 of theses things.  The decision was made last February to have
-me (as opposed to anyone at Enron) sign the confidentiality agreement and
-receive the model while we decided what we were going to do in the
-proceeding.  Now that we decided that we are not going to do anything, I was
-considering contacting the appropriate PG&E attorney and getting my name
-removed from the list to receive model updates and returning the ones I have
-gotten to date. I wanted to make sure this was okay with you before I
-proceeded.
+   
+	
+	
 
-Jeanne       
+Thanks!  Stewart had already called me this morning about this deal and had 
+someone in risk change the other two legs.  
 
-Great.  Thanks.
+   Kate Symes                03/09/2001 01:29 PM
+
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
+
+Kate
+
+   
+	
+	
+
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
+
+Thanks!
+
+Questions about this deal - 
+
+1. Should energy type be CAISO? 
+2. Should trade date be 3/7?
+3. Should confirmation status be "NO"?
+
+I believe the answer to all of these is yes, but I wanted to check before 
+changing anything. The confirms group is getting extra sensitive about deals 
+marked for confirmation, since they are now confirming all daily deals. Just 
+a reminder to double-check your default settings and your deals for the 
+confirmation status.
+
+Thanks,
+Kate

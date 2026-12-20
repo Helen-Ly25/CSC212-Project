@@ -1,74 +1,79 @@
-******************************************************************
-This email and any files transmitted with it from the ElPaso 
-Corporation are confidential and intended solely for the 
-use of the individual or entity to whom they are addressed. 
-If you have received this email in error please notify the 
-sender.
-******************************************************************
+I would modify this language to something like:
 
-Did I upset you?  I hope I didn't tell you anything you didn't already know.  
+Notice of Operational Changes.  Customer agrees to advise EESI at least two days (48 hours) in advance to the contacts listed in Schedule ____ by fax or e-mail of any event that may impact energy demand at any of its Accounts (e.g., equipment installations, outages, shutdowns, repairs, openings or closings, changes in operating hours) by an amount greater than either (i) ___ % of the Hourly Load for such Account during the same hour in the prior year or (ii) 0.5 MW of demand (each an "Operational Change").  If such Customer fails to notify EESI of an Operational Change, Customer will reimburse EESI for any Energy Imbalance Charges incurred by the Customer or EESI as a result of such Operational Change.  The mechanism for penalty calculation is specified in Schedule ____.
+Hope this helps.
 
-Alrighty then.  Hope you have a fantastic Thanksgiving, say Hi to Kim and 
-Danny for me.  I am assuming that Mark and Alicia will be there too?  I 
-guess I'll see you sometime next week.  Hear Heidi's getting the axe on 
-Monday. YIPPEE
+Mallik
 
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+Here is the master
+  
+
+<Embedded Picture (Device Independent Bitmap)>
+
+Chris and Murray,
+
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
+
+Jeff
+
+ 
+Jeff Richter                            503.464.3917 (w-pdx)
+
+One more item, is there anyway I could get this info from June forward instead of current day forward?
+Chris and Murray,
+
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
+
+Jeff
+
+ << File: Curves.xls >> 
+Jeff Richter                            503.464.3917 (w-pdx)
+
+It is now apparent that the Change Notification Process, in particular Material Changes in Consumption, is more convoluted than what first appeared. To that end I am proposing the following:
+
+1. A standing meeting to be held on Wednesdays at 2.00pm for the next 4 weeks to address the issues and formalize a Process Flow for each occurrence.
+2. Draft Process Flow Documents to be prepared in the interim and passed out ASAP to all relevant parties for comment.
+3. All comments/issued to be addressed through the Wednesday meeting.
+
+An invitation for the meeting will be sent out shortly. Your attendance at yesterday's meeting was instructive and appreciated. Let's all try and get a good solid system in place by mid-October.
+
+Also, a request for the attached questions to be sent out was proposed. Please review the questions and provide comments and/or add other issues you feel are not addressed. Please send your replies to all in the distribution list above. (I will be out of the country for 2 weeks and not have access to e-mail).
 
  
 
-This is a Gas Daily call deal.  The deal is still alive and underway.  The volumes have been taken to zero due to the fact that CSU has not called on any gas, lately.  Please get with Tyrell Harrison on the confirmation as this deal is still valid.
+Thank you for your participation.
 
-Thanks
-Paul 
+Martin
 
-Gentlemen,
+Jeff,
+	Thanks for the e-mail. One question, why is the PG&E curve lower in price going forward than the wholesale curve price.
 
-What's happening with the above deal ? The term is 11/01/01 - 03/31/02, I can see the volume has been changed to 0 - is this only temporarily or has this deal been killed ?
-We show this deal as Pending and I wanted to remind you that we have never confirmed this transaction. Please advise.
+Chris and Murray,
 
-Regards,
-Ellen
-713-345-4099
+Here is the embedded generation curve vs current day wholesale prices through March - 02.  We cannot break down what the generation cost is by primary, secondary, and transmission.  Hope this is helpful.
 
-Heidi,
+Jeff
 
-Here is my vacation schedule for the remainder of the year.  I should have 4 days to carry over once you take all these days into account.  Please tell me if this is correct.
+ << File: Curves.xls >> 
+Jeff Richter                            503.464.3917 (w-pdx)
 
-Vacation:
-	November 1st
-	December 26th - 28th
+Joshua,
 
-Thanks 
-Paul
+	I will not be able to attend this meeting. I will probably have some time open late this afternoon around 3:30.
 
-As you all understand the state of our trading condition, this email is to inform you of another two counter parties who have explained to me why they cannot do business with us at this time.  Dominion E & P and England Energy will no longer sell us gas, until they see clear direction and can accurately predict the outcome of the Dynergy/Enron merger.  They both wish us good luck and wanted to say this is strictly a business decision and that they would want to continue business once we get things resolved.  I'm sure you both are seeing this type of thing first hand.  
+									Chris
+Chris -
 
-I feel like I'm back in high school trying to date without a car.  They said it then like they say it now, "it's not you Paul, we just feel we would be better off if we found someone new." 
+Just a message to see if you have any time tomorrow at 10AM to meet with
+Todd Taylor.  He wants to get with us to discuss how our effort fits in with
+all the others going on.  Please let me know sometime this afternoon after
+you get in the office.  Thanks.
 
-Paul
-
-PS  I have signed the document and have Fed Ex'ed it back to Houston.
-
-test
-
-yes, completely crippled.  he had to leave his car and take a taxi!
-
-Treat as Proprietary.
-Expires After: 12/11/2001 00:00
-
-did your boy williams get crippled by that stuff.  I know Whitt was
-rendered useless.
-
-CJC
-
-The existing position with these guys is that we have been buying gas month to month.  1,500/d from England Energy, and 15,000/d from Dominion E&P.  I'll keep you posted on additional conversations.
-
-Paul, thanks for the note... do we have a position with these guys today either in the form of MTM or payables/receivables? 
-
-Like everyone else, the street continues to pick it's spots on new dealings with us but I wouldn't mind knowing what our existing exposures are to them.
-
-BT 
-
-As you all understand the state of our trading condition, this email is to inform you of another two counter parties who have explained to me why they cannot do business with us at this time.  Dominion E & P and England Energy will no longer sell us gas, until they see clear direction and can accurately predict the outcome of the Dynergy/Enron merger.  They both wish us good luck and wanted to say this is strictly a business decision and that they would want to continue business once we get things resolved.  I'm sure you both are seeing this type of thing first hand.
+> kpmg LLP  Information Risk Management
+Joshua P. Galv?n
+Senior Associate
+700 Louisiana, Ste. 3200
+Houston, Texas  77002
+713/319-2082 (wrk)
+713/256-8499 (mob)
+jgalvan@kpmg.com

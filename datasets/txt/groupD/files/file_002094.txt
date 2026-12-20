@@ -1,75 +1,74 @@
-5.  Human nature being what it is--I think that when there are choices
-   to be made as to whose work goes on the top of the pile--the Enron
-   assignment goes to the top more often than not.
+Many thanks,
 
-   You have built a great legal team.  All of your legal staff should be
-   proud of what they have built.
+Edmund.
 
-   Thanks for letting us come along for the ride.
+Does this affect only the "booking" of the transactions?  That is, from the 
+contract point of view the trade is still done today, and should be dated the 
+dy the trade was done, even though we may not get it into the bood until the 
+following day.  Sort of an internal vs. external issue.
 
-   Regards,
+   
 
-   Bill
+Do you have any issues with this?  (see below)
 
-   A. William Urquhart
-   Quinn Emanuel Urquhart Oliver & Hedges LLP
-   865 South Figueroa Street, 10th Floor
-   Los Angeles, CA  90017
-   Tel:  (213) 624-7707
-   Fax:  (213) 624-0643
-   E-Mail:  awu@quinnemanuel.com
-   Web:  http://www.quinnemanuel.com
+Thanks!
+Sheri
 
-Please format and print the attachment.  Thank you.
+I talked to each of you a couple of weeks ago, and this topic got pushed 
+aside due to some other pressing issues.  However, each of you agreed that a 
+standard cutoff time was acceptable for US gas, power and liquids products.  
 
- 
+The best option will be to agree to cutoff at 4pm each day (just to get an 
+idea of the numbers we were talking about, I looked at yesterday to determine 
+how many deals were traded after 4pm Houston time.  We had three US Gas 
+deals, and two Canadian Gas deals).  After 4pm, the bridges would 
+automatically roll new EOL deals to the next day.  However, for those deals 
+that do not bridge after 4pm, the various risk groups would need to remember 
+that these deals are the following day's business.  I am not sure how the 
+procedures in Risk would need to be modified for the trader's position 
+reports, as the official books would not include these late deals.  Can Risk 
+run supplemental reports to ensure that the desks have accurate positions 
+each morning?   
 
-FYI
+I would appreciate any comments that you may have, and regardless, please 
+re-confirm that a cutoff of 4pm works for each of your respective groups.
 
-The Approval status has changed on the following report:
+Sheri
+x36557
 
-Status last changed by:  Automated Administrator
-Expense Report Name: Dong Ting
-Report Total: $40.45
-Amount Due Employee: $40.45
-Amount Approved: $40.45
-Amount Paid: $0.00
-Approval Status: Pending
-Payment Status: Pending
+Mike - any potential problems with the DPR?
+Peggy - we discussed briefly a few weeks back...any thoughts?  
 
-To review this expense report, click on the following link for Concur Expense.
-http://nahou-wwxms01p
+There are still certain jurisdictions where we are not offering the product: 
+Germany and Canada come to mind.
 
-Please print the attachments. Thank you.
+David Forster
+02/25/2000 04:10 PM
+Mark,
 
-The attached report summarizes current significant legal activities of EWS Legal as of March 15, 2001.  This report does not attempt to list all transactions or include reference to on-going maintenance of completed transactions.
+I recall at one time, we were concerned that Credit Derivatives could be 
+considered to be insurance, and therefore we would come under certain 
+regulations. I assume this was resolved to our satisfaction?
 
-Please let me know if you have questions.
+Dave
 
-  
+Richard:
 
-Jim, thanks for the message.  Carrin and I look forward to seeing you there. Jim
-
-Frank Putman has invited a bunch of us to the ADL luncheon honoring you and Carrin.  Congratulations to both of you.  Look forward to seeing you there.
-
-SAVE THE DATE
-
-The Enron Advisory Council meeting is scheduled in Houston on April 10-11, 2001.  On Tuesday, April 10 a dinner meeting is scheduled at the Four Seasons in the Whitney Room (2nd Floor) beginning at 6:00 p.m.
-
-On Wednesday, April 11 the Advisory Council will meet from 8:00 a.m. - 4:00 p.m.  in the Enron Boardroom.   You will receive a detailed agenda prior to the meeting.
-
-Please let me know if you plan to attend.
+In the US we have changed our swap agreement forms to provide for arbitration 
+in order to avoid having to explain the intricacies of derivatives trading to 
+judges or, God forbid, juries.  In Canada we are continuing to submit to the 
+jurisdiction of Canadian courts (on the theory that there are no juries in 
+civil actions and arbitration is rarely used in Canadian contracts 
+generally).  As we are presently in the process of revising our UK swap 
+agreement forms, I guess it's time to revisit the issue as it applies to UK 
+agreements.  Currently we agree to UK law and the jurisdiction of UK courts 
+(where there are no juries in civil actions).  Should this continue to be our 
+policy or should we begin going for arbitration in the UK contracts also?  I 
+would ask Paul and Scott to let Richard and me know if arbitration is widely 
+enough used in UK agreements that we can get away with asking for it.
 
 Thanks,
 
-Vanessa
+Mark
 
-Is this meant to cover invoices from outside counsel?  If it is, please discuss the proposal with Rob Walls.  Thank you. Jim
-
-Just a reminder that we're looking for your input on the proposal outlined below.  Thanks!
-
-I'm out of the office, but am monitoring my e-mail.
-
-Regards,
-Elizabeth Linnell
-The Corp. design of the iBuyit system is well underway.  We appreciate your initial support of the system and would like to solicit your input on some system details that will be custom to the Corp. deployment and may be used eventually for other business units' standards.  Bob Butts has approved the following request limits for Corp. Accounting, and we need to get your "OK" as well for implementation.  Please call me at x33896 if you have any questions or would like to discuss this proposal.
+Bryan -

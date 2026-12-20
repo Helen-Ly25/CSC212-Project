@@ -1,74 +1,77 @@
-FYI - Darron Giron didn't officialize the West-NW-GDL book on Friday.  Please 
-re-emphasize the importance of not forgetting.  Also, Rahmann showed me a 
-control he has to catch books not officialized each night which looked like 
-an effective tool.  I wonder why he didn't see this book on Friday.
+Can you also include how much this information would cost?
 
-Mike
+Thanks in advance,
+Monika Causholli
+Enron Industrial Markets
+(713) 345 1510
 
-We have been tracking books that are not officialized on a daily basis.  This 
-list goes to Sally Beck and is reviewed at the end of each week by Rick Buy.  
-Rick has been vocal about taking corrective action if people forget to 
-officialize.   It is imperative that we take extra care to ensure that all 
-books are marked official each night before going home.  A control process 
-should be implemented immediately to absolutely avoid being on the list.  
+Vik,
 
-Please contact me if you have any questions (x-35242).
+How was Boston?
+
+I think you aske me where BEK prices are? The location is O://Industrial Markets/Fundamentals/Paper/Pulp/RISI Prices. You will find the price for the BEK delivered to US and delivered to Europe. 
+
+anything else I can do?
+Monika
+
+Hello Dequan,
+Can you tell me how recent this forecast is?
 
 Thanks,
-Mike 
+Monika Causholli
+Enson Industrial Markets
+(713) 345 1510
 
-Greg Couch
-10/13/2000 10:43 AM
-I would like each of your book admins using WeaponX to begin using the 
-following procedures at least once/week (if they aren't already).
+Hi Monika,
+    Please see the attached file for Northern Bleached Softwood 
+Kraft Pulp delivered to Japan.  Let me know if you have any 
+questions.
+    Best regards,
+    Dequan
 
-Open the database while holding down on the shift key.  This will open the 
-database, but prevent the main form from opening automatically.  Next, the 
-admin should go to Access menu selections and choose Tools/Database 
-Utilities/Compact Database.  After the database has completed compacting, you 
-can use the database as normal.
+Dequan He
+Economist, Asian Service
+Resource Information Systems, Inc.
+4 Alfred Circle
+Bedford  MA 01730
+Tel: (781)271-0030 ext. 34
+Fax: (781)271-0337
+Email: he@resourceinfo.com     
 
-Just a quick explanation:
+ 
 
-This is standard procedure for Access databases.  WeaponX imports and deletes 
-a lot of data on a daily basis.  When data is deleted, the space is not freed 
-up that was used by the data.  Therefore, as time goes by, the database size 
-grows and grows and needs to be periodically compacted.
+Attached is the market wrap up for this week. If you have any questions you can contact me.
 
-The Texas WeaponX file that I compacted reduced from 520 MB to 30 MB and one 
-for the west went from 400 MB to 12 MB.  You can see that we will save 
-several GB if everyone begins compacting the databases on a regular basis.
+Monika Causholli
+Enron Industrial Markets
+(713)345-1510
 
-Please note:  Even though this is standard Access procedure, I would 
-recommend that the book admin save a copy of their existing WeaponX file 
-prior to compacting for the first time.  Once the file is compacted and a 
-daily run has been successful, they can delete the backup file.  It is not 
-necessary for them to save a backup copy each time before compacting.  I am 
-only recommending it for the first compact.
+Ami,
 
-I don't anticipate any problems with this procedure.  As a matter of fact, 
-Crystal (East desk I believe) already compacts the database on a daily 
-basis.  In addition Ann (West desk) ran a test for me with no problems.
+I will be here on Monday but I believe that most of my day is taken with meetings. Can we possibly meet on Tuesday? Just call me at my extension 5-1510. 
 
-Please let me know if you have any questions.
+good luck at you new job,
+Monika
 
-Greg
+Hey Monika,
 
-this is painful.......
+I'm going to start working with Om Bhatia next Monday, and he thought it would be good if we met so I could talk to you about things I will be working on. Let me know when you have some free time!
 
- - ouch.mpeg
+Thanks,
 
->
->
+Ami Thakkar
+Analyst
+x53835
 
->
->
+This is great. Thanks for your help.
 
-Eric,
-Please follow up with Joe about how we arrived at the amounts on the 
-annuities.  Thanks.
-DG
-	
-	
+Monika Causholli
+Enron Industrial markets
+(713)345-1510
 
-Darron,
+Hi Monika,
+    Please see the attached file for Northern Bleached Softwood 
+Kraft Pulp delivered to Japan.  Let me know if you have any 
+questions.
+    Best regards,
+    Dequan

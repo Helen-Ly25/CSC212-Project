@@ -1,75 +1,76 @@
-- ROLO_1.mpeg
+Rolo
 
-edith-kelly@reliantenergy.com on 12/06/2000 12:28:00 PM
-Greeting My Sisters In Christ,
+Rolo-
 
-I was just touching basis with the both of you as frontliners to say that
-we are blessed and highly favored in the eyes of  God. On last night, the
-group participated in a three-way and it was a blessing and it was agreed
-on last night that we too would be participating in the fast on Wednesday
-as well.
+Are we going to transact with TGS by the end of the month?  Let me know what 
+the status is with TGS.
 
-We all agreed to do the fast with water only, because we know that there
-are different kinds of fast and I wasn't sure what others were doing, but
-my feeling is that whatever we do as a unit and as long as we are doing it
-to the Glory and Honor of God, then He honors what's in our hearts.
+Regards,
 
-I believe that this is only the beginning of change and that God is truly
-doing a new thing in the saints of God. The fast was a blessing for me on
-today. I got up this morning with a spirit of expectation, not knowing what
-to expect, but knowing that God was doing something powerful in the spirit
-realm.
+Pat
 
-I believe that as we continue to walk in unity, keep our focus, commit our
-work unto Him, that God will establish our thoughts and He will complete
-that which He has started in us....A good work.
+Susan-
 
-Be blessed :-)
-Edith
+Attached is the revised credit worksheet for TGS removing the CSA.  Given 
+that we will probably not have the ISDA executed by the time Argentina 
+transacts with TGS (by the end of the month), we will need to confirm the 
+deal including a Deemed ISDA per Sara's suggestions.
 
-Bonnie -
+I advised Argentina that we were making no other changes to our format other 
+than removing the CSA since this seems to be the major issue for TGS.  
+However, we may want to hold off on sending the 2nd draft until commercial 
+has a chance to advise TGS of our position.  I want to make sure that the CSA 
+is really the only hurdle for them before we send the revised draft down.  I 
+will advise when I have heard back from Argentina on their further 
+discussions with the counterparty regarding the ISDA.
 
-I have tried to send this to you at your general email address but it keeps 
-being returned to me so I'm trying this email address.
+Let's discuss if any questions.
 
-	Lola Willis @ ENRON
-	12/06/2000 10:38 AM
-	
- <<ROLO_1.mpeg>> Saving the last for the best or was that the best for last?
-Just wanted to see you smile...Peace!
+Regards,
 
- - ROLO_1.mpeg
+Pat
 
-Here is the new policy.
-Ben
-	
-	
+Rolo-
 
-Richard Causey
+We can agree to sign the Master ISDA without the CSA.  However, we will be 
+maintaining the BBB- MAC trigger, 3rd Party Event of Default at $15MM, and 
+the Change in Ownership provision.  I do not want to agree to any of their 
+changes other than removing the CSA.   
 
-11/07/2000 09:18 AM
-Sent by: Sharron Westbrook
-As mentioned in my previous memo regarding Cash Control Standards, approval 
-authorizations are critical to our cash control environment.  Corporate 
-Accounts Payable is actively pursuing a "Workflow" system to route invoice 
-images for approval and processing.  This workflow solution will not be 
-implemented until early 2001.  In the interim, an approval process will be 
-implemented by AP and Treasury to ensure invoices have proper approvals and 
-correct general ledger coding.  Effective Monday, November 20 the following 
-approval authorizations will be required for all invoices, payment requests 
-and wire transfer requests that are $1,000,000 or greater:
+Please call me in the morning concerning the 2,500 ton/month LPG transaction 
+regarding how we will want to confirm this deal.
 
-(A)  Those NOT approved by an underlying contract or RAC require two 
-approvals:  a Managing Director approval of the payment, and an Accounting 
-Director approval of the general ledger coding.  
+Regards,
 
-(B)  Those that ARE approved by an underlying contract or RAC require an 
-Accounting Director approval of the payment  and general ledger coding.
+Pat
 
-In both examples above, supporting documentation must be attached.  If not 
-attached, then the payment will not be processed.
+Ellen:
 
-To assist us with implementing this approval process, I'm requesting each of 
-you to accumulate signatures of the Managing Directors and Accounting 
-Directors in your business unit using the attached form.  Please forward this 
-information to Larry Dallman (JFR568) by Friday, November 10th.
+Do you want me to contact the lawyer?
+
+Sara Shackleton
+
+Anna:
+
+Do want to prepare the Exhibits A and B or shall I?  I would like to have the 
+doc executed today.  Also, please forward to me a copy of the final form of 
+guaranty which you agreed to with Clement Abrams.  Thanks.
+
+Sara Shackleton
+
+Tanya:
+
+We finally agreed on the guaranty form (the cap is $25 million) and are about 
+ready to execute the actual agreement.  I have one question:  in the ISDA 
+world, we use "cost of funds plus 1%" as the default interest rate.  The Bear 
+document provides:
+
+"...interest thereon at a rate equal to (A) in the case of purchases of 
+Foreign Securities, LIBOR, (B) in the case of purchases of any other 
+securities (or other amounts, if any, due to Lender hereunder), the Federal 
+Funds Rate or (C) such other rate as may be specified in Schedule B, in each 
+case as such rate fluctuates from day to day, from the date of such purchase 
+until the date of payment of such excess."
+
+What is your preference:  Bear's standard language or do you want to specify 
+another rate?

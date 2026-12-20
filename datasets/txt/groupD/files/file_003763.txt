@@ -1,74 +1,74 @@
-Dear Warriors,
+Any GCP adjustments will be highlighted in red.
 
-Mark Wilde has just published a great summary of industry downtimes.  Your teams might find it very helpful.  It may also be a good chance to see if our respective databases match Dr. Paper's records.
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-Thanks!
-Vikram
+ 
 
- << File: INDUSTRY DOWNTIME 10.31.01.pdf >> 
+Best Rgds.
 
-I am!
+Samuel x3-9890
+ENW_GCP
 
-Hello Warriors,
+Please see attached.
 
-Would you be interested in learning MS Excel shortcuts & tricks from the Excel guru, Eugenio?  If so, please email me & let me know what things you would like to learn.   If there is enough interest, we will reserve a room and have Eugenio teach an Excel  session next week.
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-Ayesha
+US Steel Hot Rolled Plate Phy
 
-Nyree,
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-I received this message and i don't know what it means. Can you help?
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-thank you,
-Monika
-Employee Name: Monika Causholli
-Report Name:   Monika Causholli
-Report Date:   10/25/01
-Report ID:     1CD662BAC8BB11D5B373
-Submitted On:  10/25/01
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
 
-You are only allowed 2 reports with receipts outstanding.  Your expense reports will not be paid until you meet this requirement.
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
 
-Great. thank you. 
-Monika
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
 
-Monika,
+STEPS FOR APPROVAL:
 
-All it is asking is for the receipts,  I already mailed the original receipts.  Let me know if you receive this message again.
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-Thank you,
-Nyree I. Chanaba
-713-345-4035
-EIM Fundamental Analysis
-
-Nyree,
-
-I received this message and i don't know what it means. Can you help?
-
-thank you,
-Monika
-Employee Name: Monika Causholli
-Report Name:   Monika Causholli
-Report Date:   10/25/01
-Report ID:     1CD662BAC8BB11D5B373
-Submitted On:  10/25/01
-
-You are only allowed 2 reports with receipts outstanding.  Your expense reports will not be paid until you meet this requirement.
-
-Karen,
-
-Attached is the market wrap for this week. 
-
-Monika 
-
-Thanks!
-
-Monika:
-
-Try calling Ron Heller 202-205-2596
-
-Milagros
-
-It's such a cool card. Thank you very much. 
-
-Monika
+Thanks Bill - appreciate your help!

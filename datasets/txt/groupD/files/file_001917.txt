@@ -1,76 +1,74 @@
-Vince -
+Shirley - is Vince around?
 
-Here is the information that I spoke with you about over the phone.
-
-Vasan Shanbhogue	$250,000	For 2001, set by Corp, would use about the same number
-Paul Issler		$37,500		Up to $95,000 based on this year's market data
-
-Thanks for your help!
-
-Amy
-
-Hi Vince, 
- 
-There has certainly been a lot of  "water over the dam"  since we first discussed your serving as a member of  the MSCF Advisory Board last fall.  Obviously, you were unable to join us  last month in New York, but I never did hear from you or your office whether  your absence was due to a last-minute schedule conflict or whether you no longer  desired to be a part of the Advisory Board.  
- 
-Might I hear from you regarding your  interest going forward?  
- 
-Rick
- 
-Richard L. Bryant
-Director,  Computational Finance Program
-Graduate School of Industrial  Administration
-Carnegie Mellon University
-Pittsburgh, PA 15213
-Tel:  (412) 268-4592
-Fax (412) 268-6837http://student.gsia.cmu.edu/mscf  
-
-During the course of their investigation, Special Agents from the Federal Bureau of Investigation will be taking documents they believe may be important for their investigation from employees' offices.  The FBI has agreed to return copies of such documents. 
-
-In addition, should you have an immediate need for a document requested by the FBI, please make a copy of the specific document and give the original to the FBI. Thank you for your cooperation.
-
-Matt,
-
-I am sending you as promised the PowerPoint presentations about different units
-of the Research Group. As you know, the current plan is to transfer 4 meteorologists from
-my group and 2 pure quants to the new company. I have no commitments from the pure
-quant side at this point, so I cannot give you any specific names.
-
-Vince Kaminski
-
-     
-
-Therese,
-
-Thank you for always remembering to keep us in the loop! We really appreciate it
-
-spc
-
-Joe
-Just a little note....
-Since the Research Group will be gone on Jan. 31, 2002, I want to make sure that you know that the Research Group Laptop (asset tag # 990860) that was returned to me will managed by Kevin Moore as of today 1/24/02.  Kevin will be the only remaining employee from this group.  If there is anymore information needed pertaining to this please feel free to contact me at x35245.
-
-Thanks, Joe.
-
-Therese
-
-Theresa,
-
-I returned the laptop labelled 'Research' to the cubicle right outside of 1968.  I was told that the person who sits there is not in today, so I wanted to let you know what has been done with it.
-
-Joe Langston
-x58883
-
-Hi Steve,
-Kindly let me know the person to work on the research library transfer.
 Thanks,
-Karthik.
+Steve
+Steven Leppard
+11/12/2000 09:59
+Hi Vince
 
-Jim,
+James New from London Risk Mgt has asked me to sign off the computations in 
+EnergyDesk.com for use in Oslo office's new system.  I'm a little 
+uncomfortable with this since:
+1. Sign off of models is something that I've been brought up to consider to 
+be the domain of RAC.  They disagree in part (see below), which leads me to...
+2. London Research is not the "owner" of Exotica, and we don't necessarily 
+have the time/resource/expertise to audit Houston Research's code.  Indeed, 
+can Research group sign off their own efforts?  By definition the originating 
+group for a piece of code thinks it's OK, or they wouldn't have written it 
+that way.
+3. I'm concerned about Research group code being sold to external clients 
+without Research involvement.  (I received a query a couple of weeks ago from 
+an EnergyDesk.com guy, Jan Lillehammer, who said he was planning to sell our 
+VaR system, and asked if he could have a copy!)
 
-No problem
+I've tried to emphasise that we support Exotica for internal purposes only, 
+and that our entire setup presupposes the presence of resident quants on the 
+trading floor to support the tools that Research write.
 
-Vince
+Your advice/guidance would be appreciated.
 
-P.S. Karthik, please contact immediately Steve Stock
-regarding the person to work with on this assignment.
+All the best,
+Steve
+
+	
+	                           
+	
+
+James
+
+I called and left a voicemail but I thought for the benefit of the CC's on 
+this, my view is that RAC have never been required to sign off on valuation 
+methods. The standard models used at Enron, like SPRDOPT and other routines 
+in Exotica.xls are written by Research and therefore I have always assumed 
+endorsed by Research. Having said that I do believe firmly that all RAC - MRM 
+folks should have a deep understanding of the way products are valued and be 
+able to assess and challenge a method. 
+
+I am also happy to provide assistance in the process of designing a method 
+but I wouldn't want either of us to feel that RAC are in the way of progress 
+by being embedded in a project plan. 
+
+In this instance, given the appropriate documentation, I would imagine the 
+time taken to assess the EnergyDesk methodology would be very short - what do 
+you have that I could look at ?
+
+DP
+
+James New@ECT
+12/08/2000 12:38 PM
+I would like to try to clear up a few things regarding the proposed 
+implementation of EnergyDesk into Oslo. 
+
+I thought that it was a requirement that all valuation engines (and any 
+future changes to the valuation code) are required to be signed off by 
+research and RAC before they can be used to value the firm's positions. If 
+this is true then this is all I am looking to get onto the project plan the 
+time estimates you need to complete your review process. If there is no 
+requirement for RAC or research to sign off new or changed valuation engines 
+then I will trouble you no further.
+
+Thanks James
+
+Stinson,
+
+Can we confirm it?

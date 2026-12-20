@@ -1,74 +1,87 @@
-WHO=01,S KILLING ERICSSON?? ITS OWNERS=20
-Shareholders have no say under its ownership system=20
-By Stanley Reed in London, with Ariane Sains in Stockholm=20
+- Client Access Agreement.pdf
+ - generic e-trading ver3.sch.pdf
+ - authorized user annex to Schedule A-ETS.pdf
 
-Sweden=01,s Ericsson has just two main owners, the Wallenberg family and a =
-group=20
-of holding companies and a fund connected to Handelsbanken, a Stockholm ban=
-k,=20
-maintaining an iron grip with a minimal amount of capital.? They do so by=
-=20
-holding Ericsson A shares, which have 1,000 votes more than the B shares of=
-=20
-which foreign shareholders have a majority.?? Now that Ericsson is struggli=
-ng=20
-in global markets, a quick turnaround is needed.? The current two-tier stoc=
-k=20
-system should be reviewed.=20
-?=20
+Tom:
 
-THE BANK OF JAPAN=01,S REAL MESSAGE: REFORM NOW=20
-Commentary by Brian Bremner in Tokyo=20
+I'm trying to finalize the ISDA Master Agreement with these guys.  We have 
+one issue:
 
-On Mar. 19, Bank of Japan Governor Masaru Hayami appeared to abruptly rever=
-se=20
-course by announcing measures that will effectively drive the overnight cal=
-l=20
-rate back down to zero and pump up the money supply to push the consumer=20
-price index up. Markets are now abuzz with speculation that Japan will=20
-deliberately ramp up inflation past 3%, and that Hayami is a convert to the=
-=20
-cause of fast reflation. But Hayami has not given up on the other part of h=
-is=20
-agenda: to press for real restructuring inside the banks and corporations. =
-So=20
-Hayami is signaling that he will ease up on his hard-money ways in exchange=
-=20
-for some real action by the banks: =01&While we are doing our part, we hope=
- the=20
-government and the financial system will do what=01,s necessary on their si=
-de,=018=20
-says Deputy BOJ Governor Yutaka Yamaguchi in an interview with BusinessWeek=
-.=20
-?=20
+If there is a long-term market disruption event (i.e. over 3 days), and we 
+have no fallback price, then we negotiate a price and ENA would normally 
+obtain 2 quotes and average them.  Our position is that we prefer to obtain 
+the quotes because if a disruption were to occur, we would obtain quotes for 
+hundreds of deals in the same manner (because our agreements will all have 
+the same provisions) and it is possible that 4 quotes may not be available.
 
-RUMBLE OVER TOKYO=20
-As Airbus aggressively pitches its superjumbo, Boeing moves to protect its=
-=20
-turf=20
-By Stanley Holmes in Seattle, with? Chester Dawson in Tokyo and Carol Matla=
-ck=20
-in Paris=20
+NYSEG would like for each of ENA and NYSEG to obtain 2 quotes and then 
+average the 4 quotes.
 
-For nearly 50 years, Boeing and Japanese airlines JAL, All Nippon, and Japa=
-n=20
-Air System have had a fruitful business relationship, thanks in part to the=
-=20
-aircraft maker=01,s deference to Japanese customs. Boeing=01,s planes now a=
-ccount=20
-for 84% of Japan=01,s commercial fleets, the world=01,s third-largest natio=
-nal air=20
-market after the U.S. and China. From 1970 to 1998, jal alone spent $14.4=
-=20
-billion on those planes. But that lead is now under fierce attack from Boei=
-ng=01,
-s archrival, Airbus Industrie. Japan has become the key battleground as the=
-=20
-European aircraft consortium seeks to launch its superjumbo A380 jet, which=
-=20
-can hold 555 to 800 passengers. The Airbus offensive will force Boeing, whi=
-ch=20
-recently announced it will move its headquarters out of Seattle as part of =
-a=20
-major corporate overhaul, to fight like never before.=20
-?=20
+Are you agreeable to this?
+
+Sara
+
+Sara Shackleton
+
+Below is a document containing "General Terms and Conditions" which is ALWAYS 
+attached to a financial confirmation when the parties have no executed master 
+agreement.  If Ed, Tracy or someone in credit needs to add credit to the 
+transaction, then we ALSO attach an Annex B (counterparty specific credit 
+provisions),  Annex B-1(collateral and exposure provisions) and a letter of 
+credit format. 
+
+I am only attaching the General Terms and Conditions.
+
+Let me know if you still want to see the ISDA Master Agreement (preprinted 
+boilerplate consisting of an agreement and Credit Support Annex which I 
+cannot email) together with a sample Schedule and Paragraph 13 to the Credit 
+Support Annex (which are the two "customized" pieces negotiated by legal) .
+
+Thanks.  Sara
+
+Sara Shackleton
+
+Kaye:  I'm having trouble printing the attached.  Thanks.
+
+Sara Shackleton
+	Taffy Milligan
+	01/03/2001 06:32 PM
+		 
+Happy New Year!
+
+Please advise of any revisions and any forthcoming (Jan-Mar) "out-of-office" 
+days.  
+
+Taffy
+
+Tana:  Mike E. Kelly (mid market power) would like access to the database.  
+Would you please request?  
+Maybe some of the other power traders are interested.
+Thanks.  Sara
+
+Sara Shackleton
+
+Vivian:  I have not received the copy of our executed electronic trading 
+agreement.  Please let me know if there is a problem.  Thanks.  Sara
+
+Sara Shackleton
+	Sara Shackleton
+	01/04/2001 08:41 AM
+		
+Sara Shackleton
+	"Siao, Vivian" <vivian.siao@gs.com>
+	01/03/2001 04:59 PM
+		 
+The Goldman Sachs Client Access Agreement (the "Agreement") and/or Schedule
+A -- Electronic Trading Services ("Schedule A") are attached for your review
+and signature. The Agreement and Schedule A are required for each legal
+entity whose trading personnel are enabled to access Goldman Sachs'
+electronic systems.  The documents must be signed by an authorized signatory
+of the legal entity(ies) that employs each enabled person. The list of
+persons within your organization that have been enabled to access Goldman
+Sachs electronic systems and their associated legal entity(ies) are listed
+below.  If the Legal Entity name is incorrect, please indicate the
+appropriate name for purposes of this Agreement and Schedule A.  Please list
+all enabled users and their corresponding legal entity on Schedule A-ETS
+Authorized Users.  You may add additional users or delete ones that are
+currently enabled.

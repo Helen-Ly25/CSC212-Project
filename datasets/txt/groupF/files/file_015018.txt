@@ -1,0 +1,81 @@
+Mat
+
+Shouldn't be a problem.  I'll get it done.
+
+Do you have a problem doing this?  We would just change the description  at  Socal KRS to inlcude this point.
+Janie
+
+As we discussed, we would like you to consider adding the OXY point for Elk
+Hills deliveries into SOCAL at the Gosford intertie to the "NGI Socal/PG&E
+KRS" physical point. If you look on SOCAL's System Operations report our
+deliveries are listed as "Elk Hills - Gosford Intertie". Our flows on this
+pipeline typically range from 80MM to 165MM/day.
+
+Our gas from  this point interconnects with the PG&E Kern River station gas
+that then is delivered through Wheeler Ridge into SOCAL.
+
+Separately we would also be very interested in an SOCAL In state Production
+point on Enron OnLine.
+
+Pat Mulhern
+
+Chris,
+
+The last I left it with Chris and Dave W. was that I was going to compile a list of exactly what data we needed and I will include all the items you indicated.  I do have time this week, but not much because it's bid week.
+
+Mat
+
+Jason (et al):
+
+We are approaching somewhat of a slow-down in active harvesting development, and therefore it is a prime opportunity to begin hashing out what is required to gather the West Power load data you have previously mentioned.  We should get together personally to better organize this initiative, but some things to "prime the pump" are:
+
+1)  What are the requisite sites involved?  (URLs, etc)
+2)  What is the frequency of "jobs"?  (how often do we scrape the data; once a day, x number of time a day, etc).
+3)  What is the nature of the data we are scraping?  (this will help us to determine if we already have a database schema that this will fit into, or if we need to extend/develop one)
+
+These are just some topics to get us started...you may have already answered some/all of these previously, but I feel they deserve mentioning again, if for no other reason than to make sure we are all on the same page moving forward.
+
+Please reply with your availability over the next few days (as well as anyone else you feel should be involved in this effort), and I will have Amanda schedule a meeting/room for us to get this started.
+
+Thanks,
+Chris
+
+Jody,
+
+I have not confirmed that these are the correct values, but this should get you started.  These are based on Socal's published long-term storage tariff.  I cannot confirm whether Socal has capacity at these rates available to sell.  Keep in mind I don't think the LNG project would incur the entire cost of the storage, as ENA could extract additional value from optimizing its operation.  It appears the cost is quite sensitive to the winter withdrawal rights, which I do not see any way around unless we can unload more of the cargo directly into the system and bypass the storage facility during the winter.  Please do not hesitate to call with any questions.
+
+Mat
+
+ 
+
+Yan,
+
+As discussed, it is acceptable to rerun the cube at 6:30 am.  After the the refresh, the following West reports should be generated:  #25 CIG_WIC (daily), #40 Rockies Production (daily), and #9 Socal (daily, historical, merge).  Also, please generate the west flow summary report at 6:15 am.  In addition, #22 West_2 (daily and historical) and #38 West_3 (daily and historical) which run before the 2nd cube refresh should be among the first report run after the 1st cube run because they will be the first reports accessed in the morning by Patti (roughly 5:30am).  Let me know if you have any questions.
+
+Mat
+
+Chris,
+
+I stumbled across a few problems with CIG/WIC.  First, location 2776 for pipeline has historicals loaded with flow type "D" yet new data is scraped with flow type "T".  Let's change all D's to T's.  Where dates overlap (key violations), just leave the existing Ts and scrap the Ds.  Second, please move the usage data for 279577 with pipeline number 6 to the same DRN with pipeline number 43 and delete the location under pipeline 6, as this is a manually entered point.  Let me know if you have any questions.  Thanks.
+
+Mat
+
+Chris,
+
+I think we need a new pipeline for El Paso Manual Entry.  We need to enter linepack once a day.  Let's call the DRN LinePack and populate with flow type S.  Thanks.
+
+Mat
+
+Chris,
+
+More changes............
+
+For DRN 34585, please change the utilization value in the usage table for 4/23/01 to zero.  Then change the DRN on all of the usage data for 34585 to 34584 and delete location 34585.  In addition, please make the following utilization value changes to the usage data for DRN 34584:
+
+4/2/01		28954
+4/3/01		31401
+4/4/01		31401
+4/5/01		38490
+4/6/01		23116
+4/7/01		28674
+4/8/01		31311

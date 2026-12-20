@@ -1,75 +1,75 @@
-Microsoft has issued a third version of a patch intended to
-plug a security hole that could allow hackers access to
-mailboxes on Exchange Server Versions 5.5 and 2000. The second
-patch contained outdated files, Microsoft said in an updated
-security bulletin issued Wednesday.
-http://www.nwfusion.com/news/2001/0614exchangehole.html
-IDG News Service, 06/14/01
+I am flying to Houston tonight and wondered if it would fit one or both of
+your schedules to get together this coming Tuesday sometime for 1/2 hour or
+so.  I really want to reinitiate the conversations MarketPoint was having
+with John Goodpasture and you, and he said either or both of you were the
+right people to continue after his responsibility shift.  John was quite
+positive about the idea of Enron acquiring MarketPoint NARG through license,
+and he implied that one or both of you would be carrying the ball in that
+direction after he handed it to you.
 
-For a third try at getting the correct patch, click to:
-http://www.microsoft.com/technet/security/bulletin/MS01-030.asp
+Would this coming Tuesday morning at 930 am be a good time for you guys?  If
+so, please give me an email shout at the above address or leave a message on
+my voicemail at (650)218-3069.  I think you will be truly impressed with the
+scope and progress we have been able to make with both the short run NARG
+and the long run NARG in which you were interested (not to mention our power
+model).  The progress is noticeable since you saw it.  Both long and short
+term NARG are having quite an impact on a number of gas decisions at the
+moment ranging from Venezuelan LNG, North American LNG import terminals and
+term, gas basis calculations, trading support, power plant development,
+gas-to-power price spreads in key markets, veracity of heat rate trades,
+bank financings, storage field evaluation, and which new pipelines we can
+expect to see enter and which are dogs.
 
-* HP warns of potential DoS vulnerability in kmmodreg
+I really hope we can fit it in and get our discussions moving in a mutually
+productive direction again.  I think NARG can help you become even more
+successful, and I look forward to working with you.
 
-Hewlett-Packard is warning its HP-UX operating system users of
-a potential denial-of-service vulnerability in the kmmodreg
-command, which is executed each time the system is booted. The
-problem with the package also could be used to increase
-privileges on the affected system. HP-UX users can download a
-patch for the kmmodreg problem by logging on to HP's IT
-Resource Center at:
-http://itrc.hp.com
+We have a new office address and new phone number as well.  (We move in May
+1.)
 
-* Xinetd patch released by Linux OS vendors
+Altos Management Partners
+95 Main Street, Suite 10
+Los Altos, CA  94022
+(650)948-8830 voice
+(650)948-8850 FAX
+(650)218-3069 Cellular
 
-Many Linux vendors have released a patch for the xinetd package
-that fixes a flaw in the way the application deals with TCP
-WAIT commands. The problem prevents the linuxconf-web
-application from working properly. Another flaw in the xinetd
-package creates world-writeable files that can be used in a
-symlink attack. Linux-Mandrake users can download the new patch
-from:
-http://www.linux-mandrake.com/en/ftp.php3
+Give the phones a week or so to get "debugged" and then switch over.
 
-Red Hat users can get more information and links to patches
-from:
-http://www.redhat.com/support/errata/RHSA-2001-075.html
+Dale
 
-Immunix OS 7.0-beta and 7.0 users can get the appropriate patch
-from:
-http://download.immunix.org/ImmunixOS/7.0/updates/RPMS/xinetd-2.1.8.9pre15-2
+<Embedded Picture (Device Independent Bitmap)>
 
-_imnx.i386.rpm
+Please, put on my schedule.
 
-* Linux-Mandrake patches tcpdump
+Vince
 
-Linux-Mandrake has issued a patch for its tcpdump package that
-fixes a potential buffer overflow vulnerability. The flaw could
-be used in a remote attack on the tcpdump process. This patch
-also fixes a previous vulnerability that could allow a remote
-user to run arbitrary code on the affected system without root
-privileges. The new patch can be downloaded from:
-http://www.linux-mandrake.com/en/ftp.php3
+Anita DuPont@ENRON
+05/01/2001 12:51 PM
+The next Transmission Roundtable will be on Wednesday, May 9, 2001, from 11:30 AM to 1:00 PM in EB 49C1.  Please notify me if you CANNOT attend.  I will send another email soon with the menu we will be serving.  Thanks.  Anita
 
-* Linux-Mandrake fixes imap flaw
+Shirley Crenshaw
+05/01/2001 10:20 AM
+FYI!
 
-According to an alert from Linux-Mandrake, several flaws have
-been found in the UW-IMAP package that could allow an
-authenticated user to gain greater shell command access. This
-is particularly problematic for e-mail systems that do not
-normally provide shell access. Patches can be downloaded from:
-http://www.linux-mandrake.com/en/ftp.php3
+ <<US Power Outlook 2001.pdf>>  <<US Power Outlook 2001- Appendix B.pdf>>
+<<US Power Outlook 2001- Appendix C.pdf>>  <<US Power Outlook 2001- Appendix
+D.pdf>>  <<US Power Outlook 2001- Appendix E.pdf>>  <<US Power Outlook 2001-
+Appendix F.pdf>>  <<US Power Outlook 2001- Appendix G.pdf>>
 
-* Conectiva patches exim
+ - US Power Outlook 2001.pdf 
+ - US Power Outlook 2001- Appendix B.pdf 
+ - US Power Outlook 2001- Appendix C.pdf 
+ - US Power Outlook 2001- Appendix D.pdf 
+ - US Power Outlook 2001- Appendix E.pdf 
+ - US Power Outlook 2001- Appendix F.pdf 
+ - US Power Outlook 2001- Appendix G.pdf 
 
-A printf vulnerability exists in exim, a mail transfer utility.
-The flaw in the code deals with the way exim check e-mail
-headers without protecting against a printf format attack.
-Conectiva users can download the appropriate patch from:
-ftp://atualizacoes.conectiva.com.br/6.0/SRPMS/exim-3.16-4U60_1cl.src.rpm
-ftp://atualizacoes.conectiva.com.br/6.0/RPMS/exim-3.16-4U60_1cl.i386.rpm
-ftp://atualizacoes.conectiva.com.br/6.0/RPMS/exim-doc-3.16-4U60_1cl.i386.rpm
+Molly,
 
-ftp://atualizacoes.conectiva.com.br/6.0/RPMS/exim-mon-3.16-4U60_1cl.i386.rpm
+Kim Watson would like us to bring Jacob for another interview.
+We can do it later this week.
 
-* Red Hat issues patch for ispell
+Vince
+
+Vince

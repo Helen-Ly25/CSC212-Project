@@ -1,79 +1,76 @@
-IronMail, a new product from Cipher Trust, is designed to help
-address this problem. It complements a traditional firewall
-while providing intrusion detection specifically for mail
-systems. The 1- or 2 rack-unit appliance scans all incoming
-mail for viruses, spam and other hacker threats such as buffer
-overflow and denial-of-service flood attacks. In the case of
-unusually long buffers, IronMail truncates the string before
-passing the message off to the mail server, preventing an
-overflow and crash on the server.
+>
+ >
 
-Also, IronMail can proxy HTTP, IMAP, SMTP and POP, as well as
-their secure equivalents. Administrators can set up mail
-policies on the server, such as adding a "This e-mail is
-company confidential" footer to all outgoing messages or
-requiring encryption for messages sent to certain domains.
+Please be advised that a conference call has been scheduled for TODAY 
+(Tuesday, October 24, 2000) at 5:00 p.m. central time regarding the 
+above-referenced matter.  The dial in number is 1-800-998-2462; pincode:  
+4718933
 
-IronMail operates on a Pentium-based appliance running an
-optimized version of the FreeBSD operating system. The 1U unit
-sells for $17,500 and the 2U unit for $27,500. Spam and
-antivirus filtering is sold separately on a per-user basis.
+Thanks.
 
-For more, go to:
-http://www.ciphertrust.com/ironmail/index.htm
+Richard
 
-Today's bug patches and security alert:
+We were experiencing difficulties earlier with the number.  Please try it 
+again.
 
-* More wu-ftpd patches available
+The dial-in number is 1-800-998-2462.  The pincode is 4718933
 
-As we mentioned in our last newsletter, Core Security
-Technologies has discovered a problem in the wu-ftpd server
-used by many Linux and Unix vendors. The vulnerability could be
-exploited by a remote user to execute arbitrary code with root
-privileges. For more, go to:
+	"Fergus, Gary S." <GFergus@brobeck.com>
+	10/24/2000 04:45 PM
+		 
+PRIVILEGED AND CONFIDENTIAL
+ATTORNEY CLIENT PRIVILEGE
 
-Debian:
-http://www.debian.org/security/
-(The alert/patches should be posted shortly.)
+Richard,
 
-Linux-Mandrake:
-http://nww1.com/go/linuxm.html
+ After today's discussion here are our brainstorming ideas on
+options:
 
-Caldera Open UNIX and UnixWare 7:
-http://nww1.com/go/caldera.html
+1.   WAIT FOR A BETTER PROTECTIVE ORDER
+ Ask Harvey Morris where they are on fixing the protective order that
+is being litigated by others.  If the protective order has not  changed,
+then unilaterally postpone production until it is.  Pro: Better protection
+and more time; Con: Even with a more stringent
+ protective order Enron still questions whether the PUC is entitled
+to financial performance data.  Thus, this option does not fully
+disclose all of Enron's positions and the company may be accused later of
+simply engaging in delaying tactics.  Under this option  we file our
+formal objections as well.
 
-Conectiva (this is an additional update):
-http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000443
+2. TURN OVER THE TRANSACTION DATA AS IS
+ Continue on our present course of turning over transaction data for
+electricity that was delivered.  Pro: PUC will get the data  anyway
+either through FERC, unfair competition, antitrust or price gouging
+litigation.  By turning over the data that will show  profits, PUC might
+slow down investigation there as opposed to interrupting the business by
+seeking to depose witnesses etc.  Con:  This would be waiving the
+legitimate question that Enron has as to the PUC's ability to discovery this
+information through a  subpoena.  There is also a question of how
+confidential this data would be given the current political agenda.  It
+might also serve  to whet the appetite of the PUC for more Enron
+information and discovery.   This option would also provide confidential
+proprietary information to the PUC about how Enron gets its competitive
+advantage.
 
-Immunix (another updated release):
-http://download.immunix.org/ImmunixOS/7.0/updates/IMNX-2001-70-036-02
+3. TURN OVER DATA FOR OUTSIDE OF CALIFORNIA AND LET PUC GET REST OF
+DATA FROM ISO AND PX.
+ We have told the PUC we do not want to duplicate the efforts of ISO
+and PX so the way to relieve the burden on us is to give  only missing
+data. PRO:  It would be easier and quicker to just give the outside of
+California data and would sidestep for the
+ moment the ongoing jurisdictional question.  Con:  Without Enron
+cost data for the California ISO and PX transactions, the PUC
+ would not be able to arrive at what they want -- a profit and loss
+picture.  We would have a hard time representing to the PUC that  the
+combination of the PUC data and the Enron data would be all that they need
+to calculate the answers to Request Nos. 7-10.
 
-CERT advisory:
-http://www.cert.org/advisories/CA-2001-33.html
-
-* Linux-Mandrake patches postfix
-
-A patch is now available for another vulnerability we reported
-last week: Postfix, a simple mail transfer agent, contains a
-flaw in the way it handles its log files. This could be
-exploited to cause a denial-of-service attack against the
-affected system. Linux-Mandrake users can download the
-appropriate patch from:
-
-http://www.linux-mandrake.com/en/security/2001/MDKSA-2001-089.php3
-
-* Red Hat updates gdb
-
-Red Hat has released an updated version of the gdb package to
-fix a number of bugs reported in previous releases. The new
-version can be downloaded from:
-http://www.redhat.com/support/errata/RHBA-2001-159.html
-
-* New OpenSSH packages from Red Hat
-
-Red Hat has released updated OpenSSH packages. According to the
-company, these updates fix a bug in the packages' handling of
-restricted keys that could have allowed users to bypass command
-restrictions by using subsystems. They also fix a subtle bug
-that might have aided a passive analysis attack.
-http://www.redhat.com/support/errata/RHSA-2001-154.html
+4. TURN OVER EVERYTHING BUT PRICE
+ This option would simple omit the price data.  Pro:  It would not
+reveal the profit and loss information.  Con:  It would not reveal the
+profit and loss information.  In other words, the PUC is clear that this is
+what they are after.  By giving them everything else, we
+ would in effect be telling them we will not turn over profit and
+loss.  Moreover, by piecing some of it together with the ISO and PX
+data, the PUC might be able to put together a revenue picture which will be
+quite large, but just not the cost or expense side.

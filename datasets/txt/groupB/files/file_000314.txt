@@ -1,82 +1,74 @@
-Chris is researching a drawing number so that we have them committed to a 
-certain specification.
+(1)  Do you have credit derivative research that may be applicable for credit 
+derivative transactions (including your online "bankruptcy swap") in the US?  
+I am sure that you've already explored the "insurance" issue and I don't want 
+to duplicate reasearch, if possible.
+(2)  What forms have you devised?  Are they online?   Should I just grab a 
+password?
+(3)  Are the enroncredit.com traders in the UK required by the SFA to take an 
+SFA exam (I'm guessing it's a broker or securities exam)?  Is trading in 
+credit derivatives regulated, or regulated differently than other types of 
+derivatives?  I am trying to determine whether Moazzam needs to take the 
+Series 7 here in the US; our traders taking that exam must be dealing in 
+"securites" for that exam to be necessary.
+(4)  Where is enroncredit.com headed?
 
-I've added the concept of a date certain for the delivery.  I'm referring to 
-these as "Equipment" and part of the "Units" so it is clear that the 
-warranties apply.
+I would very much appreciate your [PROMPT] reply.  Sara
 
-Is there any change to the sound guaranty level (or other guarantees) for the 
-units utilizing these stacks?
+Joann Dobson
 
-Kay
+212/469-2577
 
-Kay:
-
-Attached is Change Order #2 which has the changes Chris Booth made and a few 
-minor type type changes I made.  I don't know Chris Calger or his title, so 
-if you would like me to obtain his signature, please advise.
-
-Kathy
-x56400
-
-I suggest the changes as shown on the attached.  
-
-Chris is researching a drawing number so that we have them committed to a 
-certain specification.
-
-I've added the concept of a date certain for the delivery.  I'm referring to 
-these as "Equipment" and part of the "Units" so it is clear that the 
-warranties apply.
-
-Is there any change to the sound guaranty level (or other guarantees) for the 
-units utilizing these stacks?
-
-Kay
-
-Kay:
-
-Attached is Change Order #2 which has the changes Chris Booth made and a few 
-minor type type changes I made.  I don't know Chris Calger or his title, so 
-if you would like me to obtain his signature, please advise.
-
-Kathy
-x56400
-
-Always!
-
-Ben F Jacoby@ECT
-10/02/2000 03:16 PM
-Sent by: Ben Jacoby@ECT
-Kay:
-
-Looks good. I would suggest we have Lisa Bills look at it as well.
-
-Regards,
-
-Ben
-
-   
-	
-	
-
-Hi there.
-
-I made changes in accordance with our meeting on Friday.  Please let me know 
-what other changes you would like to see.
-
-Thanks,
-
-Kay
-
+	Edward Sacks@ENRON
+	06/16/2000 02:15 PM
+		 
 FYI
-	
-	
+Cindy Richardson
+06/16/2000 08:40 AM
 
-Attached is a markup of the previous DASH to reflect the latest proposed 
-funding of enovate.  Daily, ENA and Peoples will each fund 50% of the cash 
-requirements of enovate through their respective intercompany loans.  Rather 
-than reduce the revolver to $25 million, I have left it alone at $50 million 
-to accomodate expected growth and potential transactions.  In this regard, I 
-have also attached a spreadsheet which shows the potential cash needs of 
-enovate based on some very loose assumptions.  Let me know if you think the 
-edits are sufficient.
+I will be on vacation on Friday, June 30.  Sara
+	Carol St Clair
+	06/16/2000 03:57 PM
+		 
+Group:
+Mark has okay'ed having a going away lunch for Rod.  Looks like the week of 
+June 26th works best for Rod.  Please e-mail Suzanne Adams by Monday of next 
+week any days that week that do not work for you so we can pick a date.  
+Thanks.
+Carol
+
+Rod:  I'm thinking ahead with respect to Enron Corp./Hickerson matters.  A 
+few current issues include:
+
+(1)  Nogid/Freeland seem to be entering into more equity swaps.  I have asked 
+that copes of all equity transactions be forwarded to my attention 
+immediately.  The first order of business includes transacting with the 
+following parties in the following order:
+ 1.  Credit Suisse First Boston ("CSFB").  We have an ECT ISDA with Credit 
+Suisse Financial Products which I believe is the predecessor to CSFB.  Can 
+you verify?  Do we need to amend or create a new master?
+ 2.  Bear Stearns (I believe that it will be Bear Stearns International 
+Limited because equities are done offshore)
+ 3.  Lehman Brothers Finance S.A.  (you already provided credit)
+
+Please let me know about 1 and 2 above.
+
+(2)  Credit derivatives and distressed loan transactions
+
+On May 18, 2000, I provided you with a list of the types of transactions 
+originating in Kinneman's group by ECT Investments.  Do these guys ever need 
+to communicate with credit?  How do you monitor? 
+
+Please let me know who I should be speaking with about these transactions.
+
+Do you think that we should give Susan B., Susan F.  and Tana an expression 
+of thanks for their work during Marie's departure?  I was thinking that a 
+gift certificate would be appropriate (e.g., spa services, Enron gift 
+products, etc.) and it might send the message that we do know and appreciate 
+their efforts.   Sara  
+
+I made some changes to the language below assuming use for an ISDA.  My onl=
+y=20
+problem is that I am not certain that the IPE description is what we use=20
+(I'll defer to your verification) but it appears each monthly calculation=
+=20
+incorporates pricing from three different delivery month contracts.  Sara

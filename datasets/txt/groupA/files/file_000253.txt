@@ -1,76 +1,74 @@
-Two bogeys or one (gas and oil)?
-[Fairley, David]  
-One bogey for power.  Gas is an input for determining the bogey.
-[Rorschach, Reagan]  Bogey set day-ahead.
+I have been relying soley on Jose and Claudia for interpretations of the 
+relevant regs. I have not seen Enlish translations of the regs or the CCT & 
+CUST so I don't know how we get charged. I think Jose has some idea and I 
+seem to recall US$.0007/kw-hr but I don't have anything official.
 
-What is defn of profit?  I think I have the general idea, but a sentence or 
-two would be helpful as a reality check.  
-[Fairley, David]  
-This is in the pricing calc's.  Should we have a definition?
+Richard A Lammers
+12/18/2000 12:06 PM
+Sent by: Richard A Lammers
+Jose and Rob- This note is short and sweet and seems to say what we want it 
+to say,i.e the changes in the transmission regs came after the PPA was 
+signed,this really is the responsibility of Furnas and any costs can be 
+recovered thru economic equillibrium. However ,I think we need to bolster the 
+change in law argument by referencing the section in the PPA , provide some 
+economic examples of the type of financial exposure to the project and 
+reference the sections in the operatin accord and ppa where Furnas is 
+responsible for all charges after the delivery points.Jose- please focus on 
+cleaning this document up today so we can deliver the note asap. The lenders 
+raised the delay in getting this note to them again last Friday.Rob- do you 
+have some calculations that you have done that everyone can review for 
+inclusion into the note.We also need your review of the note for correct spin 
+on how you want to deliver to the banks
 
-What costs are included on the buy and sell side [Fairley, David]  see cost 
-definition being provided separately.
- 
+Em anexo, sum?rio da minuta preliminar do memo, conforme combinado. Gostaria 
+receber seus coment?rios, para conclus?o do trabalho.
+Atenciosamente.
+Cl?udia Bonelli.
 
-Re stack model: a sentence or two describing what it is and how it is used. 
-[Fairley, David]    See definition in my mark-up's to the main agreement. 
+Tozzini Freire Teixeira e Silva Advogados
+S?o Paulo SP
+Brazil
+E-Mail: ceb@tozzini.com.br
+Telephone: 55- 11- 232.2100
+Telecopier: 55- 11- 232.3100
+Assistant Marta Bevilacqua, Extension 114
 
-Updated exhibit on facilities, contracted resources, operating limits. 
-[Fairley, David]   Services and Orig are reviewing these, but other than what 
-was mentioned above, probably no changes unless you see a specific area that 
-is a problem. 
+_________________________________________________________
+Warning
+This message may contain confidential material.
+If you have received it by mistake please let us know and then destroy it.
+Do not copy this message or disclose its contents to anyone.
+Thank you.
 
-What information does MDEA need for us to provide in order to split 
-costs/profits?  Are we clear that Cities buy gas, MDEA buys/sells power?
-[Rorschach, Reagan]  I will be getting exhibits of the reporting both daily 
-and monthly.  We need to make sure to limit our info providing 
-responsibilities to those reports.
+ - 12-14ME1.DOC
 
-It would be great if I could get one set of answers to these 
-questions/issues, which has commercial buy in all around.
+Novak and I are still working on it. John's view is that the legal analysis 
+provided by Tozzini is not supportable based on the facts of certain regs, 
+etc.  We are trying to decide what are the implications so we can advise the 
+banks. It seems that we probably do need to assign the agreements.
 
-Thanks,
+Rob,
 
-Kay
+Your name came up on the Cuiaba taks list call today.  The issue was the 
+summary of the ONS contracts issue (who needs to signe ONS contracts... EPE 
+or Furnas?).
 
-FYI
+Have you received the information you needed form Tozzini?  What is the 
+status of that memo?
 
-Chris, per our conversation this afternoon, this e-mail will document the
-fact that, due to travel schedules, NorthWestern is unable to obtain the
-necessary officer signatures for the incumbency documents requested by
-Citibank as part of establishing the escrow arrangement called for under the
-Letter Agreement.  You agreed that NorthWestern could complete the necessary
-paperwork with Citibank on Tuesday of next week.  Thanks again for your
-flexibility.
+thank you,
 
-Michael J. Young
-Senior Corporate Counsel
-NorthWestern Corporation
-125 S. Dakota Avenue
-Sioux Falls, SD  57104
-Fax:  605/978-2840
-Phone:  605/978-2836
-Cell:  605/351-4040
+Steve Gray
+202-466-9174
 
-Dan Lyons@ECT
-05/24/2001 03:42 PM
-Dinner is 7ish on Sunday...Rob you know how to get there...Kay this will be a 
-test for your Onstar(registered trademark) System...the address is 510 
-Crestwood, Houston 77007...if your Onstar(registered trademark) System fails 
-you the telepone (unlisted) number for rescue is 713.863.8331...no gifts 
-please...dress is Danjoe casual(and you know what that means)...
+What's up with Laine and the incompetence routine?  
 
-Regards to Rob
+Please confirm my inferences:
 
-XOXOXO to Kay
-
-They all have it now. I thought you would enjoy this one.
-
-Did you hear about the protest in Enron's Chicago office.  40 ACORN members 
-stormed in, demanding that Gregg Penman fax a letter to Ken Lay.  No kidding.
-
-ckm
-
-How about forward ing this article to legal / finance / accounting, with the 
-theme being that our Pompano site on a relative basis is a cake walk. I'd 
-like to see Duke's financial model...
+1) The Southeast curve has been provided by the MAE in its official capacity 
+(do we have a reference from a press release or publication?)
+2) I assume the Southeast curve predicts the maximum marginal cost expected 
+to be dispatched for each period. Is this correct?  Is this for Peak demand 
+periods?  Do we have a prediction on an intra-day basis?
+3) The graph seems to  predict that EPE's cost will be below the Southeast 
+curve; therefore we can epect full dispatch (?)

@@ -1,78 +1,76 @@
-Thanks,
+OEX Close                        616.5    622.12    616.21
 
-Kay
-Walker Waters at the Brunini law firm.
+Underlying Support  (595-610)      1.0       1.1       1.2
+                    (605-610)       .9        .9       1.0
+                    (595-600)      1.0       1.7       1.9
 
-You know so much!!!!!
+Average ratings:
+Resistance levels 2.0 / Support .5
 
-This came back to me as undeliverable so I'll try again. NM
+What the Pinnacle Index is telling us:
+Overhead sentiment resistance is Moderately weak at the
+OEX 620/635 level while the underlying support is moderately weak.
 
-We need to verify this is a 36 mos lease because the term value says 48 mos.
-I had said we wanted to see a rate at 36 mos with 10K down. I assume she
-used the 10K as total out of pocket expenses at time of delivery and that's
-why the cost reduction is 7500. The mo payment is about the same as the
-Lexus. As for the two additions, the aftermarket folks do good work so that
-should not be a concern. Shoot, some dealerships may even use the same folks
-to do the work for them and then mark it up. Bottom line, it's your call. If
-you choose to walk away, I'm ok with it. If you do, what do you want to do
-going forward. Look at something else? Go back to McGinnis? NM
+Put/Call Ratio                  Friday     Tues     Thurs
+Strike/Contracts                (1/15)     (1/17)   (1/19)
+Peak Open Interest (OEX)
+                     Friday         Tues           Thurs
+Strike/Contracts     (1/15)         (1/17)         (1/21)
+Put/Call Ratio       .97            .84            .96
 
-fyi.  Comment?
-Please respond to <lbrown1@erac.com>
+Volatility Index (VIX)
+January 15, 1999                        29.75
+January 19, 1999                        31.42
+January 21, 1999                        31.42
 
-Kay,
-The dealership will not come down on the price
-for the gold and wood trim.  I have an aftermarket
-company that can do both for $550.00.  Here is
-a 36 month quote for the Cadillac including the
-gold and wood.  Please review and let me know if you
-have any questions.
+Investors Intelligence Survey
+January 21, 1999                      60.0        30.0   *
 
-EQUITY LEASE FOR TERM OF 36 MONTHS
+Great Expectations - By Pinnacle Capital Advisors
+******************
+Thursday, January 21, 1999
 
-$  39976.38          Cost of vehicle
-    2498.52*Sales tax
-     161.00*Registration
-    7500.00*Cost reduction
-$  12016.15          Termination value @ 48 months
+The Power of Sentiment Analysis
 
-*to be billed on delivery
+On Tuesday (1/19), we provided a closer sentiment analysis on
+companies reporting earnings this week and alerted subscribers
+that several companies revealed excessive optimism as reflected
+by our Pinnacle Index.  It's worth taking a minute and looking
+at how each of the following stock's reacted after they released
+their numbers.  All the companies gapped down or sold off
+precipitously even though many reported favorable news.  The
+bottom line:  It's all about expectations.  Pinnacle Capital
+Advisors will be providing another analysis this weekend.
 
-Let me know what you think.
+Reporting                            Estimated   Pinnacle
+Date       Company                         EPS      Index
+Hardware:
+1/21 SUNW  Sun Microsystems, Inc.         0.66       10.6
+1/21 IOM   Iomega Corp.                   0.05        8.3
+1/20 QNTM  Quantum Corp.                  0.24        6.2
+1/19 WDC   Western Digital Corp.         -1.01        5.4
 
-Leatha
+Software:
+1/19 CTXS  Citrix Systems Inc             0.49       15.1
+1/20 CHKPE Check Point Software           0.47       13.0
+1/19 CPWR  Compuware Corp.                0.45       11.6
 
-Hi Leatha,
+Semiconductor:
+1/19 XLNX  Xilinx                         0.40       13.2
+1/20 CRUS  Cirrus Logic                   0.04        6.6
+1/20 TXN   Texas Instruments              0.54        6.5
+1/21 LSCC  Lattice Semiconductor Corp     0.43        9.9
 
-Neil and I went to D Taylor and looked at an Escalade. We liked it,
-however, we want to price it with a couple of extra features.  I like the
-extra wood package, and Neil likes it with the gold trim package.  When we
-asked for a price, it added around $1700, which I thought was ridiculous.
-They offered to discount it by $200, which I again thought was ridiculous.
-When we priced these options at McGinniss, the price was less ($600 for the
-wood package instead of $995, for instance), and they offered to discount
-the options by a third.  So, we can get the deal done if they will get
-reasonable over these options.  The sales guy (Nathaniel) was going to
-"work on it".  The fellow you had told us to ask for wasn't in, by the way.
+Networking:
+1/19 FORE  FORE Systems                   0.10        9.5
+1/19 QCOM  Qualcom Inc.                   0.59        8.7
+1/19 ASND  Ascend Communications          0.31        5.3
+1/21 LU    Lucent Technologies            1.00        4.5
+1/19 NVLS  Novellus Systems               0.23        3.0
+1/19 NETA  Network Associates             0.46        1.3
 
-I will be out of town on Monday, but Neil will be in, and will have my
-Lexus.
-
-Thanks,
-
-Kay
-
-I guess someone thought of this again.  I'll wait to see what Ben says.
-
-This is when I'm out of town, which is fine by me.
-
-Kay
-Fred Mitro@ECT
-03/06/2001 11:11 AM
-I would suggest the week of the 19th through the 23rd. Wednesday and Thursday 
-evenings work well for business dinners/socials.
-
-I have always enjoyed Americas, Churascos, or Cafe Annie for business 
-gatherings.  I think that we should invite the Coral folks just to keep the 
-night interesting (we can also talk with them about other transaction 
-opportunities - they may be in the market for additional projects).
+Internet:
+1/19 ONSL  Onsale Inc                    -0.16        7.0
+1/20 SPYG  SpyGlass Inc.                 -0.15        5.2
+1/21 XCIT  Excite Inc.                    0.04        5.0
+1/20 ATHM  At Home Corporation           -0.06        4.4

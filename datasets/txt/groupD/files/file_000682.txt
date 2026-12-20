@@ -1,80 +1,75 @@
-Jo, here is the message on the EPNG Marketing Affiliate case. =20
+pmorrison@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
 
-Thanks, Kim.
+Dear Market Participants,
 
-In a release from Natural Gas Intelligence according to FERC staff counsel,=
- El Paso Natural Gas and El Paso Merchant Energy possessed market power dur=
-ing the summer of 2000 and violated FERC's marketing affiliate standards. T=
-he article states that El Paso had market power after May 2000 for at least=
- two months when pipeline capacity constraints created a separate relevant =
-geographic market in California. The evidence pointed to the now-infamous F=
-ebruary 7 and 9, 2000 telephone conversations showing that the operating em=
-ployees of El Paso Merchant, El Paso Natural Gas and Mojave Pipeline "were =
-not functioning independently," according to staff counsel.=20
+The NYISO is pleased to inform you about the following
+enhancements to the MIS, OASIS and BAS that will be
+implemented on May 29, 2001.
 
-The phone conversations took place just days before El Paso pipeline began =
-its open season for 1.22 Bcf/d of firm, capacity on its system (bound for C=
-alifornia), all awarded to El Paso Merchant.
+* Changes will be made to the Market Information System (MIS) to
+make in-hour curtailment prioritization of transactions more
+consistent with the BME scheduling process. Specific changes will
+be made to:
+- the NERC / ranked ordering,
+- the addition of message for ICAP recall,
+- the exclusion of Federal contracts from ICAP transactions
+  recalled, and
+- the inclusion of exports from LBMP reference bus as ICAP
+  transactions.
 
-Before and during the open season, EPME gained new information about the re=
-structured long-term tiered discount on Mojave to Wheeler Ridge while poten=
-tial non-affiliate shippers were not according to counsel. As a result, cou=
-nsel find that EPME's group had an undue competitive advantage with the new=
- Mojave discount generating a successful bid for the El Paso pipeline capac=
-ity.=20
+* Also, for a transaction with an external source, the decremental
+dollar will no longer be calculated. Please see Technical Bulletin
+#61 for more information regarding transaction curtailments.
 
-FERC Chief ALJ Wagner is expected to issue an initial decision in early Oct=
-ober.
+http://www.nyiso.com/services/documents/techbulletins/index.html
 
-Great, would you reply that we may need up to six chairs, but we will know the exact count within the next week.  Also, ask her about a table cloth to see if we can borrow it.  
+* Changes will also be made to the MIS to remove the $20,000 bias
+from day ahead external transactions.
 
-Thanks, Kim.
+* New data will be posted to the NYISO OASIS web site to enhance
+the presentation of real time data. The elements being added to
+the web site include zonal real time (5 minute) load values and
+zonal forecast load values. Consistent with a resolution passed by
+the Business Issues Committee (BIC), zones J & K will be combined.
 
-FYI...
+* The Shared Activation of Reserves (SAR) package on the real time
+system will be enhanced to accommodate support for Hydro Quebec
+(HQ) wheel-through transactions.
 
-Mrs. Watson -
+* The NYISO Day-ahead Price Responsive Load Program will be
+implemented in both the MIS and the Billing and Accounting (BAS)
+systems. The Day-ahead Price Responsive Load program offers
+NYISO Customers the ability to supply a bid to the MIS indicating
+the cost at which it will reduce its demand by a specified number
+of MWs. The program will make use of the existing bidding and
+scheduling web pages and upload / download templates.  However,
+you must register for this program. Contact your Customer
+Relations representative for details. Documents containing
+instructions with more details will be issued soon.
 
-There is a 6ft portable table you can use for your event.  Let me know if
-you need any chairs, we have 12 available.
+* Other changes to the Billing & Accounting system (BAS) will
+incorporate changes to the Daily Advisory Statements that will
+provide additional columns of information on the Power Suppliers
+section of the advisory. Also, new CSV reports will be provided
+that give more detailed load information and static sub-zone
+definition. More information will be provided soon about a
+software tool to filter this new data.  It will be provided for
+Market Participants whose automated data retrieval systems are not
+prepared to receive the revised Daily Advisory statement.
 
-Lizette.
+Change #'s:
+SWHE-4WQLHZ; KKIR-4WQLHE; VLEE-4WQQGL; RDEY-4WTLS6; DCUK-4WRGYU
 
->Lizette -
->
->Would it be possible for us to use one of the long portable tables from the
->Parlor on Saturday, September 15?  We're having a dinner party and need
->additional seating.
->
->Please let us know if it is available.
->
->Thanks,
->Kim Watson
->kwatson@the-spires.com
->
->
+If you notice any NYISO systems behave other than intended after
+the scheduled implementation date, please let us know immediately.
 
-I will ask Audrey to coordinate our calendars for marketing.  We will let you know.  Thanks, Kim.
+It will be helpful if you refer to this notice if you communicate with
+us about these changes.
 
-Kimberely, please let me know what date and time are good for you.  
-Thanks
-Kim
-Confirming our conversation to meet next week to discuss the TW Deal Profitability/Analysis Model, I am free all week.  I would also like to invite Ben Asante too.
-Thanks
-Kim Kouri
+Thank you,
+Customer Relations
+phone: 518-356-6060
 
-FYI, Kim.
+Tomorrow is the CSS Training program for PJM.  CSS will now be a part of the EED tool not used to schedule transactions from and to PJM neighbors.
 
-Please join Phil Lowry on a conference call to discuss TW Red Rock, Station 4 Project.  Phil will dial in from the Mandan, ND office.
-
-Today - 1:00 PM (for 30 minutes)
-
-Dial: 1-877-795-3687, and enter conference code: 594593
-
-Amelia Alder
-Enron Transportation Services
-P.O. Box 1188
-Suite 3AC3120
-Houston, TX 77251-1188
-Tel: 713-646-6569
-Fax: 713-345-5755
-amelia.alder@enron.com
+It is an online training session.  Please let me know if you can't attend.

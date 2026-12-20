@@ -1,74 +1,78 @@
-You'll have to tell both of the Eric's and Clint I said, "Hello."  I had su=
-ch a great time hanging out with all of them, and your cousin too.  You att=
-ract very fun and interesting people...it's a credit to your excellent comp=
-any.  By the way, how are things in regards to Clint...still just good hang=
--out buddies?  I'm assuming, since you didn't say anything in your email th=
-at things with Brendan are still good and if so, I'm glad for you. =20
+Stacy E Dickson
+09/28/99 09:14 AM
+Debbie, 
 
-I went shopping at Stein Mart recently too and found some really cute thing=
-s, I absolutely love that store.  And, I'm honored to be your shopping muse=
-.
+I am not sure which language you are referring to.  Some of the GTC's have 
+language providing for the posting of a letter of credit by the counterparty 
+when the Enron entity makes a request to do so.  Mark Taylor drafted this 
+language.  I assume that it is the same as the financial language.  Please 
+let me know this e-mail does not answer your question.
 
-Love,
-Susan
+Stacy
 
-PS - The job's still good and I miss you too.
+Mark and Allison.  It is too ambitious to plan to translate this on Tuesday, 
+I think.  I need to work with you on the regulatory stuff.  I also will work 
+on the other pieces.  And most of this is missing.  Allison, do we have the 
+corporate structure pieces in place.  Do we have the financial stuff.  Yao is 
+on vacation I know, Mark.  How much time do you have?  I'm swamped but will 
+be in Brasil on Tuesday.
+Allison Venditti
+10/08/98 03:08 PM
 
-I was thinking about you all weekend!  it has been forever since we've talk=
-ed!  any chance you can come visit before the summer is over?  it's so beau=
-tiful here!  i can take a day off, if you can make it for a 3-day. \
-how fun that you went to london! i want to hear all about it!=20
-i was out this weekend with the erics (really haven't seen them since you w=
-ere last here!), and they were asking all about you.  Clint always asks abo=
-ut you, too.  you're so much fun that you make such a great impression on p=
-eople!
-i went shopping to stein mart last friday and totally thought of you, too! =
- you're my shopping muse!
-write back- are you still loving your job?  miss you! come visit!!
-love,
-julie
-At 12:10 PM 7/5/2001 -0500, you wrote:
-It's been quite a while since we caught up on things.  How are you doing
-these days?  Things here are pretty good.  I went about a month ago and
-visited Emily in London and have been busy with work, etc.  Hope you had
-a good Fourth of July!!!
-Susan
+Attached is the description of Enron's marketing business worldwide and 
+marketing plan for Brazil as supplemental information to be submitted with 
+Application to ANEEL to request authorization to trade electricity in Brazil. 
+Please make any comments you feel necessary by Monday evening so that I can 
+send out for translation Tuesday a.m.
 
-I know...I'm a peach.  Ha.  Anyway, dinner was really good.  We had spaghetti (which John cooked), garlic bread and some of the red wine I'd brought over.  And, we watched Crouching Tiger which I loved.  You were right, it is a very woman take charge film.  
+Mark, I will send all certificates and other information required under 
+Resolution 265 when I receive the completed list.
 
-I forgot it was Ted's birthday on the 4th.  That was nice of you to send a card.  He isn't so bad after all...
-I worked until midnight last night-- it actually wasn't so bad.  I also am feeling less stressed because my dinner for tonight was cancelled because the partner who was taking me (Mike Perrin-- do you know Hunter?  He was a Fiji our year...) got sick.  I was disappointed but relieved.
-How was dinner with Monique and John?
--Corey
+Thank you,
+
+Allison
+
+(See attached file: White Paper-Application to ANEEL.dot)
+
+ - White Paper-Application to ANEEL.dot
+
+Alan:
+
+Are you still the code of conduct person?  If not, let me know & I'll keep 
+looking.
+
+Mark
+Mary Solmonson
+12/14/98 10:38 AM
+We have been asked to implement the Global Counterparty (GCP) system at 
+Portland General and EES to support Global Credit Aggregation with our major 
+trading partners.  This information includes Counterparty Name, various 
+Address data such as documentation (confirmation), headquarters, and 
+settlement (including wire bank, ABA, and routing), and various contact names 
+and phone numbers such as trader, settlements, etc.
+
+For Global Credit Aggregation to be supported most efficiently, all Enron 
+companies must utilize a common identifier for the counterparty on a trade, 
+i.e., Southern Energy Marketing for Portland = Southern Energy Marketing for 
+ECT = Southern Energy Marketing for EES = Southern Energy Marketing for 
+EPMI.  Global Credit must 'see' exposure from each affiliate for a 
+counterparty as the same party to aggregate to a corporate level.
+
+For Portland General, the list of trading partners are mostly parties we 
+already have in the GCP database.  However, there will be some counterparties 
+that are specific to Portland General (the same could also be true about 
+EES).  For that reason, I would like to train specific individuals at each 
+company to perform the GCP administration/maintenance for their 
+counterparties much like we handle the ECT London and Calgary operations.  
+What we will have is a system shared as depicted below :
+
  
-Get your FREE download of MSN Explorer at http://explorer.msn.com << File: http://explorer.msn.com >> 
 
-Em got the grandparent dinner changed to Wednesday night, so we'll be able to get together tonight.  She's supposed to give me a buzz later and let me know what she would like to do.  Odds are we're looking at a happy hour, followed by a nice dinner and then who knows what. 
-
-Talk to you later,
-Sue
-
-FYI:  Bryan called last night to see if I wanted to go out again.  I think we'll probably end up going out on Thursday...I don't know.  We'll see how it goes, but I don't feel as excited or enthusiastic as I probably should.
-
-Sue
-
-thought you might be interested in this...
-
-2nd Annual Longhorn Summer Roundup
->July 28, 2001
->Come on out to the Fabulous Satellite Lounge, 3616 Washington Ave.
->And enjoy the sounds of HoneyBrowne and Eleven Hundred Springs
->Door open at 9PM and close at 2AM.
-
-It's $7 for Texas Ex members (bring your
->card or your keychain). $10 for nonmembers and friends.
->All proceeds will benefit the Houston Texas Ex Scholarship Fund.
->
->
-
-Courtney Houston
-Chapter Services Coordinator
-Texas Exes
-1-800-594-3937
-
-Last night was good...a nice, relaxed dinner suited me just right.  As for a rematch, we'll see...I've got dinner with Monique and Jennifer (you met her downtown once I think) tonight.  So maybe Thursday or Friday night we could do something.  I'll give you a call later.
+There would be select individuals at each company to maintain their 
+counterparty information via Terminal Server in a common database maintained 
+here in Houston by ECT IT.   This type of access would give these individuals 
+access to Counterparty data for all companies regardless of their own company 
+affiliation. Each company/business unit will have an extract or view from the 
+main database of only their counterparties to support their trading and 
+downstream systems versus those systems being integrated directly with the 
+main database containing all information.

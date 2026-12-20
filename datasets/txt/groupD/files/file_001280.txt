@@ -1,76 +1,107 @@
-Quality and Material Coordinator <http://www.energycentral.com/sections/jobs/display.cfm?job_id=EBACD9A8-3BE0-4AFD-B2415F9F28C44F19>
-GE Power Systems:
-To follow the external suppliers,arranging to receive from them the programs and progress report of their supplies on a regular basis.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>406</OMNICalendarEntryID>
+        <OMNICreatedDate>2/9/2001 9:01:43 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/09/2001 02:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/09/2001 02:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/09/2001 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/09/2001 02:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/09/2001 09:15:00 AM</OMNIReminderTime>
+        <OMNISubject> Mtg. w/Harry Arora (your office)</OMNISubject>
+        <OMNIStartDate>02/09/2001 02:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>02/09/2001 02:00:00 PM-02/09/2001 02:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/09/2001 09:02:17 AM;02/09/2001 09:02:17 AM;02/09/2001 11:34:05 AM;02/09/2001 11:34:05 AM;02/09/2001 11:35:01 AM;02/09/2001 11:35:01 AM;02/09/2001 11:35:28 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Project Manager <http://www.energycentral.com/sections/jobs/display.cfm?job_id=ECACEB75-44BB-4ED0-A7AA92DE0E522628>
-GE Power Systems:
-Responsible for project execution within budget, time and quality.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>407</OMNICalendarEntryID>
+        <OMNICreatedDate>2/8/2001 7:44:10 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/09/2001 03:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/09/2001 03:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/09/2001 03:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/09/2001 03:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/09/2001 10:00:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Bernie Aucoin (your office)</OMNISubject>
+        <OMNIStartDate>02/09/2001 03:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>02/09/2001 03:00:00 PM-02/09/2001 03:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/08/2001 07:44:43 AM;02/08/2001 07:44:43 AM;02/09/2001 10:23:16 AM;02/09/2001 10:23:16 AM;02/09/2001 10:23:36 AM;02/09/2001 10:23:36 AM;02/09/2001 11:33:49 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-Program Manager - Engineering digitization and Processes <http://www.energycentral.com/sections/jobs/display.cfm?job_id=A107B751-B6CF-4420-9AB230440D7E6909>
-GE Power Systems:
-Manage as Program Manager the definition, the execution and the completion of assigned Engineering Digitization initiatives coordinating engineering cross-functional teams.
-
-Program Manager - Engineering digitization and Processes <http://www.energycentral.com/sections/jobs/display.cfm?job_id=9E47CCEE-E56A-4820-BE210C34410C30B2>
-GE Power Systems:
-Thoroughly understand business strategy, operating model and resulting processes, etc...
-
- 	
-Rates  <http://www.energycentral.com/sections/jobs/JobWatchBrowse.cfm?CatID=69>	
-   [1 open position]    Top 	
- 	
-Research & Development  <http://www.energycentral.com/sections/jobs/JobWatchBrowse.cfm?CatID=38>   [9 open positions]    Top
-	
- 	 
-
-Market Development <http://www.energycentral.com/sections/jobs/display.cfm?job_id=6063B2E5-D734-4BD5-91FFE99AC2795183>
-Houston, TX
-If you have 5+ years of demonstrated success in sales in a power or energy-related field and thrive on building and maintaining strong customer relationships, we need you.
-
- 	
-Retail  <http://www.energycentral.com/sections/jobs/JobWatchBrowse.cfm?CatID=70>	
-   [2 open positions]    Top 	
- 	
-Risk Management  <http://www.energycentral.com/sections/jobs/JobWatchBrowse.cfm?CatID=83>   [12 open positions]    Top
-	
- 	 
-
-International Proposal & Risk Manager <http://www.energycentral.com/sections/jobs/display.cfm?job_id=AE48F0E4-DE17-4458-AE5189F36C48BAB6>
-GE Power Systems:
-The Proposal & Risk Manager (PRM) will lead the Sales and Commercial Support activities for Energy Rentals Sales.
-
-Sr. Energy Analyst-Albany NY-md <http://www.energycentral.com/sections/jobs/display.cfm?job_id=9C3B540C-EDB0-4C0D-9A97AC228A2DC5A6>
-Natek Corporation: Albany, NY
-Candidates must have a basic understanding energy measurement, which includes large building HVAC systems and large building energy systems optimization.
-
-Senior Risk Attorney <http://www.energycentral.com/sections/jobs/display.cfm?job_id=DB46E1C8-5B26-4C3F-844B84BE5EB625F8>
-GE Power Systems: Atlanta, GA
-Drafting and negotiating international service agreements.
-
-Vice President, Structuring and Risk Management <http://www.energycentral.com/sections/jobs/display.cfm?job_id=E9577E71-7B19-46EB-B708EB12A8115DD5>
-Woburn, MA
-SmartEnergy is searching for an experienced Sr. Mgr. in energy origination and risk management. We offer energy products to residents and small businesses in deregulated markets.
-
- 	
-Sales/Marketing  <http://www.energycentral.com/sections/jobs/JobWatchBrowse.cfm?CatID=64>   [62 open positions]    Top
-	
- 	 
-
-Outside Sales Representative <http://www.energycentral.com/sections/jobs/display.cfm?job_id=DAA70FA0-9BE0-4884-8E93693B9258525C>
-GE Power Systems: Dallas, TX
-Responsible for obtaining a minimum of $2 - $3 million annually in rental revenue.
-
-Outside Sales Representative <http://www.energycentral.com/sections/jobs/display.cfm?job_id=5FFDD577-C1B6-49C6-AEFE2E28E5AD4F02>
-GE Power Systems: Philadelphia, PA
-Responsible for obtaining a minimum of $2 - $3 million annually in rental revenue.
-
-Outside Sales Representative <http://www.energycentral.com/sections/jobs/display.cfm?job_id=23CC4D7B-EF51-4E82-B76709C459DDD481>
-GE Power Systems: Tulsa, OK
-Responsible for obtaining a minimum of $2 - $3 million annually in rental revenue.
-
-Outside Sales Representative <http://www.energycentral.com/sections/jobs/display.cfm?job_id=6CDD62A2-8FFB-4508-93B9E9AAFA7A8C31>
-GE Power Systems: Cincinnati, OH
-Responsible for obtaining a minimum of $2 - $3 million annually in rental revenue.
-
-Sales Manager - Substation Automation Solutions <http://www.energycentral.com/sections/jobs/display.cfm?job_id=513EBD5B-9881-4CC9-B313F365E98CD437>
-GE Power Systems: Atlanta, GA
-Sales of GE Power Systems Substation Automation Solutions, identifying and developing opportunities and driving orders closure and margin.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>408</OMNICalendarEntryID>
+        <OMNICreatedDate>2/12/2001 8:28:30 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/12/2001 10:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/12/2001 11:00:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/12/2001 11:00:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/12/2001 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/12/2001 08:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg. w/Christi Nicolay (your office)</OMNISubject>
+        <OMNIStartDate>02/12/2001 10:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/12/2001 10:30:00 AM-02/12/2001 11:00:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/12/2001 08:29:05 AM;02/12/2001 08:29:05 AM;02/12/2001 08:52:37 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

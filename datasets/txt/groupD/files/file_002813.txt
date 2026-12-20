@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>749</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:07 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/19/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>11/19/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>11/19/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/19/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/19/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>11/19/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/19/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/19/1999 11:00:00 AM-11/19/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Redding, ISO meeting</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+we will have the adoption table set up Tues thru Fri this week on the 2nd floor from 11:00 to 1 in Enron Center North.  Please stop by.  thanks
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>750</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:07 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/22/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/22/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/22/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/22/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/22/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/22/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/22/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/22/1999 04:00:00 PM-11/22/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Transmission meeting</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Kevin - I would like to sponsor and shop for a child.  Who should I contact?
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>751</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:07 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/22/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/22/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/22/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/22/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/22/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/22/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/22/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/22/1999 04:00:00 PM-11/22/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Transmission meeting</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+go ahead with your plans.  The adoption table will be available on the 2nd floor of ECN on Tues - Fri this week 11:00 - 1
+
+The ETS Solution Center was going to go pick out a child today at lunch.  Please let us know if it's better to go through you, or go ahead with our plans.
+
+Thanks,
+Chris
+33270
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+ For each of the last 15 years the Enron Kids Committee has chosen an under-privileged HISD elementary school and offered to "sponsor" every child in that school.  What we mean by "sponsor" is that we outfit the child from head to toe plus give each of them a toy and book.  The presents are then handed out to the children at their school Holiday Party in December.  For most of these kids, it is their only Christmas present.
+
+I am once again coordinating the volunteer / adoption efforts for ETS.  Some ETS departments and employees have already sponsored a child-- thanks for your support.  But thus far, we have only adopted 216 of 468 children.  We need more help!!!!
+
+If you would like to participate, I will coordinate collections and adoptions.  Simply reply back to this email with the amount you would like to contribute.  It costs about $100 to "sponsor" each child.  Last year we were able to adopt 18 children. 
+
+All the funds collected will be matched by the Enron Foundation.  The matching funds will be used to buy books and computers for the school.   I will also need volunteers for shopping.  If you would like to shop for the kids we sponsor, please let me know.
+
+Thanks for your support!!
+Kevin Hyatt x35559 & The Enron Kids Committee
+
+thanks BOB!! We'll take care of the shopping.
+
+You can count on me for $100,  but NOOO SHOPPING!
+
+if the money was submitted for deposit in the Enron Kids Credit Union account prior to 11/20, then it should be matched.
+thanks for your support.
+kh
+
+I donated $200 to this program believing it would be matched by Enron...I suppose now it won't be. Mike
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+ For each of the last 15 years the Enron Kids Committee has chosen an under-privileged HISD elementary school and offered to "sponsor" every child in that school.  What we mean by "sponsor" is that we outfit the child from head to toe plus give each of them a toy and book.  The presents are then handed out to the children at their school Holiday Party in December.  For most of these kids, it is their only Christmas present.
+
+I am once again coordinating the volunteer / adoption efforts for ETS.  Some ETS departments and employees have already sponsored a child-- thanks for your support.  But thus far, we have only adopted 216 of 468 children.  We need more help!!!!
+
+If you would like to participate, I will coordinate collections and adoptions.  Simply reply back to this email with the amount you would like to contribute.  It costs about $100 to "sponsor" each child.  Last year we were able to adopt 18 children. 
+
+All the funds collected will be matched by the Enron Foundation.  The matching funds will be used to buy books and computers for the school.   I will also need volunteers for shopping.  If you would like to shop for the kids we sponsor, please let me know.
+
+Thanks for your support!!
+Kevin Hyatt x35559 & The Enron Kids Committee
+
+anything donated and submitted to the EK Credit Union account prior to 11/20 will be matched.  After 11/20 we are SOL.
+
+Kevin...are the funds going to be matched?
+
+I saw a note today that stated this program has been indefinitely suspended.
+
+Dennis
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+ For each of the last 15 years the Enron Kids Committee has chosen an under-privileged HISD elementary school and offered to "sponsor" every child in that school.  What we mean by "sponsor" is that we outfit the child from head to toe plus give each of them a toy and book.  The presents are then handed out to the children at their school Holiday Party in December.  For most of these kids, it is their only Christmas present.
+
+I am once again coordinating the volunteer / adoption efforts for ETS.  Some ETS departments and employees have already sponsored a child-- thanks for your support.  But thus far, we have only adopted 216 of 468 children.  We need more help!!!!
+
+If you would like to participate, I will coordinate collections and adoptions.  Simply reply back to this email with the amount you would like to contribute.  It costs about $100 to "sponsor" each child.  Last year we were able to adopt 18 children. 
+
+All the funds collected will be matched by the Enron Foundation.  The matching funds will be used to buy books and computers for the school.   I will also need volunteers for shopping.  If you would like to shop for the kids we sponsor, please let me know.
+
+Thanks for your support!!
+Kevin Hyatt x35559 & The Enron Kids Committee
+
+As we discussed in yesterday's staff meeting, a blank page is set up in Word on the ETS Asset Development folder under Marketing on the P drive.
+
+ 
+
+attached is the info for JP Morgan.  Let me know if you have questions.
+kh

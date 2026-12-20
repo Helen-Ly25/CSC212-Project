@@ -1,76 +1,75 @@
-Vince,
+Sorry guys, this slipped my mind today, will you please email Joe hunter this 
+information today before you calc.  Thanks.
+PL
 
-With the conclusion, and on this last day, of 1999, Best Wishes for a Happy
-and Prosperous New Year.
+	
+	
 
-Best,
-Ehud
+Sorry for the late notice on this one.  
+Can you provide MTM values as of Dec 29, 2000, for the short name of CROSS 
+TIMBERS.
 
-==============================================
-     Ehud I. Ronn
-     Department of Finance
-     College and Graduate School of Business
-     University of Texas at Austin
-     Austin, TX. 78712-1179
-     Voice:  (512) 471-5853
-      FAX:   (512) 471-5073
-      Internet:  eronn@mail.utexas.edu
-=================================================
+Thanks again,
+Joe Hunter
 
-Frank, 
+To me, this looks to be a sign problem in the FRED model.  The variance in 
+all cases is exactly double the flashed amount.  Jim please verify if this is 
+correct.  Thanks.
+PL
 
-Happy New  Year and New Millennium.
+I wanted to pass along some items I would be interested in for Brown Bags:
+Options
+Greeks
+End of month procedures
 
-Vince Kaminski
+Thanks
+PL
 
-Greetings from the Global Association of Risk Professionals!!  On January 31
-to February 2, 2000 at the Marriott Financial Center, New York City, GARP is
-holding it's 1st Annual Risk Management Convention.
-Hope your Holidays treated you well and that 2000 keeps its promises!
-Regards,
-Frank Hayden
-GARP - Houston
+Looks good to me. - I noticed a note on an ECC purchase - Q29840 - sitara 
+killed, the wrong sitara number is on that tagg - the correct number is 
+430538.  I made the change in tagg.  The transcanada liquidation that are not 
+highlighted are the exchange deals that are not showing up in the GL.  This 
+is the huge problem that seems to not ever get resolved.
+PL
 
-GARP 2000 UPDATE
+Thanks again for your help this weekend.  I enjoyed hanging out with you.
+PL
 
-January 31 to February 2, 2000
-New York City - Marriott Financial Center
-http://www.garp.com/g2k/g2kmain.htm
+	
+	                           
+	
 
-Have you booked your place at GARP 2000 - our 1st Annual Risk Management
-Convention?
+FYI.
+Dawn C Kenne
+02/16/2001 04:43 PM
+This evening, the new improved bridge monitor will be migrated to the EOL 
+production environment.  Several new enhancements were created to make this 
+application more efficient.  Such as:
 
-Over 100 of our members - risk professionals from financial institutions,
-regulatory
-bodies, insurance companies, corporations, asset management firms, software
-houses,
-investment companies, rating agencies and consultancies - already have. Can
-you
-afford to miss this crucial industry gathering?
+1.  The bridge will handle 20 messages/second, instead of processing 1 
+message/second.
+2.  The screens will no longer jump around! (Yeah)  You can select and view a 
+transaction without having the screen update with new deals.
+3.  Historical deal query - ability to select and process historical dates 
+very quickly.
+4.  Sorting capability - you can query any of the eight column headers by 
+selecting the column and typing a risk book, trans. id, deal capture system, 
+etc. and it  will filter to that section.
 
-Register on-line today using our secure server:
-https://secure.garp.com/scripts/garp-application.plx?G2k
+Please forward this e-mail to your groups.  If you have any questions or 
+concerns with the new bridge monitor please contact me at 3-9353 or Tara at 
+3-4523.  We hope this helps, I know it has made our lives easier while 
+testing.  Also, feedback is much appreciated!
 
-Lead Sponsors:
+Thanks,
+Dawn
 
-     Compaq
-     Infinity:  A Sungard Company
+Check this out. Can you get in touch with Fab.
+PL
 
-Associate Sponsors:
-
-     Algorithmics Incorporated
-     CWB
-     Summit Systems
-     Whitelight
-
-GARP 2000 brings together a speaking panel of over 50 renowned risk
-management
-specialists, addressing today's most critical issues on market risk, credit
-risk,
-operational risk, balance sheet management, insurance and corporate risk
-management.
-Special sessions will give delegates an insight into the progress of GARP's
-new
-working groups on technology and power, and present the results of industry
-surveys
-sponsored by the association.
+rachel.bonilla-kragel@accenture.com on 02/18/2001 09:02:30 PM
+Hey Phillip.....I am on a plane back to St. Paul (Sunday night).  My life
+completely (other than Jason and Drew) sucks right now.  I can not wait
+until this project is done and over with.  I have reached the point of
+thinking about quitting.  Funny how only 5 weeks ago my career counselor
+asked me regarding that same question...and I had zero intention.

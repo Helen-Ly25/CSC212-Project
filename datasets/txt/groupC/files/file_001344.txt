@@ -1,76 +1,87 @@
-_ NetWorks/Technology
-_ Accounting
-_ RAC
-_ Finance
-_ Human Resources
-_ Public Relations & Reg Affairs=09G. Whalley
-=09R. Causey
-=09R.  Buy
-=09A. Fastow
-=09C. Olson
-=09S. Kean
-      =20
-ENA Mid-Year Process:
+US Styrene FOB Physical Forward
 
-ENA has received favorable feedback on the review process used for Mid-year=
-=20
-and Year-end 1999, and as such, will follow the same general guidelines and=
-=20
-process for Mid-year 2000.  The following are key features of the Mid-year=
-=20
-2000 process:
+Please respond by Monday, April 2.
 
-o The focus of the feedback will continue to be on the qualitative aspects,=
+Thank you.
+
+Chris Walker
+03/29/2001 02:28 PM
+Your approval is needed for the following new product type in Datamanager. =
 =20
-as opposed to quantitative.  Toward this end, communication of the employee=
-=01,s=20
-explicit ranking will be left to the discretion of the business unit manage=
-r.
-o Initial discussions with employees regarding their accomplishments, are=
+Please see the steps for approval below.
+
+Thanks,
+
+CW
+3-7533
+
+US PlasticRGC3 Phy Fwd
+
+A Transaction with Enron Petrochemicals Company, a division of Enron Liquid=
 =20
-highly encouraged, prior to the Business Review Meetings.
-o Mid-year performance results will be used as baseline performance=20
-information for Year-end 2000.
-o Creation of 3 standard feedback forms for all peer groups. =20
-o Standardization of criteria for all peer groups.
-o   Utilization of a consistent 6 gradation rating scale. =20
-o All exempt employees will be discussed at Business Review Meetings and=20
-placed into one of six categories by peer group.  ENA VP's will be pre-rank=
+Fuels, Inc., under which the Seller shall sell and the Buyer shall purchase=
+,=20
+at the Delivery Location specified below and at the specified=20
+quantity/tolerance, quality and price, a stream of  refinery grade=20
+propylene.  The stream shall include: refinery grade propylene with minimum=
+=20
+purity 65% propylene, a maximum of 2% butanes and heavier, a maximum of 1%=
+=20
+ethanes and lighter, a maximum of 10 ppm of sulfur, 1 copper strip test, wi=
+th=20
+propane as the remaining balance (the =01&Stream=018). The quantity shall b=
+e the=20
+volume submitted by Counterparty via the Website.
+
+The term of the Transaction shall correspond to the date(s) set forth in th=
+e=20
+Product description on the Website.
+
+The transaction is for delivery via scheduled pipeline to Dynegy Storage,=
+=20
+Mont Belvieu, Texas.  Title to and risk of loss of the product shall pass t=
+o=20
+Buyer when the product enters the receiving inlet valve of the storage well=
+. =20
+The price  shall be determined as follows: (a) the price for contained=20
+Propylene shall be the price submitted by Counterparty via the Website, and=
+=20
+(b) the price for all other components shall be the 'Avg' price for Liquefi=
 ed=20
-by the ENA Office of the Chairman and Managing Directors prior to the Enron=
+Propane Gas published in the table entitled 'Mont Belvieu Spot Gas Liquids=
 =20
-PRC.  Non-exempt (overtime eligible) employees will be evaluated by their=
+Prices' under the heading 'Non-TET Propane:  Any Current Month in the issue=
 =20
-supervisors and placed into one of the 6 categories.  The results of the=20
-Business Review Meetings will be the final rankings for exempt employees=20
-below VP, subject to ENA Office of the Chairman.
-o A minimum of two representatives from other functional areas will be=20
-required at the Business Review Meetings.  The meetings should otherwise be=
+of Oil Price Information Service ('OPIS') that reports prices effective for=
 =20
-rescheduled to allow this very important representation to take place.  The=
-=20
-nominated individuals are illustrated below.
-o The top 5 HR priorities/challenges for 2000 should also be agreed to at t=
+each month during the term of the Transaction.
+
+The price is quoted in cents (US) per unit of measure which will be the=20
+Contractual Currency.  The volume quoted on the Website is in barrels for t=
 he=20
-Business Review Meetings.
-o Analysts and Associates will be pre-reviewed in a Business Review Meeting=
-s=20
-based on their current rotation, then cross-calibrated at the Enron Global=
+entire Stream.
+
+The unit of measure against which the price is quoted for the entire Stream=
 =20
-Analyst and Associate Business Review Meeting.
+shall be as follows: (a) contained propylene shall be quoted in cents per=
+=20
+pound (lb) and (b) all other components shall be quoted in cents per gallon=
+=20
+(gal) as specified in the OPIS publication described above.
 
-Peer Groups:
+STEPS FOR APPROVAL:
 
- Commercial
- Commercial Support
- Technical
- Specialized Technical
-
-Performance Criteria (for all peer groups):
-
-Innovation/Entrepreneurship
-Communication/Setting Direction
-Teamwork/Interpersonal
-Leadership/Vision/Values=20
-Business Instinct
-Analytical/Technical
+click the  START button=20
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD=20
+click the Enron Online Production Cluster "START" button =20
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up=20
+TO APPROVE:  Right mouse click on "Approved"

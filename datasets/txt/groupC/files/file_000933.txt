@@ -1,77 +1,74 @@
-(2)  SITA has requested evidence of EEFT's authority to sign on behalf of 
-ECTRIC.  I have sent a copy of the power of attorney to the lawyer and will 
-ask that she direct any questions to you if I am not reachable.
+Currently I get all SRRS requests to approve     - This is what I need 
+someone from your group to do.
+Then I setup the user in TDS with the correct Book access  - This is what 
+security will do.
 
-SITA's attorney is Susan Hopkinson at Lovells in Paris.  Her phone is 33153 
-674747 and fax is 33147 239612 and email is susan.hopkinson@lovells.com.
-
-I will be out of the office Dec. 7 & 8.  Stephanie Panus if assisting with 
-the file.
-
-I look forward to hearing from you.  Regards.  Sara
-
-Susan:
-
-A few items to follow up with:
-
-(1)  I understand that you are finalizing the Enron Corp. guaranty with 
-Clement Abrams.  Please let me know when all is agreed and I will arrange 
-with Clem for an executed guaranty.
-
-(2)  Stephanie Panus will fax to you the power of attorney for EEFT to act 
-for ECTRIC.  The acronyms will be obvious in the fax.  
-
-(3)  Euros are fine for Termination and Contractual Currency.
-
-(4)  I am considering your proposed certificate in lieu of a board resolution 
-and checking your tax rep.
-
-I will be out of the office Dec. 7 & 8.  You can contact Stephanie Panus in 
-my absence.
-
-Regards.  Sara
-
-I will be taking Friday, Dec. 29 as a vacation day.  Sara
-
-P.S.  I will also be on vacation Dec. 7 & 8.
-
-	"Susan Hopkinson" <susan.hopkinson@lovells.com>
-	12/06/2000 10:27 AM
-		 
-CONFIDENTIALITY This e-mail and any attachments are confidential
-and may also be privileged. If you are not the named recipient,
-please notify the sender immediately and do not disclose the
-contents to another person, use it for any purpose, or store
-or copy the information in any medium.
+I would like a primary & secondary individual to be set up for approving SRRS 
+request from each desk.  If you do not provide me with 2 names - you will be 
+listed as the primary.
  
-Sara
-Thanks for your email.? As regards your  points:
-?
-(1) I will let you know once the guarantee is  finalised.
-?
-(2)?I look forward to receiving the power.?  My client told me this morning 
-that he has an email from one of your commercial  people saying that EEFT 
-will be the counterparty and that ECTRIC is no longer  involved. I had 
-thought that EEFT were simply signing on behalf of ECTRIC and  the fact that 
-you are sending me a power suggests to me that this is still the  case.? 
-However, given your commercial colleague's email to my client there  is still 
-confusion regarding the identity of the counterparty which I would be  
-grateful if you could clarify. 
-?
-(3) Thank you.
-?
-(4) Sita has had executed the certificate (which refers to two boardr 
-esolutions) and a power of attorney.? I look forward to hearing from you  
-regarding the Tax rep.
-?
-Have a nice break
-Susan
-?
->>> <Sara.Shackleton@enron.com> 12/6/2000 16:42:00  >>>
-Susan:
+My initial meeting with Security is tomorrow morning. 
 
-A few items to follow up with:
+Bill
+x5-7579
 
-(1)? I  understand that you are finalizing the Enron Corp. guaranty with
-ClementA brams.? Please let me know when all is agreed and I will arrange
-with  Clem for an executed guaranty.
+ - Firestone.jpg
+
+Jeff,
+I think Risk can do two things to improve the process:  have more of us 
+involved in the process so they actually see the implications of booking 
+deals incorrectly and actively following up on recurring problems.  This last 
+one I am particularly bad about.  I will see a variance that is rather small 
+and just take it without looking into the underlying cause more carefully.  I 
+think the OA group in general should take a more active approach in 
+preventing problems rather than just identifying them.  But I know that is 
+easier said than done.
+DG
+
+This is a modification of the old file.  If you had the same book and 
+portfolio code for more than one book (ex. GG) it will pull in all GG 
+post-id's.  
+This one requires a comment in all post-id's to pull in only those. 
+
+Greg Couch
+10/17/2000 02:41 PM
+Kam,
+
+See if this works like you want.  If so, pass it along if you think others 
+can benefit.
+
+Let me know if you have questions.
+
+Greg
+
+I will be there.  Thanks.
+
+DG    3-9573
+
+The macro in this file will query all official books for given Portfolio and 
+Book codes.  Use it to make sure all your postid's that need to be, are 
+officialized each night.  Thanks.
+
+DG
+
+To run this file all that has to be done is enter the date and have the 
+Portfolio and Book CD entered in also.
+Information should only be entered into the yellow areas.
+
+Let me know if any one has any questions.
+
+Dutch
+3-9257
+
+Gather this info when you get a chance and give it to me.  Thanks.
+
+DG
+
+Sharon -
+
+Darron has taken my position as west controller.  Please send him all future 
+requests for the west desk.  
+
+Thanks
+
+Darron -

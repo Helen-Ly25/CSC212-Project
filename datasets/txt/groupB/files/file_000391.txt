@@ -1,77 +1,74 @@
-Didn't we already hang Richter with this at the Monday mtg.   By the way, L=
-avo has indicated he will just attend our Monday meetings every couple of w=
-eeks instead of having a separate meeting.
+Dave, the memo looks fine. Please send it to the members.  Thank you.
+Jim
 
-at our meeting with the six of us we need to assign one of us to wear the o=
-versight of this project.
+    -----Original Message-----
+   Jim,
 
-Looks like Enpower is "on the side of the road" with respect to capturing a=
-nd valuing retail deals.   As we discussed in yesterday's meeting, Plan B i=
-s a more robust spreadsheet that unbundles the components and values them s=
-eparately and creates postions by risk component.
+   We need to advise the Executive Committee members that the November 2
+   meeting is canceled so they can free next Friday up on their
+calendars.
 
-I know this is easier said than done, but we need a tactical solution that =
-gives the group confidence that value and positions are correct, rather tha=
-n a bundled black box batch value with hard coded assumptions.
+   Shall I send the memo below (after you've added the dates you propose
+   and made any other modifications you wish), or would you rather I
+   contact them myself and simply tell them to stand by for more
+   information?
 
-To all,
+   Thanks.
 
-The following is documentation of a sample EES deal which was tested in the=
- Enpower system.  This is for informational purposes only.  Please let me k=
-now if you have any questions, or need clarification on any points. =20
+   David
 
-Over the last few weeks, a few of us have been working to test an EES deal =
-in Enpower (St. Luke's - Roosevelt, part of the Beth Israel deal).  The dea=
-l is a fixed price sale in New York City (Zone J) of Energy, Line Losses, A=
-ncillary's, and ICAP.  The T&D is a pass through.  We only tested one site =
-out of the ten.  Needless to say, this is probably one of the simplest stru=
-ctures available.  Obviously, we have worked on a few other things at the s=
-ame time, so it has taken longer than we expected, but I hope this will hel=
-p highlight how difficult it is to book EES deals in Enpower in it's curren=
-t state.
+     _____
 
-Quick statistics for ONE site:
+   TO: The Executive Committee of the Institute for Law and Technology
 
-Each month of hourly data, takes 5-6 minutes to save.  We booked 100 months=
- (approx 8.3 years), therefore each deal type (energy, ancillary, etc.) too=
-k 8-9 hours to book.
-Since each deal type takes 8-9 hours to book, it takes a total of 25-26 hou=
-rs to book energy, ancillary's (only 1), line losses, and ICAP (this is not=
- booked hourly, therefore, it only takes 1 hour to book).
-Although we booked only one ancillary position, most markets have at least =
-four, therefore the total booking time should be closer to 50 hours.
-Once we got a book to run, it took 25 minutes to calculate the value.
-All of the above statistics assume there are no errors in entering the deal=
-s.
+   FROM: James V. Derrick, Jr., Chair
 
-Recommendations:
+   RE: Our Inaugural Meeting
 
-Work with Anthony Dayao to set up a system that can handle these trades for=
- position management, valuation, reporting, scheduling, settlements, accoun=
-ting, etc.
-In the interim:
+   Due to conflicts in several of our members' schedules, I have
+determined
+   to re-schedule our inaugural meeting from November 2 to a later date.
+I
+   hope this does not greatly inconvenience those of you who have
+already
+   made your plans to attend on the 2nd.
 
-Enhance RPS to make the valuation consistent with the batch valuation proce=
-ss.  This includes strengthening information for position and DPR reporting=
-.  As well, create tools to help identify change in valuation due to curve =
-shift, reg switch options, and new deals.
-Enhance Intramonth valuation and reporting (East desk does not currently ha=
-ve an intramonth book).
-Integrate the Tariff Valuation and Reporting.  Currently, this is done in a=
- stand-alone spreadsheet application.
-Support the Curve Database project which will allow the breakdown of curves=
- into its components (as opposed to current bundled curves).
-Move all the EPMI hedges to Enpower.  All hedges will become desk to desk i=
-nstead of being entered in both RPS and Enpower.  Position and P&L reports =
-will have be integrated between Enpower and RPS. =09
+   Rather than simply announcing the new date, I'd like to try to find a
+   date suitable for all members. Please advise David Winn (
+   <mailto:(dwinn@swlegal.org> dwinn@swlegal.org or 972-664-3488) of
+your
+   availability on the following dates for our meeting in Dallas - as we
+   originally planned, we will begin with a working lunch at 12:00 p.m.
+   followed by drinks and an early dinner afterwards:
 
-Here is a breakdown of what it took to 'rebook' this trade:
+   a) ____________
 
-Week 1 (May 14-18)
+   b) ____________
 
-Read Contract.
-Get Batch model, as well as a breakdown of value between Energy, Ancillary'=
-s, etc.
-Sit with Underwriting to answer questions about Load growth and contractual=
- questions.
-Work on Wholesale Full Requirements model (in Excel) to check valuation.
+   c) ____________
+
+   d) ____________
+
+   After reviewing your responses, we'll promptly schedule our meeting
+for
+   the date most convenient to the greatest number of committee members
+and
+   notify you of the new date.
+
+   Please pardon this change in plans. I do think it is important that
+we
+   have a full attendance as we chart our course for our first year, and
+   I'm looking forward to getting on with our work.
+
+Bob, please respond to Bill.  Thank you. Jim
+
+Does this include the suspension of the automatic email deletion policy?
+Bill
+
+As you know, Enron, its directors, and certain current and former officers are defendants in litigation in Federal and State court involving the LJM partnerships.
+
+Enron has employed counsel and they will represent Enron and its interests in the litigation.
+
+Under the Private Securities Litigation Reform Act, we are required to preserve documents that might be used in the litigation. 
+
+Accordingly, our normal document destruction policies are suspended immediately and shall remain suspended until further notice.

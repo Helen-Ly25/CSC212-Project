@@ -1,75 +1,74 @@
-Daren please forward to client services.
+In this analysis we examined only the executed contracts and NOT the 
+agreements-in principle.  (Only executed contracts were released by the state 
+in the last few weeks.) Also, gas-indexed contracts were examined on their 
+nongas costs only.  Since gas costs are a pass through on some contracts, we 
+excluded them as a conservatism; i.e., we did not ascribe costs to the gas 
+portion of the contracts since they will float with market costs over time.  
+These contracts were marked to market using current, applicable curves.  
+Finally we discounted at the LIBOR rate, which is around 4%/year.
 
-We should probably take this deal to zero.
+The stranded cost under these assumptions  is approximately $10 billion.  The 
+spreadsheet shows the overmarket costs by contract.  Note: a negative 
+"mark-to-market" equals a positive stranded cost.
 
-Carlos - Please check with measurement to determine if this volume is 
-correct.  We may have some bad information feeding through.
+As before, this analysis is based upon Enron's confidential forward curves.  
+Approval from Tim Belden is needed before this analysis can be released.
 
-D
+Alan Comnes
 
-Julie Meyers
-12/20/2000 01:58 PM
-Have you found anything?
+FYI.  You may have read that Calpine is close to reaching a deal with the 
+state on its overcharges (about $240MM).  Note from structuring's analysis 
+that Alan sent around that Calpines share of the stranded costs is about 45% 
+of the total amount of stranded costs arising from the DWR contracts.  That 
+is, of the $9.5B (present value) of stranded costs, the Calpine contracts 
+account for about $4.4B  So, in exchange for settling on $240MM, Calpine gets 
+$4.4 B.  Nice work if you can get it.
 
-Julie
+Thought you'd like this....
+Socialism: You have two cows. You keep one, but  must
+give the other to your neighbor.
 
-Katherine Herrera@ENRON
-12/19/2000 09:45 AM
-Julie-
-Sales 
-#451362
+Communism: You have two cows.  The government takes
+both and provides you with milk.
 
-We billed Wyman Gordon 363 mmbtus at $4.7328 in Sept 2000.
+Fascism: You  have two cows. The government takes
+both and sells you the  milk.
 
- I spoke with Richard Moran at Wyman Gordon and he indicated that he has not 
-had any physical gas deals with us in over a year and does not owe us the 
-$1,718.01 we billed him for September.
+Bureaucracy: You have two cows. The government
+takes them,  shoots one, milks the other, pays you
+for the milk, and then pours it down  the drain.
 
-Can you please validate if this is his gas or if this deal ticket should have 
-been linked to some type of financial deal.  
+Dictatorship: You have two cows. The government
+takes both,  then shoots you.
 
-Thanks- Katherine
+Capitalism: You have two cows. You sell one and buy
+a  bull.
 
-This gas should be allocated to deal 70499 (Unit Gas Transmission).  That 
-point is already on the ticket (under ENA).
+Democracy: You have two cows. The government taxes
+you to the  point that you must sell them both to
+support a man in a foreign country who  has only one
+cow, which was a gift from your own  government.
 
-D
+Corporation: You have two cows. You lay one off,
+force the  other to produce the milk of four cows, then
+act surprised when it drops  dead.
 
-Clem Cernosek
-12/19/2000 06:04 PM
-Daren:
+California: You have two cows. The state tells you how
+to milk  your cows, when to milk your cows, how much to
+milk your cows and the most  that you can charge for the
+milk. You go broke and sell the cows. The state  calls you
+greedy and blames you for the current milk shortage.  
 
-During the period of 9/5/99 thru 9/6/99, the above meter recorded flow of 
-3,962 Mmbtus.  There was no deal at this meter the month prior or after.  
-Currently, Logistics has these volumes recorded to HPL Strangers Gas 
-Contract.  In order to correct this, HPL Logistics needs either a deal to 
-record these volumes which have flowed into HPL's pipeline or Logistics needs 
-approval to writeoff these volumes to Unaccounted for Gas.  (Please print, 
-sign, and return the original to Clem Cernosek).
+Thanks.Glad to hear it.
 
- ________________________________________________________________
- APPROVAL to Writeoff the volumes to Unaccounted for Gas Loss
+Sue and I discussed, and if it ain't too much trouble, I think the search 
+should go from 1996-1998 and should include any letters to FERC from any 
+legislator (but Peace in particular) and any PUC commissioner (i.e., Fessler).
 
-     OR
+Best,
+Jeff
 
- ________________________________________________________
- Deal/Deal Ticket#/Customer (Buyer/Seller)
+Congratulations, Chris.
 
-Thank,   Clem
-
-Aimee, 
-
-I have updated deal 15765 in Sitara for this change effective today.
-
-D
-got a call last night from Carbide - they rescinded the change from 14,000/d 
-rate to 6,000/d rate for safety net gas that was due 9am this morning. 
-
-So here's where we should be now with Carbide:
-
-Seadrift - no saftey net, just the 10,000/d baseload deal
-
-Texas City - 10,000/d of the term deal, plus 14,000/d of safety net, total 
-24,000/d
-
-call with questions
+Best,
+Jeff

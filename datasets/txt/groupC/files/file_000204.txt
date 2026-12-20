@@ -1,76 +1,74 @@
-Run facilitation by location reports for November 1st for
+What type of computer do you have?  (Desktop,  Laptop,  Both)  
 
-Columbia Energy Services ???(Inc I think)
+Do you have a PDA?  If yes, what type do you have:   (None, IPAQ, Palm Pilot, Jornada)  
 
-and
+Do you have permission to access anyone's Email/Calendar?  
+    If yes, who?  
 
-The New Power Company
+Does anyone have permission to access your Email/Calendar?  
+    If yes, who?  
 
-and 
+Are you responsible for updating anyone else's address book?  
+    If yes, who?  
 
-Enron Energy Services, Inc.
+Is anyone else responsible for updating your address book?  
+    If yes, who?  
 
-thanks
+Do you have access to a shared calendar?  
+    If yes, which shared calendar?  
 
-Call me buddy.  Ingrid wants to come over and do a dog and pony show about 
-Transco's new ??system?? I think.  AND I suggested she meet with EES and ENA 
-at the same time.
+Do you have any Distribution Groups that Messaging maintains for you (for mass mailings)?  
+    If yes, please list here:  
 
-I'm thinking around the 1st week in November.  What do you think?
+Please list all Notes databases applications that you currently use:  
 
-I need to check this one.  We have several contracts with evergreen clauses.  
-I didn't think this one had an evergreen clause but maybe it did.
+In our efforts to plan the exact date/time of your migration, we also will need to know:
 
-Brenda H Fletcher
-10/20/2000 10:32 AM
-Deal # 118000 - Your comments on the terms tabs was this was 1 year deal 
-which would end 9/30/2000.
-I noticed that Jesse extended the date range to 2001.  Is this correct?
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):      
 
-BF
+This is everything for PNM.  We still need to buy 25mw heavy load at Pinnacle Peak.  PNM did everything else.  I will send you a complete email as soon as we procure the last piece.
 
-I changed the end term date on cglf k#50250 from 10/31/2000 to 7/31/2001.
+Thank you,
+Holden
 
-I changed the end date on CGLF k#42789 (deal 156388) to 10/31/2001.  
+ 
 
-Correction on the 4,018 dth from CPA (offer #30496), the receipt point is 
-Broad Run, not Leach.
+Critical Migration Information:
 
-Chris Germany
-10/19/2000 03:25 PM
-I meant the top 4 contracts
-Chris Germany
-10/19/2000 03:23 PM
-You are correct.  The top 3 contracts were released to CES and the bottom one 
-is released to ENA.  I will execute all of them and re-release the CES's 
-contracts to ENA.
+1. Your scheduled Outlook Migration Date is THE EVENING OF : May 2nd
+2. You need to press the "Save My Data" button (only once) to send us your pre-migration information.
+3. You must be connected to the network before you press the button.
+4. If a POP-UP BOX appears, prompting you to "ABORT, CANCEL OR TRUST SIGNER" please  select TRUST SIGNER.
+5. Any information you Add to your Personal Address Book, Journal or calendar after you click on the button will need to be manually re-added into Outlook after you have been migrated.
+6. Clicking this button does not complete your migration to Outlook. Your migration will be completed  the evening of your migration date.
 
-Michael H Garred@EES
-10/19/2000 01:49 PM
-Everything looks fine with one exception.  The contract at the bottom (K# 
-61825) should have already been in ENA's name starting Nov-00 through 
-Oct-2001.  PLEASE CONFIRM THIS .
+    Failure to click on the button means you WILL NOT get your Calendar, Contacts, Journal and ToDo information imported into Outlook the day of your migration and could result in up to a 2 week delay to restore this information.
 
-mhg
-x35488
+If you encounter any errors please contact the resolution center @ 713-853-1411 
 
-Michael H Garred
-10/19/2000 01:38 PM
-Jeff, can you verify the mdq's in yellow below?  Do we have to take the Gulf 
-capacity per the LDC?
+Outlook Migration Team@ENRON
+04/30/2001 09:02 PM
+Current Notes User:
 
-CHRIS --> JEFF HAS IS NOW ON THE NETWORK.  HE CANNOT NOT RECIEVE EMAILS SENT 
-TO HIS OLD ADDRESS.
+REASONS FOR USING OUTLOOK WEB ACCESS (OWA)
 
-Chris Germany@ECT
-10/19/2000 12:47 PM
-Call me when you get a chance.  There is some new capacity to execute for 
-November.  Expiring contracts are show in purple, the new contracts are shown 
-in yellow.  Ignore the demand charges for now, I did not verify them.  I 
-won't execute these until I hear from you.
+1. Once your mailbox has been migrated from Notes to Outlook, the Outlook client will be configured on your computer.
+After migration of your mailbox, you will not be able to send or recieve mail via Notes, and you will not be able to start using Outlook until it is configured by the Outlook Migration team the morning after your mailbox is migrated.  During this period, you can use Outlook Web Access (OWA) via your web browser (Internet Explorer 5.0) to read and send mail.
 
-The capacity listed below was purchased from the pipeline.  Scott said Jeff 
-gave us the OK on this one.  
+PLEASE NOTE:  Your calendar entries, personal address book, journals, and To-Do entries imported from Notes will not be available until the Outlook client is configured on your desktop.
 
-Are you guys looking for people?  I have a call from an ex KN Energy lady 
-looking for a job.
+2. Remote access to your mailbox.
+After your Outlook client is configured, you can use Outlook Web Access (OWA) for remote access to your mailbox.
+
+PLEASE NOTE:  At this time, the OWA client is only accessible while connecting to the Enron network (LAN).  There are future plans to make OWA available from your home or when traveling abroad.
+
+HOW TO ACCESS OUTLOOK WEB ACCESS (OWA)
+
+Launch Internet Explorer 5.0, and in the address window type:  http://nahou-msowa01p/exchange/john.doe
+
+Substitute "john.doe" with your first and last name, then click ENTER.  You will be prompted with a sign in box as shown below.  Type in "corp/your user id" for the user name and your NT password to logon to OWA and click OK.  You will now be able to view your mailbox.
+
+	
+
+PLEASE NOTE:  There are some subtle differences in the functionality between the Outlook and OWA clients.  You will not be able to do many of the things in OWA that you can do in Outlook.  Below is a brief list of *some* of the functions NOT available via OWA:

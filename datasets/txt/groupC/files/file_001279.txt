@@ -1,71 +1,75 @@
-draft
+Week 2 (May 21-25)
 
-Effective immediately, reporting responsibility for Global Strategic Sourcing 
-("GSS") will move from Enron Net Works to Enron Corp.  George Wasaff, 
-managing director, will report directly to Rick Causey, executive vice 
-president and chief accounting officer for Enron.  GSS, formed February 1, 
-2000, will continue to focus on supply-chain management world-wide for 
-Enron.   We believe this change in reporting will leverage and enhance GSS's 
-global reach and effectiveness while allowing ENW to focus on its core 
-mission of creating new electronic market places.
+Continue working on Full Requirements model.
+Work with Risk Management (Stacey White's group) to set up delivery points =
+and curves in Enpower.=09
+Begin to book deal in Enpower - Getting access to Enpower took some time.
+Discovered that our assumption on hours for the 12x12 was incorrect.   We h=
+ad gotten about 1/3 of the deal booked by the time we realized this.
+At times, the database tables would run out of space, because we have never=
+ entered a deal of this size in the test database.  This would keep us from=
+ entering any new data.
 
-The information for Mike is correct.  He does not have a pager.  Please feel 
-free to contact me if you have any questions.
+Week 3 (May 29-June 1)
+
+Finished Excel Full Requirements model.  The EES Batch and the Wholesale mo=
+del tie out except for some minor differences on discounting and ICAP.  The=
+ current ICAP curves are            $/MW-day, and they are not calculated u=
+sing the correct numbers of days (i.e. June and July have the same MW/day p=
+rice, even though there are 30 and 31 days, respectively, in each month).  =
+This can be fixed in the curve files.  In the future we should mark the cur=
+ves as $/Kw-month.
+Again, we ran into problems with the test database.
+Completed booking in Enpower.
+
+Week 4 (June 4-5)
+
+Took 2 days to get a MTM valuation (portcalc) to work.
+Discovered deal entry errors in booking.
+
+=09
+
+Sounds OK for now.   Long term, your portfolio manager should know how to value options.
+
+Mr. Presto,
+Your current fee is 1%. I called the PaineWebber online services. There is
+no way to make the system reflect the fact that your NQ stock options don't
+go below zero. I did create 2 new portfolios for you though. So now we have
+the following:
+
+Presto-ENRON: Lists all stock options along with their gain/loss(first on we
+created)
+Presto-Enron Restricted: Lists only your restricted shares
+Presto-Enron3: Lists only those options that have a value greater than zero.
+This portfolio, I can update monthly for you, or as often as you wish. This
+is, I feel, the way that will give us the truest overall value of your stock
+options, and it will also help us focus on the in the money options for
+exercise purposes.
+
+Please let me know what you think.
+
+Thanks,
+Hank Emery
 
 Thanks.
 
-Cathy Phillips
-X-36898
+    -----Original Message-----
+[mailto:IMCEANOTES-+22Emery+2C+20Henry+22+20+3Chenry+2Eemery+40ubspainewebbe
+r+2Ecom+3E+40ENRON@ENRON.com]
 
-Christie Connell@ENRON
-07/05/2000 03:35 PM
-I am updating Rick Causey's contact cards. Are these your correct #'s.
+   Sent:   Friday, June 08, 2001 8:31 AM
+   Will do. Let me figure something out for the online portfolio. The only
+   problems we have for the online portfolio are that it is pretty limited
+   in
+   our parameters. We'll figure something out though.
 
-H. 281-895-6855
-Cell 713-562-3555
-Pager ?
+   Thanks,
+   Hank Emery
 
-Thank you for your response.
-Christie Connell
-
-George, below is my first cut at the brief announcement.  As we discussed i=
-t=20
-may be combined with a Jay and Allan announcement but never the less it wil=
-l=20
-go out friday evening.
-
-Please make recommendations and return as soon as possible for my review.
-
-Thanks,
-mike
-
-George Wasaff, MD for Global Strategic Sourcing, will be moving direct=20
-responsibility for his entire organization from Enron New Works to Rick=20
-Causey=01,s organization.  This global  group has been very successful in=
-=20
-developing and executing its new business and we believe that this is the=
-=20
-best fit in the organization to complete its aggressive goals and=20
-objectives.  George will report directly to Rick Causey.
-
-I hope some of these help.  They are similar in nature but may have different 
-pieces inlcuded in them.  I recommend flipping through them quickly and 
-eliminate extras or ones that you don't need.
-
-Call me if you need anything else.
-
-mike
-
-By the way, I still couldn't open this.
-m
-
-I think he is an excellent choice if he has time.  Will he have help?
-m
-
-   
-
-Jenny,
-
-I would suggest Keith D. what do you think?
-
-P.
+   -----Original Message-----
+   I think you forgot the cash position.  I would rather have on-line
+   valuation, even if the $'s aren't perfect.   I like to look at my
+   personal
+   equity portfolio (includes Enron hedging) separate from Enron granted
+   stock
+   and option value.

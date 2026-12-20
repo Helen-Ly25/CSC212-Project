@@ -1,78 +1,102 @@
-Alternatively, would you be interested in a company like Enron
-or another energy company in Houston?
+<OMNICalendarEntry>
+<OMNICalendarEntryID>252</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+ko 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+pa 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+li
+</OMNICalendarEntry>
 
-Please, let me know.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>253</OMNICalendarEntryID>
+<OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn nava Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+mogajufe 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+</OMNICalendarEntry>
 
-Vince
-
-iris.mack@bnpparibas.com on 05/25/2000 09:20:01 AM
-
-Hi,
-
-     How are you?  Thank you kindly for your email.  Sorry I have not
-responded
-sooner.
-
-     Currently I am working in Derivatives Structured Products and Risk
-Management at BNP Paribas in London.  Although I currently enjoy living and
-working in London, I may need to return to the states - because of my
-mother's
-failing health.
-
-     Do you know of any good contacts at investment banks that I may
-forward my
-details to?
-
-     For your information, I have attached my CV.  (Please see attached
-file:
-Iris Marie Mack.doc).
-
-     Thank you in advance for your time and consideration.
-
-Kind regards,
-Iris Mack
-
-44 (0)20  7595 8665 (work)
-44 (0)20  7229 9986 (home)
-
-(See attached file: Iris Marie Mack.doc)
-
-Internet
-
-bcc:
-
-Iris,
-
-Please, feel free to give me a call when you have a few minutes.
-I shall be glad to chat with you.
-
-Vince
-
-iris.mack@paribas.com on 03/30/2000 02:24:27 AM
-
-Dear Dr. Kaminski,
-
-     How are you?  It was nice to meet you at the Real Options conference
-in
-NYC.
-
-     I was intrigued by some of the comments in your conference talk.  In
-particular, by your use of real options to hedge financial options.  This
-is
-something I am interested in as well.
-
-     When you have some time, could we chat about this topic in a bit more
-detail?
-
-     Thanks for your time and consideration.  Hope to hear from you soon.
-
-Regards,
-Iris Mack
-
-This message is confidential; its contents do not constitute a
-commitment by BNP Paribas Group* except where provided
-for in a written agreement between you and BNP Paribas Group*.
-Any unauthorised disclosure, use or dissemination, either
-whole or partial, is prohibited. If you are not the intended
-recipient of the message, please notify the sender immediately.
-*BNP Paribas Group  is a trading name of BNP SA and Paribas SA
+<OMNICalendarEntry>
+<OMNICalendarEntryID>254</OMNICalendarEntryID>
+<OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+gomuco
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+kipodu M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 poga
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+sidupebu
+vocapele
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+</OMNICalendarEntry>

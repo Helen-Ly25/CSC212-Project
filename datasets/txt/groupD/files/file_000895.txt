@@ -1,78 +1,89 @@
-Tracee Bersani
-	11/28/2000 02:59 PM
-		
-Rob/Kay,
-As discussed in today's meeting, I have the turbine serial numbers for you:
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-1.  LM 6000 Serial numbers: 
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Regards,
-Tracee
-713-345-5688
-
-At the risk of sounding like a wimp, I may just go home after my hair 
-apptment.  I don't feel up to snuff, and I think it is my sinuses (check the 
-weather).  I can work from there just as well as I can from here, only in my 
-jammys.
-
-Kay
-
-I think he needs meds, including Prozac or something like that.  He is flat 
-out having an anxiety attack.
-
-There's a front coming in, and I'm surprised my sinuses aren't bad.  You know 
-since I got off the allergy shots, I've been feeling a whole lot better.  
-I'll be interested to see what the CT scan looked like too.  
-
-Dan called and said he had lost 4 pounds in 2 hours and was wigging out.  He 
-was going to wait another 2 hours and then call the doctor.  He's driving 
-himself crazy.  They need to give him some meds to calm him down.  I hope 
-it's nothing serious.
-
-I don't blame you for wanting to go home.  I know where to find you if I need 
-you.  I'll put calls into voicemail, but I'm not going to tell anyone you are 
-at home (unless you want me to).
-
-	Kay Mann@ENRON
-	11/29/2000 12:48 PM
-		 
-At the risk of sounding like a wimp, I may just go home after my hair 
-apptment.  I don't feel up to snuff, and I think it is my sinuses (check the 
-weather).  I can work from there just as well as I can from here, only in my 
-jammys.
-
-Kay
-
-He needs to stay away from the scales.
-
-I think so too, but you can't convince him of that fact.  I'm calling him now.
-
-He said he's ok, just hanging out, but is going to weigh again at 2pm.  He 
-said he'd call me if he's lost more weight.  
-
-	Kay Mann@ENRON
-	11/29/2000 01:44 PM
-		
-I think he needs meds, including Prozac or something like that.  He is flat 
-out having an anxiety attack.
-
-There's a front coming in, and I'm surprised my sinuses aren't bad.  You know 
-since I got off the allergy shots, I've been feeling a whole lot better.  
-I'll be interested to see what the CT scan looked like too.  
-
-Dan called and said he had lost 4 pounds in 2 hours and was wigging out.  He 
-was going to wait another 2 hours and then call the doctor.  He's driving 
-himself crazy.  They need to give him some meds to calm him down.  I hope 
-it's nothing serious.
-
-I don't blame you for wanting to go home.  I know where to find you if I need 
-you.  I'll put calls into voicemail, but I'm not going to tell anyone you are 
-at home (unless you want me to).
-
-	Kay Mann@ENRON
-	11/29/2000 12:48 PM
-		 
-At the risk of sounding like a wimp, I may just go home after my hair 
-apptment.  I don't feel up to snuff, and I think it is my sinuses (check the 
-weather).  I can work from there just as well as I can from here, only in my 
-jammys.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

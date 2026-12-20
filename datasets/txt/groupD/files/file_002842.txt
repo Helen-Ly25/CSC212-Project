@@ -1,74 +1,81 @@
-Hey Phillip,
-I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
-Bharat
+Here is a map of Genco.  I'm still looking for some other summary information.
+Ben
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+This periods time sheet.  Thanks
+Ben
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+Susan:
+Here are some answers to some of your last questions.  If you could forward 
+these on to Scott and Amy I would appreciate it.  
+Ben
 
-I think that the correlations for the points in the Aruba book must be different.  Her position is 5 contracts long in the book and her VaR is $500K.  Is there any way you can tell me the correlations that are being used for the points that she has positions at in that book?  The pub codes are : IF-NNG/VENT, NGI/CHI. GATE, CHI./N/BORDER, NGPL-IOWA0ILLIN,UF-NGPL/OK-NW, NGI/CHI./PEOPLE,NGI/CHI./NIPSCO,ML7/CG.  Any help you can provide would be much appreciated.  Thanks.
-PL
+This came back for some reason.  Here it is again.
+Ben
+Benjamin Rogers
+11/01/2000 01:38 PM
+Here are some of the remaining questions we have answers to.  Please give me 
+a call if you have any questions.  Thanks!
+Ben
 
-Hey Phillip,
-I'm a little busy right now but, will be by later.  Hope the graphs below get you started?
-Bharat
+Good to hear from you.  Have a good trip up in NYC and I will talk to you 
+when you get back.  In the next couple of days pull up the Enron ticker and 
+check out the other deal I have been working on.  We closed it this weekend.
+Regards,
+Ben
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+Here are some of the remaining questions we have answers to.  Please give me 
+a call if you have any questions.  Thanks!
+Ben
 
- << OLE Object: Picture (Device Independent Bitmap) >> 
+What are you doing sending me this crap!  I want some dirty jokes!  I want 
+some stories of wild, drunken nights, not this stuff.  We are getting into 
+NYC on late on Friday night.  I am picking up my number early on Saturday 
+morning.  Would you be interested in going to dinner with a group of us to 
+Tony Dinapoli's on upper east side on Saturday night?  Were getting there at 
+approx. 7:30pm.  Give me a call about this.  See ya
+Ben
 
-I think you will have to log off.  I approved the request.  Look at the status of your request and see if it says final approved.  If it does than try logging off and trying again.  Thanks.
-PL
+I will send the fax to you right now.  Thanks!
+Ben
 
-Phillip,
+Jane:
+Refer to question #2 for the Gleason answer.  Please let me know if you have 
+any other questions.
+Ben
 
-I tried Sitara out.  Do I need to log off to get the sitara updates?  Or is that a different group I need to contact??
+No.  They have done alot of bad deals, in terms of overpaying for assets.  
+The rumor was going around we were going to buy them back, but wasn't pre 
+announced or anything.  See ya
+Ben
 
-Thanks
-Jim
+This weekend is out of the question - the BIG race is on Sunday up in the Big 
+Apple.  Megan and I leave for NYC on Friday afternoon.  We will be getting 
+back on Monday.  Watch ABC between 10:00am and 3:00pm, they play it down 
+here.  Good deal with KMI.  I sent Susan a congratulations email this 
+morning.  I'll talk to you soon.
+Ben
 
-I'll come by tomorrow, if you have time, for a TDS lesson.
+Jane:
+Here is the answer to the Wheatland question.  I am currently tracking down 
+the answer to the Gleason question, which I should have very shortly.
+Ben
 
-Please forward to your master email list of all of the risk management/OA g=
-roup:
+I wish I had taken the Bar with that special treatment - sign me up!  The big 
+race is this weekend, so I hope I don't break a leg.  We leave Friday 
+afternoon and get back on Monday.  I will be walking very slow next week.  
+Let's try and get together next week sometime for a little dinner.  See ya
+Ben
 
-We are planning a group outing for a road trip to The Coushatta Casino.  Th=
-e trip will be via chartered bus(yes there is a functioning toilet on board=
-) and beverages and snacks will be provided(alcoholic and non-alcoholic).  =
-We are planning on leaving the Enron building at 6 p.m. on a Friday and ret=
-urning before 6 a.m. on Saturday.  For those of us that run books, if we ar=
-e not done running our books by 6 p.m.  we will need to come back on Sunday=
- between 4 - 6 p.m. to sign off with the Benchmark guys.  If you do not wis=
-h to go on the trip and you are not done by 6 p.m. on Friday, simply finish=
- your P&L and hedge strip and your lead will sign off with the Benchmark gu=
-ys.  Here is the issue, we have selected two dates, please respond which da=
-te you prefer and if either date is good for you.  We have to have an accur=
-ate head count to give to the bus company.  If we guarantee a number and th=
-at number does not show, the trip is cancelled per the bus company.  If you=
- agree to a day and we provide the final head count a week in advance, barr=
-ing an emergency, it is expected that you will attend to keep the trip from=
- being cancelled for all of your teammates.  The dates we have selected are=
- Friday October 19th and Friday November 9th.  Please respond to AC by 5 p.=
-m. Monday October 8th.  Thanks and we look forward to another fun outing.
-PL
+Congratulations!  Now we can really put you to work!!  Hope you had a little 
+fun yesterday celebrating.  Talk to you guys soon.
+Ben
 
-this post id for FT-IM-CENTR-CAD-GDL and it is official.  For some reason it is not coming through risktrac.  There are no deals in this book.
-PL
-
-1. move to the appropriate book based on the logic - Canadian deal needs to go to CAD
-2. should only have to change deals from NG-Price to bankruptcy (deals are not in any other book)
-3. The Canadian logic deals will probably be in GJ and the US logic should be in NG
-4. Financial only
-5. Cutoff date 1/1/2002
-
-These are interbook deals and I need to confirm the following:
-
-1. Which Bankruptcy book you want to move the deals to? BANKRUPTCY (166660) or BANKRUPTCY-CAD (166762)?
-2. Change the counterparty of the deals associated with FT-CAND-TERMIN (166764) or FT-CAND-GONE-PR (166767) from NG-PRICE(11360), ENA-FT-WT-SOCAL(108201), ENA-WT-CAL(105544) to Bankruptcy (166660 or 166762)?
-3. Should we should NGGJ as the commodity instead of NG?
-4. Financial deals only
-5. Cutoff date 1-jan-2002
-
-Those two counterparties could be currently  in NG-Price, ENA-WT-Socal, or ENA-WT-Cal, not just NG-Price.
-
-Thanks
+Teseo:
+It was a pleasure meeting you.  I enjoyed our conversation, which I hope was 
+helpful with regards to understanding how Enron operates.  Enron is truely a 
+great place to work.  It's a lot of hard work, but your having a lot of fun 
+doing it.  I hope all your interviews went well on Saturday.  Good luck with 
+the second year and please don't hesitate to contact me if you have any 
+additional questions.
+Regards,
+Ben

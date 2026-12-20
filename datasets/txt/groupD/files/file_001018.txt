@@ -1,74 +1,75 @@
-See ya, 
-Stacy 
+--The Michigan PUC presumably approved the PPA (prior to the first amendment) 
+in a published Order.  Was there anything in that Order or the submissions 
+(or exhibits thereto, including financial projections) that might provide 
+some guidance?
 
-************************************ 
+--My guess is that there must be other CMS QF PPAs with the same type of 
+pricing structure since this issue essentially would arise in every instance 
+where the COD was not a Jan.1.  Do we (or local counsel) know whether this 
+may be a "global" attack by CMS on these types of PPAs?
 
-Stacy Erb 
-Apple Computer 
-Director, Education Sales Division 
-512-674-2890, office 
-512-415-8133, mobile 
-erb@apple.com 
+--While not directly relevant to the contract interpretation question, 
+confirm with local counsel that CMS would have recovered the "excess" 
+capacity payments from its customers--so that it presumably would have to 
+issue a customer refund if it were to prevail on its claims.
 
-************************************ 
+--CMS "self bills" itself under the PPA.  Has the statute of limitations run 
+on any of its claims for refunds for prior years?  Can CMS's prior course of 
+dealing be used to support MPLP's contractual interpretation, or is there 
+otherwise an equitable argument that CMS should not be able to recover prior 
+"overpayments" (as opposed to prospectively adjusting the capacity 
+payments)?  (This could be particularly helpful to try to settle out the 
+dispute on the basis that MPLP would concede the issue on a prospective basis 
+only).
 
-I'm in my office now
+--The cover letter from CMS suggests that the alleged payment error resulted 
+in payments in excess of the avoided cost rate authorized by the PUC.  Isn't 
+this determination to be made over the life of the PPA, rather than for any 
+particular period?  Assuming CMS's statement is correct, I assume it does not 
+affect the validity of the PPA, but only whether CMS can recover the "excess" 
+amount in rates?
 
-Upon repressurizing the Station 13 yard piping it was discovered that the new side valve installed has a leak.  We have instructed the team to go ahead and try to resolve/fix this problem now.  The market continues to underburn and we will have no problems today making all deliveries while they continue to work at station 13.
+--Do we have any leverage in the event we were to raise this dispute with the 
+PUC?  If so, can this be used in the context of trying to work out an overall 
+restructuring of the PPA?
 
-The bad news is that if they can not resolve this valve problem today, then there is a strong possibility that we will have to do this outage again.
+Certain Points in Support of MPLP's Position
 
-Gary Smith asked me to come by his office before noon.  I am in gas control now -- I stopped by your office with Connor.
+--The definition of "Contract Capacity Factor" provides for a calendar year 
+determination and, most importantly, provides for a partial year calculation 
+for the year in which the COD occurs that ends at the end of that calendar 
+year.  If the capacity charge should be adjusted as of the anniversary of the 
+COD date, it arguably would not make sense to have a partial year calculation.
 
-The Phase V team has completed their work at Station 13.  Currently the operations crew at Station 13 is purging and packing the 30" mainline at Station 13 to the first valve section.  They are about one hour from completion.  We will return our mailine valves and horsepower to normal operating status when they are done.
+--Sec. 10(a) provides that if in any calendar year the Contract Capacity 
+Factor is less than 60%, then the capacity charges set forth on Exhibit D 
+"shall be adjusted for the next calendar year as follows.... The capacity 
+charges for the following calendar year shall then be determined....  
+(Emphasis added).  This section makes specific reference to Exhibit D and 
+makes the adjustment effective for the next calendar year, not on the next 
+anniversary of the COD.  It arguably would not appear to make any sense to 
+apply the Contract Capacity Factor adjustment on a calendar basis, but 
+determine the capacity charges on a COD anniversary basis if no adjustments 
+thereto are required because the Contract Capacity Factor levels do not 
+require an adjustment.
 
-The market only took a 1375 on the 1550 schedule; thus, we were able to keep the market well packed up, and we are in great position for making all deliveries again today.
+ --NOTE:  The counter-argument, however, is that the foregoing language only 
+pertains to the computation of a percentage "haircut" or adjustment that is 
+applied to the stated capacity charges on Exhibit D, whatever those may be, 
+rather than to when the annual stated capacity charges are effective.  That 
+is, making this adjustment on a calendar year basis, even though the 
+scheduled capacity rates change each October 1, is not necessarily in 
+conflict with the rest of the PPA.
 
-FP&L only took 700 yesterday and they only want to target 720 today.  They have 783 scheduled today.  They had orginally nominated 850+ with the anticipation that they might lose some gas this weekend.  I think they are happy so far this weekend with our flexibility afforded to them.
-
-I will email you when the line is completely turned back to us at Station 13.
-
-If you are church, please do not respond to this email -- I would not want responisiblity for causing you to stumble into 
-the sin of not listening to the sermon.
-
-----Original Message-----
-Please give me this mornings update -- as I will be sending out a new status report when I get to the office at noon
-
-Great!
-
-FYI - FPL conducted a "test" wire yesterday and successfully sent a penny to our new Citibank account.  We should not have to worry about half of FGT's cash coming in today...
-
-Is this cash coming into TW?
-
-Rick - Stan has announced that there is a hiring freeze in effect.  We will not be permitted to fill this position without making a special appeal to Stan.  Couple this with the fact that I need to present to Danny/Stan a proposal on how we can trim our 2002 O&M and I'm not inclined to make such a pick.   Lets talk about how we can redeploy our current resources to cover....I especially want to talk about how we pick use the accounting coordinators in an expanded role.
- 
- 
- 
- 
-FYI -
- 
-Pat Steele was offered (and accepted) a job from NBPL to schedule gas in Omaha.  Her first day in their group will be December 17th.  
- 
-Unlike the situation with Michelle Cormier, in which my group absorbed the work associated with her vacancy, I will seek to obtain approval to replace Pat's position.
- 
-Rick
- 
-
-Yes, please assure Galen of his need to recuperate.  Will you send him a fruit basket from the group.  How are you coming at getting Debbie Thompson or Blair or Larry Berger lined up? 
-
-Galen's heart catheterization yesterday showed two major blockages, one 99% and the other 75%.  The doctors at St. Lukes installed two stints in the artery to repair these blockages.  Galen said his chest is pain free and the tightness is gone.  His incision on his thigh is very sore and he has not yet been allowed to get out of bed to walk.  I spoke to him this morning and he sounded fairly upbeat and said he should be out of the hospital later on today.  He was concerned about whether he would be able to come in to work on Saturday to process reservation billing.   I assured him that Sheila and I had it covered and he did not need to worry about it.  
-
-Rick
-
-I would like these individuals to have a training with Teb Lokey today or tomorrow.    Teb is aware of my desire in this regard and is awaiting your call to set up the time.
-
-Shelley,  FYI--Rick & I have discussed how we will cover the reservation billing scheduled for Saturday.  Marion & Cynthia will assist us in the coverage as well as Jerry Skirtich who sat  with Galen & I on Tuesday to cover the ncessary steps to generate the billing process.  Galen has a "desk procedure manual" assembled that spells out in detail the billing process.  I'm working w/Larry Hill to ensure the Capacity Release transactions are fed to the old TSS system (still testing this process.)  I've expressed a great sense of urgency surrounding the invoicing process given the cash flow concerns we're dealing with.  Sheila 
-
-Galen's heart catheterization yesterday showed two major blockages, one 99% and the other 75%.  The doctors at St. Lukes installed two stints in the artery to repair these blockages.  Galen said his chest is pain free and the tightness is gone.  His incision on his thigh is very sore and he has not yet been allowed to get out of bed to walk.  I spoke to him this morning and he sounded fairly upbeat and said he should be out of the hospital later on today.  He was concerned about whether he would be able to come in to work on Saturday to process reservation billing.   I assured him that Sheila and I had it covered and he did not need to worry about it.  
-
-Rick
-
-Thanks Gary.  This is an excellent plan.
-
-Corp Security did a quick audit today of the Gas Control Center on EB42 and made several recommendations of some 
-steps we should take prior to some of the expected workforce changes next week.
+--Sec. 2(b) (Effective Date and Term) provides that the Agreement runs for 35 
+years "and thereafter from year to year," unless a party gives at least one 
+year's notice to terminate which termination shall be effective "at the end 
+of the 35 years or any calendar year thereafter." (Emphasis added).  Thus, 
+for example, if one month after the end of the 35 year term--i.e., October 
+31, 2030--a party gave notice to terminate, such termination would be 
+effective December 31, 2031, not September 30, 2031 or September 30, 2032 
+(i.e., not on the anniversary dates of the COD).  Thus, the PPA contemplates 
+in certain respects certain "stub" years and certain "long" years, a 
+contractual scheme that is at least analogous to MPLP's position on the stub 
+and long years for the timing of the scheduled changes in the stated capacity 
+charges on Exhibit D.

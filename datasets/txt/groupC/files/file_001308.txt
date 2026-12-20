@@ -1,72 +1,74 @@
-I know. Houston sucks.
-XO
-J
+Q3 now over, you will each be receiving in the internal mail a copy of the origination numbers associated with each of your groups.  Please could you ensure the numbers are both;
 
-Jay, 
-If I do not get out of this city soon, I am going to jump off of a tall building. 
-Beth Cherry 
-___________ 
-Sr. Creative Consultant 
-EnFORM Technology 
-713.350.1860 
-  
+(i) Correct, and 
+(ii) Correctly allocated
 
-When I think about you, it puts me in a good mood
+Should employees have left the group or company please do not allocate the amount to another originator as this will distort the numbers, just leave the name of the employee and number in place although they have left.   These numbers will be used as a (obviously only one component) component of performance review.  As you know we also monitor the soft targets so please ensure these are correct too.   If you want to check your progress on soft targets - these are available from Faith.
 
- I hope you feel better. I think your work (and work ethic) is phenomenal.
-I will give you many hugs.
-Your biggest fan,
-J
+Please send all alterations to Faith Killen or call her on 30352.
 
-A director was mean to me today and made me cry. That was what that last email was about. Another director was talking to me about it. That was why I was not available for your call. Please do not call and ask me about it. I do not want to talk about it around Fred and Ashley. 
+Thanks
 
-Sorry this took so long. I talked to Geof and got the OK.
-Thanks,
-Jason
+Louise
 
-Jason, did you get a chance to talk to Geof Storey about using the Flexible Deal Viewer? If you want us to install it and let you give it a try give Ahmad a call at 5-4770 and we can come up and install it on your PC.
+Please set up a meeting with me, Geof and Steve Stock
 
-Bill
-3-9952
+Louise Kitchen
+Chief Operating Officer
+Enron Americas
+Tel:  713 853 3488
+Fax: 713 646 2308
 
-Jay,
-We can come to your desk too if our location is not good.
+thanks - stupid though isn't it!
 
-Business Requirement: Realtime Deal Positioning for Wesk Desk Traders.
+Bob Shults
+EnronOnline LLC
+Houston, Texas 77002-7361
+713 853-0397
+713 825-6372 cell
+713 646-2126
+bob.shults@enron.com
 
-We want to see if your group has any solutions that may help traders who are looking into realtime deal positioning for a specific location by counterparty or start&end deal dates.
+Dave
 
-Thanks,
-Franky
+Are you unwinding it?
 
-what the??!?!
+Here's my understanding of what has happened with the interest rate swaps:
 
-http://www.ratemypoo.com/
+As I indicated earlier, the original $32mm was put on for the Linden 6 expansion which never occurred.
+The second swap of $350mm was put on to protect the value of the cash flow from El Paso assuming we would monetize the asset shortly. This hedge does appear to have been set with the El Paso payment stream in mind.
+The original $32mm of swaps DID NOT provide a clean hedge to the remaining El Paso cash flows as they were 10 year bullets while the El Paso payment stream is a 7 year monthly amortizer.
+However, the $382mm of hedges did approximate notionally the asset to be hedged.
+
+It appears that given the assumption the swaps were to have been monetized in a short period of time, a decision may have been made that unwinding and rewinding the "dirty" interest rate hedge was more expensive than wearing the basis risk for a brief time.
+Given that the monetization never occurred, it does appear to me that the $32mm hedge is ineffective and should be removed or replaced if we determine that we should hedge the rate risk associated with the note.
+
+Anyone have anything additional to add? That's the best I could turn up looking back after the fact given the many personnel departures.
+
+ARe you in the office?
+
+As per my email from yesterday;
  
-Beth Cherry
-___________
-Sr. Creative Consultant
-EnFORM Technology
-713.350.1860
+Attached are Pipeline companies, Transmission Company (Ercot) and Canadian companies not on the prior "Louise Approved" list which credit has been working on.
  
-
-Thanks. My battery cap looked a little different. I will try to take it off tonight and will take a picture.
-It wasn't obvious to me at the time how the cap worked (it wasn't nearly as clean around the
-battery as grandmas). Hopefully no more problems.
-
-Jason
-
-Jay,
-Here's 3 pictures as I see Grandma's car.
-One with the hot battery terminal cap on.
-One with the hot battery terminal cap off.
-One showing where the hot cable from your battery connects to your starter.
-Hope they help.
-Love Dad
-PS: Let me know if you get these.  I made the files as small as possible,
-but don't know if they are too big to get to you.
-
+We have been having difficulty tracking down the full legal name for some of the storage and transmission companies, and for AEC storage, there are two names - I assume only one may be required. For any cases where the full legal name cannot be found today, we have included the group name. We will resolve the remaining full legal names on Monday morning, when other staff are available.
+ 
+Dave
+ 
+ 
+ 
+ 
+ 
  
 
-1) It's Grease.
-2) It's 'NSYNC, and I am insulted by your inaccurate spelling of this legendary band's name
+I agree - thanks for this. it will have slow death......................................
+
+Louise,
+
+I only spent an hour on this.  However, I would pass.  This would keep a lot of orig/tech/finance people employed for a while in order to manage it and then work off the pieces.  
+
+This looks like a fairly impressive private asset company - they appear to be good developers, acquirers, etc.  They even say that they that restructured 8 of their PPA's - presumably they restructured the ones that make sense - further reduces our restructuring proposition.  
+
+To me, the QF optionality goes like this:  
+- If you have a high-variable cost QF that operates as a baseload facility, the math works to shut it down or convert to a peaking PPA when the market is low.  
+- If the market is high, you have an easy-to-develop expansion.

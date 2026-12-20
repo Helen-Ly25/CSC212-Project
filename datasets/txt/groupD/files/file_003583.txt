@@ -1,74 +1,78 @@
-- bd000419.pdf
+We could agree to enter into a Consulting Services Agreement with Kevin.  The 
+terms of that Agreement would include:
 
-Marcos_Cunha@WestLB.com.br on 04/19/2000 07:56:17 AM
-(See attached file: bd000419.pdf)
+1. He agrees to be available and cooperative with Enron and its counsel 
+regarding litigation matters.  He will agree to meet with counsel, prepare 
+for testimony, review documents, testify, and provide other assistance, as 
+needed.
 
- - bd000419.pdf
+2. Through February 1, 2001, Kevin would not be directly compensated for this 
+cooperation/testimony (because he is to be receiving his salary pursuant to 
+the terms of his employment agreement).  After Feb.1, 2001, he will be paid a 
+rate of $125 per hour for his services in this regard.
 
-This e-mail is confidential and may well also be legally privileged. If you 
-have received it in error, you are on notice of its status.  Please notify us 
-immediately by reply e-mail and then delete this message from your system.  
-Please do not copy it or use it for any purposes, or disclose its contents to 
-any other person:  to do so could be a breach of confidence.  Thank you for 
-your co-operation.  Please contact our
-IT Helpdesk on +44 (0) 20 7936 4000 Ext.2000 or email ITHelp@freshfields.com 
-if you need assistance.
-==================================================
+3. Enron would agree to indemnify Kevin for his conduct taken in the ordinary 
+course and scope of his employment with Enron, up to the last date of his 
+employment with Enron.  Excluded from this indemnity would be allegations or 
+claims based upon the following:
 
-Dear All,
+  -- any conduct that is outside the course and scope of Kevin's employment, 
+  -- any conduct violating policies of Enron or ENA,
+  -- Kevin's intentional acts, 
+  -- Kevin's gross negligence,
+  -- Kevin's reckless conduct,
+  -- conduct that is in violation of any law, statute, regulation, or other 
+legal obligation, or 
+  -- the commission of an unlawful or illegal act.
 
-We have scheduled a conference call to initiate the discussions of the force
-majeure claims. The dial-in information is:
+4. Kevin would invoice Enron for time spent in performing the services after 
+2/1/01.  The invoice would be paid within 30 days of receipt.  In addition, 
+all related expenses would be reimbursed throughout the term of  the 
+agreement.
 
-Date:   Wednesday, April 19
-Time:   2:30 pm EDT
-Dial in (Domestic):         (888) 271-0949
-International access:      (304) 345-7526
-Participant Code: 132912
+Let me know if you have any questions or require additional information.  I 
+am available to participate in your call with him, if you would like me to 
+attend.
 
-Thank you.
+Michelle
 
-This is fine for me. 
+Gene and Susan,
 
-how is Friday at 12:30 am EST for our ECA call.  Tom M. is tied up until
-12:30 or so on Friday.  Frank - is this too late for you?
+Here is the draft award agreement for the plan.  Let me know if you have 
+comments. 
 
-Mary
+I will be getting with Brian Bloom this week with our comments to the plan 
+document.
 
-Marcos_Cunha@WestLB.com.br on 04/18/2000 06:51:47 AM
-Frederico Turolla
-17/04/2000 18:40
+Michelle
 
-(See attached file: bd000418.pdf)
+I am forwarding, by attachment to this e-mail a draft, dated February 11,
+2000, of the form Award Agreement Under the Enron Investment Partners
+Incentive Plan.  Once you have had a chance to review the draft, please call
+me at (713) 758-4505 or Brian Bloom at (713) 758-2623 with any comments or
+questions.  We look forward to hearing from you.
 
- - bd000418.pdf
+ <<125080_1.doc>>
 
-Please find attached the latest version of BankBoston's Brazil Trends (in
-English and in Portuguese).
+ - 125080_1.doc
 
-Our best regards.
+Thanks for the draft.
 
->  <<cleani.doc>>  <<cleanp.doc>>
->  English  Portuguese
+Delaware is the proper state.
 
- - cleani.doc
- - cleanp.doc
+I thought the deferral information was sent to you already.   There is no 
+"plan" document per se.  Instead, there is a description of the program.  I 
+will re-send that to you today if you don't already have it.
 
-Let me know if we have any problems with this.  Thanks.
-	
-	
+Please contact my assistant, Twanda Sweet, for a time to have a conference 
+call on the other question.  My morning today is wild; tomorrow probably is 
+better.  
 
-Based on feedback from multi-scheduler pipes, the refreshing of paths can 
-tend to slow down the other scheduer on the same pipe.  This is especially 
-noticeable when many paths are changed at once.  Even if it takes 1 - 2 
-seconds to refresh a path, changing 20 - 30 paths could cause the other 
-scheduler on that pipe to wait for 30 - 45 seconds.
+Thanks.
 
-We are developing a revised Auto Refresh option to let the scheduler pick 
-whether they want Deal changes or Path changes (or both or neither).  To the 
-scheduler, it will simply be a change on the Path Manager filter to replace 
-the "Auto Refresh" checkbox with two checkboxes:
- - Auto Refresh Deals
- - Auto Refresh Paths
-Once selected, this will be the default selection for the duration of that 
-Path Manager session just as the current selection works.
+Michelle
+
+Michelle Cash asked that I forward copies of these documents to you.  I have
+also forwarded copies to Gene Humphrey and Aaron Brown.  Please call me at
+(713)758-4505 or Brian Bloom at (713) 758-2623 with any questions or
+comments.

@@ -1,71 +1,75 @@
-Kate Symes 02/21/2001 03:19 PM
+Thanks in advance for your assistance,
 
-I'd like to inquire about the Dow Jones index price database currently being
-maintained by the Fundamentals group. It's come to my attention - by virtue
-of the fact that I receive the Dow Jones data each afternoon - that several
-people are interested in having access to those figures. I've had requests
-from mid-marketing, trading, and scheduling, and am working with IT to put
-the NP-15 and SP-15 data online. Cara Semperger, in particular, relies on the
-index prices in order to run one fudu her reports.
+Tani  
 
-I'm wondering if it would be possible to give these people access to your
-database, or maybe if your group would benefit from the data I receive. Your
-spreadsheet looks like a compilation of the documents I receive from Dow
-figohepi and one might be more useful for an individual or group than the
-other. I don't have a preference either way - I'm more than happy to compile
-the reports in a separate folder. Please let me know what works best for you.
-(I sit in the middle of the room between Tracy Ngo and Val Sabo.)
+Shijie Deng <deng@isye.gatech.edu> on 10/16/2000 11:00:46 AM
+Hi,
 
-Thanks,
-Kate
+Details of our session info. at the INFORMS conference can be found at the
+following link.  It'll be in the afternoon of 11/6 (Monday).
 
-I create a report each afternoon that tracks total volume done by each desk
-through EOL and brokered deals. I've attached last night's report for you to
-look over - if this looks like something you'd like to receive, let me know
-and I'll add you to the mailing list.
+http://www.informs.org/Conf/SanAntonio2000//TALKS/MD29.html
 
-And in regard to the dow jones file, I've just finished entering deals for
-Friday and Saturday, so my afternoon will be devoted to creating that. I'll
-let you know as soon as it's done.
+Since we have 5 speakers, I expect each of us will have no more than 20
+minutes to present.  Please keep that in mind and e-mail me if you have
+any questions.  Please also inform me if there will be any changes.  Look
+forward to seeing you all in San Antonio.
 
-Thanks,
-Kate
+Best regards,
 
-Cara Semperger
-02/22/2001 11:29 AM
-I am running a sales volume report, and am looking for a number to compare it
-to.
+Shijie
 
-I'm sorry - I have no idea who Christer is - I'm assuming Chris Foster? Also,
-we have two Bill Williams - I assume you mean the real time manager, Bill
-Williams III. Let me know if kopahotu right, and I'll be happy to add them to the
-mailing list.
+Shi-Jie Deng
+Assistant Professor
+School of ISyE
+Georgia Institute of Technology
 
-Thanks,
-Kate
+Office Phone: (404) 894-6519
+E-mail:       deng@isye.gatech.edu
+Home page:    http://www.isye.gatech.edu/~deng
 
-Neil Bresnan@EES
-02/22/2001 12:57 PM
-Kate,
+Gentlemen:
 
-Will you copy Christer and Bill Williams with the daily purchases. Thanks
+We have had favorable responses regarding the use of our Volatility
+Reduction Method (Roger, I've attached a copy of our article in case you
+hadn't seen it).  However, there continued to be a quibble about how to
+create the set of data points that would be inputs into the testing process.
 
-NFB
+Last week the consulting arm of a "Big Five" accounting firm indicated that
+the following method proposed by us would be acceptable.  We believe this
+method overcomes the statistical problems that arise from using interest
+rate differences from overlapping ("rolling") quarters.
 
-I don't see a deal number.....? Is it a missing deal?
+Method:
 
+1)Calculate daily yield curve changes expressed as ratios, using historical
+rates from the most recent, say, two years. (Note: no overlap).  This
+results in a set of around 494 vectors of ratios (approximately 247 trading
+days per
+year).
 
+Example:
+If the first three yield curves in the historical set look like this:
+19980801   6.5  6.6  6.7  .........  7.2
+19980802   6.3  6.3  6.6  .........  6.9
+19980803   6.6  6.8  6.9  .........  7.1
 
+Then the change from 8/1/98 to 8/2/98 is:
+6.3/6.5   6.3/6.6   6.6/6.7 .......... 6.9/7.1
 
+And the change from 8/2/98 to 8/3/98 is:
+6.6/6.3  6.8/6.3  6.9/6.6  ......... 7.1/6.9
 
-Kate, this trade has an expiry date of 2001 when it is suppose to be 2003.
-Mike Driskil entered the trade. I have BPA's confirm that also verifies and
-the notes in the bottom of the comment section. Please change if correct.
+2)Randomly select 62 of these "ratio" vectors (approx. 62 trading days in a
+quarter).
 
-Thanks,
+3)Multiply these ratio vectors together to get a single vector (ie, the 62
+6mo ratios are multiplied together, the 62 1yr ratios are multiplied
+togeter, etc.).  The result represents a single quarterly yield curve
+transformation.  Apply it to "today's" yield curve.  The resulting yield
+curve represents one simulated quarterly change in interest rates
 
-Kimberly
+4)Repeat steps 2 and 3 until an adequate number of yield curves are
+generated, say 100.
 
-The expiry should be 2003, and it's been changed. Thanks for catching that.
-
-lakuvofo
+5) Proceed with testing process.

@@ -1,75 +1,75 @@
-Below is a summary of the Right of First Refusal section per the Transwestern 
-tariff.
-
-Contract qualifications:
-executed contract prior to 03/27/00 with term of 1 year or longer
-executed contract on or after 03/27/00 with term of 1 year or longer at max 
-rate
-
-Shipper notification:
-6 months prior to contract expiration if term is 2 years or less
-1 year prior to contact expiration if term exceeds 2 years
-
-Posting:
-pipeline will post within 10 business days
-bidders have 1 month for submittals
-shipper has up to 2 weeks to match
-
-Still doesn't work...I have even rebooted the whole system.
-
-Meiling Chen
-09/11/2000 10:00 AM
-I'll contact internet team with this problem.  In the meantime, if you could 
-get out of explorer and come back in to try
-it again, I think the message will go away and the point drop down box will 
-work.   Let me know.  Sorry for the
-inconvience.
+Second deal is 481489. Sean Crandall forgot to put the broker in - he's 
+adding that right now.
 
 Thanks,
-Mei-Ling
+Kate
 
-   
-	
-	
+Kerri Thompson@ENRON
+12/18/2000 01:31 PM
+missing deals
 
-I am still having problems...same error with Explorer.  I also cannot start 
-Navigator.
+buy idaho
+19th
+25 mw
+415.00
+np15
 
-Meiling Chen
-09/08/2000 04:06 PM
-Sorry for the delay.  The problem is now resolved.  
+buy aep
+19th
+25 mw
+400.00
+cob
+off peak
+
+481735
+Jeff Richter did not put a broker in. He's adding that.
+
 Thanks,
-Mei-Ling  
+Kate
 
-Kenneth Chow
-08/28/2000 12:32 PM
-Mei-Ling, the TWDP model seems to have a recurring problem.
-Do you have time to address the error this week?
-I will try to run TWDP from my computer later today to see if it's 
-operational.
+Kerri Thompson@ENRON
+12/18/2000 01:33 PM
+missing deal
+
+sell aep
+25 mw
+125.00
+Q4
+np 158
+
+I just added it. I don't know why, but I checked Jeff's Deal Blotter and he 
+had entered the broker. For some reason this did not transfer over into Deal 
+Entry. Sorry!
+
+Kate
+
+Kerri Thompson@ENRON
+12/18/2000 01:47 PM
+481433 needs a broker
+
+   Kate Symes @ ECT                12/18/2000 03:37 PM
+
+First deal is 481433. Jeff Richter entered this awhile ago.
+
+Second deal is 481489. Sean Crandall forgot to put the broker in - he's 
+adding that right now.
+
 Thanks,
-Ken
+Kate
 
-	
-	
+Kerri Thompson@ENRON
+12/18/2000 01:31 PM
+missing deals
 
-Still isn't working...starts with a "script error"
+buy idaho
+19th
+25 mw
+415.00
+np15
 
-Kenneth Chow
-08/24/2000 03:47 PM
-Hello Marketing,
-I'm looking for feedback regarding the TW Deal Profitability model.  There 
-were some problems a few weeks ago but I'm assuming they have been resolved 
-since no one is saying anything.
-
-Have there been any problems accessing the website?  Are there any issues 
-you'd like to raise?  The sooner I know, the sooner we can get started on 
-improving/troubleshooting the model.
-
-I'm not sure I have all the users on the mailing list so please inform those 
-I may have inadvertently left out.  I look forward to hearing from you.
-Thanks,
-Ken
-x36317
-
-Done, so you can rerun database.
+buy aep
+19th
+25 mw
+400.00
+cob
+off peak

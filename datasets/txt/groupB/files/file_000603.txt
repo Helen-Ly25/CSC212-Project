@@ -1,74 +1,74 @@
-funny.  Oh my poor foot.  Noone cares about me.
+Good questions for which I don't currently have answers.
 
-According to Mr. Goodell, Tetco has Teal Lodge on the seller's block.  I 
-think you should buy it.
+	James D Steffes
+	10/03/2000 10:17 AM
+		
+Jeff --
 
-I always have time for you.  I'm out all day tomorrow.
+Looks fine.  Who is going to take these slides out to our "targets"?  What is 
+the gameplan for coordinating calendars?
 
-MARY THERESA FRANKLIN
-03/21/2000 08:52 AM
-Chris, if you'll make time for me, show me what you are expecting me to take 
-over for you and how to do it... I would be thrilled to get some of this 
-stuff off your hands!
+Jim
 
-For the balance of March, CNG has granted ENA fuel waivers from 
-Iroq/Canajoharie to the following CNG citygates; NIMO (East & West), NYSEG, 
-and Hanley & Bird.  According to this morning's sheet, we are delivering 
-about 11,000 dt to these 4 delivery points.
+If it's truly the real thing.  I'll take two cases.  Thanks for asking.
 
-Following are 2 ways of getting the gas into CNG at Canajoharie.
+	Nancy Sellers <Nancy.Sellers@RobertMondavi.com>
+	10/04/2000 11:49 AM
+		 
+Dad/Eldon is going to get some Acacia Chardonnay for $5 per bottle.  We had 
+some at Hopkins last night and it was really very good.  It is unlabeled but 
+it is Acacia chard.  I know you don't drink a lot of white wine - but you 
+might want some around.  Let us know - he needs to order it before he goes 
+and he is going to try to go tomorrow.
+Cameron - I need a few days to make any arrangements you want me to do in 
+Italy - so please let me know.  
+I will be out of the office the rest of the day.  Home around 6 or 7. 
 
-1.  Idle some of our Tenn Z6 capacity and flow Iroquois in to CNG.  At 
-today's prices we save:
- 
- Savings
- Tenn Variable $.0491   at $3.00
- CNG Fuel $.0672  at  $2.88
-                                               ------------
- Total Savings $.1151
- 
- At these prices, if the Tenn Z6 and CNG pool spread is inside $.1100, we 
-should idle Tenn capacity and deliver Iroq to Canajoharie
+Nancy 
+(707) 251-4870 (phone) 
+(707) 265-5446 (fax) 
+"Plus je bois, mieux je chante" 
 
-2.  Buy Waddington, get an IT discount from Wadd to Canajoharie.  We save the 
-CNG fuel cost.  This usually only works when Iroq shows a discounted rate of 
-$.04 to $.06.
- 
+I think Dennis, Shawne and I were supposed to work more on #2, but since I 
+can't recall, I'm sending to all.
 
-Last year, CNG granted most of these fuel waivers all summer.
+First, I apologize.  I tried to work directly with the excellent spreadsheet 
+Carolyn put together, but I kept fumbling, butchering, etc.  So I canibalized 
+her great stuff and created a new spreadsheet, attempting to incorporate the 
+"clarifications" (yeah, right) that Prof McCullough distributed via email, 
+and the stuff we talked about during break (i.e., timing of cash flows).  The 
+answers are at the bottom of the work sheet.  And I've also included the 
+report (though I did not peruse it for errors, relevancy, etc.).  
 
-I sold CES 2727dt of CGLF mainline gas (deal 221731) effective 21st-31st.  
-Aristech only had enough mainline capacity to pull away 751 dt.  I changed 
-the volume on this deal and created another sale to CES at the CGAS pool 
-(deal 222359) for a volume of 1917 dt.
+My  biggest concern is question 6.  My answer (despite some outliers) sez 
+that there ain't no loan in June.  (This may mean my spreadsheet's got a 
+fatal flaw--significant probability.)
 
- 2727 - 751 = 1976 at mainline.  
-1976 at mainline less fuel of 2.988% = 1917 at the CGAS pool.
+Finally, doing a series of 1,000 trials resulted in some considerable 
+variability across runs--again, could be due to screw up on my part--so the 
+answers I generatd comes from a run of 5,000 trials.  (If you run the sheet, 
+beware, 5,000 takes some time, unless you've got DSL or something.)
 
-Price = $2.77
- .1045  variable cost mainline to Leach
- .0250  demand charge 
-Please let me know if you have any questions.
+Let me know if this is completely out to lunch, or if you're coming up with 
+something remotely similar.
 
-9:30 and 10:00
+Best,
+Jeff
 
-What time did you call?  I was playing on the computer about 9:30 on.  I 
-didn't get any capacity either!  Turkeys!
+Greetings.  Let me know when you would like to discuss the "value" that GA 
+brought to our pipeline group. (We discussed it when I was in Houston week 
+before last.)  
 
-Chris Germany@ECT
-03/21/2000 07:31 AM
-I tried calling you last night but your phone just kept ringing.
+Best,
+Jeff
 
-AND, John Kinder called me this morning and told me I didn't get my 
-capacity.  He said the winter goes for max rate and I bid $.16, but the 
-goober would not give me a good feel for what it went for.
+Thanks, Sarah.  Question:  Could we, and should we, attempt to pre-empt the 
+FERC report and try to get press coverage of the BP paper before FERC 
+releases the results of its investigation?
 
-It's not in the worksheet.
-
-Brenda H Fletcher
-03/21/2000 08:08 AM
-Did you remove this contract from BUG spreadsheet?
-
-Chris Germany
-03/20/2000 05:49 PM
-Done!  What's next?
+	Sarah Novosel
+	10/04/2000 11:58 AM
+		 
+This is just a rumor, but we heard on the EPSA call today that Scott Miller 
+is trying to get his report on the California part of his investigation to 
+the Commissioners by Friday of this week.

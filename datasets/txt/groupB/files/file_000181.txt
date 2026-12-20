@@ -1,75 +1,73 @@
-Regards
-Delainey
-As we continue to define goals/objectives and coverage staffing in alignment 
-with the corresponding trading group, I assumed that Eastern Canada 
-origination would fall within the central region.  Specifically opportunities 
-with Enbridge, Consumers and Union due to mid-market/trading coverage 
-previously being at the central desk.  I understand there is history to this 
-division and I have no desire to start any new issues or create larger 
-organizational issues.   In the gas re-organization, how did you 
-strategically divide Eastern Canada?
+Things requested thus far (no particular order):
+Inclusion of Sitara physical deals into the TDS position manager and deal 
+ticker.
+Customized rows and columns in the position manager (ad hoc rows/columns that 
+add up existing position manager rows/columns).
+New drill down in the position manager to break out positions by: physical, 
+transport, swaps, options, ...
+Addition of a curve tab to the position manager to show the real-time values 
+of all curves on which the desk has a position.
+Ability to split the current position grid to allow daily positions to be 
+shown directly above monthly positions.  Each grouped column in the top grid 
+would be tied to a grouped column in the bottom grid.
+Ability to properly show curve shift for float-for-float deals; determine the 
+appropriate positions to show for each:
+Gas Daily for monthly index,
+Physical gas for Nymex,
+Physical gas for Inside Ferc,
+Physical gas for Mid market.
+Ability for TDS to pull valuation results based on a TDS flag instead of 
+using official valuations.
+Position and P&L aggregation across all gas desks.
+Ability to include the Gas Price book into TDS:
+Inclusion of spread options in our systems.  Ability to handle volatility 
+skew and correlations.
+Ability to revalue all options incrementally throughout the trading day.  
+Approximate delta changes between valuations using instantaneous gamma or a 
+gamma grid.
+Valuation of Gas Daily options.
+A new position screen for options (months x strike x delta).  TBD.
+Inclusion of positions for exotic options currently managed in spreadsheets.
+Ability to isolate the position change due to changed deals in the position 
+manager.
+Ability to view change deal P&L in the TDS deal ticker.  Show new deal terms, 
+prior deal terms, and net P&L affect of the change.
+Eliminate change deals with no economic impact from the TDS deal ticker.
+Position drill down in the position manager to isolate the impact of 
+individual deals on the position total in a grid cell.
+Benchmark positions in TDS.
+Deployment of TDS in Canada. Currency and volume uom conversions. Implicit 
+and explicit position break out issues.
 
-I would appreciate your direction or decision.
+-- Allan.
 
-Thanx,
-Laura
+PS: Colleen is setting up a meeting tomorrow to discuss the direction for 
+transport.  Hopefully we'll know much better where that part stands at that 
+point.
 
-Rob, can you discuss with the other groups to appropriately sort out the 
-corporate opportunity (ie) Laura, Hunter, etc.
+I guess we will just go without a contract.
 
-Thxz
-Dave
-Rob Milnthorp
-01/22/2001 10:40 AM
-Dave, we are in the process of making offers to two individuals in Toronto 
-for the purposes of covering gas marketing reporting to Eric Le Dain. Lavo 
-and I discussed mid-year last year that we needed someone to cover the 
-utilities and someone to cover industrials. It has been a difficult hiring 
-process, but we are now there.  I would envision both of these marketers 
-working closely with Storey on mid-market transactions with Eric's 
-involvement on structured/originated transactions.
+Bill
 
-Regards
-Milnthorp
+Scott Neal talked to someone who said that we could do this. Please call 
+Scott.
 
-David W Delainey
-01/20/2001 05:11 PM
-Guys, I can't recall how the corporate opportunity is managed between Canada 
-and the US for these customers particularily with regard to their 
-transactions in Michigan et al.  Is Eastern Canada now managed by the Central 
-desk from a trading and mid-market point of view since Story came down to 
-Houston? How are the structured deals managed?  Is this still the right split 
-for the business?
+I thought you hated getting involved.  Just kidding. Congrats.
 
-Regards
-Delainey
-As we continue to define goals/objectives and coverage staffing in alignment 
-with the corresponding trading group, I assumed that Eastern Canada 
-origination would fall within the central region.  Specifically opportunities 
-with Enbridge, Consumers and Union due to mid-market/trading coverage 
-previously being at the central desk.  I understand there is history to this 
-division and I have no desire to start any new issues or create larger 
-organizational issues.   In the gas re-organization, how did you 
-strategically divide Eastern Canada?
+Lavo
 
-I would appreciate your direction or decision.
+We are pleased to announce that Cliff Baxter has been named Vice Chairman o=
+f=20
+Enron Corp.
+ =20
+Cliff joined Enron in 1991 and has served in a variety of leadership=20
+positions in Enron Corp. as well as Enron=01,s wholesale business, includin=
+g Sr.=20
+Vice President of Corporate Development for Enron Corp., Chairman and CEO o=
+f=20
+Please join us in congratulating and supporting Cliff in his new role.
 
-Thanx,
-Laura
+I'm sensing that you don't have much to do during the day.  I'm thinking 
+about inviting Mark Waldren down at the same time.  Please advise.
 
-Kyle, sounds like a good deal - look forward to this play bearing fruit.
-
-Thanks
-Dave
-
-Kay, please ensure that her expense statements are signed by me.
-
-Regards
-Delainey
-Janet R Dietrich
-01/16/2001 09:22 AM
-Kay, I do not approve of the limo charge for Laura Luce's housekeeper. Laura 
-needs to either write her own personal check for this or deduct the charge 
-against her next expense report. It is imperative that this does not slip 
-through the cracks. Since Laura no longer reports to me, Dave should handle. 
-Thanks for being so diligent in looking into this.
+This is what I mean aout miscommunication.

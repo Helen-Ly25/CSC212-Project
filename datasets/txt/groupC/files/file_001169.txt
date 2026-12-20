@@ -1,74 +1,79 @@
-A starting point for the California section of the Conference Call script.  
-Please comment.  Thanks.
+(4) Following resumption of trading after a Temporary Trading Halt, there 
+shall be no additional trading halts and no further expansion of price limits 
+for the remainder of the trading day.
 
-	Steven J Kean
-	01/21/2001 05:02 PM
-		 
-My proposed changes.
-	Elizabeth Ivers
-	01/21/2001 03:23 PM
-		 
-A starting point for the California section of the Conference Call script.  
-Please comment.  Thanks.
+(C) Duration of Session Following Temporary Trading Halt.   When trading 
+resumes after a Temporary Trading Halt, trading generally shall continue 
+until the regularly scheduled closing time subject to the following 
+exceptions:
 
-My proposed changes.
-	Elizabeth Ivers
-	01/21/2001 03:23 PM
-		 
-A starting point for the California section of the Conference Call script.  
-Please comment.  Thanks.
+1) if, at the start of the 15-minute Temporary Trading Halt, there is less 
+than 15 minutes before the close, then, when trading resumes after the 
+Temporary Trading Halt, the trading session shall be expanded as necessary to 
+provide for fifteen (15) minutes of trading following the resumption of 
+trading, and the closing period shall be the final two minutes of trading of 
+this 15-minute period of trading; and
 
-I think there is merit in pursuing this.  A couple of comments:
-It may be unduly complicated to get customers to provide the funding. =20
-Perhaps we should focus on the banks instead.  The deal might be further=20
-funding in exchange for legislative and regulatory concessions on rates,=20
-transmission and generation siting and the rest of the items you outline.
-Rubin would be great to have, but having watched Summers in action I'm not=
-=20
-sure we need another ex-treas.  Summers is superb, up-to-speed, and=20
-apparently willing to work on this.  Linda -- how would Larry feel if we=20
-brought in his ex-boss (I know they're buddies but does Summers really need=
-=20
-the help?).
-Need to keep an eye on the ball for large customers-- many of whom are ours=
-. =20
-they will continue to need some access to better rates.  Perhaps the propos=
-al=20
-could be converted to cash in exchange for demand reductions.
+provided however that if the five-minute Triggering Event is completed 
+during  the closing period, there shall be no Temporary Trading Halt for any 
+contract month and no expansion of price limits for any contract month.
 
-=09Jeff Dasovich
-=09Sent by: Jeff Dasovich
-=0901/20/2001 10:54 PM
-=09=09=20
+(D) Application of Price Fluctuation Limits to NYMEX ACCESS(r) The limits 
+described in this rule shall apply to trading on NYMEX ACCESS(r), except as 
+provided by NYMEX Rule 6.56 and except that:
 
-=09Jeff Dasovich
-=09Sent by: Jeff Dasovich
-=0901/20/2001 10:51 PM
-=09=09=20
-Dean Tyson:
+(1) if the five-minute Triggering Event is completed during the last ninety 
+minutes of a NYMEX ACCESS(r) trading session, there shall be no Temporary 
+Trading Halt and no expansion of price limits during the remainder of such 
+NYMEX ACCESS(r) trading session, and
 
-It was a pleasure to see you again today. Phil, it was a pleasure to meet y=
-ou=20
-and I look forward to working together.  Since time is of the essence, I=20
-wanted to summarize where we left off at today=01,s meeting regarding Calif=
-ornia=01,
-s energy crisis.  That summary is attached.  I've also attached three=20
-articles from the business section of today's Chronicle that arguably bolst=
-er=20
-our arguments for adopting the approach that we discussed at today's meetin=
-g.
+(2) there shall be no Temporary Trading Halt during a NYMEX ACCESS(r) trading 
+session if, in the opinion of the President of the Exchange or his designee, 
+either the Triggering Event was not reflective of otherwise prevailing market 
+conditions or a Temporary Trading Halt is unwarranted.
 
- Given the fact that the legislative process is moving rapidly, bankruptcy =
-is=20
-a daily threat, and Dean Tyson will be attending the meetings in Davos, it=
-=20
-appears that our window of opportunity is very small.  It seems that succes=
-s=20
-requires a meeting of the principals by the end of the week, if not sooner.=
- =20
-The chances of success are obviously limited, but I think that we agreed th=
-at=20
-all concerned have nothing to lose and everything to gain by taking a shot.=
-=20
-Your offer to help in the effort obviously increases the likelihood of=20
-success and is greatly appreciated. =20
+(E) Exception for Last Three Trading Days of an Expiring Contract Month.
+
+(1) RTH Session on Last Three Trading Days. Notwithstanding the preceding
+sections of this rule, there shall be no limitations on price fluctuations 
+for any Natural Gas futures contract month during the entire RTH session of 
+the final three trading days in the current delivery month.
+
+(2) NYMEX ACCESS( Session on Last Three Trading Days. Price fluctuation limits
+for all Natural Gas futures contract months on these three trading days shall 
+remain in effect for the NYMEX ACCESS( session as provided by this rule.
+
+APPROVED RESOLUTION OF THE EXECUTIVE COMMITTEE OF THE BOARD OF DIRECTORS 
+REGARDING PRICE FLUCTUATION LIMITS FOR EXCHANGE CONTRACTS
+
+The Executive Committee of the Board of Directors hereby
+
+Resolves that, until further notice, the price fluctuation limit rules for 
+each futures contract that is listed for trading on NYMEX ACCESS(r) and that 
+has such applicable rules shall continue in effect except as amended below 
+with regard to market activity occurring on NYMEX ACCESS(r):
+
+The initial and subsequent price fluctuation limits (for each Exchange 
+futures contract that has such limits) shall be expanded to 200% of the 
+initial and subsequent price fluctuation limits applicable to the first two 
+contract months of that futures contract that have price limits under the 
+applicable rule.
+
+This expanded limit (200% of the limits for the first two months with limits) 
+shall be applicable to all contract months for that futures contract.
+
+In the event that such a price fluctuation limit is reached by a bona fide 
+bid at the high price fluctuation limit or a bona fide offer at the low price 
+fluctuation limit, trading on NYMEX ACCESS(r) shall be halted immediately 
+except as directed otherwise by the President or the President's designee.  
+Following resumption of trading, the price limits in effect shall be 200% of 
+the limits applicable to RTH trading.  In the event that a limit is touched 
+during the last 90 minutes of a NYMEX ACCESS(r) session, the market shall be 
+halted briefly, and price limits shall be expanded thereafter
+
+In addition, in the event that a contract trading on NYMEX ACCESS(r) traded 
+for five minutes during the NYMEX ACCESS&#61495; session at a price 
+fluctuation limit applicable to the Regular Trading Hours session, then the 
+RTH session shall open with expanded price fluctuation limits as provided 
+under the applicable rule, even though no temporary cessation of trading 
+occurred during the NYMEX ACCESS(r) trading session.

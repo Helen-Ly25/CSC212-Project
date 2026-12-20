@@ -1,75 +1,74 @@
--
+Mary:
+Enclosed is the Counterparty form that we have come up with for Multi-Product 
+Guarantys.  Depending upon the products that need to be covered, each 
+Guaranty will need to be modified to make sure that it describes the proper 
+entities and products.  I will send along the Enron form of this shortly but 
+please pass this along to the appropriate people in the credit group.
 
- - Crawford IC outage.txt << File: Crawford IC outage.txt >> 
+Jeff, Stacy and Harry,
+Are you going to change the Physical product form of Guaranty to look more 
+like this?  Power has changed their form and it may help for us to all be 
+consistent especially when we are asked to amend an existing Guaranty to 
+include more products.  If you do decide to amend your form, please send the 
+new form to credit.
 
- 
+Thanks for everyone's input.
 
-Thanks 
+Carol
 
-DS
+	Carol St Clair
+	06/29/2000 12:13 PM
+		 
+Mary:
+Enclosed is the Counterparty form that we have come up with for Multi-Product 
+Guarantys.  Depending upon the products that need to be covered, each 
+Guaranty will need to be modified to make sure that it describes the proper 
+entities and products.  I will send along the Enron form of this shortly but 
+please pass this along to the appropriate people in the credit group.
 
-Greetings!
+Jeff, Stacy and Harry,
+Are you going to change the Physical product form of Guaranty to look more 
+like this?  Power has changed their form and it may help for us to all be 
+consistent especially when we are asked to amend an existing Guaranty to 
+include more products.  If you do decide to amend your form, please send the 
+new form to credit.
 
-We wanted to let you know that Christine McEvoy created a Hallmark.com e-card for you.  To see your card, click the link below, or copy and paste this link into your Web browser's address line:
-http://ecardview.hallmark.com/hmk/Website/greeting.jsp?id=EG3104-640181-3621572
+Thanks for everyone's input.
 
-If you have trouble using the link we provided, please follow these steps:
+Carol
 
-1. Click this link to go to our homepage, or copy and paste it into your browser's address line:
-   http://www.hallmark.com
-2. Click on the "e-cards and cards" link.
-3. Click on the "browse free e-cards" link in the e-cards section of the page.
-4. Click on the link on the upper left hand side of the page that says "pick up a greeting."
-5. Enter your email address and this retrieval number: EG304401621572.  This e-card will be available for 90 days.
-6. If you'd like to send an e-card yourself, use the "send your own greeting" button beside the e-card.
-Enjoy!
+HR confirmed that Stephanie is still interested and has not been hired by 
+anyone else.  Please let me know if you feel we should contact her for 
+purposes of indicating to her our interest in her and obtaining salary 
+information from her.
 
-While you're visiting Hallmark.com, be sure to explore our other products.  We offer paper cards, great gifts, beautiful flowers and more.  And our e-cards are fast, fun, and free.  You're sure to find something you like at Hallmark.com.
+Carol
 
-With best wishes,
+Russell:
+Their attorney finally contacted me and we talked about the ESP rules.  She 
+is going to do further research in light of the fact that for regulatory 
+purposes Utilicorp, the GP, cannot furnish a Guaranty.  I alos mentioned to 
+her that at the very least we would like to make Utilicorp a "Specified 
+Entity" so that they would be part of the credit-related Events of Default in 
+the ISDA Master.  As a general rule, we recommend in circumstances where the 
+counterparty is an LP and you are relying on the GP's credit, making the GP a 
+"Specified Entity" so that for example their bankruptcy would trigger an 
+Event of Default.  Call me if you have any questions.
+carol
 
-Jody Ellis
-Hallmark.com
+Mark and Leslie:
+Claudio wants to talk to someone about this weather/power online product that 
+he is working on.    Enclosed is info on it.  Who should he be talking to 
+about this?  He is anxious to meet and I told him that as soon as we figured 
+out who his legal contact would be we would meet with him.  Please let me 
+know your thoughts.
+Carol
+	Claudio Ribeiro@ENRON
+	06/29/2000 02:16 PM
+		 
+Carol,
 
-P.S.  Your privacy is our priority.  To see our online Privacy and Security statement, please use this link:
-http://www.hallmark.com/hmk/Website/goto.jsp?CONTENT_KEY=FOOTER_PRIVLEGL&CONTENT_TYPE=ARTICLE
+I am helping the Weather Desk to develop a new product (PJM Power Demand). It 
+will initially be traded only internally.
 
-This is special from Christine .
-
-ds
-
-Greetings!
-
-We wanted to let you know that Christine McEvoy created a Hallmark.com e-card for you.  To see your card, click the link below, or copy and paste this link into your Web browser's address line:
-http://ecardview.hallmark.com/hmk/Website/greeting.jsp?id=EG3104-640181-3621572
-
-If you have trouble using the link we provided, please follow these steps:
-
-1. Click this link to go to our homepage, or copy and paste it into your browser's address line:
-   http://www.hallmark.com
-2. Click on the "e-cards and cards" link.
-3. Click on the "browse free e-cards" link in the e-cards section of the page.
-4. Click on the link on the upper left hand side of the page that says "pick up a greeting."
-5. Enter your email address and this retrieval number: EG304401621572.  This e-card will be available for 90 days.
-6. If you'd like to send an e-card yourself, use the "send your own greeting" button beside the e-card.
-Enjoy!
-
-While you're visiting Hallmark.com, be sure to explore our other products.  We offer paper cards, great gifts, beautiful flowers and more.  And our e-cards are fast, fun, and free.  You're sure to find something you like at Hallmark.com.
-
-With best wishes,
-
-Jody Ellis
-Hallmark.com
-
-P.S.  Your privacy is our priority.  To see our online Privacy and Security statement, please use this link:
-http://www.hallmark.com/hmk/Website/goto.jsp?CONTENT_KEY=FOOTER_PRIVLEGL&CONTENT_TYPE=ARTICLE
-
-Attached is a copy of the preliminary report that  recommends that the inlet pressure to Citizens "Griffith Plant" Station be  limited to 740 psig.  Note that this is only a preliminary report that  Citizens is reviewing.  Some of our "reviewers" are on vacation, and have  held up the process of getting this report finalized.
- 
-Since  I was temporarily assigned to another position during the time that gas was  introduced to this line, I have asked my employee Martin Conboy to create a log  of events on how these stations had been operated.  I will send it to you  later today.  
- 
-Can  you have David Roensch review to see if anything is missing.  I feel that  it is a good idea to document the different operation modes with results prior  to agreeing on any further changes.
- 
-I had to delete a couple figures to get the size  below 1 meg to email.
- 
-Call if you have questions.
+I send you a presentation of the product and its description for EOL.

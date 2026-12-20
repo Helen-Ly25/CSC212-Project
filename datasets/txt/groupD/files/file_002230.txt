@@ -1,96 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>587</OMNICalendarEntryID>
-        <OMNICreatedDate>1/9/2001 7:58:32 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>06/06/2001 03:45:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/06/2001 03:45:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/06/2001 03:45:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/06/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>20</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>06/06/2001 03:45:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/09/2001 07:58:47 AM;01/09/2001 07:58:47 AM;01/09/2001 07:58:47 AM;01/09/2001 07:58:47 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+I will provide an update later in the day.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>588</OMNICalendarEntryID>
-        <OMNICreatedDate>1/11/2001 6:55:36 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNICalendarDateTime>06/07/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>06/07/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/07/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/11/2001 06:55:42 AM;01/11/2001 06:55:42 AM;01/11/2001 06:55:42 AM;01/11/2001 06:55:42 AM;01/11/2001 06:55:43 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Thanks,
+Gloria
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>589</OMNICalendarEntryID>
-        <OMNICreatedDate>3/21/2001 1:36:58 PM</OMNICreatedDate>
-        <OMNIStartDateTime>06/08/2001 11:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/08/2001 01:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/08/2001 01:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>06/08/2001 11:30:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIRepeatStartDate>03/23/2001 11:30:00 AM</OMNIRepeatStartDate>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/21/2001 01:45:00 PM</OMNIReminderTime>
-        <OMNISubject>Lunch w/Dave Duran</OMNISubject>
-        <OMNIStartDate>06/08/2001 11:30:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/08/2001 11:30:00 AM-06/08/2001 01:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+I was told Bradford would, "release the $1 million tomorrow."  I don't know what form.  I will find out.  
+
+Also, regarding the usage - I do not know the answer.  Our numbers are systematically scraped directly off the ConEd website by account - I do not believe that any errors in this process could be consistently that low.  We pull actual data and site profile normalizes and calendarizes the data - Jeff probably is using the normalized info.  ConEd is likely using a design peak to maximize the deposit and ensure that even if we fail under design conditions they have sufficient security.  We could potentially use our data (their web data) to dispute their own calculation.
+
+Gloria - can we dispute ConEd's calc based on the data we took from the website?  How tight is the approved deposit provision?
+
+FYI. What form of security did we post the $1million? How does this amount change over time? Why do you think Con-Ed's consumption estimates are so different than ours?
+Jeff -
+
+Excellent analysis - thanks.
+
+RH
+Gloria,
+
+The analysis performed by ConEd is based only on mass market customers with October start dates.  Looking at this set of customers, ConEd has estimated significantly higher consumption for our customers than Origination has calculated.  This is shown below, with the credit requirement calculated for 45 days during the summer peak.
+
+			ConEd Calculation				Calculation using Origination Values
+# of accounts		1,395						1,395
+Peak Month MWh	8,993						5,694
+Peak Month $		$539,616					$341,653
+
+Electric 45 Day $	$809,424					$512,479
+Nat Gas 45 Day $	$183,195					$183,195
+Total 45 Day $		$992,620					$695,674       Difference $296,946
+
+Extrapolating these figures out for all mass market customers signed as of today (6,000) with start dates between October and January, the credit requirements would be as follows:
+
+			ConEd Calculation Extrapolated		Calculation using Origination Values
+# of accounts		6,000						6,000
+Peak Month MWh	38,681						29,232
+Peak Month $		$2,320,930					$1,753,920
+
+Electric 45 Day $	$3,481,395					$2,630,880
+Nat Gas 45 Day $	$   787,936					$   787,936
+Total 45 Day $		$4,269,331					$3,226,321    Difference $1,023,010
+
+Using either calculation shows that are security requirement will very quickly be much higher than the $1 million currently being requested.  These values do not include additional mass market origination or the switching of existing financially served customers to physical service.  The conversion of existing financially served customers to physical service could easily add another $2 million.  
+
+RAC needs to be aware that the $1 million will be a temporary fix and that the value will be much higher in the near future.
+
+Thanks,
+Jeff 
+
+	
+
+Per our discussion
+
+Gloria,
+As requested.  The method by which the $1 million security requirement for
+agency billing on Enron Energy Services' current population is explained
+below.  This is a consistent approach at calculating security requirements
+for agency billing for ESCOs participating in our service territory.  If you
+have questions, please let me know.  Thanks.
+
+Rebecca L. Lynch
+Retail Choice Operations
+phone...........212 780 6701
+fax.................646 654 3062
+
+ <<...OLE_Obj...>>
+
+>  -----Original Message-----
+ - MONTHLY_TOTALS.xls << File: MONTHLY_TOTALS.xls >> 
+ - SEC_REV_ENRON.xls << File: SEC_REV_ENRON.xls >> 
+
+Are they going to send a new invoice with changed amounts??  Do they know not to do anything going forward?
+
+Jim
+
+Jim,

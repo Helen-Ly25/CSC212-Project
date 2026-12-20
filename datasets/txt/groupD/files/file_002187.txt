@@ -1,75 +1,75 @@
-I hope this rationale will manage your issues.  If we invite Jake I think you 
-do have to invite Parquet and McDonald and we just don't have the room.
+Brian,
+Please help us resolve the issue around curve:
 
-Lets discuss.
-Regards
-Delainey
+GD-AECOCD/FRWKD
 
-fyi
-Michael L Miller@ENRON
-12/08/2000 11:14 AM
-In connection with our sale of shares/warrants in FirstWorld Communications 
-to TPG Partners III, L.P. earlier this year, ENA engaged Bear, Stearns & Co. 
-to assist ENA and Enron Communications as financial advisor and agent.  Kevin 
-Garland sent me earlier this week (via Steve Horn) a copy of the 
-corresponding engagement letter dated 01-Dec-99 and signed by Garland and 
-Horn (and by Richard Lewis of Bear, Stearns).  It stipulates that Bear, 
-Stearns shall receive as fee 2% of the aggregate consideration received by 
-ENA, or $2,582,351 (plus $25,000 in out of pocket expenses).
+The issue is that this curve is only for risk type "SP" as well as having prices posted for only one 1 reference date, i.e. today.
 
-Horn and Garland (and our accounting department) have confirmed to me that we 
-have not previously paid any fee to Bear, Stearns for this transaction.  
-Given the fact that the economics of the deal accrued to the account of ENA, 
-it is probably only fair that we pay the fee.  I have instructed Stacy Hardy 
-in accounting to wire the money prior to year end.
+There are only two solutions:
+1.	We need you to rename it from risk type "SP" to risk type "PR" 
+a.	Post prices for balance of month, currently you are only posting a price for one day.
+2.	Or, we need you to put out a brand new curve out tonight for this deal.
+a.	Book admins would have to move all positions to this new curve today
+b.	This new curve would have to have Book type code M, and curve type code PR
+c.	Map it to omicron 9, primary curve mapping AECO/Basis, vol group CGPR/EMPRESS
+d.	Prices have to be posted for daily term structure.  
 
-Sorry to hit you with this so late in the year, but I only found out about it 
-two days ago.  Call me if you have questions.
+This is urgent as Lavorato has a position on this curve and is rather firmly demanding that VAR be captured.
 
-MLM 
+To all, am I thinking about this correctly?
 
-Tim, I would argue that we should pursue this business as long as a) we are 
-being adequately compensated for the financing and underlying commodity risk; 
-b) we have very good paper; c) we are dealing with solid credits and are 
-charging an appropriate risk adjusted cost of capital for the underlying 
-financing; d) we have the ability to syndicate the capital or funds flow 
-position if needed to manage cash issues and e) that RAC is comfortable that 
-we are reaching these goals.
+Thanks,
+Frank
 
-Any imbedded financing or $5M or more should be DASHED.  David, Joe and Mark 
-should be your key contacts to ensure we are adequately managing these issues 
-but I do not see any fatal flaw in the strategy if priced/managed well and we 
-watch the funds flow issues.  
+PS.  If Brian is unable to post curve, maybe we can post it here.  (i.e. we cannot have VAR without price and vol curve)
 
-Regards
-Delainey
+Kam Keiser suggested I give you a call, the auditors have requested all the deals for the Chicago office books.  I need to get a list of all TAGG deals since 1/00 that are done with the book FT-ENOV and INTRA-ENOV.  Is this possible.  I need to give a list to Arthur Anderson as soon as possible.  Thanks for your help.
+PL
 
-	
-	
+Kam Keiser suggested I call you to help with a request I received from our auditors.  Can you give me a list of all of the deals that have been put into Sitara for the Chicago office - the book/counterparty name will be Enovate.  The Arthur Anderson auditors have requested this information.  They are doing an audit of Enovate and want a list of all of the deals since the book started in order to get a sample size for their audit.  you should not have to go back farther than 01/00.  Thanks for your help and shout if you need anymore information.
+PL
 
-We have closed the following deals where we deliver power two a muni in the 
-short term and get paid back power later on.  These deals have both a 
-commodity and a finance portion:
+One more change to class time.  Today's class only (Midcon) will be held @ 1:45 in room 3270 (same room as our 2:30 daily meeting) .
+Thanks
+Just a reminder.  Classes begin Monday the 15th.  They will be in room 3321 from 3 to 4.  
+Thanks,
 
-Counterparty    Loan Period  Repayment Period  Amount Financed
+Classes have been moved.  We will begin classes on 15th and end on the 26th. 
+Thanks
+I spoke to the professors and we decided that the Midcontinent class will be held Monday's and Wednesday's from 3:00 to 4:00, Ontario class will be held Tuesday's and Thursday's at the same time.  
 
-Grant County    7/01 to 7/06   7/06   $4.7 million
-Grant County    5/01 to 7/06   7/06   $5.7 million
-Avista/Kaiser    7/2000   7/2000 to 7/2006   $31.3 million   
-BPA/Kaiser    9/2000   7/2001 to 9/2001   $36 million
-Clatskanie    11/2000 to 9/2001 10/2001 to 9/2006  $5 million
-Eugene Water and Electric  1/2001 to 3/2002  11/2001 to 4/2002  $4.9 million
-Eugene Water and Electric  7/2001 to 12/2002 5/2002 to 12/2002  $7.3 million
+Classes will commence Monday 8, 2001, and will continue until Thursday 19, 2001.  Midcontinent test will be held on Monday the 22nd and Ontario test will be held on Tuesday the 23rd.
 
-We are seeing demand for more of these.  For example, Tacoma City Light is 
-looking at $35,000,000 + in this type of structure.  What do you guys need to 
-know about this business and how much of an appetite do we have for this?
+Please e-mail any suggestions, conflict, registry.  
 
-John, this is a Skilling issue - Charlene and myself are going to talk to him 
-about several changes in the next couple of weeks.
+Thanks
 
-Regards
-Delainey
+Did Bruce get this information to you on Friday?  I was out of the office and asked him to respond.  Let me know and I can get it for you.  Thanks.
+PL
 
-Wow, if Haug spent more time making money than created bull.... in the 
-company we would be a $100 stock.
+Phillip:
+
+Can you please review these archived RisktRAC book ids and determine if we can archive this CPID.  I noted that there is a PHY book which is receiving a PostID, but I do not know if it has any active deals against it.  Please consider that in order to SUSPEND a CPID there can be no active deals in any deal entry system.  If we can not archive all Risktypes then we can not "SUSPEND" the CPID.  Please read the information below in the original document for additional data.
+
+ << OLE Object: Microsoft Excel Worksheet >> 
+Nancy -
+
+Please send the following to the regional controllers as they look at these books on a daily basis.
+
+Thanks
+
+All:
+
+Attached please review a detail of books marked as "To be Archived" on the Active/Inactive website.  These books have already been archived on RisktRAC, so no positions will be captured going forward.  In order to close the Risk Loop we need to have these counter parties SUSPENDED on the various deal entry systems.  By changing the status of the Counter party codes we do not impact the data related to these counter parties.  The data will still be there and edits of existing deals will be allowed, however no new deals would be allowed for these counter parties.
+
+Please review the list of books and send an email approving the status change to "SUSPENDED" on the deal entry systems for the books related to your own Business Units.  Please note that in order to "SUSPEND" the counter party code all risk types for that code must be suspended (i.e. IDX,BAS,PRC,GDL,GDI & PHY).  If you have any questions please feel free to contact me at ext 54751.
+
+Due to the urgent nature of this request, I kindly ask that you reply by Friday Oct 5 or at your earliest convenience.   
+
+Thank you for your time and assistance in completing this task.
+
+Regards,
+
+Nancy 
+
+ << File: archivebooks.xls >>

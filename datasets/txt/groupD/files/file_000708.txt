@@ -1,77 +1,75 @@
-Christie Patrick
-04/09/2001 10:39 AM
-Hi Vince and Ken!
+Phillip Allen
+8855 Merlin Ct
+Houston, TX 77055
+713 463-8626
 
-Thanks for the opportunity to meet the Rice ALP students--Great group!!!
+Mike Grigsby
+6201 Meadow Lake
+Houston, TX 77057
+713 780-1022
 
-Regarding the meeting with Steve Kean,  this week looks tough, but I'm trying 
-for a few minutes this afternoon to at least say "hello"--if it happens at 
-all, it will be at 3:30 or 5p today.  I'll let you know Immediately when I 
-can confirm.  Then, we can schedule something for next week when the students 
-can have a more thorough discussion with Steve.
+Thanks
 
-Thanks!!
+Phillip
 
---Christie.
+Ina,
 
-Paul,
+ Where can we put Barry T.?
 
-I am sending you modified bullet points. The modifications are in red.
-Apologies for a delay in responding to your messages.
+Phillip
 
-By the way, Power2001 gets only more and more interesting every day.
+Barry Tycholiz
+11/13/2000 08:06 AM
+I will be relocating to 32 effective Dec. 4.  Can you have me set up with all 
+the required equipment including, PC ( 2 Flat screens), Telephone, and cell 
+phone. Talk to Phillip regarding where to set my seat up for right now. 
 
-Vince
+Thanks in advance. . 
 
-Shirley Crenshaw
-05/03/2001 09:39 AM
-Hi everyone.
+Barry 
 
-Please rsvp to me by tomorrow if you will be attending the party on Saturday.
+If there are any questions... Give me a call.  ( 403-) 245-3340.
 
-If you plan on attending, please let me know what dish you will bring.
+ 
 
-Thanks!
+Are we going to inspect tomorrow?
 
-Shirley
+mac,
 
-Tanya Tamarchenko
-03/21/2001 09:58 AM
-Naveen,
-the "analytical VAR" approach is working for Equity portfolio. 
-It gives us the tool to examine the tails' behavior for this portfolio and 
-calculate "Expected Tail Loss".
-The same should be done for commodities portfolio as well.
+We will be there on the 9th and I will bring the paperwork.
 
-Meanwhile, as we discussed, we can give some rough estimates of the losses 
-corresponding to percentiles other than 5th.
+phillip
 
-Look at the figure below. You can see VAR numbers for 5%, 1%, 0.5% and 0.1% 
-calculated with 
-1) simulations (100 thousand simulations);
-2) analytical VAR (gamma-delta positions representation)
+Mac,
 
- 1) and 2) are very close because there are not many options in Equity 
-portfolio.
+I checked into executing my options with Smith Barney.  Bad news.  Enron has 
+an agreement with Paine Webber that is exclusive.  Employees don't have the 
+choice of where to exercise.  I still would like to get to the premier 
+service account, but I will have to transfer the money.  
 
-3) simulations (1000 simulations) to calculate 5% VAR. Then in order to 
-approximately estimate VAR for 1%, 0.5% and 0.1%
-I scaled 5% VAR with factors corresponding to normal distribution (for 
-example: Norminv(0.001,0,1)/Norminv(0.05,0,1) for 0.1%).
-The result of such extrapolation in this case is quite good (just 5% 
-different from the correct number). 
-We probably can use such rough estimates of tail for commodities portfolio 
-until we have proper methods implemented. 
+Hopefully this will reach you.
 
-Tanya Tamarchenko
-02/28/2001 01:17 PM
-Debbie,
-I am forwarding to you a 2 page document describing implementation of 
-"analytical" VAR in RisktRAC.
+Phillip
 
-Here is why this effort is very important:
-1. We need to calculate VAR for other percentile but 5 (1% or even 0.2% as 
-mentioned by Rick Buy)
-and our simulation model can not handle required number of simulations;
-2. We need to present additional risk measures (such as Mean Tail Loss) to 
-the Board.
+Jeff,
+
+Could we set up an inspection for this Friday at 2:00?
+
+Listing for Burnet is in the mail
+
+Phillip
+
+tara,
+
+Please grant access to manage financial products to the following:
+
+ Janie Tholt
+ Frank Ermis
+ Steve South
+ Tory Kuykendall
+ Matt Lenhart
+ Randy Gay
+
+We are making markets on one day gas daily swaps.  Thank you.
+
+Phillip Allen

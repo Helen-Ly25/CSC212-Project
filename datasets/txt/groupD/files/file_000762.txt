@@ -1,74 +1,78 @@
-Company			Name			Date Submitted
-NTT Communications		Taka Maeda		7 June 01
-Yuen Foong Yu Paper		Yileng Tseng		10 Aug 01
-Beijing Zhengcheung Technology	Mr. Hwzhao		17 Aug 01
-Moraka Pte				Venkatesh Raman	13 Sept 01
-Terragate Pty Ltd			Charlie Bell		12 Sep 01
-Mitsui Mining Australia		Akihiro Imazawa		9 Oct 01
-Coal & Allied Operations		Matthew Wall		6 Nov 01
-Nipponkoa Insurance		Kenji Terauchi		6 Nov 01
+I have attached final drafts of the Bonneville and Enestar response letters. 
+Please review and revise the Bonneville letter and send it out. Let me know 
+if you have any comments to the Enestar letter and I will send.
+Twanda Sweet
+01/31/2000 06:11 PM
 
-As I am sure you can appreciate, I have had several inquiries regarding these applications.  With the exception of the last 2 which have only recently been entered, these PA's for the most part seem to be taking quite a long time.  Any information you can provide regarding the status of any of the above would be greatly appreciated
+The check made it to us this time. My paralegal,Linda Guinn, is tracking down 
+where it went. I am certain the $ was deposited. 
 
-Thank you and regards,
+Looks good. Please send.
 
-Alison Keogh
+Twanda Sweet
+01/31/2000 03:13 PM
+I'm working on the other stuff you gave me.  I will send later.  Also you 
+asked me to Fedex some things to you for tomorrow morning, it takes two days 
+for fedex to London, so it will be Wednesday before you get it.  I will send 
+it to the London office.
 
-Enron Australia Pty Ltd
-Level 21, 9 Castlereagh Street
-Sydney NSW 2000
+Please send the Agency letter to Louise Kitchen and Mark Taylor asking for 
+comments. Also-- change the reference to "earlier this week" to last week. 
+Get the address from Mark before you send.
 
-P: 612 9229 2316
-F: 612 9229 2350
+On the Hopley memo:
+1. Add John Enerson to the list of recipients
+2. Place the subsection titled "Suits against...." with the same offset
+3. In the 5th line of the first paragraph w/o a heading change "that" to 
+"than"
+4. The first sentence of the Noram description is off 
+center---specifically"its"
+5. Take out the blank in the Noram description
+6. Judge Kent not Judge Ken
+7.Take out Midwest Gas Storage heading
 
-You do not have to grant Nakesha access.  She already has view only access as does any Enron employee.  If you show her how to set up an icon to get into the database, she should be able to get view access to the database.  All Enron employees have view access.  Only employees of Legal and Credit can have edit access access.  Does that help?
+Make these changes and send
 
-Tana,
+Twanda Sweet
+01/31/2000 03:13 PM
+I'm working on the other stuff you gave me.  I will send later.  Also you 
+asked me to Fedex some things to you for tomorrow morning, it takes two days 
+for fedex to London, so it will be Wednesday before you get it.  I will send 
+it to the London office.
 
-The only information that I have pertaining to Nekesha is what I could find in People Finder.  I hope this helps.
- << OLE Object: PBrush >> 
+I am in London this week. Can you take a look at this and let me know what it 
+is and what we should do. Thanks
+Becky Stephens@ENRON on 02/01/2000 10:29:51 AM
+The following documents, received today, have been forwarded for your 
+immediate review and consideration:
 
-Thanks!
-Lisa Scully
-Enron Messaging Security
+K & N Perforators, Inc. v. P H Exploration, Inc., and Houston Pipe Line 
+Company, Garnishee; No. 210318, In the County Court at Law No. Two, Victoria 
+County, Texas.  WRIT OF GARNISHMENT, FIRST AMENDED APPLICATION FOR WRIT OF 
+GARNISHMENT AFTER JUDGMENT AND AFFIDAVIT FOR WRIT OF GARNISHMENT AFTER 
+JUDGMENT to Houston Pipe Line Company by process server on 1/31/00
 
-I need to know what group Nekesha is in.
+PLEASE ADVISE IF NOT RECEIVED WITHIN 1 BUSINESS DAY.
 
-Tana,
+Thank you, Becky Stephens
 
-I got your name from Michael Neves who developed the Financial Trading Agreements database.  He said that you can approve access to this database.  If you are not the correct person, do you know who is?
+The California Power Exchange (PX) is likely to issue a letter to its market 
+participants indicating that Enron has broken the PX's rules by purposefully 
+overscheduling an intertie causing congestion and a market price increase.  
+The attached FERC complaint opposing PX action is probably not in final form 
+yet, but I wanted to get you in the loop because it may be filed with FERC as 
+soon as tomorrow.   The complaint explains that the PX tariff contains no 
+prohibition against overscheduling and the California Independent System 
+Operator, not the PX, schedules congestion over interties.  Further, under 
+FERC precedent, without prior FERC review, the Cal PX should not be issuing 
+letters finding violations.  Finally, the PX's analysis is seriously flawed 
+because it doesn't consider market rules that actually caused the congestion 
+and any potentially related price increase.  
 
-Nekesha Clark has requested access.  Can you tell me what type of access she should have?  Listed below are the various types of access to this database:
-
-Group					Access		Delete Rights		Role
-ECT Credit - Core			Editor		No			CreditGroup
-ECT Credit - Global			Editor		No			CreditGroup
-ECT Legal - Swap - Mgrs		Editor		Yes			LegalGroup
-ECT Legal - Swap - Readers		Reader		No			LegalGroup
-ECT Legal - Swap - Users		Editor		No			LegalGroup
-Legal-Interest Rate and Currency Desk	Reader		No			OtherAgreements
-
-Thank You for Your Help,
-Lisa Scully
-Enron Messaging Security
-
-Tana Jones - EWS Legal
-
-Hello Michael....
-
-Do you know who can approve access to the Financial Trading Agreements database on ECTHOU_LN1/ECT\Legal\new_swp.nsf?   Nekesha Clark has requested access.
-
-Many Thanks!
-Lisa
-
-We are trying to get a Master Netting Agreement in place tomorrow with various AEP companies.  ECTRIC has several trading agreements in place with AEP entities.  We need someone in London to verify that we are referencing the ECTRIC agreements correctly in the Master Netting Agreement.  I am faxing the first two pages of the Master Netting Agreement to Edmund's attention at fax number 011-44 20-7783-8667.  Can one of you please take a look at this in the morning and verify that the information referenced in the agreement is correct since we do not have a copy of your agreements.
-
-Much thanks!
-
-Edmund Cooper is the only person that has keyword access to add legal people, credit people, companies, or change other drop downs in the database.  I have key word access on this side of the Atlantic and Edmund has it there.  If you need London Credit people added that aren't listed already you need to have Edmund go add them, or the company as a new key word.
-
-Hi Tana
-
-I am putting on the Financial Trading Agreements database ISDAs that are currently under negotiation and have a couple of questions (sorry Matt is away today).
-
-Where the Credit Contact is not listed under the arrows how do I add a new one? I have the same problem with an Enron entity - EFET LLC is not on there.
+We are very concerned about the PX's actions because we believe California 
+utilities may be awaiting this letter to sue EPMI  (estimated claims ranging 
+between $6 million and $47 million).  We probably want to aggressively 
+publicise the filing so our side of the story comes out instead of the PX's.  
+We have a meeting scheduled tomorrow with the PX where they will likely tell 
+us if they will be issuing the letter.  Call me if you have any questions: 
+(503) 464-8862.

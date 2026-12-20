@@ -1,89 +1,82 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>722</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+We're trying to get either or both Keith Krach from Ariba and Mark Hoffman
+from Commerce One to provide the opener.  If both accept, we will probably
+have one deliver in the morning and the other at lunch.  Or maybe we'll have
+a mud wrestling contest.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>723</OMNICalendarEntryID>
-        <OMNICreatedDate>11/17/1999 6:16:06 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Finally, we're much closer to Interactive Texas and wanted to see if there
+is anything you'd like mentioned about Enron technology initiatives during
+Jeff's introduction.  My wife Suzanne will be doing the intro.  She will
+have a wealth of broader market statistics, but you may have some milestones
+you'd like mentioned about EOL's progress or something else suited to this
+Texas business and government audience.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>724</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:04 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 04:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 04:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 05:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 05:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 04:00:00 PM-11/02/1999 05:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pay parking</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Look forward to your reply.
+
+Thanks,
+
+Bob
+
+Bob, thanks for the feedback and I enjoyed catching up as well.  Chris and
+I both enjoyed our discussion and introductions at the dinner too.
+
+As far as the 9 initiatives, that number includes all of our activities not
+just new ones.  We don't have 9 being cranked out in 90 days, at least not
+yet!
+
+When we get closer to your conference, I would be happy to give you a count
+for your intro. with Jeff.
+
+Thanks,
+Mike
+
+Mike,
+
+Good to catch up with you and congratulations on a fine opener this
+morning.
+I think I heard you say that Enron currently has nine e-business ventures
+underway and your development cycle from concept to implementation is just
+90 days.
+
+I would like to use these factoids in Jeff's introduction unless I heard
+you
+incorrectly.
+
+Kind regards,
+
+Bob Nimocks
+
+P.S. We're beginning to assemble the program for Interactive Energy 2000,
+Oct. 23-26, in Houston.  I will e-mail you an invitation to participate on
+the senior management panel Tuesday morning Oct 24th.
+
+Matt,
+I did receive it and sent it on.  If you don't hear anything please let me 
+know.
+
+Mike
+
+Chris,
+
+Thanks for the email.   I certainly understand your situation and 
+perspective.  Give me a call when you return and we can discuss it.  We do 
+have a lot going on in Net Works and we may have some additional clarity on 
+our direction and priorities when you return from your trip.
+
+Thanks for your tips on SF and for offering your home in the wine country.  
+Maybe we can take you up on it another time.
+
+Mike 
+
+Thanks, done.
+m
+
+Steve,
+
+Sorry for the slow response but I got the latest word on voicemail while out 
+here in SF.  They completely screwed up my order, not Ron the guy from 
+Mercedes USA, but the dealer.  Ron has stepped in and followed up himself and 
+I'll be receiving a 2001 in late August/early Sept..  He is a good guy and is 
+trying to make up for the major dropping of the ball.  My sales guy that blew 
+it is no longer in that job.  Hopefully it will be coming soon.  I'll believe 
+it when i see it but I am very excited and it was a real let down in June 
+when it didn't' arrive.

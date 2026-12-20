@@ -1,77 +1,75 @@
->
-> Shmuel,
->
-> The date of our trip to Berkeley has been set. It will be October 16th and
-> 17th
-> (Monday and Tuesday).
->
-> I shall be glad to make a presentation on energy derivatives markets
-> (development of the markets in the US and Europe, valuation difficulties,
-> Enron's role
-> in developing the forward markets for natural gas and electricity).
->
-> Please, let me know if this topic would be of interest to you. If this is
-> the
-> case, I shall follow with a title and an abstract.
->
-> By the way, are you free for dinner on Monday?
->
-> Vince
->
->
->
->
->
->
+Internet  communications  cannot  be  guaranteed  to  be secure or
+ error-free  as  information could be intercepted, corrupted, lost,
+ arrive  late or contain viruses.  The sender therefore does not
+ accept  liability  for  any  errors or omissions in the context of
+ this  message  which  arise  as a result of Internet transmission.
 
-Dear Dr. McMullen,
+ Any opinions contained in this message are those of the author and
+ are not given or endorsed by the HSBC Group company or office
+ through which this message is sent unless otherwise clearly
+ indicated in this message and the authority of the author to so
+ bind the HSBC entity referred to is duly verified.
 
-A few weeks ago I received a call from your University
-regarding employment opportunities at Enron.
+********************************************************************
 
-I called back and summarized the  needs of my group (an ideal profile of a
-candidate):
+The Following are our  recommended changes to the agreement( I would also 
+like to discuss the waiver of conflicts section with you):
 
-1. mathematical finance
-2. computer programming (C, C++)
-3. understanding of the energy markets
+Page 2, item (3) should read "The payment of a "project fee" of $175,000 upon 
+the achievement of each milestone described in Exhibit A to this letter.
 
-I shall appreciate any information about potential candidates.
+Item (4) should read "The payment of a "project fee" equal to 2% of the 
+project's total cost upon the achievement of the milestone described in 
+Exhibit B to this letter.
 
-I have also given some other suggestions regarding potential
-opportunities for graduates with different profiles.
+Exhibit A should read as follows:
 
-Please, feel free to call me. My number is 713 853 3848.
+Individual milestones subject to "project fee" payments:
 
-Vince Kaminski
+1. With respect to Haywood Power I, L.L.C. ("Haywood Power"), the abandonment 
+by the Tennessee Valley Authority ("TVA") of its proposed 320 MW expansion of 
+its Haywood County, Tennessee facility ("Lagoon Creek"), which results in 
+Haywood Power being allowed by TVA to interconnect into an existing 500kV 
+open bus position in the Lagoon Creek substation. Achievement of this 
+milestone shall be evidenced by the interconnection specifications set forth 
+in an Interconnection Agreement between TVA and Haywood Power, and the 
+milestone shall be deemed to be achieved upon execution of said 
+Interconnection Agreement.
 
-Dear Dr. McMullen,
+2. With respect to Haywood Power, the decision by TVA to eliminate the 
+Network Upgrade related to the reactive power requirements as set forth in 
+Haywood Power's System Impact Study, presently estimated at a total cost of 
+$5 million.  Achievement of this milestone shall be evidenced by the Network 
+Upgrade requirements set forth in an Interconnection Agreement between TVA 
+and Haywood Power, and the milestone shall be deemed to be fully achieved 
+upon execution of said Interconnection Agreement to the extent such Network 
+Upgrade cost is eliminated. To the extent that such Network Upgrade cost is 
+less than $5 million, but greater than zero, a pro rata portion of the 
+$175,000 project fee shall be paid.
 
-A few weeks ago I received a call from your University
-regarding employment opportunities at Enron.
+3. With respect to Calvert City Power I, L.L.C. ("Calvert"), the elimination 
+of TVA's present requirement for Calvert to pay for a Network Upgrade 
+consisting of the construction of a new 30 mile 500kV transmission line from 
+Cumberland to Montgomery. Achievement of this milestone shall be deemed to 
+occur upon (i) Calvert having determined in its sole and absolute discretion 
+that the overall project economics of its 510 MW generation facility are 
+viable, and (ii) execution of an Interconnection Agreement between TVA and 
+Calvert.
 
-I called back and summarized the  needs of my group (an ideal profile of a 
-candidate):
+Exhibit B should read as follows:
 
-1. mathematical finance
-2. computer programming (C, C++)
-3. understanding of the energy markets
-
-I shall appreciate any information about potential candidates.
-
-I have also given some other suggestions regarding potential
-opportunities for graduates with different profiles.
-
-Please, feel free to call me. My number is 713 853 3848.
-
-Vince Kaminski
-
-Dear Mr. Ray,
-
-I regret to inform you that due to very heavy workload we cannot attend
-the Power Systems Engineering Research Center's
-upcoming Industrial Advisory Board meeting in Oak Brook.   
-
-Our  work load does not leave us much time to get involved
-with PSERC at this moment. We would very much like to stay
-in touch and plan to reconsider our decision in the second half of this year.
+The development and construction of a generating facility in cooperation with 
+or partnership with certain distributors of the TVA (a "Development 
+Project"). Any such Development Project shall initially be proposed by Wyatt 
+or Sideview Partners, Inc.exclusively  to Enron. Enron shall have thirty(30) 
+days to make a determination as to whether to proceed with any proposed 
+Development Project. Enron shall not have any obligation to proceed with any 
+Development Project. At such time as all definitive agreements related to the 
+Development Project have been executed, the Development Project shall be 
+deemed to be an approved Development Project (an "Approved Project"). For 
+purposes of payment of the project fee, the milestone shall be deemed to be 
+achieved, for Approved Projects only, 50% upon the commencement of 
+construction of the Approved Project, and 50% upon commencement of commercial 
+operation of the Approved Project. For the avoidance of doubt, a project fee 
+shall not be payable for any Development Project unless it becomes an 
+Approved Project as defined herein.

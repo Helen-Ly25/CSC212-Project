@@ -1,75 +1,74 @@
-With regards to the message below, we must have athena (server) to run our
-nightly risk books for the power group. We run one of our three east power
-calcs on this machine (the second largest one). Since an acceptable solution
-for the big power calc has not been provided to us, athena CANNOT be taken
-away from us. The east power calc crashed 3 out of 5 days last week. We
-usually start calcing at about 4:00. The calc time is now running at 1.5
-hours and we have about 1.5 hours' worth of work after the calc's successful
-isolate the problems we're having with the UNIX operating system and our
-when the calc crashes at 4:30.
-Furthermore, the West power calc has crashed 3 out of 5 nights weekly for the
-last 3 weeks. This is not acceptable.
-We are about to enter the busiest and most volatile time of the year and our
-system is not stable. I feel like we have been very patient at the expense
-of many late nights. I am going to speak to Kevin Presto and Tim Belden
-today about these problems.
-I think we need to meet immediately about this problem and I am exhausted
-with the finger pointing between different IT groups.
-Thanks.
-Kristin Albrecht
+What happened to Dallas yesterday, I mean Detroit really?!
 
-Christine Nguyen
-05/12/2000 01:01 PM
-Ravi,
-Please advise your users that athena will be completely unavailable
-starting
-Wednesday17May2000. The production server is quark (12gb RAMx18procs).
-quark is configured to our standard for your use.
-Thanks,
--Christine
+I'm not sure what you mean by valid.  We are not physically flowing any of this gas right now.  There are some small Appalachian producers on here that are still up in the air but we will probably reject those contracts anyway.
 
-Let me know if she doesn't solve your problems.
-John,
+Chris,
 
-As of Wednesday, we have a resource from Sun Microsystems that is helping us
-completion. So you do the math on what time my group leaves the building
-code. This resource has requested that we bring on an additional application
-specialist from SUN. This has been authorized and the additional resource is
-scheduled to be on site next week. I also have my resources and the UNIX
-administrators working along side the Sun resources.
+Are these valid Sitara deals?? - can you tell us a little about them
 
-As an aside, we are also experiencing performance problems with the gas side
-of the business. I met with Sally Beck's controllers yesterday and we are
-putting a plan in place. The increased trading volumes have seriously
-impacted our through put and we now have a 'blitz' on to correct the issues.
+I've attached the excel file - but some examples are Sitara no. 83618, 229971  etc
 
-These problems have not gone unnoticed. I assure you that IT has been very
-diligent in following through on these problems. We're investing heavily in
-additional hardware, bringing in contractors and hiring additional resources
-at an average of 5 - 8 per week. I will keep you posted as we continue to
-enhance our existing systems.
+ << File: SitaradealsinEast.xls >> 
 
-Beth
+I received another voicemail notice on my pager yesterday afternoon.  Have you had any luck with this?
+ 
+How about this?  Do you know how long I'm going to be employed for?  Any news at all?
 
-John J Lavorato@ENRON
-07/06/2000 07:46 PM
+im still trying to get a number..can't find the invoices 
 
-Beth
+Hey, what about my pager? 
 
-Please respond with a plan to solve these problems.
+Hey woman.  Have I told you what a good person you are?  You're sweet.  I have plans on Friday but be sure to give Dan a great big hug from ME!!!!!!  And thanks for thinking of me when you sent out this email.
+ 
+Later Gator
 
-Thanks John
+Please forward this to anyone I missed!
 
+ - dan&sandy.doc << dan&sandy.doc >> 
 
+I was not in the office today.  I just check my emails from home.  I'm taking Matt Fleming to YOUR BBQ place next week.  He hasn't found a job yet.  I told him that it felt like a bunch of us estaters would be let go soon, don't know why, just a feeling.
 
-Guys,
-This Enpower calc issue is a joke. How can we be the most Innovative
-Company in the world and cannot fix a risk book calculation problem.
-Furthermore, how can we effectively grow our volumes and complexity of our
-power transactions when our back office (risk books, position management,
-settlements) is so unreliable from an IT standpoint.
+are you in the office today? 
+Luling is by the pound, so my eyes are bigger than my gut.
+Try Swinging Door in Richmond, TX.
+Are you a Joe's fan in Alvin?
 
-In addition, we will start losing all of our key people in this area because
-they are here until 8:30-9:00 every night and 4:00 pm on "holidays". This
-whole issue is a significant business risk for Enron and needs to be dealt
-with accordingly.
+Where the heck is Somerset?  And who cares anyway?
+ 
+I hope you had a happy New Year buddy.  Indrid and I went to Lulling City Market over the weekend.  That is without a doubt the best BBQ I have ever had.    YOU DE MAN!!!!!!!!
+
+To my knowledge, we are not agent for these guys anymore.  I will double check with Germany, but I don't think we should roll into 2002.
+
+Scott, 
+
+In reconciling imbalances with Somerset Gas Transmission Company, LLC, Volume Management has discovered two contracts that were assigned from CES.  If these are valid, we need to load beginning balances as of 12/31/99.
+
+The contracts are as follows: 
+
+Contract 
+Number          Agent for               Type of Service Class           Rate Schedule   Beginning Balance 
+
+3005            Dannic Energy Corp      Gathering       Interruptible   I               5,425 mmbtu 
+
+3028            Thomas Leeper           Gathering       Interruptible   I               500 mmbtu 
+
+I will also need a transport capacity ticket set up.  Please let me know if we should set these contracts up of not. 
+
+Thanks, 
+
+Sherry Anastas 
+
+Where the heck is Somerset?  And who cares anyway?
+ 
+I hope you had a happy New Year buddy.  Indrid and I went to Lulling City Market over the weekend.  That is without a doubt the best BBQ I have ever had.    YOU DE MAN!!!!!!!!
+
+To my knowledge, we are not agent for these guys anymore.  I will double check with Germany, but I don't think we should roll into 2002.
+
+Scott, 
+
+In reconciling imbalances with Somerset Gas Transmission Company, LLC, Volume Management has discovered two contracts that were assigned from CES.  If these are valid, we need to load beginning balances as of 12/31/99.
+
+The contracts are as follows: 
+
+Contract 
+Number          Agent for               Type of Service Class           Rate Schedule   Beginning Balance

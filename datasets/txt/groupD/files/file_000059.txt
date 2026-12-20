@@ -1,74 +1,85 @@
-What is this?  I thought Bobby was permanent many months ago?  What did I miss?   K.
+Ted Murphy indicated that Rick Causey stated at the inception of Doorstep 
+that Doorstep costs should be charged to the business unit subject to the 
+Doorstep visit.  
 
-From the Desk of Lee Ferrell
+If you have any other questions, give me a call.
 
-I am very pleased to announce that Bobby Mason has recently accepted a permanent position as Account Director in the Risk Management & Reporting Group reporting to me.  As a contract employee since June 2000 Bobby has been instrumental in the development and implementation of Dashboard and Pipeline Profile.  He will continue to be involved in the further development of these products.
+Regards,
+Cassandra.
 
-Bobby has a broad energy background including Gas Supply, Transportation, Operations, Trading and Origination.  He has both retail and wholesale gas and power experience.  Prior to Enron, Bobby worked for Transco/Williams for 13 years.  His last position was Senior Account Director for Williams where he was responsible for Gas & Power Origination.  Bobby has a B.B.A. in Marketing from the University of Houston. 
+Did you get the changes that we discussed yesterday included before the 
+response to the RFP went to CMS? 
 
-Please join me in welcoming Bobby to the Group.
+Also, please send me a copy of the complete response to the RFP, assuming you 
+have that.  You mentioned yesterday that the document we were reviewing was 
+only part of the package.  I would like to see the whole thing.  
 
-Tiny, Jeff and Mansoor,
+Thanks.  
 
-Please see the schedule for our meeting with Questar on Tuesday.  Mansoor and I will be arriving into Farmington from Albuquerque at 12:40.  We can meet you guys at the Williams plant site near the 1:00 timeframe.  
+I didn't search this long list of addressees to see if you were included.  In 
+case this is going only to Peggy, I thought that I would forward this since 
+she is still on vacation.  --Sally 
+Attached is a revised Credit Watch listing for the week of 3/19/01.    
+If there are any personnel in your group that were not included in this 
+distribution, please insure that they receive a copy of this report.
+To add additional people to this distribution, or if this report has been 
+sent to you in error, please contact Veronica Espinoza at x6-6002.
+For other questions, please contact Bill Bradford at x3-3831, Russell Diamond 
+at x5-7095, or Brant Reves at x3-9897.
 
-Jeff, I apologize that I have not spoken with you yet about a possible interconnect with Southern Trails, I will try to call you tomorrow so we can discuss.  If you schedule permits, I would very much like for you to attend this meeting with us.  
+Have you heard any more about this?  I didn't see it on my calendar.  This 
+does conflict with Philippe's Thursday staff meeting I believe.  Maybe 
+Philippe will cancel that.  Let me know.  Thanks. --Sally 
+In recognition of the one-year anniversary of Enron Net Works (ENW), Beth 
+Perlman is hosting a panel discussion at the April 12th session of her Lite 
+Bytz weekly lunchtime series.  The panel, which will be comprised of ENW 
+leaders, will be open forum and interactive.  We will invite the audience to 
+submit questions in advance and also have the opportunity to present 
+questions directly to you, at the session.  Beth indicated that this special 
+presentation would not be complete without you.  This should be a fun and 
+presenter-friendly session with virtually no preparation on your part 
+required.  I will contact your assistant to confirm your availability for 
+this special anniversary session of Lite Bytz, scheduled for April 12, 2001, 
+11:30-1:00.
 
-Many thanks, 
+Murray,
 
-Kim Watson
+Sally Beck and Leslie Reeves are both on vacation this week.  Sally will need 
+to discuss this with Leslie next week when they return to the office and get 
+back with you then.
 
-In order to accommodate different travel schedules, and to have an opportunity to visit with each company separately and then together, we have developed the following schedule for meetings: 
+Patti Thompson (x39106),
+Sally's Assistant
 
-10:00 a.m. - Meeting with Questar and TransColorado 
-11:00 a.m. - Meeting with Questar and Williams 
-12:00 p.m. - Group Lunch 
-1:00 p.m. - TransWestern arrives/Site visit with entire group
-1:30 p.m. - Meeting with Questar and TransWestern
-(Dress will be casual.)
+Murray P O'Neil
+03/14/2001 07:15 PM
+All,
 
-Questar will provide morning refreshments and lunch at the Williams meeting place.  We wish to thank the Williams people for allowing us to use the facility.
+It has been a very successful year for the Enron / Razorfish VMS project 
+Team.  We have been developing a Direct Access Power Market, user managed, 
+tariff based calculation engine and customer expense / revenue allocation 
+application.
 
-We hope this schedule will work for all parties.  If you have any questions or concerns, please call either Jodi Starley at (801) 324-2082, or Gaylen Haag at (801) 324-5133.
-Also, attached is a map with directions to the Blanco site for those out of town visitors who may need it.
-Thanks again for your cooperation and we look forward to our visit.
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+The efforts which have taken place to date will benefit each of us as we move 
+forward into these deregulated Direct Access markets.  The current 
+application has gone through the following evolution:
 
-Steve,
-
-FYI, I am still interviewing candidates.  Fran is actually trying to set up about 7 interviews for me.  I will keep you posted.
-
-Thanks, Kim.
-
-Kim,
-
-As of today, the following interviews have been scheduled in response to the Account Director position...
-
-Brian Kinsey		Monday, August 20th	10am
-Alok Garg		*declined interview
-Mark McConnell	1st attempt of contact, awaiting response
-
-Please let me know if you have any questions.
-
-Thanks!
-
-Kristin Passmore
-Sr HR Asst
-Enron Transportation Services
-713-853-7191
-
-I would like to attend the Legal Essentials for Managers training on August 22.
-
-Thank you,
-Kim Watson
-X33098
-
-Audrey,
-
-Here are our bullets for the week.  Thanks, Kim.
-
- 
-
-Audrey,  I will be able to attend.  Thanks, Kim.
-
-Please place on your calendars a date with Mr. Stan Horton.  On Wednesday, September 26, Stan Horton would like to have an appreciation luncheon with Steve and the TW Team.
+Project Definition & Design documentation
+Database Design / Development
+User Interface Design / Development
+Communication layer (COM) Design / Development
+Hardware requisition / Implementation (Development / Test / Production)
+Arthur Anderson Audit (Passed Audit review - Application meets all minimum 
+requirements)
+The Major Functionality / Action Items which have been delivered to date:
+Security Management (Only IT Resources to have access)
+Event / Task Management & Reporting
+Component / Equations Management & Reporting
+Estimation Generation Management & Reporting
+Counter Party Profile Management & Reporting
+Settlement Entity Profile Management & Reporting
+Deal-Upload Management & Reporting
+Integrated Dispute Management & Reporting
+Customer Generation Charge Profile & Reporting
+Historical Data Conversion mechanism
+95 % of Calculation Engine Original Functional Requirements

@@ -1,74 +1,74 @@
-Ina Rangel
-05/01/2001 12:24 PM
-   
--
-Full Name:        Phillip Allen
+Participants attending this seminar will be able to:
 
-Login ID:   pallen
+Formulate customer hedge strategies based on a solid understanding of risk; its impact on capital structures and approaches to its mitigation.
+Develop and interpret forward prices in the context of arbitration disciplines, as well as understand the divergences from these disciplines that are characteristic of energy prices.
+Identify marketing opportunities through an understanding of both the forward curve and the distortions created by the physical system of production and transportation.
+Assemble the pricing of a transaction from a benchmark price curve.
+Devise cost-reducing deal structures for gas storage from an understanding of price curves and their components.
+Exploit differences in locational pricing with insights into the relationship between basis and transportation/transmission.
+Structure a natural gas and power swap to hedge a company's risk position, explaining its risks and benefits as a risk management tool.
+Price a swap from the price curve and customize the structure to meet various customer needs including earnings, cash flow and embedded financing. 
+Apply basis swaps to either mitigate locational risk or to achieve a more favorable risk/reward position by altering the index location.
+Attain a fluency in language concepts and hedging application of options.
+Package strips of options to create caps, floors and zero-premium collars.
+Create structures that provide energy users with sub-index pricing using embedded options.
+Recognize options embedded in common supply contracts and their pricing implications, including swing, double-ups and index contracts with maximum prices, etc.
 
-Extension:  3-7041
+I have purchased 78mw of transmission monthly firm from APS for May , Palo Verde to West Wing.  The oasis number is 21253 and the deal number is 594301.  This replaces the daily transmission that I had previously purchased.
 
-Office Location:  EB3210C
+I also reserved 50mws of tranny monthly firm from APS, Palo Verde to Four Corners 345.  This is from 5/2 - 5/31.  Oasis # is 21254, deal number is 597347.
 
-What type of computer do you have?  (Desktop,  Laptop,  Both)  Both
+Please let me know if you have any questions.
 
-Do you have a PDA?  If yes, what type do you have:   (None, IPAQ, Palm Pilot, 
-Jornada)  IPAQ
-
-Do you have permission to access anyone's Email/Calendar?  NO
-    If yes, who?  
-
-Does anyone have permission to access your Email/Calendar?  YES
-    If yes, who?  INA RANGEL
-
-Are you responsible for updating anyone else's address book?  
-    If yes, who?  NO
-
-Is anyone else responsible for updating your address book?  
-    If yes, who?  NO
-
-Do you have access to a shared calendar?  
-    If yes, which shared calendar?  YES, West Calendar
-
-Do you have any Distribution Groups that Messaging maintains for you (for 
-mass mailings)?  
-    If yes, please list here:  NO
-
-Please list all Notes databases applications that you currently use:  NONE
-
-In our efforts to plan the exact date/time of your migration, we also will 
-need to know:
-
-Will you be out of the office in the near future for vacation, leave, etc? NO
-       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):      
+Thanks
 
 Outlook Migration Team@ENRON
-04/27/2001 01:01 PM
-Current Notes User:
+04/30/2001 09:01 PM
+OUTLOOK EMAIL NOTIFICATION
 
-REASONS FOR USING OUTLOOK WEB ACCESS (OWA)
+Your Date of Migration is: May 2nd
 
-1. Once your mailbox has been migrated from Notes to Outlook, the Outlook 
-client will be configured on your computer.
-After migration of your mailbox, you will not be able to send or recieve mail 
-via Notes, and you will not be able to start using Outlook until it is 
-configured by the Outlook Migration team the morning after your mailbox is 
-migrated.  During this period, you can use Outlook Web Access (OWA) via your 
-web browser (Internet Explorer 5.0) to read and send mail.
+YOU WILL BE UNABLE TO SEND E-MAIL unless you take the following action:
+Please go through your Notes email and clean out as many old/un-needed email items as possible BEFORE your date of migration.  After you are migrated to Outlook you will only be allocated 100MB of total Mailbox space.   If more than this amount of data is migrated to Outlook YOU WILL NOT BE ABLE TO SEND E-MAIL until it is below the 100MB limit.  Cleaning up your Notes email now will prevent this from happening to YOU.
 
-PLEASE NOTE:  Your calendar entries, personal address book, journals, and 
-To-Do entries imported from Notes will not be available until the Outlook 
-client is configured on your desktop.
+Enron's messaging platform is migrating from Lotus Notes to Microsoft Outlook 2000 worldwide.  You will be accessing Outlook for all of your email functions. 
 
-2. Remote access to your mailbox.
-After your Outlook client is configured, you can use Outlook Web Access (OWA) 
-for remote access to your mailbox.
+WHY IS ENRON MIGRATING TO OUTLOOK 2000?
 
-PLEASE NOTE:  At this time, the OWA client is only accessible while 
-connecting to the Enron network (LAN).  There are future plans to make OWA 
-available from your home or when traveling abroad.
+Many factors contributed to the decision to migrate from Lotus Notes to Microsoft Exchange/Outlook.  The most prominent factors were:
 
-HOW TO ACCESS OUTLOOK WEB ACCESS (OWA)
+?	Significant advantages to moving to a product that is more integrated with current Enron apps (Windows 2000, Office and Internet Explorer)
+?	More efficient Shared PC and Roaming User features
+?	Improved support and integration for Palm/CE devices
+?	Instant Messaging capabilities
 
-Launch Internet Explorer 5.0, and in the address window type:  
-http://nahou-msowa01p/exchange/john.doe
+WHAT IS BEING MIGRATED TO OUTLOOK 2000?
+
+?	Email Messages.  From the date of your scheduled migration, the last (30) thirty days of your Email will be converted for use in Outlook.
+?	All your folders in Notes you use to store email messages in.
+?	To Do Items
+?	Journal Items
+?	Calendar Entries dating from (1) one year in the past to (10) ten years in the future will be converted.
+?	Address Books, but NOT your Distribution Lists that you created.  You will need to re-create these in Outlook.
+
+Thank you,
+
+Outlook 2000 Migration Team
+
+Outlook Migration Team@ENRON
+04/30/2001 09:02 PM
+Current Notes User: 
+
+To ensure that you experience a successful migration from Notes to Outlook, it is necessary to gather individual user information prior to your date of migration.  Please take a few minutes to completely fill out the following survey.  When you finish, simply click on the 'Reply' button then hit 'Send'  Your survey will automatically be sent to the Outlook 2000 Migration Mailbox.
+
+Thank you.
+
+Outlook 2000 Migration Team
+
+Full Name:        
+
+Login ID:  
+
+Extension:  
+
+Office Location:

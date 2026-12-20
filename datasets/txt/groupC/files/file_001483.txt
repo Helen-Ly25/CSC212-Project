@@ -1,75 +1,89 @@
-The information contained herein is based on sources that we believe to be
-reliable, but we do not represent that it is accurate or complete.  Nothing
-contained herein should be considered as an offer to sell or a solicitation
-of an offer to buy any financial instruments discussed herein.  Any
-opinions expressed herein are solely those of the author.  As such, they
-may differ in material respects from those of, or expressed or published by
-on behalf of Carr Futures or its officers, directors, employees or
-affiliates.  ? 2001 Carr Futures
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>584</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-The charts are now available on the web by clicking on the hot link(s)
-contained in this email. If for any reason you are unable to receive the
-charts via the web, please contact me via email and I will email the charts
-to you as attachments.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>585</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:39:51 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Crude     http://www.carrfut.com/research/Energy1/crude21.pdf
-Natural Gas     http://www.carrfut.com/research/Energy1/ngas21.pdf
-
-No distillate or unleaded charts today.
-
-Dec WTI/Brent Spread
-http://www.carrfut.com/research/Energy1/clz-qoz.pdf
-Dec Heat Crack     http://www.carrfut.com/research/Energy1/heatcrack.pdf
-Dec Gas Crack     http://www.carrfut.com/research/Energy1/gascrack.pdf
-Dec/May Heat Spread     http://www.carrfut.com/research/Energy1/hoz-hok.pdf
-Jan/Feb Heat Spread     http://www.carrfut.com/research/Energy1/hof-hog.pdf
-Nov Gas/Heat Spread     http://www.carrfut.com/research/Energy1/hux-hox.pdf
-Dec Gas/Heat Spread     http://www.carrfut.com/research/Energy1/huz-hoz.pdf
-Nov/Mar Unlead Spread
-http://www.carrfut.com/research/Energy1/hux-huh.pdf
-
-Nat Gas Strip Matrix
-http://www.carrfut.com/research/Energy1/StripmatrixNG21.pdf
-Nat Gas Spread Matrix
-http://www.carrfut.com/research/Energy1/SpreadmatrixNG21.pdf
-
-Crude and Products Spread Matrix
-http://www.carrfut.com/research/Energy1/SpreadmatrixCL21.pdf
-
-Scott Oblander
-312-762-1015
-312-762-1014 fax
-Carr Futures
-150 S. Wacker
-Suite 1500
-Chicago, IL 60606
-
-perhaps you should be offered some deer lease favoritism because of poor pittiful situation.
-
-I had suggested man night for 10/25. Not going to happen form me. Sheila in 
-Boston, Eva out this week. I'm on my own with my little men.
-Chad in same situation with Stormy out of town.
-
-Try again later.
-e.
-
-_________________________________________________________________
-Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
-
-i wonder if bryan got out
-
-Liz, what should we do with this? I would like to keep the service, yet only if the price is right. Lets talk.
-
-You have been identified as a current subscriber to our Reuter's Cobra or I-Finance Market Data. We are currently in the process of re-negotiating these licenses. Please respond no later than Tuesday, May 28th with your Co# and RC. Future ongoing services will be allocated to the appropriate cost centers. 
-This information will allow us to negotiate in an informed manner. Individual costs will be determined at the time we have gathered all subscriber details. 
-
-I appreciate your assistance with this effort.
-
-Paula Corey
-Sr. Contracts Manager
-713.853.9948
-
-understand that mertz saw decent deer that only you are suppose to know about.
-
-THAT SUCKS...Why the hell arent they working? Doesn't make any sense.
-They were all new batteries, right?
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>586</OMNICalendarEntryID>
+        <OMNICreatedDate>10/25/1999 10:36:46 AM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>10/04/1999 01:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>10/04/1999 01:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>10/04/1999 01:00:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>10/04/1999 01:00:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>10/04/1999 01:00:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>10/04/1999 02:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>10/04/1999 02:00:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>10/04/1999 01:00:00 PM-10/04/1999 02:00:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Hire#&|$</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

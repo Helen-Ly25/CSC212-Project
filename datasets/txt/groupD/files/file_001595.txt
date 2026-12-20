@@ -1,75 +1,75 @@
-Thanks.
+Dave
 
-Michelle
+Looks good to me - It should probably get one last look by Mike Corbally, too.
 
-Hi Michelle -- here's the information requested by Andersen.
-Please advise.
-Thanks.
-Jo Ann
+Dale Neuner on 12/27/99 10:33:58 AM
+Attached please find a Weather Long Description, modified pursuant to our 
+conversation this morning.
+I will change the CDD Product Typre description as well. Also, last week we 
+changed the reference to the price quote to remove reference to "per unit of 
+volume".
 
-As discussed:
+Please review and offer approval/comments.
 
-(See attached file: Individuals.xls)
-*******************Internet Email Confidentiality Footer*******************
+David:
 
-Privileged/Confidential Information may be contained in this message.  If
-you are not the addressee indicated in this message (or responsible for
-delivery of the message to such person), you may not copy or deliver this
-message to anyone. In such case, you should destroy this message and kindly
-notify the sender by reply email. Please advise immediately if you or your
-employer do not consent to Internet email for messages of this kind.
-Opinions, conclusions and other information in this message that do not
-relate to the official business of my firm shall be understood as neither
-given nor endorsed by it.
- - Individuals.xls << File: Individuals.xls >> 
+For your ease of reference, bolding represents additional language; italics 
+represents changes.
 
-David,
+Should I be changing the Norway and UK components as well, or will that be 
+done by PCG London? 
+(I am more than happy to do it.)
 
-I guess I think that it is not worth the fight these days.  I suppose would approve this training, but I think we need to have an understanding w/ Ogletree about travel time, travel expenses, billing rates, etc.  They need to understand who holds the purse strings, and I do not think it would be appropriate for them to bill their full hourly rate for time spent on travel given that we could find someone local to do the same training -- or could send me or Lizzette to do it for the cost of travel only.    For your information, David, there is nothing magic about the training they are doing.  It is standard training that I used to deliver frequently when I was in private practice.  Ogletree does not have a monopoly on it.
+Dale
 
-I'll try to call you early this week, now that the other work I have been focusing on may slow down a bit.
+That's fine with me - I don't anticipate any problems at this point.  Don't 
+worry about losing days, though.  We can always make under the table 
+adjustments next month if necessary.
 
-Michelle
+Carol St Clair
+12/28/99 09:16 AM
+Mark:
+I apparently have 1 1/2 days left.  How would you feel about me taking 
+Thursday P.M. and next Tuesday off, assuming that I get these year-end deals 
+closed?  Feel free to say no to Thursday if you are not comfortable having 
+only 1 attorney here.
+Carol
 
-Michelle, Here's the training the NEPCO HR group has on their schedule.  I
-think the outcome of your meeting with Indivero and Schwartzenburg is that
-Mike would forward through me all requests involving the retention of
-outside counsel including the expected training needs from outside counsel.
-Let me know if you have any comments or suggestions.  Thanks.
+	
+	
 
-David H. Lund, Jr.
-Assistant General Counsel
-National Energy Production Corporation
-11831 North Creek Parkway N.
-Bothell, WA 98011
-425-415-3138
-Fax: 425-415-3032
-David.Lund@nepco.com or davidlu@nepco.com
+We have not restricted access at this point given the request came from 
+Aquila contracts and credit.  Aquila can restrict themselves via the 
+administration function should the elect to.  This will mean that Aquila's 
+contract and credit people will need to talk to their commercial people. 
+Debbie Brackett requested collateral on all financial trades done by Aquila 
+Energy Marketing.  This prompted Aquilla's credit to say they would stop 
+trading as such.  Aquilla's traders feel we should provide an alternative 
+solution.    The contractual solution we have proposed will resolve the 
+contractual issues however it does not fix the intraday credit issue.  EOL 
+will not apply the trades to the correct headroom number when doing the 
+credit look prior to the completion of a transaction.
 
-David,  we have schedule Ogletree, Deakins and Nash to conduct Harassment
-and Union Avoidance training at our El Dorado, AK job site on December 4th
-and 5th.  We will be scheduling the training at our Lakeworth job site after
-the first of the year. If you have any questions, please contact me at
-x3136.
+We need to evaluate if there is a systematic solution which can afford to 
+give the customer what they want and cover all the credit bases.  The 
+solution would have  the system compare the ID and the product and then 
+allocates the trade to the appropriate company for both contractual and 
+headroom purposes.
 
-Glo
+For now we will continue to assign trades between companies and credit will 
+continue to request collateral as appropriate.
 
-This looks fine -- have we released us from any and all obligations that may have arisen before the date the agreement is signed?  I don't want there to be any other surprises, so I'd like to include "known and unknown" type language here.  Also, does the definition of ECT include all parents, shareholders, affiliates, employees, attorneys, etc?  Let's be very clear.  I'd also like a covenant not to sue signed by both Clonch and his attorneys.  
+Please let me know how you would like to proceed.
 
-Ms. Cash, the attached is a draft release prepared by Mr. Woody.  Please
-review and let me (or Chuck) know  your comments.  Thanks, Pam Haynes
-(304-340-3789)
+David Forster
+12/29/99 03:24 AM
+Bob,
 
- <<3xpn01!.DOC>>
+Is this the latest on Aquila?
 
- - 3xpn01!.DOC << File: 3xpn01!.DOC >> 
+Is this still an issue for KN?
 
-Leslie, 
-
-I have just learned that the Holland Club event will overlap with this event by about 30 minutes -- St. Nicholas arrives at 10:30, so Cameron probably wouldn't get his gift until 11:00 at the earliest.  Also, since it is out in the boonies, it would take a while to get back inside the loop.  
-
-Would it be possible for us to arrive late?  I'd hate to create a disturbance, but I think Cameron would like to attend both things.
-
-Thanks!
-
-Michelle
+I note that the Aquila contacts requesting a profile change are Contracts and 
+Credit - have we spoken to the traders? I'm not comfortable that limiting the 
+profiles provides the best solution for the customer - bearing in mind that 
+our primary customer is the trader, who will be the one actively using EOL.

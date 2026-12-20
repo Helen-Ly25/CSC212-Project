@@ -1,79 +1,78 @@
-means the =01&Daily Midpoint=018 price set forth in Gas Dailyc (Financial T=
-imes=20
-Energy), or successor publication, in the column "Daily Price Survey" under=
-=20
-the listing applicable to the geographic location closest in proximity to t=
-he=20
-Delivery Point(s) for the relevant gas day.  If there is no single =01&Dail=
-y=20
-Midpoint=018 price published for that particular Gas Day, but there is publ=
-ished=20
-a "Common" range of prices under the above column and listing, then the Spo=
-t=20
-Price shall be the average of such =01&Common=018 high and low prices.  In =
-the=20
-event that no =01+Daily Midpoint=018 price or =01&Common=018 range of price=
-s is published=20
-for that particular Gas Day, then the Spot Price shall be the average of th=
-e=20
-following: the price (determined as stated above) for each of the first Gas=
-=20
-Day immediately preceding and following the Gas Day in which the default=20
-occurred for which a Spot Price can be determined.
+Any updates on adding the correct legal name to this counterparty name?
 
-	Gerald Nemec
-	05/29/2001 08:07 PM
-		 
-Barry, For your review.
+	
+	
 
-Debra,  Please work these terms into a GTC for the Mexico deal.  ASAP
+Hello,
 
-	Russell Diamond/ENRON@enronXgate
-	05/30/2001 10:13 AM
-		 
-Please see attached a credit worksheet as requested.
+Yes, GCP provides the links to establish the correlation between the parent 
+and child for our downstream systems.
+GCP procedure is to create Counterparty names that reflect either the 
+Tradename / Division name or Parent Name  - - not both simultaneously.
+(Although, we have broken that rule for Legal in the past.) This defeats the 
+purpose of using a Tradename.
 
-Thanks
-Russell
+Best Rgds.
 
-Russell, pls set up credit terms for customer for transactions under the 
-physical, which may include pricing amemdments. i.e. the MTM risk may sit 
-under the physical agreement.  
+Samuel
 
-At this time, we are not going to pursue the execution of a deemed ISDA and 
-any price amendments will be handled physicaly. 
+   
 
-Call if there are any questions. 
+	
+	                           
+	
 
-BT 
+Tana,
+ 
+Please review the process below:
 
-Francisco,
+With divisions,  EOL does request a new Password Application for the 
+applicant reflecting the name as you noted below.  When the company is set up 
+in the EOL database we link the company to the Parent and reference the CP 
+ID.  Sam, please confirm, Global Counterparty also provides the links to 
+establish correlation between the parent and child for our downstream systems.
 
-Attached is a credit worksheet for a draft deemed ISDA.
+Let me know if this is the appropriate steps that you would like to see.  
 
-Thanks
-Russell
+Thanks,
+Stephanie    
 
- << File: Mexicana de Cobre_ENA.xls >> 
+Sam & Stephanie,
 
-Attached is the revised Agency Agreement per our discussion and your notes.  
-A clean and redlined version are provided.  Please review.
+Re:  Cargill Ferrous International
 
-FYI
+It was my understanding with the EOL Team that all divisions would have the 
+legal incorporated entity as part of the name.  Stephanie, I my preference is 
+to kick their Password Application back and get them to change it to read 
+something like "Cargill Ferrous International, a division of Cargill, Inc."  
+or "Cargill, Inc. acting through its Cargill Ferrous International Division".
 
-	Gerald Nemec
-	05/30/2001 11:04 AM
-		 
-Attached is the revised Agency Agreement per our discussion and your notes.  
-A clean and redlined version are provided.  Please review.
+	Samuel Schott
+	03/21/2001 01:58 PM
+		
+Any GCP adjustments will be highlighted in red.
 
-Please see the attached memo.
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-Per Barry's request, attached is the Agency and Management Services Agreement 
-We are working on the gas purchase agreement and should forward shortly.
+ 
 
-We received the power of attorney and bylaws you emailed.  I had a Spanish 
-speaking attorney in our office assist me with their review.  The bylaws look 
-fine. We would like you to follow up with a certified copy in the mail.   For 
-now can you confirm via a response to this email, that these are the latest 
-bylaws on file?
+Best Rgds.
+
+Samuel x3-9890
+ENW_GCP
+
+Please see attached.
+
+	Tana Jones
+	03/22/2001 06:03 PM
+		
+Sam & Stephanie,
+
+Re:  Cargill Ferrous International
+
+It was my understanding with the EOL Team that all divisions would have the 
+legal incorporated entity as part of the name.  Stephanie, I my preference is 
+to kick their Password Application back and get them to change it to read 
+something like "Cargill Ferrous International, a division of Cargill, Inc."  
+or "Cargill, Inc. acting through its Cargill Ferrous International Division".

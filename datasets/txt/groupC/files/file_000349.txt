@@ -1,95 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>157</OMNICalendarEntryID>
-        <OMNICreatedDate>8/28/2000 1:25:58 PM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>08/30/2000 05:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>08/30/2000 05:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>08/30/2000 05:30:00 PM</OMNIStartDateTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Dinner with Dorland (Dana, Dorland, Presto)</OMNISubject>
-        <OMNIEndDateTime>08/30/2000 08:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/30/2000 08:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>08/30/2000 05:30:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+Sincerely,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>158</OMNICalendarEntryID>
-        <OMNICreatedDate>8/30/2000 2:46:57 PM</OMNICreatedDate>
-        <OMNIStartDateTime>08/31/2000 09:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>08/31/2000 10:00:00 AM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>08/31/2000 10:00:00 AM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>08/31/2000 09:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/30/2000 02:45:00 PM</OMNIReminderTime>
-        <OMNISubject>Regulatory Update _ Lloyd Will - EB3109F</OMNISubject>
-        <OMNIStartDate>08/31/2000 09:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>08/31/2000 09:00:00 AM-08/31/2000 10:00:00 AM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>08/30/2000 02:48:43 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Anthony V. Archer
+(626) 302-3104
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>159</OMNICalendarEntryID>
-        <OMNICreatedDate>8/28/2000 12:52:04 PM</OMNICreatedDate>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>08/31/2000 11:00:00 AM</OMNIReminderTime>
-        <OMNITimeRange>08/31/2000 11:00:00 AM-08/31/2000 01:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNISubject>Lunch Mtg. w/Lance Halgren @ Duke (Trulock's - Shapiro/Steffes)</OMNISubject>
-        <OMNICalendarDateTime>08/31/2000 11:30:00 AM</OMNICalendarDateTime>
-        <OMNIStartDateTime>08/31/2000 11:30:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>08/31/2000 01:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/31/2000 01:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIStartDate>08/31/2000 11:30:00 AM</OMNIStartDate>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>08/28/2000 12:54:00 PM;08/28/2000 12:54:00 PM;08/28/2000 12:54:13 PM;08/28/2000 12:54:13 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+From the most recent information we have, the most likely outcome appears to 
+be the following:
+
+As we've discussed this week, the administration and the utilities continue 
+to have a very difficult time reaching agreement on 1) how much of the 
+undercollection the IOUs should absorb and how much consumers should absorb 
+and 2) how big the rate increase should be to manage the IOUs cash 
+flow/credit  problems (governor wants 10%, IOUs want at least 20%). 
+It remains likely that the Commission will rule today on relaxing regulations 
+to make it easier for the IOUs to enter into longer-term contracts w/out 
+getting 2nd and 3rd guessed by the Commission.
+It is likely that the Commission will signal strongly that it will not let 
+the IOUs go bankrupt but will only go so far as to outline its plan for 
+considering and implementing a "rate stabilization" plan in Q1 2001.
+
+That said, the stakes are very high and things could change dramatically 
+between now and 2 PM PST.  Just talked to two SVPs with PG&E and Edison and 
+they said that they don't know what the Commission will do at 2.  
+
+Jeff
+
+	Joseph Alamo
+	12/21/2000 12:30 PM
+		 
+On behalf of Jeff Dasovich, please note:  
+
+the California PUC decision will be available on 
+the PUC website @ 1:00 PM PST. 
+
+The Commission will continue the meeting @ 2:00 PM PST 
+to address the issue.
+
+Thanks,
+
+Joseph Alamo
+Sr. Admin. Asst.
+Government Affairs - The Americas
+San Francisco CA
+
+will do.
+
+	Vicki Sharp@EES
+	12/21/2000 01:01 PM
+		
+please change mike smith's email to be mike d smith.  Thanks. 
+
+From the most recent information we have, the most likely outcome appears to 
+be the following:
+
+As we've discussed this week, the administration and the utilities continue 
+to have a very difficult time reaching agreement on 1) how much of the 
+undercollection the IOUs should absorb and how much consumers should absorb 
+and 2) how big the rate increase should be to manage the IOUs cash 
+flow/credit  problems (governor wants 10%, IOUs want at least 20%). 
+It remains likely that the Commission will rule today on relaxing regulations 
+to make it easier for the IOUs to enter into longer-term contracts w/out 
+getting 2nd and 3rd guessed by the Commission.
+It is likely that the Commission will signal strongly that it will not let 
+the IOUs go bankrupt but will only go so far as to outline its plan for 
+considering and implementing a "rate stabilization" plan in Q1 2001.
+
+That said, the stakes are very high and things could change dramatically 
+between now and 2 PM PST.  Just talked to two SVPs with PG&E and Edison and 
+they said that they don't know what the Commission will do at 2.  
+
+Jeff
+
+	Joseph Alamo
+	12/21/2000 12:30 PM

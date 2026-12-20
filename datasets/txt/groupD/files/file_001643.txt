@@ -1,75 +1,75 @@
-Kay
+Copyright (c) 2000 Dow Jones & Company, Inc. All Rights Reserved
 
-Kay Mann did the Abb transformer contract and I think that she used A&K-- 
-Paul Pepitone?
+Tanya, Grant,
 
-	John Schwartzenburg@ENRON_DEVELOPMENT
-	03/27/2001 09:42 AM
-		 
-The Fort Pierce crowd is pressuring for a form of transforner contract.Of 
-course it must be TurboPark compliant. Since we have just done a transformer 
-agreement with ABB for Fountain valley and its all signed off on by ABB, 
-TurboPark, Rose atal,  and the new project lenders, I would like to start 
-with that form and ot reinvent the wheel.
+It will  be 5:00 p.m. instead of 4:00.
 
-The ABB form that is in the TurboPark closing binders has a footer that reads 
-"WAS:83848.6". I assume that either A&K or LLGM had the typewriter. Sheila or 
-Roseann, I would appreciate it if one of you could get the firm that has the 
-document on their computers to send it out, with the attachments, so Bart and 
-the Ft Pierce team could get to work on it. We also have the hard copy 
-override letter with ABB that make the TurboPark corrections, and we can 
-either add these directly to the contract or leave it as an override letter. 
+Vince
 
-Mr. Lund, can you check at NEPCO and see if anyone there has electronics on 
-this?
+Tanya Tamarchenko
+06/01/2000 01:55 PM
+Sure, I can join.
+Tanya.
 
-Next, for equipment that will be bought by Purchase Order instead of under a 
-contract, we need the TurboPark bits that go into the PO, since we will be 
-getting a lot of requests to issue PO's next. Roseann, could you send us what 
-you have in mind forthe PO's, or should we just take the override letter, add 
-it into the PO form, and let you see what we are doing?
+Vince J Kaminski
+06/01/2000 11:01 AM
+Tanya, Grant,
 
-Last, Jim Davis called to see where we are in the TurboPark cycle and if 
-issuing a PO or Contract (ie., making a commitment) is ok at this point. Jim, 
-thanks for making sure the loops are closed.  Bart gave me a voice mail that 
-we do not have a DASH approval or other authorization. Therefore I ask at 
-this point that Jim not issue any paper on the project until we get clearance 
-from Bart and Roseann. 
+Can you join?
 
-Thanks
+Vince
 
- 
+John Arnold
+06/01/2000 10:21 AM
+Let's meet at 4:00.
 
-JWVS
+Vince J Kaminski
+06/01/2000 09:19 AM
+John,
 
-Amen.  To complicate things, the process is relatively new, so the 
-originators/developers aren't experienced in working through it.
+We have  been working for the last few days on VaR related issues.
+The focus is on Jim Schwieger's  storage book as of 5/25 and 5/26
+where we had some counterintuitive results. This book is a good
+candidate for a systematic review of the VaR process.
 
-Pete,
+It seems that the problem arises from forward - forward vols used by the VaR 
+system. You can see in the attached spreadsheet that the VaR, on a cumulative 
+basis,
+jumps on Jan 04, when an abnormal FF vol hits a relatively large position.
+This FF vol is also much different from the previous day number producing a 
+big
+jump in VaR.
+This row (Jan 04) is in magenta font in the attached spreadsheet. Please, look
+at column D.
 
-Please send John Schwartzenburg a copy of the Fountain Valley transformer 
-contract.  
+The abnormal FF vol may result from one of the two factors:
 
-Thanks,
+ a. a bug in the code. We are working with the person in IT who wrote the
+                     code to review it.
 
-Kay
+ b. a poorly conditioned forward vol curve ( a kink or discontinuity in
+                    the fwd vol curve will do it). One solution I can 
+propose, is to develop for
+                    the traders a fwd-fwd vol generator  allowing them to 
+review the fwd vol curve
+                    before it is posted. If it produces a weird fwd-fwd vol,  
+it can be smoothed.
 
-Right.  
+Can you meet at 4 p.m. to review our findings?
 
-The original ABB contract was with West LB.  Right Kay?
+Vince
 
-Kathleen Carnahan
-03/27/2001 11:12 AM
-There certainly was quite a turn-out at last night's meeting in Florida.
+John,
 
-Kathleen
-=09
+5 works.
 
-Home
-News
-Sports
-Entertainment
-Classified
-Business
-Weather
-Shopping
+Vince
+
+John Arnold
+06/01/2000 02:22 PM
+Can we meet at 5:00 today?
+
+Jana,
+
+Saturday looks good. I shall be involved in job interviews at Enron
+all Saturday and should be done by 5 p.m.

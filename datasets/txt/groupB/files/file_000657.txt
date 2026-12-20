@@ -1,75 +1,80 @@
-John
+Jesus Melendrez, who is managing the ECR portfolio, has asked that the subject swaps be terminated. None of them is in the money for ENA. I have put together a small file folder for each and Eric Boyt has been asked to provide updated values. These are in l purple folders on my desk should I not be available . I am happy to liase with Jesus but seems to me that one of the swap attorneys who is more conversant with the ISDAs, T&Cs, swaps and ENA's current position re same should weigh in. Basic question is what approval is required to terminate.  The relevant interests are as follows :
 
-Who do you have working on this?
+Cresendo Energy LLC - 50 % JEDI ll , 50 % Trutta
+Juniper - 75 % JEDI ll, 25 % Trutta
+CGAS -  100% McGarret
+East Sour Lake -100 % Trutta
 
-Stacey
+         
 
-Ladies,
-A new version of Deal Entry with a change for Australia has been moved to stage.  I have gotten concurrence from the West (Kate Symes) stating that it is ok.  I need to insure that on our side no changes have been made that impact you.  Will you please test version 3.0.0.210 at your earliest convenience to verify that.
+I asked him if he knew of any hedge funds in TX or CA.
 
-Thank you,
-Karen Y. Martin
-713.345.7810
+Sara - I am coming to Houston for a cousin's Bar Mitzvah on May 18th. Can I
+stay at your house? I can interview you then.      Sam
 
-This is exposure (P&L and position) by month, by region for New Power Company.  Please let me know how often you need data like this.  The numbers represented are as of 10/18/2001.
+per our meeting
+
+All,
+
+Attached is the 11/30/01 file which is probably the best information we have.  I have screened it so that it only includes those counterparties with financial mark to market exposure.  Additionally, I screened out all Enron entities except for ENA, ECC, and EPMI.  While I cannot guaranty that the data is completely accurate, it should give you the starting point you need to proceed with processing/prioritizing financial terminations.  Obviously, the values will be different from what is specified here based on the Termination Date specified by each counterparty.
 
 Thanks,
-Stacey  
+Tanya
 
  
 
-Partnership
-Spurs Enron
-Equity Cut
----
-Vehicle Is Connected
-To Financial Officer
-By Rebecca Smith and John R. Emshwiller
+Call me.  Enron MW LLC will be treated like any third party.  Since we do not have our trading order, there are no unwinds or terminations and we do not have special preference for dealing with affiliates.  If this is in the money to ENA, we may be able to expedite the process but we are still dealing with a debtor.  I'm not sure that the relationship to ENA bears different treatment.
 
-10/18/2001 
-The Wall Street Journal 
-Page C1 
-(Copyright (c) 2001, Dow Jones & Company, Inc.) 
-Enron Corp. shrank its shareholder equity by $1.2 billion as the company decided to repurchase 55 million of its shares that it had issued as part of a series of complex transactions with an investment vehicle connected to its Chief Financial Officer Andrew S. Fastow. 
-Enron didn't disclose the big equity reduction in its earnings release issued on Tuesday, when the Houston-based energy giant announced a $1.01 billion charge to third-quarter earnings that produced a $618 million loss. But the company briefly mentioned it in a subsequent call with security analysts and confirmed it in response to questions yesterday. As a result of the reduction, Enron's shareholder equity has dropped to $9.5 billion, the company said. 
-In an interview Tuesday, Enron Chairman Kenneth Lay said that about $35 million of the $1.01 billion charge to earnings was related to transactions with LJM2 Co-Investment LP, a limited partnership created and run by Mr. Fastow. In a conference call yesterday with investors, Mr. Lay said that the 55 million shares had been repurchased by Enron, as the company "unwound" its participation in the transactions. In the third quarter, the company's average number of shares outstanding was 913 million. 
-According to Rick Causey, Enron's chief accounting officer, these shares were contributed to a "structured finance vehicle" set up about two years ago in which Enron and LJM2 were the only investors. In exchange for the stock, the entity provided Enron with a note. The aim of the transaction was to provide hedges against fluctuating values in some of Enron's broadband telecommunications and other technology investments. Mr. Causey didn't elaborate on what form those hedges took. 
-Subsequently, both the value of Enron's stock and the value of the broadband investments hedged by the entity dropped sharply. As a result, Enron decided essentially to dissolve the financing vehicle and reacquire the shares. When Enron reacquired the shares, it also canceled the note it had received from the entity. 
-In addition, Enron was receiving increasing criticism from analysts and major shareholders concerning the apparent conflict of interest involving the role of its chief financial officer in the partnership, from which he stood to make millions of dollars. In July, Mr. Fastow formally severed his connections to LJM. Mr. Fastow has declined to be interviewed. 
-Given all the complexities of the LJM-related financing vehicle and the questions it raised outside the company, "the confusion factor wasn't worth the trouble of trying to continue this," Mr. Causey said. 
-Enron downplayed the significance of the share-reduction exercise. Mark Palmer, an Enron spokesman, described it "as just a balance-sheet issue" and therefore wasn't deemed "material" for disclosure purposes. 
-Jeff Dietret, an analyst for Simmons & Co. in Houston, said that a large reduction of equity could be "a flag for the rating agencies" because it could adversely affect a company's debt-to-equity ratio. Enron said yesterday that as a result of the equity reduction, its debt-to-equity ratio rose to 50% from 46% previously. 
-On Tuesday, after Enron reported its big quarterly loss, Moody's Investors Service Inc. put Enron's long-term debt on review for a possible downgrade. Moody's said the move was related to "significant write-downs and charges reflecting substantially reduced valuations" in several of Enron's businesses. In recent years, Enron had moved aggressively into broadband telecommunications and the water business, both of which failed to produce expected returns. 
-Enron, which as of June 30 had $33.6 billion in current liabilities and long-term debt, has lately been attempting to shed assets to pay down debt.
+Richard Tomaski (Chicago office) tells me that Enron Midwest (wholly owned sub of ENA) has certain hedges in place with RMT and perhaps ENA, relating to physical positions we had.  The gas is being sold on Tuesday, so they want to close out these hedges, by unwinding or terminating.
 
-Thank you!
+Do you have any suggestions on how to handle this?
 
-Stacey,
-Here are the post-ids officialised for the 9/28/2001.
+Kay
 
-Post	Portfolio	Inserted	Modified
-id	Cd		By		By
-13134	ALLOWANCE	JVANDENB	JVANDENB
-13169	COAL		JVANDENB	JVANDENB
-13175	EES-CANADA	KLEE		KLEE
-13177	EES		KLEE		KLEE
+Thanks for your help. 
+Here is the same list seperated by physcial and financial
 
-Regards,
-Ganapathy Ramesh
+ << File: MTMforwarddetail010902.xls >> 
 
-Ramesh,
+Here's an electronic verison of Tanya's 11/30/01 credit ag report
 
-Do you still have a list of users who calculated their books at the end of September as 9/28 instead of 9/30?
+All,
 
-Stacey
-
-Can you send me (or tell me where to access) the matrix put together which defines the legal entity for each desk.  Debbie Brackett informed me that the entities are not necessarily the 'legal' entity but something else and I need to help get to the bottom of this.
+Attached is the 11/30/01 file which is probably the best information we have.  I have screened it so that it only includes those counterparties with financial mark to market exposure.  Additionally, I screened out all Enron entities except for ENA, ECC, and EPMI.  While I cannot guaranty that the data is completely accurate, it should give you the starting point you need to proceed with processing/prioritizing financial terminations.  Obviously, the values will be different from what is specified here based on the Termination Date specified by each counterparty.
 
 Thanks,
-Stacey
+Tanya
 
-Thank you so much for the invite.  Just found this week I have to go to London for work and will be leaving on Nov. 2.  Have a wonderful time!!
+ 
 
-Stacey
+AMERICAN EXPRESS MEMBERSHIP REWARDS ANNOUNCEMENT
 
-The World Wide RibFest "celebration of the Rib" is coming up.  This will be the 5th annual ribfest, and John Mee has his work cut out for him to defend the title he won last year (for the second time).  I believe he will have a tough time, as the competition looks increasingly focused on unseating the former Bostonian from his Throne.
+All Membership Rewards accounts were cancelled when American Express cancelled the Enron/American Express Corporate Cards.  To redeem Membership Rewards Points earned, the Corporate Card Account must be paid to a zero balance.  Upon paying the account  to a zero balance you have two options to redeem the points:
+
+1)  Establish a Personal Card account with American Express and have the points that were accrued on the Corporate Card transferred to the Personal Card.  To apply for a Personal Card over the phone you can call 1-800-The-Card (843-2273).  Cardmembers must transfer Membership Rewards points to the new card by March 1, 2002.
+
+2) If you do not have a Personal Card and do not want to establish a Personal Card, you should call the American Express Membership Rewards Redemption Line at 1-800-297-3276 and ask to speak with the Executive Consumer Relations Desk.  You should identify yourself as an Enron employee and request that your Membership Rewards be reinstated.  Reinstated points must be redeemed before March 1, 2002.  
+
+For information on all travel services, please contact Tracy Ramsey at (713) 853-6457.  
+
+Ellen:
+
+Did ENA close all positions?  How much margin was posted and has it been returned to an ENA account?
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+Tom:
+
+Time is running out for the month of January and we need your list and copies of LC's expiring at the end of the month as well as positions to determine possible draws.  Are you handling this?
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490

@@ -1,74 +1,111 @@
-If I do not speak to you before tomorrow - happy Thanksgiving.
+These questions come straight from the top, and any information you could 
+provide would be very helpful.  Please write me back or call and let me know 
+if/when you think we might be able to get some initial answers.
 
-ALLAN
+Thanks very much!
 
-*******************Internet Email Confidentiality Footer*******************
-The UK firm of Arthur Andersen is authorised by the Institute of Chartered
-Accountants in England and Wales to carry on  investment business.  A list of
-partners is available at 1 Surrey Street, London, WC2R 2PS (principal place of
-business).
+Clay 
 
-Privileged/Confidential Information may be contained in this message.  If you
-are not the addressee indicated in this message (or responsible for delivery 
-of
-the message to such person), you may not copy or deliver this message to 
-anyone.
-In such case, you should destroy this message and kindly notify the sender by
-reply email. Please advise immediately if you or your employer do not consent 
-to
-Internet email for messages of this kind.  Opinions, conclusions and other
-information in this message that do not relate to the official business of my
-firm shall be understood as neither given nor endorsed by it.
+I think the Qs and As look good. I wouldn't bring up the California situation 
+(eliminate the second half of A25).
 
-Hi again,
+Eric Thode
+08/22/2000 04:53 PM
+Comments?
 
-I am visiting several family members and friends over the next few days.
-Therefore it will be hard to contact me.
+Eric Thode
+08/22/2000 04:52 PM
+I haven't heard from anyone yet on the Q&A document related to Project 
+Stanley.  Any thoughts or comments on the attached?
 
-However, next week I will be easier to reach.  My contact details in NYC are
-as follows. I will be staying at the following hotels:
+Eric Thode
+08/11/2000 04:31 PM
+Attached are the 58 questions prepared by GPC in anticipation of a public 
+release on Project Stanley.  The answers have been compiled by numerous 
+individuals, including Aleck, Rob, Kevin Wellenius and me.  Please review, 
+make changes and return to me at your earliest convenience.  I will compile 
+everyone's corrections, additions, etc. and prepare a revised document.  
+Thanks.
 
-Washington Square Hotel
-from November 28th for 3 nights (Tue, Wed and Thur)
-212.777.9515
+If you have any questions, call me at ext. 3-9053.
 
-Marriott NYC Financial
-December 1st for 1 night (Fri)
-212.385.4900
+Eric
 
-At any rate, I will still try to reach you on tomorrow morning.  If all
-fails, we will try to reach each other next week.
+I realize you have pushed these guys already, but the attached letter would 
+be better if not sent at all.  It doesn't address the real underlying problem 
+-- that a "reliability bill" on a stand alone basis doesn't fix the problem.  
+Instead, the letter implies that the reason for opposition is merely a 
+political consideration -- ie that it may reduce Congress' appetite for 
+action next year.  If possible, it would be better not to have the letter go 
+out at all.
 
-Happy Thanksgiving,
-Iris
+   
+	
+	
 
-Helen,
+Per my first e-mail, here's MidAmerican's position letter on the stand alone 
+Reliability measure.  Seems the best we can do with the utilities who have 
+been supporting our position is to have them take a "no position" stance on 
+the stand alone bill.
 
-FYI. 
+ - reliabilityonly.letter.doc
 
-Vince
+Have we suggested to FERC staff that they force the ISO and PX to open the 
+"blackbox" to show how they determine dispatch?  In addtion, if you are not 
+on the distribution list for Belden's memo on utility behavior in California 
+this summer, I will forward it to you.  It suggests some other areas FERC 
+ought to be looking into.
 
-Hi Vince,
+Looks like you got this earlier.  I think it has new relevance in light of 
+FERC's announced investigation.
 
-This posting is for my group.  Thanks for the referral.
-
-I am teaching a class at Rice and one of my very bright students sent her 
-resume
-in response to this posting. Do you know who posted this job? 
-
-Vince Kaminski
-
-Dear Vince,
-
-Thanks for talking to me this morning about the Sr. Risk Analyst position.
-Here is where you can find the job description for that position:
-
-http://www2.enron.com/jobs/cgi-bin/get_details.pl?id=0000108729&b=4x
-
-Also, I have cut and pasted it down below, just in case.
-
-I appreciate your assistance in this matter and will start working on my
-cover letter right away.
-I would also like to talk to somebody to get a better feel for the position
-(Is this really an MBA level position and how much of the in-depth learning
-opportunities for the derivatives market does it entail?)
+Tim Belden@ECT
+08/17/2000 09:34 AM
+Here are some more thoughts:
+FERC should take a hard look at why the ISO is almost always in an "inc" 
+situation in real time.  Without structural incentives to go short into real 
+time, I would expect the CAISO to "inc" in some hours and "dec" in others -- 
+with no consistent patterns.
+The IOU's have four choices for purchasing power:  PX Block Forward, PX Day 
+Ahead, PX Day Of, and CAISO Ex Post.  They had ample opportunity to purchase 
+lower cost power in the PX Block Forward but didn't buy enough.  That left 
+them short in the Day Ahead.  They can reduce Day Ahead prices by moving some 
+of their load to the Ex Post market.  Dave Parquet did an Econ 101 
+presentation on this incentive at the CAISO board meeting in June.
+The ISO remains primarily in "inc" mode even during the shoulder months when 
+prices are lower, another indicator that the real time "inc" problem is 
+driven by the load side rather than the supply side.  The IOU's continue to 
+go short into the ISO Ex Post market even when the CAISO Ex Post price is 
+consistently above the PX Day Ahead price.
+There is evidence that the IOU's are not willing to pay above the CAISO price 
+cap for energy from the PX in the Day Ahead market.  Does it matter that the 
+price cap for the ISO also acts as a PX price cap?
+The NOx market in California is very tight.  How has this contributed to 
+higher costs and has the complete lack of available NOx credits prevented any 
+generators from running?
+How large was the impact of the below normal water year on the supply side?  
+The attached presentation quantifies this effect in the Northwest.  (I have a 
+theory on how hydro capacity completely overstates reserve margins in the 
+west from an economic perspective.  I can go into more detail if you wish.)
+Friction between California PX and ISO markets and other western markets.  
+For example, why are actual flows going into the state yet prices out side of 
+the state are higher?  Another example of anomylous behavior is at COB on 
+8/11 and 8/12.  There was congestion from California TO the northwest those 
+days in the Day Ahead market.  In real time the NW ended up being a net 
+seller of about 3,000 MW from the NW TO California.
+Demand Side - we really need to press on this issue because all of the 
+proponents of price caps claim that as soon as the demand side is "workably 
+competitive" then there is no need for price caps.  Is large-scale economic 
+demand response required for a competitive market?  What if demand response 
+is there, but at very high prices?  The demand response in California is a 
+joke.  With 2700 MW of interuptible, why did the utilities and the CAISO only 
+get around 600 MW of economic demand response.  Much of this response comes 
+at $1500/MWh.  The assymetric treatment of supply side resources and demand 
+side resources can be justified on environmental grounds, but not economic 
+grounds.  So why this assymetric treatment?  This gets to the question of the 
+fine line between "scarcity rents" which are ok, and market power which is 
+not.  If power is scarce, and demand truly values it at $1500/MWh then 
+shouldn't that be the price.  At what price would the rest of the 
+interuptible load economically curtail?  Bottom line -- there are about 2,000 
+MW of load that should be able to respond to price signals that chooses not 
+to or values power at more than $1500/MWh.

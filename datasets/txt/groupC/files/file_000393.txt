@@ -1,75 +1,75 @@
-Thanks for your consideration, I look forward to working with you. Again, 
-please contact me anytime if if you have any remaining questions.
+Prudential, Gary Greene Realtors
+3910 FM 1960 West, Suite 100
+Houston, Texas 77068
 
-Best regards,
-Matt
+Voice Mail: 281-857-2485 x 535
+Pager:      281-551-6549
+Office:     281-444-5140
+Fax:        281-444-0630
+Web Site:   http://www.ionaalphonso.com
+Resume:     http://www.har.com/ionaalphonso
+Gary Greene Web site: http://www.garygreene.com
 
-==================
-Matthew O'Brien
-Gerson Lehrman Group
-Council of Energy Advisors
-11 E. 44th St., 11th floor
-New York, NY 10017
-(212) 838-6900 ext. 265
+PLEASE VIEW MY MONTHLY NEWSLETTER AT
+http://homeownernews.com/c/ionaalphonso
+                     
 
-=============================================================
-CONFIDENTIALITY NOTICE: This e-mail contains information that is privileged 
-and confidential and subject to legal restrictions and penalties regarding 
-its unauthorized disclosure or use.  You are prohibited from copying, 
-distributing or otherwise using this information if you are not the intended 
-recipient.  If you have received this e-mail in error, please notify us 
-immediately by return e-mail and delete this e-mail and its attachments from 
-your system.  Thank you.
+I don't have anyone.
 
-A "dedicated room" isn't as bad as it sounds.  It would not be in use full 
-time and the only equipment requirements are 4 screens (which one of the team 
-rooms can accomodate) and a network connection (which the team rooms already 
-have).  Let me know what you think.  Also: I talked to Salisha about Lara's 
-move and it's ok with me (I think we were originally concerned that she 
-wanted space we were setting aside for graphics, but she is actually moving 
-deeper into her group (and next to her files)).
-Sarah Palmer@ECT
-12/15/99 05:26 PM
-Steve and Mark:
+D
 
-eSpeak is gaining tremendous momentum to become the communication vehicle for 
-Enron's business units. In the first quarter of 2000, we estimate at least 
-one eSpeak session per week -- and growing.  Jeff and Joe have personally 
-committed to an Office of the Chairman eSpeak event every two weeks.  Cliff 
-Baxter, Cindy Olson and Tom Gros are scheduled for January events.  We are in 
-the process of scheduling Ken Lay, Ken Rice, Kevin Hannon, Marty Sunde and 
-Joe Hillings.
+Please let me know by Wednesday 10/3 AM if you have anyone that you would recommend to be interviewed for the trading track program. 
 
-As eSpeak events currently take place in different locations, there is an 
-incredible amount of time and energy required to set up and test the 
-equipment and infrastructure for each event.  It is crucial to have a 
-dedicated eSpeak room.  Preferably this room should be on the 47th floor 
-where the eThink team can train executives in advance and conduct each eSpeak 
-session.  The ideal and most efficient scenario would be to set up the 
-equipment (four terminals) in an office space on 47, where the equipment will 
-be secure and the Public Affairs group can still use the office as extra work 
-space.
+Tks - Bob
 
-We request your authorization to move forward.  As we are moving into new 
-space, this is the perfect time to dedicate a room.
+This message was sent automatically by Microsoft Outlook to inform you that you have been designated as a delegate. You can now send messages on my behalf.
 
-Please feel free to call me at x39843 or Marie at x39698.
+You have been given the following permissions on my folders:
+	Calendar:   	Editor (can read, create, and modify items)
+	Tasks:      	Editor (can read, create, and modify items)
+	Inbox:      	None
+	Contacts:   	None
+	Notes:      	None
+	Journal:    	None
 
-Sincerely,
+To open folders for which you have permissions, point to Open on the File menu, and then click Other User's Folder. You must be running Microsoft Outlook to do this.
 
-The eThink Team
+Becky,
 
-Executive Committee Weekly Meeting
-Date:  TUESDAY, September 5
-Time:  11:00 a.m. (CDT)
-Location: 50th Floor Boardroom
-Video:  Connections will be established with remote locations upon request.
-Conf call: AT&T lines have been reserved.  Please contact Sherri Sera 
-(713/853-5984) 
-  or Katherine Brown (713/345-7774) for the weekly dial-in number and 
-passcode.
+Please change my e-mail address on your distribution list to :  dfarmer70@houston.rr.com.
 
-Please indicate below whether or not you plan to attend this meeting and 
-through what medium. 
+Thanks.
 
- Yes, I will attend in person ____X___
+D
+
+	 
+ - Awesome Agenda.doc << File: Awesome Agenda.doc >> 
+
+The supply from the desk-to-desk transaction (#1075281) is pathed to the transport.  The 1023 contract is an ENA agreement.  So, deal 1075281 transfers the gas to ENA.  ENA then transports the gas on it's agreement on Lone Star.
+
+D
+
+Darren:
+I see the new path for the desk to desk in Nov 2000.  You pathed it as a buy/sell.  Should it be on contract 1023 where the old path was?  We have a transport statement from TXU for contract 1023 that has 21,309 mm.  
+Megan
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+Annette, 
+
+The transport statement we received from Lone Star did not show that this gas flowed.  That is why we have not paid yet.  We are in discussions with the pipe to find out what happened.  I will let you know as soon as something is determined.
+
+D
+
+To recap what we talked about this morning.  The following deals were done for June.  ENA is not showing these deals in you system so therefore they won't pay.  
+
+6/7	sold 8500 to ENA @ 3.71	between Roger & Daren
+6/12	sold 8500 to ENA @ 3.78	between Roger & Daren
+6/14	sold 5000 to ENA @ 4.16	between Roger & Daren
+6/20	sold 10000 to EOL @ 3.95	between Roger & EOL
+6/23-25	sold 10000/d to EOL @ 3.57	between Roger & EOL
+
+Thank you, in advance, for your help with this.
+
+Megan, 
+
+I have created deal # 1075281 to cover a sale from Cleburne to ENA.  I also repathed Unify.  This should clean up the UA4 after the actuals on the old path between Deal 384237 and 502861 are zeroed out.

@@ -1,75 +1,92 @@
-Kevin,
+FYI.  Something's wacky with your server.  I got Rick's note, but ain't 
+received your original.  And you are, indeed, awesome, MRS. Hunter.
 
-My apologies for not getting back sooner, but I sort of wanted to see how t=
-he Enron real-time products did before proceeding with this.  It seems like=
- real-time is a success, so let's get going with this. =20
+Best,
+Jeff
 
-I call this product DART (Day-Ahead/Real-Time).  It's basically a physical =
-product that is transacted on a day-ahead cash basis, but is delivered on r=
-eal-time.  For example, on the day-ahead, lets say I post a "US Pwr Phy Fir=
-m  Mid-C Peak Oct04 to Oct05 DART"  $27 at $28.  If I get hit, then the par=
-ty selling to me is obligated to deliver on Oct 5th, real-time 25 MW each h=
-our.  I would be long real-time at $27.  If a party lifts my $28, then I wo=
-uld be obligated to deliver to them on Oct 5, real-time, 25 MW each hour.  =
-I would be short at $28.
+You're fired.
 
-The mechanics of this deal are much like a regular day-ahead cash transacti=
-on.  The primary difference is we would have to flag these deals somehow su=
-ch that they would not get mixed with our regular day-ahead transactions th=
-at needed to be prescheduled.
+FYI. In bizarre times, help can sometimes come from bizarre places.  Granted, 
+we're likely to disagree strongly with Hogan's continued obsession with 
+Poolco, but the discussion in his paper regarding market power may be 
+helpful---I've read the Joskow paper, but haven't yet had a chance to review 
+the Hogan piece.  
 
-As far as the product language goes, I think if you add the following langu=
-age to what you provided below, we should be OK (obviously subject to legal=
- review).
+Steve and I discussed the need to do a focused assessment of the Joskow/Kahn 
+"analysis"  (remember it's Ed Kahn, not Alfred Kahn).  Seems that it would be 
+very useful to fold into that analysis any useful stuff on market power 
+included in the paper done by Hogan & Co.  If, in the end, there ain't 
+nothing useful, so be it.  But seems like there's little downside to 
+exploring it.
 
-"This product is intended to be transacted on a Day-Ahead basis, for delive=
-ry on a Real-Time basis.  Day Ahead means the trading day prior to the day =
-of delivery, consistent with WSCC scheduling and trading practices.  Real-t=
-ime means the actual Delivery Day.  Real-time deliveries shall be consisten=
-t with generally accepted WSCC scheduling timelines and practices."
+Jim, my understanding is that Alan is already working with the fundamentals 
+folks on the Portland desk to deconstruct the Joskow paper.  Might want to 
+include the Hogan paper in those discussions and might also be useful to pull 
+Seabron Adamson into the thinking, too.  Ultimately, may be preferable to 
+have any assessment of Joskow and/or Hogan to come from economists, rather 
+than directly from us. 
 
-Take a look, give me a call.  Thanks.
-
-Sean,
-
-The language is below.  Also, Savita wanted to conference call you this aft=
-ernoon to discuss this product.  What time is good for you?
-
-Kevin
-
-A US Power Transaction with Enron Power Marketing, Inc. under which the Sel=
-ler shall sell and the Buyer shall purchase a quantity of firm energy equal=
- to the Hourly Quantity at the Contract Price. The Contract Price shall be =
-as submitted by the Counterparty via the Web Site.  "Firm energy" is power =
-that is or will be scheduled as firm energy consistent with the most recent=
- rules adopted by the Western Systems Coordinating Council for which the on=
-ly excuses for failure to deliver or receive are if an interruption is (i) =
-due to an Uncontrollable Force as provided in Section 10 of the WSPP Agreem=
-ent; or (ii) where applicable, to meet Seller's public utility or statutory=
- obligations to its customers.  Notwithstanding any other provision in the =
-underlying agreement between the Seller and the Buyer that governs this tra=
-nsaction (the "Agreement"), if Seller exercises its right to interrupt to m=
-eet its public utility or statutory obligations, Seller shall be responsibl=
-e for payment of damages for failure to deliver firm energy as provided in =
-the applicable cover remedy section(s) of the Agreement.  "WSPP Agreement" =
-means the Western System Power Pool Agreement as amended from time to time.
-The term of the Transaction shall correspond to the date(s) set forth in th=
-e Product description on the Website.
-The transaction is for delivery or receipt of power at Mid Columbia.
-The price is quoted in US Dollars per unit of volume, which will be the Con=
-tractual Currency.
-The unit of measure against which the price is quoted shall be megawatt-hou=
-rs (MWh) and the quantity shown shall be in MW's delivered in each applicab=
-le hour for the duration of the Transaction (the "Hourly Quantity').
-The transaction is for on-peak ("Peak") hours on each Delivery Day beginnin=
-g with the hour ending 0700 (6:00 am) and concluding with the hour ending 2=
-200 (10:00 pm) Pacific Prevailing Time.  "Delivery Day" means a day during =
-the term of the transaction that is a Monday, Tuesday, Wednesday, Thursday,=
- Friday or Saturday, excluding any day that is a NERC holiday.
-
-Kevin,
-
-Could you e-mail me the contract language we currently have for the Mid-C p=
-hysical product so I can work with it?  (I don't have an electronic copy).
-
-Thanks
+Best,
+Jeff
+	"Daniel Douglass" <Douglass@ArterHadden.com>
+	11/30/2000 11:29 AM
+		 
+Has FERC Gone Far Enough in California?
+The Federal Energy Regulatory Commission isn't going far enough in its 
+attempt to reform the California wholesale electric market, according to a 
+paper by three prominent economists done for San Diego Gas and Electric. The 
+paper by John D. Chandley, Scott M. Harvey, and William W. Hogan argues that 
+FERC should first end the artificial separation that divides the California 
+Power Exchange and the California Independent System Operator, rather than 
+worrying about the governance of the two institutions.
+"The change in governance may help," says the paper - "Electricity Market 
+Reform in California" - "but it is not likely to be decisive in the near 
+term. Explicit guidance from the commission regarding the nature and 
+trajectory of reforms will be essential if market reform is to be 
+accomplished within an acceptable time frame." Hogan, of the Kennedy School 
+of Government, has been writing since 1995 in opposition to California's 
+market separation.
+Also, argues the paper, freeing the California utilities to engage in forward 
+contracting is no panacea. "The expectation that merely allowing utilities to 
+participate in forward contracting necessarily would be the solution to high 
+prices is problematic and not supported by the commission's staff report," 
+says the analysis, adding that "putting pressure on buyers to sign contracts 
+in the present environment may make things worse." If the underlying problem 
+in California is high cost and low capacity, requiring forward contracting 
+could harm not only California but also the entire Western U.S. electric 
+system.
+FERC's $150 so-called "soft cap" is a wild card that has the three economists 
+scratching their heads. "It does not appear in the staff report and there is 
+little critical analysis of their implications, other than the discussion of 
+Commissioner [Curt] Hebert." If the intent of the soft cap is to move toward 
+cost justification for bids above $150/MWh, then FERC is headed into an 
+administrative morass "that would rival those under wellhead price controls 
+in the natural gas industry."
+If, on the other hand, the soft cap is "truly soft" and would only require 
+some paper work at FERC and the possibility of a refund if the price is 
+eventually deemed not just and reasonable, "there might be little impact on 
+consumer prices (particularly if the principal sources of those high prices 
+are high costs and regional capacity shortages rather than the exercise of 
+market power). Even so, the proposal might serve to deter entry and new 
+investments, thus combining the worst of both worlds, high consumer prices 
+and little or no new investment."
+FERC's proposed order in California also demonstrates confusion about just 
+what constitutes market power. The paper cites the proposed order's lawyerly, 
+obfuscatory conclusion that "while this record does not support findings of 
+specific exercises of market power, and while we are not able to reach 
+definite conclusions about the actions of individual sellers, there is clear 
+evidence that in California market structure and rules provide the 
+opportunity for sellers to exercise market power when supply is tight and can 
+result in unjust and unreasonable rates under the [Federal Power Act]." The 
+economists note, "In this regard, the debate is confused because we are 
+dancing around the words where the truth may be hard to face."
+In the case of California, say the economists, there is no evidence of market 
+power. Even the practice of generators avoiding the day-ahead market in favor 
+of the real-time market "is a response to bad market design and pricing 
+incentives (including price caps), but does not demonstrate the exercise of 
+market power." Nor is bidding above marginal cost necessarily an exercise of 
+market power, they add. "The distinction between direct marginal cost and 
+opportunity cost is sometimes lost in the discussion. Hence, a competitive 
+bidder whose direct cost of generation is $40 but who could sell the same 
+energy outside California for $100 should bid no less than $100. This would 
+not be an exercise of market power."

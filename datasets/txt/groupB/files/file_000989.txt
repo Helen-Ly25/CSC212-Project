@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>470</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:39 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/16/1999 07:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/16/1999 07:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/16/1999 07:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/16/1999 07:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/16/1999 07:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/16/1999 08:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/16/1999 08:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/16/1999 07:00:00 PM-09/16/1999 08:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>EPE off one cent on model</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Calgary, Who knows????? 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>471</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:45 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 10:00:00 AM-09/20/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Contract with NEVP</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Stock meltdown is a long story... perhaps a bit more rumor than fact but that doesn't matter much at this moment.. we are in preservation mode right now.... but I believe things will be fine. All in all we have had the best year ever, the street just hated the way we set up some of our off balance sheet vehicles because they created conflict of interest...time will tell who is correct.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>472</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:40 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 10:00:00 AM-09/20/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Contract with NEVP</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Better run, let's talk soon.
+
+BT 
+
+I was in Mexico City... for school
+
+What has happened to your stock price.... you will have to work for many
+more years.  
+
+What is the hedging loss about that I saw reported? 
+
+When are you coming to cowtown and have time for a quick visit? 
+
+Bryn and I are in Denver Nov 2-5.  Any chance you happen to be there then? A
+ 
+
+Where were you flying to?  
+
+I turned 39 yesterday... that sucks....
+
+Kim has worked one 8 hour shift in a year... not exactly pounding the
+hours and the way the stock is going she might need to put together a
+few more shifts than that.
+
+How much longer for school for you? ... I know you will do fine!!
+
+All in all things are going pretty good, work is OK, pretty busy myself.
+
+What have you guys been up to? Traveling sure sucks now...  How is Bryn?
+
+Are there anymore Canadian E&P Co.'s left... it seems like they have all
+been bought up by U.S. Kids?.. how is the House? 
+
+I noticed Anandarko... wrote down $ 464 MM because of their Canadian
+assets... could that be the Berkley indigestion? 
+
+I better run.. come and visit me soon.. but let's talk sooner.
+
+best regards,
+
+BT 
+
+Barry,
+
+Was flying through your fair city last night and thought I should say
+hi...
+Its been a long time.
+
+I hear that Kim's working now... Anything else new?
+
+School's great... life pretty busy though
+
+Lisa Doig
+phone: (403) 215-6595
+fax: (403) 215-6599
+
+Is there an action item with regards to the preparation of agreements? 
+
+If so, I would like Dave Fuller in Portland to work on the creation of the appropriate gas contracts and the discussions with Puget.  
+
+Please advise. BT 
+Barry,
+Sorry for not getting back to you. The Power MTM positions are approx $570,000 and all related to physical positions with a total Net Power  position of approx $1.2MM. I have been working with Beverly Ikeda of Puget on the issues and so far so good. Puget is going to deliver a $10MM  Letter of Credit to cover the financial positions. From our conversations, her traders do not anticipate hedging any further and really only need access to short term EOL business. In addition, she and I discussed the needs of bilateral contracts with margining rights to prevent a similar situation from occurring in the future. 
+
+Thanks,
+-D
+
+Darren, did you check this already.... are there any power MTM positions with Puget Energy that would be in addition to the Gas MTM that you put on my desk. ( $ 50 MM)
+
+Thanks. BT

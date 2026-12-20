@@ -1,75 +1,74 @@
-Q: Is beer or wine bad for me?
-   A: Look, it goes to the earlier point about fruits and vegetables. As we
-  all know, scientists divide everything in the world into three categories:
-  animal, mineral, and vegetable. We all know that beer and wine are not
-  animal, and they are not on the periodic table of elements, so that only
-  leaves one thing, right? My advice: Have a burger and a beer and enjoy
- your liquid vegetables.
+Jeremy
+x3-0573
 
-   Q: How can I calculate my body/fat ratio?
-   A: Well, if you have a body, and you have body fat, your ratio is one to
-  one. If you have two bodies, your ratio is two to one, etc.
+What's the status Jeremy.....?
 
-    Q: At the gym, a guy asked me to "spot" for him while he did the bench
-  press. What did he mean?
-   A: "Spotting" for someone means you stand over him while he blows air up
-  your shorts. It's an accepted practice at health clubs; though if you find
-  that it becomes the ONLY reason why you're going in, you probably ought to
-  reevaluate your exercise program.
+Steve
 
-   Q: What are some of the advantages of participating in a regular exercise
-  program?
-   A: Can't think of a single one, sorry.  My philosophy is: No Pain-No
- Pain.
+Steve,
 
-   Q: If I stop drinking, will I live longer?
-   A: Nope. Drinking enhances individual expression and peace of mind. If
-  you stop, you'll probably stress yourself to death in record time.
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
-   Q: Aren't fried foods bad for you?
-   A: You're not listening. Foods are fried these days in vegetable oil. In
-  fact, they're permeated in it. How could getting more vegetables be bad for
-  you?
+Thanks
 
-   Q: What's the secret to healthy eating?
-   A: Thicker gravy.
+Zhiyong
 
-   Q: Will sit-ups help prevent me from getting a little soft around the
-  middle?
-   A: Definitely not! When you exercise a muscle, it gets bigger. You should
-  only be doing sit-ups if you want a bigger stomach.
+Jeremy,
 
-  I hope this has cleared up any misconceptions you may have had.
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
- <<LOOKUP~1.jpg>> WHERE DID IT GO? I KNOW I SAW ONE SOMEWHERE!!!!!!!!!
-(See attached file: LOOKUP~1.jpg)
+Thanks
 
- - LOOKUP~1.jpg
+Zhiyong
 
-Janie,
- Please send a GTC Confirm out on this buyback deal.  It only has a one month 
-duration.  Please call if you have any questions.
+ Zhiyong,
 
-	Janie Aguayo
-	04/27/2001 03:39 PM
-		 
-Hi Dan,
+We have decided to take the curve history with us to UBS for the attached curves.  We have changed the names for some of the curves so column J has additional curves that we would like to bring history.  We will not continue publishing those in the future however.
 
-Thank you again, for your information this morning it was very helpful.  I 
-have attached another buy back deal information to see if you can help me 
-find out if this one has been confirmed by your group.
+Thanks
 
-this is buyback for 749785 and the trader is Lee Papayoti
+Kam
 
-Deal #: 749794           Deal Type:  Physical Forward
-Buyer:  Houston Pipe Li  Deal Date:  04/24/2001
-Seller: Beaumont Methan  Start Date: 05/01/2001     End Date: 05/31/2001
-Broker: Not Brokered     Commodity:  Natural Gas
+ << File: Netco Curves.xls >> 
+
+Shona,
+
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
+
+   
+
  
-Delivery Point: Houston Pipe Line Company - 8 - East Texas -- BEAUMONT WORKS 
-BRANDYWINE HPL
- 
-   Volumes                                                 Min Max
-MMBtu/day        Optionality Owner Rachet Up  Rachet Down Day Day
- 
-Commodity Fee
+Please call if you have questions.
+
+Kam
+x3-5781
+
+We were able to get close to the DPR values reported with the info you previously sent me.  I won't need anything from you tonight but thanks a lot for being available.
+
+I may need to get with you in the morning to get something else together.
+
+Thanks
+
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay.  The keychain I bought for $15 is now selling for over $200.  It's crazy.
+
+I put in a book request for the canada books two days ago.  I will check with John Valdes to see what the hold up is.  As far as the futures and options books, there should be one book for both.  If you have questions about that can you please call Errol McLaughlin directly?  Those are his books and I don't know how they need to be set up.
+
+Thanks
+Kam
+x3-5781
+
+Any updates on these issues?  Need to have the Canada P/B/I books details and also which book is for future and options.  We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books.  Also please advise which gas book is for future and which one is for the options.  Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different.  But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.  
+
+Thanks

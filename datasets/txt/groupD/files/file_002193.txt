@@ -1,75 +1,75 @@
-Please call with any questions,
-Gloria
-get on this.  we need to discuss
+Veronica
 
-Everyone - =20
+ << File: ENA & DETM Collateral 09-24-01.doc >> 
 
-I was just informed by EPMI that there may be a requirement for Retail Ener=
-gy Providers in ERCOT to serve a certain mix of residential rate class/indu=
-strial rate class customers once a certain industrial threshold is crossed =
-(300 Mw of industrial rate class load). =20
+Dear ClickAtHome Participant,
 
-EWS has not set it itself up to monitor such requirements.  Therefore, I ca=
-nnot comment on the accuracy or details of this requirement.  However, it i=
-s something we definitely need to look into.  In addition, we (EPMI/EWS) ar=
-e getting feedback from the TX PUC that they are not pleased with how they =
-see the pilot and the market structure unfolding.  Specifically, they are n=
-ot pleased with retail energy providers' contracts that contemplate the rig=
-ht to switch between direct access and tariff (and visa-versa).  We will mo=
-nitor and need to get more clarity on how the PUC intends to address their =
-displeasure.
+ClickAtHome is interested in making sure you have the latest security tools available to you.  As part of the ClickAtHome program, you may download and update Norton Anti-Virus and BlackICE Defender software from the ClickAtHome Portal.  
 
-On the residential requirement front, someone needs to address this.  Speci=
-fically, is this true.  If so, what rate classes are considered industrial =
-vs. commercial?  Is there a similar requirement for commercial load?  Is TI=
- considered industrial?  Do we already have industrial customers in our por=
-tfolio?  Who in EES tracks and monitors issues like these as we enter marke=
-ts?
+Norton AntiVirus software repairs computer virus infections automatically.  It scans and cleans your hard drive, diskettes and both incoming and outgoing email.  
+BlackICE Defender is an industrial-strength anti-hacker system that protects your PC by scanning your DSL, cable modem, or dial-up Internet connection looking for hacker activity. When it detects an attempted intrusion, it automatically blocks traffic from that source, keeping intruders from accessing your system. 
+By installing and updating both Norton AntiVirus and BlackICE Defender, your ClickAtHome PC will have the latest security offered by these two products.  
+Instructions for accessing the Portal and downloading the software are provided below.
+If you have any questions or wish to provide feedback, please email clickathome@enron.com.  Thank you for your participation in ClickAtHome.
+The ClickAtHome Team!
+__________________________________
+To download the software:
+1)  Visit the ClickAtHome Portal at www.clickathome.net from your ClickAtHome PC.
+2)  Logon to the Portal with your personally created Portal User ID and Password, or create a new account if you have not created a user ID and password by selecting "Create a NEW Account" at the top left corner.  The Portal User IDs and Passwords are created by you.  The Enron Help Desk is not able to assist with Portal support, but if you need any assistance, please send an email to "clickathome@enron.com".
+3) Once you have logged on, select "Tools" from the top menu bar.
+4) Under the "Secure Download" heading, click on "BlackICE" or "Norton" and log on to the download page using your SAP ID and Date of Birth.
+5) Follow the directions provided on screen.
 
-Mike Curry is in the process of tracking this info down from an EPMI perspe=
-ctive as they are focusing on more of the pure, large industrial customers.=
-  We will share any information Mike receives with the EES group.=20
+I am OK with the matrix.  Please also note that any GTC with a term of 9 months or longer should be signed by Enron and Counterparties.  
 
-RH
+Nelson,  are you OK with using a GTC Spot for one-day deals?
 
-<Embedded Picture (Device Independent Bitmap)>
-<Embedded StdOleLink>
+see below is the template.
+lisa
 
-I don't think we should require employees to walk around with their badges displayed.  I don't think they will and I think it will undermine the other measures we are trying to take.  Also, I want us to have sufficient additional security to do the badge checks to ensure we don't slow down the "badge in" process.  The other recommendations look fine to me.  I have left a voicemail for Greg for his approval.
+Lisa,
 
-Steve - below are the initial measures we believe we can take starting Wednesday.  The problem is guard force manpower.  The increased demands are so great now that the current force is working two 12 hour shifts instead of three 8 hour shifts.  We will be putting in a request for more guards in the next couple of days, but it takes 3 weeks for them to be hired and trained by the contractor.
+This is the matrix I got from Judy Thorne on which GTCs to use.  Can you please double-check it and see if anything has changed?
 
-Please feel free to edit the text as you see fit.  Also - would you like the email to come from you, the Office of the Chairman, or business controls? 
+Based on this, one-day deals will fall under a GTC Spot if we don't have a GISB in place with the producer.  In that instance, we don't need special handling in Sitara.
 
-Text of Message:
+Hope this helps.  Please let me know what you find out from Gerald.
 
-Due to recent events, Enron will be increasing security at its facilities around the world.  As part of this increased security effort, beginning Wednesday morning, September 26, the following access control procedures will be instituted at the Enron Building in Houston and, where applicable, at other Enron facilities:
+Thanks,
+SBR x30569
 
-	As employees swipe their badges at the card readers to enter the Enron Building, a guard will match the photo on 	the badge to the bearer.
+Judy
+Gerald,
 
-	All employees will be required to display their badges while in any Enron facility.  The badge must be attached to 	the front of the employee at some point between the waist and the shoulders.
+When you get a second, see if the following accurately captures which confirmation template should be used with which deals.
 
-	Employees who forget their badges must present a valid picture ID to obtain access to the Enron Building (U.S. 	driver's	 license, U.S. or foreign passport, or some form of U.S. federal, state or local identification). 
+Confirmation Usage		
+		
+Form	Deal Type	
+GTC Firm Pooled Gas	1 - 12 months Pooled Gas	
+GTC Firm Point Gas	1 - 5 months Wellhead Gas	
+Committed Reserves	Producer trades > 6 months	
+GISB	Day-month trades not with Producers with GISB	
+GTC Spot	Day-month trades not with Producers without GISB	
 
-	Visitors to the Enron Building must produce a valid photo ID when signing in at the lobby reception desk and must 	completely fill out the visitor card.  Visitors without a valid photo ID (U.S. driver's license, U.S. or foreign passport, 	or some form of U.S. federal, state or local identification) will not be allowed access to the Enron Building.
+Thanks,
+Judy
 
-	Visitors to Enron facilities must be escorted by an Enron employee or badged contractor at all times.
+Clement,  Attached is the form of guaranty we discussed.  Let me know if you have any questions.
 
-	Visitors to the Enron Building will be met in the lobby by an Enron employee or badged contractor, signed into a 	visitor's log at 	the lobby reception area by the employee or badged contractor, and escorted to their appointment.  	At the conclusion of the appointment, the visitor will be escorted to the lobby by an employee or badged 	contractor, the visitor badge collected, and the visitor signed out in the log at the plaza reception area by the 	escorting employee or badged contractor.
+ 
 
-These will be the first in a series of new security procedures to be instituted at Enron.  We ask that all employees be patient during congested times in the lobby.  As we proceed and obtain increased guard personnel and equipment, we expect the inconvenience to decrease.  We hope you understand these measures are being instituted for the security of all our employees. 	   
+Ken,  Attached is the form of guaranty from Enron Corp.  This guaranty is currently be routed for approval.  
 
-Thanks for the update.  Your approach makes sense to me.
+ 
 
-As you may know, Enron has ceased all funding of the efforst made by the Energy Services Coalition an entity that it was instrumental in establishing.  However, Linda recognised that we could not completely abandon our involvement with the ESC and the USTR effort to negotiate an energy services section of GATS.  Otherwise, Enron would risk damaging its reputation within USTR and among the other members of the coalition.  In fact, carol Ballassa of USTR spoke with me privately about her concern (and, alledegedly, Zoellick's concern) that Enron would abandon the effort. Therefore, Linda set me on the task to "rationalize" our ESC involvement.
+Ken, Below is the revised language for the restriction on activities paragraph in the Cash Sale Form
 
-Upon further scrutiny of the ESC effort, it became apparent that the GATS effort on energy services had absolutely nothing to do with deregulation or liberalisation of the energy sector.  In fact, mention of open access - particularly gas pipelines - caused some of the ESC members to break out into a cold sweat.  Unfortunately, few, if any, of the energy services that could be provided by Enron can be offered in a monopoly market.  Therefore, there was little for Enron to gain in these negotiations unless the deregulation was adressed as a prerequisite to opening trade in energy services.
+The Property is restricted in that no activity using explosives or other high-power detonating devices may be conducted on the Property within 500 feet of the storage well facility of Vendor located near the Property that would fracture or cause subsurface movement to the storage well facility of Vendor.  Additionally, Buyer shall erect and maintain, at its sole cost and expense, a suitable chain-link fence between Vendor's retained adjacent property and the purchased Property.
 
-I met privately with the USTR negotiating team and made the case that deregulation had to part of the negotiating agenda.  Otherwise, I told her that there would be little to gain for Enron and we would not be an active participant as a result.
+Keith,  Could you look at this form and scrub it for Louisiana law issues. 
+Gerald,
 
-We met today with USTR and other members of the coalition and in fact, deregulation was on the USTR negotiating agenda.  GE and Enron supported the way in which USTR would raise the issue in negotiations, but other members of the ESC (from the oil and gas sector) objected strenuosly to pipeline access provisions.  As it stands, the ESC will split or fold on this provision.  If the USTR agrees to water down its negotiating provision, they know that Enron will likely leave the ESC.  If the provision remains, then the USTR effort may actually prove beneficial to Enron in the long run. Regardless of the outcome, Enron's time and expenditure on this effort will be minimal to non-existant.
+Attached is a draft of the agreement for the ROWs requested by Bridgeline.  Would you please look it over and make any necessary changes?
 
-If you have any questions, please call.
-
-FYI
-FYI. Sac Bee did a very big story recounting its version of how CA's electric market got upside down.  Cites Enron scheduling a large block of power over a "small" tx line as an indicator.  Also cites the dinner Davis had with generators leading up to the crisis, where, the paper says, the generators warned him, but Davis took the money and did nothing.
+Thanks,

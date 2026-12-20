@@ -1,89 +1,81 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>845</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:16 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 01:00:00 PM-02/29/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>MPC procedures for MRI</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+"JOHN G KLAUBERG" <JKLAUBER@LLGM.COM>
+	06/14/2000 03:31 PM
+		 
+Carol:  I apologize for being deliquent in getting you a draft of a waiver 
+letter for our representation of ENA in the ACE insurance transaction, but I 
+have had an incredibly hectic two weeks.  This draft is virtually the same as 
+the other waiver letters I have prepared for ENA over the years, with the 
+notable exception of the acknowledgement that certain LLGM lawyers can review 
+the insurance status of the policy for ACE from an insurance status 
+standpoint.  As you know, I was not particularly thrilled about having us 
+perform that role, but I understand that this issue was vented in 
+considerable detail a week or so ago and agreed to by both parties.  Please 
+let me know if this letter is acceptable to you.  If it is, perhaps you could 
+just reply to this e-mail and I can then forward an original to you via fax 
+for your signature.  If you have any questions, please call me.  Thanks very 
+much for your time and consideration in this respect.  And, thanks for 
+providing us  with the opportunity to work with you on this project.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>846</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:38:09 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 04:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 04:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 04:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 04:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 04:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 05:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 05:30:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 04:30:00 PM-02/29/2000 05:30:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Joe Taylor - Tristates</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+John
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>847</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:16 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>02/29/2000 04:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>02/29/2000 04:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>02/29/2000 04:30:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>02/29/2000 04:30:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>02/29/2000 04:30:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>02/29/2000 05:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>02/29/2000 05:30:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>02/29/2000 04:30:00 PM-02/29/2000 05:30:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Joe Taylor - Tristates</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+"This e-mail, including attachments, contains information that is 
+confidential and it may be protected by the attorney/client or other 
+privileges.  This e-mail, including attachments, constitutes non-public 
+information intended to be conveyed only to the designated recipient(s).  If 
+you are not an intended recipient, please delete this e-mail, including 
+attachments and notify me by return mail, e-mail or by phone at 212 
+424-8125.  The unauthorized use, dissemination, distribution or reproduction 
+of the e-mail, including attachments, is prohibited and may be unlawful.
+
+John Klauberg
+LeBoeuf, Lamb, Greene & MacRae, L.L.P.
+212 424-8125
+jklauber@llgm.com
+
+ - ACE-Enron.doc
+
+I am okay with this.
+
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+
+	"Eldredge, Jeff" <jeldredge@velaw.com>
+	06/15/2000 10:05 AM
+		 
+ John Hancock is insisting that we resurrect the termination for
+illegality provision from the Master and put it in the Swap assignment
+agreement as an option for the Trust to terminate the Swap and trigger an
+appraisal if there is an illegality event.  Does Enron have an institutional
+problem with this if the commercial and legal people are comfortable with it
+here in London?
+
+Jeffrey E. Eldredge
+Vinson & Elkins L.L.P.
+Regis House
+45 King William Street
+London EC4R  9AN
+Office Tel: (44-171) 618-6013
+Fax: (44-171) 618-6001
+Mobile Tel: (44) 0411 435 486
+
+ Taffy:
+Here is the list of invitees
+
+Paul Radous
+Cathy (Mary) Tudon
+Brad Schneider
+Veronica Espinoza
+Nidia Mendoza
+Ed Sacks
+me
+sara
+Susan F.
+Susan B.
+Jason
+Tana
+Samantha Boyd
+You are welcome to attend as well.  I am not sure who from the credit group 
+has RSVP'd yes but why don't you send out the notice to everyone and copy me 
+and Suzanne.  Thanks

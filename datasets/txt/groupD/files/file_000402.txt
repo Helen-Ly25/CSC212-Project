@@ -1,75 +1,78 @@
-Thanks for patience, Rick
+The port_calc  version you have now when run from the port_calc screen in the 
+egsstage environment doesn't include the changes for the "Implicit reports" 
+related functionalities. This is because the current setup is for a testing 
+version which is being used by the Houston currently.
 
-Thank you.  I look forward to seeing you again in the interview process.
+To solve this problem, we have just put a run script : 
+/home/kreeve/port_calc/run_implcit in your directory: /home/kreeve/port_cal.
 
-Dear Mr. Kean,
-It was a pleasure meeting you at the Enron Site Tour. I would like to thank you sincerely for taking time out of your schedule to come speak to us and encourage us to apply to Enron. I personally found Enron to be a very exciting opportunity, and I am definitely interested in pursuing a career at your company. Your presentation and our conversation gave me insight to your firm, to your company culture, and to the responsibilities an analyst has at Enron. I found this information to be very valuable, for it confirmed my interest in your firm. Specifically, the innovative atmosphere you foster has appealed to me very much. I would like to thank you again for inviting us to Enron.  
+For the testing, cd to /home/kreeve/port_cal,  then run the script:  
+run_implcit  postid (you need to set up a postid for the test run).
 
-Sincerely,
-Ricky Kalra
+To get the reports, you can still use the port_calc screen brought up in the 
+egsstage environment (you can bring it up by typing: runmt on the command 
+line)
 
-I'm not sure I would give a list of topics (I'd hate to see what would come of the PRC video!).  Perhaps we should just suggest a general theme which would be consistent with the forward-looking thrust of the conference -- e.g. a challenge we currently face or will have to overcome to get where we want to go.  
+postid 747584 is still available in the production environment, to run the 
+test version of port_calc in egsstage, you need to have a data set in the 
+egsstage database.
 
-Steve and Cindy,
+By the way, Are the issues you attatched in the reports(explici report and 
+top page report) new requests ?
 
-Below is the message I'm intending to send out to the business units about the Management Conference "Home Video" project.  I wanted to be sure you were both comfortable with the direction I'm providing and the topics being proposed.  (Of course, I'm allowing the businesses to generate their own as well.)
+binbin 
 
-As for who is to receive the "challenge," here's a potential list:
-Enron Corp.: Rick Causey, Andy Fastow, Mark Frevert, Steve Kean, Mark Koenig, Ken Lay, Greg Whalley
-EES: Dave Delainey, Janet Dietrich
-ETS: Stan Horton, Dan McCarty
-Industrial Markets: Jeff McMahon, Ray Bowen
-Enron Europe: John Sherriff, Michael Brown
-Enron Broadband:  Jim Fallon, Rich DiMichelle
-Enron Americas: John Lavorato, Louise Kitchen
-Global Markets: Mike McConnell, Jeff Shankman
-Enron Net Works: Greg Piper, Sally Beck
+Kathy Reeves@ECT
+07/17/2000 03:04 PM
+Please see the attached issues regarding the reports.
 
-(I also intend to cc the memo to all the communication people: Mark Palmer, Gina Taylor, Kal Shah, Eric Thode, Beth Tilney, John Ambler, and me.)
+Also, under esggsate I can not seem to bring up only old calc's (including 
+747584), in order to copy/amend them.  I need to test other types of deals so 
+I need to be able to bring things up postid's in portcalc.  Any ideas what 
+might be wrong?  Note that I can print reports from the reportscreen.
 
-Let me know if you have any changes or comments.  To allow plenty of time to produce these videos, I hope to get this memo out later this week.
+Kathy
 
-  
-The Enron Management Conference will be held Wednesday through Friday, November 14-16, 2001, at the Westin La Cantera Resort in San Antonio.  While the business agenda is still being finalized, there is one thing that is certain ... we want to inject some humor into the event.  The past year has been eventful, and at times challenging, for Enron and its employees.  However, it's not in Enron's corporate fabric to focus on the past.  Instead, we want to look ahead, ane even poke fun and laugh at ourselves.  The Management Conference will provide a platform for just that.
+BinBin She@ENRON
+07/17/2000 02:28 PM
+Kathy,
 
-We want to challenge each of the business units to develop and submit a humorous "Home Video" to be presented at the Management Conference.  The video can address any Enron-related topic that your business unit chooses.  Some ideas include:
-Accounting Procedures
-Cost Cutting
-Deal Making
-Innovation
-Management Changes
-PRC
-Public Relations
-Reorganizations
-Stock Price
-Trading/Traders
+I just checked with our DBA. The egsstage database has been refreshed and is 
+available now. Please let me know how your test run goes.
 
-There are a few rules to follow.
-1.) The videos should be no more than five minutes long.
-2.) Business units should spend as little as possible on the videos, and no more than $10,000.  Innovision Communications (Beth Stier) has agreed to work with any business unit to help them create an original, inexpensive video.  Innovision can be contacted at 713-446-4424.
-3.) The videos should be fun, but not disparaging.  They should adhere to Enron's values of respect, integrity, communication and excellence.
-4.)  By Monday, October 15, business units need to notify me of their intentions to submit a video.  To avoid duplication, business units will also need to identify a topic they intend to address.
-5.) To ensure inclusion in the Management Conference agenda, videos need to be submitted to me by Friday, November 9.
-6.)  Awards will be granted for creativity and humor.  The first annual, and soon-to-be-coveted, "Enny" will also be awarded for "Best Overall Video."
+regards,
 
-If you have any questions about the "Home Video" project, please contact myself or Mary Clark.  Good luck and happy filming!
+binbin
 
-Terrie James	
-ph. 713-853-7727
-terrie.james@enron.com
+Jay,
 
-Mary Clark
-ph. 713-853-7325
-mary.clark@enron.com
+I can't seem to add any new products to my customer page. Mike Cowan said to 
+drop you a line and have you clear the pages.
 
-Terrie James
-Senior Director, Public Relations
-Enron Broadband Services
-(ph) 713.853.7727
-(fax) 713.646.3248
-terrie.james@enron.com
+Thanx,
 
-FYI and please handle.
-For your information.  Should Ken respond to the reporter?
+Chris Dorland
 
-Rosie
+Brad Gabrielson <bgabrielson@cdnam.com> on 08/02/2000 08:00:26 PM
+   My name is Bob, and I am Canadian.
+
+   I am a minority in Vancouver, Banff, and every casino in this country.
+
+   I was born in 1972, yet I am responsible for some Native's great great
+   grandfather who screwed himself out of his land in the 1800's.
+
+   I pay import tax on cars made in Ontario.
+
+   I am allowed to skydive and smoke, but not allowed to drive without a
+   seat belt.
+
+   All the money I make up until mid July must go to paying taxes.
+
+   I live and work among people who believe Americans are ignorant.
+
+   These same people cannot name this country's new Territory.
+
+   Although I am sometimes forced to live on Kraft Dinner and don't have a
+   pot to piss in, I sleep well knowing that I've helped purchase a nice
+six
+   figure home in Vancouver for some unskilled Chinese refugee.

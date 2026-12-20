@@ -1,83 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>29</OMNICalendarEntryID>
-        <OMNICreatedDate>6/13/2000 11:43:33 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>06/13/2000 01:30:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/13/2000 01:30:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/13/2000 01:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/13/2000 02:30:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/13/2000 02:30:00 PM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>TVA Mtg. (Lavo, W. Colwell) - EB3324</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>06/13/2000 01:30:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+cool
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>30</OMNICalendarEntryID>
-        <OMNICreatedDate>6/13/2000 11:44:04 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNICalendarDateTime>06/13/2000 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>06/13/2000 03:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>06/13/2000 03:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/13/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>06/13/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>FPL Mtg.- JEA Assignment (Step, Camardese)
-954-646-4630 & 561-625-7650</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIOriginalDateTime>06/13/2000 03:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-    </OMNICalendarEntry>
+wait for a little bit b/c i might have it filled.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>31</OMNICalendarEntryID>
-        <OMNICreatedDate>6/13/2000 10:00:50 AM</OMNICreatedDate>
-        <OMNIStartDateTime>06/14/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/14/2000 02:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/14/2000 02:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>06/14/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/13/2000 10:00:00 AM</OMNIReminderTime>
-        <OMNIStartDate>06/14/2000 02:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/14/2000 02:00:00 PM-06/14/2000 02:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNISubject>Al Larsen - Introduction Atty. Portland Ofc. - EB3109F</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/13/2000 10:02:05 AM;06/13/2000 10:02:05 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+0768
+
+can you get me the rent check today?
+
+your in
+
+golf on sunday @ 12:30 cypress lakes.
+
+there is no water.  just makes the name sound nice.
+
+how do you want me to make it up to you?
+
+you hate decisions
+
+you are going to work me over for this aren't you?
+
+i will take you out tomorrow night.  is that good with you?
+
+so we are set to play golf at cypress lakes on sunday at 12:30.  we can meet 
+up at 11:15 and get out there early to hit balls.  it is a pretty fun course 
+to play and it has a lot of water on the front 9.  the back 9 is kind of 
+dry.  should be fun.
+
+i didn't piss her off at dinner.  i pissed her off b/c i didn't stay over 
+that night after everything.  she was pissed and now i have to make it up to 
+her.  that is ok.  so no one from denver is going to miami for your 
+engagement party?  i wish i was going.  i would love to get to miami.  i will 
+call you guys this weekend.
+
+are we going out for your b day this weekend
+
+anyone up for woody's tonight around 9:30?
+
+that was hilarious.  i can't believe peta did that.
+
+i was hung over yesterday.  i had a good time on sun.  i think you shot a 
+126.  you would have had to shoot a 53 on the back and i think you shot a 60.
+
+Elizabeth-
+
+Do you still send confirms to counterparties for physical deals done day to 
+day?  AEP has a problem with one of the confirms on a deal done Jan. 31.  
+They sold us two packages of 5000 at PGE Citygate for 12.30 and 12.40.  I 
+entered this as one deal for 10000 at 12.35.  They need the confirm to match 
+their records for each deal.  If you could send another confirm I would 
+appreciate it.  Thanks for your help.
+
+Matt Lenhart
+
+did that teresa lady call you yesterday?  she wouldn't talk to me at all 
+yesterday.  her secretary said she spoke with you and she wouldn't take my 
+call.  sorry i didn't call you to watch a movie last night.  i was dead from 
+going out sunday and playing golf yesterday.  
+
+how is everything going?  did you eat with robbie and becky?  i mentioned to 
+grandma and grandpa a trip to phoenix some time this spring.  they also said 
+that they were going to come to denver in may so i think i will come home for 
+a little bit in may also.  call me when you get a chance.
+
+that is fine.
+
+Cooper-
+
+I am having trouble running the database with the scheduled power info.  Let 
+me know if you are having problems collecting the data.  
+
+Thanks,
+
+Matt Lenhart
+
+thanks for your help.

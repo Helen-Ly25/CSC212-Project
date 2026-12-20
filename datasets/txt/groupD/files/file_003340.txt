@@ -1,74 +1,77 @@
-<< File: Electronic Trading Facility for Exempt Commodities.doc >> 
+Angeline Poon
+	11/15/2000 03:25 AM
+		 
+Hi Tana -
 
-David - 
+We are trying to put in place an ISDA Master Agreement between Enron 
+I have prepared the following documents but not sure if they are most up to 
+date:
 
-Apologies for my silence.  I need to check with Mark H. and make sure he is still on board but I think it is a good idea and would suggest we try and schedule something for early September.
+1. Certificate of Assistant Secretary
 
-Mark
+2. Certificate of Secretary
 
-Mark,
+3. Unanimous Consent of Directors (this is incomplete cos I am not sure of 
+the part starting from RESOLVED ..)
 
-Is this still of interest?
+Is there any other documents that I have missed out?  Would appreciate your 
+help and guidance whether I have done the above correctly.  If there is 
+anything incorrect, please guide me accordingly.
 
-David Yeres
+Many thanks
+Angie
 
->  -----Original Message-----
-*******
+	Walter Guidroz@ENRON
+	11/15/2000 07:39 AM
+		 
+Attached are ClickPaper approvals for November 15, 2000.
 
-This message and any attachment are confidential and may be privileged or otherwise protected from disclosure.  If you are not the intended recipient, please telephone or email the sender and delete this message and any attachment from your system.  If you are not the intended recipient you must not copy this message or attachment or disclose the contents to any other person.
+No, we don't currently have Alberta Prepay docs.  Greg has finally gotten 
+them all and is preparing sets.
 
-For further information about Clifford Chance please see our website at http://www.cliffordchance.com or refer to any Clifford Chance office.
+At the request of Bob Shults, I am attaching our proposed form of 
+Non-Disclosure Agreement.  If the enclosed meets with your approval, please 
+sign the NDA and return it to me via fax (713) 646-3490.  If you have any 
+comments or questions, please do not hesitate to call me at (713) 853-3399.
 
-FYI
+Tana L. Jones
+Senior Legal Specialist
 
-Two weeks ago, a member of the FRBNY legal staff asked to meet with AIG
-staff to discuss AIG's present and proposed retail swap activities. I
-responded that AIG does not now and has no plans to engage in that activity.
-For that reason, I stated that it was premature to consider the need to
-regulate an activity that does not now exist and that ought to be the
-agencies response to Congress.
+	Jill Cicchino <JCicchino@prebon.com>
+	11/15/2000 09:32 AM
+		 
+Tana, there was no attachement with this e-mail.  Can you please resend?
 
-	-----Original Message-----
-	For your information, I have attached correspondence from the
-Federal
-	Reserve requesting ISDA's participation in the Commodity Futures
-	Modernization Act retail swaps study.  The correspondence also lists
-	interview topics/questions. Please do not hesitate to call if you
-have any
-	questions.  Many thanks!   -- Stacy
+Thank you.
+At the request of Bob Shults, I am attaching our proposed form of
+Non-Disclosure Agreement.  If the enclosed meets with your approval, please
+sign the NDA and return it to me via fax (713) 646-3490.  If you have any
+comments or questions, please do not hesitate to call me at (713) 853-3399.
 
-	Stacy Carey
-	Policy Director
-	International Swaps and Derivatives Association
-	600 5th Avenue, 27th Floor
-	Rockefeller Center
-	New York, NY  10020
-	(212) 332-1202 ph
-	(212) 332-1212 fax
-	(917) 543-9622 cell
-	scarey@isda.org
+Tana L. Jones
+Senior Legal Specialist
 
-	>  <<FRBNYLtr.pdf>>
-	>
-	>  << File: FRBNYLtr.pdf >> 
+Per Mark's request, can we rename the headings on two charts with our gross 
+numbers to match my list:  "Net long or short position in all months 
+combined" should be the net of our aggregate position, and "Gross Long or 
+Short Position" should be our gross position on either side of the market, 
+with the positions not netted out.
 
-No problem.
+At the request of Mark Taylor, can you get Sara Shackleton and Brent Hendry 
+passwords too so they can review the Dynegydirect GTC's.  P.S.  Do we have 
+any particular deadline for getting them approved?  
 
-Mark:  I would like to take next Thursday/Friday to visit my mom (July 26/27).  Hope this works.  Thanks.  Sara
+Thanks!
 
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
+	Stephanie Sever
+	11/15/2000 10:02 AM
+		 
+I have set up the following Users with Read Only Access for Dynegydirect.
 
-This looks ok to me but I thought I should run it by you first.  Any objections?
+Dan Hyvl
+User ID: DHYVL1
+Password: enron2
 
-Mark,
-
-Have you had a chance to look at this?  The attached file is the new index (website address) and the following language is another example of an index currently on EnronOnline which uses a web address.
-
-The Floating Price during a Determination Period shall be the average of the hourly prices listed in the Index for electricity delivered during Peak hours on each Delivery Day during the applicable Determination Period.  The Floating Price for each Determination Period shall be calculated utilizing the hourly clearing prices published by PJM Interconnection, LLC on its official web site currently located at ftp://www.pjm.com/pub/account/lmp/index.html, or any successor thereto, under the headings "PJM - Locational Marginal Pricing Files; Western Hub"  (the "Index").
-
-Mark,
+Leslie Hansen
+User ID: LHANSEN
+Password: enron1

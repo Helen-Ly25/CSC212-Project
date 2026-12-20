@@ -1,75 +1,74 @@
-Commodity  Book   Description (per Schedule B)
+Brian Hoskins@ENRON COMMUNICATIONS
+12/04/2000 04:24 PM
+SEC 20 (not including the two championships Georgia Tech won while they were 
+still a member of the conference)
+Big 12 18
 
-Gas   NG Price  FPL - PV Effect
-Gas   NG Price  FPL - PV Effect
-Gas   NG Price  FPL - PV Effect
-Gas   West   West Basis Options 2 Model
-Gas   Central   Basis Options
+http://ncaafootball.net/local/d1pastchamps.html
 
-Power   Power-East  LCRA - Spread Option
-Power   Power-West  Swaption - Welded Tube
+	Luis Mena@ENRON
+	12/04/00 04:13 PM
+		
+Speaking of SEC dominance, Brian and I made a 100 dollar bet this weekend.  
+Who had more football titles, the teams in the SEC or the teams in the Big 
+12????
 
-Liquids   Refined Products Heating Oil Exotic Options - Valued in Lotus 
-(ASPREAD)
+Well, after analyzing the data for the past hour, and analyzing every poll 
+every which way, there is no doubt about it now.  I counted each single poll 
+individually (AP, the National Football Foundation and College Football Hall 
+of Fame, the United Press, the Football Writers Polls and the USA Today/ESPN) 
+and every poll gives more championships to the Big 12 than the SEC.
 
-NOX   NOX   Exotic Option
-Interest Rate  Interest Rate  Interest Rate
+Since college football is all about rivalries and drinking, Eric and I will 
+be hosting a "The SEC is definitely better than the BIG 12 happy hour" which 
+will be paid for by Brian "The SEC is definitely better than the BIG 12" 
+Hoskins.
 
-In addition, we would appreciate if you could describe Research Group's 
-involvement on the models listed below.
+Place and time TBD
 
-Aruba
-Oglethorpe
-NPI (JEDI)
-Peakers
-Bug
-Snake River
-Structured Credit (Fair Value)
+http://www.ncaa.org/library/records/football_records_book/division_ia_records.
+pdf
 
-Developing/Reviewing Criteria:
- Low - discussed modeling issues over the phone and/or answered one or two 
-general questions
+   
+	Enron Energy Services
+	
 
- Medium - answered several questions and were consulted on coding issues
+With all of the HYPE surrounding the Big 12 this season....
 
- High - discussed the model in detail, provided assistance with coding and 
-may have developed a portion of the   model
+Nine SEC teams are going to bowls, an unprecedented number of bowl-bound 
+teams from a single conference in NCAA history.
 
- Total Review - completely reviewed the model
+We can postpone until the ticker sytem is available.  Just let me know.
 
- Complete Development - Research Group developed the entire model
+Thanks,
+Eric
 
-Once we have an understanding of Research Group's involvement, we will 
-perform more detailed testing procedures. 
-Thanks for your cooperation in this matter, and if you have any questions, 
-please give myself (x3-6496) or Andy (x3-3348) a call.
+Robert B Cass
+10/06/2000 08:20 AM
+Eric -  
+We cannot delete meter #3537 from this particular Product Description since 
+Products using this product location have already been transacted on 
+(including Transaction #33491).   
 
-Shirley, 
+Therefore, we will need to either create a new location name (what would be 
+the "new" location name?) or we can advise the customers via a ticker  
+message that the Product description for "HPL/AguaD" has been revised.    
+Unfortunately, we are working through some issues with the ticker message 
+system, but we have been advised that it will be in place soon.  Are you able 
+to postpone until the ticker system is operable?
 
-Please, put it on my calendar.
+Please advise.
 
-Vince
+- Rob Cass
+x 35491
 
-Vince,
+   
 
-I am delighted that you accept our invitation.  We hope it works out that you 
-can attend the whole conference as we are confident that you will find the 
-program stimulating and will enjoy getting to know our participants.  The 
-pleasure will certainly be mutual.  You will bring a new and different 
-perspective from which we can all benefit.
+Could you please remove Koch Bayside (meter #3537) from the delivery point on 
+the US Gas Phy HPL/AguaD product?
+The applicable product numbers are 33462, 33464, 33491, and 33492.
 
-Michael
+Thanks,
 
-At 05:54 PM 3/15/01 EST, VKaminski@aol.com wrote: 
->>>>
-Paul, 
-
-Thank you for the invitation to speak at the Eastern Conferences on  
-Regulation and Competition on May the 25th. I shall be glad to attend and  
-make an after dinner presentation. I hope to be able to attend the entire  
-conference. 
-
-Sorry for a delay in responding to your message. I have been traveling  
-extensively in the last few weeks. 
-
-Vince Return-path:
+Eric
+x3-0977

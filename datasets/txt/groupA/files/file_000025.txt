@@ -1,74 +1,88 @@
-Annual reviews aimed at weeding out the least productive 5 to 10 percent of the work force damaged morale, and some longtime employees felt unwanted. "There were all these M.B.A.'s coming in and they were evaluating things differently," said Becky Cantrell, who worked on regulatory matters. "I was one of the oldest people at 55. When I saw someone my age it was a relief."
-
-For all the doubts some employees harbored, others reveled in the derring-do atmosphere even after Enron's financial fall, and cringed at the prospect of being acquired by Dynegy Inc. (news/quote), a stodgy Houston electric utility.
-
-"They bragged about being a meat-and-potatoes company with people who went to the University of Nebraska," one former Enron employee said. "We had all these hyperactive Harvard and Stanford types. It would have never worked."
-
-After the merger fell apart, Enron filed for bankruptcy protection on Dec. 2 and laid off about 4,000 employees in Houston. Over the next few days, television crews filmed weeping employees streaming out of the headquarters and carrying boxes of personal belongings, even as construction workers put finishing touches on Enron's shimmering new 40-story headquarters office tower. Some got word of their dismissal via voice mail. Others are still packing up and wondering.
-
-"I don't think Enron will ever be recreated," Mr. Shankman said on Thursday, sitting on a nearly empty trading floor that was built for 500 people at Enron. "Maybe we got into some businesses too quickly and too early."
-
-Enron officials and management experts insist it was not the corporate culture that brought Enron down; it was accounting mistakes or the ballooning debt of hard assets, like projects in Brazil and India.
-
-Those facts may now be plumbed by business school case studies. In the meantime, some former employees have created Enron alumni Web sites. Others are writing letters to The Houston Chronicle about how, for a brief time, they thought they were part of something special.
-
-"Enron was what I thought epitomized a global `American Dream' of sorts," wrote Kathy Walthall, a former Enron contractor. "By far the best days of my career were as a consultant for Enron. The environment was an extreme rush. Very busy, very progressive and innovative."
-
-But Ms. Walthall said she was also outraged at the board for allowing the company to fall so swiftly.
-
-"I really hope the company turns around," she wrote. "But I know it will never be the same."
-
-Copyright 2001 The New York Times Company | Privacy Information     
-
-I am unable to log on to local enpower, I get a dialog box that says the following
-
-Script:  W:\Scripts\enpower.vbs
-Line:  476
-Char:  13
-Error: Permission Denied
-Code: 800A0046
-Source: Microsoft VBScript runtime Error.
-
-we have to apply for TISN registration at NERC.com
-
-The CAISO Tariff will require "Newco" to provide "NERC tagging data."  What is the process to get NERC to assign us an identification number, or whatever it is they assign us?
-
-can you tell bob?  I got an undeliverable message from his e-mail address
-
-Cara,
-Sounds great.
-
-See you tomorrow at 9am!
-
-Thank you,
-
-John Oh
-Let's meet tomorrow morning about 9 am to let me show you all of the tools that scheduling uses.  I expect it will take about 15 minutes.
+Can you guys please send over a copy of the questions that were submitted to 
+local counsel in Europe relating to the online trading project?  Alan needs 
+it for Australia and Louise has asked me to deal with Columbia.
 
 Thanks,
 
-Cara
+Mark
 
-she said she would get it for me after this conference call.  Are there going to be more Enron layoffs?
+I will be availabe for dinner on Thursday night, October 28.  I arrive in 
+Houston at 5:40 p.m.  I have a 6:54 p.m. flight on Friday.
 
-I spoke with Julie and asked her again as well....my only concern with UBS is that they are swamped at the moment, and these requests usually take a day or two to turnaround (I have put the request to UBS as well - so lets see who does it first!).
+Martin:
 
-Let me know if you get it from Julie or if I receive from UBS first, will give you a call to fax.
+Thanks for your note.  Is there an English language version of your 
+presentation available?
 
-Amy
+Mark
 
-I have asked her a couple of times, so if you have one that would be better.
+Martin Rosell
+12/15/98 07:41 AM
+Earlier today, Thor Lien and I held a 1.5 hours presentation for the ten 
+members of the above Committee.  The Committee has been assigned the task of 
+examining issues related to commodity derivatives trading in Norway and to 
+propose a concrete regulatory framework (currently financial commodity 
+trading is not regulated in Norway) on 15 June next year at the latest.  
 
-Good morning Cara!  Hope that you had a good weekend - when do you move into the new condo?
+The background knowledge of the Committee members, representing different 
+Norwegian interests, appeared to be quite shifting; while certain Committee 
+members had in-depth knowledge of, for instance, EU capital requirements 
+others revealed limited understanding of the functioning of the power 
+markets.  The Committee took a great interest in the two regulatory points 
+that I brought up, the lack of recognition of close-out netting in Norway and 
+the forthcoming implications of CAD2.  The discussions sometimes were vivid, 
+but I believe that we succeeded in getting most of our message through.  
 
-1.  UBS payrolls are the same as Enron (isn't that nice - no change there)!
+The vice-chairman of the Committee (lawyer) invited us to render further 
+comments in writing and said that he would return to us for further 
+discussions when the drafting process was about to start next year.
 
-2.  Julie Kearney should have a copy (I know she was keeping copies in case something happened to the fed ex packages).  Let me know if she doesn't have for some reason.
+Martin
 
-Have a great day!
+I have marked my revisions below.
 
-Amy
+David Forster
+10/01/99 10:30 AM
+Mark,
 
-Good Morning Darling,
+Following is a suggestion for Paper index wording. I will bring up the 
+original confirm for you to look at.
 
-Do you know when the UBS paydays are?  We are just trying to figure out what to expect.
+Please respond to Jennifer with your comments today, if possible. I will be 
+leaving to catch a plane to London around 2:00 today.
+
+Thanks,
+
+Dave
+
+The Index for a month shall be the mean of the arithmetic averages of the 
+prices per Short Ton for each such calendar month for Short Ton of 26 Lb. 
+Semichemical Medium, delivered in the Eastern U.S. as listed under the 
+heading: "Price Watch: Paperboard/Packaging: Grade: Corrugated medium (26 
+lb): Semichemical, East" in the issue of Pulp and Paper Week that reports 
+prices effective for the calendar month.
+
+Here are several of the contracts we are planning to use for the online 
+system.  I wish I could tell you these are the final (or even the most 
+recent) versions of the documents but things have changed so frequently that 
+I'm afraid these may not be quite up to date.  They do have the advantage of 
+being in my directory and therefore available to send to you today.  I don't 
+think the final changes will be significant but if you want to use these as 
+starting points, please let me know so I can be sure you have the latest 
+material.
+
+The PA is the Password Application which is the only document the prospective 
+counterparty actually signs by putting pen to paper.  The first time the 
+counterparty logs on to the system with its approved password, it is required 
+to agree to the ETA (Electronic Trading Agreement) by clicking on an "I 
+Agree" box after scrolling through the agreement.  The GTC's are the 
+contractual terms that apply to online transactions if there is no master 
+agreement in place.  Legal will have the ability to restrict a counterparty 
+to trading only certain products online if we feel it is necessary.  While 
+most financial transactions will be governed by GTC's that look like our 
+"Omnibus" documentation, the weather derivatives look more like a "Deemed 
+ISDA."  One final complication, the credit group has asked us to create two 
+sets of documents: one for highly creditworthy counterparties which will have 
+no credit provisions included and a second set for counterparties credit is 
+not quite comfortable with which will contain a provision allowing us to call 
+for collateral if we choose.

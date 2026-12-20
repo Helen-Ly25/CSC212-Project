@@ -1,87 +1,80 @@
-We asked what this Capacity Benefit Margin was, and they said it's not in their tariff, it's in the NERC Operating Manual.  I went to the NERC web site, and sure enough, Capacity Benefit Margin is a defined term.  It reads : "Capacity Benefit Margin is the amount of TTC reserved by load serving entities to ensure access to generation from interconnected systems to meet generation reliability requirements".
+Our new spread positions were all available near the recommended
+entry points. CTXS was the first candidate, and although the stock
+price continued to slide, the play (MAR90C/FEB95C) was still
+favorable at an initial debit of $4.87. RDRT was also lower at the
+open and the debit for the MAR17C/FEB20C bullish diagonal spread
+was $1.75. LVLT was a bull-call position with a conservative bias
+and the price for the MAR37C/MAR45C spread was $4.62. SEPR is our
+new long-term play and the volatile trading offered a couple of
+opportunities to enter the position, (JAN00-100/FEB100C) at $19.25.
 
-The ISO's use of this language is outrageous.  This is language to ensure that load has transmission access to remote generation.  I can see them using this argument with respect to COB N/S but no way COB S/N!!  In fact, one could very easily argue that they are VIOLATING this criteria.  If we have load in the Northwest, and have purchased generation in California, we should have access to available transmission.
+Other activities included a closing play on CIEN as the stock price
+gapped-up $4 amid speculation it may again be a possible takeover
+target and rumors it may land a large contract. PCS continues to
+move higher in the "hot" telecom sector and we are monitoring the
+positions closely. They are now both deeply ITM and there is always
+the chance of early exercise. Good Luck!
 
-<Embedded StdOleLink>
-<Embedded StdOleLink>
-<Embedded StdOleLink>
+CREDIT SPREAD SUMMARY
+*********************
+Stock   Pick     Last      Position   Credit  Cost    G/L   Status
 
-Alan Comnes
-04/03/2001 05:57 PM
-Good investigating.
+AAPL   $41.38   $38.75   FEB35P/37P   $0.87  $1.00  ($0.12)  Open
+COF    $130.43  $128.69  FEB105P/110P $0.62  $0.38   $0.25   Open
+ELN    $68.93   $70.25   FEB80C/75C   $0.75  $1.00  ($0.25)  Open
+GMSTF  $59.87   $59.00   FEB40P/45P   $0.50  $0.50   $0.00   Open
+SDTI   $25.50   $25.81   FEB17P/20P   $0.50  $0.38   $0.12   Open
+SRCM   $20.87   $20.88   FEB15P/17P   $0.75  $0.75   $0.00   Open
 
-Sean,
+Credit spreads are profitable if both positions remain OTM until
+expiration. The cost-to-close price can be used to compare the
+initial opening credit to the current spread value.
 
-Can you  make sure that FTRs in 01 did not rise up from 00 to make sure the effect is due to CAISO raising a capacity benefit margin?  
+CALENDAR SPREAD SUMMARY
+***********************
+Stock   Pick    Last     Position    Debit   Value    G/L   Status
 
-Sue, Steve: FYI
+ATI    $64.93  $93.88 LJAN70/FEB75C  $8.50   $9.50   $1.00  Closed
+BGP    $23.19  $18.69    FEB25C      $1.38   $0.25  ($1.12)  Open
+CD     $19.93  $19.00 LJAN20/FEB20C  $3.50   $3.50   $0.00   Open
+CPQ    $42.68  $46.19 APR45C/FEB45C  $0.00   $2.00   $2.00   Open
+CTXS   $89.00  $87.25 MAR90C/FEB95C  $4.87   $5.00   $0.12   Open
+DIS    $38.00  $34.13 LJAN40/FEB40C  $4.00   $3.50  ($0.50)  Open
+GM     $71.50  $90.75 MAR70C/FEB75C  $4.50   $5.00   $0.50   Open
+HUM    $19.50  $19.38 MAY20C/FEB20C  $1.25   $1.25   $0.00   Open
+NOVL   $18.19  $19.19 MAY17C/FEB20C  $1.12   $2.50   $1.38   Open
+OMPT   $14.06  $16.00 MAR15C/FEB15C  $1.50   $0.75  ($0.75)  Open
+OXHP   $20.06  $18.81 MAY20C/FEB20C  $0.81   $1.50   $0.68   Open
+PCS    $21.81  $30.88 MAY22C/FEB25C  $1.50   $3.50   $2.00   Open
+PTEK   $11.38  $11.00 MAR12C/FEB12C  $0.50   $0.62   $0.12   Open
+RDRT   $18.93  $18.31 MAR17C/FEB20C  $1.75   $1.56  ($0.19)  Open
+SEPR   $99.62  $99.50 LJAN100/F100C  $19.25  $19.38  $0.12   Open
+SUNW   $94.50  $98.00 LJAN100/F100C  $14.00  $17.50  $3.50   Open
+WCOM   $74.25  $74.88 LJAN75/FEB75C  $5.62   $10.50  $4.87   Open
 
-Alan  
+The calendar (or time spread) is profitable if the value of the
+position exceeds the initial debit (or cost-basis) at the end of
+the expiration period for the long position. However, because we
+track the plays based on the current closing cost/value, the gains
+for time spreads will rarely be reflected until the play closes.
+Each month, as we sell a new call against the long position, the
+net cost should decline or the position value should increase.
 
-Sean Crandall
-04/03/2001 03:14 PM
-This gets even better.  On Tuesday, April 3, I had our California prescheduler ask the ISO Day Ahead personnel why the COB S/N ATC had been decreased so much.  There reply was that the ATC is calculated by taking the TTC less Existing Transmission Contracts less FTRs less Capacity Benefit Margin.  Normally, and up until January 1 of this year, they haven't used a Capacity Benefit Margin when calculating ATC leaving the state.  So the amount of ATC they had at COB S/N is normally in the 700 to 800 MW range, rather than the 35 to 60 MW of ATC they are using now.
+DEBIT SPREADS
+*************
+Stock   Pick     Last      Position   Debit   Value   G/L   Status
 
-We asked what this Capacity Benefit Margin was, and they said it's not in their tariff, it's in the NERC Operating Manual.  I went to the NERC web site, and sure enough, Capacity Benefit Margin is a defined term.  It reads : "Capacity Benefit Margin is the amount of TTC reserved by load serving entities to ensure access to generation from interconnected systems to meet generation reliability requirements".
-
-The ISO's use of this language is outrageous.  This is language to ensure that load has transmission access to remote generation.  I can see them using this argument with respect to COB N/S but no way COB S/N!!  In fact, one could very easily argue that they are VIOLATING this criteria.  If we have load in the Northwest, and have purchased generation in California, we should have access to available transmission.
-
-<Embedded StdOleLink>
-<Embedded StdOleLink>
-
-They auctioned off 56, up from 37, so that's not it.
-
-Thanks, there fruity-pants.
-
-Alan,
-
-Attached is the memo I promised.  It's sort of rough, but accurate.  Please feel free to utilize any or all of it.  It would be interesting to get Steve Walton's feedback as well.  Also, this doesn't really address my concerns with respect to curtailing firm exports under muni-transmission (at least not completely).   If you have any questions, let me know.
- 
-
-Installed Windows 2000 at home and work; quite nice.  No compatability problems.  Good job.
-
-Arvina,
-
-Your numbers are close enough to mine to agree.  I put in an annuity to Modesto for $158,321.16 dated March 31.  The Enron deal number is 573111 (just in case there is any confusion).
-
-If there are any problems, give me a call.
-
-Thanks,
-
-Sean
-
-Attached are my final comments.  They deal more with the proposal to curtail exports (including muni).  I don't really care if we file this with the material we have already put together, or do something with it separately.  With respect to the ATC and TTC questions we were addressing earlier, I haven't added anything to what Steve put together.  The CAISO's argument about restricting ATC because of Path 15 congestion, because, as Steve points out, any technical problems would affect both TTC AND ATC.  If anyone has any questions, let me know
-
- 
-
-Seems like one or each desk could participate.  The problem would be the unrecorded line.
-
-A few weeks ago Lavorato requested that the west power desk sit in on his morning meeting with the different desk heads.  I suggested that one of the cash traders sit in on the meeting as you guys have the best handle on what is likely to happen in the short term markets and you guys are always here at 5:45.  Jeff Richter has been sitting in on these meetings for the last couple of weeks.  I don't care how you guys handle it.  I originally thought that rotating between you guys might make sense.  These calls should be made on a regular line that is not recorded.  Let me know how you want to work it out.  If you are going to rotate, I would like to put together a schedule that I could have for myself and forward to Lavorato.  Thanks.  Let me know your thoughts.
-
-Steve,
-
-Please wire $520,800 to AEP (same info as Tom Alonso's) and wire $567,084 to AVISTA (same info that we've been using).  This will take care of our Northwest book of business for Feb 1 through Feb 9.  I will send you the P&L calculation a little later.
-
-Thanks
-Sean
-
-cell phone is a good idea.
-
-How many "mothballed" power plants are there?
-
-Congressional Republicans Draft Energy Bill to Aid the West=09
-Rep. Joe Barton has spliced together emergency legislation aimed at aiding =
-energy markets in the Western United States via funding for improvements in=
- California's constrained transmission line SP-15 and directing federal dis=
-aster officials to prepare for power outages.  The move by Republicans came=
- as Democratic criticism of the Bush administration's response to the Calif=
-ornia power crisis intensified Wednesday.  Although the bill will not conta=
-in the price caps sought by Democrats and a handful of Republicans, Barton =
-said he would allow amendments in support of price controls during committe=
-e deliberations.  A list circulated by GOP staff in recent weeks includes a=
- range of ideas such as relaxing environmental rules, subject to a governor=
-'s request; increasing federal energy assistance to low-income consumers; f=
-iring up mothballed power plants; and directing federal facilities to reduc=
-e energy use by 10%.  Additionally, the bill would grant governors the flex=
-ibility to allow power plants that have exceeded emissions limits to tempor=
-arily keep operating during emergencies.=09
+ABI   $48.87   $48.31  FEB45C/FEB50C  $2.87   2.75   -0.12   Open
+AOL   $146.50  $140.44 FEB155C/160C   $2.50  $1.25  ($1.25)  Open
+AOL   $146.50  $140.44 FEB155C/160C   $1.50  $1.25  ($0.25)  Open
+CIEN  $18.68   $22.56  FEB12C/FEB17C  $3.50  $4.50   $1.00  Closed
+FTL   $18.50   $17.81  FEB15C/FEB20C  $1.50  $2.38   $0.87  Closed
+LEVL  $38.00   $39.94  FEB30C/FEB35C  $3.25  $4.38   $1.12  Closed
+LU    $107.87  $103.31 FEB105C/110C   $1.75  $3.25   $1.50  Closed
+LUV   $26.06   $26.69  FEB22C/FEB25C  $1.25  $2.25   $1.00  Closed
+LVLT  $44.19   $45.94  MER37C/MAR45C  $4.62  $5.00   $0.38   Open
+OXHP  $20.06   $18.81  FEB17C/FEB20C  $1.38  $1.12  ($0.25)  Open
+OXHP  $20.06   $18.81  FEB17C/FEB20C  $1.00  $1.12   $0.12   Open
+QNTM  $24.87   $24.81  FEB22C/FEB25C  $1.25  $1.38   $0.12   Open
+RHD   $17.68   $15.94  MAR15C/MAR17C  $1.12  $1.00  ($0.12)  Open
+SCUR  $26.75   $26.50  FEB20C/FEB25C  $3.75  $3.38  ($0.38)  Open

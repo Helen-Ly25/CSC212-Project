@@ -1,76 +1,75 @@
-Enron Europe
-	
+4.	I deleted the termination right in Section 8.3(k) on the
+assumption that we are going to a concurrent closing.
 
-John
-Is this for European or US equities or both ?
-Do you want to trade using Internet access or would you prefer a fixed link 
-leased line ?
-If you could let me know
-Thanks
-Cyrus
+	5.	I would like to confirm that the definition of the Kiodex
+Application is okay.  I made that up, and no one has ever commented on it.
 
-John Greene
-06/09/2000 16:31
-Cyrus,
+	There may be some other minor points, but I think that this is most
+of it.
 
-Can you please arrange for this installation on my desktop.  Please 
-coordinate with Julie Pechersky and Jamie White to ensure that my setup has 
-the same functionality as Selena Gonzales in Houston.
+	Travis, I will call you tomorrow afternoon.
 
-Thanks and regards,
-John
-x3-5534
+	Best regards,
 
-Hi John,
+	Ted
 
-Please have your technology person contact Jamie White at jwhite@itgeurope.com
-(670-4200 in London) to schedule an installation of the ITG Europe Platform.
-Good luck getting the office set up!
+ The following files have been attached to this email by DeltaView...
+
+March 14 CoMarketing Agreement.DOC  ( WORD97 )
+Redline.rtf  ( Rich Text Format )
+          ++++++CONFIDENTIALITY NOTICE+++++
+The information in this email may be confidential and/or privileged.  This
+email is intended to be reviewed by only the individual or organization
+named above.  If you are not the intended recipient or an authorized
+representative of the intended recipient, you are hereby notified that any
+review, dissemination or copying of this email and its attachments, if any,
+or the information contained herein is prohibited.  If you have received
+this email in error, please immediately notify the sender by return email
+and delete this email from your system.  Thank You
+ <<March 14 CoMarketing Agreement.DOC>>   <<Redline.rtf>>
+
+ - March 14 CoMarketing Agreement.DOC 
+ - Redline.rtf 
+
+would you like me to fill it out and return it to you ?
+
+sorry for the delay I will have my check tomorrow.
+
+Ladies and gentlemen,
+
+A gentle reminder that the pledges you made to Jeff Skilling for the MS150 are now overdue.  Kindly send your check, made payable to "NMSS," to me at EB5008a no later than Friday, June 1.  Community Relations is handling the matching gift for this event, so there is no need to complete a matching gift form.
+
+If you have any questions regarding your pledge, please don't hesitate to call me at x3-5984.  Thank you again for your support on this event.
 
 Regards,
-Kathy 617-692-6500
+Sherri
 
-fyi
+John,
 
-We should move forward with this waiver.   From a credit standpoint, I do not 
-see any issues with releasing the Master to an affiliate.
+We are sending our bid and offer prices to Reuters for most US Gas & Power products, as well as European Gas and Power, Crude and Refined products, Bandwidth, Coal, Emissions, Weather and Sea Freight.
 
-Please note that I will be requesting a guaranty from the parent to cover 
-Duke Energy International.
+We will receive 75% of all revenue Reuters collects from subscriptions to EnronOnline quotes. It is an evergreen 1 yr contract with mutual termination rights upon 90 days prior notice. We are under no obligations to provide levels of service.
 
-Regards,
+Revenue expectations:
 
-Pat Cini
+Reuters will charge, initially, $150/month/desktop. They have 5,000 Energy desktops worldwide.
 
-Federico Cerisoli
-21/05/99 05:46 PM
+thus with 100% penetration we would get 5,000 x 150 x 12 x .75= $6,750,000;
 
-Of course I approve it.
+With a more realistic assumption of 50% penetration the yield to Enron would be $3,375,000 p.a.
 
-Brent Hendry
-05/20/99 09:22 AM
+This revenue does not include the incremental benefits, in our view, of branding and standardization of our product and liquidity in the marketplace. In the future I could see us adding a transactable API to the product through Reuters, which would enhance the ease of transaction by Reuters users.
 
-Do you approve the waiver?
-In response to your email, yes, our confidentiality language was so limited 
-that it did not allow us to provide the agreement to affiliates of either 
-party without consent.  We revised the form about 9 months ago to broaden the 
-langage to include affiliates, but Duke is an old master so they need our 
-consent so they can provide it to their affiliate.  Unless Federico has any 
-reason not to waive the language, I think we can go ahead & draft a waiver up 
-here and send it to Duke.  Can you talk to Federico asap and run that by him 
-and let me know so I can get this over to Duke.  Thanks!
+If you have any more questions give me a call or drop me a line.
 
-See Pat's message below.  You may want to check with her.  Sara
+AZ
 
-FYI-
+Can I get a Reuters screen as well ?
 
-Pat - 
+I met with Jeff Sprecher of the Intercontinental Exchange for almost an hour and a half and thought it would be a good idea to bring you up to speed on where they are heading.
 
-We sent them indicative pricing last Friday. Still waiting to see if they 
-like our pricing. I still do not know what volume scenario they want to go 
-for, but as we see it, they will want to transact starting next Monday. We 
-will keep you posted on any update.
+1). We now have the complete API to them, but it is hooked up to their test environment. They will be sending us a contract to sign before they connect it to their production site. He assured me it will be the same contract that all the founders have to sign to get access to it. Esentially, if we trade or provide prices the API will be free; if we are voyeurs then we will have to pay for it.
 
-Regarding the ISDA, I told them we can agree to sign it without the CSA, 
-though we would need to maintain the other provisions. I am still waiting for 
-TGS's reply.
+2). He stated that charging commssion is not a denfensible business model. They will try to make their money through mid and back office services.
+
+3). Their purchase of the IPE is directly related to implementing 2). his vision is to use the IPE infrastrucutre to make all derivative trades cleared and then use the FCM's to fulfill the back office movemment of funds tasks. In a nutshell he beleives the FCM's are all interconnected and used to moving money around for settlements and margins through the clearinghouse, so why not expand their role.

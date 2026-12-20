@@ -1,102 +1,75 @@
-Regulators open investigation into alternative power providers=20
+Now a few more detailed comments.
 
-By Michael Liedtke
-ASSOCIATED PRESS=20
-April 19, 2001=20
-SAN FRANCISCO =01) Hoping to prevent California's bleak power outlook from=
-=20
-becoming even darker, state regulators Thursday launched an investigation=
-=20
-into why alternative energy providers aren't producing more electricity.=20
-With the action, the California Public Utilities Commission hopes to=20
-determine if legitimate business reasons or ulterior motives underlie the=
-=20
-reduced output by an independent group of small generators that provides mu=
-ch=20
-of the state's energy.=20
-These alternative generators =01) known in the industry as "qualifying=20
-facilities," or QFs =01) have been scaling back or shutting down as debts o=
-wed=20
-by California's two largest utilities pile up. The QFs are owed an estimate=
-d=20
-$700 million by bankrupt Pacific Gas and Electric and financially crippled=
-=20
-Southern California Edison.=20
-Some QFs say the unpaid bills have forced them to defer much-needed=20
-maintenance, leading to more equipment breakdowns that reduce electricity=
-=20
-output. Other QFs say they simply can't afford to keep operating.=20
-The PUC is worried some QFs are trying to take advantage of the California=
-=20
-crisis to get out of long-term contracts that require them to sell=20
-electricity at prices far below the current market rate. Several QFs are=20
-suing to get out of those contracts so they can cash in on the open market,=
-=20
-said PUC Commissioner Carl Wood.=20
-All the QFs want is to be paid for bills that date back as far as November,=
-=20
-said Jack Raudy, a spokesman for the Renewable Energy Creditors Committee,=
-=20
-which consists of 10 alternative power producers owed a combined $410=20
-million. Those 10 generators produce about 3,000 megawatts =01) which Raudy=
- said=20
-was enough electricity for 3 million homes.=20
-"We are outraged (by the PUC's investigation)," Raudy said. "We have heard =
-so=20
-much rhetoric over the past five months and still haven't been paid a dime.=
-=20
-That is what we are worried about."=20
-Raudy estimated his group is operating at about 95 percent of capacity.=20
-After the temporary closure of several QFs contributed to rolling blackouts=
-=20
-around the state last month, the PUC ordered PG&E and SoCal Edison to begin=
-=20
-paying the generators for the energy purchased since March 27.=20
-But the order has done nothing to help the QFs recover the past debts. The=
-=20
-QFs are now in line in bankruptcy court with 30,000 creditors owed money by=
-=20
-PG&E, which expects its unpaid bills to rise to $5.5 billion by the end of=
-=20
-this month.=20
-If the QFs get desperate enough, they may decide to push SoCal Edison into =
-an=20
-involuntary bankruptcy case, Raudy said.=20
-PUC Commissioner Geoffrey Brown defended the alternative energy providers=
-=20
-during Thursday's hearing.=20
-"Any QFs that are not operating right now are doing so for financial reason=
-s,=20
-not to game the system," he said.=20
-California will need all the power that it can get from the QFs this summer=
-=20
-when rolling blackouts threaten to become a daily occurrence.=20
-Combined, the QFs account for about one-fourth of California's total power=
-=20
-capacity, according to the PUC.=20
-The QF output will become even more essential this summer because Californi=
-a=20
-won't be able to import as much electricity from the Pacific Northwest as i=
-t=20
-has in the past. A lack of rain has left the Pacific Northwest's=20
-hydroelectric supply at its second-lowest level ever, and it could diminish=
-=20
-to a record low if the recent drought continues.=20
-"We are not going to be able to look to the Pacific Northwest to meet our=
-=20
-needs," Wood said after reviewing a new report on the hydroelectricity=20
-supply.=20
-The looming blackouts and electricity price increases caused by California'=
-s=20
-energy crisis is exasperating businesses and households across the state.=
-=20
-Fearing the frustration could boil over into terrorism, the PUC Thursday=20
-installed metal detectors to screen everyone attending the agency's public=
-=20
-meetings.=20
-In other moves Thursday, the PUC tabled a scheduled vote on whether the=20
-regulators should become more involved in PG&E's bankruptcy case. The San=
-=20
-Francisco-based utility is challenging the PUC's authority in the case. The=
-=20
-PUC now expects to take up the matter at a May 3 meeting.=20
+1. I think that illiquidity discount represents double counting when combined 
+with 
+a project finance discount rate. Illiquidity discount, in my view,
+should be applied to financial options that trade in a market without 
+sufficient depth.
+One should apply a haircut if liquidating  a position takes a long time. The 
+approach used in valuation
+of the Turkish transaction is the same as approach used in valuation of 
+investments in physical
+assets, which are by definition illiquid. This illiquidity  is recognized 
+through other aspects
+of valuation technology used in RAROC. 
+
+If we apply an illiquidity correction in this case, we should be consistent 
+and use
+this approach  across the board for all project finance type cases (not that 
+I recommend this course of action).
+
+2. Valuation of an unheadgable options.
+
+Let's look at it from the position of a seller of the option.
+
+He cannot hedge a short call or put and Black-Scholes valuation becomes the 
+floor for
+the valuation: the seller has to be compensated for taking a price risk (as 
+opposed to taking a vol
+risk when he hedges). The issue of the compensation he will require becomes 
+fuzzy.
+The option really becomes an insurance type product and pricing depends on 
+two factors:
+
+1. risk preference
+2. existing portfolio positions
+
+Risk preference. Insurance companies typically require a payment that 
+consists of two parts:
+expected loss + unexpected loss. The latter is typically defined as 1 to 2 
+standard deviations.
+The number of  standard deviations depends on risk appetite and the ability 
+to absorb the loss.
+I admit that it is a bit fuzzy, but this is the way the world works. We 
+looked into insurance pricing at the
+request of Jere Overdyke. You can talk to Vasant Shanbhogue to find out more 
+about it.
+
+Existing portfolio positions. An additional contract may increase or decrease 
+the risk of the overall portfolio.
+I would expect the deal to provide some risk diversification, but it does not 
+look to me as a deal that reduces risk
+(given all our positions in this region).
+
+What are the practical implications? Pricing depends on risk appetite (the 
+utility function of a decision maker
+in technical jargon) and becomes to some degree arbitrary. 
+
+If we are short an option embedded in a deal and the option cannot be hedged,
+we should subtract from the value of the contract
+the value of the option (that is greater than the Black - Scholes value).
+If we don't price this option explicitly,
+the valuation of a contract will be based on a discount rate with a risk 
+premium.
+
+In the case of an option buyer, the situation is reversed. If he cannot 
+hedge, he should recognize the risk
+of losing the value of his investment and apply a discount to the value of 
+the option.
+How big is the discount? See the comments above. 
+
+In the special case, where hedging is possible and the Black-Scholes-Merton 
+paradigm applies, both values
+will become equal (ignoring transaction costs). The values of an option form 
+the point of view of 
+a seller and a buyer will converge.

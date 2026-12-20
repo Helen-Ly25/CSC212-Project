@@ -1,76 +1,85 @@
-Definition of Event of Default - References Section 17.  I believe this 
-should be Section 14.  This same reference to 17 is also made in other areas 
-of the contract, such as in Section 15 "Termination".  Also, please note that 
-under Section 15, some of the Event of Default Sections numbers do not exist 
-(ie. 11 and 12).  Please look into these sections in their entirety.  With 
-respect to this section, I would like to change the cure period from 30 days 
-to 3 days and of course in instances of bankruptcy, misrepresenation in the 
-Reps & Warr, etc., there should not a cure period.  
+Alert Posted: 10:20 PM Saturday, October 20, 2001: GOS Problems Resolved
+The technical support team resolved the problems in GOS.  Everything is operational.  We are sorry for any inconvenience this may have caused.  Thank you.
 
-With respect to credit.  In reading the contract it seems that the 
-counterparty is going to be a consortium of entities (MDEA, Yazoo & 
-Clarksdale).  Are each of the counterparties jointly and severally liable?  
-Answers to the this relationship structure will be necessary prior to 
-proposing credit terms for both the Master Gas and Master Power agmts.  If 
-this is the structure, we should probably look into getting legal opinions 
-regarding the cities' authority to enter into such obligations.  In addition, 
-do the city's have authority to enter into agreements for greater than 1 yr.  
-In my experience with other munis, they generally are, but only at the 
-Enterprise Fund level (Public Utility).  Perhaps we should confirm this.  To 
-the extent that MDEA (stand alone) is not 100% supported by the cities, we 
-will need financial statements on MDEA.
+	yes, increase it.
 
-Reagan - Please forward projected load schedule when completed.
+Hello Everyone,
 
-Ed Sacks
-x5-7712
+	Well, this week was no doubt a tough week for us all picking the winners. Approximately 10 of the NFL games were won by the underdogs this week. Many people missed the Pittsburgh/Tampa Bay game, also the Carolina/Washington game, Baltimore/Cleveland, New England/Indy game; Atlanta/New Orleans, Denver/San Diego and Green Bay/Minnesota game. Back on Thursday, Buffalo was only picked by one person over Jacksonville. In the college games, just about everyone missed the North Carolina/Clemson game, while the Wisconsin/Illinois and USC/Notre Dame games were missed by about half the people. 
 
-Contract comments are due to Kay Mann.  If you have not sent them to her, 
-please do so ASAP.  She is working to incorporate all comments this morning. 
-MDEA will be in town tommorrow and Thursday to discuss.
+	Through all that, Larry Campbell is the current leader with only 7 wrong, while George Phillips is the only other person still in contention with 8 wrong. Larry picked the Giants tonight with 39 total pts, while George picked the Eagles with 32 total points. Therefore, if the Giants win, Larry will win outright, if the Eagles win and there is 36 or more total pts, then Larry will also win. George will win with a Philly victory and 35 or fewer total points scored. There were 31 entries this week, therefore the prize is $62. 
 
-Thanks,
+	There is another Thursday night NFL game this week, therefore we will make this week's picks due Thursday afternoon. I did have a few requests for making each entry $3 this week, to increase the money you could win. Therefore, please email me back if you would like to see the entry fee at $3 instead of $2. If we get more than 20 people who would not mind a $1 increase in the entry fee for a bigger prize, then we will go with it. I do not want to go more than $3 for now. Therefore, if we can keep the 30-35 people each week, the prize will be closer to $100, instead of $60-70 dollars. This is not my idea to have some people give up more money, but just a suggestion I got from a few people. 
+Below are the number of games missed by each person this week. 
 
-Reagan
-5.3363
+										Andy
 
-We need the Assignment and Assumption and Bill of Sale signed.
+Larry Campbell		7
+George Phillips		8
+Carter Ellis		8
+Joe Brewer		9
+Daniel Muschar		9
+Andy Pace		9
+Rob Benson		10
+Valerie Ramsower	10
+Daniel Jenkins		10
+Ashish Mahajan		10
+Miguel Garcia		11
+Diana Allen		11
+Thomas Lowell		11
+Rick Broussard		11
+Gautam Gupta		11
+Kayne Coulter		11
+Robert Vargas		12
+Larry Jester		12
+Mike Grubbs		12
+Gerald Gilbert		12
+Bryce Schneider	12
+Todd DeCook		12
+Dean Laurent		12
+Joe Quenet		12
+Steve Pan		12
+Reagan Mathews	12
+Joe Step		13
+Jaime Gualy		13
+Joe Capasso		13
+Pat Hanse		14
+Ryan Williams		14
 
-Kay
-Kay Mann
-04/25/2001 04:52 PM
-Hi Catherine,
+				
 
-I don't remember who actually gives the notice, but in anticipation of the 
-funding of the escrow tomorrow, here are the docs.
+	please remove from distribution list.
 
-I understand there is also a two day notice.  I don't believe I've seen a 
-form for that one yet.
+Today FERC issued the following draft orders:
 
-Who should send this out tomorrow after we get the fed ref?
+NYISO TEP and Bid Cap (ER01-3001):  Commission granted NYISO's request to extend the currently effective $1000/MWh Bid Caps on certain NYISO adminstered markets, and to extend its Temporary Extraordinary Procedures for Correcting Market Design Flaws and Addressing Transitional Abnormalities, until the Northeastern RTO is operational.  The Commission ordered NYISO to narrow the scope of the TEP, and to file tariff sheets doing so within 30 days.  
 
-Thanks,
+NYISO proposed virtual bidding procedures (ER01-3009; ER01-3153):  Tariff changes to implement virtual bidding were approved.  The changes would allow market participants to bid non-physical generation and load into the day-ahead market and settle the bids in the real-time market.  Also accepted were NYISOs Market Mitigation Measures to address gaming or market power strategies that might emerge as a result of the virtual bidding.
 
-Kay
+NYISO - Cost responsibility for new interconnections.  (ER01-2967):  Tariff changes allocating cost responsibility for interconnection facilities.  The provisions allocate to developers 100% of the cost of facilities necessary to physically interconnect the project.  Additionally, developers are allocated the coswts for transmission system upgrades that would not have been made "but for" the interconnection, minus the cost of any facilities that the NYISO's regional plan dictates would have been necessary anyway for load growth and reliability purposes.  
 
-Your esteemed colleague suggested I send this to you for your review.
+ISO-NE - Interim Bid Caps (ER01-3086):  Commission approved extension of bid caps until the Northeastern RTO is operational.
 
-Kay
-Kay Mann
-04/19/2001 04:17 PM
-Here's the latest, not-yet-final-but-getting-better agreement.
+Calpine v. ISO-NE (EL01-124):  Commission granted complaint by Calpine and Mirant, finding that ISO-NE has amended Market Rule 5 to exclude external contracts from setting the energy clearing price, in violation of a Commission order.
 
-I may not have sent this to everyone who needs it, but I know Reagan will 
-take care of it.  Speaking of Reagan, he is generating exhibits.
+If you need further information, please let me know.
 
-Kay
+Susan Lindberg
+x30596
 
-I'm scheduled to be in a meeting tomorrow am, but I know this deal is in good 
-hands.  Page me if anything exciting happens.
+Title them anyway you want.
 
-I'm fine with the assignment agreement version PH sent out this afternoon.  
-I'm sure MK has the punctuation just right.
+Tram's:
 
-Kay
-Set forth below is the conference call dial in information for tomorrow 
-morning:
+Wasn't me
+spin spin
+barbie girl
+look at us now
+ecstasy
+silence-----delirium
+everything but the girl
+one and one-------speed it up
+fable
+put me in heaven with your touch-------dj penetrate
+one more time
+angel

@@ -1,79 +1,74 @@
-EOB Official Surprised By ISO Action
+Osman Sezgen@EES
+04/04/2001 04:33 PM
+Krishna,
 
-     The announcement of the ISO's expected filing came as a surprise to
-Gary Heath, executive director of the state's Electricity Oversight Board.
-Heath told Dow Jones Newswires he was aware of the filing and news
-conference.
+Here is my working paper on the issue. We actually applied the alternative 
+method
+(put value) to the calculation of premium for managing the "liquidation 
+value" curves.
 
-     "We're trying to find out what's behind this," Heath told Dow Jones
-Newswires. "We're not sure if they could do this without board approval. It
-came as a surprise."
+I am working with the desk to get a list of all the projects we have with 
+information about 
+the technology class, region, volume etc. Shortly we will be able to apply 
+these methodologies
+and test them.
 
-     Sources said the agency is holding the news conference in an attempt to
-eclipse imminent structural changes to the ISO expected to be proposed by
-the Federal Energy Regulatory Commission next month.
+Osman
 
-     FERC launched an investigation into California's troubled power market
-this past summer based on allegations that the market isn't workably
-competitive and participants manipulate the market. Energy officials have
-blamed the ISO for this summer's power woes.
+Vince J Kaminski
+04/05/2001 01:01 PM
+Martin,
 
-     -By Jason Leopold; Dow Jones Newswires; 323-658-3874;
-mailto:jason.leopold@dowjones.com
+Let me read it Friday. We run our papers by our PR
+department to review for any potential conflict with the company line.
+I shall fwd it to them.
 
-     (END) Dow Jones Newswires 20-10-00
+I think you should submit it as an Enron employee with a note
+that it was developed when you were at UT.
 
-     0307GMT
+Vince
 
-Michael E. Nix
-Michael E. Nix Consulting
-menix@gateway.net
-1545 18th St. NW #711
-Washington, DC  20036
-202.234.1086
-202.422.3565-cell
+My supervising professors from UT and I are finishing a paper (finally!) that 
+is based on work done for my PhD.  All of the research was done while I was a 
+grad student.  I have a couple of questions regarding submission of this 
+paper (to IEEE Transactions on Power Systems).
 
-but my preference is to have it done before 10 am PST---got to catch a flight 
-for houston.
+1.  Should I submit it with my affiliation as The University of Texas at 
+Austin or as Enron (ENA, Corp, etc)?
 
-	Lysa Akin@ECT
-	10/24/2000 04:36 PM
-		 
-How ugly is ugly?
+2.  What legal or other reviews/clearances would I need?
 
-Lysa,
-
-Anytime Wednesday is good for Jim for the conference call.
+A draft of the paper for your review is attached.
 
 Thanks,
-Marcia
-ALLISON NAVIN@ENRON
-10/24/2000 02:14 PM
-Cynthia is available Wednesday after 2 p.m. EDT; Thursday after 1 p.m. EDT; 
-and Friday in the morning until 12:00 p.m. and after 2 p.m. EDT.  Thanks.
+Martin
 
-	Lysa Akin@ECT
-	10/24/2000 04:32 PM
-		 
-Mary Hain has asked me to set a conference call to discuss the topic 
-referenced below.  Please advise ASAP your availability for a call on 
-Wednesday (25th), Thursday (26th)  or Friday (27th).
+Pinnamaneni Krishnarao
+04/05/2001 01:24 PM
+FYI.
 
-Can everyone help Tom respond within Congress to this message?  Tom, also be 
-forewarned that FERC intends to announce their "proposed remedies" on Nov 1 
-with about 15 days for response.  We need you guys to be ready for messaging 
-this politically.
+Tanya has been very helpful recently in helping us to understand the Enron 
+VAR modeling system.  So when I received this Henwood report yesterday, I 
+immediately thought that this was an opportunity to reciprocate.  (I have 
+been hoping to develop some software tools that I think you could use, but 
+... you know the drill.)  Although there should be no problem from Henwood's 
+standpoint with sharing this document with you, I would prefer that you not 
+pass it around outside of Research.
 
-Jim
+The PGE Generation & Engineering Services department paid for our one-year 
+subscription to Henwood's off-the-shelf market forecast.  They wanted a 
+broader perspective of the market, given their interest in building power 
+plants.  I was not surprised to see, however, that Henwood's 20-year price 
+forecast almost lies directly on top of the one that I prepare for PGE.  
+Henwood is slightly more bullish on gas prices and seems to be assuming 
+greater efficiencies of new generation.  The implied market heatrate, 
+however, effectively nets out much of the gas price assumption, and it 
+matches our own projections very well.
 
-	Tom Briggs
-	10/24/2000 12:32 PM
-		 
-It seem sthat the Cal Iso has lost its mind.  Cynthia and I have been trading 
-phone calls with Bilbray's staff to schedule a meeting.  In the event we can 
-get one, can I have help rebutting this stuff.  It seems that the England and 
-Wales Pool, which effectively compelled 100% bidding in the day ahead market 
-was still frought with gaming between the day ahead market and the within day 
-balancing market.  
-	Cynthia Sandherr
-	10/24/2000 10:32 AM
+Be sure to save this and open it outside Lotus Notes or whatever mail system 
+you have now.  It is rather large and could lock up your mail.
+
+Are you aware of any subscriptions or contracts that Enron has with Henwood?  
+Does London still use their model?  I will be attending a Henwood 
+presentation on this report tomorrow in Seattle.  Are you interested in what 
+I bring back?

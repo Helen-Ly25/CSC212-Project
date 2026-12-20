@@ -1,77 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>2</OMNICalendarEntryID>
-        <OMNICreatedDate>6/20/2000 7:41:23 AM</OMNICreatedDate>
-        <OMNIStartDateTime>07/04/2000 12:00:01 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>07/04/2000 11:59:01 PM</OMNIEndDateTime>
-        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNI$NoPurge>07/04/2000 11:59:01 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/04/2000 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>P0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/20/2000 07:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Enron Holiday</OMNISubject>
-        <OMNIStartDate>07/04/2000 12:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/20/2000 07:45:00 AM-06/20/2000 08:45:00 AM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/20/2000 07:41:36 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Gareth: My comments are generally directed toward the Schedule to the ISDA
+Master Agreement between the Trust and UBS. Please note that UBS is aware of
+is non-exclusive jurisdiction of the courts of NY state and the federal court
+attached to the original fax). The confirms are pretty straightforward.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>3</OMNICalendarEntryID>
-        <OMNICreatedDate>6/27/2000 8:47:49 PM</OMNICreatedDate>
-        <OMNIStartDateTime>07/07/2000 12:00:01 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>07/07/2000 11:59:01 PM</OMNIEndDateTime>
-        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNI$NoPurge>07/07/2000 11:59:01 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNICalendarDateTime>07/07/2000 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>P0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIDocAuthors=
->
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIFrom>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/27/2000 09:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Birthday Bash for Steph.</OMNISubject>
-        <OMNIStartDate>07/07/2000 12:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>06/27/2000 09:00:00 PM-06/27/2000 10:00:00 PM</OMNIT=
-imeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-        <OMNI$Revisions>06/27/2000 08:48:35 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+(1) Is the Trust an eligible swap participant?
+(2) The Schedule is missing some "standard" Enron type provisions (which
+were in the Swiss Bank master). These include:
+limitation of liability
+confidentiality
+setoff
+isn't the Trust an Enron affiliate? this could impact our approach.
+(3) Enron does not agree to the ISDA standard jurisdiction language (which
+the 12/9/97 master executed between Swiss Bank Corporation and ENA (as it was
+in Manhattan; waiver of all objections). Enron's preference is arbitration.
+With GC consent, we agree to other provisions (e.g., specifice courts, waiver
+of jury trial, so specific court and no waiver of objections, etc.). In the
+Swiss Bank master, we agreed to NY law, neither party waived any objections
+to venue/forum, and parties could sue anywhere.
+transactions, we need to consider the impact of caving on our usual terms.
+intends to use this agreement for future currency, rate, or other
+(4) Is this master to be limited to this transaction only? If the Trust
+Based on the list of executed master agreements that was provided to us
+
+Also, Rod Nelson in credit is currently reviewing Enron exposure to UBS.
+Call if you need anything else. Sara
+
+I spoke with Kevin Zemp this morning and he will e-mail docs to me for
+review. I'll keep you posted. Sara
+
+Susan: would you please contact this party to see if they have comments?
+Jennifer says they are ready to sign. We are having a guaranty problem and
+that's why this party has come up. Please let Souad know what the response
+Tuesday and Wednesday, returning Thursday, June 1st. I hope we can
+
+Marty: I'll call you after lunch. Thanks. Sara
+
+Marty_Oelmann@cargill.com
+05/26/2000 11:39 AM
+
+recently, many of our targeted industrial customers have not signed our
+forward the names of those customers to you so that we can get these
+gotten answers or voicemail recordings. I would like to speak to you
+to resolve the outstanding Set-off issue as soon as possible. I will
+be in the office for the rest of the day today but will be out next
+is. Thanks. Sara
+get together today.
+
+I look forward to hearing from you and I will keep trying as well.
+Regards,
+Marty Oelmann
+
+Jarrod: It's attached. Insert the fallback and it sounds like we delete the
+Credit etc.
+
+WHAT IS THIS ALL ABOUT? HAVE YOU SPOKEN WITH THIS GUY? Sara
+Tim McKone@ENRON
+05/26/2000 02:48 PM
+
+Hello my Esteemed Doctors,
+
+I am in Rodney Malcolm's Commercial Transaction Group focusing on selling
+energy outsourcing relationships to industrial consumers.
+What eventually happens to the Trust?
+Sara,
+master swap agreement.
+
+In preparation for our transacting with these customers, would you send me as
+soon as possible a copy of our Master Swap Agreement language, a copy of the
+more intermediate "Omnibus" Short form Swap agreement, and a copy of the one
+or two page confirmation agreement. I will forward to my group so that they
+can become more familiar with the language, and I will also accumulate the
+industrial customers that we are closest to closing deals. I will then
+I've been calling both your number and Kay Ellis' number and have not
+documents to the customers in advance of the deals.

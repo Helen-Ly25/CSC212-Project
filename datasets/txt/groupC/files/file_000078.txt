@@ -1,74 +1,79 @@
-Your kind words and well wishes have moved me.  Try not to be so verbose.
-BW
+To fulfill its obligations under AB 1x, DWR spent $7.6 billion through May
+2001. That money was originally loaned from the General Fund. In addition,
+the state obtained a short-term bank loan of $4.3 billion to help pay for
+ongoing electricity purchases. That short-term loan, the outstanding debt
+owed to the General Fund, and the difference between actual electricity
+costs and electricity rates paid to DWR will all be financed through a $12.5
+billion bond offering, which was authorized by SB 31x (Burton), Chapter 9,
+Statutes of 2001, and may take place as early as October. DWR has stated
+that the bond offering is contingent upon the CPUC taking a number of
+actions on August 23, 2001, one of which is to approve the DWR-constructed
+Rate Agreement (Agreement) between DWR and the CPUC.
 
-901 Brittany Drive
-Lewisville, TX
-75067
+The Agreement provides the irrevocable contractual and enforceable assurance
+that the CPUC will allow DWR's electricity power purchase costs to be
+recovered in a timely manner. Specifically, the Agreement:
 
-Bill Wells
+Creates a Rate Covenant where the CPUC acknowledges DWR's right to recover
+its self-determined revenue requirement as specified;
+Defines DWR's revenue requirement to include the repayment of the bonds, the
+cost of DWR's electricity procurement, including the long-term contracts,
+administrative, consulting and legal costs, and the cost of demand
+management programs;
+Requires the CPUC to establish rates to allow recovery of DWR's revenue
+requirement within 30 days or 90 days, as determined by DWR;
+Authorizes DWR to take the CPUC to court to enforcement its provisions.
+DWR has stated the Agreement is an essential element to obtaining the bond
+financing. J.P. Morgan, the senior managing underwriter for the DWR bonds,
+has similarly stated that without the Agreement, the bonds won't be viewed
+as investment grade quality, thereby jeopardizing the bond issuance.
+The Agreement is currently being considered by the CPUC. A number of
+parties, including small and large consumer groups who will be responsible
+for paying the rates, along with the investor-owned utilities, have
+commented on DWR's proposed Agreement and raised a number of concerns. The
+Treasurer has offered some suggested amendments to the Agreement to try and
+answer some of the concerns without impairing his ability to sell the bonds.
 
-Never be afraid to try something new.  Remember, amateurs built the ark.
-Professionals built the Titanic.
+Issues & Questions The Committee May Wish To Consider
 
-14343 Millstone Estates Ln.
-Cypress, TX  77429
+Must an Agreement be Signed?
 
-Late on October 25th, we received information about a nonspecific threat to the Enron Center.  We communicated with law enforcement officials who found the threat unsubstantiated and without merit.  Nonetheless we take all threats seriously and have increased the security presence at the Enron Center still further.  
+AB 1x permits the CPUC to enter into a rate agreement with DWR, but such an
+agreement is not required by the statute. Given the irrevocable nature of
+DWR's proposed Agreement, is it necessary for the CPUC to approve the
+agreement, or will some other, less binding agreement suffice? One alternate
+approach to the Agreement is SB 18xx (Burton), which provides a dedicated
+rate to pay for the bonds and specifies exactly what DWR may include as a
+part of its costs. SB 18xx passed the Senate 35-2 on July 20, 2001, and is
+pending at the Assembly desk.
 
-Once again, if you observe suspicious behavior, please call security at 3-6200.
+Public Review
 
- 
+DWR's revenue requirement, at least as it pertains to power purchase costs,
+bond repayment, and associated administrative costs, clearly isn't subject
+to CPUC review or adjustment pursuant to AB 1x. Rather than have an
+independent party like the CPUC review its efforts, AB 1x envisioned that
+public review and accountability would motivate DWR to do the best possible
+job to get the best value possible for ratepayers. However, the Agreement
+neither contemplates nor provides for public review, which has raised
+concerns from a number of parties about what costs beyond the cost of buying
+power DWR is attempting to pass along to ratepayers as a part of the
+Agreement.
 
-http://members.iglou.com/lyons/bitchGen.html
+Scope of Revenue Requirement
 
-Carole,
-Attached please find my proposal to sell AEP on behalf of SWEPCO winter swing gas at Duke-Carthage.  If you have any questions or concerns, please call.  Thanks.
+AB 1x specifically permits DWR to cover the cost of the bonds, power
+purchases, and associated administrative costs. The Agreement submitted by
+DWR to the CPUC for adoption allows DWR to recover much more than those
+costs, including the cost of demand management programs and legal,
+consulting, and technical services. By including such costs in the
+Agreement, these costs are subject to neither legislative nor public review.
+The demand management programs have historically been the purview of the
+CPUC. (The California Independent System Operator has attempted this year to
 
-Darron Giron
-713-853-9573
-
- 
-
-Carl,
-
-Although both dates will most likely work for me, I would prefer choice # 1:  Nov 13th in the morning.  Thanks.
-
-DG
-713-853-9573
-
-There are a growing number of things for us to discuss relative to gas
-supply for Pleasant Valley Station.  I would like to suggest the following
-dates to meet in Houston.
-
-Choice #1:	November 13, a morning meeting
-
-Choice #2:	Novemer 6, a morning meeting
-
-Please let me know (and reply all in your response) if one or both dates
-work.
-
-I will put together an agenda of the items for discussion.
-
-Transaction ID 610 Product ID 35729 did not book correctly.  It is a two leg deal.  The first leg is a GD index deal and the price component has the wrong book.  It has AB-PWR-ST-GD and should be FB-CENT2.  The second leg is a F4F deal and it put the wrong value in the price component and basis component.  Previous nights price settle should be in price and $.02 should be in basis.  The deal has $.02 in price and $.00 in basis.
-
-DG
-
-Darron and Brian	
-
-I pushed a few test deals for Canadian products through and need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.  Please let me know if you see any problems (indexes, books, pricing, etc.)  Don't worry about the deal highlighted in pink..I am working on getting this to bridge.
-
-Please reply by e-mail!!!
-
-Dawn
-
- << File: Canada Trans.XLS >> 
-
-I put Storey for all of Ruscitti's products.
-
-DG
-
-Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
-
-O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
-
-Thanks
+create and administer some of these programs with mixed success.) However,
+DWR has no background in demand management and no public process for
+considering and approving such programs. Given the lack of a public process
+and DWR's lack of expertise on demand management programs, is it appropriate
+to allow DWR to include the unknown costs of these programs in the
+Agreement?

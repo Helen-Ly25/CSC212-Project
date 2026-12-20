@@ -1,75 +1,74 @@
-"
-http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
-=(00-312)"
+I create a ton of bookout deals for New Power  and I always start with the 
+CPR report.
 
-Note: If you click on the above line and nothing happens, please copy
-the text between the quotes, open your internet browser,
-paste it into the web site address and press Return.
+Thanks.
 
-The 12 month restriction isn't coming from Legal, it's coming from Credit.  
-You need to contact Tom Moran.
+Nothing new to report.  I received an official copy of the inventory list 
+last night.  I will try to get it notorized and mailed back to the lawyer 
+today.
 
-	Kathy M Moore
-	09/07/2000 01:43 PM
-		 
-Customer would like to find out why his profile is set only at 12 months for 
-US Power.  He stated that he currently does OTC for longer periods and would 
-like to for EnronOnline also.  
+My question I guess is, what case?  What is the status?
 
-Glen Grayeb
-Sithe Power Marketing, L.P.
-212.351.0360
-ggrayeb@sithe.com
+dg
 
-Please advise and thanks for your help.
+We can sell the tractor anytime as far as I'm concerned.  We will have to
+pay some extra taxes but that's ok by me.  The lawyer said we may have to
+buy a replacement if we loose the case but she doesn't think we would
+loose.
 
-Kathy Moore
-EnronOnline
-713-853-4720
+The $10,000 scheduling fee is included and this demand charge is just for the 
+New Power Market Area.  We are still working on the East demand charges, they 
+are not correct.  I will probably add the East demand charges to a CGLF sales 
+deal.
 
-I checked the Corporate Database and it's not listed at all.  Maybe Brad 
-knows...
+Brenda H Fletcher
+12/13/2000 04:01 PM
+Is the $10,000/month scheduling fee part of the $1,193,725? Is the demand 
+charge for all of the reimbursements on all pipelines combined?
 
-	Larry Joe Hunter
-	09/07/2000 01:49 PM
-		 
-Do either of you know if this is a wholly owned Enron entity.  we currently 
-have three deals booked to RMT.
+BF
 
-Thanks,
-Joe
+Chris Germany
+12/13/2000 03:51 PM
+I added a demand charge of $1,193,725 to deal 523459 for Dec 2000.  I don't 
+think this should show up in the current month P&L, at least not from this 
+deal ticket.
 
-Per Credit, Charlie Hoang on the Confirm Desk needs an Enron Corp. guaranty 
-of the attached physical pulp & paper deal.  I told Credit that your group 
-handles physical P&P.
-	Charlie Hoang
-	09/07/2000 01:58 PM
-		 
-Tana, per my discussion with Paul Radous, I am
-supposed to provide you with some information.
-Counterparty has requested a Letter of Guarantee
-from the parent company of ENA for pulp purchase.
-Enclosed is the contract for this deal.  If you have 
-questions, please cal me.  Thank you.
+Let me know if there are any problems.
 
-Can you please send a copy of the executed master and any amendments thereto 
-to David Dupre on the Confirm Desk.  Thanks!
+This demand charge is for the Market East and for the $10,000/month 
+scheduling fee.  We are still working on the East demand charges for New 
+Power.
 
-(watch out, there are 2 David Dupres!)
+Found it.
+Chris Germany
+09/11/2000 07:23 AM
+I have Steve and Lisa on the internet at this web address
 
-Yes, to North America, Australia and Japan.
+http://www.cartogra.com/home/home.asp
 
-	Karen Lambert
-	09/07/2000 04:30 PM
-		
-Does this apply only to the North American contracts and weather trades for 
-which you are responsible?  
-Does the instruction below apply to Australia and Japan ISDA's?
+Enter the account name "trogg522" in the box on the bottom right.
 
-Per my conversations with Mark Taylor, we should continue to put any weather 
-trades done online under any relevant master agreement with the 
-counterparty.  Further, there is no prohibition against doing a trade online 
-with a counterparty when we do not have a master in place.  Any non-master 
-trades would go under the respective GTC.  It appears to be only a 
-coincidence that we are trading online only with counterparties we have 
-masters in place with.
+YES WE ARE!!
+
+are we still on for dinner?
+
+We should have some impact from the following deals 456630, 456638, and 
+414075.
+I increased the price on 414075.
+
+Chris Germany
+10/27/2000 03:32 PM
+Hey team.
+
+I just created deals 456630 (sale to New Power) and 456638 (buy from New 
+Power) at the pool.  This is to record the gas ENA is buying back from New 
+Power when there daily loads drop below the FOM numbers.  I'm using the 
+following FOM numbers
+
+1st-6th  51,762
+7th-26th  41,762  New Power sold back 10,000 dth day 7th-31st
+27th-31st 31,762 New Power sold Aquilla 10,000 dth 27th-31st
+
+Using these numbers, ENA is only buying back a total of 164,031dth through 
+the 25th.  Not as much as I thought.

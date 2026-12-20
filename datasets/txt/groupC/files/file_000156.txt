@@ -1,81 +1,75 @@
-HOTEL                 12APR HOLIDAY INN MOLINE AIRPORT
-                      13APR 6902 27TH STREET
-                            MOLINE, IL 61265
-                            UNITED STATES OF AMERICA
-                            TELEPHONE: 1-309 7628811
-                            FAX: 1-309 7623393
-                            CONFIRMATION: 68271128
-                            REFERENCE: TDBNGT
-                            SINGLE DOUBLE BED
-                            RATE: GRT USD 64.95 PER NIGHT
-                            GUARANTEE GIVEN
-                            RQST KING NONSMOKE
-           CANCEL HOTEL BY 6PM DAY OF ARRIVAL TO AVOID BILLING
+The last class + plus a few days (depending on when I have
+to submit the grades).
 
-NORTHWEST AIRLINES    14APR MOLINE         MINNEAPOLIS    1050A   1225P
-NW 2788    B          FRI   QUAD CITY      ST PAUL INTL
-           NON SMOKING                     TERMINAL M
-                                                          NON STOP
-                            RESERVATION CONFIRMED         1:35 DURATION
-                            FLIGHT OPERATED BY XJ MESABA AIRLINES
-                  AIRCRAFT: SAAB-FAIRCHILD 340
-                            NO SMOKING SEAT REQUESTED FOR TAYLOR/MARK E(I
-                 SEAT ASSIGNED AT AIRPORT CHECK-IN ONLY
+Vince
 
-NORTHWEST AIRLINES    14APR MINNEAPOLIS    HOUSTON        0235P   0526P
-NW 1811    B          FRI   ST PAUL INTL   G.BUSH INTERCO
-           NON SMOKING      TERMINAL M     TERMINAL B
-                                                          NON STOP
-                            RESERVATION CONFIRMED         2:51 DURATION
-                  AIRCRAFT: MC DONNELL DOUGLAS DC-9-30/40/50
-                            SEAT 16A NO SMOKING CONFIRMED TAYLOR/MARK E(I
-           **************************************************
-         YOUR TICKET REFLECTS A NEGOTIATED DISCOUNT FROM THE TAP
-             THE PUBLISHED FARE FOR THIS TICKET IS $1147.00
-           **************************************************
+Please respond to <nelsonb@rice.edu>
 
-MISCELLANEOUS         13JUN HOUSTON
-                      TUE   ** THANK YOU FOR USING THE TAP **
+Mr. Kaminski,
 
-RESERVATION NUMBER(S)   NW/747NCC
+I had an interview last Thusday in Dallas and could not attend class.  Did
+you set a project deadline?
 
-TAYLOR/MARK E(IDS5C0413R01157)
+Thanks,
+Brian Nelson
 
-CO  FREQUENT FLYER COSC471253
-NW  FREQUENT FLYER COSC471253
-TAFFY MILLIGAN 345-7373
-THIS IS THE PASSENGER RECEIPT FOR YOUR ELECTRONIC TICKET.
-PLEASE CHECK-IN WITH PHOTO IDENTIFICATION AND WITH
-EITHER (1) THIS RECEIPT OR (2) YOUR CONFIRMATION NUMBER.
-YOUR CONTINENTAL E-TKT CONFIRMATION NUMBER IS: JWDPX1
-YOUR NORTHWEST E-TKT CONFIRMATION NUMBER IS: 747NCC
+This is the list of projects for the members of the "quant" team.
+If you are working on different project, please, ignore this message.
 
-Just a heads up - Mark H. asked me to set up a day that he and I could come 
-to your office to discuss the legal issues surrounding electronic 
-confirmations of transactions generally but in particular those done over 
-EnronOnline.  I'll check with his assistant and get a couple of potential 
-dates.
+Please, develop in a spreadsheet solutions/examples for the following:
 
-Hey Marc! - We're in town this weekend - let us know if you plan something.
+1. Black-Scholes formula
+2. Black's formula
+3. Develop a spreadsheet to simulate price trajectory using:
+     a. GBM
+     b. GBM + jump (Formula 2.16 in the book, Figure 2.7)
+     c. Mean reversion + jump (Formula 2.17, Figure 2.8)
+4. Schwartz Single Factor Model (Formula 6.12)
+5. Develop models corresponding to the Figures 7.1, 7.3, 7.5, 7.6, 7.8
 
-G & I were discussing having a Sunday afternoon cocktail party next Sunday
-(Palm Sunday, April 16).  Considering it is kind of last minute, and it is
-Palm Sunday weekend, we wanted to take a quick poll:
+Vince
 
-Question:
-If we planned a gathering between 2pm-5pm on Sunday would you be able to
-attend.
+Stinson Gibner
+12/18/2000 04:28 PM
+John,
 
-Thanks for your help.
+Attached are updated results of Zimin's model assuming each trade is on a 
+total notional of 30,000 bbls.   Note that I have re-scaled the results to be 
+in $MM.
 
-MRC
+--Stinson
 
-Mario -
+Open-Close prices Continuous Prices
 
-We have conducted our initial legal due diligence for the EnronOnline launch 
-in Japan.  The advice we have received is that to the extent the agreements 
-are enforceable under the law chosen (e.g. New York for the PA and ETA) they 
-should be enforceable in Japan as well.  Local counsel is aware of our 
-business and has not identified any other legal pitfalls.  We have not looked 
-into the registration of domain names in Japan.  Please let me know if this 
-is required.
+Shirley,
+
+Is this an upgrade for Maureen?
+
+Vince
+Vince, I have your new PC.  I will get with you when I'm done to schedule a 
+delivery time.  I will need your network and notes password to test your apps.
+
+Thanks,
+
+Felix
+
+Test message
+
+Vincent Kaminski
+Managing Director - Research
+Enron Corp.
+1400 Smith Street
+Room EB1962
+Houston, TX 77002-7361
+
+Phone: (713) 853 3848
+Fax  :  (713) 646 2503
+E-mail: vkamins@enron.com
+
+I am asking Molly Magee, our HR rep,  to set up an interview for Iris Mack
+with, depending on your availability between Christmas and New Year.
+
+ Iris was interviewed by a number of my associates for a position
+with the Research Group and my objective is to introduce her to a number
+of Enron  units that she may eventually support. I shall appreciate your 
+comments.

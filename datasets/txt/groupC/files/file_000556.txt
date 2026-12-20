@@ -1,75 +1,74 @@
-Dale Neuner on 12/15/99 01:48:29 PM
-Index:  Gas Daily WAHA
-Abbreviation: Waha
-Sort Code: 3530
+?
 
-The Index for a calendar day shall be the average of the Common High and 
-Common Low prices published for such calendar day under the heading "Daily 
-Price Survey" in the Permian Basin Area: Tex intras, Waha area section of Gas 
-Daily, or if a calendar day is not a Business Day then the price for such 
-calendar day will be the average of the Common High and Common Low prices 
-published on the next succeeding Business Day.
+I hope you will consider joining us. If you=01,d like more information abou=
+t=20
+PSERC, you can find it on the web at www.pserc.wisc.edu. We=01,ll also be=
+=20
+sending you some information.
 
-Should the word "area" after "Waha" be capitalized?
-On some Gas Daily products we are switching to the Gas Daily posted average - 
-is this one of those?  Bob Bowen has been looking into this also.
+?
 
-Same "calendar day" comment on the Gas Daily index.  "Succeeding" should have 
-two c's.
+By the way, you might be interested in an internet seminar we=01,re running=
+=20
+tomorrow. The information is given below. It=01,s free except for the cost =
+of=20
+learning how to use NetMeeting if you=01,ve not already been using it.
 
-On the Nymex index, what are we taking the "unweighed average" of?  This 
-isn't clear to me.  Should "la" towards the end be capitalized?
+?
 
-Dale Neuner on 12/15/99 03:42:28 PM
-Please approve or offer comments:
+Please do not hesitate to contact me if you have any questions.
 
-David Forster
-12/15/99 02:19 PM
-Change the spelling of Louisiana.
+?
 
-Dale Neuner on 12/15/99 08:02:09 PM
+Regards,
 
-Can you please check on this?  I thought we had wire-transferred the money to 
-Sullvian & Cromwell.
-CERRATOC@sullcrom.com on 12/17/99 11:41:07 AM
-I checked our records and the Enron/On-line invoice was not paid.
+?
 
-This e-mail is sent by a law firm and contains information
-that may be privileged and confidential. If you are not the
-intended recipient, please delete the e-mail and notify us
-immediately.
+Dennis Ray
 
-Looks good to me!
+Executive Director
 
-Dale Neuner on 12/17/99 10:11:50 AM
-See attached; please revert.
+608-265-3808
 
-Same "calendar day" comment on the Gas Daily index. FIXED. "Succeeding" 
-should have two c's.FIXED.
+?
 
-On the Nymex index, what are we taking the "unweighed average" of?  This 
-isn't clear to me. ME EITHER - FIXED. 
+?
 
- Should "la" towards the end be capitalized? YES; FIXED.
+PSerc Internet Seminar
 
-Dale Neuner on 12/15/99 03:42:28 PM
-Please approve or offer comments:
+November 7, 2000
 
-David Forster
-12/15/99 02:19 PM
-Change the spelling of Louisiana.
+?
 
-Dale Neuner on 12/15/99 08:02:09 PM
+Time 1.10-2.00 PM Central Time (connection can be checked at 1.00)
 
-Here is a draft letter to the Exchange requesting permission to effect the 
-Seagull transfer.  
+?
 
-Green
+Efficient Available Transfer Capability Analysis using Linear Methods
 
-Dale Neuner on 12/17/99 09:49:14 AM
-Mine are in BLUE; please revert.
+Jamie Weber
 
-My comments are marked below in red.
+PowerWorld Corporation
 
-Dale Neuner on 12/15/99 03:35:59 PM
-Please approve or offer comments:
+2004 S. Wright St, Suite 102, Urbana, IL? 61801
+
+weber@powerworld.com
+
+?
+
+Abstract
+
+?
+
+While the concept of ATC has been around for decades, the desire to
+
+calculate its value on a large scale is new.? Organizations responsible for
+
+the reliable operation of the transmission system are given the task of
+
+determining ATC values on a daily basis.? ATC calculations typically includ=
+e
+
+a large number of contingencies as well as multiple transfer directions and
+
+multiple system conditions.? This presents a labor-intensive task for those

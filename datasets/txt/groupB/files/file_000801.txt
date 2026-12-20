@@ -1,74 +1,80 @@
-Attached are the form Oil and Gas Confirms for the Andex transaction .  
-Please take a look and I'll then circulate revised draft to the larger group 
-next week.  Obviously need details in schedules etc.  (We anticipate closing 
-1st of June).
-  
+Wendi:
+It would help if in whatever you send to her today that Enron preserves its 
+right to call for margin in the future pursuant to the terms of the agreement
+ taht we have with them and that by cancelling the margin call we in no way 
+waive our right to make future calls.
+Carol
 
-Connie Castillo
-Legal Department
-Enron Global Markets
-713-345-7891
-
-Brian:
-
-I had an opportunity to review your draft letter.  My thoughts are as follows:
-
- 1.  I am not sure that I would limit yourself to discussions on the price 
-alone.  I might make some reference to discussing potential commercial
-      resolutions to avoid the reopener.
-
- 2.  You make a reference in the letter to "GSA".  I do not think that is 
-defined anywhere else and probably needs to be.
-
-Other than that, I am fine with the letter.  I will leave it to Richard to 
-finalize this with you.
-
-Thanks, Jeff
-      
-       
-
-	Brian Redmond
-	11/07/2000 03:07 AM
-		
-Richard:
-
-Please review/revise the attached and resend to Lillian Carrol and myself.  I 
-am in Boston (Tues) returning Wed, but Lillian can sign for me.
-
-Thanks,
-Brian
-
-Jim:
-
-I agree.  However, it probably would make some sense to have EWS legal look 
-at any particularly complex pricing structures that may be passed by the EWS 
-desk.
-
-Jeff
-
-	James E Keller@EES
-	05/21/2001 07:03 PM
+	Wendi LeBrocq@ENRON
+	06/16/2000 11:19 AM
 		 
-We  have not discussed EWS involvement in Term Sheets.  I would think 
-contract review would be enough (do you really want mor things to review?),  
-but will defer to your judgement.
+Carol:
 
- Jim
+I called Ferrellgas for Margin yesterday, 6/15, for COB 6/14.  However, 
+today's MTM is under the threshold, thus no longer resulting in the need for 
+Margin.  I spoke with Erin Hamilton at Ferrellgas and she requested 
+confirmation, using today's MTM, that the previous Margin call should be 
+cancelled.  Should there be any specific language used in a cancellation 
+confirmation about reserving the right to call for Margin in the future, even 
+though we will cancel the Margin call for COB 6/14?  Please let me know your 
+thoughts.
 
-	Enron Energy Services
-	
+Thank you,
 
-Would ENA need to review at the term sheet stage?
-	Enron Energy Services
-	
+Wendi LeBrocq
+x33835
 
-I am reviewing the below term sheet tonight and we are discussing internally 
-tomorrow at 8:00 am with a view to turning to customer by noon. I will review 
-the commodity portion to see if I have questions for you.  Do you want 
-someone in commodity to take a look as well?
-	Enron Energy Services
-	
+Susan and Susan:
+Could one of you send out a notice concerning the following and update lotus 
+notes:
 
-Deborah,
+1. Oneok Gas Marketing Company has changed its name to Oneok Energy Marketing 
+and Trading Company, II ("Oneok II").
 
-Here is the Lilly Term Sheet which we used as our starting point:
+2. K N Marketing, L.P. is now known as Oneok Energy Marketing and Trading 
+Company, L.P. ("Oneok LP") 
+
+We have Masters with both of these entities.
+
+I have sent to Oneok a Transfer and Termination Agreement where the following 
+will occur once it becomes effective:
+
+1. Onoek II will assign all of its trades and its rights under its Master to 
+Oneok LP.
+
+2. The Oneok LP Master will be terminated and all trades will be under the 
+Oneok II Master.
+
+In summary, once this becomes effective, all trades will be done with Oneok 
+LP under the Oneok II Master that was assigned to it.  Credit Support comes 
+from the parent Onoek Inc.
+
+Enclosed is a draft of the Agreement.
+
+Carol
+
+Ed:
+Here is a comparison of our form to Clement's.  We need to use our form as it 
+ties more closely into the swap agreements that we use.  Legal will dela with 
+Clement if this is a problem but I suspect that it won't be.  His form, I 
+suspect, is more suited for credit agreements and the like.  I am alos 
+attaching our form which we distributed today for both the Enron Guaranty and 
+the Counterparty Guaranty.
+Carol
+
+Tanya:
+Thank you for suggesting the group that we talked to today.  They all seemed 
+to be at the same level and hopefully got something out of what we said 
+today.  I mentioned to them that you have all of the latest LC and Guaranty 
+forms and that you would be sending those around to them.  I will work on the 
+form of confidentiality agreement and send that to you next week.  Before I 
+go on maternity leave, I will send down to you a binder with hard copies of 
+all of our forms, along with the User's Guides to the ISDA and CSA.  We are 
+still putting the finishing touches on the ISDA and CSA Schedules.
+
+Could you also mention/remind the group that now Samantha Boyd's name should 
+be added to all credit worksheets and Tana'a name taken off and that all day 
+to day matters should be handled through the 2 Susan's and Samantha, as Tana 
+is off the day to day stuff and working primarily on special projects?  
+Thanks.
+Carol

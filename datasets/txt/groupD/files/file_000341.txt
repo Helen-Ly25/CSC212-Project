@@ -1,76 +1,74 @@
-I will be in Port Aranasas Friday morning.  I should be back in Houston by
-2:00 PM and I will have my cell phone turned on for the trip home.  I don't
-have voicemail on my cell phone.  But, if anything should happen, you could
-leave me a voicemail at home and I will check it once every hour after 1:00
-PM on Friday.
+Richard --  Has Credit done a review for AAA yet?  We will need their input before we can evaluate the form.
 
-Places to Eat North of 1960
-Landry's Seafood House (yuk)
-Tortuga's (mexican not as good as Guadalajara)
-Guadalajara - good mexican food
-Olive Garden
-Carrabba's
-Macaroni Grill
-TGI Friday's
-Chili's
+American Airlines forwarded this to us. Please check it out and return it to Geraldine Lim at AA (geraldine.lim@aa.com). Thanks very much.  
 
-Any misspellings were done on purpose.  I will be coming back Friday with
-lots of fish!!!!!!!!
+Rich,
 
-Before I forget here  is my cell phone number 303-667-3495.  I hope it
-works there.  Do you  still have one?  I will pick up my luggage and be at
-the passenger  pick-up.  If you have a cell phone I can call you whether it
-is my cell  phone or from a pay phone.
+Attached is the preliminary draft of the ISDA agreement.  Please look over it with your legal and send us your comments or proposed revisions.
 
-See you  Friday!
+Thanks,
+Geraldine
 
-Mary Germany,  Manager
-Accounts Payable
-Payroll
-Accounting Support
-(303) 713-2151
-fax (303) 846-2151
-email - mgermany@ch2m.com
+Do we need to do a review of American Airlines credit? They sent their ISDA schedule to us and I sent it to legal - Mark Taylor is asking where we stand. I'm attaching the schedule - please let Mark and I know about credit status. Thanks,
 
-His new number is 713-345-6868
-
-Pager number 877-498-5497
-Cell number   713-557-1572
-
-I will be in Port Aranasas Friday morning.  I should be back in Houston by 2:00 PM and I will have my cell phone turned on for the trip home.  I don't have voicemail on my cell phone.  But, if anything should happen, you could leave me a voicemail at home and I will check it once every hour after 1:00 PM on Friday.
-
-Places to Eat North of 1960
-Landry's Seafood House (yuk)
-Tortuga's (mexican not as good as Guadalajara)
-Guadalajara - good mexican food
-Olive Garden
-Carrabba's
-Macaroni Grill
-TGI Friday's
-Chili's
-
-Any misspellings were done on purpose.  I will be coming back Friday with lots of fish!!!!!!!!
-
-Before I forget here  is my cell phone number 303-667-3495.  I hope it works there.  Do you  still have one?  I will pick up my luggage and be at the passenger  pick-up.  If you have a cell phone I can call you whether it is my cell  phone or from a pay phone.  
- 
-See you  Friday!
-
-Mary Germany,  Manager 
-Accounts Payable 
-Payroll 
-Accounting Support 
-(303) 713-2151 
-fax (303) 846-2151 
-email - mgermany@ch2m.com 
  
 
-Outlook Migration Team@ENRON
-04/30/2001 02:44 PM
-Current Notes User:=20
+Rich Friedman
+Enron Global Markets LLC
+richard.friedman@enron.com
+713-853-5137
 
-To ensure that you experience a successful migration from Notes to Outlook,=
- it is necessary to gather individual user information prior to your date o=
-f migration.  Please take a few minutes to completely fill out the followin=
-g survey.  When you finish, simply click on the 'Reply' button then hit 'Se=
-nd'  Your survey will automatically be sent to the Outlook 2000 Migration M=
-ailbox.
+Geraldine,
+
+Attached is a preliminary draft of Schedule to ISDA Master for Enron.  I have assumed that we would be trading only fuels with them and have drafted the ISDA accordingly.
+
+Tim Skipworth
+
+We have had discussions involving Tom Moran in credit, but I don't know if they have done a formal review. The initiative with AA came through Sarah-joy Hunter in the businesss development group, through soem cross corporate initiatives. AA would not allow us to bid on business because we are not an 'A' rated company, but given some of the other issues they felt they would allow us to come in. Tom said they are BBB-, so I know he has done some preliminary work. I'll bounce it off him and get you an answer asap.
+
+Richard --  Has Credit done a review for AAA yet?  We will need their input before we can evaluate the form.
+
+American Airlines forwarded this to us. Please check it out and return it to Geraldine Lim at AA (geraldine.lim@aa.com). Thanks very much.  
+
+Rich,
+
+Attached is the preliminary draft of the ISDA agreement.  Please look over it with your legal and send us your comments or proposed revisions.
+
+Thanks,
+Geraldine
+
+I'm in London today and tomorrow but plan to be in the office in Houston on Thursday.  Since it'll be my first day back after being out for over a week, it would probably be best to book some time to make sure you get me.  But if that doesn't work, try and stop by anyway.
+I wanted to let you know that I am going to be in Houston next week for a derivatives course on Tuesday and Wednesday.  My flight doesn't leave until 1 pm on Thursday, so I thought I would come in and wander around the office Thursday morning before I leave.
+
+Greg Johnston
+Senior Counsel
+Enron Canada Corp.
+phone: 403-974-6745
+greg.johnston@enron.com
+
+Holly - Please print these out for me.  I need to mark them up and send back to Kal.
+
+Mark,
+
+Attached are screen shots of the help files associated with the enhanced limit order functionality:
+
+ 
+     
+
+Regards,
+Erica
+x3-5159
+
+Are we sending drafts by e-mail?  I can imagine we probably are.  If so, let's run a test by sending a real draft to one of us internally to open and see if there is a metadata problem.
+
+I note that our forms are replete with form comments re preparation.
+
+Cordially,
+Mary Cook
+
+Create Limit Order 
+Clicking Submit in the Create Limit Order panel creates an order that will remain in the EnronOnline system until the order is either filled at your specified price or expires after a specified time limit. If, during that time, the price you entered falls between the Enron's  Bid and Offer posted on EnronOnline, then EnronOnline [m1] will change [m2] its price to show a new market with a tighter spread that reflects your limit order the price at which you are willing to trade with us*.
+
+You can cancel an existing limit order at any time before it is filled by highlighting the order in the Today's Orders screen and clicking Cancel.
+
+*Multiple limit orders for the same price will be prioritized by the time of submission. Only limit orders that are between EnronOnline's Bid and Offer prices will create a new EnronOnline market on the Quotes screen.

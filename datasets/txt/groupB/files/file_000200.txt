@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>192</OMNICalendarEntryID>
-        <OMNICreatedDate>8/19/1999 1:39:14 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/18/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/18/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/18/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/18/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/18/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/18/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/18/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/18/1999 11:00:00 AM-08/18/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pete Serrano EPE</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Good luck and congratulations,
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>193</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:31 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/18/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/18/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/18/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/18/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/18/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/18/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/18/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/18/1999 11:00:00 AM-08/18/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pete Serrano EPE</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Julie  :-)
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>194</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:10 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>08/18/1999 11:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>08/18/1999 11:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>08/18/1999 11:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>08/18/1999 11:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>08/18/1999 11:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>08/18/1999 12:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>08/18/1999 12:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>08/18/1999 11:00:00 AM-08/18/1999 12:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Pete Serrano EPE</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Sherry,
+
+Thanks.
+
+Vince
+
+Sherry J Graham
+01/11/2000 08:49 AM
+Congratulations on your promotion to Managing Director!  It's great that your 
+hard work and dedication to Enron have been recognized.  
+
+Sherry
+
+Rick,
+
+I have just looked at the memo regarding promotions.
+Congratulations - well deserved.
+
+Vince
+
+Kevin,
+
+Thanks for taking good care of us.
+
+Vince
+
+Kevin G Moore
+01/11/2000 07:16 AM
+On yesterday I spoke with our plant caretaker for the
+19th floor.
+She made mention to me that she was going to bring 
+more plants for our department therefore , requesting
+from facilities will not be necessary.
+
+She will replace the old plants with new fresh plants.
+
+                                                Thanks
+                                             Kevin Moore
+
+Let's see what happens......
+
+Doug,
+
+Thanks.
+
+Vince
+
+Doug Leach
+01/11/2000 07:32 AM
+Vince,
+
+Congrats on your promotion to MD.
+
+Doug
+
+Richard,
+
+Thanks a lot.
+
+Vince
+
+Richard Shapiro@EES
+01/11/2000 07:37 AM
+Congratulations- well deserved.
+
+Kevin,
+
+Let's plan for a celebration next week, Thursday. I shall talk to you about 
+it.
+
+Vince

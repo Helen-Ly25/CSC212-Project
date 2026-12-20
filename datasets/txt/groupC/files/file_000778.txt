@@ -1,75 +1,76 @@
-State reveals details of power purchases=20
-Report shows last-minute energy buys in first three months of 2001.=20
-July 10, 2001=20
-By JENNIFER COLEMAN
-The Associated Press=20
-SACRAMENTO On three days in May, California's daily power allowance topped=
-=20
-$100 million, according to a report released by state power traders.=20
-The California Department of Water Resources released the report Monday,=20
-along with 1,770 pages of documents that also detailed the last- minute pow=
-er=20
-purchases the state made on the spot market in the first three months of th=
-e=20
-year.=20
-The report details the department's electricity spending since Jan. 17, whe=
-n=20
-the state took over electricity purchases for Pacific Gas & Electric Co., S=
-an=20
-Diego Gas & Electric Co., and Southern California Edison.=20
-The utilities had amassed billions in debts and were no longer creditworthy=
-=20
-enough to purchase power. Since then, the state has spent nearly $8 billion=
-=20
-to keep the lights on.=20
-The state's daily spending peaked May 10 at $102.4 million. The=20
-second-highest daily total was May 23, when the state spent $101.8 million.=
-=20
-But since May, spot-market prices have dropped, due in part to moderate=20
-weather, lower natural gas prices, increased conservation that lowered dema=
-nd=20
-and because of increased scrutiny by lawmakers and investigators into=20
-possible price manipulation. Gov. Gray Davis has said long-term contracts=
-=20
-also drove the price down.=20
-"It does look like some of the spot-market prices have gone down, but it=20
-looks like it's primarily due to natural gas prices," said Jamie Fisfis,=20
-spokesman for Assembly Republicans.=20
-The slight reduction in spot-market prices "underscores questions about the=
-=20
-strategy of locking us into long-term contracts, if natural gas prices=20
-continue to drop," Fisfis said.=20
-Most of the long-term contracts run for 10 years, with one lasting for 20=
-=20
-years.=20
-Davis already has released details of the state's long-term power contracts=
-=20
-after losing a court battle with Republican legislators and several news=20
-organizations.=20
-But Davis wanted to delay the release of the spot-market buys and short-ter=
-m=20
-contracts until now to keep the state's buying strategy secret.According to=
-=20
-the state, Atlanta-based Mirant Corp. got $1.24 billion as of May 31 for=20
-spot-market purchases.=20
-Canadian Powerex, the marketing arm of BC Hydro, has been paid $1.05 billio=
-n.=20
-The newly released short-term contracts also show that on March 19-20, when=
-=20
-the state had rolling blackouts, the state paid above-average prices in its=
-=20
-largest short-term contracts.=20
-For example, Mirant sold the state 650 megawatt-hours at off-peak usage tim=
-es=20
-on March 20 for $345 a megawatt-hour, more than $70 above the average price=
-=20
-of $272.96.=20
+A debit-spread is profitable if the value of the position exceeds
+the initial cost of the spread when the play is closed. However,
+because we track plays based on the current cost/value, potential
+gains may not be reflected until both positions are closed.
 
-Tuesday, July 10, 2001=20
+DEBIT STRADDLES
+***************
+Stock   Pick     Last     Position   Debit  Value   G/L    Status
 
-Ghost of Bob Citron roaming halls of capitol=20
-Gray Davis is following footsteps of former O.C. treasurer into fiscal chao=
-s
+JMED   $35.19   $34.25   MAR35C/35P  $5.62  $4.62  ($1.00)  Open
+NXTL   $29.68   $30.63     MAY30C    $0.00  $2.12   $2.12  Closed
 
-JOHN M.W. MOORLACH=20
-Mr. Moorlach is the Orange County treasurer-tax collector.=20
+A debit-straddle is profitable when the value of the position
+exceeds the initial cost of the spread.
+
+NEW PLAYS
+*********
+MRK - Merck Company Inc.  $139.00     *** Earnings Slam ***
+
+Merck is the #1 drugmaker in the US and is tied for first in the
+world with Glaxo Wellcome in prescription drugs. They develop
+products for both humans and animals; almost two-fifths of its
+sales come from treating ailments associated with American eating
+habits, (high cholesterol, hypertension, and heart failure). In
+addition, Merck has the top-selling US drugs for hypertension
+as well as newer, promising drugs for AIDS treatment, male balding
+and migraine headaches. Also under development is a new arthritis
+drug.
+
+The drug developer fell $7.31 on Friday after it said it will stop
+testing its MK-869 drug for use as an antidepressant. The company
+hoped to develop the drug, which it will still test as a treatment
+for nausea in cancer patients, as a hedge against the impending
+loss of 4 major patents in 2001. The split run (2/16/98, 2-1) may
+have some effect but the SOR date is Monday (after the close) and
+we see this one falling short of the sold strike in mid-February.
+
+PLAY (conservative/credit spread):
+
+BUY  CALL FEB-160 MRK-BL OI=3366 A=$1.25
+SELL CALL FEB-155 MRK-BK OI=3539 B=$1.93
+NET CREDIT TARGET=$0.81 ROI=19%
+
+PLAY (bearish momentum only):
+
+BUY  PUT FEB-150 MRK-NJ OI=885  A=$8.50
+SELL PUT FEB-145 MRK-NI OI=1686 B=$6.00
+NET DEBIT TARGET=$2.38 ROI(max)=110%
+
+Chart = http://quote.yahoo.com/q?s=MRK&d=3m
+*****
+
+EMC - EMC Corp.  $98.50     *** Technical/Disparity Play ***
+
+EMC Corp. and its subsidiaries design, manufacture, market and
+support a wide range of storage-related hardware, software and
+service products for the open systems, mainframe and network
+attached information storage and retrieval system market. The
+company is the #1 maker of many of these components. EMC markets
+its memory products under the name Symmetrix. Other products let
+users manage remote data and share information across networks of
+different computers. EMC continues to broaden its product line,
+strengthen alliances, and expand its global presence to create
+more platform-independent systems.
+
+We just like the chart and the small disparity for a (relatively)
+free-money play.
+
+PLAY (conservative/credit spread):
+
+BUY  PUT FEB-75 EMC-NO OI=502  A=$1.12
+SELL PUT FEB-80 EMC-NP OI=1157 B=$1.50
+NET CREDIT TARGET=$0.50 ROI=11%
+
+Chart = http://quote.yahoo.com/q?s=EMC&d=3m
+*****

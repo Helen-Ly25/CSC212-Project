@@ -1,75 +1,77 @@
-Sheila
+Each party will be deemed to represent to the other party on the date
+     on which it enters into a Transaction that (absent a written agreement
+     between the parties that expressly imposes affirmative obligations to
+     the contrary for that Transaction):
 
-Stephanie:
+     (i)   Non-Reliance.  It is acting for its own account, and it has made
+     its own independent decisions to enter into that Transaction and as to
+     whether that Transaction is appropriate or proper for it based upon
+     its own judgment and upon advice from such advisers as it has deemed
+     necessary.  It is not relying on any communication (written or oral)
+     of the other party as investment advice or as a recommendation to
+     enter into that Transaction; it being understood that information and
+     explanations related to the terms and conditions of a Transaction
+     shall not be considered investment advice or a recommendation to enter
+     into that Transaction.  No communication (written  or oral) received
+     from the other party shall be deemed to be an assurance or guarantee
+     as to the expected results of that Transaction.
 
-Scroll all the way down to Sheila's original message for contact person and the two Enron companies being guaranteed.  You will need to verify with London that ECTRIC has a futures agreement with Carr (maybe you can get a copy of it for our records).  Can you prepare a draft guaranty and ask Tanya for a cap.  Thanks.  Sara
+     (ii)  Assessment and Understanding.  It is capable of assessing the
+     merits of and understanding (on its own behalf or through independent
+     professional advice), and understands and accepts, the terms,
+     conditions and risks of that Transaction.  It is also capable of
+     assuming, and, assumes, the risks of that Transaction.
 
-Pls see me original e-mail below.
-sg
+     (iii)  Status of Parties.  The other party is not acting as a
+     fiduciary for or an adviser to it in respect of that Transaction.
 
-I assume the parties are  ENA and ECTRIC with Carr Futures, Inc. I do not have any information about this though nor do I have a contact.  Sheila can you provide this information to Sara?
+     8. Part 5(c).  Please explain your reasoning for this request.  We
+     prefer to retain the intent of the ISDA and, therefore, feel it should
+     be deleted.
 
-Tanya:  Just let us know the parties and guaranty cap.  I am not familiary with any Carr arrangements other than the ENA futures agreement.  Also, do you have a contact at Carr?
+     9. Part 5(f).  Please add the following to this clause:
+     Additionally, any such recordings may be submitted in evidence to any
+     court or in any proceedings for the purpose of establishing any
+     matters pertinent to the Agreement.
 
-Thanks.  Sara
+     10.Part 5(g).  Please use the following ISDA-recommended clause in place
+     of yours:
+     Set-off.   The following shall be added as Section 6(f):
 
-No objections
+     "Any amount (the "Early Termination Amount") payable to one party (the
+     Payee) by the other party (the Payer) under Section 6(e), in
+     circumstances where there is a Defaulting Party or one Affected Party
+     in the case where a Termination Event under Section 5(b)(iv) has
+     occurred, will, at the option of the party ('X') other than the
+     Defaulting Party or the Affected Party (and without prior notice to the
+     Defaulting Party or the Affected Party) be reduced and set-off against
+     any amount(s) (the 'Other Agreement Amount') payable (whether at such
+     time or in the future or upon the occurrence of a contingency) by the
+     Payee to the Payer (irrespective of the currency, place of payment or
+     booking office of the obligation) under any other agreement(s) between
+     the Payee and the Payer or instrument(s) or undertaking(s) issued or
+     executed by one party to, or in favor of, the other party (and the
+     Other Agreement Amount will be discharged promptly and in all respects
+     to the extent it is so set-off).  X will give notice to the other party
+     of any set-off effective under this Section 6(f).
 
-Are there any objections to issuing the gty? We just did the same thing last week for FIMAT Issuing seems the simplest rather than having to stop trading, although traditionally we have not issued corp gtys.  Please advise.
+     For this purpose, either the Early Termination Amount or the Other
+     Agreement Amount (or the relevant portion of such amounts) may be
+     converted by the Non-defaulting Party into the currency in which the
+     other is denominated at the rate of exchange at which such party would
+     be able, acting in a reasonable manner, in good faith, to purchase the
+     relevant amount of such currency.
 
-Tanya
+     If an obligation is unascertained, X may in good faith estimate that
+     obligation and set-off in respect of the estimate, subject to the
+     relevant party accounting to the other when the obligation is
+     ascertained.
 
-Tanya,
-I spoke with Gary this morning and he said that we could stop trading with them.  I said that others do trade with Carr.  He suggested then that the energy guys can proceed if they wish to continue trading with Carr.
+     Nothing in this Section 6(f) shall be effective to create a charge or
+     other security interest.  This Section 6(f) shall be without prejudice
+     and in addition to any right of set-off, combination of accounts, lien
+     or other right to which any party is at any time otherwise).
 
-Rick Farina, 312-441-4420, called me with Larry Anderson and Patty Chambers.
-
-How do you want to proceed?
-
-Sheila
-
-Nora:
-
-Per our conversation, please let me know what you can about existing board resolution or bylaws.  We are trying to change the signature card for the Enron Corp. Morgan Stanley account to eliminate Fastow and Glisan and replace with others.  The request originally went to Sheila Glover from Tim DeSpain.
-
-Thanks.  Sara
-
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
-
-Spoke with David Mitchell.  He would like, if at all possible,  a "short list" of major issues with respect to the Master Netting Agreement to better prepare for the meeting.  An email of topics/questions will be sufficient.  
-
-Sara Shackleton
-Enron Wholesale Services
-1400 Smith Street, EB3801a
-Houston, TX  77002
-Ph:  (713) 853-5620
-Fax: (713) 646-3490
-
-Sheila:  I've contacted Rick Farina.  Sara
-
-Sara and Tanya,
-Rick Farina, 312-441-4420, called this morning and left a voice mail.  He requested that I call him back because he wanted to clarify their stance.  
-
-It is probably more for one of you to speak to him rather than myself.
-
-Please advise if one of you will give him a call this afternoon.
-Thanks. Sheila
-
-Sheila,
-Do you know who in London works on futures/brokerage agreements?  I'm trying to find out if ECTRIC has an agreement with Carr.
-
-Stephanie:
-
-Scroll all the way down to Sheila's original message for contact person and the two Enron companies being guaranteed.  You will need to verify with London that ECTRIC has a futures agreement with Carr (maybe you can get a copy of it for our records).  Can you prepare a draft guaranty and ask Tanya for a cap.  Thanks.  Sara
-
-Pls see me original e-mail below.
-sg
-
-I assume the parties are  ENA and ECTRIC with Carr Futures, Inc. I do not have any information about this though nor do I have a contact.  Sheila can you provide this information to Sara?
-
-Tanya:  Just let us know the parties and guaranty cap.  I am not familiary with any Carr arrangements other than the ENA futures agreement.  Also, do you have a contact at Carr?
+     11.Part 6.  Please delete this Section.  We have found it to be more
+     common market practice to retain the intent of the 1993 Commodity
+     Derivatives Definitions without modification.

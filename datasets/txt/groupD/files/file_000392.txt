@@ -1,84 +1,75 @@
-Vince
+Lorraine Lindberg
+03/21/2000 04:22 PM
+I cannot attend due to a previously scheduled lunch meeting with Conoco.
 
-Hi Grant and Vince,
+SUSAN SCOTT
+03/21/2000 10:43 AM
+Sent by: Janet Cones
+  
 
-What do you think of the Journal of Derivatives?  Would you recommend a
-subscription?  If not, which publication would you suggest?
+We have a meeting scheduled Thursday, March 23 from 11:00 a.m. until 1:00 
+p.m. in 4194 regarding Order 637 issues related to imbalances.  It is not 
+mandatory for everyone in TW Commercial to attend, but let me know ASAP if 
+you will be attending so I can order lunch.  
 
 Thanks,
-Michael
 
-I recently received a brochure for the Journal of Derivatives.  This 
-quarterly publication is put out by Institutional Investor, Inc. and the 
-International Association of Financial Engineers.  It claims to provide the 
-latest in both theory and application of derivative instruments.  PGE does 
-not currently subscribe to this publication.  Do you think that your 
-respective departments could benefit from the subscription?  The cost is 
-$200/yr. and would be split by the number of departments (if any) interested.
+Janet - ext. 31540
 
-Let Patrick or myself know if you are interested.
+The Commercial Group asked several weeks ago whether they can enter into 
+discount letters applicable to daily firm for as long as one year.  The 
+standard wording of the discount letter applicable to daily firm is such that 
+the discount is effective for as many one-day terms as the FTS-1 agreement 
+renews, but not beyond a specified date.  Typically TW enters into these 
+discount letters for a term of one month.  The marketers say that they were 
+once told that they could not make such a discount applicable for longer than 
+a 3-month term.   I see no basis for this limitation.  The term of the FTS-1 
+agreement is one day, renewable from day to day.  The discount is only 
+applicable for so long as the FTS-1 agreement renews.  If the FTS-1 agreement 
+does not renew, the discount is no longer applicable.  The basis for the 
+shipper's transportation rights is the FTS-1 agreement.  We are not 
+guaranteeing a shipper "daily" firm for longer than a one-day term.  The 
+discount letter merely states that, for so long as the FTS-1 agreement 
+renews, a particular discount applies, up to a certain cutoff date.
+Does this make sense?  I realize you are swamped, but I need to get Steve an 
+answer so that the marketers know what is acceptable.  Drew and I have 
+discussed this and he is on board. Thanks.
 
-Thanks
-Jay T.
+Jeff, here it is.  Take a look and if you have any questions, I'll be 
+prepared to address them promptly so you can send this off.
 
-Zimin,
+FYi
+Colleen Raker
+03/22/2000 04:44 PM
+The attached electronic version of Section 5.4 integrates the changes noted 
+by underline on the hard copy I left in your office the other day.  I took 
+this opportunity to also divide Section 5.4 into 2 subparagraphs for 
+clarity's sake.  I also inserted a new  sentence at the end of subparagraph A 
+which was suggested by Enron Risk Management at a meeting I had with them 
+yesterday.  I will be adding this insert in the standard Limitation of 
+Liabilitysection in the GPG O&M forms of agreement.  Please replace the 
+currect section 5.4 in the Calpine O&M with the attached.
 
-I have a copy of the article.
-I agree with you. The model is
-essentially the same (in intentions).
+Gerald -- here are a couple of suggested wording changes (should appear in 
+blue)
 
-I shall distributed the copy of the paper
-to the trades here. It explains  
-well the logic behind the model and it's
-an independent source.
+ 1.  FERC was made aware of the Compression Services arrangement with ECS (at 
+ 2.  There is no basis in FERC Regs or the NGA for FERC to impose any type of 
+penalty or discontinue the Compression Service's due to TW's operation of 
+Kachina without the Operational Control Agreement.  No regs or law address 
+this situation.  Again this is tempered by the fact that FERC was made aware 
+of the arrangement and didn't ask any questions and the O&M agreement is in 
+place to accomplish control for TW.
 
-Vince
+ 3.  I also faxed you a copy of Section 19(c) of the NGA which indicates that 
+the petition for rehearing does not effect the status of the certificate.  
+Construction is moving ahead and the anticipated start date is May 1.  
 
-Zimin Lu
-05/30/2000 10:44 AM
-Vince, 
+I will forward the filing TW made wrt to the Operational Control Agreement as 
+soon as I recieve it.  Let me know if you have any further questions (713) 
+853-3512. 
 
-I got the article.  I can make a copy for you when I get back.
-The article is pretty much for marketing purpose.   My reading
-from that paper is as follows:
-
-1. solve optimal exercise bounday using stocastic DP;
-2. runing price trajectory to tracking storage level to give average storage 
-cycling;
-
-Our model addresses the same issues,  althrough maybe the implementation is
-not quite the same. 
-
-I will fax to you if I can find the article here.
-
-Regards,
-
-Zimin
-
-Vince J Kaminski
-05/30/2000 09:56 AM
-Zimin,
-
-There was an interesting article on gas storage modeling
-by people from Camminus in the March issue
-of Energy and Power Risk Management.
-Please, see if you can get this article.
-
-Vince
-
-Zimin Lu
-05/30/2000 04:59 AM
-Vince and Stinson,
-
-I am in the London office this week. Things are quite nice here.  My host 
-Anjam arranged a full itinerary for me.
-Tuesday is reserved for Anjam to talk about various subjects including 
-inflation modeling, power vol curve,
-mean reverting price & vol model, and I will talk about the spot and 
-multi-factor models, XLL. Wednesday, I
-will concentrate on the gas storage model with  Natasha Danilochkina. 
-Thursday and Friday I will talk to 
-Haakan Olafsson, Mark Jones, Anjam, and Natasha about UK gas forward curve 
-simulation, gas swing model,
-and implementation issues of UK virtural storage model.   I will give you a 
-full report when I get back.
+Gerald Nemec@ECT
+03/23/2000 11:47 AM
+Susan, Attached is the text I am forwarding to the investors.  Please let me 
+know if you have any comments.  Thanks for your help.

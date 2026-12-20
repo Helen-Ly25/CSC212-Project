@@ -1,75 +1,74 @@
-Thanks.  Looks like I'm going nonetheless---things I can do up there.
+http://172.24.5.129:90/sp/doc/project/analysis/meterdataanalysis.html
 
-	Joseph Alamo
-	07/31/2001 03:28 PM
-		 
-I take it you are no longer going to Portland? I need to cancel your tickets 
-then. Would you let me know?
-Thanks,
-Joseph
-Dear All,
+...and reply with any corrections, additions and feedback--I will incorporate them into the document.
 
-As a result of the recent volume of activity in Washington DC, with mediation 
-proceedings, refund discussions and the need for key members of our team that 
-need to attend these meetings, it has been decided to re-schedule the meeting 
-of the Western Government Affairs group to Wednesday, September 12, in 
-Portland, 10AM-5PM.
+Pat Priest has told us that if we could get a WIP in by today regarding the daily download of meter data from MV-90, CSC might be able to turn something around to us by next week. Who is in charge of this process? Who gives the go-ahead?
 
-For those of you who had planned on attending, I am sorry to cause you this 
-inconvenience.  Hopefully for those of you who wanted to attend, but 
-couldn't, this will offer you the opportunity to participate on September 12.
+--John
 
-Due to the volatility of policy related issues in our region, I would expect 
-there may be some modifications to our current agenda below.  As these 
-changes occur I will communicate this information to you.
-
-Any questions or concerns, please contact me.
-
-Kind Regards,
-
-Dave
+FYI
+ClickAtHome@ENRON
+04/18/2001 01:41 PM
+Sent by:	Clickathome@ENRON
+We are looking at adding this but as it is confidential information, we have to obtain permission.  Turnaround time on the clickathome mailbox is within a few hours but no more than 24 hours.  Thanks.  
 
    
 
-Below is a draft agenda for our planned meeting on Wednesday August 1 in 
-Portland Oregon from 10-5.  Tim Belden will be joining us from11:30-1PM 
-(thanks Debra) and the agenda is taking Tim's time into account.  We will be 
-meeting in the Mt. Hood Room, a working lunch will be provided (thanks 
-Lysa).  
+Does "People Finder" currently exist as an option in this web sit? If not, could we get that added as an option in the very near future.
 
-If you would like to modify the agenda, please send your edits to me.
+	ps. What kind of turnaround time should I expect on a response from the support group when I send an issue in?
 
-10:00   Meeting called to order - Brief Introductions - All
-10:10   Overview of Western Government Affairs Priorities (Jim or designee?)
-11:00   What are the short-term needs of our Western Commerical Staff? (Alan?
-)
-11:30   Brief Overview of July 12 Rulings and discussion of the potential 
-impacts on the West (Ray/Christi/Sarah? and Group)
-12:30   RTO/ISO Status Update (in alphabetical order)
-  CAISO   (Sue)
-  DSTAR   (Dave)
-  RTO West  (Steve)
-2:00 RTO Strategy discussion "How we move forward and how we should leverage 
-the recent FERC July 12 rulings"     (Group/Jim?)
-3:30 Meetings, RTO's and WSCC - Ranking and Coverage coordination (Group)
-4:30 Northwest OASIS "Enhancements" - Solicitation of Trader Comments (Dave)  
-(Note, Alan, can you please ask Diana,   Sean and Bill Williams III to see if 
-they can schedule time to attend?)
+<Embedded StdOleLink>
 
-While developing this agenda from everyone's input I was thinking that NERC 
-is beginning to assert more and more influence (good or bad) on the entire 
-industry.  I would like to know if our group feels it would be useful to 
-invite either Charles Yeung or Andy Rodriquez to our meeting to overview NERC 
-activities and or Electronic Scheduling?
+Keoni,
+	Please get this answered ASAP. This is holding up a mission critical deadline for our group that we can not afford to miss. Your help is very much appreciated.
 
-Also, if Steve Hall has any legal or contract issues he'd like to discuss 
-during our meeting I'll be happy to add time for that.
+					Chris
 
-Again, as noted above this is a draft and as you can see I have 
-un-democratically nominated (suggested) folks for leading various 
-discussions.  Any comments or confirmations of commitment to lead an agenda 
-item would be greatly appreciated.  Thanks for everyone's input.
+Caroline Emmert
+04/18/2001 04:05 PM
+Caroline Emmert
+04/18/2001 03:56 PM
+Keoni,
 
-Kind Regards,
+We are, still, struggling to fully understand the Instructed/Uninstructed Energy data (IE), specifically the two columns that report Uninstructed Deviation and Uninstructed Energy.
 
-Dave
+The volumetric totals in one of these two columns is supposed to match the volume in the Settlement Detail file for Charge Type 407.  However, I have discovered a couple of (annoying) things in September:
+
+In comparing the two columns within the table - 
+For LocationTypes L and C, there is no volumetric difference between the two columns.
+
+For LocationType G, there is a volumetric difference of 153.15 (more in the Deviation column than in the Energy column)
+
+In comparing IE to the Settlement Statement data - 
+When I use the volumes in the Uninstructed Energy column for all LocationTypes, I have a volumetric difference of 10.52 (less in the IE data).
+However, when I use the Uninst Energy column for L and C, and the Deviation column for G, I then have a volumetric difference of 142.63 (less in the Settlement Statement Detail data).
+
+My question is two- or several-fold:
+
+What causes the volumes in the two columns to be different for the G type?  I could find no discernable value to make it change anywhere in the data.
+Which column has the values that the ISO uses in determining the total net position for EPMI?
+Why don't the two sets of volumes match (IE to Settlement)?
+
+I really need to understand this, as we are required to tie all of our customer's volumes back to the Settlement Statement file, and, again, when the backup file doesn't match or is inconsistent, that makes our goals that much harder to achieve.
+
+Caroline
+
+It still does not work. Please forward this issue on to Elizabeth and have her take a look at it. If she needs to contact me I can be reached at 503-464-8219.
+
+										Chris
+
+ClickAtHome@ENRON
+04/18/2001 02:56 PM
+Sent by:	Clickathome@ENRON
+Please try again.  It this happens again, please contact Elizabeth B. at X36176.  Thanks.
+
+   
+
+Any updates on this item?
+
+When I go into the publication area to add magazines nothing happens. I added 
+Megawatt Daily and Electric Power Daily and then hit the finished button, at this point 
+nothing happens.
+
+<Embedded StdOleLink>

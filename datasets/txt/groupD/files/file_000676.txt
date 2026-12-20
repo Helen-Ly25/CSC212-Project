@@ -1,77 +1,75 @@
-To approve this expense report, click on the following link for Concur 
-Expense.
-http://xms.enron.com
+We do not understand what is going on in the back office.  Is it that they are too disconnected from our daily operations to understand how integral their accurracy is to our business?  Is there too much turnover? How are they trained?  Who is in charge of the "backoffice"?  There seems to be a different manager for every step of the process.. who co-ordinates all their efforts?  Does anyone care?  Ok.. I'll stop.. For our part, we have Michelle coming up to NY for a week in December (we wanted this to happen as soon as she started but did not work for her).
 
-I think it would be a good idea to get together.  I would include Eric Thode 
-as he has been living through the PR battles on a daily basis.
+We have to stop this before we lose clients (which we will).  
 
-James D Steffes
-05/30/2001 08:31 PM
-Steve --
+All the problems are being caused by the following:
 
-In a discussion today with Mike, Kelly, etc., it was apparent that the Public 
-Affairs team viewed the Bahamas LNG transaction quite cautiously.  Given the 
-recent issues power plant development has had in Florida (big political 
-fights that are going the wrong way), I was wondering if it made sense to 
-bring together a meeting of all of Public Affairs and the deal team to 
-analyze the implications of our development plans.  My primary worry is that 
-P/L under water could have severe ecological implications that are not being 
-internalized into the transaction.
+1. Our inability to generate an accurate position report for our clients.  This has already cost us money this year. Our clients do 10 trades a day.. they are constantly in and out of positions.. it is imperative that we get these right.  As well, this report is our ONLY check to make sure deals are entered and entered correctly into the system.
 
-I would like to try and arrange a meeting to (1) ensure Public Affairs 
-coordination and (2) understand the deal impacts better. 
+There are hundreds of books at Enron.  We have postions on with dozens of them.  We currenttly do not have an automated mechanism to pull deals from every book in one shot.  We have to select books one by one.. this method will always result in books being ommmitted given our deal flow.
 
-Please advise if I'm worrying for no good reason.
+Michelle is in charge of this process.  We need a IT person on this yesterday.  Michelle is spending most of her day verifying the validity of the report she generates.  Robyn, Russell, and I check it everyday.. there are always mistakes.
 
-Jim
+2. There is a breakdown in the backoffice functions after Michelle collects the tickets we write and verbally confirms them.  There is no check after they have been imput.  There are ALWAYS imput errors.  Michelle needs to check every deal after its entered into the system going forward.  
 
-calendar
-Linda Robertson
-06/07/2001 02:55 PM
-We have confirmed a meeting for you with Senator Feinstein.  In addition, we 
-are presently trying to schedule you with Senators Lieberman, Landrieu, 
-Hagel, Domenici, Johnson, and Cantwell.   You will be here at a very 
-important time.  
+We also have NO set procedures for the bookings of deals.  We have no idea where our job ends and the book admin's starts.. for non standard deals like gas dailies and swaptions we need to know the exact process from start to finish.
 
-In addition, Ken Lay is slated to be in New York on June 15.  We are trying 
-to get appointments for him with Senator Schumer and Rep. Rangel.  If we are 
-unsuccessful in lining up anything for him in NY, we have "penciled in" Ken 
-on Chairman Bingaman's calendar for 10:30 am that day, here in DC.  Ken is in 
-NY Thursday night for an award, and I understand is planning to be in NY 
-Friday night, but his calendar at present is clear during the day.  If we 
-don't get the Schumer appointment in NY, I will being asking you to see if 
-Ken is willing to make a quick trip during the day on Friday to DC to see 
-Bingaman and, if we can get him, Leader Daschle.  I think it would be worth a 
-quick trip from NY and will still allow him to be in NY that night.  
+2a. Confirms are sent immediately after deals are entered.. what if deals are imput incorrectly? the confirm goes out anyway resulting in mass confusion at the client.  Going forward, confirms need to be delayed until we can confirm that everything about the deal is correct.
 
-See attached.  Looks fairly minor:  a 7500 dollar "contribution" to the US 
-Treasury to settle up for our failure to seek license transfer authorization 
-from the FCC for PGE's telecommunications licenses when we merged in 1997.
-FYI should you get any media questions re this matter.
-Here is the proposed consent decree I mentioned in my voice message.
+2b. Invoicing.. there have been dozens of occassions where the amounts we are invoicing do not match the deals done.. 
 
-I am forwarding the draft Consent Decree prepared by the FCC. Please review
-and forward your comments to us. I am going to be out of town starting on
-Friday  and will be gone through the following week. If you need me my
-secretary can find me. Leah Medway (202-639-6723)is up to speed on this
-issue and can help facilitate its resolution with the FCC. Best regards, Bob
-Mazer
-          ++++++CONFIDENTIALITY NOTICE+++++
-The information in this email may be confidential and/or privileged.  This
-email is intended to be reviewed by only the individual or organization
-named above.  If you are not the intended recipient or an authorized
-representative of the intended recipient, you are hereby notified that any
-review, dissemination or copying of this email and its attachments, if any,
-or the information contained herein is prohibited.  If you have received
-this email in error, please immediately notify the sender by return email
-and delete this email from your system.  Thank You
+3. EOL- We are pushing hard to get counterparties on here.. we have signed Renaissance up (a 10B program fund) but I shudder to see how EOL will fair at these tasks.  
 
- - Enron Consent Decree.1.doc
+4. Credit- All of our clients are margined.  If deals are in the system incorrectly, the wrong MTM goes to the client.. another mis-match.  We work closely with credit since we need to collect initial margin from some clients.. this amount changes daily- we need someone who can get on the phone with clients and explain these numbers through.. again, we are doing this now.
 
-The e-copy.
-Richard Shapiro
-05/17/2001 04:34 PM
-As we discussed....... as much flesh as we can put on this by midday 
-tommorrow would be quite helpful. I would think there are significant 
-aggregation opportunities available to us once this is implemented. Let me 
-know what else you need from me. Thanks.
+ 
+
+ 
+
+ 
+
+ 
+
+Sorry,sorry, sorry. 
+Havent had internet access at home for past 5 weeks.  Much easier to write these at home as when I'm done trading I don't want to look at my computer.  
+For november, very neutral.  Cash is impressive.  Agree shutins, switching, and some weather are making market look more like equilibrium.  Think with cash/futures at 20 cents, x/z looks crazy.  As soon as z becomes prompt, the fear factor/risk premium of it will decrease and the whole winter will come off.  Like your h/j trade.  Hard to see it really being worth 9 cents at settlement.  Been buying a lot of y/y cantango as I think next summer will be a piece but longer term gas story still very real and customers know it.  Wouldnt be surprised to see 2/3 go to 50+.  I think x has some room to go up, but not a lot.  Dont want to play the market from the long side as been burned before trying to get long a market that is still in a downtrend.  Seems like the curve will just keep rolling down with each expiry.  All the winter months might settle 2.25.  As such, the best thing to be short is jan.  
+
+well the mkts changed a bit since this writing. im more neturalish now i
+guess. suprised about the cash strongth. and i guess it doesnt mattr CUZ YOU
+DONT ANSWER YOUR EMAILS ANYWAY.
+regards
+>  -----Original Message-----
+
+LOSER
+
+stl -14  200
+
+stl det over 49.5 200
+
+what's brian's last name?
+
+is that with or without two snoozes?
+
+and get up at 5:07 a.m.?
+
+wanna get sauced after work?
+
+bad mormon brian
+
+which brian?
+
+what's brian's last name?
+
+Johnny:
+I'll get Mark Findsen to call you.  Can you have at least 1 trader interview him as well.
+Thanks,
+John
+
+I'll set it up as orig.
+
+Johnny, can you set this up?
+
+Not so impressed with David goldman.  For a guy who has worked in derivatives for 10 years, couldnt answer some simple questions.  Very poor financial derivatives knowledge even though he worked at CRT for a long time and a Lyonnais for a while.  The only value I see in him is that he worked at BP for a while and might have some knowledge as to how they work.  
+
+Savita:
+Any chance we can introduce limit orders to spreads?

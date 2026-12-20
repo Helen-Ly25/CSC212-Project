@@ -1,77 +1,74 @@
-okay, enough rambling. obviously, i have nothing to say.
+Does this mean that we have 10 utilities that are approved to trade?  What 
+are we doing with the other 30-40?
+We have not decided "to prevent any regulated utility from completing any 
+financial transactions" online.  If we have already satisfactorily concluded 
+the necessary due diligence with respect to a particular utility, they will 
+be approved.  It is only with respect to those utilities which have not yet 
+been researched that we are withholding approval.  The due diligence required 
+involves asking the utility for certain information concerning their 
+organization and regulatory situation, hiring local counsel in the relevant 
+state and having research done into the laws and regulations in place there 
+and into any public utility commission orders respecting the particular 
+utility in question, and on occasion requesting an opinion letter from the 
+utility's counsel.  We usually begin that process only when a trader believes 
+there is a likelihood of a sufficient volume of trading with the utility to 
+justify the time and expense.  FYI, the due diligence process has in the past 
+revealed circumstances which prevented the utility from trading derivatives 
+or required actions to authorize such trading which had not been taken.
 
-take care,
-jordan
+A recent count showed about 10 executed master agreements and another 30 to 
+40 in one stage or another of the due diligence/negotiation process.
 
-Did you already settle this with Les? It looks like the deal is only flowing 
-M-S, on peak hours. Let me know.
+Louise Kitchen
+10/06/99 02:46 PM
+On Friday we will be receiving the remaining customer list from credit, due 
+to the timescales I am asking for turnaround on the customer matrix and 
+master agreement review by the end of play Tuesday 12th October.
 
-Thanks,
-Kate
+Any problems with this please notify me immediately as we are now running up 
+against very tight deadlines in terms of getting all of the information in 
+the system for the launch schedule.
 
-   
-	
-	
+Thanks
 
-This deal is in as flowing every day, hours 7 -22, including Sundays.  Is 
-this correct?
+Louise
 
-Thanks!
+Mark,
+On another note we are requesting a review of the blanket decision which has 
+been made to prevent any regulated utility from completing any financial 
+transactions, if we are not prepared to do the due diligence on which ones 
+can transact and which ones can not - is this our responsibility or theirs?  
+ie their decision whether to trade or not.
+Louise
 
-Bob -
-Val was looking into this deal, but now that she's gone I wonder if you could 
-help me with it. It's a swap that was done on 10/18/99 between LTWM and EES. 
-It's an off-peak deal for 0.2 mw at a price of $23.00 and settlement index of 
-PX SP-15. There are five legs that each run for one year - Cal'05 through 
-Cal'09. 
+We are getting very excited about the BVI.  It's hard to believe it's only 5 
+weeks away.  I try to think about it whenever the stock market gets me 
+depressed (which is happening with altogether too much frequency these 
+days).  I see you guys got hit with a triple whammy today.  Oh well, can you 
+say "buying opportunity"?
 
-I understand you've been working on making the switch from PX to Dow Jones 
-indices. Do you know anything about this deal and whether or not its index 
-needs to be changed? Please let Melissa or me know.
+I'm coming to NYC for a conference in a couple of weeks - any chance you guys 
+are free for dinner on Sunday the 31st?  We also need to talk about $ 
+sometime soon since I made the final payment on the boat a couple of weeks 
+ago.  Have you made your hotel arrangements (we still have a room reserved 
+for you for the night of the 20th which you won't need if you've made other 
+arrangements - and we can always get you a room there for the last night if 
+you want)?   And there's still the beverage list (you did get my fax, didn't 
+you?).  
 
-Thanks,
-Kate
-Melissa Ann Murphy
-03/13/2001 08:29 AM
-Have you had a chance to look into this?
+T. sends regards.  Hope you're well and not letting the market roller-coaster 
+get you down (my mantra is "think long term, think long term, think long 
+term").
 
-Thanks,
-Melissa
-Melissa Ann Murphy
-03/08/2001 04:58 PM
-Hello, I noticed that deal # 253768 is an index deal with EES that has not 
-been changed from the CAL PX to the Dow Jones index.  Could you ask Valerie 
-or Bob Badeer if this deal should be changed?  I was going to send them a 
-revised confirm.
+Mark
 
-Thanks!
-Melissa
+Today's simulation has been postponed to next Wednesday.  Unfortunately, they 
+have not yet opened the system to the entire web - you have to be on the 
+Enron intranet to get access.  If you want to see it badly enough, I might be 
+able to arrange something for you in our NY office (midtown) otherwise I'll 
+let you know when they roll it out onto the web.
 
-Yes, that's fine if you bring the discrepancies by later. Or I can swing by 
-your desk to get them. I think I know why Mark is confused about the price. 
-At the beginning of this month we started running into situations where we 
-had to purchase from EES in addition to selling to them - which is all we had 
-been doing to cover their load before. We determined, however, that when EPMI 
-buys from EES, the price should be $5 less than our fixed price average for 
-the day. (When EPMI sells to EES, the price is $5 more than the fixed price 
-average.) In this way, we're still making our profit from the coverage of 
-their load. Either the correct price is not reflected in the spreadsheet we 
-sent them, or we purchased at the wrong price - we were working the kinks out 
-right at the beginning of March, so it makes sense that they'd have questions 
-regarding that time frame.
+Mark
 
-Also, I've already talked with Daniel Kang at EES to work out some 
-discrepancies with him. He asked about volumes at the beginning of March, but 
-didn't seem to have a question about price, so I'm wondering if everyone over 
-there is communicating with each other. Please let me know what I can do to 
-resolve this - and feel free to send Mark my way when he has questions. 
-
-Kate
-
-Virginia Thompson
-03/13/2001 09:11 AM
-Dear Kate, 
-
-Just a heads-up that I sent this to Bill,  so he may be asking you what the 
-problems have been with EES.
-Could I bring by the discrepancies a bit later?
+As far as I know, this is the policy for all online trading.  Did I miss 
+something?

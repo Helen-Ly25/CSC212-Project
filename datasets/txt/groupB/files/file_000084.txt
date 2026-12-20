@@ -1,74 +1,89 @@
-Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended=20
-exclusively for the individual or entity to which it is addressed.  This=20
-communication may contain information that is proprietary, privileged or=20
-confidential or otherwise legally exempt from disclosure.  If you are not t=
-he=20
-named addressee, you are not authorized to read, print, retain, copy or=20
-disseminate this message or any part of it.  If you have received this=20
-message in error, please notify the sender immediately by e-mail and delete=
-=20
-all copies of the message.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-fyi.  I haven't checked yet.
-	
-	
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Take a look at the redlined changes.  SCOTT
-
-Scott:
-
-Please review and provide me with your comments/proposed changes.  If this
-form is acceptable, please have it signed by an appropriate representative
-of NRG Development Co., Inc. and fax to me at (713) 646-3037.  I will then
-forward you two signed originals for NRG's execution.
-
-If you have any questions or wish to discuss, please contact me at (713)
-853-5406.  I will be out of the office next week but can be reached by cell
-phone at (713) 412-4612.  Please leave a voice message on my cell phone and
-I will respond as soon as possible.
-
-Best wishes for a safe and happy holiday season.
-
-Regards,
-Fred Mitro
-
-(See attached file: NRGdevelopment CA 122200DOC.DOC)
-
- - NRGdevelopment CA 122200DOC.DOC
-
-Hi there, and happy new year.
-
-I have a stack of turbine contracts which were waiting for signature.  I 
-believe the override letter needed signing as well.  Should I send the 
-unsigned originals somewhere?
-
-Thanks,
-
-Kay
-
-Hi guys,
-
-Here's a suggested revision to the invoicing language.
-
-Lee, I've asked the question about the other invoices.  If we don't get an 
-immediate answer, I think you can send the invoices to Ben, and we can 
-process them here.  I'm always happy to volunteer Ben.  By the way, I haven't 
-given Ben his signing party favor, as he hasn't been in Houston since we last 
-met.
-
-Kay
-Attached are clean copies of the CA Development Agreements showing the
-changes to the invoice provision and removal of the  periods in "LLC",
-as well as blacklines showing that those were the only changes made to
-the agreements.
- <<CA Development I Facility Agt - Comparison of V 6 to 7.DOC>>  <<CA
-Development II Facility Agt - Comparison of 7 to 8.DOC>>  <<break out
-agreement for CIS01 (12/20/00).DOC>>  <<break out agreement--CIS02
-(12/20/00).DOC>> 
- - CA Development I Facility Agt - Comparison of V 6 to 7.DOC
- - CA Development II Facility Agt - Comparison of 7 to 8.DOC
- - 00).DOC
- - 00).DOC
-
-Looks good to me.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

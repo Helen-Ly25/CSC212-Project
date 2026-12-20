@@ -1,75 +1,76 @@
-Evelyn Metoyer@ENRON
-03/23/2001 11:22 AM
-BLOOMBERG
+I agree with your proposal.  Please communicate with Mark Holsworth.  Mark
 
-Tom Alonso
-I am missing the following deals:
+	Michelle Cash
+	04/11/2001 11:33 PM
+		
+Mark,
 
-1) Enron sells to Tractebal 25mw Palo Verde for 3/26 peak hrs at $260.00
-2) Enron sells to Pacificorp 25 mw Palo Verde for 3/26 peak hrs at $260.00
+As a practical matter, I believe that it will be difficult to maintain an 
+updated inventory of confidential information on an ongoing basis.  That 
+conceivably could be someone's full-time job, given the vast amount of 
+confidential and proprietary projects at issue just within EWS.  
 
-Mike Swerzbin
-I am missing the following deal:
+I do agree that we need to put some protocols in place with regard to how 
+Enron handles different levels of confidential information (including trade 
+secrets).  Rather than have an ongoing commission guided by outside counsel, 
+I would suggest that Pete, Scott Tholan, the IT security team, internal 
+corporate security, as well as legal subject matter experts get together to 
+put forth guidelines on how information should be retained and protected.  
+Those guidelines would describe the type of information at issue and the 
+corresponding security measures to put in place to protect that material.  
+For example, trading positions and curves would have one standard for access 
+and disclosure, while personnel information would have a different one.  The 
+benefit to this approach is that we can set the guidelines and manage on a 
+periodic basis to make sure that they are followed, rather than create 
+updated inventories.  
 
-1) Enron sells to Idaho Power 50 mw April Mid-C peak hrs at $358.00
+It also presumably would save on outside counsel fees.  I would not view this 
+type of approach as requiring much, if any, assistance from outside counsel.
 
-Jeff Richter
-deal 559010
-Bloomberg shows $160 as price......enpower has $165.00
+Let me know your thoughts.
 
-PREBON
-All were o.k.
+Michelle
 
-AMEREX
+Michelle Cash
+This message may contain confidential information that is protected by the 
+attorney-client and/or work product privileges.
 
-Tom Alonso/Matt Motley (someone who traded on the LT PV Desk today)
-I am missing the following deal:
-Enron buys Cal'02 Palo Verde at $140.00  (Check the mw on this deal please 
-with Tom!!!) 
-
-503107 and 503112 have both been changed to reflect the correct time zones. I 
-checked the strips after changing them to PPT and it looks like Deal Entry 
-separated them correctly between PST and PDT. I'm working on the rest now.
-
-Kate
-
-Cara Semperger
-03/23/2001 01:39 PM
-	
-
-I just ran a forward ob for April 2 to check for deals that are in PST when 
-they should be PDT. 
+	Mark E Haedicke
+	04/11/01 03:00 PM
+		 
+How would we do this efficiently in EWS?  Mark
+	Mark Holsworth/ENRON@enronXgate
+	04/10/2001 11:21 AM
+		 
+  Pete Van De Gohm of EES has again raised the topic of inventorying our 
+trade secret protection which has been discussed from time to time.  I have 
+visited with Jim Derrick about having a legal/business committee representing 
+your major groups.  It would function in a similar manner as our Y2K 
+committee did.  We would have Fulbright & Jaworski give our people general 
+instructions, our business people would canvass our companies to determine 
+what we considered proprietary trade secrets and if we were not protecting 
+our proprietary information appropriately, we could address that issue.  
+Fulbright could also be used on an ad hoc basis.   Costs would be shared 
+proportionately between the major groups except special fees attributable to 
+a specific operating group.
  
-Do you want to change all of these to PPT deals, or do you have time 
-constraints today?  I need these changed today because we are already setting 
-up for April.
+  I believe we need this inventory.  If we try to enforce our non-competition 
+agreements and we can't prove that we kept such information on a need to know 
+basis and properly secured, we could lose the law suit.  
 
-SW Regions
-347721
-353734
-353813
-407053
-352524
-361210
-352809
-346646
-346647
-352628
-360473
-360475
-360477
-360483
-361244
-366541
-366543
-346822
-348162
+  Jim asked that I contact each of you regarding this to see if you were in 
+agreement with the proposed plan.  Please respond as soon as possible if you 
+agree so we can get the project off the ground.
 
-NW Regions
-318870
-349864
+Congrats on another one done!    Mark
 
-I am particularly worried about how these are corrected because they are long 
-term transmission deals that cannot be autoscheduled.
-503107
-503112
+Mark Evans and Paul Simons are the two key persons in London.  Mark Haedicke
+
+	Emmanuelle Sebton <ESebton@ISDA-EUR.ORG>
+	04/10/2001 09:10 AM
+		 
+Mark, 
+
+I heard that Enron was developing credit derivatives activities in London.
+Could you confirm and let me have the name of the key person there (may be
+interested in seeing some of our Basel stuff ) ?

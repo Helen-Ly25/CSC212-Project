@@ -1,80 +1,75 @@
-I will respond to your message when I return.  If you require any urgent
-assistance, please contact Nicola Beales on 0207 783 7279.
+Sean
 
-Clement:
+  Hey Bruce,
 
-Attached to the e-mail I am forwarding you will find the Enron Guaranty 
-Agreement that was forwarded to Altrade.  Could you review the comments of 
-Altrade and respond.  Also, I presume that Enron has provided a Guaranty to 
-Altrade for ENA's business.  You may well wish to use that as a starting 
-point.
+Hope you had a good vacation.  I was just touching base to see where we're at.  I leave for Europe on June 5 and I'll be gone until July 2.  My last day in the office here will be either Thursday or Friday of this week.  Some other places you can contact me are:
 
-Thanks,
-
-Jeff
-
- 
-	Rudwell Johnson@ENRON
-	01/18/2001 10:04 AM
-		
-I recently received Altrade's comments to the joint guarantee from Enron and 
-Peoples on behalf of Enovate.
-I would appreciate it if you can review the comments, so that we can provide 
-them with some feedback.
-
-Thanks
-Rudwell
-ex 53596
-
-Lorie Georgeson <LGeorgeson@altra.com> on 01/17/2001 05:28:09 PM
- <<Enron Guaranty Blackline Dec 27 to Original.doc>>  <<Peoples Guaranty
-Blackline Dec 27 to Original.doc>>
-
-Here is the blacklined versions of the guaranty's, as promised
-
-Regards,
-
-Lorie J. Georgeson
-Altrade Transaction, L.L.C. -  Altrade Canada Inc.
-Suite 1950, 801 - 6th Ave. S.W.
-Calgary, Alberta
-T2P 3W2
-Phone: (403) 231-6238 Fax: (403) 290-0060
-Email: lgeorgeson@altra.com
-Website: www.altra.com
-
- - Enron Guaranty Blackline Dec 27 to Original.doc
- - Peoples Guaranty Blackline Dec 27 to Original.doc
-
-Debbie:
-
-My first choice is March 30.  My second choice is March 29.
+cell:  503-805-2557
+home:  503-656-5253
+private e-mail:  kwampa01@yahoo.com
 
 Thanks,
 
-Jeff
+Sean  
 
-=09Debbie Nowak@ENRON
-=0903/07/2001 02:56 PM
-=09=09=20
+Looks good then, let's try it.
 
-The Office of the Chairman would like to invite you to participate at an=20
-Enron Executive Forum.  This invitation is extended to
-anyone who attended an Executive Impact and Influence Program within the pa=
-st=20
-two years.  These informal, interactive forums
-will be 90 minutes in length and held several times per year.
+Yes.  We tried to take the language from one of the NP or SP peak products.
 
-Most of the participants in the Executive Impact and Influence program have=
-=20
-indicated a strong desire to express opinions, share
-ideas, and ask questions to the Office of the Chairman. Although not=20
-mandatory to attend, the forums are designed to address those issues.  They=
-=20
-also afford the Office of the Chairman opportunities to speak directly to i=
-ts=20
-executive team, describe plans and initiatives, do =01&reality checks=018, =
-create a=20
-=01&rallying point=018 and ensure Enron=01,s executive management is on the=
- =01&same=20
-page=018 about where Enron is going---and why.
+Kevin,
+
+Is the SP and NP language in the spread language the same language we use when we transact SP15 or NP15 on eol?
+
+Please review the documents attached below to ensure they are reading correctly with regard to the products you will be offering.  Once you let me know how this looks to you, I will be able to move forward with the creation of the products.
+
+Kevin
+
+Kevin - Provided the traders are of the same opinion as to how the products should be described, this works. - Marcus
+
+Here are the documents we discussed.  For your convenience, I have my changes tracked.  Please let me know if this works.
+
+Thank you.
+Kevin
+(713) 853-9555
+
+ << File: Power spread NP-COB.doc >>  << File: Power spread SP-PV.doc >> 
+
+Steve,
+
+Thanks for the dinner and chance to meet everyone Friday.  It actually was a pleasure to talk with Nancy (rare, I think for an interview situation).
+
+I'm sorry to say I'm still in a holding pattern.  There are a couple of bits of information I still need to process, but I thought I would email you with some initial numbers.  I'd also like to confirm my understanding of Duke's compensation program.
+
+Base Salary:  $150K-$175K/year
+
+LTI:  100% of base salary paid out in options that vest 1/3 every year.
+
+Performance Incentive:  2X to 6X base salary.
+
+No contract.  Full relocation package.
+
+This is what I recall from the interview.  If I'm wrong, I'd appreciate clarification.
+
+Regardless of what happens, I appreciate your time and consideration.  I should be able to come to a decision next week.
+
+Thanks,
+
+Sean
+
+That would be a "1"
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank you,
+
+Dan Diamond

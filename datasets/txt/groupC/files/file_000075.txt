@@ -1,75 +1,96 @@
-Melissa
-3-1886
+"It's clear that we were slightly on-base more often than the Yankees," said
 
-Here's what he said....
+a Mets spokesman.  "The World Series crown is rightly ours."The manager of
+the Mets has remained in relative seclusion, engaging in some light jogging
+for exercise.  He has stated that he believes "we need to let the process
+run its course without a rush to judgment."
 
-Actually, it would be me.  Mike Mott, our Controller, has not started
-considering candidates yet but I'm leading the recruiting effort once he's
-ready to go.  Is this person willing to send her resume to me?  I'd gladly
-take her call as well.
+Attached is the revised list giving Calpine Energy Services the same approval 
+as Calpine Power Services (except no Argentina gas).
 
-Brad McDonald
-Manager - Talent Acquisition
-Dynegy, Inc.
-713/767-0647
+	Bradley Diebner
+	11/14/2000 04:53 PM
+		 
+Regards,
+bd
 
-                      "White, Stacey
-                      01/28/02 09:54 AM
+Per the request of Sara, I am attaching Annex A and Annex B to the Omnibus 
+Confirmation for the referenced counterparty.
 
-Can you find out who in your HR would be a good contact for a job opening
-previously held by Lou Casari?  I have a friend at Enron, my first boss,
-who will probably be leaving the company, but does not want to leave
-Houston if she does not have to.  She is very well qualified for a
-management position, her resume should speak for itself.
+	Tom Moran
+	11/14/2000 04:22 PM
+		 
 
-Let me know.
+	
+	                           
+	
 
-Stacey
+ - DemBallot.gif
+ - Floridaballot.jpg
+ - MORONS1.GIF
 
-Can you find out who in your HR would be a good contact for a job opening previously held by Lou Casari?  I have a friend at Enron, my first boss, who will probably be leaving the company, but does not want to leave Houston if she does not have to.  She is very well qualified for a management position, her resume should speak for itself.
+Bandwidth now OK per Marie.  She should have GTC to you no later than noon 
+tomorrow.
 
-Let me know.
+	Lisa Lees
+	11/07/2000 03:08 PM
+		 
+Tana/Karen:
 
-Stacey
+The product long description below will fall under the new product type US 
+Bandwidth STM-1.  Credit (Tom Moran) has approved copying the profiles for 
+the new product type from the following:
 
-file: whoop-bomb.jpg)
+US Bandwidth DS3 Phy Fwd
 
- - whoop-bomb.jpg 
+Please respond by 10 a.m. on Wednesday, November 8.
 
-Debbie, here's the updated Book Entry template.  Added a few dropdowns and "helpful entry tips".  Thanks.
+Thank you.
 
- 
+Robert B Cass
+10/31/2000 05:38 PM
+Hi Matt-   
 
-Please update me on the answer to the following e-mail.  I am almost certain I know the answer, but would like to make sure we are all on the same page.
+SIGMA FACTOR REQUEST:
+Commercial has requested the following new Bandwidth product on EOL.  The 
+product type is similar to a the other Bandwidth products currently listed on 
+EnronOnline.
 
-Thanks,
-Stacey
+New Product TypeCommodity:  
+Product Type:   US Bandwidth STM-1 Phy Fwd
+Commodity: Bandwidth 
+Currency:     USD
+Default UOM:   DSO miles
+Country:   USA
 
-I am following up to see where we stand on the risk books for December.  My understanding is that we will have at least 3 categories:  legally terminated, not performing but not terminated, and still performing.
+Product: STM-1
+Market Pooling Point Locations: New York to London (NY-LON)
+DS0s: 2016
+Miles: 3471
 
-The deals that are still performing should have liquidations, etc. "as normal" - the remainder will be "frozen" until an amount is settled with the counterparty.
-
-I am inheriting the MTM group and am trying to get as much done before we split with the people going to NETCO, so if you can give me the status and ETA if the books are not done I would greatly appreciate it.
-
-thanks
-Lisa
-
-Lisa Koerselman
-x-53128
-
-Roberto,
-
-Can you please add to the m: drive a first tier directory of common.  Please let me know ASAP that this is complete.
-
-Thanks,
-Stacey White
-Director, Power Risk Management
-713-853-1870
-
-Dear Stacey,
-
-The person should be in Roberto Deleon term (X58824).
-
-Thanks!
-
-Min Zheng
+Physical Description :
+A US Bandwidth Transaction with Enron Broadband Services, L.P. ("EBS") 
+pursuant to which the Seller shall sell and the Buyer shall buy the quantity 
+of Bandwidth Units submitted by Counterparty via the Website. The number of 
+DSO's per STM-1 is 2016. The price shall be as submitted by the Counterparty 
+via the Website. Any party entering into a Transaction to buy or sell 
+Bandwidth Units from or to EBS shall be responsible for connecting to the 
+Demarcation Point located at each Market Pooling Point in order to take 
+physical delivery of such Bandwidth.  In order to achieve such connectivity, 
+a party may incur costs and expenses and may additionally be required to 
+execute certain documentation.
+The Term of the Transaction shall begin at 12:00 a.m. (EST) on the Effective 
+Date and continue to 11:59: 59 p.m. (EST) on the Termination Date. The 
+Effective Date is 01 Nov 2000 and the Termination Date is 30 Apr 2001.
+The Transaction shall be for Bandwidth between the New York Market Pooling 
+Point (111 8th Avenue, Suite 1517, New York, NY 10011, NPA-NXX: 212-462, 
+CLLI: NYCMNY83H62) and the London Market Pooling Point (Telecity 2, 8-9 
+Harbour Exchange, 1st Floor, Room 1T, London, E14 9GE),  for a total of 3,471 
+DSO miles.
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
+The unit of measure against which the Unit Price is quoted is one DSO mile 
+per month and the quantity shown shall be in number of Bandwidth Units per 
+month. Therefore, the Contract Price will be calculated as follows: Price x 
+the  number of DSO's per Bandwidth Unit x the number of DSO miles x the 
+number of Bandwidth Units.

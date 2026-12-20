@@ -1,75 +1,75 @@
-I assume we are coming back to you next week on the EA systems project list, the actual headcount on IT and an answer on our indirects.  I will make sure.
+We probably should be invoicing selling to Dow at IF.  However, we should also have purchased the supply from Spinnaker (#144271 & 144264) at IF.  Did Spinnaker bill us at Index or Gas Daily?  What did we pay?  Let me know this and we can proceed from there.  Nelson Ferris did these deals.  I will talk to him after I hear from you.
 
-Piper
+D
 
-We'll guarantee a minimum of $200,000 for 2002 based on current price of $25,000 per data room.  We will not agree to an allocation though.
+Daren -
+Dow Hydrocarbons and Resources, Inc.,  stated  on 4/24/01, re: ENA deal # SA 639615, that their 03/01 price for ENA  sales on CSGT @ B368-Brazos # 368 (i.e. cowtrap), is IF - $.06.  We are invoicing them at HSC GDP DA.  Need to know which price is correct and copy of confirmation. 
+
+Thanks,
+Tess
+
+Tess there is a deal out there for the blue dolphin S#745589.  And there are three deal out there for CSGT #639612, #639615, #745589.  The problem is that none of these deals have actuals.  It looks as though they have not been nom'd.
+
+Daren are these deals real or what?  Why have they not been nom'd?  Could they be under another Dow company?
+
+Tess, I'm leaving the office for a little bit today.  But I'll be back this afternoon.
+
+Julie
+
+Julie -
+Please help!  Per Dow Hydrocarbon's Accountant, Marilu Trochta's e-mail below, (with attachment), there are volume and price discrepancies with what  ENA billed them and what she reflects in her system. ENA Invoice # 24636SA invoiced Dow Hydrocarbons and Resources, Inc, on CSGT @ B368-Brazos, per deal number SA639615, @ 685 per day (3/1/01 - 3/31/01) @ HSC GDP D.A. - $0.07/mmbtu. Vs. the 18,457 mmbtu @ $4.960 that Dow has and ENA did not invoice them for sales on Bluedolphin 250 and 249 vs. the 5,459 mmbtu @ $4.960 & 18,218 mmbtu @ $4.960 that Dow reflects.  I realize that the volumes ENA billed on the Brazos are estimates or noms. Problem: I need to confirm the March 2001, sale @ Brazos (volume & price) in addition to the sale @ Blue Dolphin 250 & 249 (volume & price).  Can you print the confirmations for me? Also, Sitara does not show me who the trader is for this deal, and by chance do you know who the scheduler(s) are?
+Thanks,
+Tess
+
+ - Book2.xls << File: Book2.xls >>  
+
+On Oasis and PGEV, we have been buying and selling as HPL.  However, we have been transporting the gas under ENA.  This is primarily for spot and base deals.  We want to keep these transport contracts with ENA.  The only term deal we have at Waha is to Tufco (0-60,000/day).  This deal is under ENA with it's own firm transport contract (now on Guadalupe Pipeline, which was previously Teco/PGEV).  The sale and transport will go with HPL.  The sale to Entex off of Oasis (currently under the ENA, will be assigned to HPL) must be served off of Oasis.  So HPL will need to acquire an Oasis contract for this deal.  Let me know if you have any more questions.
+
+D
+
+I would think that the first contract should go the AEP.  ENA won't be selling to Equistar
+off of Channel for at least three months.  ENA will have to get a transport agreement with
+HPL or Channel.
+
+On the second contract:  Is HPL making the sale or ENA?  Is it a sale that is going
+to AEP.  I know we are serving a small Entex point off of Oasis.  Is that for convenience,
+can HPL sever the point some other way?
+
+Someone let me hear what you think.
+
+thanks
+
+bob
+
+I spoke with Daren and there are a few contracts that he was aware of:
+
+1. Channel -  012-15600-02-069	ENA using HPL's capacity - selling to Equistar on Channel
+
+2. Oasis and PGEV - HPL is using ENA's capacity
+
+3.  Tejas Ship and Tejas Gas - Daren says we don't do business often on these pipes as ENA, but we always have the possibility that we will at any time, so ENA would need it's own transport contracts
+
+Let me know if anyone has questions.  Thanks!
+
+Julie, 
+
+I don't have all the deal numbers.  You will need to run a report out of CPR, or find the deals in MOPS and review the prices in Sitara.
+
+d
+
+Darren - Just got this (sorry its late but had to wait for Equistar to give this to me)
+Can you give me deal numbers so I can confirm it. Thanks - Julie
  
-Thanks
- 
-Louise
 
-As you know, we have an application in ENW called DealBench.  This application allows deal rooms, data rooms and auctions.  
- 
-ENW has done a complete review of this application and determined the following:
- 
-(1)  It is very difficult to build a successful, externally facing business based on the above lines of service in an ASP format.  Outside marketing to external clients for a fee was stopped in July 2001.
- 
-(2)  A change in the eCommerce landscape combined with Auctioning technology becoming a commodity makes it very difficult to sell the application and associated intellectual property.  ENW has approached 22 separate companies about a purchase of the software since April with no outright bids.
- 
-(3)  However, the auction and deal room functionality was used by many internal business units for a variety of reasons.  According to expected budgets and expected costs prior to events vs. actual results after auctions and deal rooms occurred, Enron business units realized approximately $8 million in value.  In the past, ENA has done 13 data rooms, EES did 2 live auctions, EBS did 3 live auctions, Corp. did 4 live auctions, tax did a deal room and NBPL did 2 auctions in addition to the small amount of business that was done by non-Enron clients.
- 
-Therefore, the question going forward is if several business units in Enron will take the application on an allocated or commitment to services basis for 2002.  The total estimated expense for the application (depreciation, ongoing technical and commercial support, etc.) is $2 million for 2002.  
- 
-If a representative of each business unit would get back to me with an answer soon, that would be great.  The application works well and has provided real value to Enron.  If there is not enough interest in it, I will discuss with Whalley what we do about potentially shutting it down.
- 
-Thanks.
- 
- 
+Equistar
 
-Greg Piper 
+D	1373	Channel			10 	greater of 4.07 or 1- .20
+D	1373	Channel			  5	greater of 3.30 or 1- .20
+D	1373	Channel			  2	greater of 2.20 or 1- .05	
 
-Chief Executive Officer
+D	8024	Bayport Polymers	3	greater of 2.20 or 1- .05
 
-Enron Net Works, LLC
+D	1399	Matagorda Polymars	4	greater of 2.20 or 1- .05
 
-  _____  
-
- 
-
-and the current slides you have on display I'll then do the updates to our slides and correct the errors.
-
-Thanks
-
-On my way down.  Where do I go for lunch?
-
-Did you get this?
-
-Did we take the money against this from the nymex swap?
-
-No reason I can see
-
-Hello Louise,Dave,David,
-
-Is there any reason why we should not get started with the process of
-getting business cards and Amex cards for all folks that have signed
-up to join the new entity?
-
-Mark
-
-Visit our website at http://www.ubswarburg.com
-
-This message contains confidential information and is intended only
-for the individual named.  If you are not the named addressee you
-should not disseminate, distribute or copy this e-mail.  Please
-notify the sender immediately by e-mail if you have received this
-e-mail by mistake and delete this e-mail from your system.
-
-E-mail transmission cannot be guaranteed to be secure or error-free
-as information could be intercepted, corrupted, lost, destroyed,
-arrive late or incomplete, or contain viruses.  The sender therefore
-does not accept liability for any errors or omissions in the contents
-of this message which arise as a result of e-mail transmission.  If
-verification is required please request a hard-copy version.  This
-message is provided for informational purposes and should not be
-construed as a solicitation or offer to buy or sell any securities or
-related financial instruments.
+D	1552	QE1 @ Laporte		5	greater of 2.68 or 1 -.10
+D	1552	QE1 @ Laporte		5	greater of 3.30 or 1- .20

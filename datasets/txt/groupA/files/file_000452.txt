@@ -1,74 +1,74 @@
+Gas Logistics:
+
+Mike Olsen
+Jay Smith
+
+Laura Vuittonet has all of their info.
+
+D
+
+Daren,
+
+Could you tell me who your Gas Control people are?  Gary Bryan has asked me to put together a contact list.
+
+Michael Salinas
+(713) 345-3644
+
+We had to get the gas from somewhere.  Did Tejas owe HPL gas and make the delivery to settle an imbalance?  It looks like ENA transported the gas on Tejas for Feb.  Have you checked to see if ENA transported on Tejas for Mar?
+
+D
+Daren,
+
+Yes, the gas on Deal 210722 is going to Reliant, however, it needs to be Brokered instead of Service as Tejas does not show any transport.  I don't know if it can be changed or if a new deal needs to be set up.
+
 Thanks,
-verlene
 
- 
+Buddy 
 
-We need to be able to monitor everything there is to see just as we would monitor a TW on NNG interconnect.  
-Along with the below mentioned items from Ben, we also need  All Accums, (previous and current 
-mmbtu and mmcf), All Flows both MMbtu and MMcf. on all runs, 2" rotary, 4" turbine meter, 10" ultra-sonic.
-All available History info..  This information request is for monitoring TW and El Paso at the Griffith Site.
-Gary, Steve, Dale please review and if you think we need anything else, now is the time to speak up.  We
-need as much information as possible to insure a smooth transition for gas control.  From what TW is 
-hearing we could take over the operation sometime next week.  
-Dale once we have the additional requests, will you foward them to Ben or would you like me to.  I will be 
-glad to help.  
+Isn't the deal pathed from Exxon King Ranch (Deal 210722) to Reliant?
 
-DS 
+D
 
-Steve and Darrell,
+Daren,
 
-This is the information that is available from the Griffith point.  Look it over and if we need more we will have to contact Ben and have someone program the RTU's differently.
+Sherlyn Schumack suggested that I contact you with this matter.  I am working on some old HPL issues and have come across a deal that was initially set up, #208101, but this deal was subsequently killed (no reason found).  This deal was copied from #205533 which was good through 2/29/00.  Please set up a valid deal for March 2000 just like either one of these deals whereby HPL is buying gas from ENA on Tejas at the same points.  This deal is needed because it leads to a valid sale to Reliant Energy.  Please note that Reliant has been invoiced and settlement has already been made.
 
-Dale
+If I have not provided enough information or if you have any questions, please do not hesitate to give me a call.  As I need to resolve this issue as soon as possible, your prompt attention to this matter would be most appreciated.
 
-Dale,
+Buddy
+X-31933
 
-I do not have the list of "softpoints" with me that are available to Gas Control from the Citizen's Fisher ROC, but generally remember it as follows:  (we can go over it point by point Friday when I return to Roswell if you would like)
+Brandee, 
 
-TW & ElPaso's rotary meters: flow rate, current accum, prev accum, press and temp.
-TW & ElPaso's turbine meters: no data
-TW & ElPaso's ultrasonic meters: no data
+You're in the system now.  thanks.
 
-TW & ElPaso's station results: totalized flow rate (it would be nice to have volume and energy accums)
+D
 
-All the station control registers look to be adequate.  All of the two state points that we normally would treat as Digital Inputs  are treated as Analog Input variables.
+Hey Cliff, 
 
-If these points are sufficient, it will be straight forward to map these to modbus registers.  If more points are required, we will need permission from Citizens to modify their FSTs.  As I stated on the conference call, this work is not difficult, but may be considered to be intrusive were we will be programming lines of code in the same area that their complex station control code resides.
+Which Rogue Spear do you have? 
 
-Ben Tanner
+D
 
-Startup Target Thursday.  There is a reasonably good chance that BVZ will
-make this date.
+I have created deal 1150179 to cover this supply.  
 
-(Embedded image moved to file: pic18958.pcx)
- - pic18958.pcx 
+Mike - Please see that this gets pathed in MOPS and POPS and let Megan know when completed.
 
-Thanks DS
-Ben,
+Thanks.
 
-This is what I got back from Darrell on what we need to operate this point.  I will be out of the office over the next several day but you call me at home (281-852-4304) or contact Darrell Schoolcraft at 713-853-4299 if you have any question or need more information.  You should call Sarabeth Smith or Don Hawkins if there is additional programming or hardware need to make this happen.  As soon as you have any register numbers please send them to George as soon as possible.  
+D
 
-Thank you
-Dale 
+Darren:
+I have another HPLC issue...I received an invoice from Four Square Gas Company today for May 2001 gas that was never paid.  They have invoiced 1,654 at 4.825 (HSC - .085) at meter 986887.  I did not see a deal in Unify, so I went to POPS to find the meter.  I found that the gas was pathed to the Strangers Gas contract.  Historically, HPLC has always purchased the gas at this meter from Four Square, but it doesn't look like a deal was ever entered for May.  The April deal number was 695469.  Did HPLC purchase this gas in May? 
 
-We need to be able to monitor everything there is to see just as we would monitor a TW on NNG interconnect.  
-Along with the below mentioned items from Ben, we also need  All Accums, (previous and current 
-mmbtu and mmcf), All Flows both MMbtu and MMcf. on all runs, 2" rotary, 4" turbine meter, 10" ultra-sonic.
-All available History info..  This information request is for monitoring TW and El Paso at the Griffith Site.
-Gary, Steve, Dale please review and if you think we need anything else, now is the time to speak up.  We
-need as much information as possible to insure a smooth transition for gas control.  From what TW is 
-hearing we could take over the operation sometime next week.  
-Dale once we have the additional requests, will you foward them to Ben or would you like me to.  I will be 
-glad to help.  
+Megan
 
-DS 
+OW, 
 
-Steve and Darrell,
+What do you think about the orig deduct?  How do we usually handle orig on something like this?
 
-This is the information that is available from the Griffith point.  Look it over and if we need more we will have to contact Ben and have someone program the RTU's differently.
+D
 
-Dale
+Cost centers 11814 and 27117 are rolling to Texas Gas Trading.
 
-Dale,
-
-I do not have the list of "softpoints" with me that are available to Gas Control from the Citizen's Fisher ROC, but generally remember it as follows:  (we can go over it point by point Friday when I return to Roswell if you would like)
+Megan

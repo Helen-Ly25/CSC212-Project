@@ -1,77 +1,73 @@
-The Assignment and Assumption Agreement needs to be signed by the deal team 
-for ENA, then sent to Karl Wiemer, Ann Roberts, Jose Mercado and Doneene 
-Damon for execution by E-Next Generation LLC (see addresses below).  The Bill 
-of Sale also needs to be sent to Karl, Ann, Jose, and Doneene for execution 
-by E-Next.
+Are you going to be able to leave anytime soon?  If you are I'll give you a 
+ride.  Let me know.
 
-The second notice is called the "Prepayment Notice" and includes the amount 
-to be funded 2 days later.  I took the V&E form used for Fountain Valley and 
-removed names and amounts, however I believe Rose had some additional 
-comments, so let me talk to her before attaching a sample Prepayment Notice.  
-I'll get back to you shortly.  Thanks.
--Catherine
-x3-9943
+Nancy,
 
-Ann Roberts
-Wilmington Trust
-520 Madison Ave.
-33rd Floor
-New York, NY 10022
-Phone: 212-415-0545
-Fax: 212-415-0513
-aroberts@wilmingtontrust.com
+The new attributes you have assigned to the IM-EMWNSS2-PHY  book are 
+duplicating the attributes of the INTRA-EMWNSS1-PHY book.  Per my original 
+request please change the region code for IM-EMWNSS2-PHY to Midwest_Old, 
+since it is my understanding from Burton that this book should no longer be 
+used.
 
-Doneene Damon
-Richards, Layton & Finger, P.A.
-One Rodney Square
-920 King Street
-Wilmington, DE 19801
-Phone: 302-651-7526
-Fax: 302-658-6548
-damon@rlf.com
+If you have any more questions, give me a call.
+Robin
 
-Jose Mercado
-Wilmington Trust Company
-Rodney Square North
-1100 North Market Street
-Wilmington, DE 19890
-Phone: 302-651-8631
-Fax: 302-651-8882
-jmercado@wilmingtontrust.com
+   
 
-Hi Catherine,
+Robin:
 
-I don't remember who actually gives the notice, but in anticipation of the 
-funding of the escrow tomorrow, here are the docs.
+Per your request, the attributes on FT-IM-ENOV-PHY have been changed as 
+follows
 
- << File: Final Delta Turbine Sale Turbopark Notice of Purchase.doc >>  << 
-File: Final Delta Turbine Sale Turbopark Assignment & Assumption Agmt with GE 
-ack.DOC >>  << File: Final Delta Turbine Sale Turbopark Bill of Sale.DOC >> 
+	Portfolio Code	Book Code	Book Type	Book Flag	Commodity	Region Code
+OLD ATTRIBUTES	1	E	M	P	NG	MIDWEST
+NEW ATTRIBUTES	P	A	M	P	NG	MIDWEST
 
-I understand there is also a two day notice.  I don't believe I've seen a 
-form for that one yet.
+In order to prevent duplicate book attributes,  IM-EMWNSS2-PHY attributes 
+were also changed as follows:
 
-Who should send this out tomorrow after we get the fed ref?
+	Portfolio Code	Book Code	Book Type	Book Flag	Commodity	Region Code
+OLD ATTRIBUTES	P	A	M	P	NG	MIDWEST
+NEW ATTRIBUTES	P	A	M	P	NG	MIDWEST1
 
-Thanks,
+These changes will properly report the ERMS positions in the FT-IM-ENOV-PHY 
+book as apposed to IM-EMWNSS2-PHY, which should have no positions.
 
-Kay
+If you have any questions, please call me at ext 54751
 
-Hi Wilson,
+Nancy
 
-Are you available for a conference call with David Hunt and me tomorrow?  
-Maybe something in the am?
+EFF_DT PORTFOLIO_ID DOWN95
+2/9/01 MANAGEMENT-COAL 0
+2/9/01 MANAGEMENT-CRD 0
+2/9/01 MANAGEMENT-GAS -1241637.23544717
+2/9/01 MANAGEMENT-PWR -171191.895290718
+2/9/01 AGG-MANAGEMENT -1307273.98368016
 
-Thanks,
+Well I'm not exactly busy, but I do have a couple of things I could do.  
+Could you do 4:30 or is that too early?
 
-Kay
+What did she say?
 
-Re:  my voice mail concerning masters.
+Gabriel Monroy
+03/07/2001 09:52 AM
+Yeap,  Even Alicia knows about us, I think the gossip has crossed group 
+borders. 
 
-ckm
-Forgot to make a note on the below.  I think that we need to be consistent 
-with terms in the EEI Master Power and Master Gas agmts.  I'm not sure if we 
-have sent drafts (without credit terms) of these documents, but think that we 
-should probably include Schedule M to the EEI since we are dealing with 
-government entities.  I will be out of the office tomorrow, but can be 
-reached by cell (713) 446-8711.
+Gabriel
+
+What's going on?  Are you busy?  I'm going to try to get out of here early 
+again today.  If there's any chance you can get away by 5 let me know and 
+I'll hang out.
+
+RR
+
+Stacey,
+
+I have a couple of questions for you to ensure that we report the positions 
+correctly.  First, is this a Power East or Power West book?  Second, when can 
+we expect to be reporting positions in this book?  Finally, who is the trader 
+for this book?
+
+Thanks for your help.
+Robin

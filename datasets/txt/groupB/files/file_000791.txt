@@ -1,78 +1,75 @@
-Also, could you please arrange to put in place an IT agreement on Cypress for 
-delivery to Ormet Aluminum's Burnside,LA
+click the 	START button 
+select 	PROGRAMS
+select 	TEST APPLICATIONS
+select	ENRONONLINE CLUSTER(PROD)
+	PROCEED WITH USUAL LOGIN/PASSWORD 
+click the	Enron Online Production Cluster "START" button  
+select	EnronOnLine (this is the EOL Datamanager)
+	PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-Thanks for your help.
+CW
+3-7533
 
-Craig
-Craig Breslau
-11/16/2000 04:37 PM
-Scott:
+Just an FYI, my notes in my database reflect that Tri-State Generation is a Colorado Cooperative...
+Ditto credit --
 
-Ormet's Burnside,LA Aluminum refinery is dually connected to Koch and Cypress.
-The transport rates that  Koch has quoted for FT to Ormet are as follows:
+Tri-State Generation and Transmission Association, Inc. is authorized to trade US West physical power products only -- not East -- pursuant to the WSPP agreement.
 
-From Bridgeline/Paradis or LRC/ Paradis .03 demand charge
+Leslie
 
-from Venice     .05 demand charge
+Please see attached.
 
-from the Mobile Bay pooling point on Koch .045 demand charge
-(if we buy upstream of the pooling point then we would also pay a .0246 
-gathering fee on Mobile Bay)
+ << File: EOL 10-17-01.xls >> 
+Regards,
 
-In addition we will be charged .0022 ACA from any of these receipt points.
+Wendi LeBrocq
+3-3835
 
-The fuel rate is 1.6%.  This will be passed on to Ormet.
+Please see attached.
 
-Koch has agreed that any volumes in excess of the 15/d of FT will be at the 
-same discounted rate, but will flow on an IT basis.  If this IT is cut, we 
-still must use best efforts to transport from other receipt points on Koch or 
-on Cypress.  Ormet pays all additional transport costs.
-Additionally, we have a price re-opener if Koch changes from monthly 
-balancing at any point during the contract term.
-I am working with Koch to get secondary delivery points on Koch in the event 
-that the desk wants to take the gas elsewhere (i.e. if Ormet doesn't need the 
-gas or if you choose to deliver off of Cypress).  If you have any preferences 
-for alternate delivery points, please let me know.
+ 
+Regards,
 
-As I mentioned, we  have already quoted NYMEX + .055 as the all-in delivered 
-price to Ormet.
+Wendi LeBrocq
+3-3835
 
-Ormet would like to come to agreement on this transaction today (his wife is 
-due any day so he will be out of the office starting tomorrow).  They are one 
-hour ahead of us so your comments are greatly appreciated.
+OK for me.
 
-Thank you for all of your help on this deal.
+The product long description below will fall under the new product types:
 
-Craig  
+=09CAN Gas Phy Fwd East Spd < or =3D 1 Mo
+=09
+Credit (Tom Moran/Wendi Lebrocq) have approved copying the profiles for the=
+ new product type from the following:
 
-This is the first notice from Transco regarding imbalances.  Transco has not 
-changed their IT notices since the 6th, when they closed down St 90.
-Media Inquiries: Chris Stockton
-                 (713) 215-2010
-Other Inquiries: Terry Fitch (713-215-3361) or John McGrath
-(713-215-2514)December 21, 2000
+=09CAN Gas Phy Index Firm East < or =3D 1 Mo
 
-Re:     System Imbalance Notice
+Please respond no later than 10am, Wednesday, October 23.
 
-Please be advised that Transco has been experiencing excessive negative
-transportation imbalances (deliveries in excess of receipts) on its
-system over the past several days.  As of December 21, 2000, Shippers
-are advised to avoid any additional negative imbalances as soon as
-possible.
+Thank you.
 
-Additionally, until further notice, Transco will institute more
-restrictive practices at its pooling points.  Transco will reduce the 4%
-tolerance currently allowed at its pooling points to 1% or 1,000 dts for
-Shippers with negatively scheduled imbalances (i.e. deliveries into the
-pools are less than receipts away from the pools).  Shippers with
-positively scheduled imbalances at their pools will continue to be held
-to the 4% tolerance levels.  Transco will not enforce these pool
-imbalance tolerances during the timely nomination cycle; however,
-Shippers are expected to balance their pools to the limits identified
-above by the ID2 nomination cycle.  Transco may proactively decrease
-markets to bring them in line with supplies at pooling points.
+I think that it would be reasonable.  Thanks Stephanie.
 
-Absent voluntary compliance with this notice, Transco may be required to
-use any remedies available, up to and including reliance upon Section 52
-of the General Terms and Conditions of Transco's FERC Gas Tariff, to
-ensure it retains the appropriate level of operational flexibility.
+Tom/Wendi,
+
+What do you think about copying the profiles from Product Type - CAN Gas Ph=
+y Index Firm East < or =3D 1 Mo?
+
+Thanks,
+Stephanie x33465
+
+Please provide a sigma factor for the following new product type:=09(the cu=
+rrent sigma for CAN Gas Phy Basis East Spd is $0.10/MM)
+
+CAN Gas Phy Fwd East Spd < or =3D 1Mo
+
+Can Gas Phy Spd  Dawn vs Niagara   Nov01           USD/MM
+
+A Canadian Gas Spread Transaction which is entered into as two physical Tra=
+ << File: SPOT GTC Nat Gas ENA.doc >>=20

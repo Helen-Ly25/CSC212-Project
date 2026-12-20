@@ -1,76 +1,85 @@
-If we have time next week, I could step you through our website --
-www.weathereffects.com. I'm very proud of what we've done. I can't give out
-a password yet but would be happy to walk through the site with you over the
-phone using my password. It's a very ambitious site -- with state-of-the-art
-WSI weather (seasonal, 6-10, and day to day) driving a good load model for
-PJM and NEPOOL. ESAI contributes oil and gas input price forecasts, capacity
-judgments, and "herding" ideas to develop power price forecasts for same
-time periods. After one month's full-bore effort, I'm pleased with the
-results (e.g., we forecast Nepool onpeak to be $43 and it turned out $46).
+Also, the features department here at Network World is working on a
+feature on the subject of hacker insurance, and they are looking for
+help. If you've got something to share, check out our forum:
+http://www.nwfusion.com/cgi-bin/WebX.cgi?230@@.ee6f1b5
 
-Have a great weekend.
+If you're looking for more information, stay tuned to Network World and
+Mich's newsletter.
 
-Ed
+Now on with the latest patches and alerts:
 
-Ed,
+Guninski finds another IE and Windows problem
 
-I shall be available on both days. What about Wednesday,
-July 12, between 1:30 and 4:00. Please, let me know
-what time would work for you.
+Famed Microsoft bug hunter Georgi Guninski has found problems in
+Internet Explorer 5.5 and Windows 98 that could allow outside users to
+take control of the affected system. Both problems revolve around the
+Shell DefView ActiveX control. The issue has been confirmed by
+independent sources, according to news reports. For more information:
+http://www.nat.bg/~joro/ieshelldefview.html
+**********
 
-It will be nice to see you again.
+SGI fixes problem with Linux kernel
 
-Vince
+SGI has released a patch for its ProPack for Linux, which ships with a
+modified Linux kernel. A problem in the kernel could allow a local user
+on an affected machine to gain root access. For fix information:
+http://www.linux.org.uk/VERSION/relnotes.2216.html
+**********
 
-P.S. By the way, did you have a chance to take a look at the EOL?
+Microsoft releases patch for "Specialized Header" vulnerability
 
-Please respond to ekrapels@esaibos.com
+A problem in the Windows 2000 version of Microsoft's Internet
+Information Server could allow a remote user to view sensitive file
+information. The problem can be exploited using a specially formatted
+request header. For more information on the problem and to download the
+patch:
+http://www.microsoft.com/technet/security/bulletin/fq00-058.asp
+**********
 
-Dear Vince,
+OS/2 Warp 4.5 FTP vulnerability
 
-I will be returning to Houston during the  week of July 10.
+For those still running the OS/2 Warp operating system, security
+consultancy Vigilante has discovered a vulnerability in the system=01,s
+FTP server. The vulnerability could be used to crash the server. IBM
+has released a patch for the problem:
+ftp://ftp.software.ibm.com/ps/products/tcpip/fixes/v4.3os2/ic27721/
+**********
 
-ESAI and Weather Services International have launched -- after more than 18
-months of R&D --  our service, called Energycast Power Trader and Energycast
-Gas Trader, for power traders in Nepool and PJM. I would be happy to review
-the service with you as well as take you on a tour of our web site. Are you
-available on July 12 - 13?
+FreeBSD fixes range of problems:
 
-Sincerely,
+Zope: The open-source Web application server contains a vulnerability
+that could allow DHTML files to be changed remotely. Patches are
+available from:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/www/zope-2.2=
+.0.
+tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/www/zope-2.2=
+.0.
+tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/www/zope-2.=
+2.0
+.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/www/zope-2.=
+2.0
+.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-5-current/www/zope-2=
+.2.
+0.tgz
 
-Ed Krapels
-
-Julie,
-
-Thanks. It feels awesome to have so much power.
-
-Vince
-
-I think it was the copying of your name on my latest email ;-)
-?
-thanks for your help
-Julie,
-
-You have more luck than myself. I called a  few times
-and left messages on her voice  mail.
-
-Vince
-
-Please respond to "Julie" <julie@lacimagroup.com>
-
-Vince,
-Just to let you know, I  finally got in touch with Fiona  Grant.
-J
-
-Vince J Kaminski
-06/29/2000 05:39 PM
-Jim,
-
-Clarification regarding Shalesh' transfer to EBS.
-
-The request to rotate Shalesh out of Research into EBS
-came from Ravi Thuraisingham. My understanding was that it was
-fully coordinated with you and I was more than happy to oblige.
-
-Shalesh is concerned that his integrity is being questioned and I can assure
-you that he was not the instigator of the move.
+Dhclient: The DHCP client for Linux can be tricked by a rogue DHCP
+server into executing arbitrary commands. For patches:
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-3-stable/net/isc-dhcp=
+3-3
+.0.b1.17.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-4-stable/net/isc-dhcp=
+3-3
+.0.b1.17.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-4-stable/net/isc-dhc=
+p3-
+3.0.b1.17.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/i386/packages-5-current/net/isc-dhc=
+p3-
+3.0.b1.17.tgz
+ftp://ftp.FreeBSD.org/pub/FreeBSD/ports/alpha/packages-5-current/net/isc-dh=
+cp3
+-3.0.b1.17.tgz

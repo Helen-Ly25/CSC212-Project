@@ -1,111 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>310</OMNICalendarEntryID>
-        <OMNICreatedDate>11/28/2000 12:53:04 PM</OMNICreatedDate>
-        <OMNIStartDateTime>11/29/2000 12:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/29/2000 12:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>11/29/2000 12:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>11/29/2000 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>11/29/2000 11:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Lavorato & Don Miller reg New Albany Value rm 3324</OMNISubject>
-        <OMNIStartDate>11/29/2000 12:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>11/29/2000 12:00:00 PM-11/29/2000 12:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>11/28/2000 12:54:11 PM;11/28/2000 12:54:11 PM;11/28/2000 01:56:51 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+EAST
+Pittsburgh vs. Buffalo
+Toronto vs. New Jersey
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>311</OMNICalendarEntryID>
-        <OMNICreatedDate>10/27/2000 12:27:30 PM</OMNICreatedDate>
-        <OMNIStartDateTime>11/30/2000 08:00:00 AM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/30/2000 01:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>11/30/2000 01:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>11/30/2000 08:00:00 AM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>11/29/2000 07:00:00 AM</OMNIReminderTime>
-        <OMNISubject>Trading Compensation Mtg. 8am - Noon rm Four Seasons - Whitney Room</OMNISubject>
-        <OMNIStartDate>11/30/2000 08:00:00 AM</OMNIStartDate>
-        <OMNITimeRange>11/30/2000 08:00:00 AM-11/30/2000 01:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>10/27/2000 12:28:17 PM;10/27/2000 12:28:17 PM;11/10/2000 11:45:22 AM;11/10/2000 11:45:23 AM;11/21/2000 09:52:24 AM;11/21/2000 09:52:24 AM;11/21/2000 09:53:22 AM;11/21/2000 09:53:22 AM;11/22/2000 08:02:31 AM;11/22/2000 08:02:31 AM;11/22/2000 12:00:34 PM;11/22/2000 12:00:34 PM;11/27/2000 08:40:11 AM;11/27/2000 08:40:11 AM;11/</OMNI$Revisions>
-    </OMNICalendarEntry>
+WEST
+Los Angeles vs. Colorado
+St. Louis vs. Dallas
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>312</OMNICalendarEntryID>
-        <OMNICreatedDate>8/25/2000 10:54:47 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>11/30/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>11/30/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/30/2000 10:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>12</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>11/30/2000 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNI$NoPurge>11/30/2000 10:00:00 PM</OMNI$NoPurge>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>11/30/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Commercial PRC Meeting w/John Lavorato rm Four Seasons - Whitney Room</OMNISubject>
-        <OMNIStartDate>11/30/2000 01:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>11/30/2000 01:00:00 PM-11/30/2000 10:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Kevin M Presto/OU=HOU/O=ECT;CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>08/25/2000 10:55:35 AM;08/25/2000 10:55:35 AM;08/25/2000 10:55:35 AM;08/25/2000 10:55:36 AM;08/25/2000 10:55:36 AM;11/21/2000 09:54:04 AM;11/21/2000 09:54:04 AM;11/22/2000 08:02:48 AM;11/22/2000 08:02:48 AM;11/27/2000 08:40:53 AM;11/27/2000 08:40:53 AM;11/29/2000 11:55:31 AM</OMNI$Revisions>
+the following people are still in the pool.
+
+Everyone but myself and MARK are still in the pool.
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com
+
+ 
+
+Please email me more information regarding your Nokia rate plans.  Please email my home email address at:
+
+mailto:  salisbury@spiretech.com
+
+http://dotect.ect.enron.com/genstat/epe/status/recent.csv
+
+I have purchased 78mws of PV to West Wing for 5/4 around the clock.
+
+Oasis number is 21207.
+
+Thank You
+
+Bill, I have reservations for four at Morton's on Saturday night at 9:00pm.  Let me know if you want to go, if not we will just go by ourselves.
+
+My cell phone number is 503-807-5669.
+
+I am interested in three tickets per game and would like to attend from five to ten Beavers games and one to two Timbers games.
+
+Thank You,
+Holden
+
+Debra Davidson
+04/27/2001 02:21 PM
+                            ***  Respond to Debra Davidson by April 30 ***
+
+Trading, Origination, Asset Services, and Community Affairs have purchased a box suite (17 seats) at PGE Park.  This entitles these groups the opportunity to have a total of 17 people attend each home Beavers and Timbers game.  The Enron PGE Park Committee (comprised of some employees from the groups above) is working together to ensure equitable distribution of tickets so that everyone on the floor will have an opportunity to attend games. 
+
+In order to allocate tickets in the most beneficial way to those who are interested, please respond to the following questions by Monday afternoon, April 30.  If you would prefer to reply verbally, stop by Debra's desk and she will write them down.  Debra also has information about the games if you have questions.
+
+Are you interested in attending any Timbers soccer games?  
+If yes to Timbers games, about how many games would you like to attend?  
+If yes to Timbers games, how many tickets would you be interested in getting?
+
+Are you interested in attending any Beavers baseball games?  
+If yes to Beavers games, about how many games would you like to attend? 
+If yes to Beavers games, how many tickets would you be interested in getting for each game?
+
+If you have no interest in attending Beavers or Timbers games, please let Debra know.
+
+Keep in mind that there must be at least one Enron employee with guests.  Tickets cannot be given away or sold.  Contact Debra if you have any questions.
+
+I would like to attend this class.
+
+Thank You,
+Holden
+
+Amy FitzPatrick
+04/30/2001 11:22 AM
+We will be offering Derivatives I training on-site.  If you are interested in attending, please let Amy FitzPatrick know no later than May 21st.
+
+Derivatives I - Applied Energy Derivatives
+Presented by Paradigm Strategy Group
+
+Date:  		Monday, June 4th and Tuesday, June 5th
+Time:		8:00 am to 5:00 pm
+
+This course is appropriate for all employees wishing to obtain a practical understanding of the basic natural gas and power derivative structures that are traded and marketed today.  An emphasis is placed on understanding how financial tools are added to physical structures to meet the risk management needs of clients.

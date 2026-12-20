@@ -1,80 +1,70 @@
-coverage activities in this business.  This group will be responsible for t=
-he=20
-provision of innovative products and services for the metals and mining,=20
-heavy manufacturing, industrial gases, fertilizers, transportation, textile=
-s=20
-and glass manufacturing industries.
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-Midstream Coverage/Origination
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-a) Eastern Coverage/Origination =01) This group=01, activities will focus o=
-n=20
-energy, finance and power development solutions for electric and gas=20
-utilities, municipals, co-ops and energy service companies in the Eastern=
-=20
-Interconnect. We have asked  Janet Dietrich to assume the leadership of thi=
-s=20
-group;
-b) Western Coverage/Origination =01) This group=01,s activities will focus =
-on=20
-energy, finance and power development solutions for electric and gas=20
-utilities, municipals, co-ops and energy service companies in the WSCC. The=
-y=20
-will also continue to manage all Qualified Facilities (QF) restructuring=20
-opportunities in the Western U.S.  We have asked Chris Calger to assume the=
-=20
-leadership of this coverage group. Chris will relocate to Portland from=20
-Calgary where he currently leads the Canadian downstream origination effort=
-s;
-c) IPP Merchant Coverage/Origination =01) This group=01,s activities will f=
-ocus on=20
-the provision of structured energy, finance and asset solutions for the=20
-emerging merchant power generators who control large portfolio=01,s of merc=
-hant=20
-power generation either through development or acquisition. We have asked =
-=20
-Mike Miller to assume the leadership of this group.  In addition, Mike will=
-=20
-continue to manage the power development activities in the Eastern=20
-Interconnect;
-d) Eastern QF Restructuring =01) This group will focus on the QF restructur=
-ing=20
-opportunities in the Eastern Interconnect including the existing=20
-restructuring and re-capitalization of the East Coast Power assets.  We hav=
-e=20
-asked Dave Duran to assume the leadership of this business. Greg Blair,=20
-formerly of Enron Asia=01,s development group, Doug Clifford, formerly of=
-=20
-Citizens power, and Dick Lydecker, formerly of Cogen Technology, will join=
-=20
-this newly formed business.
+Regards,
+Tim
 
-2) Commercial Transactions:=20
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
-The Commercial Transactions Group (CTG), co-headed by Ray Bowen and Jeff=20
-Donahue, was formed to provide a centralized resource for the execution of=
-=20
-transactions within ENA =01) and thereby, improve ENA=01,s efficiency in ex=
-ecuting=20
-transactions and free-up the origination groups to increase their intensity=
-=20
-of client coverage.  CTG consists of six primary functions: Transaction=20
-Development, Capital Structuring and Portfolio Management, Commodity=20
-Structuring and Transportation, Transactional Support/Accounting, Technical=
-=20
-Analysis and Upstream Asset Management.
+Thanks,
+-John Anderson
 
-The Transaction Development Group will be responsible for deal leadership,=
-=20
-execution and optimization of all aspects of a transaction in conjunction=
-=20
-with the originator. The function will be divided into four teams, each of=
-=20
-which will be dedicated to between two and four origination groups.  This=
-=20
-dedication to specific groups should provide a closer link, better service=
-=20
-and greater accountability with the origination groups; however, the CTG=20
-resources are designed to be a fungible and flexible resource allocated to=
-=20
-the highest value transactions across the coverage functions:
+For Monday -
+
+STNW is 35 mw short off peak @ Mid-Columbia. 
+
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
+
+Thanks,
+Kate
+
+ 
+ 
+
+ 
+
+Hey..
+
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
+
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
+
+Could you please make sure to charge EES with the congestion charges and not RT.
+
+Thanks.
+Geir
+
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
+
+GEIR
+
+Three things to be aware of for MONDAY:
+
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
+
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
+
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

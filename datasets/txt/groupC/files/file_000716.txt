@@ -1,74 +1,77 @@
-Cindy - I won't be able to make the 8/17 meeting.  I will be at the 8/25 
-meeting.
+Sara Shackleton
+   Enron Wholesale Services
+   1400 Smith Street, EB3801a
+   Houston, TX  77002
+   Ph:  (713) 853-5620
+   Fax: (713) 646-3490
 
-   
+       -----Original Message-----
+[mailto:IMCEANOTES-+22Sternberg+2C+20Michelle+22+20+3CMSternberg+40aeglobalm
+   arkets+2Ecom+3E+40ENRON@ENRON.com]
 
-The Monthly Audit Meeting will be held in two parts this month because of the 
-number of issues on the agenda.  Please note the dates/times/locations below 
-(the August 17 meeting is new; the August 25 meeting is the regularly 
-scheduled meeting you should already have on your calendars).
+      Sent:   Wednesday, September 26, 2001 11:14 AM
+      Sara -
 
- Tuesday, August 17, 9 am - 10 am in EB 30C2
- Wednesday, August 25, 9 am - 10 am in EB 32C1
+      As per Marie's instructions, please find attached a blackline
+      incorporating
+      the changes that will be required to be made in the final form of
+   ISDA
+      (modifications to the Notice and Set-Off provisions).  The attached
+   is
+      the
+      last version that I have but if the changes are acceptable, I would
+      suggest
+      that you take the changes and incorporate it into your form of
+   agreement
+      since it is the final version.
 
-Here is the North American legal issues list I prepared for Mark.  He 
-actually called me down to ask for it yesterday (my first day back no less).  
-Obviously I've kept it to just the major areas where there might be residual 
-legal risk.  He seemed satisfied enough with the format.  I explained that I 
-had mentioned his request to you and that you were working on a European 
-version which might turn out to be somewhat longer since you have so many 
-jurisdictions to deal with.
+       <<ENRON ISDA.REVISED 9.26.01.doc>>
 
-The Online Trading IT people have sent us a revised version of the long 
-descriptions and a document spelling out the "rules" for how they are put 
-together.  Louise is asking for our final comments by close of business on 
-next Wednesday (August 18th).  Since I will be out of town then, please 
-forward your comments and/or approvals directly to Mark Dilworth.  Questions 
-can be directed to Mark Dilworth, Marcello Romano or Louise Kitchen, all on 
-the online trading team.
-	
-	Mark Dilworth
-	
-	08/12/99 12:25:19 PM
-	
-Mark, 
+      Once reviewed, please let me know if the changes are acceptable - at
+      which
+      point you can forward to me a revised Schedule (without the signature
+      page)
+      via e-mail and I can have the agreement countersigned and replace the
+      Schedule with your revised Schedule.
 
-Attached are:
+      Thank you for your patience.
 
-A word document detailing the 'rules' by which product long descriptions are 
-structured. 
-A spreadsheet containing a tab for each data attribute. 
+      Regards,
+      Michelle
 
-The spreadsheet first page (LONGS) includes examples of the long descriptions 
-for a product out of each product type group (Canadian Gas, NA Gas etc.) 
-(these are in column V) - please note ANDY there are no definitions for Coal 
-or Emissions locations. 
+       - ENRON ISDA.REVISED 9.26.01.doc << File: ENRON ISDA.REVISED
+      9.26.01.doc >>
 
-On each of the subsequent sheets are the long description sentences for each 
-underlying data attribute that can contribute to a product (including one for 
-each product type) for legal review. 
+   **********************************************************************
+   This e-mail is the property of Enron Corp. and/or its relevant affiliate
+   and
+   may contain confidential and privileged material for the sole use of the
+   intended recipient (s). Any review, use, distribution or disclosure by
+   others is strictly prohibited. If you are not the intended recipient (or
+   authorized to receive for the recipient), please contact the sender or
+   reply
+   to Enron Corp. at enron.messaging.administration@enron.com and delete
+   all
+   copies of the message. This e-mail (and any attachments hereto) are not
+   intended to be an offer (or an acceptance) and do not create or evidence
+   a
+   binding and enforceable contract between Enron Corp. (or any of its
+   affiliates) and the intended recipient or any other party, and may not
+   be
+   relied on by anyone as the basis of a contract by estoppel or otherwise.
+   Thank you.
+   **********************************************************************
 
-The product type long description sheet also indicates which GTCs are 
-required. 
+Please review for accuracy.  Thanks.  Sara
 
-Please let me know if you have any queries - if I am not available Marcello 
-is in the right time zone, and is familiar with all aspects of the procduct 
-descriptions. 
+Sara-thank you for looking into this issue for us.  Here is a brief
+summary of what occured.
 
-regards
+UBS and Enron entered into a Sterling-UBS spot transaction on 11-19-01,
+which both parties confirmed and settled on 11-21. (UBS pays USD
+7,083,500 and receives 5 mio sterling).
 
-Mark
-
-Please note that my correct e-mail address is mtaylo1@ect.enron.com.  
-
-I understand that there may be a few additional changes but these are the 
-revisions from our meeting on Monday.
-David Forster
-08/10/99 08:49 PM
-Attached are copies of the documents which have been revised in accordance 
-with our meeting last Monday. Each document can be viewed in "native" or 
-redline format to highlight the changes.
-
-I'm not sure if outside counsel needs to see these, or just be told by inside 
-counsel that the changes have been made - I'll leave it to you to forward in 
-the morning if required.
+On 11-21 UBS and Enron erroneously confirmed the same trade again for
+settlement on 11-21. UBS made a second USD 7,083,500 payment to Enron's
+account at BA-Dallas on 11-21 (payment reference: FED IMA
+1121B1Q8052C001081).

@@ -1,75 +1,72 @@
-Mr. Kenneth Lay will not be able to attend.
+If you consider the operation critical a diesel and UPS will be required.
 
-Thank you
+Plasma displays run $10,000 to $15,000 per display plus any switching/av 
+equipment.
 
-Mr. Kenneth Lay, Chairman & CEO of Enron Corp. will not be able to attend the 
-May 16 event.
+We have a PI consultant on contract that could be available for your PI 
+project - typically $ 150.00 per hour plus travel and expenses.
 
-If you have any questions, please call me at 713/853-5769.
+The above assumes that no special hardware/software is required from The IMO 
+to dispatch these units.
 
-Thank you
+Please issue Two Purchase Orders to:
+OSI Software, Inc
+Attention: Richard Crounse
+Fax Number 281-920-6199
 
-Mr. Kenneth L. Lay, Chairman and CEO of Enron Corp. will not be able to 
-attend the November 16 - 17, 2000 6th Olympiad of the Mind.
+Enron Software Licensing Contact: Gene Diers, x36361
+Charge to Company Number 34K (East Power Generation - GENCO), RC 2176, Work 
+Order S30084
 
-If you have any questions, please call me.
+These purchase orders need to be issued by December 14.  Time is of the 
+essence.  The attached quotation from OSI Software is for reference.
 
-713/853-5769
+One purchase order should be titled:  Remote Monitoring - OSI PI Software 
+System
+The amount is:    $ 304,571.25
 
-Thank you
+Item    Description
+PI-BP    Server Base Package   $  75,000
+PI-IN-STANDARD-NT  OSI Standard Interfaces   $  60,000
+Custom Interfaces  Custom Interfaces   $  35,000
+PI-IN-ES-HABSC  Esca HABITAT-SCADA   $    5,000
+PI-Manage   Process, Datalink, ODBC, Batch  $  21,725
+PI-ActiveViewer   Web Enabled View   $  15,000
+PI-API    Application Programming Interface $    1,250
+PI System Manuals  PI System Manuals   $    1,000
+PI Client Manuals  PI Client Manuals   $    2,000
+PI-ActiveViewer Manuals PI ActiveViewer Manual   $            0
 
-Sharon:
+PI TSA Pricing   Technical Support Annual Fee  $  88,596.25
 
-Mr. Lay's e-mail address is kenneth.lay@enron.com
+The second purchase order should be titled: Remote Monitoring - OSI PI 
+Software Services
+The amount (Not to Exceed) is:  $ 157,750
+This purchase order is to be a Not-To-Exceed to cover variable costs as they 
+get charged for installations services, travel and living expenses, and 
+training.  The final invoiced amount is likely to be different from that 
+ordered.
 
-Please let me know if you have any other questions.
+Item    Description
+On-site Custom   On-site Custom Services  $  50,000
+Installation   Installation Services   $  67,500
+Training   Training Services   $  35,400
 
-Thank you
+Ramesh Swaminathan@ENRON
+09/18/2000 01:49 PM
+FYI
 
-Dick, I don't know if we answered this for you or not, but I'm sure it will 
-be fine for you to draft a letter for Ken's signature.
+Art,
 
-Rosie
+Please find attached my report on the PI installation at the ECP plants.  If 
+all goes as expected, we should be wrapped up by September 1.  The total cost 
+to date is approximately $75K with an additional $33K expected.  Please call 
+if you have any questions.
 
-Richard Leibert@ENRON_DEVELOPMENT
-05/01/2000 09:10 AM
-Ken,
+Regards,
+Rick Broussard
+(713) 853-5316
 
-Received communications from the Texas Department of Economic Development and 
-the Indo-American Chamber of Commerce.  Both would like to invite PM Vajpayee 
-to Houston during his U.S. visit in September.  The last time that we had a 
-PM here was in '94 with PM Rao.  I would like to support this action and 
-would recommend that we draft a letter for your signature.  Have discussed 
-same with Joe Sutton and have his support.
+Fine
 
-Dick
-
-Jeff, I will definitely show this to Mr. Lay.  However, I had a thought.  Why 
-don't you draft what you'd like him to say and then he can make changes to it 
-as he wishes.  That would really be helpful.
-
-Thanks.
-
-Rosalee
-
-Jeffrey McClellan@ECT
-04/28/2000 03:21 PM
-Ken,
-Thank you for the opportunity to meet today at the "Enron Teaching Excellence 
-Awards."  It was an indeed an honor and a privilege to finally speak to you 
-in person.  Ironically, when I returned to the office today I received your 
-interoffice mail concerning the below email.  I certainly understand that you 
-will not be able to attend many events as I am sure that your schedule is 
-quite demanding.  I believe that this group will benefit substantially by 
-knowing that you are aware that it exists and want to support it.  Is it 
-possible to send a brief email to UH alumni at Enron letting them know as 
-such?  If the alumni see that you support our efforts, they will take an 
-increased interest in participating and provide us a solid foundation with 
-which to work.  Please provide me any feedback you may have.
-
-As we talked about today, we would like to begin having occasional "brown 
-bags" in an effort to get the alumni better acquainted with the university.  
-I believe that we should have one with Dr. Smith to promote the image 
-campaign, changes at the university, the tier 1 status, etc.  If you could 
-make it that would be great but if not that is OK as well.  I will send you 
-the date when I have it.
+Do it quickly.

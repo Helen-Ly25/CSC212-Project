@@ -1,108 +1,81 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>41</OMNICalendarEntryID>
-        <OMNICreatedDate>6/20/2000 9:13:47 AM</OMNICreatedDate>
-        <OMNIStartDateTime>06/21/2000 12:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/21/2000 01:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/21/2000 01:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/21/2000 12:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/20/2000 09:15:00 AM</OMNIReminderTime>
-        <OMNISubject>Pre-PRC Mtg. - EB3109F (Baughman/Desk Heads)</OMNISubject>
-        <OMNIStartDate>06/21/2000 12:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/21/2000 12:00:00 PM-06/21/2000 01:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/20/2000 09:14:29 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+You can come down anytime.  The mornings will be the best time to learn, but 
+you can spend as much time as you want.  Since things are so crazy, I may not 
+be able to answer all of your questions immediately, but can answer them 
+later.  I will probably be on vacation next Mon and Fri.  You can start with 
+me tomorrow or next Tuesday, it's up to you.  We usually start trading around 
+8:30.  We usually start the day at 7:30 with the Gas Control and Weather 
+meeting.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>42</OMNICalendarEntryID>
-        <OMNICreatedDate>6/21/2000 11:36:52 AM</OMNICreatedDate>
-        <OMNIStartDateTime>06/21/2000 05:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/21/2000 05:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/21/2000 05:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>06/21/2000 05:00:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/21/2000 11:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Ed Baughman - EB3109F</OMNISubject>
-        <OMNIStartDate>06/21/2000 05:00:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/21/2000 05:00:00 PM-06/21/2000 05:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/21/2000 11:37:45 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+D
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>43</OMNICalendarEntryID>
-        <OMNICreatedDate>6/6/2000 4:51:42 PM</OMNICreatedDate>
-        <OMNIStartDateTime>06/21/2000 06:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>06/21/2000 08:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>06/21/2000 08:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNICalendarDateTime>06/21/2000 06:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>06/06/2000 05:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Dinner Mtg. (Delainey/Lavorato/Pagan/Shankman /Jacoby/Tricoli/Shively) - River Oaks Grill</OMNISubject>
-        <OMNIStartDate>06/21/2000 06:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>06/21/2000 06:30:00 PM-06/21/2000 08:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT;CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>06/06/2000 04:52:45 PM;06/06/2000 04:52:45 PM;06/13/2000 11:47:56 AM;06/20/2000 09:54:01 AM;06/20/2000 11:07:36 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Michael Olsen@ENRON
+12/07/2000 02:29 PM
+Daren,
+
+I was wondering if it would be OK for me to sit in with you one day to get a 
+general feel of your end of the process.  Pat had told me before he left that 
+it would help me better grasp the process as a whole.
+
+I understand the imminent cold weather is making things crazy, so now may not 
+be the best time to be in your way.  But let me know if I can spend a day,  
+morning, or even just an afternoon down there with you whenever it is a good 
+time.  I think it will help me very much in my role.
+
+Thanks.
+
+Mike
+
+Marlene, 
+
+Stacey put the contracts in intercompany mail before I got this notice.  
+Sorry.  Send them to us again and we will get them signed and returned 
+quickly.
+
+D
+
+Marlene Hilliard
+09/05/2000 03:53 PM
+Just a note, that the assignment and assumption agreement does not need to be 
+executed, but the amendments still need to be executed and returned to me.
+
+Marlene Hilliard
+Marlene Hilliard
+09/05/2000 01:37 PM
+Daren,
+
+This is true.  I did not learn of this until Friday September 1, 2000.  
+However, I still need to have the Oasis Contracts returned to me.
+
+Please return them in interoffice mail.
+
+Thanks so much.
+
+Marlene D. Hilliard
+Daren J Farmer
+09/05/2000 01:24 PM
+Marlene, 
+
+After discussions with the desk, we have decided to keep the Oasis contracts 
+under ENA.  So, we don't need to sign the contracts you sent earlier.  Let me 
+know if you have any questions.
+
+D
+
+Marlene Hilliard
+08/31/2000 12:36 PM
+I need to know the status of these contracts I forwarded to you on August 23, 
+2000 and August 25, 2000.
+
+Marlene Hilliard
+
+Sent by: Lillian Carroll
+TO:  Employees attending 75th Anniversary Celebration
+
+With the countdown underway for Houston Pipe Line=01,s 75th anniversary=20
+celebration in Galveston on September 9, here is information that I think y=
+ou=01,
+ll find helpful in finalizing your plans.  I=01,m delighted that almost 500=
+=20
+employees and their guests will be attending our anniversary celebration in=
+=20
+Galveston!

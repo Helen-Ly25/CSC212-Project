@@ -1,78 +1,91 @@
-Robert C Williams/ENRON@enronXgate
-	04/27/2001 04:15 PM
-		 
-A conference call has been scheduled for 9:00 PST/11:00 CST Saturday, April 
-28 to prepare for  the UC/CSU oral argument on Monday.  The call-in number is 
-1-800-991-9019.  The passcode is 6387431#.  I expect that the call will last 
-approximately 1-2 hours.  If you have any problems getting into the call, 
-please call me on my cell phone at 281-414-0364.  Thanks. 
+But companies such as Gemfire and U.K.-based Southampton Photonics
+are beginning to automate the manufacture of key optical
+components. Gemfire has figured out a way to combine diode arrays
+and waveguides into optical integrated circuits that can be
+produced using automated equipment. Theoretically, these circuits
+could be used in DWDM boxes, eliminating the need to have 40
+separate laser diodes and to connect each one by hand to a
+waveguide chip. For now, Gemfire is trying to get these chips into
+the optical amplifiers that regenerate fading light signals after
+they've traveled long distances. Gemfire has developed a diode
+array integrated with eight waveguides that would replace eight
+separate amplifiers, and thus could amplify eight separate strands
+of fiber. Over time, Gemfire will combine even more elements into
+its optical integrated circuits, including traditional electronic
+circuitry, so that conversion from the optical to the electrical
+domain can happen right on the chip. It is this approach that has
+allowed the private company to attract heavyweight investors such
+as Cisco Systems, Corning, Intel, and Kleiner Perkins. Floyd
+Kvamme, a partner from Kleiner who sits on Gemfire's board, was one
+of the founders of National Semiconductor. "So much of what we are
+doing reminds him of what they did in the early days of National
+Semiconductor," says Tompane.
 
-     
+Southampton Photonics offers a similar amplifier product. It, too,
+has invented an amplifier that can handle eight separate strands,
+except that its shares diodes between them. But Southampton is also
+branching out into some more daring pursuits -- as one might expect
+from a company co-founded by David Payne, who 15 years ago led the
+team that invented the erbium-doped fiber amplifier, the basis of
+most of today's optical amplifiers. Payne is now looking into other
+ways to control and manipulate light. One of the more intriguing
+solutions is a specialty fiber, known as a Bragg grating, that acts
+as a filter because its index of refraction changes along its
+length. Working with these fibers, equipment-makers might no longer
+have to build DWDM boxes with 40 specialty diodes. Instead, they
+could simply stock a box with a product from Southampton that
+combines standard, off-the-shelf diodes with these Bragg gratings,
+which are stuck in front of the diodes to get whatever wavelengths
+may be desired. Southampton Photonics makes these fiber filters
+through an automated, computer-controlled process that can create
+custom filters for clients in a matter of days rather than weeks.
+And the process is so fine-tuned that it will allow DWDM
+manufacturers to reduce the separation between the wavelengths
+going down a single fiber to 25 GHz, as opposed to the 50 to 100
+GHz intervals that are considered state-of-the-art today.
+Wavelengths must be separated by intervals because when they are
+too close together, the signals can get confused and distorted; by
+reducing these intervals, DWDM boxes will be able to cram 160
+different light beams down a single fiber.
 
-	"Julee Malinowski-Ball" <jmball@ns.net>
-	04/27/2001 03:42 PM
-	Please respond to "Julee Malinowski-Ball"
-		 
-Date: April 27, 2001
-RECENT EVENTS
+In a way, it's appropriate that Southampton Photonics is based in
+England. It was there, after all, that the Industrial Revolution
+took hold, first introducing the notions of automation and mass
+production. Thanks to Payne and his ilk, the optical-equipment
+industry -- a high-tech sector trapped in a low-tech method of
+production -- is about to be dragged into the 21st century.
 
--- Rule #1: Never assume an issue is done until the ink is dry from the
-Governor's signature (and even then you never know).  The Senate Republicans
-agreed late this week to oppose SB 28x (Sher), which makes several
-IEP-sponsored proposals to the siting process, due to a controversial
-provision added in the Assembly Appropriations Committee regarding
-unemployment compensation.  Assembly Republicans let it slide on process
-because CMTA and the Chamber's objections to the egregious language was so
-last minute.  Senate Republicans had more time to look at the issue and
-agreed not to let it go forward.  Since they control of the final vote in a
-bill requiring two-thirds, their united opposition stopped the bill, one
-vote shy.  The author was granted reconsideration and discussions will be
-on-going over the next week on how to proceed.  The best-case scenario at
-this point is getting one Republican to drop from the ranks.  Worst-case
-scenario is the bill dies, and our language gets picked up in another
-vehicle starting the whole process all over again.  The more likely
-scenario, however, lies somewhere in between.  Parties will agree to some
-compromise language, send the bill back to the Assembly to make the
-appropriate changes, then bring it back to the Senate for a clean vote.
+Lagniappe:
 
--- Long-term contracting was moved to the front burner this week by Asm.
-Wright (AB 57) and Senator Morrow (SB 997), both with different results.
-Both measures, which are almost identical, set forth a criteria which, if
-followed by an IOU when signing a long-term contract with an energy
-supplier, would eliminate the need for a reasonableness review by the CPUC.
-AB 57 passed out of the Assembly Utilities and Commerce committee with
-little discussion and a few technical amendments.  SB 997 faced a longer,
-more difficult hearing in front of Senator Bowen's Energy Committee.  IEP,
-along with the three IOUs testified in support of the measure, while TURN
-expressed great concerns with the concept of leaving the CPUC out of the
-picture.  In the end, the Senate committee agreed to put the bill off for
-further discussions, passed a motion in support of getting the appropriate
-rule waver so the bill can be heard again after Friday's policy committee
-deadline, and scheduled a stakeholder meeting for Thursday morning.  Senator
-Burton announced on the Senate Floor Thursday morning, however, that all
-requests for rule wavers would be denied.  AB 57 appears to be the only
-active vehicle on this issue, and IEP will be at the negotiating table
-providing input on the language as it moves forward.
+Last month, I wrote a feature on Enron in the January/February
+issue of eCompany Now titled "The Power Brokers." So guess what
+Business Week's current cover story on Enron is called? "The Power
+Broker." Now, you'd think the editors at Busy Week could come up
+with their own headline -- sorry, dropping the "s" does not count
+as an original thought.
 
--- AB 60x is scheduled for hearing next week in the Senate Energy Committee.
-IEP met with committee staff this week, which revealed some possible
-latitude in amending the bill.  IEP and other member company lobbyists will
-be pushing hard for an opposed position from the rest of the committee
-before the hearing Tuesday afternoon.  At this time, however, we do not have
-any alternative language for the bill.  After further review by some IEP
-member companies, the previously drafted amendments appear unworkable and
-were withdrawn from consideration.  We anticipate on waiting to see where
-the committee on Tuesday takes the issue before another attempt at drafting
-alternative language.
-
--- SB 1x (Soto/Scott) was amended this week before its hearing in the Senate
-Appropriations committee next week.  The new language finds a backdoor to
-the price cap issue by imposing a 100 percent tax on the sale of electric
-power that exceeds a base price of $80 per MW/hr.  CMTA, the Chamber and
-CalTax will be coordinating strategy for the hearing with IEP and the
-generators, but despite the bill's multiple constitutional and legal
-problems, most admit the measure will move forward with little trouble.  A
-new player on the scene will probably provide the most noteworthy testimony.
-InterGen North America, which is developing a 900 MW power plant in Palm
-Springs, plans on testifying that if this measure is signed by the Governor,
-they will absolutely pull the project and go to Oklahoma.
+Anyway, Enron's soon-to-be CEO, and Busy Week cover boy, Jeff
+Skilling stopped by our San Francisco office Wednesday. And one of
+the things that really stood out from the conversation (after I
+just barely beat him at a game of foosball) is that he is
+particularly gloomy on the economy's prospects. Not a good sign
+coming from the guy who runs one of the 20 largest companies in
+America (Enron's 2000 revenues totaled $101 billion). "I think we
+are headed for a recession," he says. "Look at credit spreads for
+companies. You can't get money. That says the marketplace expects
+big defaults." If companies can't get money, Skilling reasons,
+"what you will see is a big slowdown in the deployment of
+technology." And he does not think this slowdown is a mere
+inventory correction that will pass in a couple of quarters. The
+situation reminds him of the bust in the oil and gas industries
+during the 1980s, which followed a similar boom in capital spending
+to produce more oil. "It took decades to chew through all that
+extra capacity," he remembers. This time, the capital spending has
+been on routers, servers, and telecom equipment. And the companies
+who make that Internet plumbing may not have seen the worst of it
+yet. "All of these guys are going to hit the wall," predicts
+Skilling. The smart thing to do would be to cut back production to
+match lowered demand. But the danger is that, just like the oil and
+gas companies of yesteryear, "instead of producing less, they will
+produce more to keep their creditors at bay. And it will feed on
+itself."

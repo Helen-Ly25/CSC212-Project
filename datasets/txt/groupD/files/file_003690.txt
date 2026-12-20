@@ -1,75 +1,74 @@
-Susan,
-Thank you. This looks good. To answer some of your questions, price is per mw, not per deal. Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded. 
+Location :  EB3125B
+Time :  13:00 - 14:00
+Date : July 31st
+
+Agenda Items
+
+Bryn Adams who is the Enron TIBCO account rep has been invited to update our 
+team on how the TIBCO product can benifit our project.
+
+Introductions
+TIBCO overview
+Enron TIBCO applications
+Enron contacts for support 
+Tibco contacts for support & technical questions
+Questions
+Action items
+
+Attached is the final report on data warehousing.  If you have any
+questions, please feel free to call.  If you need a hard copy, let me know
+and I will put it in the mail tomorrow.
+
+Edd
+
+ <<enron_warehousing_report_cover_letter.doc>>
+<<enron_data_warehousing_final_report_cover_page.doc>>
+<<enron_data_warehousing_final_report.doc>>
+
+ - enron_warehousing_report_cover_letter.doc
+ - enron_data_warehousing_final_report_cover_page.doc
+ - enron_data_warehousing_final_report.doc
+
+Jeffrey T Hodge
+07/27/2000 10:46 AM
+Sent by: Jenny Helton
+Attached is a memo detailing Antitrust Training.
+
+Rain
+
+Please setup a meeting with this guy for next week
+
+thanks
+Bill Brogan@ENRON
+07/26/2000 07:49 PM
+As per our discussions earlier today, would either of you or someone in your 
+area be able to spend an hour or two educating me on the various market 
+forces in the Central Region.
+
+I would greatly appreciate any help in learning more about this market.  
+Please let me know what arrangements would work best.
+
 Thanks,
-Bill
 
-Bill,
+Bill Brogan
 
-Here's an outline of what we talked about for the average price spreadsheet:
+Technical issues
 
-Pull deals for WHourly at Mid-Columbia, WSCC_N, NP15, SP15, and (Palo Verde +) WSCC_S
-In a tabular format display:  Average price from the schedules for buys and sells for each hour in each region (i.e. Mid-Columbia, WSCC_N, etc.)
+1) When some of the members of the chat room begin to talk, their microphone 
+volume starts to trail off.
 
-Underneath the table display:
-On Peak average 
-Off Peak average
+2) Many of the users use the ctrl button in their daily activities.  The talk 
+button needs to be changed to an F# key.
 
-for later:  (i.e. next version)
-sort by groups:  24inc, EOL, EPEC
+3) We have trouble with latency.
 
-For clarification:
-Average price is per MW not per deal?
+Please contract Brent Tiner to help with these issues.
 
-I've asked Susmitha Nalluri to work on this for you.  She sits 2 desks down from me and works on the VMS team.  She has experience with spreadsheets, however she is not yet familiar with the EnPower view of the database.  I have given her a query to give her a jumpstart on pulling the data data you need from EnPower.  She and I have also met to go over where the data is being pulled from.  In my abscence she can go to Lei, Pete, Matt or David about questions regarding the EnPower Data.  I told her to feel free to ask you or Kate any questions.  I brought her down to meet you and Kate but did not realize you both (as well as most people) had left around lunchtime.
+Thank You
+Hunter
 
-Kate,
+                        	
+	Enron Technology
+	
 
-I told her you would be bringing her more information on the Dow Jones sheet.  I forwarded Susmitha our earlier emails about it.
-
-Susan Amador
-503.464.8681 office
-503.703.6714 cell
-
-Allegheny's SC is now APX 5. Contact numbers are below.
-
-Thanks
-Bill
-> NOTICE TO MARKET PARTICIPANTS
-> Allegheny Energy Supply is changing their SCID
-> 
-> Effective Trade Date Monday, October 1, 2001 Allegheny Energy Supply
-> (currently using APX1) will begin scheduling energy trades and bids under
-> the new SCID; APX5.  Their OLD SCID 'APX1' WILL NO LONGER BE VALID.
-> All of Allegheny Energy Supply's scheduling transactions will use the new
-> SCID beginning with submission of Day Ahead schedules for Trade Date,
-> Monday, October 1, 2001. 
-> Any advance schedules that may have already been submitted using the old
-> SCID, 'APX1', must be removed (deleted) and rescheduled using the new
-> SCID,
-> APX5.
-> If you have any questions regarding the scheduling of transactions with
-> Allegheny Energy Supply, please contact: 
-> *	APX5 Scheduling D/A, 408-562-9112
-> *	APX5 Scheduling H/A, Real Time desk 408-562-9112
-> *	Other Issues / Questions, Erik Lopez 626-281-9475
-> *	Allegheny Energy Supply 212-224-8850
-> 
-> Distributed on behalf of Allegheny Energy Supply to facilitate the
-> transition to their new SCID.
-> 
-> 
-> ----
-> Devon Walton
-> Automated Power Exchange, Inc.
-> Manager, Market Operations
-> 5201 Great America Parkway Suite 522
-> Santa Clara, CA 95054
-> Phone: (408)517-2131   Fax: (408)517-2985
-> Email: dwalton@apx.com
-> Web: www.apx.com
-> 
-
-Grace,
-What is a CPE certificate?
-
-B
+Hunter:

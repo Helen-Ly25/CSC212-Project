@@ -1,75 +1,77 @@
-Chewco SLP Exposurer				
-3TEC Warrants		                   -   		
-Place Resources		                   -   		
-Avici Systems		                   -   		
-Catalytica After 12/14		                   -   		
-Quicksilver				
-Ameritex		      727,836.22 		
-Hughes Rawls Note		                   -   		
+Mark, we should rotate the desk (as per this email).  Shall I speak to the 
+group or would you prefer to do it?  SS
+Susan Bailey
+01/04/2000 04:39 PM
+Sara, 
 
-Rakesh
+With end of 1999 so came the end of my four (4) month rotation as the Legal 
+Contact for the Confirmation Desk.  Back in August, Carol, Shari and you had 
+determined that a Confirmation Desk Rotation was essential, and had therefore 
+designated me to serve the September 1, 1999 - December 31, 1999 rotation.  
+It was my understanding, Susan Flynn would begin her rotation commencing on 
+January 1, 2000, with Marie Heard following at the expiration of Susan 
+Flynn's term.
 
-Rudi,
+However, your recollection as to who follows me may be different.  Also, you 
+want to discuss this matter with Mark since he was not in attendance at the 
+August meeting.
 
-Makes sense. Let's meet with Gordon. I shall ask Rakesh to set up a meeting. 
+Thanks.
 
-Another question: do you know if the collar was hedged by the equity desk?
+Here's the original blackline.  Leave me a voice mail with the names and I'll 
+revise my latest blackline today so that we can satisfy Cargil.  SS
+Tanya Rohauer
+12/08/99 11:14 AM
+Russell Diamond
+12/08/99 10:32 AM
+These are the changes that Cargill wanted to Enrons outgoing form of 
+Guaranty.  I also attached the redline version of the draft with Cargill's 
+changes.
 
-I would expect a cash event related to the exercise of the put that will affect Enron's
-liquidity at some point.
+1.  In the WHEREAS clause, a number of Cargill entities and a number of
+Enron entities are listed, as are a number of different types of
+transactions.  You should review this carefully to make certain all
+appropriate entities are listed, as are all different types of
+transactions.
 
-Vince
+2.  Paragraph 1 - Third Line - add after "Counterparty" ",its successors and
+assigns,".
 
-Ding --
+3.  Paragraph 1 (b) - add the following after "($20,000,000.00)" ", together
+with reasonable attorney fees (and other reasonable out-of-pocket costs and
+expenses) of Counterparty incurred in the enforcement of this Guaranty."
 
-As ENE stock and the stock market in general has been hammered lately, perhaps it is a good time to call Gordon McKillup and determine how the various Raptor portfolios are postured.
+4.  Paragraph 6(b) before "presentment" add "dilligence".
 
-As you may recall from the prior analysis, they placed a option collar around the collateral (ENE stock).  At that time, they felt that it would support the portfolio to around $20 / share.  The main assumption, however, was that the assets in the Raptor structure would not devalue.  Of course, for the public equities such as AVICI this is simply not the case.  At the time of the initial analysis in March, AVCI traded at roughly $17 / share and it now trades at $3.65 / share on approximately 1.1 million shares.  OOPS!
+5.  Paragraph 6 - Third Paragraph - Second line - delete "immediately".
+ Also - typo at end of line.
 
-Rudi  
+6.  Paragraph 6 - Third Paragraph - 5th line - Replace "five (5)" with
+"fifteen (15)".
 
-Any comments on this person?
+7.  Paragraph 6 - 5th line Delete "such".
 
-Vince
-Dear Vince,
+8.  Replace Paragraph 7 with the following:  "The Guarantor further
+agrees that all payments made by the Company to Counterparty on any
+Obligation hereby guaranteed will, when made, be final and agrees that
+if any such payment is recovered from, or repaid by, Counterparty in
+whole or in part as a result of any final court order in any
+bankruptcy, insolvency, or similar proceeding instituted by or against
+the Company, this guarantee shall continue to be fully applicable to
+such obligation to the same extent as though the payment so recovered
+or repaid had never been originally made on such obligation.  However,
+in no event shall this provision be interpreted to allow Counterparty
+to recover more from the Guarantor, Company, or any combination of the
+payments from both such parties, than the Company's total obligations
+under the Agreement hereby guaranteed."
 
-I hope you are doing well.  I would like to ask a favor.  Please take a look at this resume and let me know if this person can meet any needs in your group.  Ms. Jokhadze seems very interested in your area and already interviewed with Maureen Raymond.
+9.  Paragraph 8 - Replace "Texas" law with "New York" law.
 
-Maybe we can go to lunch whenever you are available.
-
-Thanks in advance,
-Bessik
-
-Batono Bessik,
-
-It was a pleasure speaking to you.  I appreciate the information you provided and your guidance on the opportunities at Enron.  As you recommended, my chances would be greatly enhanced if with your assistance other managers review my credentials.  
-
-I would be very grateful if you could communicate my interest to Mr. Vince Kaminsky.  I am certain my qualifications would be a good fit for a number of positions in his division.
-
-I have also applied for the associate program and perhaps you could advise me on how be considered for the program.
-
-My resume is attached.  Once again I sincerely appreciate your assistance. 
-
-Best regards,
-
-Thea Jokhadze
-
- 
-                 
-
-Vince,
-
-Sorry for being terse.  It is Hanover Compressor.  R2 was long swap @ $44.875 (about 5.5 MM shares) with a collar ($34.875 and $94.68), according to my information. It is presently trading around $30.
-
-Rakesh
-
-Rakesh,
-
-HC stands for ...?
-
-Vince
-
-Vince,
-
-I met with Gordon yesterday and have up-to-date information on the public and private hedges we placed in Raptors 1 and 2.  There has been value loss there.  The following are the current values for R1. I shall cross-check the values again before we model these into our liquidation valuation.
-For R2, HC is the only remaining value, it appears.  However, we have already entered into a contract with Bear and Stearns who are shorting HC presently and wll settle with Enron around October, 2001, after Enron makes its sale.  So, it may not be relevant if we want to look at the liquidation value at maturity from a volatility perspective.
+see the doc below for making revisions.  ss
+Tanya Rohauer
+12/08/99 11:14 AM
+Russell Diamond
+12/08/99 10:32 AM
+These are the changes that Cargill wanted to Enrons outgoing form of 
+Guaranty.  I also attached the redline version of the draft with Cargill's 
+changes.

@@ -1,75 +1,78 @@
-Boarding  <javascript:FlightPBT('IAH||||12/26/2001||1610|||||*|');> Totals
-(PBT) 	          Pass
-<javascript:NonRevList('IAH||||12/26/2001||1610|||||*|');> Rider List
-Change  <javascript:ChangeSeg('1+1610+Wednesday, December 26,
-2001+VZW60V+IAH+EWR+0');> Segment
-  <https://intranetres.coair.com/res/images/spacer.gif>
-  <https://intranetres.coair.com/res/images/spacer.gif>
-633 	Friday, December 28, 2001 	LGA 	6:00 AM 	IAH 	8:40
-AM 	738 	3 hr 40 min 	Snack
+Vince
 
-Boarding  <javascript:FlightPBT('LGA||||12/28/2001||633|||||*|');> Totals
-(PBT) 	          Pass
-<javascript:NonRevList('LGA||||12/28/2001||633|||||*|');> Rider List
-Change  <javascript:ChangeSeg('3+633+Friday, December 28,
-2001+VZW60V+LGA+IAH+12/26/2001');> Segment
-  <https://intranetres.coair.com/res/images/spacer.gif>
-Pass Class	 Name
-<https://intranetres.coair.com/res/images/spacer.gif> Assigned Seat(s)
-SA1P72 	JAMESH WHITTAKER
-<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+Scott Wakefield <scottw@mathworks.com> on 08/09/2000 06:38:47 AM
+Hello Vince :
 
-SA1P72 	CHERYLL WHITTAKER
-<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+I'm the Territory Manager for the MathWorks, we develop MATLAB technical
+software. We've recently developed tools well suited for Energy Trading
+Industry.
 
-SA1P72 	NICOLEE WHITTAKER
-<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+Enron has used our products in the past, but all of those end-users have
+left Enron.
 
-SA1P72 	SALLY BECK
-<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+Risk Management and Research groups at Southern Energy, TXU, Dynegy, El
+Paso Energy, Koch, Calpine, Reliant and others have recently started using
+our products in the following ways.
 
-SA1P72 	MEGAN BECK
-<https://intranetres.coair.com/res/images/spacer.gif> No Seats Assigned
+1. Create sophisticated option pricing models, risk analysis models, and
+stress analysis models. Creating GUI front ends for the end-users.
+2. Pull in Data from ODBC, Corba, and SAS databases to evaluate.
+3. Visualize the results and quantify the solution.
+4. Compile these models and distribute these applications to their
+Traders, Analysists and Managers with no distribution costs.
 
-Boarding
-<javascript:FlightPBT('IAH||||12/26/2001||1610|||||*|LGA||||12/28/2001||633|
-||||*|');> Totals (PBT) 	          Pass
-<javascript:NonRevList('IAH||||12/26/2001||1610|||||*|LGA||||12/28/2001||633
-|||||*|');> Rider List
+Who should I contact at your company to discuss Enron's situation to see if
+our can help Enron as it has with our other Energy customers?
 
-  _____
+Thank you for your time and help.
+==================================
+Scott Wakefield
+The MathWorks, Inc.
+Phone: (508) 647-7282
+Fax: (508) 647-4275
+E-mail: swakefield@mathworks.com
+http://www.mathworks.com
+==================================
+MATLAB News Group:
+news:comp.soft-sys.matlab
+==================================
+Visit the new MathWorks Store and buy MATLAB, Simulink
+and all of our products online
+http://www.mathworks.com/store/
 
-This PNR has been eTicketed.
-In order to make changes to this eTicketed PNR please click on the Change
-Segment link below each segment,
-call Continental Reservations or call 1-866-Fly-ePass.
-  <https://intranetres.coair.com/res/images/spacer.gif>
+Shirley,
 
-  <https://intranetres.coair.com/res/images/left_corner_bottom.gif>
-<https://intranetres.coair.com/res/images/spacer.gif>
-<https://intranetres.coair.com/res/images/right_corner_bottom.gif>
-  <https://intranetres.coair.com/res/images/spacer.gif>
+Please, put it on my schedule.
 
-  <https://intranetres.coair.com/res/images/select.gif>
-<javascript:CancelPNR('VZW60V');> Cancel PNR
-<https://intranetres.coair.com/res/images/pipe.gif>
-<javascript:ChangePage('VZW60V', 'RequestReceipt.asp', '3');> Request R
+Vince
 
-The Document Company
-            XEROX
- Cheryl Whittaker
-Business Planning & Productivity
-TOSS Marketing Operations
-(713) 888-6319  or  8*758-6319
+The below meeting is going to take place today in EB32C2.
 
- - Notebook.jpg << File: Notebook.jpg >> 
+Thanks,
+Rain
+Barbara Lewis@ECT
+06/19/2000 10:25 AM
+The meeting to discuss "Var, Reporting and Resources II" will take place 
+every Tuesday at 3:00p.m. beginning June 27, 2000.
+ Please adjust your schedule to reflect this weekly reoccurring meeting.  
 
-We need your help in completing the following today, per Sally Beck's voice mail message:  
+Many thanks,
+Barbara Lewis
 
-Review your tab in this e-mail to verify the list of retained employees (your name should be in the list as well).
+Vera,
 
-Where applicable, if you have employees designated to go to NewCo, please indicate that on your list (we are striving for a list of employees who will remain with the estate).  
+We shall talk to the accounting group about the correction.
 
-Return a hard copy of your list to Marla Barnard by 2:00 PM today, with your signature that the list is accurate and complete, or with appropriate changes/updates noted.  
+Vince
 
-Complete a summary template being sent to you by either Kerry Roper or Mike Galvan that will give us your total number of employees (with subtotals for those going to NewCo and those remaining with the Estate) and your total number of employees.  Please complete this by 2:00 PM also.
+08/09/2000 03:26 PM
+Vera Apodaca@ENRON
+Vera Apodaca@ENRON
+Vera Apodaca@ENRON
+08/09/2000 03:26 PM
+08/09/2000 03:26 PM
+Per mail dated June 15 from Kim Watson,  there was supposed to have occurred 
+a true-up of $274.7 in July for the fist six months of 2000.  Reviewing July 
+actuals,  I was not able to locate this entry.  Would you pls let me know 
+whether this entry was made,  if not,  when do you intend to process it .  
+thanks.

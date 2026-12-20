@@ -1,85 +1,79 @@
-New York, Feb. 28 (Bloomberg) -- California Governor Gray
-Davis said he intends to ask power generators to accept partial
-payment for power sold to the state's cash-strapped utilities this
-summer and winter, Wall Street analysts who attended a closed-door
-meeting with the governor said.
-     ``It looks like the people he wants sharing the pain are the
-companies generating power sold to utilities,'' said Kevin Boone,
-a bond analyst with Bear, Stearns & Co. who attended the meeting
-in New York. ``He wants to force them to take cents on the dollar.
-That seems to be what his initial proposal will be.''
-      PG&E Corp.'s Pacific Gas & Electric, and Edison
-International's Southern California Edison, the state's largest
-utilities, are near bankruptcy after accumulating more than $12
-billion in debt buying power from generators at soaring prices.
-Regulators have not let the utilities pass on most of their power-
-buying debt to consumers.
-     Davis said some generators have approached him with offers to
-accept less than full payment, said Michael Worms, a utility
-analyst with Gerard Klauer Mattison & Co. Davis spoke to about 35
-analysts from Wall Street and energy-research firms in New York in
-a meeting that was criticized by investors and analysts who were
-not allowed to attend.
+I basically just noticed that load had risen above observed normal levels in
+July for EPMISCE1, EPMIPGE1, EPMIPGE2, and EPMIPGE3. I was wondering if you
+knew why this was happening? On my phone message I also indicted that I had
+seen schedules going up as well and assumed that you may be picking up new
+customers.
 
-                        No Names Mentioned
+Thank you,
 
-    Davis didn't specify which companies came to him with partial-
-payment proposals, analysts said. Duke Energy Corp., Calpine
-Corp., Willams Cos., Dynegy Inc. and Reliant Energy Inc. are among
-the biggest suppliers of electricity to California utilities.
-    ``I'm not aware of him talking to anyone at Duke about
-forgiveness,'' Duke Energy spokesman Tom Williams said.
-      Reliant spokesman Richard Wheatley said Davis's proposal
-``doesn't really come as a surprise'' because politicians in
-Sacramento, the capital of California, have been discussing the
-idea for weeks. Reliant has opposed anything other than full
-payment of its debts.
-    ``Williams fully expects to be paid the money that is owed
-us,'' spokeswoman Paula Hall-Collins said. ``We have worked in
-very good faith with the state, selling voluntarily into the
-market, negotiating with them for long-term contracts and working
-with them to solve the problem.''
-      Enron Corp., an energy trader that has set aside unspecified
-reserve for possible losses in California, has not been approached
-about debt forgiveness, said Karen Denne, a company spokeswoman.
-      ``This proposal. . . is news to us,'' and does not address
-the immediate problem of electricity shortages in California this
-summer, Denne said. Industry analysts say California, which has
-already had scattered blackouts this winter, will face more this
-summer when power demand surges.
+David Alvarez
+Market Quality
+(916) 608-5915
+Dalvarez@caiso.com
 
-                     Buying the Grid
+Please use this updated doc., I just noticed that I butchered the name of Dennis Benevides
 
-     Davis said at the meeting that negotiations to buy PG&E
-Corp.'s power transmission system may take another 30 days, though
-he was optimistic an agreement could be reached within two weeks,
-analysts said. He offered few other specifics on the PG&E talks,
-said Steve Fetter, group managing director of global power for
-Fitch Inc.
-     State officials are trying to reach agreement with PG&E and
-Edison, as well as with Sempra Energy, to buy their transmission
-lines as part of a plan to help them pay debt and borrow money at
-low interest rates to avoid bankruptcy. A tentative agreement to
-buy Edison's lines for $2.76 billion was reached last week. Talks
-with Sempra are continuing.
-     The governor said he was optimistic an agreement with PG&E
-could be reached in two weeks, but negotiations could drag on
-longer, Fetter said.
-       ``We are making progress,'' Davis said at a news conference
-after the analysts meeting at the Cornell Club on the east side of
-Manhattan. ``We are close to a final agreement with (Edison) and
-relatively close with Sempra.''
-      The governor told analysts he's confident he can get a
-utility rescue plan that doesn't require an immediate rate
-increase, but Davis did say that rate increases are going to be
-needed at some unspecified time in the future, Fetter said.
-    Davis said he wasn't sure if he resolved all of analysts'
-doubts about California's plans to save its utilities from
-bankruptcy.
-    ``He's in a hole and he's got a long way to go to get out of
-it,'' said Paul Patterson, an analyst with Credit Suisse First
-Boston who attended the meeting. ``We still don't have a final
-solution in sight.''
-     Shares of San Francisco-based PG&E fell 9 cents to $13.96.
-Rosemead, California-based Edison shares fell 4 cents to $14.90.
-San Diego-based Sempra fell 16 cents to $22.15.
+ 
+Attached is the update slides for Tuesday.  Chris as you will see Phase 5 needs some bullet point description.  If you don't have a chance to fill in I will come up with something.  You can reach me at x58240.  Thanks
+
+ << File: Update information 91001.doc >> 
+
+Amy,
+=09This is Steve Hall's  response to the issue with CERS. If you need any h=
+elp w/ this, he has volunteered to get on a conference call with CERS. Let =
+me know if you need any further assistance on this item.
+
+=09=09=09=09=09=09=09Chris
+
+Chris,
+
+The issue here is whether the CalPX or California Energy Resources Schedule=
+r ("CERS") owes us $186,000 for the power we delivered to the CalPX from Fe=
+bruary 1st through 6 under our block forward contracts.=09=09=09=09=09=09
+
+The State of California, i.e., CERS, is responsible for payment of this pow=
+er.  It is true that we scheduled the block forwards through the Cal PX on =
+Feb. 1-6, and that we did not schedule this power through CERS until Februa=
+ry 6 (delivery on the 7th).  But Governor Davis issued Emergency Orders D-2=
+0-01 and D-21-01 on January 31st.  Under these Orders, the So. Cal. Edison =
+and PG&E block forward contracts were "hereby commandeered by the State of =
+California to be held subject to the control and coordination of the State =
+of California."  The Orders were effective "immediately."  Because the Orde=
+rs was effective on January 31st, the State had title to the contracts from=
+ January 31st forward.  Section 8572 of the California Emergency Services A=
+ct authorizes the Governor to commandeer private property, but requires the=
+ State to pay the "reasonable value thereof."  Therefore, since the State o=
+f California had legal title to the contracts and the power supplied under =
+those contracts on February 1st, the State of California---through CERS---i=
+s responsible for paying for power delivered on February 1st, and forward. =
+=20
+
+Responsibility for payment falls on the party with title to the power, not =
+the party responsible for scheduling the power.  Just because the CalPX con=
+tinued to schedule power for a few days while CERS got its act together doe=
+s not mean that the PX was responsible for payment.  Once California took t=
+itle to the power,---and all the benefits of having the power---it also ass=
+umed responsibility for payment.=20
+
+I would be happy to explain this to CERS, if you want.  Let me know.
+
+Steve=20
+
+Thank you
+
+I'll take a look at this today, Chris.
+
+Steve,
+=09Take a look at the e-mail and give me you insight. We talked about this =
+a few months ago and never came to a solid conclusion. I just want to try a=
+nd put it to bed. Thanks for your help on this matter and I hope all is goi=
+ng well for you.
+
+=09=09=09=09=09=09=09Chris
+
+Hi Chris,=09
+=09
+=09I wanted to check on California Energy Resouces Scheduling - the piece t=
+hey disputed paying us in February.  Virginia had in DMS that you are handl=
+ing this now. So, to refresh your memory, they did not pay us $186,000 in F=
+ebruary - broken down as follows:

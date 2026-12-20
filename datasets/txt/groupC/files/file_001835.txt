@@ -1,85 +1,74 @@
-Greetings, Mark.  Can you give Jeff a call at the office today when you have 
-a minute?  He's anxious to talk to you...  713.853.6894.  Hope all went well 
-and as expected on Wednesday!  SRS
+Thank you,
 
-Matthew, Jeff's soundbite is "the transformation of gas and electric 
-markets."  Hope this helps.  SRS
+Stephanie Sever
+713-853-3465
 
-Matthew Scrimshaw@ECT
-02/09/2001 03:06 AM
-Sherri - Let me have Jeff's preferred September dates and I'll make sure we 
-get one of them fixed.
+Biliana,
 
-It would be helpful if Jeff could give me a sound bite to headline his 
-discussion for the group.  One obvious area of interest is how Enron has 
-transformed itself over the last ten years to the P/E ratio of 50+ we see 
-today.  Another area of interest would be Enron's perspective of free 
-markets, regulators and California.  Please let me know Jeff's preference.
+Do you have a copy of the detailed procedures that Chuck prepared for the morning reports?  I am looking for a copy in excel if you have them.
 
-Matthew
+KK
 
-   
+Let me know if there is anything I help you guys with for the controls reports.  I would like to be involved in this process to understand it better.
 
-Sent by: Sherri Sera@ENRON
-Matthew, my apologies for the delayed response.  Jeff is definitely 
-interested in chairing the September 2001 meeting.  Please let me know if 
-you  have any dates in mind and we'll see how they work on Jeff's schedule.
+Kam
 
-Regards,
-Sherri Sera
-713.853.5984
+Thanks,
 
-Matthew Scrimshaw@ECT
-01/31/2001 02:58 AM
-Jeff,
+Chris was able to get me a copy of that yesterday.
 
-As you may recall from our discussion on your visit to London last summer, 
-one of the challenges we have in Europe is raising the external profile of 
-Enron.  To help address this, I recently replaced Ralph in a group of UK CEOs 
-which meet monthly, so I can continue to raise awareness of Enron's 
-businesses and generally network.   At each lunch meeting which lasts around 
-two hours, one of the CEOs makes an informal 20 minute speech on a current 
-business subject of their choice and then a discussion follows.
+KK
 
-The group has asked if you would like to chair the meeting in September 2001 
-on a date of your choice.  At the end of this note there is a list of the 
-current membership.  I have been to one meeting and only around a third 
-attended.
+Kam - sorry for the late response but I was on vacation yesterday.  Attached is a blank book request form.  Please let me know if you have any questions.
 
-Please let me know if you are able to commit time to this.  There is no 
-problem if you decline.
+Thanks,
+Susan
+x3-1462
 
-Matthew
+Susan,
 
-Sir David Barnes CBE   Deputy Chairman, AstraZeneca
-Sir John Browne    Group Chief Executive, BP Amoco
-Keith Butler-Wheelhouse  Chief Executive, Smiths Industries
-Gordon Campbell   Chief Executive, Badcock International
-Sir Colin Chandler   Chairman, Vickers Defence Systems
-Bill Dudley    President, EAMS Region, Bechtel Limited
-Niall FitzGerald    Chairman, Unilever
-Jonathan Fry    Chairman, Elementis
-John Gardiner    Chairman, Tesco
-Rick Haythornthwaite   Chief Executive, Blue Circle
-Ralph Hodge    Chairman, Ralph Hodge Associates
-Sir Roger Hurn    Chairman, Marconi
-Peter Job    Chief Executive, Reuters Group
-Sandy Leitch    Chief Executive, Zurich Financial Services
-Francis Mackay    Chairman, Compass Group
-James McAdam CBE   Chairman, Signet Group
-John McGrath    Chairman, The Boots Company
-Gordon Owen CBE   Chariman, Energis Group
-Mathew Panikar    Managing Director, Reliance Europe
-Sir John Parker    Chairman, Lattice Group
-Hamish Richie    Chairman, Marsh Europe
-James Ross    Chairman, National Grid
-Sir Nigel Rudd    Chairman, Kidde
-Ross Sayers    Executive Chairman, Innogy
-Takumi Shibata    President and CEO, Nomura International
-Dr Rolf Stomberg   Chairman, Proudfoot Consulting
-John Sunderland   Group CEO, Cadbury Schweppes
-Rana Talwar    Group CEO, Standard Chartered
-Ed Wallis    Chairman, PowerGen
-Sir Peter Walters   Chairman, SmithKline Beecham
-Phil Watts    Chairman Designate, Royal Dutch Shell
-John Weston CBE   Chief Executive, BAE Systems
+Could I please get a copy of a blank book request from you.
+
+Thanks
+
+Kam
+
+there is a book request form in Netco\controls\Book request form.xls.  I put in the west desk books already.  Susan is checking to see if we can use those portfolio and book codes, if not we'll change them.
+
+KK
+
+Yes,
+
+The first three legs are the purchase for 80,000/d.  Leg 4 is the annuity, and leg 5 is the put.
+
+I don't think I know what you are asking.
+
+KK
+
+See attached Summary Sheet, they all seem to be the same Tagg #'s with different legs.
+
+It looks like legs 1,2,3 are part of the Purchase, while the other legs are part of the Resid Swap.
+
+Thanks Russell
+
+ << File: PanNat Update (12.11.01 )- Summary Sheet.xls >> 
+
+Darren
+
+The counterparty short name you gave me doesn't exist in TAGG.  Is this a new name?
+
+Kam
+x3-5781
+
+Will anyone be taking Tori's place or are we down to 9 books?
+
+KK
+
+Mike,
+
+We will be setting up both physical and financial books for everyone.  I know not everyone will have physical but to keep it consistent everyone will have both just in case.  I have the 10 names you sent Jeff earlier, please let me know if that changes.  Do you know what the structure going to look like? ie.  will each trader be assigned specific curves/locations, cash vs. term, how many different people will be setting curves.
+
+We will be starting over with our curve files also.  We want to only start with the true published curves.  We have many derived/internal curves that aren't necessary and if we need to create more curves we will look into it later.  Since the number of curves will be greatly reduced, we will probably start with one file.    
+
+Thanks
+Kam

@@ -1,75 +1,74 @@
-Suggested Day and Time for the Meeting & Demonstration
-How is November 1st or 2nd ?   What days are good for you and your team?
+Linda Robertson
+	03/13/2001 02:16 PM
+		 
+I got your message about Andrew.  He would be an excellent catch.  However, I 
+see a couple of significant problems.  My guess is that Andrew is too senior 
+for this position, particularly after having chaired the Cheney task force.  
+Also, I would not anticipate that he would be available for several months, 
+if then.  We should fill this position immediately.  We are already missing 
+opportunities because this position is vacant. 
 
-Format of the Demonstration
-We can provide various ways to demonstrate EOL and its applications.  The simpliest way may be for HETCO to provide us with one or two desktops or laptops in order to view a remote, internet, demonstration from Houston, which would also feature an open phone line to my demo-team in Houston.  In this way, HETCO and Enron get a live demonstration of the EOL system, but avoid the IT headaches of opening up the necessary internet port and setting aside the required IP addresses, which are necessary if Enron were to bring its own laptops and projectors.   I can work with someone from your IT department to work out these details.
-Thanks again for this opportunity.   Please reply or call me with any questions.     I look forward to our next meeting.
+As for our search, using Korn Ferry, I have narrowed the field to two very 
+good candidates.   I am setting up time for Rick to interview these 
+candidates next Monday.  The first candidate is Drew Maloney with Rep. Tom 
+Delay's office.  Drew would give us enormous visibility in House Republican 
+leadership circles, seems trustworthy, and capable of learning most of the 
+substance of the energy portfolio.  Drew has strong networking skills, which 
+I think would nicely fit with Tom's strategic and technical skills.  The 
+second candidate is John Shelk, whom I have known for nearly 15 years.  John 
+was the lead Republican staff on the House Energy and Commerce Committee 
+under Norm Lent.  John left the Committee in 1992.  Since then John has 
+worked in the financial services and gaming industries, where he has enhanced 
+his political and Republican networking skills.  John in very short order 
+would have extremely strong technical skills, atlhough he has been away from 
+the industry for eight years.  I believe both candidates bring different but 
+very strong talents to the job.  I have a second opening for an enviromental 
+advocate.  I am discussing with Rick the possibility of whether we could 
+redirect one of these candidates (probably John) to that slot.   That said, 
+please let me know if I should have Nels pursue Andrew.
 
-<<NDA_HETCO.doc>> 
-* John Allario
-713-853-4587  
+calendar -- FYI
+Scott Tholan@ECT
+08/01/2000 04:49 PM
 
-At the request of Jennifer Smith, I am attaching our proposed form of Non-Disclosure Agreement.  If the enclosed meets with your approval, please execute the agreement and return it to me via fax no. (713) 646-3490.  I will then have it executed by Enron.  If you have any comments or questions please call Anne Koehler, Senior Counsel, at (713) 853-3448 or me at (713) 853-3399.  We look forward to hearing from you.
+Sent by: Sharon Purswell@ECT
+You are cordially invited to attend a presentation entitled:  "Acquiring 
+Information: Trade Secrets and the Economic Espionage Act (EEA)".   Daniel 
+Waltz, of the law firm Patton Boggs LLP, is a leading expert on the EEA and 
+will deliver what promises to be an interesting and informative segment.  
+Congress passed the EEA in 1996, and it will increasingly shape how corporate 
+America collects, uses, and protects valued information.  In addition to 
+explaining some of the intricacies of the EEA, Dan Waltz will include 
+"hypothetical" corporate case studies (some actually torn from the headlines) 
+to illustrate his points.
+
+This event is sponsored by ENA's Competitive Analysis and Business Controls 
+(CABC) group and is supported by ENA legal.   This event kicks-off CABC's 
+Competitive Intelligence Standards Program, which seeks to raise awareness of 
+issues relevant both to Enron's practitioners and senior consumers of 
+competitive intelligence.  This particular speaking engagement is designed to 
+raise awareness of the EEA's legal guidelines, as well as to stimulate 
+thought both on the collection opportunities against our competitors as well 
+as how we might better protect Enron's own proprietary information.   I 
+believe the topic of the EEA is especially relevant, given that we find 
+ourselves amidst the big bang of this new information age.  
+
+All CABC staff is being asked to attend this presentation, and we are 
+inviting a small number of other Enron employees who are engaged in aspects 
+of serious competitive intelligence.  Select executives like yourselves are 
+being invited to attend, and I would welcome any suggestions of others that 
+you think might benefit from attending this event.  
+
+The EEA presentation is set for August 15, 1:30-3:00 PM, in the 50th floor 
+Conference room.  Please RSVP to either myself or Sharon Purswell.  Hope to 
+see you there.
 
  
+P.S.  By the way, our next speaker segment in the CI Standards Program will 
+concentrate on the guidelines and implications of the "Foreign Corrupt 
+Practices Act (FCPA)," and will likely be scheduled for the fall.
 
-Notice No. 01-348
-October 31, 2001
+ok
 
-Re:
-NYMEX ACCESS
- Order Entry
-
-	NYMEX Rule 6.22, "Acceptance of Orders for Entry into NYMEX
-ACCESS
-," specifies the requirements for placement of orders into the
-ACCESS
-  system for all commodities (NYMEX and COMEX Divisions).  A copy of
-the Rule is attached.  Section (C) of this Rule, "Acceptance of Orders From
-Customers," specifically outlines the data necessary for input/placement of
-orders, while Section (D), "Order Recordation," sets forth the procedures
-for handling customer orders.
-
-	All electronic traders are required to enter the correct account
-number and clearing member number for all transactions with the exception of
-multiple accounts.  NYMEX Rule 6.22(E), "Special Requirements," governs the
-use of the "999" designation as it relates exclusively to multiple accounts.
-Compliance Staff has additionally allowed for use of the "999" or common
-holding account to be used on an "intra-session" basis for any account which
-had not been set up prior to or during the ACCESS
- session in progress.  Use
-of the "999" or common holding account may only be engaged on a one-time
-basis for any account.  Thus, if "999" is designated three times in one
-session related to three separate accounts for first time use of ACCESS
-,
-the "999" may never be subsequently designated for purposes of placing
-orders for any of the three accounts.  Any misuse of the "999" or common
-holding account would constitute a violation of Rule 6.22(C).
-
-	The ACCESS
- System has enhanced functionality regarding the input
-and storage of frequently used account numbers.  Electronic trading or
-clearing member firms should contact the NYMEX Customer Service Center (the
-"NCSC") with any questions at (800) 438-8616.
-
-	Any questions regarding the rule requirements cited above should be
-directed to Thomas LaSala, Vice President, Compliance, at (212) 299-2897, or
-David Schneiderman, Director, Trade Practice Surveillance, at (212)
-299-2857.
-
-Rule 6.22. ACCEPTANCE OF ORDERS FOR ENTRY INTO NYMEX ACCESS
-
- (A) DEFINITIONS-for purposes of these Rules, the following words shall have
-the following definitions:
-
-(1) "Matching System"-The NYMEX ACCESS
- programs and database that accept,
-match and report executions of orders in NYMEX ACCESS
-.
-
-(2) "Strategy Pad"-The NYMEX ACCESS
- programs and database that may be used
-by Electronic Traders and NYMEX ACCESS
- Operators to store orders, trading
-strategies and other information, but that do not accept, match or report
-execution of orders into the Matching System.
+	Janel Guerrero
+	03/13/2001 08:04 PM

@@ -1,78 +1,75 @@
-George,
+Enron 2001: An Inside View is a unique publication. It provides valuable
+insight into the firm's operations and analyzes its successes and failures.
+For those firms dealing directly with Enron, or thinking about adopting some
+of Enron's business practices, it is an invaluable, must have tool.
 
-Wednesday,  1:00 works for me.
+This innovative study is available for purchase at $995.00.
 
-Vince
+For a detailed Table of Contents please open the attached file,
+Enron2001TOC. To order please go to www.global-change.com, click on
+"Reports" or complete the attached order form and fax to 212-625-8810.
 
-George Hopley
-10/13/2000 11:28 AM
-It was good to speak with you the other day.
-Let's tentatively meet next Wednesday at 1:00 pm.
+For more information on this product please contact Alan M. Herbst at
+212-625-1711 or via email at info@global-change.com.
 
-Let me know if this works for you or if there is another
-time that is convenient.
+To be removed from this distribution list, please reply with the word REMOVE
+in the subject line.
 
-Thanks
+ - Enron 2001TOC.pdf 
+ - Enron2001Order.pdf 
 
-Zimin Lu
-10/13/2000 11:59 AM
+They are selling gas from Montebello.  
 
-Brad,
+They have been given authority by the PUC to begin taking steps to sell from the remaining two (Alsio and La Goleta), but the PUC left some issues (principally around ratemaking) open, and have not given them the authority to actually begin selling the gas.  SoCal would like to start selling around Oct. 1, so they're expecting (hoping for) a decision in early September.  However, the state-run consumer group (ORA) and TURN have asked the Commission to require SoCal to retain two-thirds of the gas and sell it to the core at book value--unclear where the Commission will come out on that.
 
-I was extreamly busy yesterday.  Sorry for answing your question till now.
+If there's anything else, let me know.
 
-Although I am not exactly sure how  the system handle gamma, this is what I=
-=20
-think the system is doing:
+Best,
+Jeff
 
-Curve shift =3D today's price - yesterady's price
+Can you provide the West Desk with an update on the Socal Storage projects-Socal Montebello Salvage Project ;Alsio Canyon and Lo goleta Cushion Gas Projects  Would like to  have something by this afternoon if possible.
+  
 
-P/L due to curve shift =3D today's market value using today's price curve (=
-with=20
-everything esle the same as yesterday's) - yesterday's market value using=
-=20
-yesterday's price curve.
+Thank you for the update.  If there statuses change, please advise.
 
-So P/L due to curve shift contains both delta and gamma and higher order=20
-terms.
-We then use theoretical gamma (meaning option model gamma: 0.5*gamma * (pri=
-ce=20
-change)2 ) for gamma contribution and?define delta =3D curve shift - theore=
-tical gamma.??Therefore, the gamma may not be very accurate to explain the =
-delta change, ?especially when you have big price change due to higher orde=
-r contribution. ??Let me know your thoughts on this.???Best wishes,??Zimin?=
+They are selling gas from Montebello.  
 
-Margaret Carson@ENRON
-10/13/2000 01:43 PM
-The  CERA  executive roundtable meeting  summary  results are as  follows:
-If you are interested  in  a complete  set  of  the graphs from the  
-presentations  please  let me know.
+They have been given authority by the PUC to begin taking steps to sell from the remaining two (Alsio and La Goleta), but the PUC left some issues (principally around ratemaking) open, and have not given them the authority to actually begin selling the gas.  SoCal would like to start selling around Oct. 1, so they're expecting (hoping for) a decision in early September.  However, the state-run consumer group (ORA) and TURN have asked the Commission to require SoCal to retain two-thirds of the gas and sell it to the core at book value--unclear where the Commission will come out on that.
 
-ELECTRIC POWER  PART  ONE
-PEAK  TRENDS
-It is  noteworthy how  rapidly volatility can change geographically in the 
-electric  markets.  Last  year  the U.S. Midwest/South areas   were  the 
-peakiest,  but   it reversed  this year  with  the  West  being highest  at 
-the peaks  and in New England --  but only   in early May 2000 were  hgih 
-peaks  apparent  there.
+If there's anything else, let me know.
 
-Demand  can vary from half the peak max  to the max.  Peakers  can be on the 
-margin on the upper half of the supply mix in many markets.  We need to 
-watch  gas prices  this  winter  as they can effect  winter peak power 
-prices--not  just a  summer phenomenon.
+Best,
+Jeff
 
-Where  are  the most gas plants  now on the margin?  Ercot, FRCC, Neepool, 
-NYPP, SERC, WSCC
+Can you provide the West Desk with an update on the Socal Storage projects-Socal Montebello Salvage Project ;Alsio Canyon and Lo goleta Cushion Gas Projects  Would like to  have something by this afternoon if possible.
+  
 
-A  DISCONNECT
-There  is  a disconnect  in the on-peak forward market price for power in 
-Texas now; with the  added  5 GW  Texas forward markets  do not seem to   
-take this  into account yet.  (Note:  Vince Kaminski) The  Texas forward  
-market  should be  very soft  next summer  unless  we return to  105 degree 
-F  temperatures.    New England  is  just one year behind  Texas  in its 
-overbuild.
+Mike really enjoyed the meeting  yesterday.  Thank you both for attending.  We are scheduled to have that same meeting every two weeks.  I hope that one or both of  you can attend via conference call or in person.. I will try to remember to call you on the day of the meeting   to see if you want to attend or to advise you of any change in plans.  Thanks again .
 
-One main  reason for the  spikes  in Calif  is   power plants  did not  get  
-built in Calif   due  to  a lack of  a capacity  charge ..and  this is not a 
-panacea...as Calif also  has  many  enviro/siting  hurdles  that challenge  
-developers  who want to site as well.
+no- the more the merrier.   Just need to get her phonenumber so we can hook her up..   By the way I talked on the QT to the Socal Gas trader and told him that I could not fathom that they would even consider 143 receipts points.  He said Rob Davis is clueless and currently is on a power trip.  They are going to meet with him next week to make sure that he understands that he works for them and not the other way around.  
+
+Leslie and I work closely with Donna Fulton in our D.C. office.  I was talking to her yesterday evening after the meeting and told her how much we got out of it.  I think it would be very helpful to us all if she also participated by phone as often as she is able and she is willing to do so.  Would you have any problem with that? 
+
+Mike really enjoyed the meeting  yesterday.  Thank you both for attending.  We are scheduled to have that same meeting every two weeks.  I hope that one or both of  you can attend via conference call or in person.. I will try to remember to call you on the day of the meeting   to see if you want to attend or to advise you of any change in plans.  Thanks again .
+
+that's up to you.  Stephanie and I are going.  Have not seen agenda.
+
+Hey, I just got around to going through my mailbox and I did get an invitation to the customer meeting.  Do you think I need to go?
+
+ Internet Mail Message
+ Received from host:
+ femail1.sdc1.sfba.home.com [24.0.95.81]
+
+>
+>
+> > -----Original Message-----
+ - wedding.jpg 
+
+ Internet Mail Message
+ Received from host:
+ femail3.sdc1.sfba.home.com [24.0.95.83]
+
+>
+>
+
+ - atthevatican2.jpg

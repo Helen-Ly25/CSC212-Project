@@ -1,76 +1,75 @@
-PG&E National Energy Group and any other
-company referenced herein that uses the PG&E name or
-logo are not the same company as Pacific Gas and
-Electric Company, the regulated California utility.  Neither
-PG&E National Energy Group nor these other
-referenced companies are regulated by the California Public
-Utilities Commission.  Customers of Pacific Gas and Electric Company
-do not have to buy products from these companies in order
-to continue to receive quality regulated services from the utility.
+Stacey
 
-I got no new partner, I;m a solo act.  Bid Week?  Crazy as usual.
+ << File: Termination Reconciliation.xls >> 
 
-We a conference room big enough for 8 people on Thursday, Nov 14 at 3:00 PM.
+Are the numbers in Canadian $'s?  If so, can you send me conversions.
 
-Vickie, I will see if the meeting date can be changed if Dan calls.
+Thanks,
+Stacey
 
-I think this takes care of everyone.  AND Judy would like everyone have 
-Spinnaker access as well.  Thanks.
+Thanks
+I have moved deals where Houston has the master to an Alberta ENA terminations book (the postid is 15872 for Jan 10th.  Counterparties in the book are BP, Coral, ElPaso, Maclaren, Mirant, and ECC.  (I still need to move the ECC deals).  I think you would need to consider this book anytime you are doing termination calculations for any of these counterparies.
 
-ID   Person
-upnr010   Chris Germany
-uppm000Scottg  Scott Goodell
-upnr070   Judy Townsend
-upnr300   Vickie Versen
-upnr000   Beverly Beaty
-upnr320   Clarisa Garcia
-upnr330   Robert Allwein
+Kathy
 
-Chris, 
+ << File: Financial Power Terminated.xls >>  << File: Physical Power Terminated.xls >> 
 
-I received you fax, but Cindy Hungate wants to check on some things before we 
-put the agency in place.? In the meantime, who at Enron will need access to 
-VNG's business in TRANSIT?
+Let me know if you need anything else.
 
-ii 
+Stacey
 
-Did you decide on a digital camera yet?
+Stacey,
+Would you be able to send me a list of ENA terminations.  I am going to start moving the deals to the Alberta ENA terminations book
+Kathy
 
-Take a look at my worksheet and let me know what you think.  Look at column H 
-in the Daily Activity tab, this shows my actual daily and monthly 
-injections.  Also, on 9/16/200, we did a storage transfer to NIPSCO for 
-500,000 dth.
+I have to run, but call me tomorrow.  I have an idea of what your difference might be caused from.
 
-Our total capacity is 6,050,607 dth.  We have all the tariff rules in the 
-Strg Rules tab.
+Stacey
 
-Updated the contract number.
+Please start the following task in the morning:
 
-Production Area to New York
-k#  Volume  Rec 
-3.4708  20000  Telescoped
-3.4358  15000  St 65
-3.6982  5000  St 62
+Using the Official 11-30 calcs that you exported deal summaries from, add the following counterparty's MTM by desk:
+Constellation 
+Energy Authority
+Sempra Energy Trading
+Public Service of Colorado
 
-  40,000 Total
-Chris Germany
-09/25/2000 10:43 AM
-Production Area to New York
-k#  Volume  Rec 
-3.4708  20000  Telescoped
-3.4358  15000  St 65
-???  5000  St 62
+I believe the calc that identified our top-levels had extra transactions or values that did not fall out of our books.  Once you have figured out the total for the above counterparties compare them to your top-levels.
 
-  40,000 Total
+Thanks,
+Stacey
 
-Production Area to Non New York
-???  3000  St 65
+I have not recompared the Master Log to the 'Physical Terminated' spreadsheet.  This is just an update of my initial review.  Any comments would be appreciated.  I have also not included the Auto Terminations that we found out about today.  After tomorrow's updates, I will do these.  We are planning on moving the auto-terminations identified by David and confirmed by Kimberly to the bankruptcy book tomorrow.  If anyone has a problem with the counterparties identified, please let me know as soon as possible
 
-Z6 Space
-3.4522  10000  Leidy to PSE&G
-3.5318  6500  Leidy to PSE&G
+Thanks,
 
-  16500 Total
+Stacey
 
-I updated the Iroq and Tenn rates and fuel on the Boston Gas worksheet.  I 
-couldn't make changes to the original sheet so I created a new one.
+ 
+
+I have an 11:00, so I will have to leave early.
+
+Stacey
+
+Each of you needs to send a book request for the East & West portfolios for the counterparties listed in the following spreadsheet.  The spreadsheet identifies those counterparties which we are still performing under the contracts.  Please create a East-Performance and a West-Performance book.  We then need to get all deals with the following counterparties moved to those books.  I would suggest you pull the values out of AdHoc as of 12/31 for the counterparties by desk before transferring them to the new desk.  Obviously these transactions will create prior days and the amount will run through the P&L in the old and new books and flatten out.  The remaining prior day value will need to be in Schedule E.
+
+Stacey
+
+ 
+Don asked me to send you this file.
+
+As soon as we finish calcing our book on Friday, we should be good to go.  We will start as soon as possible.
+
+With the amount of activity this weekend, our DBA group is facing the prospect of working all night this Friday to meet a Saturday 12:00 noon deadline to begin IT testing of the Estate production environment.
+
+Is there any way we can start the outage at least a few hours earlier on Friday?  Please respond one way or another.
+
+Thanks,  Steve
+
+Good Morning,
+
+To support the Enron Estate / NETCO split, Enpower will be going down this weekend.  Starting at 6:00pm Friday, January 11th, we begin the process of moving databases & renaming them for the two companies.  The application is scheduled to be back online at 6:00pm on Saturday, January 12th.  The application team & any users volunteering for weekend testing will then begin performing some basic test scripts to ensure the applications still work.
+
+Please note that after the change, you will need to change any Excel Spreadsheets or Access Databases that connect to the "PWRPRODN" or "PWRPRODN_DED" database aliases to "ESTPWRPN".
+
+Thanks,  David Poston

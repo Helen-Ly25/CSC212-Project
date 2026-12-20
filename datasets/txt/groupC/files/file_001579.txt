@@ -1,75 +1,75 @@
-BP Amoco Chemical Company
-200 East Randolph Drive
-Chicago, Illinois 60601
+- Ingleside flyer 4 page.pdf 
 
-Atlantic Richfield Company
-333 S. Hope Street
-Los Angeles, CA 90071
+stop
 
-Amoco Production Company
-501 WestLake Park Boulevard
-Houston, Texas 77079
+COPY CENTER @ Enron 
+       We are open for business!!!
+            New prices and new service levels 
+ 
+ 
+ADDRESS: 1400 SMITH STREET, 3RD FLOOR         HOURS: 7:30AM TO 5:30PM
+                      ROOM 334-A
+ 
+PHONE:      713-853-6371
+ 
+AFTER HOURS CONTACT: Allan Measom  (713) 818-4944, Don Traweek  (281) 450-2855
+   
+We will meet or beat any price on the street.
+ 
+SERVICES:	BLACK & WHITE COPIES                     	3-HOLE 
+			COLOR COPIES                                       	TABS
+			BINDING                                                    	LITIGATION
+			LAMINATING
+        
+ ****** All request for copies must be accompanied by a signed Purchase / Service Approval Request Form attached below , per new enron policy ******
+ 
+ 
+                        IF YOU DON'T SEE THE SERVICE LISTED, CALL 713-853-6371 FOR ASSISTANCE
+                SUBMIT YOUR ORDER ONLINE @ http://enron.ccsystems.com
+  
 
-BP Chemicals Inc.
-200 East Randolph Drive
-Chicago, Illinois 60601
+<Embedded Picture (Metafile)>
 
-I sure will if you will tell me the principal place of business of all
-your entities party to the Master Netting Agreement.
+fyi  - EOL information
+I have attached a list of Enron's Top Trading customers who are not doing business on EOL.  Customers designated as Execute are signed up on EOL and can begin transacting if they have suitable credit.  Please circulate this list to your team to push some of these counterparties to begin using EnronOnline.  If you have any questions, feel free to contact either myself or Bryan Hull.  Thanks for your help.
 
-Enron Canada Corp.
-3500, 400 - 3rd Avenue S.W.
-Calgary, Alberta  T2P 4H2
+ 
 
->  -----Original Message-----
+ 
 
-Pursuant to Jason Williams's request, I am attaching our form master netting agreement.
+Scott,
 
-Marie Heard
-Senior Legal Specialist
-				 	 
+I just wanted to let you know what is going on down here. 
 
-Hi, Edmund!
+1. I will give you a printout of what curves are in what curve files. Currently there are 2 basis files and 1 intramonth. If we need to split out certain curves to individual traders 
+and their markets, we can. I just need to know who will be doing what. I think the simplest way to do this is to write the trader's name above the curve name on the printout I give you and I can make the adjustments. I will give this printout to you tomorrow. 
 
-Thanks!
+2. We are currently setting up a curve directory that all the traders can get into. This should be set up by tomorrow. Once any adjustments to (if any) the curve files are complete, I will save them to this directory. The traders who will have curve files will need to establish any links, spreads, or etc.  within them. (i.e.. linking one curve to another)
 
-Marie
-Hi Marie,
+3. I will give the online trading group any product changes that you give me. They should make the necessary changes in the product list.
 
-I have found the 1st two but can't locate anything on the 3rd one.  Will need more detail to assist.
+We plan to load curves Wednesday for testing, so this all needs to be done rather quickly. Thanks for your help. 
 
-Una
+Scott
 
-Hi, Una!
+3-6599
 
-I don't know if you can help me or not, but I need the below agreements ASAP.  We have to finalize a master netting agreement and the lawyer over here needs to see the agreements.  If you are not the right person, will you forward my e-mail on?
+Can you make me the Administrator for these sub users?
 
-Thanks!
+Scott,
 
-Marie
+Dick Jenkins was the Administrative user for the above mentioned book.  He has been inactivated but there are still active sub-users.  Would you like to designate a new administrative user for this book?
 
-Hi, Edmund!
+Thank you,
+Stephanie x33465
 
-Can you help me obtain copies of some of your executed documents with BNP?  I need copies of the following:
+I definately support  a promotion.  I have not given up on the contract, although I have not figured out how to make it more palatable for her while ensuring 
+she is committed to Enron.  
 
-1.	ECTRIC/BNPP ISDA
+Scott
 
-2.	Enron Credit Limited/BNPP ISDA
+Frank W Vickers@ENRON
+05/15/2001 02:04 PM
+Scott, Tammi told me that she has chosen not to sign the Employment Contract.  I understand her issues.  Even before she informed me of her decision I was thinking that we should support her for mid-year promotion to Director.  I would like to get your thoughts on this.
 
-3.	ECTD /BNPP physical UK gas confirm (representative sample)
-
-I hope you know who ECTD is cause I sure don't.  I am only assuming that because it's UK gas, it's a UK company.
-
-My fax is (713) 646-3490.
-
-Thanks for your help!
-
-Marie
-
-Hi, Una:
-
-Thanks for sending me those two ISDAs.  Hopefully, Edmund Cooper will be able to help us find the other document.
-
-Again, thanks for your help.
-
-Marie
+Frank

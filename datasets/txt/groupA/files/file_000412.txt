@@ -1,91 +1,74 @@
-- X16185.DOC
+uncapped prices.  As the PX Compliance Committee noted in its November 1,
+2000 Report ("the PX Compliance Report"):
+/ / /
+ "During periods of high Out-of-Market purchases, when prices are above the
+Real-Time energy price cap, in-state generators have an incentive to export
+energy out of California.  Surrounding control areas can effectively park
+that energy for resale to the CAISO Out-of-Market calls and return it to the
+state."
 
-Wow.  Don't worry about it.  Have a great time in Montana.  It will be 
-gorgeous up there.  You're camped out in Roseville?  You don't deserve that, 
-Courtney.  Good idea to find out when the deadlines are.  When you get back, 
-give a call and we can meet at break or have lunch or a beer after work or 
-something.  Considering your options and keeping them open is a great idea 
-and the right thing to do.  Don't stress too much.  Good luck and can't wait 
-to hear about Big Sky.
+Id. at p. 44.
+28. Notably, the summer of 2000 witnessed an approximately 370% increase
+in exports from  the California energy market, despite the very high prices
+and short supplies that existed in the State.
+  "Market power" is defined by the CAISO as the ability to
+significantly influence market prices and cause them to vary from
+competitive levels for a material period of time.  Generators and suppliers
+(including defendants) can exercise market power by physically or
+economically withholding electricity from the market, moving electricity out
+of the California markets, and by pricing and bidding their resources in
+ways that impede the efficiency of the market.
 
-Best,
-Jeff
+29. Notably, the California energy market consists of a relatively small
+number of firms, some of which control a substantial fraction of the total
+generating capacity.  The small number of suppliers facilitates the exercise
+of  market power during periods of high demand, even when there is not a
+true scarcity of available generating capacity.  In addition, the relatively
+inelastic demand for energy further facilitates the exercise of such market
+power.
+B. Defendants' Improper Acts
+30. Prior to May 22, 2000, the CAISO began supplying the Western Systems
+Coordinating Council ("WSCC"), an organization consisting of electric
+industry participants, including defendants, with real time industry data as
+to electricity generating levels, known as metering data, and transmission
+system flow data, known as scheduling data, pertaining to individual market
+participants. Through the WSCC Internet web site, wholesale electricity
+market participants, including defendants herein, were thereby given access
+to real time data as to their competitors' actions, although access to such
+data was forbidden by the ISO Tariff.  When requested by various
+governmental entities, including the California Public Utilities Commission
+("CPUC") the WSCC refused access.
+/ / /
+/ / /
+/ / /
+ 31. CAISO/FERC Tariff section 10.2.6 states in relevant part;
+Meter Data supplied by an ISO  metered entity shall be made available by the
+ISO to the scheduling coordinator representing such ISO metered entity and
+other authorized users identified in its meter services agreement, but shall
+not be disclosed to any third party except as otherwise may be required by
+law, FERC any local regulatory authority or other provision of this ISO
+Tariff.
 
-	Courtney Abernathy <courtney_abernathy@yahoo.com>
-	10/01/2000 09:56 PM
-		 
-Looks unlikely that we'll get to catch up this week. 
-I'm attempting to get to Big Sky, Montana for a
-fantastic wedding weekend with my family, (Cousin
-getting married).  Hopefully leaving on Thursday-we'll
-see what my onsite manager says about it tomorrow. I'm
-skipping class tomorrow night.
-And I am working every day for the next month up in
-the Roseville, land o' HP.  I'm staying up here,
-commuting to school-which is what's killing me. 
-Plus-I have this increasing concern that I'm not
-actually absorbing an MBA's worth of learning and
-experiences. Alas-I'll tell you all about it when we
-talk.  I sent Diane an email to get the deadlines,
-etc.   Have a great time in Portland.  1/2 of the
-classes?  dangerous!!
-Courntey
-  --- Jeff.Dasovich@enron.com wrote:
-> 
-> Hi:  O lord.  You know, the pace at school is so
-> much nicer--actually have
-> time to think about things and absorb it.  But work
-> has gotten so insane
-> that I sympathize with your plight (since mine's the
-> same).  I think I've
-> maybe made it to 1/2--that's 1/2--of the finance
-> classes.
-> 
-> NORTH of Sacramento.  Are you driving to Sacramento
-> every day?  Say it
-> ain't so.  That's brutal.
-> 
-> When you say full time, you mean school full time? 
-> That, I assume, means
-> leaving your job?  Be happy to talk about it.  You
-> know me---believer in
-> always keeping all options open and active.  If full
-> time makes sense, you
-> ought to do it.
-> 
-> Unfortunately, though, it looks like I'll be missing
-> class (again) on
-> Tuesday because I have to be in Portland.  If you're
-> not going to Sac on
-> Monday, coffee in SF during work hours works.  Or I
-> could meet you during
-> break on Monday.  Or we could have lunch or a beer
-> after work on Thursday
-> or Friday when I'm back from Portland.
-> 
-> Hang in there.  I was worried about you--seemed
-> liked you'd gone
-> underground again.  Remember, life's too short to
-> get too worried about it.
-> Let me know what works for you.
-> 
-> Best,
-> Jeff
-> 
-> PS  I'm spending my Saturday nite working on a
-> financial reporting case.
-> Hope that's modest consolation.
-> 
-> "Strategizing?!"   (I don't think so.)
-> 
-> 
->                                                     
->                                                     
->                 
->                     Courtney Abernathy              
->                                                     
->                 
-__________________________________________________
-Do You Yahoo!?
-Yahoo! Photos - 35mm Quality Prints, Now Get 15 Free!
-http://photos.yahoo.com/
+32. CAISO/FERC Tariff section 20.3.1 states in relevant part:
+
+The ISO shall maintain the confidentiality of all of the documents, data and
+information provided to it by any Market Participant that are treated as
+confidential or commercially sensitive under Section 20.3.2; provided,
+however, that the ISO need not keep confidential: (1) information that is
+explicitly subject to data exchange through WEnet pursuant to Section 6 of
+this ISO Tariff; (2) information that the ISO or the Market Participant
+providing the information is required to disclose pursuant to this ISO
+Tariff, or applicable regulatory requirements (provided that the ISO shall
+comply with any applicable limits on such disclosure); or (3) information
+that becomes available to the public on a non-confidential basis (other than
+as a result of the ISO's breach of this ISO Tariff).
+
+33. CAISO/FERC Tariff section 20.3.2 states in relevant part:
+
+The following information provided to the ISO by Scheduling Coordinators
+shall be treated by the ISO as confidential:
+
+(a) individual bids for Supplemental Energy;
+
+(b) individual Adjustment Bids for Congestion Management which are not
+designated by the scheduling coordinator as available;

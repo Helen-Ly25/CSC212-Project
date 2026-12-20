@@ -1,79 +1,76 @@
-Tana,
+10.Requires local agencies to provide initial written comments on proposed
+powerplants within 45 days after filing of a siting application and final
+comments within 90 days (current law sets no statutory deadline for such
+comments).
 
-I am assembling infomation for an NDA with a company in Japan (Itochu).  Is 
-there anything special that I need to know about when the NDA is more 
-international?  
+11. Requires the CEC to take into account positive environmental, economic,
+and system reliability benefits of new powerplants.
 
-Thanks
+12.Provides that the State Supreme Court shall be the court of original
+jurisdiction for legal challenges to CEC.
 
-	Walter Guidroz@ENRON
-	01/05/2001 12:53 PM
+13.Requires the CEC to adopt by regulation an ex parte rule which provides
+greater flexibility for communication among the public and parties to siting
+proceedings provided such communications are disclosed on the record.
+
+ - Sher/Senate Press Conference 
+
+	Jean Munoz <jmunoz@mcnallytemple.com>
+	02/07/2001 07:45 PM
 		 
+Greetings...Senator Sher and his bipartisan Senate Coalition held a press
+conference endorsing SB28X, the powerplant streamlining bill.
 
-We have a Counterparty on the 1/5/01 List, Accenture LLP that we need to 
-approve immediately.  Can you let me know ASAP whether you have any problems 
-with this counterparty.
+Jan was available to respond to press on behalf of IEP following the press
+conference -- commending the legislature for their efforts in promoting the
+streamlining of siting power plants.
 
-The above counterparty is approved for all products, except physical power 
-(and the usual!).
+IEP will be suggesting amendments to this bill.
 
-At the request of Dave Samuels, I am attaching our proposed form of 
-Non-Disclosure Agreement.  If the agreement meets with your approval, please 
-return a copy to me via fax no. (713) 646-3490.  If you have any comments or 
-questions you would like to discuss, please do not hesitate to call me at 
-(713) 853-3399.
+Thanks,
+Jean
 
-	exchangeinfo@nymex.com
-	01/08/2001 02:09 PM
-		 
-Notice No. 01-10
-January 8, 2001
+--
+Jean Munoz
+McNally Temple Associates, Inc.
+916-447-8186
+916-447-6326 (fx)
 
-TO:        ALL NYMEX MEMBERS AND MEMBER FIRMS
-ALL NYMEX CLEARING FIRMS
-ALL NYMEX OPERATIONS MANAGERS
+____________________________________________
+SENATOR BYRON SHER
+11th District
 
-FROM:     Neal Wolkoff
-          Executive Vice President
+BIPARTISAN SENATE COALITION
 
-SUBJECT:     MARGIN RATE CHANGE FOR BACK MONTH CONTRACTS
+ENDORSES POWERPLANT STREAMLINING BILL
 
-Effective Date:    Monday, January 8, 2001 (close of business).
+Contact: Kip Lipper
+916/445-6747
 
-Futures Contract:  Henry Hub Natural Gas.
+A bipartisan group of key senators announced their support today for
+legislation to speed up powerplant siting without compromising environmental
+protections. The legislation, SB 28X, jointly authored by Senators Byron
+Sher (D-Stanford), Debra Bowen (D-Marina Del Rey), and Jim Battin (R-La
+Quinta), is an important element of the Senate's comprehensive proposals
+designed to help address the state's ongoing energy crisis.
 
-Contract Months: April 2001 and all Subsequent Contract Months.
+"This measure is an important and urgent step forward in our efforts to
+increase electricity supply in the state without sacrificing public health
+and environmental protections," Sher said. "I'm pleased that our colleagues
+from the other side of the aisle have agreed to work together in a
+bipartisan effort to ensure that California's energy needs can be met
+quickly and efficiently."
 
-Rate Change:
+SB 28X enacts into law a series of changes designed to streamline siting of
+new generation while ensuring full compliance with key environmental laws
+and regulations (see attached summary).
 
-NYMEX Division Margins for the April 2001 Contract and all Subsequent
-Henry Hub Natural Gas Futures Contracts
+The bill will be heard in the Senate early next week.
 
-Effective Date:    Monday, January 8, 2001 (close of business)
+#     #     #
 
-Clearing Member (Maintenance Margin):            Old:  $7,000  New:  $5,000
+SB 28x, as proposed to be amended:
 
-Member Customer (Initial Margin):                Old:  $7,700  New:  $5,500
-
-Non-Member Customer (Initial Margin):            Old:  $9,450  New:  $6,750
-
-Current systems calculate the margin requirement for spread positions by 
-first determining the "Scan Risk" and then multiplying the number of spreads 
-by a rate set by the Exchange.  Scan Risk is determined by netting the 
-outright margin required for each leg of a spread.
-
-Because there is a difference between the outright margin required for the 
-February 2001 and March 2001 delivery months and other months, each spread 
-which includes one leg in either the February 2001or March 2001 delivery 
-months will have its requirement (at the clearing member rates) calculated at 
-$11,500 starting on Monday, January 8, 2001.  This figure is determined as 
-follows:
-
-Example at Clearing Member Rates
-
-One Long February 2001 or March 2001 NG    (1 x $14,000)   =        $14,000
-One Short April 2001 - January 2004 NG       (1 x $5,000)    =   -     $  
-5,000
-Net Scan Risk                         ($14,000-$5,000) =        $  9,000
-Spread Rate                          (1x $2,500)     =   +     $  2,500
-Total Requirement                                 =        $11,500
+1. Establishes expedited siting process for so-called "repowers" of existing
+powerplants to generate new emissions offsets and to meet state energy
+demand.

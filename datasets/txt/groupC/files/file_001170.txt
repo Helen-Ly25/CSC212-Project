@@ -1,74 +1,74 @@
-Depart: Dallas (Dallas-Fort Worth), 25-Nov-01 at  5:40 PM
-	Arrive: Houston (IAH), 25-Nov-01 at  6:52 PM
-	Flight: American Airlines 1752
-	Aircraft:  MDC MD80
-	Meal Service: n/a
-	Duration: 1hr 12mn
-	Distance: 233 mi (233 mi)
-	Economy/Coach Class
+As I mentioned to you yesterday, it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted.  Do we need to execute a PMA with TXGLO to deduct those volumes from the next delievery?
 
-HOTEL SUMMARY
-Address:	202 Village Drive
-		Truckee, California 96161
-		United States of America
-Telephone:  +1 (530) 562-2207
-Fax:  +1 (530) 562-2214
+Also isn't there an entry that is missing in your file to capture the $ cost of gas for the gas delivered to TXGLO?  Is that being captured in Unify or is it being manually entered by Gas Accounting?
 
-Check-in:  Thu 22-Nov-01
-Check-out:  Sun 25-Nov-01
+Darren
+Do we need to execute a seperate deal ticket for the origination deduct?
 
-Room description:  Studio Condo
+Susan/Laynie
+What busines unit are these cost centers rolling up to (11814 & 27117?)
 
-CAR SUMMARY
-Pick up:  22-Nov-01 at 11:00 AM
-Drop off: 25-Nov-01 by 10:00 AM
+ << File: TGLO GL Account Detail.xls >> 
 
-Description:  Economy Car, Air Conditioning, Automatic Transmission
+Eric:
+I reviewed the gas deals on Franks' spreadsheet and they agree with what is in Sitara.  As soon as I have the October gas numbers, I will forward them to you.
 
-ATTRACTIONS & SERVICES SUMMARY
-2 adults
+Attached is a spreadsheet of the TGLO deals booked to the GL to help you with our current settlement position.  It is divided by debit/credit entries.  When the sales are booked, a debit hits the customer account to create the open sale to apply the cash to and a credit hits the revenue account (40004000 third party; 40005000 intercompany) for the profit center.  
 
-Base price: $1,438.01
-Taxes & surcharges: $150.34
+Below is a summary of where we are on the sale dollars to EGM.  I have already sent an email to risk to update the demand fees for the prior months and to book Aug and Sept crude.  I will wait for the go ahead from Frank before I final them to the GL.    Let me know if you have any questions.
 
-Note: Car taxes and surcharges not included.
+Megan
 
-Check the online version here:
-http://msn.expedia.com/pub/agent.dll?qscr=open&itid=29755742&updt=1
+Status of Sales to EGM
+Cleared invoices		$3,905,963.20
+Open Invoices		$1,177,587.60
+To be booked		$3,093,424.22
+			$8,176,975.55
 
-bunda, it should not still affecting you... Did you drink some water or OJ?  I hope that you are having a good day.
+ << File: TGLO GL Account Detail.xls >> 
 
-Love
-ME
+For.
 
-Hoon,
-I feel weird, headache, tired, my eyes hurt... I wish I hadn't taken the sinus
-Tylenol
+Ladies and Gentlemen:
 
-This is good hoon... look
-Just as an FYI for you both- you will receive your tuition reimbursement on your 1/31/01 check.  If you have any questions, please don't hesitate to contact me.
+Attached is a letter from Bill Harper, NESA/HEA President, on behalf of the
+Board of Directors, asking you to vote on amending the name of the
+Association from NESA/HEA to NESA.  Please read the letter and cast your
+e-ballot by November 8, 2001 by replying to this message either "FOR" or
+"AGAINST".
 
-Thanks,
-Anne
+Sincerely,
 
-Anne,
+Teresa A. Knight
+Vice President, Member Services
+NESA/HEA
 
-Irma did give me the forms last week.  Both Peter and Paul will see their tuition on 1/31/02 check
+ <<NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc>>
 
-Veronica Parra
-Ext - 34298
-HRServiceConnection@enron.com
+ - NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc << File: NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc >> 
 
-Veronica,
+No changes.
 
-I gave those to Irma just before we left for Christmas.  They did not have your stamp on them, as Ben had not turned them into you yet.  Irma said, however, that they could still be processed.
+Hi All, 
 
-we turned in those forms you found lurking in Ben's desk, didn't we?  i think so.
+Are there any changes and/or additions to the staffing for the week of November 5, 2001?    
 
-Jeanie,
+The only addition I have listed is: 
+Tanya Smith beginning on 11/5/01 in Transport Rates. 
 
-We currently do not have tuition for both Paul and Peter.  I did not notice that they are in the Ass/Ana grp.  You might want to check w/ Terry Bosien as her team had this process separate from us at one point.
+Also, can you please tell me if any analysts/associates will be starting in your group and if any have left recently.   I need this information by Friday, November 2 at 12 noon.  
 
-Veronica Parra
-Ext - 34298
-HRServiceConnection@enron.com
+Thanks, 
+Elizabeth 
+
+Elizabeth Webb 
+elizabeth.webb@enron.com
+713-345-1694
+
+FYI
+
+Sorry bout the first comment, did not totally understand... We will handle this via the OA process, where I'm working with the OA group that will allow us a bucket of income or loss and we will run this through Tom's P&L... This will be a pass through for Tom's book... O 
+
+OW, 
+
+What do you think about the orig deduct?  How do we usually handle orig on something like this?

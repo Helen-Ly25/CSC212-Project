@@ -1,74 +1,74 @@
-...............................................
+Dan,
 
-Now I remember. Call me if you get this in the next 20 minutes.
+Could you send a graphic of what you expect this Q4 nuke utilization rate (or actual output) across Eastern Interconnect to look like versus previous 3 yrs actual?  Thanks,
 
-	Andrew Edison@ENRON
-	03/23/2001 05:00 PM
-		
-This is the matter I have been working on for Enron Metals.  Enron Metals 
-hired Pan Ocean as charterer.  Enron Metals needed to ship some metal from 
-somewhere in Asia to Baltimore.  The ship was arrested in Hawaii in November 
-and has not sailed since.  We are going to file an arbitration against Pan 
-Ocean seeking to recover the damages we have suffered as a result of not 
-being able to get our product to Baltimore.  Estimated damages: approx. $1 
-million.  We hired Heallie & Baille back in January to assist (not Leroy).
+Fletcher Sturm
+V.P. Midwest Power
 
-	Richard B Sanders@ECT
-	03/23/01 08:58 AM
-		
-what is this case?
+Attached are the two files for this week's Nuclear Rolling Forecast.
 
-	Andrew Edison@ENRON
-	03/23/2001 12:36 AM
-		 
-Enron Metals is considering filing a breach of contract arbitration 
-proceeding against Pan Ocean Ltd. and Panobulk America.
+Dan
+ - 010828 update.doc << File: 010828 update.doc >> 
+ - 010828 update.xls << File: 010828 update.xls >> 
 
-If you are aware of any reason that Pan Ocean Ltd. and Panobulk America 
-should not be sued, please call me at 713-345-7105 or e-mail me by the end of 
-business on Monday, March 26, 2001.  If I do not hear from you by then, I 
-will assume that you have no objection to Enron Metals instituting this 
-litigation.
+Good morning!
 
-Thanks for your assistance.
+I talked with Frank's assistant yesterday (he was out all day) and she said that they can't send an adjuster out without first filing a claim.  To that end, she said it's generally not a good idea to file a claim (it goes on our record) unless we know there's damage.  So, she suggested that I have a roofer come out and look for possible hail damage and, if there is damage, provide us with his estimate for repair.  Then we should file a claim if need be.  So, I'm on the lookout for a roofer who will do that for us.  If you think we should use Joel, I'll call him.  But, I feel like he might not provide us with an unbiased opinion, if you know what I mean.  Talk to you later.  :)
 
-Please make sure my Cont. onepass account is credited and my Marriott rewards 
-account.
+ILY
 
-	SHERRI SORRELS <ssorrels_vitoltvl@yahoo.com>
-	03/23/2001 05:15 PM
-		 
-                                          AGENT SS/SS BOOKING REF ZYR7VF
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
 
-                                          SANDERS/RICHARD B
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
 
-  ENRON
-  1400 SMITH
-  HOUSTON TX 77002
-  ATTN TWANDA SWEET X39402
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
 
-  DATE:  MAR 23 2001                   ENRON
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
 
-SERVICE               DATE  FROM           TO             DEPART  ARRIVE
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
 
-CONTINENTAL AIRLINES  27MAR HOUSTON TX     LOS ANGELES CA 230P    406P
-CO 1509    Y          TUE   G.BUSH INTERCO INTL
-                            EQP: BOEING 737-800
-                      *********SEAT 2B CONFIRMED********
+Thank you,
 
-HOTEL                 27MAR LOS ANGELES DOWNTOWN MARRIOTT
-                      28MAR 333 SOUTH FIGUEROA STREET
-                            LOS ANGELES, CA 90071
-                            TELEPHONE: (213) 617-1133
-                            CONFIRMATION: 81101053
-                            REFERENCE: REGB00
-                            RATE: RAC USD 259.00 PER NIGHT
-                            ADDITIONAL CHARGES MAY APPLY
+Dan Diamond
 
-CONTINENTAL AIRLINES  28MAR LOS ANGELES CA HOUSTON TX     350P    905P
-CO 1506    Y          WED   INTL           G.BUSH INTERCO
-                            EQP: BOEING 737-800
-                      ********SEAT 3E CONFIRMED*********
+Vladimir,
+ 
+Which measure are we going to be using at UBS?  VaR on portfolio #2 dosn't make sense to me that adding gas short to same position as #1c. increases risk.  What's up with that?  Also, could you forward the results from Rob Benson's portfolio's to me?  Thanks,
+ 
+Fletch
 
-      AIR FARE 1637.20      TAX 131.30          TOTAL USD        1768.50
-                                            AIR TOTAL USD        1768.50
+See attached. Let me know if you have questions.
+ 
+
+ 	  	  	  	  	  	
+ 	
+ 	
+ 	 Portfolio  #1	  	
+ 	
+ 	 a.)  Long 100 N-Q '02 Cin	  	
+ 	 b.)  Long 250 N-Q '02 Cin	  	
+ 	 c.)  Long 500 N-Q '02 Cin	  	
+ 	
+ 	 Portfolio  #2	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 30,000/d J-V '02 NG	  	
+ 	
+ 	 Portfolio  #3	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '03 Cin	  	
+ 	
+ 	 Portfolio  #4	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '02 PJM	  	
+ 	
+ 	 Portfolio  #5	  	
+ 	
+ 	 Long 300 N-Q '02 Cin	  	
+ 	 Short 500 U '02 Cin	  	
+ 	 Long 1,000 Q4 '02 Cin	  	
+ 	 Long 200 Cal '03 Cin

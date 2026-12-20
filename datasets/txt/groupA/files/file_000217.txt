@@ -1,77 +1,75 @@
-I received the attached today from Gerry McGrath concerning his invoice.
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-                                                                              
-   ................................................
+SAVE THIS link <http://texasmonthly.savethis.clickability.com/st/saveThisPopupApp?clickMap=saveFromET&partnerID=989&etMailToID=1882864300>	 FORWARD THIS link <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=forward&etMailToID=1882864300&partnerID=989>	
+ 	
+Please note, the sender's email address has not been verified.	
+ 	  	
+Get your EMAIL THIS Browser Button and use it to email information from any Web site.	  <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=browserButtons>	
+ 	  	
+	  <http://images.clickability.com/eti/spacer.gif>	
+ 	  	
 
-ALSCHULER GROSSMAN STEIN & KAHAN LLP
-ATTORNEYS AT LAW
-www.agsk.com
+Tom,
 
-2049 Century Park East
-Thirty-Ninth Floor
-Los Angeles, CA 90067-3213
-Tel 310-277-1226
-Fax 310-552-6077
+I agree w/ this position (67,016 Peak) as of last night.
 
-This transmission is intended only for the use
-of the addressee and may contain information
-that is privileged, confidential and exempt from
-disclosure under applicable law. If you are not
-the intended recipient, or the employee or agent
-responsible for delivering the message to the
-intended recipient, you are hereby notified that
-any dissemination, distribution or copying of
-this communication is strictly prohibited.
+Thanks,
 
-If you have received this communication
-in error, please notify us immediately
-via e-mail at postmaster@agsk.com or
-by telephone at 310-277-1226. Thank you.
+Errol, X5-8274
 
-...............................................
- - Enclosed.txt
- - ALTERNATIVE.HTM
+Hi Errol, 
 
-I did not get a copy of the case.
+We're trying to generate our executive reports for Power positions from EnPower directly (trying to avoid using multiple spreadsheets). For the Financial group's power positions, I'm using the GASPOW portfolio in Enpower. For effective date 10/24, the query returned the numbers below for Peak and Off-Peak, respectively. Please confirm that these are correct and that these numbers capture all of your traders' positions.
 
-	"Fergus, Gary S." <GFergus@brobeck.com>
-	05/24/2001 11:51 AM
-		 
-In case you have not seen this case, it talks about class certification of
-unfair competition claims in California -- even allows a national class
-based upon California Law.
+Thanks.
+- Tom
 
+ << OLE Object: Picture (Metafile) >> 
+
+Looks good.  Settlement is last nite's settle.
+
+Errol
+
+Errol,
+
+Please review and revise as necessary or confirm to me that this is acceptable to send (I just need the actual settlement date)
+
+Diane
+
+ << File: Carr-Expit 10.25.doc >> 
+
+fine
+
+Correction!
+
+13 through the 31st.
+
+Thanks,
+
+Dan
+
+Sounds good
+
+Errol,
+
+I would like to take vacation starting on the 13th and ending on the 28th.
+
+Please let me know if there is a conflict as soon as possible.
+
+Thanks,
+
+Dan
+
+what is this?
+
+Errol,
+
+Do you know if the trade below Frank is talking about was booked to NGI-Malin or to another curve.  His concern is that there isn't a volatility curve set and the P&L/Positions may be off.  
+
+KK
+
+Bharat was digging around in ERMS and noticed that NGI-Malin is missing a vol curve.. 
+The immediate concern was gas VAR, and think I'm, okay given below?
+The second concern is Larry May.
+Larry booked $8MM last week on SoCal option trade.  The question I have is where is his vol curve?  How can he book $8MM when he isn't even posting a vol curve for Malin?was his trade elsewhere
+Can you all noodle around for me?
 Thanks
-Gary
-
-=======================================================
-This email message is for the sole use of the intended recipient(s) and may 
-contain confidential and privileged information. Any unauthorized review, 
-use, disclosure or distribution is prohibited. If you are not the intended 
-recipient, please contact the sender by reply email and destroy all copies of 
-the original message.
-
-To reply to our email administrator directly, send an email to 
-postmaster@brobeck.com
-BROBECK PHLEGER & HARRISON LLP
-http://www.brobeck.com
-
-fyi
-	"Anne Marie DeFelice" <adefelice@ggfcmk.com>
-	05/23/2001 12:41 PM
-		 
-Attached is our contact list.
-
->>> <Richard.B.Sanders@enron.com> 5/23/2001 8:22:00 AM >>>
-
-Do you have a list of the PX participants committee that you could send me
-by e-mail.
-
-**************************
-* Confidentiality Notice *
-**************************
+Frank

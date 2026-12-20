@@ -1,74 +1,105 @@
-Michael DeMott <michael.demott@NY.FRB.ORG>@PEACH.EASE.LSOFT.COM> on 
-04/12/2001 02:23:22 PM
-Please respond to michael.demott@NY.FRB.ORG
-Sent by: Federal Reserve Bank of NY Research Publications              
-<FRBNYRMAG1@PEACH.EASE.LSOFT.COM>
-Dear FRBNY Research Reader: 
+Steven E Shreve <shreve@matt.math.cmu.edu> on 09/07/2000 04:44:33 PM
+Dear Dr. Kaminski:
 
-Now available at the Federal Reserve Bank of New York Research and Market 
-Analysis Group's web site: 
+Pierre Ste-Marie tells me he has invited you to visit Carnegie Mellon.  I
+would just like to emphasize how much we hope you can arrange a visit.  We
+have had the good fortune of attracting outstanding students into our
+Master's program in Computational Finance, and I think you will enjoy
+meeting them.  Last year Alexander Eydeland visited, and at the conclusion
+of the year hired one of the students.  I look forward to meeting you.
 
-"FINANCIAL INNOVATION AND MONETARY TRANSMISSION" PAPERS 
-On April 5 and 6, the Federal Reserve Bank of New York organized the 
-conference "Financial Innovation and Monetary Transmission." The twelve 
-papers presented at the conference can now be obtained. 
-http://www.newyorkfed.org/pihome/news/speeches/finmon/finmon.html 
+Sincerely yours,
+Steve Shreve
 
-RESEARCH UPDATE 
-A quarterly newsletter offering summaries of selected studies and listings of 
-recent articles and papers in our research series, as well as other news and 
-information. The April issue covers first-quarter 2001. 
-http://www.newyorkfed.org/rmaghome/update/2001.html 
+Steven E. Shreve
+Department of Mathematical Sciences
+Carnegie Mellon University
+Pittsburgh, PA  15213-3890
 
-STAFF REPORTS 
-Technical papers presenting research findings. 
-"Gender Differences in the Labor Market Effects of the Dollar," by Linda 
-Goldberg and Joseph Tracy (no. 121) 
-http://www.newyorkfed.org/rmaghome/staff_rp/2001/sr121.html 
+E-mail: shreve@cmu.edu
+Direct Telephone: 412-268-8484
+Department Telephone: 412-268-2545
+Fax: 412-268-6380
 
-"Productivity: What Is It, and Why Do We Care about It?" by Charles Steindel 
-and Kevin Stiroh (no. 122) 
-http://www.newyorkfed.org/rmaghome/staff_rp/2001/sr122.html 
+Bob,
 
-U.S. AND GLOBAL ECONOMIES CHARTS 
-Access a series of charts outlining the financial conditions of the U.S. and 
-global economies; these charts are updated every Wednesday. 
-http://www.newyorkfed.org/rmaghome/dirchrts/ 
-
-For more information on the New York Fed's research and research staff: 
-http://www.newyorkfed.org/rmaghome 
-
-Feel free to forward this message to anyone who might also be interested in 
-our publications and papers. 
-
-If you no longer wish to receive these electronic messages, simply send an 
-e-mail to listserv@peach.ease.lsoft.com. In the e-mail, type the following: 
-signoff FRBNYRMAG1. For more details, please go to 
-http://www.newyorkfed.org/rmaghome/subscribe/subscribe.html. 
-? 
-
-This notification service is provided to you free of charge. By subscribing 
-to the service and providing your e-mail address, you agree to waive any 
-claim against the Federal Reserve Bank of New York for any messages that you 
-may receive by reason of your subscription to this service and/or any 
-resultant harm to you and/or your computer from receipt of such messages.? 
-The Federal Reserve Bank of New York assumes no responsibility for any 
-inaccuracies in any messages you may receive as a result of your subscription 
-to this service.
-
-Sean,
-
-Thanks. I appreciate it. Try David Port or Bjorn Hagelman.
+Can you, please take a look at this problem. 
+I shall call you on Monday about it.
 
 Vince
 
-Sean Grady@ENRON
-07/25/2000 03:51 PM
-I scheduled Bill Bradford for Bruce James but was unable to schedule Ted 
-Murphy.  Is there anybody that could replace Mr. Murphy as an interviewer?
+Dwight and I are working to develop an updated valuation for the MTBE and 
+methanol business segments.  We would appreciate assistance from your group 
+in assessing the market over the next 3-4 years.  
 
-Vince J Kaminski@ECT
-07/25/2000 03:24 PM
-Sean,
+With the octane shortage this summer, and the strong gas and oil price 
+environment, MTBE prices are well above budgeted levels.  How will 
+political/environmental issues affect MTBE prices over the next few years.  
 
-Can we add Ted Murphy and Bill Bradford to the list of interviewers?
+Methanol prices are also now very favorable, but it would seem that North 
+American methanol producers will be disadvantaged if gas prices in NA remain 
+higher than the rest of the world.
+
+Your thoughts on these and any other factors affecting prices would be most 
+helpful.  Both Dwight and I are available to meet with you or a member of 
+your group as soon as convenient.
+
+Thanks, sorry we missed you today.
+
+JNG   
+
+Stinson Gibner
+09/08/2000 03:59 PM
+Stinson, I am attaching a slightly revised version of the technical note. I 
+tried to make the content clearer, and wrote estimators that are both 
+consistent and unbiased. Please feel free to change it.
+
+             Giuseppe
+
+Mike,
+
+Please, sign and return to me.
+
+Vince
+
+> Dear Mr Clewlow
+>
+> Thanks for your piece on Var for inclusion in the October edition of
+Energy
+> & Power
+> Risk Management.
+>
+> The article is attached. There are a few queries from the editor and
+myself
+> written in bold in the text. You might find that some parts of the piece
+> have been edited to
+> conform to our 'house style', etc.
+>
+> Comments and suggestions welcome.
+>
+> Should we send this article to anybody else for their approval?
+>
+> Thanks and kind regards,
+>
+>
+> Dave Hall
+> Chief Subeditor
+> Energy & Power Risk Management magazine
+> Risk Waters Group
+> Haymarket House
+> 28-29 Haymarket
+> London
+> SW1Y 4RX
+> UK
+> Tel: +44 (0)20 7484 9796
+> Fax: +44 (0)20 7930 2238
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>

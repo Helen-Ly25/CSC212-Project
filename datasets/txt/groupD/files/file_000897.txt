@@ -1,74 +1,76 @@
-Dale,
+Yesterday, we decided to look at two options for Pueblo; a 60 MW case and a 
+140 MW case.  In order to match these outputs as closely as possible with 
+available equipment, I made the following selections:
 
-On the new Gas Daily product that you are setting up, I think it would be a 
-good idea to have a Nymex reference in the short description.  Something 
-like, US Gas Daily NX GD/D HSC. 
+Case 1
+Equipment     3 X GE LM 2500 Gas Turbine Generators with Heat Recovery and 1 
+X 22 MW Steam Turbine Generator
+Output at 95 deg F & 5000 ft   67 MW
+Output at avg. conditions (60 deg F)  73.4 MW
+Heat Rate at avg. conditions  8170 Btu/kWh (HHV)
 
-In addtion, we need two new index locations set up, Carthage hub and Agua 
-Dulce hub.  Please contact Todd Richardson for further details on these.
+  
+Case 2
+Equipment     3 X GE LM 6000 Gas Turbine Generators with Heat Recovery and 1 
+X 44 MW Steam Turbine Generator
+Output at 95 deg F & 5000 ft   130 MW
+Output at avg. conditions (60 deg F)  143.7 MW
+Heat Rate at avg. conditions  7900 Btu/kWh (HHV)
 
-Thanks for your help.
+There is a wide fluctuation in ambient temperature in Albuquerque and I sized 
+the blocks based on 95 deg F but used the annual average output at 60 deg F 
+for estimating power sales.  I have attached files that show the build-up of 
+the estimated EPC price for the plants. 
 
-Dale,
+The required power prices are projected in a simple-minded economics file 
+attached.  The projections are based on:
 
-On the new Gas Daily product that you are setting up, I think it would be a 
-good idea to have a Nymex reference in the short description.  Something 
-like, US Gas Daily NX GD/D HSC. 
+70% debt financing at 10% rate.
+10-year project and debt life.
+8500 hours per year at average output (97% capacity factor).
+Gas at $4.40/MMBtu.
 
-In addtion, we need two new index locations set up, Carthage hub and Agua 
-Dulce hub.  Please contact Todd Richardson for further details on these.
+The results turn out pretty much as anticipated.  Even with the larger plant, 
+we'd have to sell the power for over 6c/kWh.
 
-Thanks for your help.
+It's against my nature, but I'm getting pretty close to giving up.  Attached 
+is a draft letter to Langley punting the project.  I've tried to sugar coat 
+it as much as possible so he doesn't get pissed off and automatically go to 
+El Paso if he does somehow get the project built.  The letter is based on the 
+assumption that we will call them first to explain where we are.   Also, I've 
+assumed that we won't send Dennis any of the data from EE&CC or ENA.  I think 
+we can chat generally on the phone and give them the ballpark results without 
+actually sending the schedules to him.  Please give me a call so we can help 
+Steve with his script for when he calls Langley.  (did you notice how I 
+disappear when things start to go south?)  Talk to you soon.  DF
 
-We had fun.  Shanna got sick, though, so we left around 1.  You?
+pls print up on letterhead and format correctly for me to send out.  thanks.  
+df
 
-Nick Hiemstra
-05/01/2000 07:58 AM
-I should be there, work permitting.  Good time Saturday night?
+Great--Steve, what's your phone no. ?  The operator didn't have it and I'd 
+like to talk for a few minutes on this.  Thanks. DF
 
-   
+Stephen Thome@ECT
+06/20/2000 04:20 PM
+Here are some peaker data points:
 
-If the weather holds out ...  Let me know whether or not you will be there.  
-Please try to make it by 7:15.
+Two LM6000's in simple cycle configuration can be installed for between $43 m 
+and $50 m, providing a total of 80 MW.  Looking at a 10 year deal, there is 
+no way to recoup this value and ENA would not be willing to take the back 10 
+years on its books without an offtaker.  If EES or DOE were willing to step 
+up for 20 years, there might be an opportunity.   Assuming a 9700 heat rate, 
+$3 per MWh O&M, and NYMEX plus $0.39 for gas, the spread option for a peaker 
+at 4 Corners would be worth between $33 m and $47 m.  The first number 
+represents the intrinsic value, and the second is inclusive of an option 
+premium.  ENA's desk (EPMI) would pay somewhere in between.  Having just 
+inquired with the desk regarding their appetite for taking positions (short 
+65 MW, long 80 MW) in Albuquerque, they were luke warm.  Considering 
+transmission constraints into Albuquerque, their bid offer spread might run 
+the range of the extrinsic value on the 65 MW load.  
 
-I'll probably go to the tour and, if weather permits, the game.
-
-   
-
-Are you going to the Enron Field tour?
-
-http://www.sportingnews.com/voices/tom_dienhart/20001114.html
-
-If the weather holds out ...  Let me know whether or not you will be there.  
-Please try to make it by 7:15.
-
-No thanks.  I have a bunch from work already.  Are you going to any of it?
-
-E
-
-Hi Sons: I have 2 Season Gallery passes to the  Shell Houston Open. They are 
-good for today, Friday, Sat. and Sun. Let me  know if either of you would 
-like these passes.  Love-Dad
-
-i am going tomorrow
-
-Danielle Samson <DanielleS@JonesGranger.com> on 04/28/2000 04:56:19 AM
-I MAY GO TOMORROW, ARE YOU?  SUNDAY WILL BE WAY TOO BUSY!
-
-  -----Original Message-----
-  No problem.  I didn't go out last night - just had a quiet
-evening.  I am
-  having a great day - work wise.  Are you going to the shell
-open?
-
-  Danielle Samson <DanielleS@JonesGranger.com> on 04/28/2000
-03:16:08 AM
-
-  Hey, sorry I didn't get a chance to call you back.  we went
-to lunch and
-  didn't get back until after 2, and then I had class at 2:30.
-How is your
-  day?  Did you go out last night?
-
-            -----Original Message-----
-            liar
+Depending on site conditions (available infrastructure), a barebones LM6000 
+plant could make economic sense.  The plant host would likely need to pay 
+some sort of premium for generation reliability.  EES could sell fixed priced 
+energy with a reliability premium to the DOE.  ENA would back-to-back the EES 
+contract, managing market price risk and economically optimizing the 
+peaker.

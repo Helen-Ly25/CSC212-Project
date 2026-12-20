@@ -1,74 +1,79 @@
-Pretty much, its turning into the only day they have available for what we need...short of Thanksgiving weekend or late December...which is getting a bit close to the Holidays...
+@ENERGY (Swing)
+SWINGOPT and STRIPSWINGOPT now allow for valuation of swing straddle
+contracts with overall load constraints. 65-70% speed improvement. The
+module is now out of beta.
 
-What do you think? Is it a good way to end the month?
+@ENERGY (Weather)
+30-35% speed improvement.
 
-is the 30th set in stone?
+If you have any questions please feel free to contact us. We appreciate this
+Regards,
 
-Cara,
-Sounds good but...we had to change the night to November 30th...I'm sorry. Hopefully it still works for you guys. Did you want to get rooms as well. If so just speak with Jill Chatterton. More to follow.
+Michelle Mendoza
+Support@fea.com
++1-510-548-6200
+Financial Engineering Associates, Inc. (FEA)
 
-B
+NOTE: Using EXPLORER leads to unpredictable results, so we suggest using
+      NETSCAPE or a DOS shell.
 
-The 4 of us are confirmed to go, please add us to the list and send me the details.
+USING NETSCAPE:
 
-Thanks,
+In the Location box type: ftp://energy@ftp.fea.com
+Password: 2rbzxgv5
 
-Cara
+energy-2.0-win32.exe is for Windows 95/98/2000/NT. Download and run on
+a local drive.
 
-Please be sure to send me an email regarding changes, and write them on the schedule.
-B
+USING A DOS SHELL:
 
-YOU WILL FIND A NEW SCHEDULE POSTED WITH CHANGES AS THEY RELATE TO OUR GROUP.
+At a DOS prompt type: ftp ftp.fea.com
+User: energy
+Password:  2rbzxgv5
 
-IF YOU HAVE ANY CONFLICTS THEN PLEASE TRADE WITH SOMEONE ELSE.
+Type "binary" and hit 'return'.
+Type "ls" for a list of available files.
+Type "get" energy-2.0-win32.exe and and wait for the ftp> prompt.
+Type "quit".
 
-BERT
+The file will be downloaded into the directory at which you entered the ftp
+site.
+Double click on the exe and follow the instructions on the screen.
 
-Cara,
-Sounds good but...we had to change the night to November 30th...I'm sorry. Hopefully it still works for you guys. Did you want to get rooms as well. If so just speak with Jill Chatterton. More to follow.
+Stinson,
 
-B
+We have to let him know that he should get the update.
 
-The 4 of us are confirmed to go, please add us to the list and send me the details.
+Vince
 
-Thanks,
+Stinson Gibner
+01/31/2001 09:02 AM
+Zimin has been taking the burden of keeping up with it.
 
-Cara
+--Stinson
 
-Darin,
-I need you to send emails regarding our disputes to myself and Kate Symes. Please do NOT send emails regarding our disputes to our customers--El Paso or others. Also, my email is bill.williams.iii@enron.com. I appreciate the email, but I had to receive it from our customer. Let's set up a time to meet and run through some things on Sunday or Monday morning. Give me a call on my cell phone on Saturday when you have a chance.
+FYI
 
-Thanks,
-Bill
+Vince
+Sure.  I'd love to share my experiences.  Have him give me a call.
 
-Bill - Did Darin put in a tape request for this already?
+By the way, the chapter you sent has been VERY helpful to me in coming to
+understand Enron's early history.  "I'm getting it" even if slowly.
 
-Hi Kate,
+John
 
-I noticed you were not on the distribution list.
-
-Let me know what you find out.
-
-Kathy
-To whom it concerns,
-
-I had a discrepancy with SRP for a purchase in the hour for HE 19.  I
-spoke to SRP at 4:55 and again at approximately 5:02 about purchasing
-energy for HE 19.  HE 20 was not part of the discussion.  I spoke to
-them about the hour we were ramping into and the hour we were in each
-time I spoke with them.  I decided to leave the 25mw purchase in and
-review the tapes.  I have made a note of this on the model for 10/28/01.
-Sorry for the inconvenience.
-
-Thanks,
-Darin L. Presto
-
-Kysa,
-This is totally inappropriate and HIGHLY unprofessional. In these difficult times we need to continue to put forth and display Enron's core values: Respect, Integrity, Communication and Excellence. I look for this in each one of my coworkers and for every member of the real-time team. Please see what you can do to better respect Kate's feelings and the effort she puts in each day.
-
-this is how kysa talks to me
-
-eat shit
-
-Kysa M. Alport
-Kysa -
+At 07:57 AM 1/31/01 -0600, you wrote:
+>John.
+>
+>I want to ask you for a favor. Can you help
+>this fellow (who is negotiating a contract with John Wiley
+>by giving him some advice?
+>
+>Vince
+>---------------------- Forwarded by Vince J Kaminski/HOU/ECT on 01/31/2001
+>07:58 AM ---------------------------
+>
+>
+>Steve Bigalow@ENRON
+>01/31/2001 07:37 AM
+>

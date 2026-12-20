@@ -1,87 +1,74 @@
-If you would please send me a copy of the revised contract and any 
-attachments it would be very much appreciated.
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-Thank you
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-Christopher
+Thanks.
 
-Elizabeth Sager
-05/10/99 09:16 AM
-I  believe this contract has been executed - Kenton was the lawyer working w 
-Paul P.  Let me know if you need us to track it down.
+John,
 
-Give me a call anytime to discuss the industry in genreal
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-eas
-36349
+Joe Capasso
 
-Melanie
+Madup,
 
-In general, Enron would prefer all matters with respect to power go to 
-arbitration for all issues.  When we first started trading power we limited 
-arbitration because we were uncertain where/how the market was going.  
-Accordingly, we limited arbitration to financial matters only.  I only raised 
-the issue last week because the scope of arbitration came up in another case 
-and we were uncertain whether an issue of proper termination would be subject 
-to the arbitration provision or not.  In conclusion, based on today's 
-policies (arbitrate everything), I would not think that there would be any 
-reason for us to be concerned with preserving  an argument of limited 
-applicability of the arbitration language found in the PCA Master.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-I briefly reviewed your draft answer and will fax the comments to you shortly.
+I will categorize the list based on Priority 1, 2 & 3.
 
-Thanks
-Elizabeth
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-Elizabeth asked that I request a copy of the above document at your earliest 
-convenience.  She will be leaving the office around 11:00 am this morning to 
-go out of town and would like to have the agreement to review.  Please let me 
-know if I can be of assistance in any way (ext. 3-5438).  Thanks.
+Priority 1A:
 
-fyi
-thanks
- eas
-Comments on the draft.
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-The language in 3.1 and 3.4 should be enough to show control of the 
-generator's running status by EPMI (which has been delegated to Enron -SE 
-Corp. for control area responsibility purposes).
+Priority1B:
 
-In 3.8, Yes, EPMI would need to schedule the gas and electricity.  Please add 
-"EPMI is responsible for scheduling any necessary transportation to the Gas 
-Delivery Point and transmission from the Energy Delivery Point."
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-5.2  Change "energy" to "power"
+Priority1C:
 
-12.1 As you discussed with Sam, this agreement would have to be filed at FERC.
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
 
-fyi
-thanks
-eas
-I can also ask Randy Rich at B&P.  He does alot for Becky Cantrell and will 
-probably know off the top of his head.  Let me know!
-First, on the Control area services agreement, (1) Add "Area" after Control 
-in the title  (2) 2nd line-- should be "EPMI to ESE" instead of "EPMI and 
-ESE".    Also, Whalley will be "                        "  (I'm checking what 
-his title will be and I'll call you so we can finalize and you can initial 
-it).
+Priority2A:
 
-Second,  the LT purchase agreement that was filed at FERC between EPMI and 
-SCC was a power purchase agreement.  The new agreement is a tolling agreement 
-whereby EPMI delivers gas to Brownsville Power.  Would EPMI transport the gas 
-on the pipeline?  or would ECT?  Several months ago, Stacy Dickson called and 
-asked me if I knew whether EPMI could buy natural gas or transport natural 
-gas  (as opposed to ECT, which does this under the FERC blanket, I think).  I 
-told her that I didn't know and she said she didn't think that the particular 
-deal she was working on would be structured with EPMI, so not to look into 
-this.  Therefore, as I recall, I did not get an answer to this.  I also have 
-not looked into the gas side of Genco (see note below).  I thought that Becky 
-Cantrell and Julie Gomez handle the gas side for ECT.  If you want me to 
-check into this type of question on the gas side, let me know.  I can also 
-ask Sam B. who may know right away.  (I have not worked on the gas marketing 
-side, just the pipes, so I would need to look this up.)  
-Laurel Bolt
-05/13/99 12:02 PM
-I had a thought this morning.  The three plants are fueled with gas.  GENCO 
-buys the gas from ECT, and then transports it to the plant.  Is there any 
-FERC reporting requirements related to the gas transactions?
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
+
+Priority2B:
+
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
+
+Proirity3A:
+
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
+
+Priority3B:
+
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
+
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
+
+Thanks,
+Joe Capasso

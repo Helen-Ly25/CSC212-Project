@@ -1,75 +1,75 @@
-Karen,
+______________________________________________________________________
+To unsubscribe, write to financewise-unsubscribe@listbot.com
 
-Thanks again for taking the time to meet with me this afternoon.  I look forward to hearing from you.
+RiskNews Update - http://www.RiskNews.net
 
-Sincerely,
+==================================================================
+RiskNews Update - week ending 27/4/2001
+http://www.risknews.net
+News for derivatives and risk management professionals
+===================================================================
 
-Charlie Weldon
+Dear Subscriber,
 
- 
+Welcome to RiskNews Update!
 
-http://www.upromise.com/
+A week full of news for the risk management and derivatives professions
+culminated in the RiskNews exclusive that World Bank treasurer and chief
+investment officer Afsaneh Mashayekhi Beschloss has stepped down to become
+a partner of Carlyle Group, the Washington-based private equity investor.
+Beschloss oversaw a $48 billion investment portfolio at the World Bank, as
+well as its $12 billion pension fund. A successor to Beschloss, who leaves
+in May, has yet to be named.
 
-FYI - I'm looking into this.  Could be my ticket but there are a few issues I have to resolve.
+The BIS, which issued a number of reports this week, found that financial
+firms using one-day value-at-risk (VAR) models could be seriously
+underestimating their exposure to market risk. The BIS said
+liquidity-adjusted VAR models, which estimate risk using holding periods
+determined by the length of time that would be required to unwind
+positions, produce, on average, five times higher estimates of risk than
+standard VAR.
 
-Charles:
+In the operational risk world, two of the leading players PwC and NetRisk
+have tied their resources to create a joint initiative called OpVantage
+that will be headed by Dan Mudge, a co-founder of NetRisk. It aims to take
+advantage of the introduction of an operational risk charge as stipulated
+in the Basle II capital accord proposals.
 
-We are currently looking at peotnial candiates to interview for the Trading Track.   Your name was suggested by Ed McMichael.     If you are interested in this opportunity please forward me an updated copy of your resume.
+Meanwhile, the value of non-performing loans held by Japanese financial
+institutions is ?151.1 trillion ($1.25 trillion), representing about 30%
+of gross domestic product and 28% of total loans, according to the latest
+figures released by the Democratic Party of Japan
 
-Regards,
-Karen.
-x54667.
+On the technology front, GFInet's online FX options broking system is
+likely to be postponed until May, due to delays in connecting clients to
+the system, the firm said; while BNP Paribas and Commonwealth Bank
+invested in BondsInAsia and asiabondportal.com, respectively.
 
-We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+Christopher Jeffery
+Editor, RiskNews
 
-We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+Tel: 44 (0)20 7484 9880
+E-mail:cjeffery@riskwaters.com
 
-1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
-or
-2) By opening the Stack Manager directly from your "native" desktop.
+RiskNews Update - 27/4/01
 
-Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+Headlines/Technology and Exchanges/People/Events
 
-If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+===================================================================
+Headlines - 27/4/2001
+===================================================================
 
-Thank you,
+27 April - Financial firms using one-day value-at-risk (VAR) models could
+be taking account of just 20% of their exposure to market risk, according
+to research carried out by a group of international regulators
 
-Dan Diamond
+27 April - Germany's new national debt agency, founded last September,
+will stage its capital markets debut in early June when it takes on the
+German finance ministry's debt management activities. Initially, the
+Frankfurt-based Bundesrepublik Deutschland Finanzagentur will deal
+primarily in money-market instruments - the finance ministry's main tools
 
-Attached in Bold are the answers to all the questions except 6 and 8.  The major outstanding issue as of right now is the final determination of specs for the fuel oil from Mitsubishi..
-
-A couple of quick questions about the truck deliveries to the H. D. King Power plant location:
-
-1) Do the delivering trucks need to have their own pumps?   Trucks need pumps.
-2) What size lines are the trucks pumping into? 3"?     3"
-3) When connecting to our lines do the trucks need anything other than standard fittings?    Standard or 3 inch disconnects
-
-Outstanding issues:
-
-1) Full spec sheet--especially sodium and potassium guarantees    The environmental specs are known but the specs on the turbine itself from Mitsubishi (MHI) are not known.  We cannot determine the final specs unitl the MHI requirements are known.
-2) After the initial tank fill delivery availability 24 hours/day and weekends?  Always someone at plant. Can take delivery 24/7.
-3) Tank fill and beyond--why not the full 1MM gallons?  Need 200K gallons to replace previously burned oil only.
-4) Dyed/non dyed fuel issue--tax evaluating   Dyed
-5) Identify previous diesel supplier to the plant   Coastal was previous supplier
-6) Design a fuel resupply plan including prepurchase of fuel, call on transportation, buy diesel calls for expected outage periods
-7) Buyer of record and credit issues with suppliers   FPUA is buyer of record
-8) Tank fill price--fixed or floating? (Platt's, NYMEX, OPIS, rack price)  
-9) Commercial start date of plan     Tank to be ready on 5/15/2001
-10) Any other issue to be discussed
-
-http://www.upromise.com/
-
-Eric Boyt@ENRON
-05/04/2001 04:41 PM
-http://bible.crosswalk.com/InterlinearBible/
-
-http://traffic.tamu.edu/incmap/incmap.asp
-
-Suzette,
-
-I was able to fill out an evaluation form on Tuesday and submit it by E-mail.  Hopefully they will accept it OK.  
-It was nice meeting you and I wish you good luck in the admissions process.
-
-Sincerely,
-
-Charlie
+27 April - The RISConsulting Group is preparing to roll out in the third
+quarter a Web-based aircraft pricing facility, which the Boston risk
+management company believes could trigger the creation of a new
+derivatives market

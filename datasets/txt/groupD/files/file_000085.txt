@@ -1,75 +1,76 @@
-We are planning on meeting with Marvin next week and working to resolution on 
-these issues.  This should result in a set of business rules that can be put 
-into the contract.
+Electronic copies of the version 1.5 standards books can be downloaded directly from GISB's Web site (www.gisb.org/frameset.htm).  To locate the books, click on 'STANDARDS' in the menu on the left-hand side of the screen.  The version 1.5 standards books will be located at the top of the page.  You'll need the ETS logon ID and password.  Please call Alma Carrillo (-36503) if you need the ID and password.  Please remember that this is an ETS' ID and password -- it is for the use of ETS' employees.  (NOTE:  The posting for the EDM standards book shows a date of November 15, 1999.  This is only a typo on the Web page.  The actual book is dated June 18, 2001.)
 
-Please comment/correct/add/subtract to any or all of the above.  David 
-Fairley and I will be sending out the Marketing Strategy and Trading and Risk 
-Policy later this morning.
+Paper copies of the version 1.5 standards will be available.  Early next week Alma Carrillo will distribute a form for requesting paper copies.  We will coordinate this effort for the Houston people.  I'll let you know the coordinator for Omaha.  You can also print the standards directly from the GISB Web site.  
+
+Please let me know if you need help obtaining the standards books or have further questions.
+
+Thanks,
+Theresa
+
+	Terry, please plan on attending next Wednesday's meeting for the demonstration on the handheld
+	devices.  Thanks. Lynn
+
+Shelley's Monday and Wednesday staff meetings have been relocated to ECN42C2 thru December.  On Wednesday October 10th we have invited Jean McFarland to discuss various brands of handheld communication devices from 9:00 until 10:00AM.
+
+Please forward this memo to individuals that you feel may benefit from learning more about standard cost effective communication tools that Enron supports.
+
+Thank you, Ricki
+
+	I would like to recap my understanding and the "To Do's" from the meeting yesterday.  
+
+		1.  After November 1, Measurement would NO longer adjust any TBS physical
+	                 volumes unless there was a PPA directly influencing said TBS.
+
+		2.  Measurement would check  to see if they had a deduct meter they were
+	                 using in the end user process. (Since the meeting we have discovered that
+	 	     the deduct meter IS in GVA, therefore no checking needs to be done).
+
+		3.  Gas Logistics would check with IT on possible enhancement (if necessary) for
+		     negative volumes to the TBS.  (We have talked with IT and this would be
+		     a major enhancement and have to be done with the new system).
+
+		4.  Procedures need to be documented to handle negative numbers created by
+		     the LDC giving measurement an end user actual volume greater than the 
+		     TBS connected to NNG.
+
+		5.  Measurement and Gas Logistics agreed that all measured volumes including
+		     End User point volumes would be "housed' in PGAS.
+
+	After further discussions in Gas Logistics, our recommendation is that neither Measurement or Gas Logistics accomodate a
+	negative number.  If the LDC gives measurement an end user volume greater than the TBS the following should happen:
+
+		1.  Measurement should either:
+
+			a.  Call the LDC and let them know they cannot accept a volume at an end
+			     user point higher than their TBS.
+
+			b.  Or Measurement can call Jodie Floyd on the Gas Logistics Measurement Desk
+			     and Jodie will call LDC with the same info.
+
+		2.  If Measurement does not get an answer before measurement close, then measurement will
+		     use the number equal to the TBS for the end user point.
+
+	Gary and Ellis, you may want to have more discussions on this topic.  I would be glad to regroup if you want.
+	I have put a call into Marketing to talk to them about our concerns on this issue.  Also Raetta and Jodie are
+	 going to go ahead and call Wisconsin Gas and get their explanation of why an end user point would be
+	greater than the TBS.  Hopefully it is just a measurement error.  We will let you know the outcome.
+
+	If there is something I missed, please let me know.  Thanks. Lynn
+
+	Just wanted to follow-up.  Are we still O.K. with the decisions made in the meeting the other day regarding the handling of end-user transactions?  Have we run into any additional obstacles?  Do you need me to do anything to assist in the process?  If something does change, would you please let me know.  Thanks MW
+
+	Joni, we will see if there is enough interest in doing a make-up session, we will certainly
+	be glad to.  Thanks. Lynn
+
+Hi Lynn,
+
+I'm really interested in this, but plan to be out of town the 15 - 17.  Will you be planning any make-up sessions?
 
 Thanks,
 
-Reagan
+Joni
 
-Herman and Rose,
-
-Thank you so much for the presentation yesterday concerning 
-accounting/financing issues in power development projects.  The presentation 
-was extremely clear and informative.  The whole group stayed interested, 
-which is a tribute to your preparation and delivery.
-
-Kay
-
-Hi Ben,
-
-How's about the Acccounting/Finance presentation at noon on May 23rd, then we 
-can all go to the Astros' game at 305?
-
-Kay
-
-Hmm.  What hotel would be the closest to the Willard? (other than the 
-Marriot, which I'm not wild about because it is so big)  What does the Hay 
-Adams have?  Alternatively, what do you suggest in Georgetown?
-
-Do you know if anyone else from Enron has stayed there (the Four Seasons) 
-recently?
-
-Thanks for asking, by the way.
-
-Diane Fitzgerald <diane.fitzgerald@travelpark.com> on 08/04/2000 06:04:09 PM
-I don't know the extent of renovations.  Will this be okay?
-
-How about 100?
-
-   
-	
-	
-
-Kay
-
-When are you available today to get together and call Ben about the Blue Dog 
-invoices?  As far as I know, Ben's only conflict today is a meeting from 2-3 
-(Houston time), and I can come up to your office any time.
-
-Also, an attorney from King & Spalding (I believe she said her name was 
-Marisa Rudder?) left a message for me last night asking about the status of 
-the original closing documents for the Blue Dog/Northwestern transaction.  Do 
-you know where these are?
-
-Thanks,
-Rebecca
-x57968
-	
-	
-
-Sent by: Ben Jacoby@ECT
-Rebecca:
-
-Please coordinate a time with Kay that will work. I will be in CA and will 
-join by phone.
-
-Thanks,
-
-Ben
-Kay Mann@ENRON
-05/10/2001 08:29 AM
-Looks like Friday will work.
+Date:		Tuesday, October 16, 2001
+Time:		11:30 AM-1:00 PM.
+Location:	(Video-42C2/Oma 696/MSP) 
+Topic:		IT Brown Bag Training Session

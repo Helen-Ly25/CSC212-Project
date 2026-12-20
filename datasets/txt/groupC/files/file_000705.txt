@@ -1,74 +1,78 @@
-Doug- Based on these numbers David's w/d from IBSS would be zero, due to
-the AGL DSR.
-Scott
+Thanks
 
-Chris Germany@ECT
-02/25/2000 11:53 AM
+DG
 
-dkinney@columbiaenergygroup.com on 02/25/2000 11:25:22 AM
+I managed all back office issues of an asset management deal with Brooklyn Union Gas Company.  It was a two year deal in which Enron was assigned all of the utilities' assets (supply contracts, transportation contracts, and storage contracts) and then became responsible for providing 100% of the gas requirements of BUG.  I was involved in the negotiations to sign the deal, mostly working with the supply group of BUG doing due diligence on their contracts.  I created a complex invoice model and worked with our trading group, our logistics group, our risk management group, and gas accounting group.  In addition, I made monthly trips to New York to manage the customer and take care of any issues.  It was a $24MM/Year deal.  I was the point person on this deal and worked on it for a year and a half before handing it off to someone else when I moved to risk.
 
-Chris--The attached file contains updated needs requirements for March'00.
-There are a couple of changes as compared to the update that I sent you
-yesterday.  Please note that if you have been looking at the Total Monthly
-requirements in the previous versions (in lieu of the daily dth volumes),
-the
-spreadsheet formula for summing the daily values to a monthly total were
-only
-picking up the first 29 days of March.  (This spreadsheet was originally
-designed for February, which has 29 days.)   This has been corrected in the
-attached version.
+I was involved in another asset management deal with Peoples Gas Company in Chicago.  I also did due diligence work and was involved in negotiations on the deal.  I also created invoice models.  I did not do the day to day work because I was on my way to risk management.  We started a joint venture with Peoples in Chicago.  I set up the risk management department and managed all mid and back office issues of the joint venture.  I managed two book administrators who worked in the Chicago office and made monthly visits to address any issues.  This office made $12MM in its first year and we had no issues from a risk management or accounting perspective.
 
-Sorry for any confusion.
+I took over managing the West desk in risk when there was a $10MM flash to actual variance in the region.  Flash to actual is the difference between the reported P&L and the GL.  Within 3 months I had identified the variances and cleared them.  On a going forward basis I kept the variance at zero.  I identified problems in scheduling that were causing these variances and took proactive steps to fix the problem.  After managing the desk for 6 months, I was able to have everyone cross trained on other books.  This resulted in me being able to reduce the staff by one, saving the company approx $100K/Year.
 
-Doug Kinney
-Ph:  703-561-6339
-Fax:  703-561-7317
+Eric,
+Please follow up with Joe about how we arrived at the amounts on the annuities.  Thanks.
+DG
 
- - 03 00 SUPPLY NEEDS - ALL LDCS
+Darron,
 
-I'm coming over for pizza tonight.  You probably don't eat pizza do you?  
-Have a good weekend.
+For audit purposes, can you give us a brief description of where the value for annuities in TAGG as V42434.9 and V42434.A.  We'll add some comments to TAGG to cover ourselves or send out Termination Agreements if necessary.
 
-I know you don't believe this but I am working on a notional offer.
+Thanks,
+Joe Hunter
 
-Michael H Garred@EES
-11/22/2000 09:43 AM
-Chris,
+I just wanted to say thanks for letting us stay last weekend.  We had a good time.  We are already looking forward to doing it again next year.
 
-I'm looking for gas delivered to two Tetco M2 interconnects with TCo.
+DG
 
-At the minimum, I'm looking for an offer for a flat baseload volume for 
-December flow.  My preference is to get an offer for a flat baseload volume 
-from December through March.  The points and volumes are:
- Delmont {Volume:  3,712/day}
- Windrifge {Volume:  2,859/day}
+Bruce Mills@ENRON
+05/01/2001 11:45 AM
+A different kind of personality test...
 
-Can I get a nymex plus offer?
+http://www.cmi-lmi.com/enterppp.html
 
-Thanks.
+Kristi and I planned on going also.  Is that OK?  We got a dog this weekend.  A mutt at traders village.  The kids named him Titan.  They are pretty excited.  How was you're weekend?
 
-mhg
+D
 
-please match deal 204787 with 204788
+Meant  SUN, Feb 10
 
-we have some behind the citygate productin from that is paid in mcf's not 
-mmbtu's.  I am not entering these in the system because i don't know how it 
-will work.  any suggestions?
+> I would like to take C and C to the Longhorn game on Sat, Feb 10
+Darnell
+>
 
-and the following deals
-deal 204785 with 204786 
-deal 204784 with 204783
+ouch!
 
-Chris Germany
-02/24/2000 07:40 PM
-please match deal 204782 with 204781 for jan - mar
+> Very bad.
+>
 
-please match deal 204782 with 204781 for jan - mar
+Take a look at this for me.  Thanks.
 
-please match the following deals for jan feb and mar  
+DG
+Darron:
 
-deal 142727 with 204779
-
-On Equitrans - please match deal 136019 with 204769.  
+I am trying to track an origination for Fred Lagrasta.  Sherry Dawson said you would probably be the one to grant this origination.  The deal is HS Energy and the Deal number is V58190.  Fred would like to have this granted in April, so if I need to give you any additional information please let me know.
 
 Thanks
+
+Trey Hardy
+
+I must be jinxed.  Kristi and I are leaving for Chicago tomorrow and will be there through the weekend.  So we will not be there on Saturday.  Sorry.  We really wanted to come.  We are going to see the 'Stros play at Wrigley on Thursday afternoon.  It should be fun.  See ya.
+
+DG
+
+Hey guys,
+This is a reminder that the Crawfish Boil is this Saturday at our house.
+ We usually get started around 2:00 and go on until late.  Drop by anytime.
+ Everyone is welcome and feel free to bring friends and family.  We'll have
+140-160 pounds of mudbugs so there's always enough for everyone.  There'll
+be a couple of kegs.  You may want to bring a blanket or chair to sit on.
+
+A quick reminder on getting here:
++ Go West on Corporate Drive from I-35 or 121 Business.
++ Go through SS at Edmonds
++ Go until you pass about 10 streets on your right.
++ Start looking for Brittany Drive on your right.
++ Turn right on Brittany.  The street turns to the left.
++ We are the last house on the left.  (901 Brittany - 2 Story Grey brick
+with flag)
+If you want to pull the map off of MapBlast, our address is 901 Brittany
+Drive, Lewisville, 75067.

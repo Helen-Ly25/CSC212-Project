@@ -1,76 +1,82 @@
-Thanks,
-Frank
+Under a plant FM issue you may not get BI cover for the first 60 days.  Will 
+the banks accept this or will they want a reserve established.  Is this in 
+your model?
+ We are not sure off what the banks are going to require in this regard 
+(although, we agree that some sort of reserve or LC is to be expected). Our 
+model assumes the cost of an LC for 6 month debt service (which should be 
+plenty). The issue here is if MTM is going to be able to live with the same 
+or longer grace period for damages to kick in under the termsheet and weather 
+damages (not BI) are insurable and to what extent if FM relief is not 
+permitted for MTM reasons. The question that follows is: if damages exceed 
+the insured limits in a FM event that does not relief the project from its 
+obligation to deliver, have the damages have to be senior to debt payments 
+for AA to allow MTM to be permitted? If this is so, are the banks going to be 
+willing to live with this?, probably not.
 
-Market sees Enron paying a premium with bids
-Enron is being forced to pay a slight
-premium for forward contracts in the power
-market in what may be a reflection of concerns
-about its creditworthiness, according
-to a number of traders. The higher price the
-giant marketer is bidding on its EnronOn-line
-platform is either a credit premium,
-traders said, or the result of Enron being
-short and needing to bid higher than other
-players to cover its forward positions.
-There were other signs yesterday that
-worries continue about Enron's financial
-condition. Traders said while most shops
-are still trading with Enron, many are continuing
-to closely monitor their positions
-with Enron and limit their exposure by
-balancing out their positions and limiting
-transactions to purchases only.
-Traders echoed what market sources
-have been describing as a reluctance to
-risk contributing to Enron's problems.
-"It's 'business as usual' with Enron," one
-said, "and even if it weren't, I couldn't
-tell you. I can't say nothin' on this one."
+insert something on planned maintenance timing and scheduling.
+ It is briefly covered in section 9 second paragraph. This will be expended 
+in later drafts once the PA is signed and we are home free with regard to 
+PDVSA.
 
-I would like to recommend to following allocations of retention $'s - THIS CREATES NO NET IMPACT ON TOTAL $'S ON THE SPREADSHEET
+insert termination section
+ In light of the fact that we will end up being more of an off-taker than an 
+asset owner in this project our lawyers suggest that we will get better 
+protection if early termination is ruled by what is provided under NY law 
+than if we try to right an early termination clause. They point out also that 
+90% of LNG contracts are done in this way, having NY law rule the game. They 
+point out also that from the project point of view banks are very used to and 
+prefer having early termination be ruled by NY law.
+  
+put something in about the buyer willing to accept entering direct agreements 
+for financing requirements?
+ We will
 
-Gain 575 cash 450 equity (Rogers Herndon, John Forney, Joe Wagner, Tom May)
+Eric Gonzales@ECT
+11/28/2000 03:40 AM
+Enron Offtake Agreement
 
-Re-allocate in the following manner:
-			Cash		Equity
-	Arora		+75k		+75k
-	Gilb-Smith	+25k		+25k
-	King		+25k		+25k	
-	Gupta		+25k		+25k
-	Misra		+75k		+75k
-	Suarez		+50k		+50k
-	Carson		+25k		+25k
-	Imai		+25k		+25k
-	Steffes		+50k		+50k (we will lose key reg people if we don't pay)
-	Nicolay		+50k		+50k ("                            "                            ") 
-	Novosel		+25k		+25k ("                            "                            ") 
+Section 2
+Should this agreement start at commercial hand over of the plant under the 
+EPC agreement.  Benefit here is LDs under the EPC for late delivery go to 
+project company and project company has no obligation to lng buyers.  In 
+addition it preserves your 20 year offtake which should still match your GSA.
 
-	
+Section 6
+I would like to see some language in this section describing the pricing 
+formula associated with expansions.  Structure could be set as in this 
+contract where Pg is to reflect GSA costs and where the combined value of 
+Pcpi and Pa should be derived to provide an equity return to the sponsors of 
+18%.
 
-Please call with any questions.   I feel very good about keeping nearly all of these people at the levels above and we could lose some key ones if we don't do this.
-Again, I am not spending any additional $'s - I am simply taking from other people who will not be part of UBS.
+Section 7
+Where is the bonus calculation? 
+Where is the min price?
+I thought you guys were going to trade out CPI for a fixed number?
+Have you decided that a WTI index percentage does not help the economics?
 
-Kevin Presto
-East Power Trading
-Phone:  713-853-5035
-Cell:  713-854-3923
-Fax:  713-646-8272
+Section 10
+you have incorporated the GSA default rate for late payment as opposed to the 
+Equilibrium rate.  Is this your intent to have a mismatch?
+you have all new taxes being borne by the project company.  Will the banks 
+accept this as the project company will be thinly capitalised.  See section 
+18 of the Arcos CTA for ideas if this is an issue.
 
-I would treat it as business as usual.   If we are still having Associate/Analyst Super Saturday, we certainly can attend an energy panel discussion.
-
-Kevin -
-
-I think I recall metioning to you that I would be attending an energy symposium put on by UVA - date is next Friday.  Specifically, they asked me to participate in a panel discussion re: energy volatility, trading, and investment oportunities.  Other members of the panel will be:
-
-Bryan Garnett - Williams NE power trader
-Beau Taylor - VP Morgan Stanley
-Rick Thatcher - VP Dominion
-
-Other speakers include:
-
-Paul Koonce: SrVP - Dominion
-Jay Lukens - Lukens Consulting
-William Utt - CEO Tractabel
-
-ISSUE
-What do you think about  my/ENE attending given the current press?  The Program Agenda has already been printed up and published.  I think bailing out may send a bad message, however, I would completely understand.  I think I can stay in the middle of the fairway and definitely avoid any inappropriate questions or discussions.  What do you think?
+Other
+where are the LD calculations explained?  I think you need LDs for GSA 
+default and another for plant default.  GSA default should match LD's in GSA 
+contract less compensation to plant debt recovery.
+suppose the plant produces 5% less that it is supposed to due to design or 
+tech problems (not a FM issue) at commercial hand over.  What happens under 
+the offtake agreements?  Will the banks accept this revenue short fall?  Will 
+we have to create a reserve?  This may be a big issue with the banks for 
+technology reasons and lack of experience in this industry.
+What happens if plant starts producing less for a few weeks until problem is 
+resolved? what compensation do the offtakers get? do the banks suffer here as 
+well?
+Under a plant FM issue you may not get BI cover for the first 60 days.  Will 
+the banks accept this or will they want a reserve established.  Is this in 
+your model?
+insert something on planned maintenance timing and scheduling.
+insert termination section
+put something in about the buyer willing to accept entering direct agreements 
+for financing requirements?

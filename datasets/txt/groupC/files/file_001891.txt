@@ -1,74 +1,79 @@
-Part 5(g) Setoff.  We can agree to your setoff clause with the following
-amendments:
+This is a footnote from one of the cases you sent earlier.  Can you check on 
+this for us, too.
 
-  in line 2, insert "sole" prior to "non-Affected Party"
+Thanks
+Mark
 
-  in line 3 and 5, please insert "(whether at such time or in
-the future or upon the occurrence of a contingency)" following "amounts
-owed" in each line
+More on point is Texas-Ohio Pipeline, Inc., 69 FERC ?61,145 (1994), where the 
+Commission issued a certificate to allow the operation of a pipeline facility 
+constructed to alleviate a bottleneck between the jurisdictional services of 
+two interstate pipelines.
 
-Part 5(r) Consent to Recording.  Please add the following clause as
-requested:
+Here is the other one.
 
-  (c) Consent to Recording. The parties agree that each
-may electronically record all telephone conversations between them and that
-any such recordings may be submitted in evidence to any court or in any
-proceeding for the purpose of establishing any matters pertinent to any
-Transaction, provided, however, that notwithstanding the terms of this
-clause, the parties do not waive any rights they may have under the
-applicable rules of evidence.
+	Mark Courtney
+	07/05/2000 11:03 AM
+		 
+See Clear Creek Storage Company, 84 FERC ?61,210 (1998).
 
-CSA (b)(ii) Eligible Collateral.  I believe we discussed adding Treasuries
-with maturities greater than one year.  We propose Treasuries under one year
-with a Valuation Percentage of 99%, 1-5 years at 97% and 5-10 years at 95%.
+Attached is the cite you forwarded earlier. =20
 
-CSA (b)(iv)(B) Thresholds.  Please remove "Potential Event of Default"
+=09LEXIS(R)/NEXIS(R) Print Delivery <lexis-nexis@prod.lexis-nexis.com>
+=0907/06/2000 03:31 PM
+=09=09=20
 
-CSA (d) Conditions Precedent.  We asked that Tax Event and Tax Event Upon
-Merger be excluded as Specified Conditions.  There is no reason to stop
-collateralizing a Transaction upon the occurrence of these events, because
-if at the end of the remedy period the Transaction is terminated, then the
-posted collateral will be returned, if applicable, according to the normal
-procedures of the CSA.  If the Transaction is terminated and the settlement
-amount is not paid, then the non-Affected Party has the right to liquidate
-the Collateral to satisfy its claim and you would want all Transactions,
-including the affected transaction, to be fully collateralized at that time.
+                                                                        =20
+108CKF
 
-CSA (f) Dispute Resolution.  (i) We can agree to two Local Business Days to
-resolve a dispute.  (ii) We suggested that the parties look to market
-standard screens before polling dealers to determine Value.  This is our
-standard definition of Value:
+Print Request:   LEXSEE
 
-  Value. For the purpose of Paragraph 5(i)(C) and 5(ii), the
-Value of Posted Collateral other than Cash will be equal to the sum of (i)
-the face value of the Posted Collateral multiplied by the product of (A)
-either (x) the closing bid price as quoted by Bloomberg Financial Markets or
-Dow Jones Telerate Services as of Resolution Time or (y) the sum of the
-arithmetic mean of the closing bid prices quoted by three mutually-agreed
-upon Reference Market-Makers for the relevant security on the relevant date
-and (B) the applicable Valuation Percentage plus (ii) the accrued interest
-on such security (except to the extent Transferred to a party pursuant to
-any applicable provisions of this Agreement or included in the applicable
-price referred to in (i) of this clause) as of such date.
+Time of Request: July 6, 2000  04:31 pm EST
 
-(iii) We can agree to transfer only the undisputed amount.
+Number of Lines: 394
+Job Number:      711:0:11094446
 
-CSA (g) Holding and Using Posted Collateral.  I have several thoughts on
-this section.  The Credit Rating for a party should include both S&P and
-Moody's and a party's ability to hold Posted Collateral should be based on
-the lower of those two.  However, if the Posted Collateral is a letter of
-credit, then a party should be entitled to hold the letter of credit
-regardless of their Credit Rating.  Under the terms of (g)(i), the party and
-it's Custodian are individually entitled to hold Posted Collateral.
-However, there are no requirements for a Custodian.  I believe the
-requirement of a Qualified Institution should apply to the Custodian.  If
-there is a ratings requirement for the party in order for it to hold Posted
-Collateral and the party is no longer in compliance with that ratings
-requirement, then in order to comply with the general terms of the CSA, the
-party would have to transfer the Posted Collateral to a Custodian which met
-the requirements of a Custodian or else it would be in breach of the
-agreement (which would be an Event of Default if not remedied within 30
-days).  Therefore, if you apply the requirements of a Qualified Institution
-to a Custodian under (g)(i), then (g)(ii)(2) and (3) can be removed.
-Finally, we would like the requirements of the Custodian to be a rating of
-at least A/A2 and having total assets of at least US $10,000,000,000.
+Client ID/Project Name:
+
+Research Information:
+
+Lexsee 84 FERC P61,210
+
+Note:
+
+=0F,                                                                       =
+  =20
+PAGE 1
+
+                             LEXSEE 84 FERC P61,210
+
+                      Clear Creek Storage Company, L.L.C.
+
+                            Docket No. CP98-256-000
+
+               FEDERAL ENERGY REGULATORY COMMISSION - COMMISSION
+
+                     84 F.E.R.C. P61,210; 1998 FERC LEXIS 1726
+
+                           ORDER ISSUING CERTIFICATE
+
+                               September 1, 1998
+
+PANEL:
+ [*1]  Before Commissioners: James J. Hoecker, Chairman; Vicky A. Bailey,
+William L. Massey, Linda Breathitt, and Curt Hebert, Jr.
+
+OPINION:
+
+   On March 2, 1998, Clear Creek Storage Company, L.L.C. (Clear Creek) file=
+d=20
+an
+application pursuant to section 7 of the Natural Gas Act (NGA), for a
+certificate to convert a natural gas production reservoir to a natural gas
+storage facility, to construct appurtenant facilities, and to operate the
+storage field and related facilities for the sole use of Clear Creek's two
+owners, Questar Energy Trading Company (Questar Energy) and Montana Power
+Ventures, Inc. (Montana Power). Clear Creek requests that, to the extent
+feasible, the authorization granted to it be a limited jurisdiction=20
+certificate.
+Clear Creek also requests waivers of various Commission regulations and
+requirements.

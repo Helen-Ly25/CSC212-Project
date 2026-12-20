@@ -1,76 +1,74 @@
-Dan:
+Mary:
+Enclosed is the Counterparty form that we have come up with for Multi-Product 
+Guarantys.  Depending upon the products that need to be covered, each 
+Guaranty will need to be modified to make sure that it describes the proper 
+entities and products.  I will send along the Enron form of this shortly but 
+please pass this along to the appropriate people in the credit group.
 
-Please handle this.
+Jeff, Stacy and Harry,
+Are you going to change the Physical product form of Guaranty to look more 
+like this?  Power has changed their form and it may help for us to all be 
+consistent especially when we are asked to amend an existing Guaranty to 
+include more products.  If you do decide to amend your form, please send the 
+new form to credit.
 
-Jeff
-	Cyndie Balfour-Flanagan@ENRON
-	11/03/2000 01:56 PM
+Thanks for everyone's input.
+
+Carol
+
+	Carol St Clair
+	06/29/2000 12:13 PM
 		 
-Okay, I wasn't sure who to route this to, but one of our traders gave Claire 
-Neri at UGI my name and number to help with information about our contracts. 
-As it turns out, we do not have a Master Contract with UGI but have a firm 
-term deal  attached to a GTC (Deal #345010, running from 11/1/00 - 3/31/01, 
-5380 MMBTu/day @ $4.78, meter #103702 on ANR).
+Mary:
+Enclosed is the Counterparty form that we have come up with for Multi-Product 
+Guarantys.  Depending upon the products that need to be covered, each 
+Guaranty will need to be modified to make sure that it describes the proper 
+entities and products.  I will send along the Enron form of this shortly but 
+please pass this along to the appropriate people in the credit group.
 
-UGI's hope is to get a Master agreement in place ASAP to cover the above 
-mentioned deal & any new inter gas deals (since she sent their master, I'm 
-assuming that their intent is to put their master in place ASAP). Claire Neri 
-can be reached at 610-796-3505 for additional information of 
-changes/negotiations. 
+Jeff, Stacy and Harry,
+Are you going to change the Physical product form of Guaranty to look more 
+like this?  Power has changed their form and it may help for us to all be 
+consistent especially when we are asked to amend an existing Guaranty to 
+include more products.  If you do decide to amend your form, please send the 
+new form to credit.
 
-Note: UGI is also an EOL "Investment Grade" counterparty for non-Texas natual 
-gas.
+Thanks for everyone's input.
 
-Cindy, Thanks for your help. - Claire  
- - ugimaster.doc
+Carol
 
-Mike,
- The transaction agreement (2000-90crfm.doc) still needs to be finalized by 
-including the missing information to be added in the blanks as well as 
-finalization of the price to be applicable.  The contract documents should be 
-in final form and ready for signature.  Please review both documents and let 
-me have your comments. If the documents meet with your approval, please 
-forward to Ami Beard for her review.   I will be in the office all day 
-tomorrow.  
+HR confirmed that Stephanie is still interested and has not been hired by 
+anyone else.  Please let me know if you feel we should contact her for 
+purposes of indicating to her our interest in her and obtaining salary 
+information from her.
 
-	Noel Butler <NBUTLER@SusmanGodfrey.com>
-	11/16/2000 04:16 PM
+Carol
+
+Russell:
+Their attorney finally contacted me and we talked about the ESP rules.  She 
+is going to do further research in light of the fact that for regulatory 
+purposes Utilicorp, the GP, cannot furnish a Guaranty.  I alos mentioned to 
+her that at the very least we would like to make Utilicorp a "Specified 
+Entity" so that they would be part of the credit-related Events of Default in 
+the ISDA Master.  As a general rule, we recommend in circumstances where the 
+counterparty is an LP and you are relying on the GP's credit, making the GP a 
+"Specified Entity" so that for example their bankruptcy would trigger an 
+Event of Default.  Call me if you have any questions.
+carol
+
+Mark and Leslie:
+Claudio wants to talk to someone about this weather/power online product that 
+he is working on.    Enclosed is info on it.  Who should he be talking to 
+about this?  He is anxious to meet and I told him that as soon as we figured 
+out who his legal contact would be we would meet with him.  Please let me 
+know your thoughts.
+Carol
+	Claudio Ribeiro@ENRON
+	06/29/2000 02:16 PM
 		 
- > Subject: Florida Rocket Scientist
->
->
-> > > WHAT AN IDIOT.... READ EMAIL BEFORE LOOKING AT PICTURE :-)
-> > >
-> > >  <<STUPID.jpg>>
-> > >  A VW can do anything ...
-> > >
-> > > This picture is real - not doctored in anyway - and was taken
-> > > in Waldorf by a Transportation Supervisor for a company that delivers
-> > > building materials for 84 Lumber.  When he saw it there in the parking
-> lot
-> > > of
-> > > IHOP, he went and bought a camera to take pictures.
-> > >
-> > > The car is still running as can be witnessed by the exhaust. A woman
-is
-> > > either asleep or otherwise out in the front seat passenger side.  The
-> guy
-> > > driving it was jogging up and down on Rt. 925 in the background.
-> > > The witnesses said their physical state was OTHER than normal and the
-> > > police just shook their heads in amazement.  The driver finaly came
-back
-> > > after the police were there and was getting down at the back to cut
-the
-> > > 'twine around the load.  They told him to get back until it was taken
-> off.
-> > > The materials were loaded at Home Depot.  Their store manager said
-> > > they had the customer sign a waiver! Both back tires are trashed.
-> > > The back shocks were driven up through the floorboard.  In the back
-seat
-> > > are are 10 bags, 80 lbs. each of concrete. On the roof is many 2X4s,
-> 4X4s
-> > > and OSL sheets of lumber.  They estimated the load weight at 3000 lbs.
-> > > The car is a
-> > > VW Jetta with FL  plates and the guy said he was headed for Annapolis.
-> > >
-> > > The stupidity of some people!
+Carol,
+
+I am helping the Weather Desk to develop a new product (PJM Power Demand). It 
+will initially be traded only internally.
+
+I send you a presentation of the product and its description for EOL.

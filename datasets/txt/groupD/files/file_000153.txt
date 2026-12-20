@@ -1,76 +1,74 @@
-<< File: 228rider.doc >> 
+KK
 
-Bob --
+I created an Inactive Books folder in the Netco file for all currently unused books.   O:\erms\erms_adm\Netco\Inactive books
 
-Jeff talked with Fielder.  Your thoughts on next steps?
+They are Texas2, Texas6, East4, East5, Cent4 and Cent5.
 
-Jim
+Thanks
 
-Fielder agreed to sit down and talk as soon as we'd like.
-He said that his "legal and tariff guys" told him that "they're on solid ground"; but John admitted that doesn't mean that Edison "is right."
-I told him that his lawyers and tariff people may think they're on solid ground with the PUC, but that in no way means that an appellate or ("god forbid) bankruptcy judge will concur with either Edison or the PUC.
-I stressed that we weren't interested in meeting to re-hash our respective positions and that we wanted a meeting where we and they come to the table with constructive, good faith options to resolve the issue.
-He said that he'd be willing to do that (though most deeply discount anything Edison says these days).
-He suggested that we start without lawyers.  I said that we could do that, but that I'd have to check.
-I told him that we'd try to get back to him sometime today regarding what we'd like to do.
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
+ 
 
-Possible to discuss briefly?
+Let Russ know also so he can break this up for TDS.  Have him create a roll up for South and Northwest and a total west that sums up both.
 
-Best,
-Jeff
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
+ << File: Trader Matrix.xls >> 
 
-FYI.
+Outstanding!!!!!!!!!!!!!  That's the best news I've heard all day : )
 
-no.  beth t and peggy came up with alternative; i don't know if it was sent.  glad you made it back safely.
+They are gone.
 
-Bob --
+Thank You,
 
-Did we send this?
+Bill
 
-Jim
-For your comments.
+These portfolios have been deleted from the Netco database.
 
- << File: Attorney General Invest 9_12_01.doc >> 
+Thanks
+Lamya
+x54188
 
-Janine --
+Can you please write a script to delete these records.
 
-I would have EPMI be the party of record.  Also, please make sure that Susan Lindberg gets a copy of all filings to pass along to the Midwest desk.
+Thanks
+Sundar
 
-Thanks,
+Would you please remove these books
 
-Jim
+Bill
 
-on holiday
+Bill,
 
-Just got an email from Gary Ackerman of the Western Power Trading Forum that he'll be in Houston on Friday and will stop by at 2 p.m.  If any of you are around, I'd love to introduce him (or if you already know him, just say hello). kd
+Can we delete the Chicago books from Global Counterparties.  We will not be using these books at all.  Let me know if this would be possible.  The GCP id's are 166896, 167105, and 166898.  Thanks.
 
-I am trying to find out if anything went out and if so, will be in touch with the document.
+John
 
-Jim
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
 
-We did not receive the attachment
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
 
-FYI.
+Thanks
 
-no.  beth t and peggy came up with alternative; i don't know if it was sent.  glad you made it back safely.
+KK
 
-Bob --
+Meeting to discuss what estate data needs to remain in Netco.
 
-Did we send this?
+1) Namely price curves, core data
+2) What data can we legally bring over to Netco?
 
-Jim
-For your comments.
+David Poston/ Ramesh Ganapathy, please extend to other user base as needed.
 
- << File: Attorney General Invest 9_12_01.doc >> 
+Please extend to other's I may have left off.  If this does not apply to your area, you don't need to attend.
 
-Alan -
+Regan
 
-Appreciate your thoughts.
+Could we change the gas daily intra-month and index to GDM and GDY, rather than GDL and GDX.  Tell me how much trouble that is to change.  IT also made some changes to the physical org region names.  I will have to get you those changes.
 
-Jim
+Thanks
 
-Jim,
+This is a list of RisktRAC book-ids corresponding to what has been created in ERMS. Let me know if the book-id naming is ok with you.
 
-I thought you might be interested in the attached 3-pager.  I leave it
-to you to let me know if you'd like to talk further, or get together
-when you are in town.
+Regards,
+Ramesh

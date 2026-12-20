@@ -1,89 +1,100 @@
 <OMNICalendarEntry>
-        <OMNICalendarEntryID>470</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:39 PM</OMNICreatedDate>
+        <OMNICalendarEntryID>85</OMNICalendarEntryID>
+        <OMNICreatedDate>9/26/2000 2:21:02 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
         <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>09/28/2000 09:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 09:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 09:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 10:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 10:30:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>sanjeev 33849</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
         <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
         <OMNIAppointmentType>0</OMNIAppointmentType>
         <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/16/1999 07:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>09/16/1999 07:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>09/16/1999 07:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/16/1999 07:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/16/1999 07:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>09/16/1999 08:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/16/1999 08:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>09/16/1999 07:00:00 PM-09/16/1999 08:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>EPE off one cent on model</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+        <OMNIOriginalDateTime>09/28/2000 09:30:00 AM</OMNIOriginalDateTime>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
 >
     </OMNICalendarEntry>
 
     <OMNICalendarEntry>
-        <OMNICalendarEntryID>471</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:45 PM</OMNICreatedDate>
+        <OMNICalendarEntryID>86</OMNICalendarEntryID>
+        <OMNICreatedDate>9/26/2000 9:21:10 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
         <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>09/28/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 10:30:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNI$AlarmOffset>-15</OMNI$AlarmOffset>
+        <OMNIRemTune>chimes.wav</OMNIRemTune>
+        <OMNI$AlarmDescription></OMNI$AlarmDescription>
+        <OMNIRemLaunch></OMNIRemLaunch>
+        <OMNISubject>3330 shank</OMNISubject>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
         <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
         <OMNIAppointmentType>0</OMNIAppointmentType>
         <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 10:00:00 AM-09/20/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Contract with NEVP</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+        <OMNIOriginalDateTime>09/28/2000 10:30:00 AM</OMNIOriginalDateTime>
+        <OMNIOrgReminder>1</OMNIOrgReminder>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
 >
+        <OMNI$Revisions>09/26/2000 09:21:46 AM;09/26/2000 09:21:46 AM</OMNI=
+$Revisions>
     </OMNICalendarEntry>
 
     <OMNICalendarEntry>
-        <OMNICalendarEntryID>472</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:40 PM</OMNICreatedDate>
+        <OMNICalendarEntryID>87</OMNICalendarEntryID>
+        <OMNICreatedDate>9/27/2000 4:29:24 PM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
         <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICategories></OMNICategories>
+        <OMNIAlternate_Link_Description></OMNIAlternate_Link_Description>
+        <OMNISubject>OA Update Meeting, EB3270. (Vanessa x36143)</OMNISubje=
+ct>
+        <OMNIOrgCostCode></OMNIOrgCostCode>
+        <OMNIOrgCostRate></OMNIOrgCostRate>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
         <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIREQUIREDATTENDEES></OMNIREQUIREDATTENDEES>
+        <OMNIOPTIONALATTENDEES></OMNIOPTIONALATTENDEES>
+        <OMNIOrgMailAddress></OMNIOrgMailAddress>
+        <OMNIOrgAddressBook></OMNIOrgAddressBook>
+        <OMNIFrom></OMNIFrom>
+        <OMNIPrincipal></OMNIPrincipal>
         <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>09/20/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>09/20/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>09/20/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>09/20/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>09/20/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>09/20/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>09/20/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>09/20/1999 10:00:00 AM-09/20/1999 11:00:00 AM</OMNIT=
-imeRange>
+        <OMNICHAIR></OMNICHAIR>
+        <OMNI$BusyPriority></OMNI$BusyPriority>
+        <OMNITimeRange></OMNITimeRange>
+        <OMNINOTICETYPE></OMNINOTICETYPE>
         <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Contract with NEVP</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNIRequiredResources></OMNIRequiredResources>
+        <OMNIRoomRequired></OMNIRoomRequired>
+        <OMNIROOM></OMNIROOM>
+        <OMNIUninvited></OMNIUninvited>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOriginalDateTime>09/28/2000 09:30:00 AM</OMNIOriginalDateTime>
+        <OMNICalendarDateTime>09/28/2000 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIStartDate>09/28/2000 11:00:00 AM</OMNIStartDate>
+        <OMNIStartDateTime>09/28/2000 11:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>09/28/2000 12:00:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>09/28/2000 12:00:00 PM</OMNI$NoPurge>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=3DIrena D Hogan/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
 >
+        <OMNI$Revisions>09/27/2000 04:29:31 PM</OMNI$Revisions>
     </OMNICalendarEntry>

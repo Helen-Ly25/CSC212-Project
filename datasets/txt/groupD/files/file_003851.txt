@@ -1,75 +1,75 @@
-Stacey
-While our established schedules of Tuesday and Friday DPR's would have us reporting tomorrow's activity on Monday, we will change that for month end.  Please email the January 31st DPR information for your respective groups to my attention by noon on Friday.  You should use the same spreadsheet format used for the 1/29/02 DPR.  All p&l and PRMA numbers should be in $'000's.  
- 
-Starting in February, you will be able to export the data, as opposed to using the spreadsheets. 
- 
-Thanks, 
+Gareth:  My comments are generally directed toward the Schedule to the ISDA 
+Master Agreement between the Trust and UBS.  Please note that UBS is aware of 
+the 12/9/97 master executed between Swiss Bank Corporation and ENA (as it was 
+attached to the original fax).  The confirms are pretty straightforward.
 
-Chris Abel 
-Manager, Risk Controls 
-Global Risk Operations 
-chris.abel@enron.com <mailto:chris.abel@enron.com> 
-713.853.3102 
+(1)  Is the Trust an eligible swap participant?
+(2)  The Schedule is missing some "standard" Enron type provisions (which 
+were in the Swiss Bank master).  These include:
+ limitation of liability
+ confidentiality
+ setoff  
+ isn't the Trust an Enron affiliate?  this could impact our approach.
+(3)  Enron does not agree to the ISDA standard jurisdiction language (which 
+is non-exclusive jurisdiction of the courts of NY state and the federal court 
+in Manhattan; waiver of all objections).  Enron's preference is arbitration.  
+With GC consent, we agree to other provisions (e.g., specifice courts, waiver 
+of jury trial, so specific court and no waiver of objections, etc.).  In the 
+Swiss Bank master, we agreed to NY law, neither party waived any objections 
+to venue/forum, and parties could sue anywhere.
+(4)  Is this master to be limited to this transaction only?  If the Trust 
+intends to use this agreement for future currency, rate, or other 
+transactions, we need to consider the impact of caving on our usual terms.  
+What eventually happens to the Trust?
 
- 
- 
+Also, Rod Nelson in credit is currently reviewing Enron exposure to UBS.
+Call if you need anything else.  Sara
 
-I will be out of the office tomorrow and out of town this weekend.  If an emergency arises, please try the following numbers:
+I spoke with Kevin Zemp this morning and he will e-mail docs to me for 
+review.  I'll keep you posted.  Sara
 
-Home - 281-894-0468
-Cell - 281-382-5215
-Weekend - 361-275-6444
+Susan:  would you please contact this party to see if they have comments?  
+Jennifer says they are ready to sign.  We are having a guaranty problem and 
+that's why this party has come up.  Please let Souad know what the response 
+is.  Thanks.  Sara
 
-Have a great weekend!
+Marty:  I'll call you after lunch.  Thanks.  Sara
 
-To be totally consistent from the beginning, can you rename either your long term Long Names to not include spaces between 'North' and 'West' and 'South' and 'West'.  The short term books do not have spaces.
+	Marty_Oelmann@cargill.com
+	05/26/2000 11:39 AM
+		 
+     Sara,
+     I've been calling both your number and Kay Ellis' number and have not
+     gotten answers or voicemail recordings.  I would like to speak to you
+     to resolve the outstanding Set-off issue as soon as possible.  I will
+     be in the office for the rest of the day today but will be out next
+     Tuesday and Wednesday, returning Thursday, June 1st.  I hope we can
+     get together today.
 
-Stacey
+     I look forward to hearing from you and I will keep trying as well.
+     Regards,
+     Marty Oelmann
 
-Please note the following changes to traders and what books they will be trading (highlighted in red). There are no longer any management trading books for power or gas. Tracy and John, there will only be one trading book for the st-nw trading area. If there are any issues with this please forward questions to Tim Belden. If there is anyone I have missed on the email that needs this info, please forward it on. To expedite the process for all, Tim Belden will be looking after 2 trading books for the time being. There is no time frame for when a change on this will take place.
+Jarrod:  It's attached. Insert the fallback and it sounds like we delete the 
+Credit etc.
 
-Here is a list of the remaining Hourly traders for the West trading region.
+WHAT IS THIS ALL ABOUT?  HAVE YOU SPOKEN WITH THIS GUY?   Sara
+	Tim McKone@ENRON
+	05/26/2000 02:48 PM
+		 
+Hello my Esteemed Doctors,
 
-Bill Williams
-Ryan Slinger
-Holden Salisbury
-Geir Solberg
-Bert Meyers
-Craig Dean
-Casey Anderson
-Mike Mier
+I am in Rodney Malcolm's Commercial Transaction Group focusing on selling 
+energy outsourcing relationships to industrial consumers. 
+Based on the list of executed master agreements that was provided to us 
+recently, many of our targeted industrial customers have not signed our 
+master swap agreement. 
 
-For Global and Enpower purposes, please remove the following traders.
-
-Matt Motley
-Bob Badeer
-Mike Driscoll
-Mark Fischer
-Tom Alonso
-
-John
-
- << File: New Book Request EnPower.xls >>  << File: new BOOK REQUEST TAGG.xls >> 
-
-FYI - Tim Carter resigned effective today.
-
-Stacey
-
- 
-
-You can go ahead and send it to me as I am sure I will be performing the review at some point.
-
-Thanks,
-Stacey
-
-Kristin and Stacey-
-
-I know that we probably won't be performing the UK Power doorsteps, but I did receive the NETA papers that Chris had sent.  Do you all have an interest in getting a copy?  Let me know.  Thanks,
-
-Christy
-
-I was working on getting the right sign-off before I approved or denied.  I should know no later than tomorrow.
-
-Stacey
-
-Could you please check on Request number #70996 for Maria Van Houten? Are we waiting for an approval from someone? I really appreciate this Stacey, talk to you later - Chip
+In preparation for our transacting with these customers, would you send me as 
+soon as possible a copy of our Master Swap Agreement language, a copy of the 
+more intermediate "Omnibus" Short form Swap agreement, and a copy of the one 
+or two page confirmation agreement.  I will forward to my group so that they 
+can become more familiar with the language, and I will also accumulate the 
+industrial customers that we are closest to closing deals.  I will then 
+forward the names of those customers to you so that we can get these 
+documents to the customers in advance of the deals.

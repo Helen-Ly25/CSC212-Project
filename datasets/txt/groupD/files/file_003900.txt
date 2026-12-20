@@ -1,75 +1,74 @@
-Thanks,
-JMF
+We are glad to extend these special offers to our RealPlayer(R)
+users.  Thanks for your continued support and have a great spring!
 
-Ken,
-As discussed earlier,  I am proposing ramping up late for the onpeak sale that Frontera made for tomorrow.       If we must sell the offpeak hours required to affect a 340 mw onpeak schedule,  I show that we would almost negate all profit from the sale.
+The Team at RealNetworks
+Seattle, WA  USA
 
-I am suggesting starting your ramp beginning hour ending 7 and purchasing a fixed price swap from Enron for the short generation.    Basically,  you sold the preschedule for $21 and we would fix your price for hours ending 7-11 at $20.     
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ABOUT THIS E-MAIL
 
-The benefit in this swap would be:
-hedge against floating price
-lock in $1 profit on sale for short portion of the schedule, increasing revenues
-avoid losing approximately $10k on selling ramping schedule -  $4 is an optimistic real time sales price at this point,  however,  I used this in the analysis.
+You are receiving this email because you downloaded our
+RealPlayer and indicated a preference to receive product
+news, updates and special offers from RealNetworks.
 
-Please let me know what you think.      Enron will be offically rolling this swap product out to all of our service customers.   
-I  think this would be a good fit your company and I would like to try this for Friday's run.
+To remove your name from future email communications,
+simply visit the following URL and click on the Remove
+button:
+==> http://ml.real.com/mlr/vkamins@ect.enron.com
 
-Additionally,   I think that there may be a good down balancing or OOM down  opportunity for tomorrow because of this preschedule.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-Let me know what you think,
+RealNetworks respects your right to privacy online.
+Your e-mail address will never be shared with a third
+party without your consent. Our privacy statement,
+which has been reviewed by TRUSTe, is available at:
 
-JForney
-713-853-7160
+=>  http://www.realnetworks.com/company/privacy/index.html
 
- << File: fronteracalc.xls >> 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+RealNetworks(R), and RealPlayer(R) are trademarks or registered
+trademarks of RealNetworks, Inc. Names of third-party companies
+or products listed herein are trademarks or registered trademarks
+of their respective owners.
 
-Mark,
-We have a question related to the acquisition of ancillary services;       Ercot publishes their various A/S requirements on a daily basis.
-We have noticed that you dont procure up to the amount that you say that you require.
+NETWORK WORLD FUSION FOCUS: DAVE KEARNS on NOVELL NETWARE
+Today's Focus: Filling in forms automatically
+03/23/00
 
-For example,  on 9/27,   Ercot published that the System Requirements are 1,800 mw for Regup.      Ercot procured only approx. 117 mw's each hour.
-The same thing occurs for REGDN and Responsive.
+Dear Wincenty Kaminski,
 
-Is Ercot satisfying their reserve requirement needs with OOM and Upbalancing,  etc.?
+Today's Focus: Filling in forms=20
+automatically
+You've probably started switching to electronic documents (rather than
+printed forms) for your users. Perhaps you've created an expense report
+template in Excel that has the fields your accounting department is
+interested in.
 
-I will be out of the office next week,   so can you reply to Doug Gilbert-Smith?   His e-mail is doug.gilbert-smith@enron.com.
-Otherwise,  he can be reached at 713-853-9310.
+But if you want to really impress the users, how about templates which
+automatically populate themselves with user data (names, departments,
+etc.)? If you've got NetWare 4.x or 5.x and use Microsoft Office, you
+can do that - quickly, easily and (best of all) for free.
 
-Thanks for your help!
+Novell Directory Services-Enabled Office is a tool for automating the
+task of filling in standard forms with user and departmental data from
+your NDS directory. It=01,s based on ActiveX controls and uses Visual
+Basic scripts to feed that data into your forms.
 
-JForney
+To use NDS-Enabled Office, you must create Microsoft Word or Excel
+templates that contain Visual Basic script macros that call users=01, NDS
+data, such as their names or departments. You can then send your
+templates to any employee in the company, and when the employee opens
+the template, the document will be filled in automatically with that
+employee's NDS information.
 
-Larry,
-I will be on vacation next week.   I will not be available until Monday,  October 8th.
+The NDS-Enabled Office installation includes sample templates. One is a
+Word fax template, and the other is an Excel expense report template.
 
-Thanks,
+It saves paper, saves employees' time and it=01,s free. What are you
+waiting for?
 
-JMF
-
-TJ,
-I will be on vacation next week.   I will be checking in via cell phone.
-
-Thanks,.
-
-JForney
-
-Jerry,
-Please see tomorrow's schedules as attached:
-
- 
-
-I will be on vacation next week, October 1-5th.   In my absence ,  contact Clint Dean or Smith Day for any questions related to Frontera,  etc.
-
-Feel free to wake Clint up for any reason.   
-
-Thanks,
-
-JMF
-
-I saw the memo.   It is true about the startup charges.   It is listed in the Purchase and Sale Agreement.
-Is there more that we need to discuss on this deal?
-
-Thanks,
-JMF
-
-ERCOT-ASSET
+To contact Dave Kearns:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FOR RELATED LINKS -- Click here for Network World's home page:
+http://www.nwfusion.com
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

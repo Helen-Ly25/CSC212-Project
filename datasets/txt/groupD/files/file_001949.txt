@@ -1,75 +1,74 @@
-2. I would like to put in place an ISDA between ENA and Commonwealth Bank as I
-have been talking to their FX desk and would like to be in the position of 
-being
-able to trade with them. I will talk to Credit about it if you don't have a
-problem.
+Ray McPhail
+05/09/2001 09:37 AM
+Matt-
 
-3. The laywer here told me the other day that we have not signed an ISDA with
-Westpac because of a disagreement over guarantees. Apparently Westpac have 
-been
-hard to deal with through the whole process although all other issues have 
-been
-signed off. When the FX contact came here for a meeting yesterday I told him
-that I wouldn't be dealing with them until the ISDA was sorted out and he said
-that Houston is dealing without an ISDA so I should. My concern is that while 
-we
-are dealing with them there is no pressure on them to sort out the ISDA.
+I talked with Bill Fox and Doug Ottens concerning the fuel spec.  In order for MHI to meet the particulate emissions, we must provide a fuel oil with no ash.  Additionally, vanadium is a catalyst poison, so to meet the CMI needs, I reduced the vanadium.
 
-I sent a book to Clara about Australian financial markets and included in the
-package a surf lifesaving cap because I had heard you wanted one. It is the
-competition cap of Memaid Beach Surf Lifesaving Club.
+I am attaching a revised fuel oil spec matrix, which has four fuel specs included.  The first column meets the minimum requirements of MHI & CMI.  The second column holds the ash at the low value, but allows the vanadium to increase.  The third column holds the low vanadium value, but allows the ash to increase.  The last column allow both the ash and vanadium to increase.
 
-Everything else is going fine
+ENA will need to get bids for column 1 and may want to solicit bids for column 2, 3, & 4 for economic comparison purposes.
 
-Regards,
+Ray
 
-Shane
+ 
 
-David,
+<Embedded StdOleLink>
 
-I am sending you lastest Pulp & Paper disclaimer per Sara Shackleton's 
-request.
+Doug,
 
- Kaye
+Attached is the (long-awaited) spec for the 200K gallons of low-sulphur #2 Fuel Oil to partially refill the tank at the Ft. Pierce facility in Florida.
+As the attached note describes, the final spec is a result of the combined spec requirements by the environmental permit, MHI (Mitsubishi), and Engineering.
 
-David,
+We currently believe that some of these specs may be more stringent than what is commercially available.  In the event that some of these specs are too stringent, we would like you to: 1) identify which specs are not reasonably attainable, and 2) suggest what value of these specs are attainable.   Your feedback will be shared with the appropriate parties and, assuming there are spec change recommendations, these parties will determine how best to proceed.  
 
-I am sending you the latest Pulp & Paper disclaimer per Sara Shackleton's 
-request.
+Please note that the first attached note requests than any bids we get contain info on density, heating value, and trace contaminants.  Additionally, the second attached note references getting multiple bids for different specs.  I suggest that, for now, we resolve the spec issue internally as described above and then we obtain quotes.   If you have any other suggestions on how best to proceed, your input is welcome.
 
- Kaye
+Your assistance in this matter is, and has been, greatly appreciated.
 
-I will need to leave the office at approximately 5 pm.  Sara
+Thanks,
 
-Close.  Credit is considering credit terms for the deal.  If executed today, 
-we'll have to do a Deemed ISDA and simultaneously send out a draft ISDA for 
-negotiation.  Do you have a deal ticket already?  I understand it's a 7-year 
-deal.  SS
+Charlie Weldon
 
-Laurel Adams
-03/30/2000 10:19 AM
-Sara,
+Matthew Tezyk@ENRON_DEVELOPMENT
+05/09/2001 01:56 PM
+Charles,
 
-Pushkar is in the process of doing an Interest Rate Swap with EMP Echo LLC.  
-The deal has been approved by credit already.  Davis Thames is involved in 
-the transaction and can give you the name of the attorney who is representing 
-Echo.  Davis was thinking that his attorney (Gerald something) would prepare 
-an ISDA and send it to you to put a Master Agreement in place.  Let me know 
-what I need to do, as I will be waiting to find out what form of confirmation 
-to use for the transaction.  Thank you very much for your help.
+	Attached below is the fuel oil specification.  Our Engineering group has reviewed all Vendor and Air Permit requirements, and the sheet labeled "Fuel Oil Spec" is the fuel oil specification.  The sheet labeled "Comparison Specs" is the other data you requested for comparison.  When using the fuel oil specification to purchase fuel, please have the vendors provide the following information:
 
-Thanks for your help!  I'll let you know what I learn.  SS
+Density at reference temperature
+Heating Values at reference temperature
+Maximum trace contaminant limits:
+	chromium
+	arsenic
+	siloxenes
+	copper corrosivity
+	cetane index
+	cetane number
 
-Attached is a first stab at the agreement.  Please comment.
+Thank you,
 
-Please print for David.  Thanks.
-Sara Shackleton
-03/30/2000 03:38 PM
-Attached is a first stab at the agreement.  Please comment.
+Matt
 
-Attached is the language which should replace (i) in the Additional 
-Provisions.  Also, in your part (ii) [now part (iii)], the words "Fixed 
-Price" should be capitalized each time used.  Also, you should add the 
-following sentence to numbered paragraph "1" on the first page:  "Capitalized 
-terms used but not otherwise defined herein shall have the meanings assigned 
-to said terms in the Agreement."
+Ray McPhail
+05/09/2001 09:37 AM
+Matt-
+
+I talked with Bill Fox and Doug Ottens concerning the fuel spec.  In order for MHI to meet the particulate emissions, we must provide a fuel oil with no ash.  Additionally, vanadium is a catalyst poison, so to meet the CMI needs, I reduced the vanadium.
+
+I am attaching a revised fuel oil spec matrix, which has four fuel specs included.  The first column meets the minimum requirements of MHI & CMI.  The second column holds the ash at the low value, but allows the vanadium to increase.  The third column holds the low vanadium value, but allows the ash to increase.  The last column allow both the ash and vanadium to increase.
+
+ENA will need to get bids for column 1 and may want to solicit bids for column 2, 3, & 4 for economic comparison purposes.
+
+Ray
+
+ 
+
+<Embedded StdOleLink>
+
+Soma,
+
+Per your request, I've calculated a Houston Area notional swap price for 6/01 through 12/04.  I used  the IF-Katy mid curve as of today's close and have not adjusted for any injection or withdrawal charges that may need to be accounted for in your analysis.  If you need any further help, please let me know.
+
+Thanks,
+
+Charlie Weldon

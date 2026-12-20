@@ -1,74 +1,75 @@
-Mark had the memo sent of Friday to the Executive Committee and all VPs.
+Puts                 610 / 11,153
+Calls                610 / 11,865
+Put/Call Ratio       .94
 
-I can play any time today  - I'll call you when I hear back from Christy
+http://www.optioninvestor.com/marketsentiment/Image29.gif
 
-great see you there
+http://www.optioninvestor.com/marketsentiment/Image30.gif
 
-thanks
+VIX
+Volatility Index    Major
+Date                Turning Point       VIX
+January 22, 1999                        32.85
 
-Hi Shari
+http://www.optioninvestor.com/marketsentiment/Image31.gif
 
-Thanks for the message - I can do lunch next Thurs.  Are you still free?
+Http://www.optioninvestor.com/marketsentiment/Image32.gif
 
-As per your instructions,I have approved the purchase request for the 
-following:
+Investors Intelligence Survey
+                    Major             Percent     Percent
+Date                Turning Point     Bullish     Bearish
 
- One (1) Black/white Network Printer HP 4100N
- Cost Center No. 0000107061
- Price - $1,503.00 USD
+October 97          Bottom            22.0        48.3
+July 20, 1998       Top               52.0        24.0
+October 8, 1998     Bottom            38.5        42.7
+January 11, 1999    Top ?             58.3        30.0
 
-This purchase was requested by Martha Keesler and the printer is for Genia 
-FitzGerald.
+January 22, 1999                      60.0        30.0   *
 
-If you have any questions regarding this, please direct the e-mail to Martha 
-Keesler at martha.keesler@enron.com.
+Market Posture
+**************
+As of Market Close - Friday, January 22, 1999
 
-Thank you, 
-Elizabeth Sager
+                   Key Support
+Broad Market         /Resistance    Last    Posture/Since  Alert
 
- This is what happened last time  when I tried to to send it.
-Delivery Failure Report
-Your document:	Printer purchase approval for 1 Black/white Network Printer HP 4100N for 
-Genia FitzGerald
-was not delivered to:	<enronitpurchasing@enron.com>
-because:	User enronitpurchasing (enronitpurchasing@enron.com) not listed in 
-public Name & Address Book
+DOW Industrials    9,100   9,730   9,121    Neutral   1.15
+SPX S&P 500        1,210   1,280   1,225    Neutral   1.12
+OEX S&P 100          600     635     610    Neutral   1.12
+RUT Russell 2000     420     435     422    Neutral   1.12
 
-What should you do?
-You can resend the undeliverable document to the recipients listed above by 
-choosing the Resend button or the Resend command on the Actions menu.  
-Once you have resent the document you may delete this Delivery Failure Report.
-If resending the document is not successful you will receive a new failure 
-report.
-Unless you receive other Delivery Failure Reports, the document was 
-successfully delivered to all other recipients.
+NDX NASD 100       1,900   2,010   1,964    Neutral   1.21
+MSH High Tech        930     980     949    Neutral   1.21
 
-ECTHOU-LN3/ECT, ECTHOU-LN3/ECT
+Technology
+**********
+XCI Hardware         830     875     871    Neutral   1.22 *
+CWX Software         610     665     651    Neutral   1.21
+SOX Semiconductor    360     410     393    Neutral   1.8
+NWX Networking       420     450     424    Neutral   1.8
+INX Internet         470     570     478    Neutral   1.8
 
-	cc:	Martha Keesler/ENRON@enronXgate
-		
-	Date:	09:06:59 AM Today
-		
-	Subject:	Printer purchase approval for 1 Black/white Network Printer HP 4100N 
-for Genia FitzGerald
+Financial
+*********
+BIX Banking          650     710     647    BEARISH   1.22 *
+XBD Brokerage        630     725     646    Neutral   1.14
+IUX Insurance        590     620     574    BEARISH   1.21
 
-As per your instructions,I have approved the purchase request for the 
-following:
+Other
+*********
+RLX Retail           800     860     828    Neutral   1.8
+DRG Drug             740     795     739    BEARISH   1.22 *
+HCX Healthcare       720     780     717    BEARISH   1.22 *
+XAL Airline          310     350     304    BEARISH   1.22 *
+OIX Oil & Gas        245     260     240    BEARISH   1.14
 
- One (1) Black/white Network Printer HP 4100N
- Cost Center No. 0000107061
- Price - $1,503.00 USD
+Posture Alert
 
-This purchase was requested by Martha Keesler and the printer is for Genia 
-FitzGerald.
+After selling off at an important failed rally benchmark, we
+have turned Bearish on several industry sectors including
+Banking, Drug, Healthcare and Airlines.  We caution investors
+that we have received a near term reversal signal across many
+sectors that many have violated their 50-day moving averages.
 
-If you have any questions regarding this, please direct the e-mail to Martha 
-Keesler at martha.keesler@enron.com.
-
-Thank you, 
-Elizabeth Sager
-
-Martha 
-I think this message was sent in response to the message you tried to send 
-from my computer ( not the old message) ... so I don't think the IT people 
-got the message that you tried to send today.
+A detailed description of our Market Posture and its
+applications can be found at:

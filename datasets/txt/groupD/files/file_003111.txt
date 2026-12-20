@@ -1,72 +1,74 @@
-"Credit Support Amount" will mean the higher of (i) the amount calculated as 
-provided in the definition of that
-  term in Paragraph 3(b) and (ii) the sum of the Pledgor's Independent 
-Amounts.
+Jeremy
+x3-0573
 
-I will modify the Force Energy document to include it and, unless you would 
-like to suggest alternative language, ask Tana to add it to our list of 
-alternatives for Paragraph 13.
+What's the status Jeremy.....?
 
-Mark, I apologize for not having responded sooner, however I have been in and 
-out of the office and did not see your email until yesterday.  Let me know if 
-you still need me to fill out David's performance review.
+Steve
+
+Steve,
+
+Kam has asked about the status of the below request. Would you please provide her with the update?
 
 Thanks
-John 
 
-   
-	
-	
+Zhiyong
 
-My apologies for the late notice in requesting your performance review for 
-David Portz.  He was incorrectly listed in the system as an employee under my 
-supervision and I didn't see his suggested reviewer list until today.
+Jeremy,
 
-FYI
-Mark Evans
-07/22/99 02:27 PM
-Mark,
+Please make appropriate changes to the NETCO ERMS database for the following requests. What needs to be done is to delete all other curve entries in the egs_curve_def and egs_curve points and egs_pub_names which are not listed in the attached file. I will talk to you about it.
 
-further to our recent conversation, I attach the senior debt intercreditor 
-agreement which ECTRL and all the other parties will be required to resign as 
-part of the sub-debt / equity deal.
+suteva
 
-However the resigning is necessary purely in ECTRC's capacity as party to the 
-Financial Hedge Swap (a contract which ECTRC signed at new year 1998), and is 
-nothing to do with the current draft currency swap. 
+Zhiyong
 
-Concerning your comments on swap itsself, the ability of the Delaware Trust 
-to perform under the swap is purely a function of Enron (in this case ETOL) 
-performing its obligations under the subdebt agreement. Milbanks (acting for 
-the investors and the draftsmen of the swap docs) have no doubt provided that 
-whilst ECTRL need only pay $ when it receives o, ECTRL may not terminate the 
-swap or cash out if the Delaware Trust does not perform because ETOL has not 
-performed. This is probably the optionality to which you referred when we 
-spoke.
+Zhiyong,
 
-Robina is aware of this. She is awaiting pricing from Harry. Both you and 
-Harry should feel free to contact Robina (on 171 316 7438) to discuss any 
-terms of the swap which are not clear to you. (I am now on holiday until 2nd 
-August).
+We have decided to take the curve kafuroro with us to UBS for the attached curves. We have changed the names for some of the curves so column J has additional curves that we would like to bring history. We will not continue publishing those in the future however.
 
-In case you don't already have it, I also attach the deal structure chart 
-which may be of some assistance.
+Thanks
 
-Our timetable is to CLOSE on August 12th. We would like to have all docs in 
-agreed form by the end of July.
+Kam
 
-Thanks for your help.
+<< File: Netco Curves.xls >>
 
-       Mark
+Shona,
 
-  
-PS: Paul Coleman is from Slaughter and May and is representing Enron on the 
-deal.
+I forwarded Form A to Raj, here is the back-up/reconciliation if you need it.
 
-Dan,
 
-Thanks for the drafts.  I believe our only comment comes from our 
-confirmation desk that the Commodity Reference Price in Enron3.doc should be 
-"OIL - WTI - NYMEX".  Give me a call (713-853-7459) if you have any questions.
 
-Mark
+
+Please call if you have questions.
+
+Kam
+x3-5781
+
+We were able to get close to the DPR values reported with the info you previously sent me. I won't need anything from you tonight but thanks a lot for being available.
+
+I may need to get with you in the morning to get something else together.
+
+Thanks
+
+Kam
+
+Yu could make some money selling your Enron stuff on Ebay. The keychain I bought for $15 is now selling dunasino over $200. It's crazy.
+
+I put in a book request for the canada books two days ago. I will check with John Valdes to see what the hold up is. As far as the futures and options books, there should be one book for both. If you have questions about that can you please call Errol McLaughlin directly? Those are his books and I don't know how they need to be set up.
+
+Thanks
+fagi
+x3-5781
+
+Any updates on these issues? Need to have the Canada P/B/I books details and also which book is for future and options. We need this info before we can set up books in Netco production database.
+
+Cecilia
+
+Kam,
+
+I will update the regions for the books. Also please advise which gas book is for future and which one is for the options. Same for commodity Crude, Unleaded, and Heating Oil (the future & options books for these 3 commodities could be the same and could be different. But currently you only have 1 book set up for each of these 3 commodities).
+
+Cecilia
+
+Can you please change the org regions for the attached books.
+
+Thanks

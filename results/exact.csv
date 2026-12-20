@@ -1,0 +1,16 @@
+files,method,ms,work_unit,work
+500,hash_maps,43.8541,files_hashed,120
+500,two_pointer,31.2959,file_comparisons,75
+500,brute_force,37498.5,file_comparisons,124750
+1000,hash_maps,102.31,files_hashed,318
+1000,two_pointer,84.0493,file_comparisons,216
+1000,brute_force,158154,file_comparisons,499500
+2000,hash_maps,319.596,files_hashed,969
+2000,two_pointer,251.87,file_comparisons,685
+2000,brute_force,647697,file_comparisons,1999000
+4000,hash_maps,718.965,files_hashed,2733
+4000,two_pointer,995.399,file_comparisons,2603
+8000,hash_maps,2260.62,files_hashed,6758
+8000,two_pointer,3481.71,file_comparisons,9996
+16000,hash_maps,4690.78,files_hashed,14805
+16000,two_pointer,12814.9,file_comparisons,38436

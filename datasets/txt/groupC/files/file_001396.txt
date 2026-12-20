@@ -1,74 +1,73 @@
-Mark,
+On the load side I think that I would simply use CAISO actual load.  While 
+they don't split out NP15 from SP15, I think that using the actual number is 
+better than the "scheduled" number.  The utilities play lots of game on the 
+load side, usually under-scheduling depending on price.
 
-The best person to talk to about the ISDA is me.  I discussed an ISDA with Tim Roberts when I was in the Salt River offices on March 23rd.  A draft ISDA was sent to Bill Abraham on November 17, 1999.  I requested for a new legal review on 3/28/01.  Let me know if you need a new draft and I can send you or Tim a copy.  My number is 713-853-0685.
+I think the presentation looks good.  It would be useful to share this with 
+others up here once you have it finished.  I'd like to see how much gas 
+demand goes up with each additional GW of gas-generated electricity, 
+especially compared to all gas consumption.  I was surprised by how small the 
+UEG consumption was compared to other uses.  If it is the largest marginal 
+consumer then it is obviously a different story.
 
-Thanks for your inquiry -
+Let's talk.
 
-Kim Ward
+Check out NP Gen & Load.  (aMW)
 
-marussel@srpnet.com on 04/05/2001 08:20:15 AM
-I have been trying to get an ISDA going with Enron for several months. Who
-is the best contact to call?
+Please review the attached draft Enron comments in response to the San Diego 
+request for natural gas price caps.  The comments reflect Becky Cantrell's 
+comments (which are reflected in red line).  Please respond to me as soon as 
+possible with your comments, and please pass it on to anyone else who needs 
+to see it.
 
-Kent,
+Thanks
 
-Attached is a draft copy of our Master Purchase/Sale Agreement for physical
-natural gas transactions.  As I mentioned before, we can enter into
-transactions for less that one year out.  However, for those outside of a
-year and for longer terms, we need to have a master in place.  Hopefully,
-we can get this one in place so that we will be prepared when/if we get
-ready to transact.
+Sarah
 
-Let me know if you have any questions.  I will have our legal guys standing
-by to help, too.
+Faith,
 
-Thanks,
+ Regarding the 2001 plan, the members of the west desk are as follows:
 
-Kim Ward
+ Name   Title
+ 
+ Trading
+ Phillip Allen  VP
+ Mike Grigsby  Director
+ Keith Holst  Manager(possible Director)
+ Janie Tholt  Director
+ Steve South  Director
+ Frank Ermis  Manager
+ Tori Kuykendall  Manager
+ Matt Lenhart  Analyst(possible associate)
+ Monique Sanchez Commercial Support Manager
+ Jay Reitmeyer  Senior Specialist
+ Ina Rangel  Assistant (split costs with middle market)
 
-(See attached file: Master_NG_draft_contract.doc)
+ Marketing
 
- - Master_NG_draft_contract.doc 
+ Barry Tycholiz  Director
+ Mark Whitt  Director
+ Paul Lucci  Manager (possible Director)
+ 2-3 TBD
 
-Hey,  did you call me this morning?  Sorry I missed it if you did.  Been running around like crazy - currently missing presentations trying to close a small (very!) deal.  If I don't talk to you, good luck with your pitch to your customer!  I hope you get the deal!
+Do I need to give you the names of our operations group?
 
-Talk to you later,
+Special Pays-  I believe Mike Grigsby has a retention payment due this year.  
+Also we should budget for another $150,000 of special payments.
 
-Kim
+I know you have been working with Barry T.  if his headcount is different on 
+the Marketing staff use his numbers.  Let me know if there is anything else 
+you need.
 
-Kim per your request here quantities that I need price indications for.
+Phillip
 
-1. Fixed-price purchases for customer fixed-term rate load profile at
-Citygate (MMBtu/day):
-Oct 01 - 185
-Nov 01 - 210
-Dec 01 - 240
-Jan 02 - 230
-Feb 02 - 240
-Mar 02 - 205
-Apr 02 - 180
-May 02 - 185
-Jun 02 - 180
-Jul 02 - 175
-Aug 02 - 170
-Sep 02 - 185
+ 
 
-The above quantities are for a 12 month fixed-term rate effective October 1,
-2001.  However, the customer may elect a 24 month rate effective Oct 01
-through Sep 03, in which case please provide me price indications for Oct 02
-- Sep 03 using the same monthly quantities.
+	
+	
 
-2.  Fixed-price purchases at Malin (MMBtu/day)
-Dec 01 - 548
-Jan 02 - 533
-Jul 02 - Oct 02 - 1200
-Nov 02 - May 03 - 1000
-Dec 02 - Jan 03 - 2173
+http://ecthou-webcl1.nt.ect.enron.com/gas/
+       
+All the gas reports are under west desk
 
-3.  Sale at Citygate Bidweek index (MMBtu/day)
-Oct 01 - 1058
-
-I really need prices for item #1 today.  I can wait for items #2 and #3
-until Wednesday.
-
-Thanks in advance.
+Call Brian Hoskins for a password

@@ -1,74 +1,74 @@
-Yes, Wang and Stalford picked this back up yesterday.
+Major Support
+Financial            /Resistance    Last    Posture/Since  Alert
+****************************************************************
+BIX Banking          660     710     647    BEARISH   1.14 *
+XBD Brokerage        545     725     638    Neutral   1.14 *
+IUX Insurance        600     620     588    BEARISH   1.14 *
 
-Kevin -
+                   Major Support
+Other                /Resistance    Last    Posture/Since  Alert
+****************************************************************
+RLX Retail           800     860     814    Neutral   1.08
+DRG Drug             720     795     740    Neutral   1.08
+HCX Healthcare       710     780     726    Neutral   1.08
+XAL Airline          310     350     312    Neutral   1.12
+OIX Oil & Gas        245     260     240    BEARISH   1.14 *
 
-Is anyone marking vol curves for you currently?
+Posture Alert
 
-RH
-I agree with Rogers.   Because only one entity can mark curves and I have once again made this a requirement for all traders to get re-acquainted with value in the market, it makes sense for Netco/UBS to mark curves until the cutover occurs.   At that point, both entities will assume separate responsibility.
+After tumbling more than 350 points over the past two days, we
+have turned BEARISH across the Dow Jones 30 and select
+industry sectors including Banking, Insurance and Oil & Gas.
 
-Kevin/Paul -
+A detailed description of our Market Posture and its
+applications can be found at:
 
-Apparently the new/separate curve database will not be copied until Monday 2/4.  Therefore, we need to decide who will be responsible for marking curves until such time.
+www.optioninvestor.com/marketposture
 
-Over the last few days our group has attempted to mark curves but has not been able to because the Netco group is still performing this function (in most cases).  My suggestion is that Netco employees continue to mark curves until the new database is completed.  At that time, there will be two separate processes.  The Enron estate process will only be marking curves where we have live (not terminated) positions including vol positions.
+Market Sentiment - By Pinnacle Capital Advisors
+******************************************************************
 
-In the meantime, our group will be focusing on validation of the 11/30 and 12/03 curves as well as any other dates that will be crucial for termination calculation purposes.  We will need access to all back-up curve data captured during these time periods.
+Stay Focused on the Pinnacle Index
 
-Please let me know if you agree.
+After selling off precipitously over the past couple of days, it
+is very important to keep in eye on the Pinnacle Index and other
+put/call ratios for clues as to whether the sell-off is a major
+reversal or profit taking.
 
-Rogers
+Based upon the early returns, it appears that most option
+speculators are viewing the sell-off as profit taking and this
+could be prove BEARISH over the near-term.  Despite the negative
+economic news from Brazil, the Pinnacle Index actually climbed
+and other put/call ratios indicate increased call buying.
 
-Please coordinate with Kim Melodick to make this happen.
+Add this to the latest Bullish figures from Investors
+Intelligence (60% Bullish 1/14) you get the impression that
+investors are ignoring economic and corporate earnings pressures.
 
-Hi,
+Pinnacle's short-term indicators are still flashing bearish
+overtones over the near-term so we advise subscribers to
+tightly protect their long positions.  Any questions
+regarding market sentiment can be directed at:
+pinnacle@optioninvestor.com
 
-	My current boss - Dr. Vince Kaminski - has informed Enron Credit that I will be moving to your group.  In addition, he has me training my "successors" to take over my current projects.  
+Market Sentiment at a Glance
+********************************************************************
+                                Friday    Tues    Thurs
+Indicator                       (1/8)    (1/12)   (1/14)   Alert
+********************************************************************
 
-	I have accepted a verbal offer from Harry but wanted to know what the next steps are.  Should I be receiving something in writing regarding my new job description, title, moving arrangements to the 31st floor, etc.?
+Pinnacle Index (OEX):
+Put/Call Ratios:
+Peak Open Interest (OEX):
+Puts                              575     575      575
+Calls                             620     630      630
+P/C Ratio                         1.3     1.0      1.0
 
-	Thanks in advance for your time.  
+Market Volatility Index (VIX):
+Investors Intelligence:
+The Power of Expectation Analysis
 
-Regards,
-Iris
-
-Iris here is the schedule:
-
-Fletch Sturm 1:30-2:00 EB3125
-Kevin Presto 2:00-2:30 in EB3125
-Harry Arora 2:30-3:00 in EB3125
-
-If you have any questions please let me know.
-
-Thanks
-Lisa x39194
-
-Harry is getting with Kim Melodick (HR for wholesale trading) to coordinate the transfer.
-
-Hi,
-
-	My current boss - Dr. Vince Kaminski - has informed Enron Credit that I will be moving to your group.  In addition, he has me training my "successors" to take over my current projects.  
-
-	I have accepted a verbal offer from Harry but wanted to know what the next steps are.  Should I be receiving something in writing regarding my new job description, title, moving arrangements to the 31st floor, etc.?
-
-	Thanks in advance for your time.  
-
-Regards,
-Iris
-
-Iris here is the schedule:
-
-Fletch Sturm 1:30-2:00 EB3125
-Kevin Presto 2:00-2:30 in EB3125
-Harry Arora 2:30-3:00 in EB3125
-
-If you have any questions please let me know.
-
-Thanks
-Lisa x39194
-
-Doug Gilbert-Smith runs our Texas power group.
-
-Kevin, we are in a transaction in which we will be looking at hedging the electricity into the mtbe plant for the next 3 years , who should i talk to about this hedge ?
-
-Yes, I will call you tonight or tomorrow to give you an update.
+It has often been said that the crowd is right during the
+market trends but wrong at both ends.  Measuring and
+evaluating the sentiment of the crowd, therefore, can give
+savvy option traders a decided edge.

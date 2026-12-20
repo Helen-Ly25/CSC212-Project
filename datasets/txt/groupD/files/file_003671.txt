@@ -1,79 +1,75 @@
-Melissa,  I wasn't able to redline this version, but I added sections 10 and 
-11 and added futher language to Sections 3 and 6.  Hopefully you can redline 
-it against your old version.  
+Sorry guys, this slipped my mind today, will you please email Joe hunter this 
+information today before you calc.  Thanks.
+PL
 
-Let me know what you think about environmental indemnity language.  I think 
-is is prudent from the view that Black Hills and has been using the Premises 
-for some time and we are not sure what is out there.
+	
+	
 
-The easment was sent off for recording, but I have not recieved the recorded 
-copy from the county yet.  As soons as I receive it, I will forward to John.
+Sorry for the late notice on this one.  
+Can you provide MTM values as of Dec 29, 2000, for the short name of CROSS 
+TIMBERS.
 
-Cheryl Lantz Marshall on 09/15/99 09:54:11 AM
-Did we record the new easement for the Bayport Celanese measurement station 
-project?  If so, could you get a copy of the recorded easement to John Towles 
-in ROW so they can file it.  Thanks!
+Thanks again,
+Joe Hunter
 
-The detail that we currently have on the interconnect for Mary Jo Johnson.
+To me, this looks to be a sign problem in the FRED model.  The variance in 
+all cases is exactly double the flashed amount.  Jim please verify if this is 
+correct.  Thanks.
+PL
 
-Gerald -
+I wanted to pass along some items I would be interested in for Brown Bags:
+Options
+Greeks
+End of month procedures
 
-Here is a copy of the scoping document that I passed along to Glenn Gregory.
+Thanks
+PL
+
+Looks good to me. - I noticed a note on an ECC purchase - Q29840 - sitara 
+killed, the wrong sitara number is on that tagg - the correct number is 
+430538.  I made the change in tagg.  The transcanada liquidation that are not 
+highlighted are the exchange deals that are not showing up in the GL.  This 
+is the huge problem that seems to not ever get resolved.
+PL
+
+Thanks again for your help this weekend.  I enjoyed hanging out with you.
+PL
+
+	
+	                           
+	
+
+FYI.
+Dawn C Kenne
+02/16/2001 04:43 PM
+This evening, the new improved bridge monitor will be migrated to the EOL 
+production environment.  Several new enhancements were created to make this 
+application more efficient.  Such as:
+
+1.  The bridge will handle 20 messages/second, instead of processing 1 
+message/second.
+2.  The screens will no longer jump around! (Yeah)  You can select and view a 
+transaction without having the screen update with new deals.
+3.  Historical deal query - ability to select and process historical dates 
+very quickly.
+4.  Sorting capability - you can query any of the eight column headers by 
+selecting the column and typing a risk book, trans. id, deal capture system, 
+etc. and it  will filter to that section.
+
+Please forward this e-mail to your groups.  If you have any questions or 
+concerns with the new bridge monitor please contact me at 3-9353 or Tara at 
+3-4523.  We hope this helps, I know it has made our lives easier while 
+testing.  Also, feedback is much appreciated!
 
 Thanks,
-Chris Sonneborn
-Glenn,
+Dawn
 
-Mary Jo Johnson is working on a facilities agreement with Mobil to 
-interconnect the Spanish Camp 6-inch line to the Mobil 14-inch Vanderbuilt 
-pipeline.  HPL will be responsible for setting a 6"x6" tee, riser, and 
-above-ground valve on the Spanish Camp lateral.  I suggest the 6x6 because 
-the gas sales contract that will go along with the facilities agreement 
-should specify an HPL scheduled delivery rate from 0 to 20,000 MMBtu/d.  The 
-6-inch will minimize pressure losses off of the Spanish Camp line and will 
-maximize our ability to expand this point in the future, if necessary.  
-Assume that we will need to acquire a small section of surface easement for 
-the above-ground valve.
+Check this out. Can you get in touch with Fab.
+PL
 
-Looking at our as-built drawings (HC-1025-09-H) it appears that the Mobil 
-line crosses the Spanish Camp 6-inch at Station Plus 77+40 in the middle of a 
-pasture.  I spoke with Lonnie earlier today, who said that he would be in 
-that area on Wednesday and can verify that I have correctly located the 
-line.  The crossing pipeline is incorrectly identified as a 16-inch Natural 
-Gas line on the as-built.
-
-Mary Jo has asked for some agressive timing on setting the tee, in that she 
-would like to have it set for an 1 October, 1999 completion date.  In that 
-light, would you please approach this from the perspective of preparing a 
-work-order rather than a preliminary cost estimate.
-
-If any of these specifications change, I will let you know immediately.
-
-Thanks,
-Chris Sonneborn
-HPL Facility Planning
-N.A. Gas and Transmission Asset Group
-
-Here it is.
-
-Breaker, Breaker,  that is the Mitchell Gas Service, L.P. agreement.
-
-Is this a new interconnect agreement or is this the"Mitchell Gas Service, 
-L.P." that was incorrectly; identified (should have been Mobil)?
-
-10-4.....comeback!
-
-I think these were intended for you.  
-
-Attached are copies in Word and WordPerfect of:
-1. The Enron Corp. Indemnity:
-  <<ENR-IND.DOC>>  <<ENR-IND.WPD>>
-2. The Hanover Compressor Company Indemnity:
-  <<HAN-IND.DOC>>  <<HAN-IND.WPD>>
-
-Diane R. Price
-Vinson & Elkins L.L.P.
-Business & International
-Phone:  (713) 758-1079
-Fax:     ( 713) 615-5519
-E-Mail: dprice@velaw.com
+rachel.bonilla-kragel@accenture.com on 02/18/2001 09:02:30 PM
+Hey Phillip.....I am on a plane back to St. Paul (Sunday night).  My life
+completely (other than Jason and Drew) sucks right now.  I can not wait
+until this project is done and over with.  I have reached the point of
+thinking about quitting.  Funny how only 5 weeks ago my career counselor
+asked me regarding that same question...and I had zero intention.

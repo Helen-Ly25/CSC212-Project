@@ -1,74 +1,74 @@
-Miss Tana,
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-Are you interested in going to the Nutcracker Market this Saturday morning
-and being there for the early bird special (8 a.m.)??  It costs $25 to get
-in early, but that covers $10 admission, $5 parking, coffee and
-refreshments.  Otherwise, you can go at 10 a.m., pay $10 to get in with the
-rest of the crowd and $5 for parking.  I think I am going to plan to be
-there around 7:40-7:45.  Let me know if you are interested.
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-Patti
+Thanks.
 
-We have received the executed Confidentiality Agreement dated October 31, 
+John,
 
-We have a really old agreement with the referenced counterparty and I don't 
-think we use it to trade under anymore.  I spoke to the Confirm Desk and it 
-appears all of our trading is under Dynegy Marketing and Trade.  If you 
-concur, I would like to inactive that master, since I'm afraid it might get 
-attached for online trading.
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-?
-	Deb Korkmas
-	11/09/2000 03:27 PM
-		
-I will prepare Unanimous Consent electing Robert Jones.  What do we want to 
-use as effective date?  Please advise.  Thanks, Deb
+Joe Capasso
 
-Deb Korkmas
-	Tana Jones
-	11/09/2000 01:09 PM
-		
-Robert Jones appears to be a VP of Enron Net Works, but not EnronOnline. 
+Madup,
 
-By copy of this email to Deb Korkmas, I would like to confirm that the above 
-is correct, and if it is, can we please get Robert Jones added as a VP of 
-EnronOnline.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-Thanks!
+I will categorize the list based on Priority 1, 2 & 3.
 
-	Leslie Hansen
-	11/09/2000 01:00 PM
-		 
-Tana:
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-Does Robert Jones, HR VP, have signatory authority for Net Works and 
-EnronOnline?   Per Michelle Cash, he needs it since he signs employment 
-contracts, ect.  If he does not, we'll need to have some retroactive 
-resolutions prepared.
+Priority 1A:
 
-Please let me know.
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-Leslie
+Priority1B:
 
-I noticed the memo too, and looked around this morning for the attachments 
-that went with them, but couldn't find them.  When Mark calls in I'll ask him 
-what happened to the attachments.
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-	Leslie Hansen
-	11/08/2000 09:26 AM
-		 
-Rob:
+Priority1C:
 
-I understand from speaking with Andy Zipper that he has invited you to submit 
-a preferred form of NDA in light of your objections to the "overly broad" 
-nature of our NDA.  Andy asked me to follow up with you to touch base and 
-find out when we should expect to see an NDA.  
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
+
+Priority2A:
+
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
+
+Priority2B:
+
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
+
+Proirity3A:
+
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
+
+Priority3B:
+
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
+
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
 
 Thanks,
-
-Leslie Hansen
-(713) 853-6121
-
-Per my conv. w/Tanya, the above master should be inactived (which I have 
-already done in Lotus Notes) and taken off the executed Master List.  All the 
-Dynegy Trading is done out of Dynegy Marketing and Trade.
+Joe Capasso

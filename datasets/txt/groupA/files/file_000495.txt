@@ -1,75 +1,75 @@
-Lillian,
- Please put me down for the appreciation event.  Thank you.
+New Product Types:
 
-	Lillian Carroll/ENRON@enronXgate
-	05/30/2001 05:13 PM
-		 
-Congratulations! 
-HPL Team
-Job Well Done!
-You're invited to an 
-Appreciation/Celebration Lunch
+#1	Kate Garner
 
-? When:  Friday, June 15, 2001
-? Where:  Hyatt Regency Imperial Room
-? Time:  11:45 AM
-RSVP by 5 PM Monday, 6/11/01 
-to Lillian Carroll via return email or x37271 
+            Product Type name: NOR Wthr Swap STB [2171]
+            GTC:  NOR Weather Event Fin (ECTRIC) [same as product type 2130]            
+					
+Profile:    
 
-I apologize if anyone has inadvertently been left off of the distribution 
-list.  Please pass the invitation on if you know of someone who should 
-receive it.  Thank you for your help.
+ 
 
-Regards, 
-Lillian Carroll CPS
-Phone: (713) 853-7271
-Cell phone: (281) 352-1893
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
-	sschneider@aep.com
-	06/11/2001 11:18 AM
-		 
-(See attached file: Environmental Services Agreement Form.doc)(See attached
-file: General Services & Maintenance Agreement Form.doc)(See attached file:
-Master Service Agreement Form.doc)(See attached file: Project Services
-Agreement Form.doc)(See attached file: Services Agreement Form.doc)
+#2	Arfan Aziz
 
-Stephen Schneider
-06/11/2001 11:16 AM
+            Product Type name: Al Fin Ave Contract Swap [2172]
+            GTC:  Metals Fin v2 (EML) [same as product type 1666]
+					
+Profile:    same as Aluminium LME Registered Contract [1819]
 
-Here are the new contract forms to utilize.  Stepheny Augustus will be
-responsible to create the necessary contracts and to approve all
-contractual rates as invoices are received.  Please coordinate with
-Stepheny to have all contracts created.
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
-Dan.J.Hyvl@enron.com on 06/11/2001 09:12:16 AM
+#3	Arfan Aziz
 
-Please review the four which I have changed from Enron Company to Houston
-Pipe Line Company.  Call if you need anything further.  I intend to be over
-there next Monday.
+	      Product Type name: Cu Fin Ave Contract Swap [2173]
+            GTC:  Metals Fin v2 (EML) [same as product type 1666]
+					
+Profile:    same as Copper LME Registered Contract [1820]
 
-(See attached file: 2001-AFS Form.doc)(See attached file: 2001-ESA
-Form.doc)(See attached file: Apsblank.doc)(See attached file: Msablank.doc)
-(See attached file: 2001-AFS Form.doc)
-(See attached file: 2001-ESA Form.doc)
-(See attached file: Apsblank.doc)
-(See attached file: Msablank.doc)
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
 
- - Environmental Services Agreement Form.doc
- - General Services & Maintenance Agreement Form.doc
- - Master Service Agreement Form.doc
- - Project Services Agreement Form.doc
- - Services Agreement Form.doc
- - 2001-AFS Form.doc
- - 2001-ESA Form.doc
- - Apsblank.doc
- - Msablank.doc
+#4	Arfan Aziz
 
-	sschneider@aep.com
-	06/11/2001 11:16 AM
-		 
-Here are the new contract forms to utilize.  Stepheny Augustus will be
-responsible to create the necessary contracts and to approve all
-contractual rates as invoices are received.  Please coordinate with
-Stepheny to have all contracts created.
+            Product Type name: Al MOM Contract [2174]
+            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
+					
+Profile:    same as Aluminium LME Registered Contract [1819]
 
-Dan.J.Hyvl@enron.com on 06/11/2001 09:12:16 AM
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+
+#5	Arfan Aziz
+	      Product Type name: Cu MOM Contract Swap [2175]
+            GTC:  LME Metals Fin v2 (EML) [same as product type 1819]
+					
+Profile:    same as Copper LME Registered Contract [1820]
+
+Special Instructions: 	(exclude counterparty_type_cd='B') EXCLUDE BROKERS/Broker Master Users & Broker Sub Users and EXCLUDE MID MARKETERS/Mid Marketer Master Users & Mid Marketer Sub Users from file upload 					
+						
+ please exclude these counterparties from upload - (special metals customers)	8745,8614,8495,8515,8398,8334,8364,5028,8674,8348,8569,5854
+please exclude counterparties with country ID 380 (Italy) [FOR FINANCIALS ONLY}
+
+		GTC Upload:
+
+		Jordis
+
+Note that this is just an amendment to the GTCs.  There are no profiles to reload for this product type.
+Product Type name:  SG Brent-Dubai Swap  (1864)
+
+GTC:  
+
+Special Instructions: Please reset GTC flags only for those Counterparties who have accepted the GTCs.
+
+   ATTENTION EVERYONE: ANY ISSUES WITH THE PRODUCT TYPES ABOVE, PLEASE REPLY IMMEDIATELY!!!

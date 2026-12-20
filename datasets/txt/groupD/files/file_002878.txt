@@ -1,75 +1,75 @@
-Mat
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
 
-Maria,
+You scare me!
 
-I think that the curve names are the same for index as for basis (which you currently pull), except that you specify the curve type as index instead of basis.  I've never looked in the database, so I've never seen the fields.  Hope this helps.
+So...you never call, you don't write.  Did the security video scare you off. 
+  It was just a body double, not the real thing!  No worries, I won't hurt 
+you.  Call me :)
 
-Mat
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
 
-NG	PRC	
-IF-ELPO/SJ	INDEX	
-CIG/RKYMTN	INDEX	
-NWPL_ROCKY_M	INDEX	
-NW STANF/1ST	INDEX	
-KERN/RIVER	INDEX	
-PGE/TOPOCK	INDEX	
-NGI-SOCAL	INDEX	
-PGE/CG	INDEX	
-IF-ELPO/PERMIAN	INDEX	
+Mark, attached is a file regarding what the payment structures could look like. The plug is the total PV $'s that we will put towards the equation... other than that it is simply a demand charge calculation.
 
-Maria,
+Pls coordinate and let me know. 
 
-I don't remember exactly which locations you need the index curves for, but these should give you a start.  Let me know which ones, I've left out from your list.
+BT 
 
-Mat
+ 
 
-Anne,
+Get to work on thursday.
 
-Actually, I'm not sure whether I want Gas Daily Index's or Physical Index's...Gas Daily preferably.  A list or the file you use would be great.  Thanks.
+I bought in today I think that we are very near the bottom.  Mid-teens has to be a good buy.  Famous last words!
 
-Mat
+WHERE'S THE BOTTOM????  I'm trying to figure out when to buy in.
 
-Sure I can have Carole give you a list, or show you the file we use to load the index curves.  I assume you mean physical index.
+Brian Day
+Senior Marketing Representative
+AEC Marketing (USA) Inc.
+950 17th Street, Suite 2600
+Denver, CO 80202
+(303)389-5006
+(720)956-3572FAX
 
-Anne,
+I won't be available from2:00 to 2:45 mountain time
 
-Hey, do you know where i might get a list of the curve codes in the Oracle database for west index curves?
+Worsley, you might even be able to find a woman with this kind of service.  Or if you prefer I hear they have some cute goats.
+ << File: talibansingles.jpg >> 
 
-Mat
+Reminds of the old TLC days.
 
-Maria,
+ << File: talibansingles.jpg >> 
 
-Hey, I installed SQL server...I feel like a real professional now.  Although, I don't remember exactly which table I'm looking for.  I found one that's MOD_Load that looks like it's the one.  If it is, where do I find what the Scenario ID field means?  
+May have to reschedule until the end of next week to bring Bruce to Houston.  What does Thurs/Friday of next week look like.
+That actually works out perfect for my schedule
 
-By the way, I'm still working on those index curves.
+Jake Thomas
+503-464-3803
 
-Thanks.
+Can we meet next Tuesday on October 30th?  Afternoon is prefferable.
 
-Mat
+I am booked all of this week.  Tuesday of next week might work if in the afternoon so I could fly in that morning.
 
-Anne,
+Steve
 
-Hey, do you know where i might get a list of the curve codes in the Oracle database for west index curves?
+It works for me.  Steve, would that be possible for you?
 
-Mat
+I have already made plans for the 14th - How about later this weeks or early next. ?
 
-Maria,
+Jake Thomas
+503-464-3803
 
-Try these...
+I have to go to the management meeting in San Antonio on the afternoon of the 14th.  Would it be possible to meet in Denver on the morning of the 14th?
 
-GDP-ELPO/SANJUA
-GDP-ELPO/PERM2
-GDP-SOCAL
+Mark,
 
-I'm still working on those other curves.
+	I am committed to a meeting in Seattle with the Western Governors and the FERC on November 1 and 2 respectively.  The next meeting of the Wyoming Energy Commission is on November 12-13 in Evanston and a meeting in Spokane on the 15th, leaving the 14th open.  I know that is beyond your two week window, but it would be the best time for me.  
 
-Mat
+Steve
 
-Hi Matt,
-I need to pull some daily gas settlement prices from the Oracle database in Houston.  I'm looking for El-Paso San Juan, El-Paso Permian and Topock.  Do you know the codes those for those points?  
-Thanks,
-Maria
+ENA and Crestone (Northern Border's non-regulated affiliate) met with a group of developers and Joe Meyer, Secretary of State in Wyoming, who have proposed to build a 200 MW power plant (expandable to 500 MW) in the Powder River basin of Wyoming.  Their "angle" is that the existing utility, Powder River Electric Coop, cannot meet the demand for electricity and the necessary distribution infrastructure to maintain the pace of development in the Coal Bed Methane BOOM that is happening in the basin.  
 
-?
+As you may or may not know, Enron has been very involved in this Coal Bed Methane play since 1998.  ENA is the largest purchaser of 3rd party gas in the basin and Crestone is the largest non-producer gathering company in the basin.  Crestone has a gathering trunkline located near their proposed site.  The developers will be filing a petition to remove this area from the COOP's certificated territory in the next couple of weeks.
 
-Matt,
+There are obviously regulatory issues revolving around their ability to gain access to this "retail" market and the project would not be economically feasible as a merchant plant in the wholesale market.  However, they seem to have some political backing.

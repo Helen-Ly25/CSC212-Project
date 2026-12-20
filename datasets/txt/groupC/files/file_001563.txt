@@ -1,76 +1,74 @@
-Kay
+Do you have permission to access anyone's Email/Calendar? =20
+    If yes, who?  No
 
-   
-	
-	
+Does anyone have permission to access your Email/Calendar? =20
+    If yes, who?  Yes, my secretary, Alice Wright
 
-Sent by: Ben Jacoby@ECT
-Kay:
+Are you responsible for updating anyone else's address book? =20
+    If yes, who?  No
 
-We really need to get on top of the situation with the 501D5A. I believe SW 
-is now taking the position that the generator was delivered under the terms 
-of the contract, and risk of loss resided with us at the time of the "event". 
-I furthermore understand they are taking the position that if we want a 
-replacement generator, that we need to execute a change order. Kind of makes 
-you feel like you're getting squeezed...
+Is anyone else responsible for updating your address book? =20
+   If yes, who?  =09Yes, my secretary, Alice Wright
 
-At the end of the day, we've got $25 million in a CT without a generator. ENA 
-will get saddled with these costs if we do not find a resolution either 
-through a buyer or a settlement with SW.
+Do you have access to a shared calendar? =20
+    If yes, which shared calendar?  Yes
 
-I really hope we can focus on this in the next couple of days. FYI, both 
-Chris Booth and Ron Tapscott have been drafted on this effort. 
+Do you have any Distribution Groups that Messaging maintains for you (for m=
+ass mailings)? =20
+    If yes, please list here: =20
 
-Thanks,
+Address Books:   Enron, Personal, ECT, EES, EI Lotus Notes, EC, Eott's, Azu=
+rix NAB, Transredes, MGUSA, New Power, Local Address Books.
 
-Ben
+Please list all Notes databases applications that you currently use:=09ECT =
+Sec Resource, ECT Bulletin Boards, Catalog 5.0, Personal Web Navigator, Dev=
+elopment Center, ECT Legal Foreign and Domestic, New Power Contracts, On Lo=
+cal, Journal on Local, Favorites on Local, Finanical Trading Agreement, ECT=
+ Technical Support for SRRS.
 
-Please attend a meeting at 1:00 PM on Wednesday, 17 January 2001 in EB3143c 
-to discuss the latest status of the Westinghouse 501D5A Generator set.
+Media - Wall Street Journal, New York Times, Carthage Today
 
-Please let me know ASAP if you are unable to attend.
+In our efforts to plan the exact date/time of your migration, we also will =
+need to know:
 
-Thanks,
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):     =20
 
-Chris Booth
+At the request of Ed Sacks, attached is a draft form of agreement pursuant to which EPMI would be able to assign certain power trades to a third party in order to reduce AEP's exposure to EPMI.  Please do not hesitate to call me if you or your attorneys have any questions.
+ 
 
-Here's the slide presentation from yesterday's meeting with the NE Power 
-Team.  
+Elizabeth Sager
+713-853-6349
 
-Kay
-Claudette Harvey@ECT
-01/17/2001 10:00 AM
-per your request....
+Elizabeth Sager
+713-853-6349
 
-claude 
-3-0497
+Dan DiDio
+Customer Relations
+518-356-6097
+                    market_relations@nyiso.com
+                    09/27/2001 05:18 PM
+                    Please respond to
+                    market_relations
 
-Pete,
+Dear Market Participants:
 
-I suggest that Exhibit S state that GE has received all sums owing, without a 
-reference to who paid it, since they will have been paid from multiple 
-sources.
+Methodology used in developing the NYISO Virtual Bidding Credit
+Requirements:
 
-Thanks,
+Day Ahead Market Hourly Zonal LBMP and Real Time Market Integrated Hourly
+Zonal LBMP values were used as the data source for developing the NYISO
+Virtual Bidding Credit Requirements.  These values are available on the
+NYISO web site.  The time period of June 1, 2001 through August 31, 2001
+was used.  Peak hours are defined here as the hours of 6am (06:00) through
+and including 10pm (22:00).  The absolute value of the difference of the
+DAM and R/T price was calculated for each peak hour.  The 97th percentile
+of these series of prices was calculated for each zone.  The maximum of
+these zonal 97th percentiles was calculated to be $159.33.  The data
+manipulation and calculation was performed in MS Excel. The attached
+spreadsheet contains the data used in the June 2001 to August 2001
+calculations.
 
-Kay
+(See attached file: Virt Bidding Credit Req data.xls)
 
-How bad is that.  I forgot I asked him to send it to you.
-
-_______________________________________________________________
-
-This message and any attachments are intended for the individual or entity
-named above.  If you are not the intended recipient, please do not read,
-copy, use or disclose this communication to others; also please notify the
-sender by replying to this message, and then delete it from your system.
-Thank you.
-_______________________________________________________________
-
-Thanks. Gregg sent this over on Friday.  I will get back to you by tomorrow
-with any comments.
-
-Just wanted to confirm that we are moving ahead for the Intergen closings.  
-
-Lisa, I spoke with Karl, and he has promised to let me know if there any 
-hitches on their end.  His preliminary assessment was that everything was ok, 
-but he wants to check.
+Please contact the Customer Relations department with any questions.

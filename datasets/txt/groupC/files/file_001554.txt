@@ -1,75 +1,74 @@
-Jim
+Dan,
 
-Thanks.  We have some relationship with Trans-elect - supported Trans-elect on the NG question of managing member of ARTO.  If you want to sit down with them, let me know.
+Could you send a graphic of what you expect this Q4 nuke utilization rate (or actual output) across Eastern Interconnect to look like versus previous 3 yrs actual?  Thanks,
 
-Jim
+Fletcher Sturm
+V.P. Midwest Power
 
-There are materials of the Trans-elect website that details the CMS purchase,  http://www.trans-elect.com/. Under a Q&A section is the following:
+Attached are the two files for this week's Nuclear Rolling Forecast.
 
-Q: Will Trans-Elect put the METC transmission system in an RTO?
-A: Yes, in accordance with FERC requirements that all systems must join an RTO.
-Q: Which RTO will Trans-Elect choose?
-A: Either the Midwest Independent System Organization (MISO) or the Alliance will be selected. Trans-Elect has 40 days from the announcement to make a selection. Trans-Elect is assessing the two organizations to make a determination as to which one will best serve the interests of Michigan consumers.
+Dan
+ - 010828 update.doc << File: 010828 update.doc >> 
+ - 010828 update.xls << File: 010828 update.xls >> 
 
-Looks like there was substance to the Consumers energy rumour.  Consumers are currently part of Alliance, the fact that the new owner wanted to make a decision on RTOs suggests that they are moving to MISO (they would have looked at the ARTO structure as part of due diligence).  Will let you know when the decision is made.
+Good morning!
 
-regards
-Mike
+I talked with Frank's assistant yesterday (he was out all day) and she said that they can't send an adjuster out without first filing a claim.  To that end, she said it's generally not a good idea to file a claim (it goes on our record) unless we know there's damage.  So, she suggested that I have a roofer come out and look for possible hail damage and, if there is damage, provide us with his estimate for repair.  Then we should file a claim if need be.  So, I'm on the lookout for a roofer who will do that for us.  If you think we should use Joel, I'll call him.  But, I feel like he might not provide us with an unbiased opinion, if you know what I mean.  Talk to you later.  :)
 
-Linda -
+ILY
 
-Pls print attachment.
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
 
-Jim
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
 
-Attached for your review and any comments is a draft legislative action plan of initial steps to be taken on RTOs when Congress returns next week.  We will also be sending this draft plan to our lobbying consultants for their input and discussion at our meeting/conference call next Tuesday afternoon.  As always, your input is much appreciated.
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
 
-John
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
 
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank you,
+
+Dan Diamond
+
+Vladimir,
+ 
+Which measure are we going to be using at UBS?  VaR on portfolio #2 dosn't make sense to me that adding gas short to same position as #1c. increases risk.  What's up with that?  Also, could you forward the results from Rob Benson's portfolio's to me?  Thanks,
+ 
+Fletch
+
+See attached. Let me know if you have questions.
  
 
-3 is better.
-
-Jim
-
-We have another EPSA call scheduled at 2--  how does 3 or 3:30 EST look?
-
->>> <James.D.Steffes@enron.com> 10/26/01 11:55AM >>>
-How about 2pm EST - 1pm CST?
-
-Jim
-
-    -----Original Message-----
-   Jim,
-   Julie wants to hold a conference call on Tuesday, October 30th to
-   discuss the possibility of designing and undertaking cost-benefit
-   analyses to support FERC's RTO policies.  She wants to have you on the
-   call & would like to know when you would be available.  Anytime after
-   1:00 p.m. EST would probably be best for her.  If you could let me know
-   ASAP I will be able to send out an email to those she thinks should be
-   on the call.  Thanks, Jim.
-
-   Jackie Gallagher
-
-Ashley -
-
-We would prefer (given the schedules) to hold a conference call on Wednesday pm with a group of marketers/generators.  Seems like the easiest way to discuss with everyone.  It would be great to have a paper from NG earlier in the week.  
-
-Here is our list of recommended people.  Probably best to have NG or you call to invite (rather than Enron) to highlight your interest in brokering a deal in the Midwest. 
-
-Exelon 			(Jack Crowley)  	610 765 6612
-Constellation 		(Harvey Reed)  	410 468 3480
-Edison Mission Energy 	(Reem Fahey)  	312 583 6033
-Reliant 			(John Orr)  	713 207 3490
-Duke 				(Mike Gildea)	713 627 5529 or (Lee Barrett)  713 627 6519
-Mirant 			(Jim Mayhew)  	478 579 3421
-PG&E 				(Richard Doying) 	301 280-6780
-Cinergy 			(Dennis Flaherty) ?????
-
-Thanks,
-
-Jim 
-
-Tom --
-
-You may at some time want to cross train on NYISO rules - especially as the region integrates.
+ 	  	  	  	  	  	
+ 	
+ 	
+ 	 Portfolio  #1	  	
+ 	
+ 	 a.)  Long 100 N-Q '02 Cin	  	
+ 	 b.)  Long 250 N-Q '02 Cin	  	
+ 	 c.)  Long 500 N-Q '02 Cin	  	
+ 	
+ 	 Portfolio  #2	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 30,000/d J-V '02 NG	  	
+ 	
+ 	 Portfolio  #3	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '03 Cin	  	
+ 	
+ 	 Portfolio  #4	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '02 PJM	  	
+ 	
+ 	 Portfolio  #5	  	
+ 	
+ 	 Long 300 N-Q '02 Cin	  	
+ 	 Short 500 U '02 Cin	  	
+ 	 Long 1,000 Q4 '02 Cin	  	
+ 	 Long 200 Cal '03 Cin

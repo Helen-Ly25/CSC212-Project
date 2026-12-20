@@ -1,77 +1,76 @@
-=09Bob Ward/ENRON@enronXgate
-=0906/06/2001 03:59 PM
-=09=09=20
-Hi, Tana.  I=01,d prefer to work this at a lower level if possible.  Could =
-we=20
-get either Richard Burchfield or Beth Perlman to sign the MOU?
+- att1.htm
+ - 05cc3104.jpg
+ - 05cc3106.jpg
+ - 05cc3108.jpg
 
-Bob Ward
-Manager, IT
-ext. 54409
+Leslie,
 
-This has been sent down to Phillippe Bibi for signature.  I have not receiv=
-ed=20
-the signed copy back from Phillippe yet.
+Theresa Mandola with EOL called and the referenced counterparty called her 
+and is already trading gas with us and would like to start trading power 
+online.  I looked in my database and we have them shut down for power.  Is 
+this a counterparty we could open up for power or not?
 
-=09Corinna Bolender/ENRON@enronXgate
-=0906/06/2001 10:18 AM=09=20
+At the request of Sara Shackleton, I am attaching a clean and blacklined 
+draft of the Schedule and Credit Support Annex to the referenced ISDA Master 
+Agreement.  Can you please provide or confirm the following information:  (1) 
+since the Counterparty is Australian, I have added the Counterparty's ACN 
+Number to the document.  Can you please provide that number to us.  (2) Can 
+you take a look at the definition of "Obligors" in the Credit Support Annex 
+and let us know if it references the correct Obligors under the Loan 
+Agreement.
 
-Has this been signed and sent to Microsoft?
+Since I will not be in the office this afternoon, can you please call Sara at 
+(713) 853-5620 or Stephanie Panus at (713) 345-3249 with your comments.  
+Thanks for your attention herewith.
 
-Corinna -
+Per my conversation with Leslie, it is OK to open this counterparty for all 
+US physical power.
+	Tana Jones
+	08/23/2000 10:57 AM
+		 
+Leslie,
 
-I have looked at the attached.  It is fine.  I will be printing two origina=
-ls=20
-for Net Works' signature.  I'll have them sent down for signature so that=
-=20
-they can then be sent to Microsoft.
+Theresa Mandola with EOL called and the referenced counterparty called her 
+and is already trading gas with us and would like to start trading power 
+online.  I looked in my database and we have them shut down for power.  Is 
+this a counterparty we could open up for power or not?
 
-Mark
-Senior Counsel, EWS
-Phone:     713-345-8897
-Facsimile: 713-646-3490
-E-Mail:      Mark.Greenberg@enron.com
+You both may already by aware of this, but the online team has contacted me 
+and it is their desire to have the Japanese & Australian products also 
 
-Mark,
+I can't say it enough...you are the best!
 
-Can you please review the changes made by Susan Chang at Microsoft to the S=
-QL=20
-2000 SP1 JDP MOU for our Unify application.  Bob Ward is out of the office=
-=20
-until June 4th, and this application is going into production on June 11th.=
- =20
-We need to ensure the MOU is finalized and signed prior to going into=20
-production so that we can receive the appropriate support from Microsoft wh=
-en=20
-we go live.
+	Peter Keohane
+	Sent by: Sharon Crawford
+	08/23/2000 12:07 PM
+		 
+Please see the following:
 
-If you need to contact Susan her telephone number is 425-703-6394.  Her ema=
-il=20
-is schang@microsoft.com.
+"Any and all present and future debts, obligations and liabilities whatsoever 
+of [Counterparty] which are now or hereafter owing to [Guarantor] are hereby 
+assigned by [Guarantor] to [Enron entity].  Further, [Guarantor] acknowledges 
+and agrees that any and all such present and future debts, obligations and 
+liabilities of [Counterparty] which are now or hereafter owing to [Guarantor] 
+are absolutely and unconditionally subordinated and postponed to the payment 
+in full by [Counterparty] to [Enron entity] of all present and future debts, 
+obligations and liabilities of [Counterparty] which are now or hereafter 
+owing to [Enron entity], and [Guarantor] further acknowledges and agrees that 
+if [Guarantor] receives any monies or other amounts or consideration in 
+respect of any such debts, obligations and liabilities of [Counterparty] 
+owing to [Guarantor], [Guarantor] will receive same in trust for, and will 
+immediately pay same to, [Enron entity] unless and until all present and 
+future debts, obligations and liabilities of [Counterparty] which are now or 
+hereafter owing to [Enron entity] are paid in full and without limiting or 
+reducing [Guarantor's] obligation to pay pursuant to [Guarantee] in any 
+manner whatsoever."
 
-Thanks for your immediate attention to this matter,
-Corinna Bolender
-Desk: 713-345-4388
-Cell:   512-632-4285
+Regards,
+Peter
 
-Bob and Corinna,
-Here are the versions of the MOU your lawyer will need to review.  As
-expected, some of the items just did not make the bar to warrant a
-change.  Specifically:
-an actual date for the released product will not go on the MOU.
-Customers who particpate in the JDP have a high degree of touch and
-disclosure with MS.  Although we are glad to discuss dates and they draw
-near with the customer we do not promise anything from the beginning
-(though this hardly matters now considering the date).
-The line in #4 that was cut and pasted to #17 has been placed back in
-#4.  This is due to the placement of the topic in #4.  The rest of #17,
-specifically stating that there is NO COST TO THE CUSTOMER has been left
-in on #17, and I'll probably incorporate this for future use.  It is a
-good addition.
-#10 on Microsoft's section has been removed.  It is clearly rednundant
-and not necessary.  We already say there is absolutely no cost to the
-customer.
-
-If this is agreeable (I have included the red lined version, so your
-lawyers can review), the final version with those changes have also been
-included.  Please print, sign and return.
+Here is that "Umbrella" guaranty we were talking about.  Why don't you print 
+it out and then let's go over the changes that need to be made...
+	Carol St Clair
+	06/29/2000 12:15 PM
+		 
+	Carol St Clair
+	06/29/2000 12:13 PM

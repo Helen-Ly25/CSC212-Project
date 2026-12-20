@@ -1,76 +1,75 @@
-PWG PANEL:
+In terms of location, both prospect 1 and 2 are in attractive locations for me.  Prospect 1 is in a VERY attractive location.  To be honest, I'm not a big buyer of Houston, so I have to factor that into the equation.  Secondly, both prospects are big, well entrenched players, so I'm pretty confident of the above numbers.  While I'm pretty excited about the prospects of being on the "ground floor" with Cinergy, I also have to recognize Cinergy doesn't have a P&L track record for me to assess the probability of the incentive payout.  For that reason, I think, I would require a fairly large guaranteed number the first year, while still participating in Cinergy's incentive program.  The second year I would be willing to renegotiate the guaranteed number if we had our feet underneath us and it looked like we had the room to prove ourselves and generate some serious money for the company.
 
-Testimony of all witnesses focused mainly on the relevance of the LTCM 
-collapse in their two studies on derivatives and hedge funds.  They all 
-indicated that the PWG was using a consensus process in their review -- no 
-agency's view will be allowed to dominate the studies.  They also stressed 
-the importance of looking at OTC markets as international markets, and 
-coordinating with international regulatory bodies.
+Given what you guys have in mind, I honestly think I can help you achieve your goals more quickly, and with less risk.  I also think there is serious money to be made with the right team--I've seen it happen at Enron.
 
-FORMER CFTC CHAIRS PANEL:
+No matter what happens, I appreciate you taking the time.  Please also extend my thanks to everyone I had the opportunity to meet in Cincinnati.
 
-1)  Susan Phillips - Said that financial derivatives are easier to regulate 
-than commodity derivatives.  (Note:  She seemed to assume in her testimony 
-that the main participants in OTC markets were banks and financial services 
-firms)  She said that the CEA gives the CFTC very broad authority to 
-regulate, and Congress may want to take a fresh look at this.  She also said 
-that, in addition to greater market discipline, the best way to deal with 
-"unregulated" participants in OTC markets would be more adequate disclosure 
-requirements.
+Your meeting went really well, everyone like you a lot.  We are having a
+pow-wow tomorrow afternoon, and we should have something for you real soon
+after that.  Just as a reference point, what is the compensation package you
+have now and what are you expecting?
 
-2)  Wendy Gramm - was a superstar witness, advocating no further role for the 
-CFTC or any other agency in OTC market regulation.  She said that by the 
-CFTC's merely asking questions in 1987, the commodity swap market moved 
-overseas and did not return until the CFTC issued more friendly policy 
-statement and clarifications.  She introduced 2 articles into the record, one 
-that focuses on the CFTC's creating legal uncertainty by asking questions 
-about OTC markets, and another that says that regulators shouldn't use events 
-such as LTCM to advance their own regulatory agenda.  She said that any 
-purported regulations need strict review by Congress and cost/benefit 
-analysis.
+ - C.DTF << File: C.DTF >> 
 
-3)  William Albrecht - said there is no role for the CFTC in OTC markets.  He 
-said that the CFTC shouldn't use the LTCM situation to stretch its regulatory 
-authority to hedge funds.  He reluctantly proposed that the CFTC and SEC be 
-merged, because functional regulation no longer appears to work well due to 
-diversity of participants in the financial markets.
+Hey Bruce,
 
-4)  Martin Mayer - said the CFTC should re-assert its role in derivatives 
-regulation due to the recent LTCM situation.  He believes that any financial 
-instrument that is a "bet" is a derivative - futures included.
+Thanks for the chance to meet you and the people you work with.  I was just wondering where we are at now.  If you get a chance, either e-mail me or give me a call.
 
-Questions and Answers:
+Thanks again,
 
-Chairman Lugar asked if OTC market regulation by the CFTC is appropriate.  
--- Phillips replied No, there may be a need for additional disclosure 
-requirements, and may be an expanded role for the SEC in doing so.
--- Gramm replied No, and there is no need for nay expanded regulation -- the 
-authority should not move to another agency, institutional regulation is 
-sufficient.
--- Albrecht replied No, it is too complex and difficult to structure 
-functional regulation of derivatives under the CEA.
--- Mayer replied Yes.
+Sean
 
-Attached to this document is the testimony of Senator Lugar and each witness, 
-except Commissioner Tull and Daniel Waldman who did not submit testimony.   
-(For Lotus Notes - double click on attachment and choose "Launch";  cc-mail, 
-choose "Launch Attachment" from the attachments menu)  If you have trouble 
-opening these files, please let me know and I will have hard-copies sent to 
-you by mail.   Any questions, please call me at 202/466-9157.
+Kevin,
 
-CFTC PANEL
+Is the SP and NP language in the spread language the same language we use when we transact SP15 or NP15 on eol?
 
-PWG PANEL
+Please review the documents attached below to ensure they are reading correctly with regard to the products you will be offering.  Once you let me know how this looks to you, I will be able to move forward with the creation of the products.
 
-FORMER CFTC CHAIRS PANEL
+Kevin
 
-As you know, I will be out of the office next week.  I will have the cell 
-phone with me:
+Kevin - Provided the traders are of the same opinion as to how the products should be described, this works. - Marcus
 
-   011 44 7881 512 535
+Here are the documents we discussed.  For your convenience, I have my changes tracked.  Please let me know if this works.
 
-but unfortunately no way to recharge the thing after Sunday morning and no 
-guarantee that it works in the Virgin Islands anyway.  I suggest that if you 
-try that number and do not get an answer that you NOT leave a message there.  
-It will be much more likely to get to me if you leave it here at the office 
-(x37459).
+Thank you.
+Kevin
+(713) 853-9555
+
+ << File: Power spread NP-COB.doc >>  << File: Power spread SP-PV.doc >> 
+
+Thanks for your response.  I was wondering if you guys have public information about the spill program coming up.
+
+Sean, how can we help you?
+
+Ed Mosey
+
+If I can build a product, I'm ready any time.  We can test it internally before we go live.  Let me know if I can build the product.
+
+Thanks
+
+Hi Sean,
+
+Do  you have any idea when you would feel comfortable getting the product out on EOL ?
+
+Kevin
+
+This looks like it will work.  Since there has been some confusion around this, I'll lay out what I think will happen with this language.
+
+Assumption #1:
+
+MC on EOL is 300 at 350.
+COB is not displayed on EOL.
+
+Product 1 is COB; Product 2 is MC
+
+COB/MC Spread is 5 @ 10 on EOL
+
+Situation #1
+Customer lifts the COB/MC spread at $10.  Enron will then BUY the MC at $325 and SELL COB at $335.
+
+Situation #2
+Customer hits the COB/MC spread at $5.  Enron will then SELL the MC at $325 and BUY COB at $329.
+
+This is how it should work.
+
+I suggest we test things out now, and see how it works.

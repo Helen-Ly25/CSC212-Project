@@ -1,79 +1,76 @@
-I just left Cingy a message  - I said that I'm not aware of any imbalance 
-trades that we intiated.  However, it could have been done by CES or EES.  I 
-asked her to call me back.
+I got two numbers from Tammi De Paolis.  In her voice message she referred to 
+these numbers as meter numbers and then later as transfer point numbers so 
+I'm not sure which they are.  One number is 6562 and the other is 6068 
+(Public Serv. NC).
 
-Laurie Ellis@ENRON
-04/02/2001 09:56 AM
-Chris, I am still trying to get these imbalance trades resolved.  John Bieltz 
-is no longer with Amereda Hess but Cindy Wernecke has been working this 
-issue.  She can be reached at (703) 317-2293.  Can you please get back to me 
-as soon as possible as they would like to resolve.
+From this information can you determine whether these points are on the 
+Transco mainline or a lateral off the mainline?
 
 Thanks
-Laurie
-Laurie Ellis
-11/22/2000 01:03 PM
-No, I still haven't gotten anywhere on this.  My contact at Amereda Hess 
-(formerly Statoil) is John Bieltz.  His number is 703-317-2318 and his email 
-is jbieltz@hess.com.  Thanks for your help.
 
-Laurie
+Baby shower photo from last night.
 
-Chris Germany@ECT
-11/22/2000 12:48 PM
-I'm sorry I have not responded sooner.  Any new developement on this?  To my 
-knowledge, ENA has not done any imbalance trades.  Do you have a contact at 
-Statoil?  I can call and try to get more info.  It could be some CES thing we 
-were not aware of.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-Laurie Ellis@ENRON
-11/01/2000 02:55 PM
-Chris, do you have any information on an imbalance trade with Statoil on CNG 
-Niagara Mohawk for January and April 2000?  Statoil has been very patient 
-awaiting payment on this, but I cannot seem to find anything.  Gloria 
-Barkowsky suggested that I talk to you.  Thanks for your help.
+I was going to send you a photo of your woman from the baby shower but I 
+can't load it from work.  I'll send it to you next week.
 
-Laurie Ellis
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-I wanted to send you this email before I deleted it.  Everything may have 
-been taken care of already.
+Trogg522@aol.com on 09/07/2000 09:10:37 PM
 
-Souad,
- As discussed, here is my list of current Enron Canada transactions with ENA 
-that need to be converted in Sitara from Phys Fwd to D2D.  I would like to 
-have all these deals converted effective April 1, 2001.  The Enron Canada 
-Desk will be EC IM Canada West.  
+dkinney@columbiaenergygroup.com on 07/27/2000 04:26:11 PM
+The attached file contains updated August FOM volumes for CES.  This file is 
+an
+update to the one sent on 7/26/00.   The changes are listed on the 'Comment'
+worksheet.   Please call me if you have questions, problems, etc.
 
-Chris/Darron/Suzanne ;Any help you can give me on the  East/West Desk deals 
-would be appreciated.
+Doug Kinney
+Ph:  703-561-6339
+Fax:  703-561-7317
 
-EC  Sitara# Volume  Location Probable ENA Desk
-169772  5000 mmbtu Monchy  IM Mid Central
-19889  15000  "  "
-29552  1254 fuel "  "
-29553  15000  "  "
-33596  19975  "  "
-35519  10225  "  "
+ - Aug00_FOM_Req03.xls
 
-226600  7500 mmbtu Union/Dawn IM Ontario
-127752  15096 GJ Union/Parkway "
-104894  4834 mmbtu "  "
-216935  6000 GJ "  "
-226587  6000 GJ "  "
-104899  13175 mmbtu TCPL Cons CDA "
-216945  6000 GJ "  "
-216938  1500 GJ TCPL Cons EDA "
-127758  10000 mmbtu TCPL Niagara  "
-128356  21372 GJ TCPL St. Clair "
+hherzog@columbiaenergygroup.com on 08/01/2000 08:55:15 AM
+The attached file contains our daily volume requirements for 8/1and  the
+following day(s) as listed .    There are three  worksheets labelled as
+follows:
 
-127716  2000 mmbtu TCPL Iroquois - IGTS/Waddington IM East
-167444  18 fuel  "     "
+'Total Reqs':  Contains the volumes that CES is requesting from Enron at each
+of the delivery points and dates indicated in the columns labelled "NOM".   
+The
+Enron schedulers will want to check this sheet to see how much gas is needed 
+at
+a specific point.   The AGL volumes are not timely and should be ignored until
+further notice.    CES schedulers note:  the attached file is archived on
+P:\Energy Ops\Enron\May_00\Daily\ *.xls, so you don't have to save a duplicate
+copy elsewhere on the network.
+'Daily Change' :  shows the change (increase +/decrease -) in the daily volume
+needed from Enron at the designated citygate delivery point relative to the
+supply volumes arranged previously with Enron prior to the current date.  For
+the current gas day, the change is an intra-day change and is calculated using
+the previous day's volume request for the current day (e.g., If the current 
+gas
+day is 3/28, then the change is computed with respect to the 3/27 request for
+3/28.  Note that this procedure assumes that the prior day supply change was 
+in
+fact effectuated).  For tomorrow's gas day and any subsequent ones shown, the
+change is computed as the latest Dth Nomination requirement less the
+First-of-the-month supply volume plus or minus any adjustments made since the
+first-of-the-month to the FOM supply for the (future) days shown.  (e.g., If
+today is 3/28, then the change for 3/29, 3/30, etc. is computed with respect 
+to
+the first-of-the-month volumes for those days adjusted for any additional
+purchases or sell-backs since the first-of-the-month thru 3/27.)   This sheet
+should be useful in determining prices for daily changes in gas volumes that 
+we
+take or turn back.   The column labelled "ENA Daily Swing +/- vs FOM volume'
+shows the absolute magnitude of the daily swings allowed by ENA at
+pre-specified prices.  Prices for Swing volumes exceeding these magnitudes or
+for swings at delivery points without pre-specified pricing must be 
+negotiated.
+'Comments':   Contains comments on selected items on various days.
 
-289085  10000  Kingsgate IM West
-289093  15000  "  "
-289102  30000  "  "
-289120  22500  "  "
-289134  355 fuel  "  "
-289148  2397 fuel "  "
-289158  10000  "  "
-289174  355 fuel  "  "
+Hans Herzog
+ph: 703 561 6331
+fax: 703 561 7317

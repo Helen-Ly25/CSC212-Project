@@ -1,76 +1,74 @@
-pls print TW and NN docs only--not Border.  Thanks. DF
-Julia White
-03/30/2000 10:22 AM
-Attached below are the Mastio Survey presentations for TW, NNG and NBPL which 
-are to be reviewed with Stan and his direct reports on March 30. I want to 
-thank everyone for their time and effort in reviewing the findings and 
-recommendations for the Action Plans for each pipeline. The next steps will 
-be to make sure we focus on addressing the areas stated in the Actions Plans. 
+Any GCP adjustments will be highlighted in red.
 
-I also want to take the time to thank Tammy Lee-Jaquet for all her efforts in 
-pulling this information together for TW & NNG. In addition, Kirsten Hand was 
-instrumental in analyzing our information.  We could not have done this 
-project without them. GREAT JOB!!
+Attn. GCP_London:
+There's a new EOL Counterparty listed in the UK. Please respond.
 
-This is only the first phase of this project which means we now have the task 
-to ensure we address the areas of the Action Plans. More to come!!
+ 
 
-Thanks again everyone. Julia
+Best Rgds.
 
-03/30/2000 08:59 AM
-Scott Coburn
+Samuel x3-9890
+ENW_GCP
 
-Attached is Northern Border's Mastio presentation.
+Please see attached.
 
-sc
+Harry - are you the right lawyer to look at this?
+	Robert B Cass
+	04/16/2001 04:52 PM
+		 
+Please approve the following product type in Datamanager after 11:00 p.m.  
+See the steps for approval below.
 
-   
-	
-	
+US Steel Hot Rolled Plate Phy
 
-This is the latest version of the Mastio Presentation covering TW and NNG for 
-the meeting tomorrow (3/30) for Stan and his Direct Reports.
+Website Short Description of Product Type:  US HR StlPlt Phy
 
-Thank you,
-Ricki
+Product Type:
+Reference Period:
+The term of the Transaction shall be from the Effective Date (or start date) 
+to the Termination Date (or end date). The Effective Date (or start date) is 
+01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
 
-pls print if you haven't already.   thanks. df
-	Corporate Administrative Services
-	
+Product Additional Information (example):
+The Transaction is for hot rolled steel with a thickness of 1" and a width of 
+72 inches. 
+The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
+Area.  F.O.B. refers to the following terms: Seller is responsible for 
+freight, unloading and storage up to and including delivery in warehouse, 
+Buyer is responsible for storage, loading and freight after delivery.  The 
+Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
+(5% greater or lesser allowance at Seller's option). Each calendar month 
+during the term of the Transaction will be a Dispatch Period.  Enron will 
+guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
+supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
+against the receipt of the required documents outlined in the General Terms 
+and Conditions, in the Contractual Currency by telegraphic transfer no later 
+than 30 calendar days after the date on which the Commodity is released to 
+Buyer.
 
-Attached please find an update on the 2000 Enron Law Conference in San 
-Antonio, as well as a map to the Westin La Cantera Resort and a list of 
-activities and participants.  Launch each document and print a copy for your 
-reference.
+Currency:
+The price is quoted in US Dollars per unit of volume, which will be the 
+Contractual Currency.
 
-Note that if you are a participant and received this email, your hotel 
-arrangements are confirmed.  There is no need to call me or the hotel.  Look 
-forward to seeing you in San Antonio!
+Unit of Measure:
+The unit of measure against which the price is quoted shall be net tons (2000 
+lbs) and the quantity shown shall be in net tons per month.
 
-Please check this out and get back to me asap.  thanks. DF
-	
-	
+STEPS FOR APPROVAL:
 
-Does this impact MOPS or Seagull situations?
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-    Bill
-Shelley Corman
-03/29/2000 09:37 AM
-At the meeting this morning, the Commission issued new regulations under the 
-Outer Continental Shelf Lands Act for Pipelines on the Outer Continental 
-Shelf (RM99-5). 
-
-In a nutshell, the rules add new reporting requirements for offshore pipes  
-in order to level the playing field with offshore pipelines that are 
-regulated under the Natural Gas Act.  
-
-In an important change from the NOPR, the rule exempts from these new 
-requirements offshore pipelines that are already regulated under NGA (i.e. 
-there will not be dual reporting requirements).
-
-Commissioner Breathitt explained that while this is a modest step and doesn't 
-address all OCS issues, she feels like this  provides a light-handed 
-regulatory alternative for regulating offshore pipes. 
-
-We are checking this out.  I'll get with MKM and compare notes and get back 
-to you.  Thanks.  DF
+Thanks Bill - appreciate your help!

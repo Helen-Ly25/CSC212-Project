@@ -1,75 +1,80 @@
-Some of the bidders in that open season will be gencos with little or no
-experience in trading, some will be load-serving entities, some will be
-power marketers.
+Regards
+Delainey
+Muralivis@aol.com on 07/07/2000 07:06:56 PM
+David:
 
-There is likely to be interest in a Neptune hedge, and I wondered how we
-could engage Enron in an exploration of its willingness to provide such
-hedges. Essentially, bidders will be going long the various spreads (Nova
-Scotia - New York, New Brunswick - Boston, PSE&G - Zone J, etc etc) and we
-would like to encourage someone like Enron (I know there is no one quite
-like Enron but you know what I mean) to be willing to offer transmission
-hedges.
+I met with you last December/January in connection with working for Enron.
+At that time Enron made me an offer to work in your group.  I made the
+decision to not accept the offer.  The main reason was that I could not
+digest the concept of leaving BP Amoco less than six months after I had
+joined them.
 
-It may also interest you that FERC gave Neptune approval to hold 20 percent
-of the capacity for sale in the short-term markets. We (the development
-group) see that as a desirable exposure to these spreads for Neptune's
-equity investors and are in the equity markets now securing a second tranche
-of development capital, and will return in early 2002 for a sizeable amount
-of permanent equity assuming the bids received in September - October yield
-sufficient interest to finance the majority of the project in the debt
-market.
+I am still with BP Amoco and they continue to treat me real well.  At the
+same time, I now realize that I made  a stupid mistake in turning down the
+Enron offer.  If you are willing to reconsider, I would love to talk to you.
+Considering what I put you through the last time, if you do not want to
+reconsider, I can understand.
 
-That's the plan, the primary virtue of which is that the authorities have
-allowed us to put it to a market test this fall. Let me know if you'd like
-to pursue this. I will make similar initiatives to several other entities
-later this week.
+David, I would appreciate it I can meet with you in person to discuss this
+further with you.  If you are okay with it, can I buy you lunch and talk
+about this.
 
-Ed
+Looking forward to hearing from you.
 
-Edward N. Krapels, PhD
-Director, Gas and Power Services
-ESAI
-www.esai.com
-tel 781 245 2036
+Murali Viswanathan
+Ph. 281 363 2572 (h)
+      713 460 0641 (w)
 
- - Notice.pdf 
+On the fee, let Mike manage he knows my thoughts.
 
-Rogers is meeting with Janet to sell this concept.   If necessary, I will follow-up.
+Regards
+Delainey
 
-Just to prove that I don't play golf everyday.
+Ray, couple of comments:
+ a) Donahue is responsible for the portfolio management function but also 
+incorporate the idea of Jeff being responsible for ENA's "capital book" (ie) 
+managing existing deals and intimately involved in conjunction with Treasury 
+and the various origination groups of which finance transactions get or don't 
+get on our books;
+ b) Has Fastow clearly put Defner in the ENA Treasurer role? - if so we 
+should also mention this in the note;
+ c) Chuck Ward ( Generation Investments); Don Miller ( Merchant Generation);
+ and d) with regard to commodity structuring ensure it is clear that they 
+will facilitate and structure the highest priority/value transactions across 
+the organization even though they report to Janet (ie) they don't just work 
+on East Origination deals.
 
-My good friend Ozzie and I met about site profile.  He agrees that it should be with Demand Side Management.  He also agrees that Jay should do it with him.  If it happens I will meet with them every 2 weeks to keep them on track.  
+Let me see the final before release. Make sure Mark is on side.
 
-Now the problem.
+Regards
+Delainey
+Raymond Bowen
+07/11/2000 03:01 PM
+Attached is a first cut of a memo.  Let me know if you have any comments.
 
-Jay needs to agree not to be an originator.  Dave needs to agree with the whole concept.
+Ray
 
-Working You.
+Ext. 37433 
 
-If they are all in the coal group and we get all of the coal curves and transport curves, then the answer is yes.
+Mike, this looks great - looking forward to seeing your final thoughts.
 
-Kevin,
+Regards
+Delainey
+	
+	
 
-Please let me know if all the following people should have access to the power curves.  Hopefully this should resolve any outstanding issues with the power information.
+Dave
 
-frank prejean - risk manger
-matthew condon - risk analyst
-jay yu - risk analyst
-jay cho - risk analyst
-jay vandenberg - risk analyst
-chad pennix - coal trader
-john massey - coal trader
-kevin mcgowan - vp coal trading
+In response to your e mail, this is meant to update you on the status of the 
+search for potential coal fired generation sites.
 
-Rika,
+We have used the following criteria to screen potential sites east of the 
+Mississippi including the following:
 
-The following list of people have requested permissions to view our Power Forward curves.
-
-Please forward this email as your approval to our DBA, Andy Jahnke,  (email: john.jahnke@enron.com <mailto:john.jahnke@enron.com> ) and he will take care of granting the necessary permissions.
-
-Permissions needed:
-Database:  tdsprod
-Schema:  pds
-Tables (Read only permissions)
-	Power_forward_prices
-	Regions
+ Underutilized existing coal fired generation (15 sites)
+ Existing coal fired generation that is on cold stand by (12 sites)
+ Coal units that have been retired (20 sites)
+ Coal fired units that at one time had planned coal unit additions that were 
+delayed or cancelled (11 sites)
+ Undeveloped sites that had planned to build coal units (13 sites)
+ Undeveloped sites that had planned to build nuclear units (5 sites)

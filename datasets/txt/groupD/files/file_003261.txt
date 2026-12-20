@@ -1,81 +1,75 @@
-Yes.  This would be a helpful "insert" in the negotiations manual.  I always 
-worry that we receive explanations about a variety of issues and we don't 
-keep a written record of the advice received.  SS
+>
+>
 
-Carol St Clair
-10/20/99 11:07 AM
-I have spoken with Daivd Mitchell about the issue that I raised in my e-mail 
-yesterday regarding which law would govern the "perfection" of our interest 
-Peter, 
-As I mentioned to you yesterday, with respect to LC's that are issued for our 
-benefit, there could be a circumstance where we would draw and hold the cash 
-as collateral.  In that circumstance, I think we need some guidnace from you 
-and Stikeman as to what we should be doing to perfect our interest in such 
-cash.  I would be interested in knowing whether in a bankruptcy context 
-involving a Canadian counterparty, whether the court would hold that such 
-cash proceeds are property of the estate.
+05/30/2000 04:02 PM
+Sharon Tanner@ENRON
+Sharon Tanner@ENRON
+Sharon Tanner@ENRON
+05/30/2000 04:02 PM
+05/30/2000 04:02 PM
+fyi...
+Thanks.
+GPG DSS
+05/08/2000 11:06 AM
+To All DSS Users,
 
-Let me know what you think.  My assistant is trying to set up a call with 
-you, me and Shari to go through the other Canadian law issues that I raised 
-in my e-mail to you yesterday.
+Currently there is no mechanism for changing your password on DSS.  
 
-Carol
+On May 15, 2000, we will be putting a new procedure into effect that will 
+function similarly to the LAN change password procedure.  Passwords for DSS 
+users will begin to expire in early June, and every 60 days thereafter.  You 
+will be receiving 5 Password Expiration e-mails as the deadline approaches.  
+Each of these messages will notify you that your DSS password will expire in 
+the specified time interval.
 
-Dale:  can you have someone review the transaction terms.  I'm not sure that 
-this is a swaption.  I'll also take a look.  I do not have a voice yet but I 
-am in the office.  Sara
-Sara,
+These e-mails will be sent as follows:
+E-mail  #1 - 2 weeks before expiration date
+ #2 - 1 week before expiration date
+ #3 - 2 days before expiration date
+ #4 - 1 day before expiration date
+ #5 - The day the password expires
 
-When can we get a revised draft (credit issue outstanding) for the spark 
-spread confirmation; should not take very long to revise the terms and 
-conditions.
+We now have a new module that will allow you to change your password.  When 
+this module is executed, a window will display which will prompt you for your 
+current password, New password, and repeat New password.  There are certain 
+criteria that the new password must meet for it to successfully change.  
+Follow the instructions on this window to choose a new password.  You may run 
+this module anytime, but once you change your password, the module must be 
+closed before it can be run again.
 
-Brad and Chris will be in San Francisco meeting with the developers and GE 
-tomorrow.  I ran into Randy and he suggested we should meet with him early 
-next week to discuss the current deal structure.  I think we should be able 
-to resolve the credit issue and any other remaining issues with this document 
-at that time (if any remain) and we will want to send this document out 
-immeadiately thereafter.  Therefore, I suggest that we should clean up the 
-general terms and conditions in preparation of this so that we are in a 
-position to send this document out ASAP once any remaining issues are 
-resolved.
+Please Detach (double-click) the following module and save it in the location 
+that you normally save your DSS modules/databases.  This may be on your hard 
+(C:) drive or personal (H:) drive.  As long as you remember where it is, it 
+really doesn't matter where you save it.  When the time comes, Execute 
+(double-click) the module to change your DSS password.
 
-Many thanks for your cooperation in this matter.
+If you have any questions or problems, please call the DSS HelpDesk at 
+x31555, option 6 OR Lotus Notes e-mail at GPG DSS.
 
-Sorry, I did not realize you were awaiting a response from me on this.
+Thank you.
 
-Our deal is with the subsidiary, not the parent.  So the name of the 
-counterparty should be Catalytica Combustion Systems, Inc., (CCSI) not 
-Catalytica.
+   
+Rebecca Sanchez
+05/17/2000 09:42 AM
+There now can you leave me alone so I can get some work done!!!!!
 
-Regarding the credit issue (Annex B; Credit and other special provisions), I 
-can't see how we are exposed to credit risk; we will not sign the XONON 
-Implementation Agreement with GE until we have received the $9.9 million 
-payment from CCSI.  If CCSI does not agree to return the spark spread 
-confirmation upon our request, as defined per the agreement, then CCSI is in 
-default of the agreement and the spark spread confirmation becomes worthless.
+Claudette Montgomery 281-580-2156 2111 Union Mill Rd     Houston, TX 77067
 
-My main concern is with the general terms and conditions of the spark spread 
-confirmation because I know there are some errors in there that need to be 
-corrected:
+Ethel Ford
 
-There are three prices for the Gas Daily index referenced - low, high and 
-mid.  We need to define which curve we want to reference.
-We need to change the name from Catalytica to Catalytica Combustion Systems, 
-Inc.
-Also, if Lucy can review the document for any other errors that would be a 
-good idea.
+Elaine King
 
-I was looking to get these items corrected in anticipation of sending to CCSI 
-sometime around the end of next week.
+Joe Stewart
 
-Please feel to contact me with any other questions.
+Joseph Davis
 
-Sara Shackleton
-10/11/99 05:23 PM
-We are trying to revise the draft transaction confirmation per Sean's e-mail 
-of date.  The original confirm was prepared for "Catalytica, Inc." and the 
-credit included an additional event of default (cross-default) with 
-thresholds of $10 million for Catalytica and $50 million for Enron North 
-America.  Sean has requested that "Catalytica, Inc." be REPLACED with the sub 
-"Catalytica Combustion Systems".  Should the credit remain the same?
+Thomas Wallace
+
+ - Fartmachine.exe
+
+I will be out of the office on vacation Monday and Tuesday of next week 3/27 
+& 3/28.
+
+http://www.bogbeast.com/earl/index.html
+
+deb.shanks@worldnet.att.net

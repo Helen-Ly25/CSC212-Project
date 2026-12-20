@@ -1,76 +1,74 @@
-Per last week's call, I am circulating updated FERC staff talking points to the entire Western Wholesale group.  This version of the talking points incorporates comments from Steffes, Walton, and Perrino.
+Guido and Emilio 
 
-Phillip Allen: people on the call were wondering if there are any informal messages the West gas desk would like to relay to FERC staff. Notes, however, that ex parte contacts such as these generally must avoid issues that are being currently litigated by the FERC.
+Enron Offtake Agreement
 
- << File: FERC Western Message Points 062301.doc >> 
+Section 2
+Should this agreement start at commercial hand over of the plant under the 
+EPC agreement.  Benefit here is LDs under the EPC for late delivery go to 
+project company and project company has no obligation to lng buyers.  In 
+addition it preserves your 20 year offtake which should still match your GSA.
 
-<Embedded Picture (Device Independent Bitmap)>
+ The agreement should start at commercial hand over of the plant as you say. 
+The draft as it is now has only outer limits as to when that should happen 
+(that being the earlier of 40 months after Financial  Close or NTP or Dec 31 
+2004). We will add to this list "the earlier of" something like: "the date on 
+which the plant has produced LNG at at least 90% of its capacity for a period 
+of 10 consecutive days". We suggest putting something like this as opposed to 
+"commercial hand over" because this is in the plant's/contractor's control 
+and they could, for example, on purpose not meet a noise level requirement 
+for 4 months  for example and delay commencement of the offtake contract 
+while the project sells LNG at higher prices than in the term sheets.
 
-Would we have interest in any storage capacity in the proposed facility?
+With regards to the EPC LDs we agree that they should go only to the project 
+but we, as offtakers, can not wait for ever for the project to be completed 
+with out receiving gas or damages for something that is somehow (directly or 
+indirectly) under the project's control. We have 4 months limits to how much 
+the project can be delayed on top of all the conservatism that EECC (or 
+another EPC Contractor) already built in.  
 
-Phillip:
-I believe this is a facility that the West Desk may be interested in. 
-	Thanks,  Jim
+Section 6
+I would like to see some language in this section describing the pricing 
+formula associated with expansions.  Structure could be set as in this 
+contract where Pg is to reflect GSA costs and where the combined value of 
+Pcpi and Pa should be derived to provide an equity return to the sponsors of 
+18%.
 
-Jim, 
+ We agree that would be better, but we included this section knowing that is 
+something that is going to be a very difficult sell with PDVSA, because they 
+don't want us to sell down and then keep "controlling" new  LNG businesses in 
+Jose. They will oppose this clause as they violently opposed the limited 
+exclusivity at Jose that we managed to include in the GSA. We think that 
+adding a restriction to the asset's returns now in the draft will make it 
+very tough to sell to PDVSA the entire Clause. Thus, jeopardizing our chance 
+to control the output of future plants or expansions. We never intended to 
+use these off-take agreements as a vehicle to control future LNG volumes. 
+Nevertheless, we felt it was a good chance for us to start getting partial 
+control of the output. Pushing it too much will back fire and PDVSA will 
+clearly realize what our intent is.
 
-Following up on the message I left you, I thought I'd send you some of the basic information on the Crossroads project to see if you have any interest in that area:
+Section 7
+Where is the bonus calculation?  We did not include it now on purpose. We 
+will include it when ever they "remind" us to do so. We want to have another 
+fight about the bonus.
+Where is the min price? The minimum price is in. We say that one of the  
+terms in the price is Pg x En where En is never less than one
+I thought you guys were going to trade out CPI for a fixed number? We are 
+going to try to do it, but that is first a GSA issue, and we don't want to 
+put it here as something firm before we change it in the GSA. We precisely 
+bracketed the CPI percentage in the formula because of our thought that we 
+want to make it zero  
+Have you decided that a WTI index percentage does not help the economics? No, 
+we don't have the definitive answer from structuring yet, but our guess and 
+based on our meeting with RAC the other day, in which they told us about the 
+mess created by an oil escalation in Cuiba (Brazil power plant), we are 
+pretty much convinced that oil escalation without oil based LNG sales is not 
+convenient. But since we don't have a definitive answer yet we still included 
+oil as a possible escalator with a zero weighting (that should have been 
+bracketed in the term-sheet, though, and it will).  
 
-The facility will be a high flexibility, bedded salt cavern
-Initial startup is expected in summer 2002 with 2 bcf working gas, eventual rampup to 3 bcf 
-75 MMCF/D injection (at 2 bcf working)
-200 MMCF/D withdrawal (at 2 bcf working)
-Located near Brush, Colorado, in Morgan County.
-Located at far east end of PSCo system, 7 miles from CIG and 10 miles from Kinder Morgan
-
-This is all the information I have at the moment, in addition to some maps which you are welcomed to look at.  Garry Wilson and I will be meeting with the developer in Denver on Monday, but he'd like to see if we have interest sooner than that.  I apologize for the last-minute nature of the request, but we were just hoping for an initial gauge of your interest.  
-
-Do you have any use for this capacity?  If so, at what price?  What would your timing requirements be?  Would you have any other conditions that would increase interest in this capacity?
-
-Thanks for your attention.  Please feel free to call me if you have any questions, I'll try following up with you tomorrow if you ahve any free time.  Thanks!
-
-Eva Rainer
-Storage Products Group
-713-853-9679
-
- 
-
-Improving the PRC process.  Customizing it more for the trading group.  Figure out some creative ways to compare trading performance.  Add profitability and consistency other other trading measures.  Also incorporate a system of handicapping performance of traders in different markets.  
-
-Very smart. I meant improve in her perfromance, understanding of Enron, the gas trading business, etc.,
-
-the hr needs of the gas trading floor
-
-Thanks. Appreciate feedback. If she had to work on one thing what would it be?
-
-David
-
-David,
-
-This note is to give you my feedback on Jeanie Slone.  
-
-She has been extremely helpful with all personnel issues during the last six months.  Without exception she has satisfied any request I have made of her.  She has done an excellent job dealing with performance reviews (both good and bad), salary, and title issues.  
-
-Phillip
-
-Ina,
-
-Can you get a conference room on 32 for this meeting on Wednesday and let Becky Cantrell know.
-
-thank you
-Works for us.  I've scheduled 47C1 at 10:30.  If you'd rather get a conference room on 32, just let me know.
-
-Thanks.
-
-Becky,
-
-How about Wednesday morning at 10:30 am?
-
-Phillip
-
-Phillip -- Would you have some time Wednesday afternoon to meet with Leslie Lawner and me (and Donna Fulton in the D.C. office by phone) to discuss what we could be doing for you at FERC in the next few months?
-
- 
-James D Steffes@ENRON
-06/24/2001 09:56 AM
-Following up on Alan's comment to Phillip --
+Section 10
+you have incorporated the GSA default rate for late payment as opposed to the 
+Equilibrium rate.  Is this your intent to have a mismatch?
+ Yes, we did it on purpose because this will apply also to PDVSA as 
+off-taker, and they have a record of paying late so we want them to suffer if 
+they do.

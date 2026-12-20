@@ -1,74 +1,77 @@
-Won't be able to make it.  Sorry.
+Thanks - David
+David O'Dell
+05/30/2000 07:26 AM
 
-Are you going to join us for lunch?
+Michelle,
 
-Stan called back and explained.    We need to do 100% and begin to look at dollars that could be saved.    This is an estimating process to figure out if we can effectively reduce our spending and by how much and then what portion of that benefits Enron.
+This is the second of 2 messages we are looking for your input on, can you 
+advise when can we anticipate a response to Diane's questions?  At this point 
+it is too late to make configuration changes for the 7/1 go-live but we 
+wanted to get your feedback so that if we are not in compliance we can get 
+the corrections on the schedule for post 7/1. 
 
-Should I bring you something back?  Have you heard from Stan on the O and M?
+Your assistance, as always,  is greatly appreciated.
 
-FYI
+Thanks - David
 
-MESSAGE FROM GREG PORTER
+Diane Taylor
+05/09/2000 08:10 AM
+Michelle,
 
-________________________________________________
-As you know, Transwestern filed a complaint against Southern California Gas Company (SoCalGas) at the Federal Energy Regulatory Commission on September 28, 2001.  The complaint asked FERC to find SoCalGas' refusal to pay the tariff commodity rate constitutes a violation of Transwestern's tariff and the 1995 Global Settlement.  SoCalGas filed an Answer on October 18, 2001.  In summary, SoCalGas' Answer stated:
+Here is another question we need resolved as well. 
 
-1.	SoCalGas did not affirmatively agree to pay the stated tariff rate during the Global Settlement.  
+Thanks for your assistance,
+Diane
+Diane Taylor
+04/24/2000 04:29 PM
+Michelle  - Can you review the following examples as well?  USO means 
+unscheduled overtime, UPG means upgrade and the UO1 means Upgrade Overtime.
+If I should be forwarding these to someone else, please let me know.
 
-2.	The commodity charge SoCal has been paying is consistent with the course of performance/conduct prior to, and after, the Global Settlement.  
+Thanks,
+Diane
 
-3.	Since the Global Settlement has been in effect, SoCalGas has relied on the commodity/usage charges that Transwestern has billed.    
+Diane Taylor
+04/20/2000 06:00 PM
+See answers below in blue.  Shawn - can you please review as well.  The first 
+example is a tough one.
 
-4.	SoCalGas claims they had been paying the appropriate rate and that Transwestern failed to include the correct rate in its tariff; such omission has created ambiguity and any ambiguity should be construed against the drafter of the tariff, Transwestern.
+Ken Mueller
+04/11/2000 10:31 AM
 
-5.	If the Commission disagrees with SoCalGas and declines to reject the complaint outright, any retroactive billing adjustment should be limited to a six-month period.
+Diane,
 
-6.	SoCalGas admits that a retroactive billing adjustment for the escalation factor for six months is reasonable and an escalation factor going forward for the remaining term of its Contract No. 8255 is appropriate.
+Regarding Example 2 below - The employee's time sheet from ETA in question 
+was Christopher Tracy for Period 1-16 thru 1-31.
 
-In addition to the foregoing statements, SoCalGas provided that it, like Transwestern, was interested in resolving this matter through ADR.  Accordingly, we will be coordinating with SoCalGas and FERC's ADR group to explore possible ADR procedures.
+Thanks, 
 
-We will advise as new developments warrant.  In the meantime, should you have any questions regarding this matter please do not hesitate to contact me at (402) 398-7406 or Maria Pavlou at (402) 398-7097.
+Ken
+Jarrod Haughn
+04/11/2000 10:00 AM
+Diane,
 
-Mary Kay, Ray and Rob:  Can you 3 help her out on 1 & 2?
-Tracy:   Please handle 3.
+I.  We need help with the following:
 
-We have some investors who are interested in knowing more about the pipes.  Can you please tell me who can anwser/confirm the following:
+1) Employee works night shift  (12 SH2)
+     Same employee is on an upgrade (12 UPG)
+     Same employee works overtime
 
-1.  Per the latest rate cases the nominal ROE's and related capital structures are as follows:
+What would the overtime entry look like, and what would be the rate 
+computation for the above employee?  
 
-	ROE				12.89%	12.18%	13.49%
-	Equity Ratio(equity to debt)	60%	60%	42%
+Assumptions:
 
-2. Is rate base calculated on equity or assets?
+A Rate $3949.57 $22.79/hour
+B Rate $4234.00 $24.43/hour
+SH2   $1/hr
+UO1 $350  $   5.40/hour (I am assuming a 88 hour period)
+UPG $350  $   2.19/hour (I am assuming a 88 hour period)
 
-3. What was the percentage of capacity for each of the pipes for the first nine months of this year?
+  W F S S
 
-It would be very helpful if you or someone could respond this afternoon. 
-
-Thanks!
-
-_________________________
-Gay Mayeux
-Vice President, Investor Relations
-Enron Corp.
-1400 Smith Street, EB 4931a
-Houston, Texas 77002
-
-Phone:  713-853-9905
-Cell:      713-416-8821
-Fax:      713-646-3002
-email:    gay.mayeux@enron.com
-
-No, but thank you foroffering
-
-If you need me I'm in the cafeteria for 5 minutes
-
-Are you aware of this?
-
-Stan's meeting with Phil's group is at 2:00 today in 2AC12 - Forum.
-
-Is this a place that is big enough to handle some extras?
-
-Stan's meeting with Phil's group is at 2:00 today in 2AC12 - Forum.
-
-I was actually thinking only about the people in Morris's Brassfield's crew?  But he should now about already, as he supports Phil.
+REG   12 12 12
+SH2  N N N N
+UPG  12 12 12 12 
+USO  12
+UO1  12

@@ -1,75 +1,74 @@
-Save in H:\Kobra\workspace
+"So long as the utility is providing this option, real competitive markets
+won't work," said Arlene Juracek, ComEd's vice president for regulatory and
+strategic services. "Some suppliers have taken the easy way out by telling
+their customers to sign up for the plan."
 
-   
+Terry Harvill, an ICC member, agreed. "There was an unintended problem ...
+rather than alternative suppliers coming into Illinois with diverse sources
+of energy, essentially you have them just taking power from ComEd and
+reselling it to customers," Harvill said.
 
-Paul, 
+Specifically, ComEd proposes to limit the Power Purchase Option to
+non-residential customers paying competitive transition charges, effective
+June 2002. The transition charges cover costs incurred by the utility prior
+to deregulation.
 
-Here is the information that should be found at the end of the Services file: 
-C:\WINNT\System32\Drivers\ETC\Services
+"I think it's a step in the right direction, but the details remain to be
+worked out," Harvill said. He noted that companies still would have the
+option to fall back on ComEd's traditional regulated plan.
 
-Add the data after the last line it should look like this: 
+But Marty Cohen, executive director of the Citizens Utility Board, was
+skeptical.
 
-knetd            2053/tcp                           #Kerberos de-multiplexor
-man              9535/tcp                           #Remote Man Server  (Add data after this line)
-#Reuters Kobra 3.5.1 license server entry
-els_port	2100/tcp
-els_port	2100/udp
-ntdbu1	2400/tcp
-# End of Reuters 3.5.1
+"There are certain inherent conflicts in the way that Edison sees the world
+because they are a subsidiary of a much larger company--Exelon--which is, in
+fact, the largest producer and seller of electricity in this market," Cohen
+said.
 
-Sonya L. Johnson
-Enron Networks 
-Market Data Analyst/IT
-(713) 345-4540
-sonya.johnson@enron.com
+"So you have ComEd on the one hand being the largest buyer of electricity,
+and you have Exelon, its parent company, being the largest seller of
+electricity. This proposal doesn't address that issue."
 
-Please find the data as per our conversation yesterday.
+David I. Fein
+Piper Marbury Rudnick & Wolfe
+203 North LaSalle Street
+Suite 1500
+Chicago, Illinois  60601
+phone:  312-368-3462
+fax:  312-630-7418
+e-mail:  david.fein@piperrudnick.com
 
- 
+For more information about Piper Marbury Rudnick & Wolfe, please visit us at
+http://www.piperrudnick.com
 
-											
-Sanjeev K Khanna				Email: 	Sanjeev.Khanna@enron.com
-Director						Tel: 	(713) 853-3849
-Enron Global Markets				Cell: 	(713) 594-1832
-1400 Smith Street, Suite 3004F			Pager: 	(877) 497-1217
-Houston TX 77002					Fax: 	(713) 646-3220
-											
+thanks
 
-_
+I have not seen the assessment -- but let me reach out to our team and get back with you.
 
-Date:          September 27, 2001
+Evan
 
-		
+Vicki & Evan --
 
-Stewart, per your voice mail of September 25, attached is a chart
-showing the approximate shutdown or curtailment dates for each of the
-Northwest aluminum DSI's.
+Please see the e-mail trail below.  The PAPUC has assessed EES $147,000 for its costs.  We intend to protest.  Do you have any idea of who this bill would go to?
 
-Attachment
+Jim
 
-Mike Junior will be doing EOL and curves.
+I will talk with Kevin on Tuesday (we have traded phone calls) and get this done.  I may need some help in identifying who in EES might have the assessment and fax it to Kevin.  I will keep you informed.
 
-Some South East Power infomation 
- 
-Industry notes on curtailments and closures
+Tom/Steve -- Janet Moore (the ENA attorney) is on vacation, so cannot handle.  I do not know if Enron has received the assessment, but in an abundance of caution, this objection probably needs to be filed on Tues. 9/4 (per Kevin Moody).  Please call me if one of you knows about this and can take care of it, otherwise I'll get it done on Tues.
 
-RandomLengths
-09/27/2001
+Jim --do you know who at EES may have gotten this.  MAIN THING IS THAT THE VERIFICATION NEEDS TO BE DONE--CURRENTLY IN TOM HOATSON'S NAME.  (Also, may need an RCR)
+Thanks.  Christi wk 713-853-7007   home 713-853-7007
 
-Plywood/OSB
+Christie, below is the message I sent to Tom. Attached are the objections. I'll call you Tuesday morning to see where things stand on this.
+____________________________________
 
-Advanced Wood Resources, Brownsville, Ore., will cease all operations as of November 20. "Severe competition from the lower-priced OSB, combined with challenging economic conditions and rising costs associated with increased environmental standards," were cited as reasons for the closure.
+Tom, the PaPUC has recently assessed gas marketers for the regulatory expenses for the PUC, the OCA and the OSBA. Enron Energy Services' assessment for all three is $147,277.
 
-Georgia-Pacific has announced plans to shut down nine plywood mills in the South for one week starting October 1 to replenish log supplies.
+Unless you tell us to the contrary, we assume that you want us to file objections to the assessments. Attached are objections that we have prepared. Can you please fax us a copy of the assessment notice Enron received? We believe the assesments may have been received around 8/19-8/21.
 
-Hunt Forest Products will shut down its plywood mill in Natalbany, La., for one week starting October 1 due to tight log supplies.
+Objections must be filed within fifteen (15) days of receipt of the assessment notice.  The 15-day objection period begins on the date the certified mail return receipt is signed.  If the 15th day falls on a weekend or a legal holiday, the last date for filing is extended to the next business day.
 
-LP has announced market-related downtime at most of its U.S. and Canadian OSB mills. Most of the mills will be down a minimum of one week, starting October 8. Plants in Sagola, Mich., and Jasper, Texas, will be down the week of October 1. Hayward, Wis., will be down the week of October 15. Carthage, Texas, will be down the week of September 24. And Silsbee, Texas, will be down the week of October 8 and for four to six weeks thereafter for a press rebuild.
+The statutes require the assessments to be paid within 30 days of receipt, even though objections are filed.  The payments must be made "under protest" in order to be refunded under the statutory procedure, which we believe is inadequate.
 
-Willamette Industries' plywood mill in Dodson, La., will shut down the week of September 24 for scheduled maintenance.
-
-LUMBER
-
-Harwood Products, Branscomb, Calif., has cut production by 20% due to market conditions
-
-Weyerhaeuser will close its three Cedar sawmills in British Columbia for an indefinite duration beginning next week. Market conditions were cited.
+We are attempting to avoid the payment obligation thru a preliminary injunction request in Commonwealth Court, but we have no assurance that the court will act before the 30th day for payment.  If not, the assessment must be paid under protest.  If necessary, we will provide a cover letter for the protest payment to the PUC.

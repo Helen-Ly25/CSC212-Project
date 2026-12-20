@@ -1,77 +1,75 @@
-Bummer.
+Bradley Diebner
+	08/09/2000 05:14 PM
+		 
+The EOL approvals for 08/09/00 are attached below.
 
-Chris Germany
-11/28/2000 10:44 AM
-Unofficially, according to Transco, NYPA has 4 receipt points on their FT-NT 
-contract.  Transco gave me the receipt volumes in MCF's and I used a 1.035 
-Btu factor.  I can't 
+Thanks,
+Brad
 
-Point  Volume MCF  dts 
-Henry  12,336   12,768
-Mamou  7,849   8,124
-Carthage 4,934   5,107
-Ada  7,401   7,660  (at the east end on the north LA lateral leg in TGT Zone 
-1) 
+In the future, if we have a city or a county come through, we need to 
+identify the state they are located in as part of the counterparty name.  The 
+City of Huntsville is an example where I took it to be the the City of 
+Huntsville, TX, and, per my conversation with Tom today, it appears they are 
+the City of Huntsville, AL.  This isn't going to be a problem with my 
+financial approval, since I shut down all cities for financial unless we have 
+a master in place, but it might be a problem for power.  The same would apply 
+to counties.
 
-   Total  33,659
+So, if we get cities and counties in, let's try and make the state part of 
+the counterparty name.
 
-My numbers must be off a little somewhere because NYPA's MDQ is 30,840 dts, 
-grossed up for fuel of 7.62%, the receipt volume is 33,384 dts.  To my 
-knowledge, we have never used ADA (which I know nothing about) or Carthage.
+ Leslie, do you have any problem w/Huntsville, let me know?
 
-Currently we are giving NYPA half their volume at Mamou (off TGT) and half at 
-Henry.  At the very least we should be able to switch these volumes around to 
-better suit our needs.
+	Leslie Hansen
+	08/10/2000 12:08 PM
+		
+My response does not change -- City of Huntsville, AL is not approved to 
+trade US power.
 
-Please note, I have not mentioned any of this to Stacey at NYPA.  The only 
-information Stacey was able to provide was her delivered MDQ and her grossed 
-up receipt volume.  She relies on us to tell her how much gas she is getting 
-at each point.
+LEslie
 
-Hey Buddy, would you change my email address to Chris.Germany@enron.com
-please.
+	Tana Jones
+	08/10/2000 11:43 AM
+		 
+In the future, if we have a city or a county come through, we need to 
+identify the state they are located in as part of the counterparty name.  The 
+City of Huntsville is an example where I took it to be the the City of 
+Huntsville, TX, and, per my conversation with Tom today, it appears they are 
+the City of Huntsville, AL.  This isn't going to be a problem with my 
+financial approval, since I shut down all cities for financial unless we have 
+a master in place, but it might be a problem for power.  The same would apply 
+to counties.
 
-Thanks
+So, if we get cities and counties in, let's try and make the state part of 
+the counterparty name.
 
-Hey Doug, could you change my email address in your system to 
-Chris.Germany@enron.com
+ Leslie, do you have any problem w/Huntsville, let me know?
 
-thanks
-We are one @enron.com!
+Attached is the referenced list.  Please see the change for power on 
+Turlock.  I will be out of the office Friday and Monday.
 
-Please be aware of the following senders were automatically notified to (a). 
-stop sending internet mail to your @ect.enron.com address and to (b). send 
-future internet communications to Chris.Germany@enron.com :
+Just a followup, Stephanie needs full access ASAP.  Can you let her know when 
+her access is granted.  Thanks!
 
-dkinney@columbiaenergygroup.com, SykesD@NATFUEL.COM
+We have received the executed Letter Agreement dated July 27, 2000 amending 
+the Electronic Trading Agreement with the referenced counterparty.  Copies 
+will be distributed.
 
-REMINDER :
-Your @ect.enron.com address should not be used any longer and will be 
-deactivated soon.  So please make sure these contacts switch to your new 
-@enron.com address.  If you have subscribed to mailing lists, please make 
-sure to update your addresses there as well.
-AND
-Your shortname@enron.com address (i.e. jsmith@enron.com) will continue to 
-work, even though your formal address is longname@enron.com (i.e. 
-john.smith@enron.com)
+	Bradley Diebner
+	08/10/2000 04:32 PM
+		 
+The EOL approvals for 08/10/00 are attached below.
 
-Please do not reply to this message as it was automatically generated.
+Thanks,
+Brad
 
-I had this filed in the wrong spot.  These are John's citygate production 
-deals.
+I have redone the attached list to open up Equitable for everything but 
+physical power.
 
-	
-	
+	Bradley Diebner
+	08/14/2000 05:27 PM
+		 
+The EOL approvals for 08/14/00 are attached below.
 
-I sold another 30,000 for the balance of the month starting tomorrow to CES 
-(Aristech) at CGLF/Mainline (deal 221731) .
-Chris Germany
-03/03/2000 10:02 AM
-I sold 30,000 for the balance of the month starting tomorrow to CES 
-(Aristech) at CGLF/Mainline (deal 210987).
-
-Who schedules this gas?
-
-The Egan storage contract expires on August 31,200.  This is an evergreen 
-contract which will automatically renew for 12 months unless either party 
-gives 90 day written notice to end the contract.
+Regards,
+bd

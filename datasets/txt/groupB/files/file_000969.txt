@@ -1,74 +1,70 @@
-Thanks, and hope all is well with you.
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-Limor
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-Enron Global Markets
-520 Madison Avenue
-New York, NY 10022
-Tel: 212.715.5283
-Fax: 212.715.5608
-E-Mail: Limor.Nissan@Enron.com
+Regards,
+Tim
 
-I have lost track of this. Is there an actual matter? Who is handling?
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
-Works for me.
+Thanks,
+-John Anderson
 
-Deb -- Unless you or Mark Haedicke advise otherwise, Becky Stephens will process SOP for Ste. Aurelie Timberlands as she does for other companies in the Enron Wholesale Group, i.e. Service Recipient -- Richard Sanders; Copy Recipient -- Linda Guinn; ELU Contact -- Bonnie White.
+For Monday -
 
-Kate -- Please confirm with Becky when the change of agent has been effected.
+STNW is 35 mw short off peak @ Mid-Columbia. 
 
-Deb and Kate -- During the interim, I understand that service will be handled by the current agent and notice of service will be issued by that agent to whomever Deb has designated. If that is to be Becky during this transition, Deb will need to so instruct the current agent with a copy of the instructions to Becky.
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
 
-Thanks.
-
-Thanks Deb.  We'll proceed to prepare change of agent forms.  Will you also be able to provide information on officer or director slates?  At present we have no info. at all so we will not be able to get a signature(s) on the forms.
-
-Please advise whether minute books, seals, stock certs., etc. will continue to be maintained by Canadian counsel in Quebec.
-
-Which are the "documents" referred to in your message below?
-
-Thanks for your help.  It's much appreciated.
-
-Best regards
+Thanks,
 Kate
 
-Kate B. Cole
-Director, Corporate Services
-Enron Corp.
-Tel: (713) 853-1624
-Fax: (713) 646-8007
-Email: kate.cole@enron.com
+ 
+ 
 
-Kate, I think it will be ok to change the registered agent on Ste. Aurelie Timberlands and as soon as I receive documents I will forward to you.  I left another voice mail yesterday for the asst. secty, Pat Riggy.  I will also call again tomorrow.  Thanks, Deb
+ 
 
-Deb Korkmas
-EWS Legal Dept.
-1400 Smith Street, Room 3834A
-Houston, TX  77002
-Phone:  713-853-5448
-Fax:  713-646-3393
+Hey..
 
-Good news. 
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
 
-A slight clarification: SOP is currently made on an individual: John J. Flaherty, 443 Congress St., P.O.Box 11410, Portland, ME 04104-7410.  Mr. J.M.Gagne' of Fasken Martineau Dumoulin, a law firm in Quebec, handles the corporate records but not SOP.  KC
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
 
-Kate B. Cole
-Director, Corporate Services
-Enron Corp.
-Tel: (713) 853-1624
-Fax: (713) 646-8007
-Email: kate.cole@enron.com
+Could you please make sure to charge EES with the congestion charges and not RT.
 
-I understand that you have expressed a preference that service of process upon this recently acquired domestic company be received by Canadian counsel. This is contrary to the procedure that we implemented a couple of years ago, whereby a corporate agent has been assigned as agent for service of process relative to all domestic entities affiliated with Enron Corp. in all states. Currently, that agent is NRAI. 
+Thanks.
+Geir
 
-There are two exceptions -- PGE and Limbach. Both of these companies requested and were granted exceptions to the SOP procedure for specific business needs. 
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
 
-Please provide me the basis for the requested exception as to the captioned company. Of course, we will make every effort to accommodate the specific business needs of this company. Also, please advise whether you or someone on your behalf has determined that the laws in each state in which the company is incorporated and does business permits SOP on a foreign individual.
+GEIR
 
-Thanks.   
+Three things to be aware of for MONDAY:
 
-   
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
 
-Please check with John on a later date. By copy of this e-mail, I will ask Stephanie to get alternate dates from you, John,Me, and Jim McCartney and to take the lead on the scheduling. If no other date works, we will go the week of the 16th.
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
 
-Also- I need you to give dates to Stephanie for the meeting w/me and Mark re your travel schedule.She will take the lead on this one also.
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

@@ -1,74 +1,74 @@
-D.  Country Specific Issues
+Cheryl 
 
-(i)  Canada - There is a substantial risk that the product will constitute 
-insurance business, constituting an offence and rendering contracts in the 
-product unenforceable against our counterparties.  We should try to resolve 
-this issue with the Canadian authorities before launching the product in 
-Canada.  Timeframe for clearance is highly uncertain since it is not clear 
-which Canadian authority would take jurisdiction of the matter.
+Sara.Shackleton@enron.com wrote: 
 
-(ii)  Germany -  Again the issue is insurance.  The risk is higher than in 
-Canada and so Germany should be excluded initially.
+> Cheryl: 
+> 
+> We'll email the draft ISDA Schedule and CSA to you and Chuck.? Please email 
+> me back with address, phone, email, etc. information as to how you would 
+> like the drafts sent.? Thanks. 
+> 
+> Sara Shackleton 
+The information in this Internet email is confidential and may be legally 
+privileged. It is intended solely for the addressee. Access to this Internet 
+email by anyone else is unauthorized.
 
-(iii)  Norway - There is a material risk that the credit product could be 
-regarded as gaming in Norway, in which case trades would be void and 
-unenforceable.  The normal way to mitigate this risk in Norway is by using a 
-"substantial professional effort" to satisfy ourselves that a trade is being 
-entered into for valid commercial purposes (normally hedging) by our 
-counterparty. Clearly, it will not be possible to take such steps on a trade 
-by trade basis in the context of EnronOnline.  At a minimum, we should 
-therefore ensure at the outset of the online trading relationship in this 
-product with each Norwegian counterparty that there is a commercial logic 
-behind its trading this product type.
+?If you are not the intended recipient, any disclosure, copying, distribution 
+or any action taken or omitted to be taken in reliance on it, is prohibited? 
+and may be unlawful. When addressed to our clients any opinions or advice 
+contained in this Internet email are subject to the terms and conditions 
+expressed in any applicable governing ING Barings' terms of business or 
+client engagement letter.
 
-(iv)  Switzerland -  If the credit product is the main purpose of our trading 
-relationship with a counterparty, we should check with the Swiss supervisory 
-authority whether the product constitutes insurance (the position being 
-unclear).  If a trade is insurance, it can be terminated by the counterparty 
-(which is obviously of greater concern if Enron is the Buyer) and an offence 
-will be committed since Enron is not authorised as a Swiss insurer.  However, 
-I understand that the initial group of counterparties will be existing 
-business relationships, in which case we can parallel path this issue.
+AFAC and Marcelo:  Thank you for the message.  We would suggest Tuesday, 
+November 30 at Enron's offices.  Is 9 am convenient for you?  Please advise.  
+Regards.  Sara
 
-(v)  US (New York Law) 
+I would like to attend.
 
-(a) CFTC regulation - by structuring the product either as a swap or an 
-option (and meeting certain other conditions) we can rely on exemptions under 
-the US Commodities Exchange Act. 
+Sara Shackleton
 
-(b)  US securities laws - there is a small chance that the credit product 
-constitutes a "security" under US securities laws (please see attached 
-Executive Summary).  However, SEC regulations allow the public offering of 
-securities to "accredited investors" which will allow us to deal with 
-investors having at least US$5 million in assets.  Since most of our 
-counterparties will be fairly large, sophisticated players, this test should 
-not impede the business.
+Cheryl:
 
-(c)  Insider trading - US counsel have advised that the risk of insider 
-trading occurring as a result of the product being characterised as security 
-(see (b) above) is relatively remote.
+Can you please forward a copy of the ECI resolution(s) (or consent) which was 
+used to establish the Bear account and Securites Loan Agreement?  We need to 
+determine all products authorized for ECI trading.  Also, copies of Enron 
+Credit Limited authorizations would be useful.  Thanks for your help.
 
-Best regards
+Sara Shackleton
 
-Paul
+Yair:
 
-Just so you know what may be coming, I have spent roughly half of my time in 
-the office over the last six weeks negotiating these sorts of requests.  It 
-is very time consuming.  My comments below in red.
+It's a good thing you didn't try to get back to me!  Sorrry.
 
-Best of luck and feel free to call with any issues.
+Sara Shackleton
+	"Yaish, Yair (OGC)" <YYaish@exchange.ml.com>
+	04/12/2001 10:16 AM
+		 
+Sara, sorry i didn't get back to you yesterday, I was out sick.  I didn't 
+notice anything attached, did u send a subsequent e-mail?
 
-Mark
+Yair:
 
-Louise Kitchen
-01/17/2000 02:25 PM
-Please deal with this for me - but my initial thoughts are that we cannot 
-address the majority of these.
+Attached is my redline.  Call me so that we can discuss the remaining
+issues, including:
 
-Thanks
+(1)  Calculation Agent.  We believe that the existing dispute mechanism is
+adequate.
 
-David Forster
-01/14/2000 06:43 PM
-I'm running out of time - can you handle?
+(2)  Procedures for Entering into Transactions.  There is no procedure for
+dual confirms.  This is too confusing.
 
-Thanks,
+(3)  Transfer.  We cannot agree to your assignment provision as it is too
+subjective.
+
+The other changes were not substantive.
+
+Sara Shackleton
+                    "Yaish, Yair
+                    04/10/2001
+                    07:46 AM
+
+Sara, any thoughts on my comments ISDA I sent out last week?
+
+Sara, I have good news, I think we are very close to executing this baby.

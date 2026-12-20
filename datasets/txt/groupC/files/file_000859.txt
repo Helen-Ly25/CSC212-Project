@@ -1,75 +1,75 @@
-1)  Who is coordinating the look at headcount reductions for Gas and Power Logistics?  Together, those groups represent 25% of the 184 headcount.  Going in, I would asssume that they would take their proportionate share of reductions - should be 21 reductions.  We need to know who we should work with to coordinate this.  Need names and weekend contact numbers.
- 
-2)  What will the overall headcount be for Netco?  What we need to know is how many gas and power traders there will be and whether or not their anticipated business scope changes.  If commercial numbers don't change and the business scope doesn't change, a 45.6% reduction is probably out of the question.  
- 
-3)  Is the 100 number for Operations only a start-up number?  Could we anticipate adding staff as business ramps up, approval is obtained for physical gas business, etc.?  Or is the 100 number intended to be the total headcount for all of 2002?
- 
-4)  What are UBS' expectations for mid and back office?  What are the views from Legal and UBS on creating confirmations for EOL transactions?  There were some discussions with Leslie Reeves about not confirming certain types of transactions.  One firm, and I don't remember whether it was UBS or not, mentioned that we might not be the confirming agent on transactions, and that instead we would review third party paper prepared for confirmations.  That is a completely different activity than we normally engage in, and would make a difference in staffing - perhaps requiring more people!   We need to know those things from UBS to take a real stab at a revised number.  Should we just pool our knowledge from various discussions that have been had with UBS, or is there someone with UBS that we should be talking with this weekend to get there view of what is required?
- 
-5)  Does the internal RAC group go forward under a headcount reduction - i.e. will we be coordinating and providing information to them, or will UBS assume some of their functions?  This may impact our staffing needs.  What about consolidated risk reporting - will Stacey and Jeff simply transmit data to UBS, or Netco have to provide some consolidated risk reporting before sending info to UBS?
- 
-We may have more questions, but these are key now to get at a feasible number.  
- 
---Sally 
- 
+Gareth:  My comments are generally directed toward the Schedule to the ISDA 
+Master Agreement between the Trust and UBS.  Please note that UBS is aware of 
+the 12/9/97 master executed between Swiss Bank Corporation and ENA (as it was 
+attached to the original fax).  The confirms are pretty straightforward.
 
-Can you print attachment for me?  Thanks. 
-Sally,
+(1)  Is the Trust an eligible swap participant?
+(2)  The Schedule is missing some "standard" Enron type provisions (which 
+were in the Swiss Bank master).  These include:
+ limitation of liability
+ confidentiality
+ setoff  
+ isn't the Trust an Enron affiliate?  this could impact our approach.
+(3)  Enron does not agree to the ISDA standard jurisdiction language (which 
+is non-exclusive jurisdiction of the courts of NY state and the federal court 
+in Manhattan; waiver of all objections).  Enron's preference is arbitration.  
+With GC consent, we agree to other provisions (e.g., specifice courts, waiver 
+of jury trial, so specific court and no waiver of objections, etc.).  In the 
+Swiss Bank master, we agreed to NY law, neither party waived any objections 
+to venue/forum, and parties could sue anywhere.
+(4)  Is this master to be limited to this transaction only?  If the Trust 
+intends to use this agreement for future currency, rate, or other 
+transactions, we need to consider the impact of caving on our usual terms.  
+What eventually happens to the Trust?
 
-Here is the e-mail regarding "Points of Light".
+Also, Rod Nelson in credit is currently reviewing Enron exposure to UBS.
+Call if you need anything else.  Sara
 
-Jennifer
+I spoke with Kevin Zemp this morning and he will e-mail docs to me for 
+review.  I'll keep you posted.  Sara
 
-Wade Stubblefield
-05/24/2001 12:27 PM
- 
+Susan:  would you please contact this party to see if they have comments?  
+Jennifer says they are ready to sign.  We are having a guaranty problem and 
+that's why this party has come up.  Please let Souad know what the response 
+is.  Thanks.  Sara
 
-Sent by:	Jennifer Bryan
- 
-Wade Stubblefield
-05/11/2001 08:38 AM
-Jennifer,
+Marty:  I'll call you after lunch.  Thanks.  Sara
 
-Can you get with Shirley and Vlady and get this meeting scheduled for next week.
+	Marty_Oelmann@cargill.com
+	05/26/2000 11:39 AM
+		 
+     Sara,
+     I've been calling both your number and Kay Ellis' number and have not
+     gotten answers or voicemail recordings.  I would like to speak to you
+     to resolve the outstanding Set-off issue as soon as possible.  I will
+     be in the office for the rest of the day today but will be out next
+     Tuesday and Wednesday, returning Thursday, June 1st.  I hope we can
+     get together today.
 
-Vlady,  I am going to be in the Woodlands in some training Monday and Tuesday so perhaps we can do it later in the week.
+     I look forward to hearing from you and I will keep trying as well.
+     Regards,
+     Marty Oelmann
 
-W
+Jarrod:  It's attached. Insert the fallback and it sounds like we delete the 
+Credit etc.
 
-Wes and Wade,
+WHAT IS THIS ALL ABOUT?  HAVE YOU SPOKEN WITH THIS GUY?   Sara
+	Tim McKone@ENRON
+	05/26/2000 02:48 PM
+		 
+Hello my Esteemed Doctors,
 
-Rick Buy and the RAC/EES team have compiled a list of EES projects, the so-called "Points of Light" list. Its objectives are the following:
+I am in Rodney Malcolm's Commercial Transaction Group focusing on selling 
+energy outsourcing relationships to industrial consumers. 
+Based on the list of executed master agreements that was provided to us 
+recently, many of our targeted industrial customers have not signed our 
+master swap agreement. 
 
-	- articulate the progress of EES initiatives to the BOD
-	- ensure that important activities are not overlooked
-	- assign responsibilities to appropriate individuals
-	- monitor completion of projects against a set timetable
-
-I suggest that we revise this list to reflect reality better. Also, you could use this list as a management tool to ensure that in six months EES issues are properly addressed.
-
-I could meet with you and walk you through the "Points of Light" list.
-
-Vlady.
-
-<Embedded StdOleLink>
-<Embedded StdOleLink>
-<Embedded Picture (Metafile)>
-<Embedded Picture (Device Independent Bitmap)>
-
-The deadline has been extended by HR until Tuesday, so that many of us can work on these reviews over the weekend.  You should see more responses early next week.  --Sally 
-
-Everyone,
-
-This is to remind you that today is the last day to complete the PRC Reviews.  Fred has selected each one of you as his reviewer, and I will really appreciate your completing the reviews so we can provide him with meaningful feedback.
-
-Regards,
-Rahil
-3-3206
-
-Informational for me, or do you want me to attend?  If you don't want me to attend, would you like for me to review the presentation that you plan to give?  --Sally 
-
-We will come to your office on June 5th at 4 PM.
-
-We will give you some powerpoint on what we see happening in the industry, what it means for transaction counts, a little on how we process, what we have done for others, how it might work, etc.
-
-Thanks.
+In preparation for our transacting with these customers, would you send me as 
+soon as possible a copy of our Master Swap Agreement language, a copy of the 
+more intermediate "Omnibus" Short form Swap agreement, and a copy of the one 
+or two page confirmation agreement.  I will forward to my group so that they 
+can become more familiar with the language, and I will also accumulate the 
+industrial customers that we are closest to closing deals.  I will then 
+forward the names of those customers to you so that we can get these 
+documents to the customers in advance of the deals.

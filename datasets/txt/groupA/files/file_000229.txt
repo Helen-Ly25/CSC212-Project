@@ -1,85 +1,80 @@
-Steve is one of the best and the brightest I've worked with at Enron.  He is 
-extremely busy, working very hard to manage the portfolio of existing E & P 
-assets, as well as working on new deals.  I have worked with Steve enough to 
-know that he would never have intentionally failed to follow our procedures.  
-I think this incident was a mistake that will not be repeated.  I will remind 
-the ECR group at Monday's staff meeting that review by the legal department 
-is required before any agreements are signed.
+Attached is a preliminary draft of a filing for capacity options on 
+Transwestern.  The attachments include a filing letter, proposed tariff 
+language and a proposed form agreement.
 
-Where do we go from here?  Would you like for me to arrange a meeting with 
-Steve?  Please let me know if there is anything further you would like for me 
-to do. 
+Obviously there are still quite a few details to be worked out.  I am 
+distributing a draft at this early stage in hopes of initiating a dialogue 
+about the larger issues first.  A few that come to mind are whether we want 
+to commit to selling options online, how best to explain or justify the 
+option fee, and what specifically in the industry has changed such that FERC 
+should depart from existing policy and allow TW to essentially reserve future 
+capacity for shippers.  Please let me know your thoughts on these and any 
+other issues.  
 
-Steve raises the issue of staffing in his email.  In light of the level of 
-activity for new ECR deals, time that is required in assisting Global Finance 
-with Condor and a funding vehicle for the VPPs, and the increased legal time 
-required as Bonne Terre, Cypress, and Vastar are no longer managed by third 
-parties, being able to provide quality and timely legal advice is 
-increasingly difficult, and staffing is an issue that I hope can be addressed 
-soon.      
+I would prefer to wait to discuss comments on wording, other conforming 
+changes to the tariff, and other comments concerning form until after we have 
+resolved the substantive issues.  Thanks.
 
-Teresa      
+With regard to capacity release I think we will have to give the replacement 
+shipper the cash-for-fuel option, because what if we have sold capacity that 
+was created by the releasing shipper's buying fuel from us?  If the 
+replacement shipper suddenly starts shipping fuel, that capacity goes away.  
+(It's sort of like the EFBH/resulting forward haul problem).  Probably we 
+should require that the cash for fuel election automatically transfer to the 
+replacement shipper.  This would probably have to go into our tariff 
+someplace when we make our FERC filing; otherwise it might run contrary to 
+our current tariff provisions and practice.  Another solution might be to 
+just sell resulting capacity as LFT, daily FTS-1 or even FTS-3 capacity (with 
+some modifications to the FTS-3 Rate Schedule, of course), which would allow 
+us the flexibility not to schedule on certain days.  For longer-term deals 
+this might not be practicable, though.  
 
-Teresa G. Bushman
-	Steve Pruett@ENRON
-	11/09/2000 07:18 PM
-		 
-Teresa:
+Further questions...let me know.
 
-Thank you for approaching me directly about the issue of my failure to obtain 
-legal review of the subject farmout agreement in Enron Energy Capital 
-Resources' (ECR) Cypress Venture.  The circumstances of the event follow to 
-the best of my knowledge, without confirming with Allen Wilhite who is 
-presently inaccessible:
+Ramona Betancourt
+06/20/2000 02:04 PM
+Christine,
 
-Rozel Energy, led by Bill Rogers, identified a high potential / relatively 
-low risk prospect in late August on acreage held by Kelley Oil & Gas (sub of 
-Contour Energy).  He commissioned a lease check and found that Kelley 
-controlled 90%+ of the acreage, but it was set to expire on Sept. 28, 2000.
+After our meeting last week, John, Elizabeth, Gerry, Richard, Dave & I 
+discussed various options related to this cash for fuel process. We had 
+several open issues that came up in our discussions and they are as follows:
 
-Rozel, after reviewing the prospect with ECR technical personnel and 
-receiving approval to do so, sought to acquire top leases over the prospect 
-only to find that others had already top-leased a significant portion of the 
-prospect.  Had the Kelley lease expired, these parties would have controlled 
-and drilled the prospect.
+Regulatory/Legal issue: Can we have contract specific language on our firm 
+contracts that would prevent the firm shipper from releasing this fuel 
+discount  cash option to an acquiring shipper?     If we must offer this 
+special cash option to the acquiring shipper we will need to build a process 
+to track this fuel option from the firm shipper to the releasing shipper. 
+This will require more system modifications that we have not accounted for at 
+this time.
 
-Rozel, with the help of Allen Wilhite, approached Kelley for a farmout.  
-Kelley asked to be presented with a prospect review under the concept that 
-Kelley would be willing to farmout approximately 50% of its interest, or 
-farmout all of its interest retaining an ORRI convertible to a WI APO or 
-higher ORRI at its option.
+Shipper nomination issue: How will we handle shipper nomination line items 
+that are nominated as overrun paths on their firm contracts?  Could we 
+default these "02" overrun transactions to calculate the fuel in kind using 
+our existing tariff fuel %?  This would  make the process of trying to 
+reconcile the contracted MDQ fuel volumes easier when we verify that the 
+volumes the shipper elected to pay in cash tie back to the total volumes 
+scheduled & paid for in cash..
 
-Kelley elected to participate for 50% of its interest in the well before the 
-farmout agreement was drafted.  Kelley agreed to general terms in a brief 
-letter agreement.  Kelley sought to operate the well, which ECR rejected due 
-to Kelley's poor track record in drilling deep S. Louisiana wells.  Rozel 
-Energy is the operator in absence of Enron having an operating vehicle.  
-Rozel employed a seasoned contract operator in S. Louisiana, Stokes and 
-Speiler, who are being managed daily by Arvel Martin and Bob Devine, who each 
-have over 25 years experience in mangement of drilling operations.
+Tariff Sheet issue:  When you state in the tariff provision that "The shipper 
+may use the cash for fuel option only if the posted point of sale is a 
+receipt point on shipper's service agreement" Does this only apply to the 
+shipper's primary receipt points?
 
-Inasmuch as the operation of the well was in dispute, the negotiation of the 
-JOA and the farmout agreement was strained and Kelley was non-responsive to 
-Allen's efforts to finalize the agreement.  Allen, Craig Fox, Arvel Martin 
-and I met with Kelley's Land Manager and VP of Operations and established a 
-dialogue and rapport (we thought).  The initial draft of the farmout 
-agreement was put together on Sept. 15th by Kelley and Allen.  Allen did not 
-share the draft with you then as we were still apart on certain deal 
-provisions, particularly who would operate.  ECR members were in dispute over 
-the importance of operations.
+I would appreciate it if you could respond to these issues. If you feel like 
+we should meet to discuss, I will be glad to set up another meeting. Please 
+let me know.
 
-With Kelley's consent and our high level of confidence that we would reach 
-terms with Kelley, we moved our rig in and spudded the well a few days prior 
-to the Sept. 28th lease expiration.  Allen and I continued to be frustrated 
-with not reaching final contract terms with Kelley after the well was 
-spudded.  I pressed Allen to finalize an agreement and he presented an 
-agreement signed by Kelley on October 16, 2000 (effective Sept. 15, 2000).   
-Following my signature and upon his departure to Kelley's offices to deliver 
-the document, I asked him if you had reviewed JOA and he said no.  I asked 
-him if it was required or customary for Legal to review JOAs, and he said it 
-was sometimes done but there are rarely revisions.  I did not ask 
-specifically about farmout agreements.  The Kelley farmout was the first 
-farmout in a directly-owned asset that I had encountered.  I failed to 
-recognize the distinction between numerous farmouts that I had seen executed 
-by our GP's in our Juniper, Bonne Terre (historically) and Texland ventures, 
-and a farmout with Enron's name on the line.
+Thanks Ramona
+
+Ramona, "total cost commitment" in TW's tariff generally means total revenue 
+to be received from a transaction, taking 
+into account reservation rate, the term of the commitment, and the commodity 
+revenues associated with any minimum 
+throughput commitment the shipper may make.  Obviously some of these items 
+aren't applicable in the PNR context; the 
+language must have just been lifted from another part of the tariff.  For PNR 
+we would just multiply rate times number 
+of days the service will be used.  Practically speaking, I'm not sure how 
+this is done if you have an interruptible service with 
+no throughput commitment, but I think you should just be able to use the 
+number of days in the contract term.

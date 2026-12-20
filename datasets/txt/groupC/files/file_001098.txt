@@ -1,89 +1,75 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>596</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:53 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 10:00:00 AM-10/07/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Ressibd</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+You are hereby notified that any distribution, copying, use or reliance upon
+the information contained in this document by or to anyone other than the
+recipient of this document is UNAUTHORIZED AND STRICTLY PROHIBITED.  If you
+have received this e-mail in error, please contact my office at
+713-613-0555.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>597</OMNICalendarEntryID>
-        <OMNICreatedDate>10/25/1999 10:36:47 AM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 10:00:00 AM-10/07/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Ressibd</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+At the request of Daniel Diamond, I am attaching our proposed form of
+Non-Disclosure Agreement.   If the enclosed meets with your approval,
+please execute the agreement and return it to me via fax no. (713)
+646-3490.  I will then have it executed by Enron.  If you have any comments
+or questions please call Mark Greenberg, Senior Counsel, at (713) 345-8897.
+We look forward to hearing from you.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>598</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:39:52 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>10/07/1999 10:00:00 AM</OMNICalendarDateTime>
-        <OMNIStartDate>10/07/1999 10:00:00 AM</OMNIStartDate>
-        <OMNIStartDateTime>10/07/1999 10:00:00 AM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>10/07/1999 10:00:00 AM</OMNIOriginalDateTime>
-        <OMNIReminderTime>10/07/1999 10:00:00 AM</OMNIReminderTime>
-        <OMNIEndDateTime>10/07/1999 11:00:00 AM</OMNIEndDateTime>
-        <OMNI$NoPurge>10/07/1999 11:00:00 AM</OMNI$NoPurge>
-        <OMNITimeRange>10/07/1999 10:00:00 AM-10/07/1999 11:00:00 AM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Ressibd</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+(See attached file: choice energy.doc)
+
+ - E. Javier Loya (E-mail).vcf
+
+Yeah, see if Mark T. will initial it.  Tell him it's for a broker 
+relationship and there we no changes to the form.
+
+Will you be at the same dinner?  How goes the house?
+
+Thanks for the info, I appreciate it!  
+
+Please see attached.
+
+Regards,
+
+Aparna Rajaram
+ext. 5-4563
+
+At the request of Daniel Diamond, I am attaching our proposed form of 
+Non-Disclosure Agreement.   If the enclosed meets with your approval, please 
+execute the agreement and return it to me via fax no. (713) 646-3490.  I will 
+then have it executed by Enron.  If you have any comments or questions please 
+call Mark Greenberg, Senior Counsel, at (713) 345-8897 or me at (713) 
+853-3399.  We look forward to hearing from you.
+
+	
+	
+
+Click on the following  link to add the 'Financial Trading Agreements' 
+database to your Notes Workspace:
+
+Link -->
+
+exchangeinfo@nymex.com on 03/19/2001 03:13:37 PM
+Notice No. 01-95
+March 19, 2001
+
+TO:
+All Exchange Members
+
+FROM:
+Neal Wolkoff, Executive Vice President
+
+SUBJECT:
+NYMEX ACCESSc Web Site
+
+As of Monday, March 19, 2001, the NYMEX ACCESSc web site will remain 
+unavailable for the ACCESS session for trade date March 20th.
+
+Please call the NYMEX ACCESS Control Center (NACC) for all NYMEX ACCESS price 
+information at 1-800-438-8616.
+
+We will provide an update regarding the status of the web site on Tuesday, 
+March 20th.
+
+__________________________________________________
+Please click on the link below to indicate you have received this
+email.
+
+"
+http://208.206.41.61/email/email_log.cfm?useremail=tana.jones@enron.com&refdoc
+=(01-95)"

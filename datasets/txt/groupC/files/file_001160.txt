@@ -1,77 +1,75 @@
-Tanya Tamarchenko
-03/21/2001 09:58 AM
-Naveen,
-the "analytical VAR" approach is working for Equity portfolio. 
-It gives us the tool to examine the tails' behavior for this portfolio and 
-calculate "Expected Tail Loss".
-The same should be done for commodities portfolio as well.
+2.  I assume that Maureen will send the changes back to you, and that you 
+will send me the final version for publication.  Am I correct?
 
-Meanwhile, as we discussed, we can give some rough estimates of the losses 
-corresponding to percentiles other than 5th.
+I'll do everything else and hold release until Technical Corner is ready.
 
-Look at the figure below. You can see VAR numbers for 5%, 1%, 0.5% and 0.1% 
-calculated with 
-1) simulations (100 thousand simulations);
-2) analytical VAR (gamma-delta positions representation)
+Sam
 
- 1) and 2) are very close because there are not many options in Equity 
-portfolio.
+Vince J Kaminski@ECT
+09/18/2000 07:55 AM
+Maureen,
 
-3) simulations (1000 simulations) to calculate 5% VAR. Then in order to 
-approximately estimate VAR for 1%, 0.5% and 0.1%
-I scaled 5% VAR with factors corresponding to normal distribution (for 
-example: Norminv(0.001,0,1)/Norminv(0.05,0,1) for 0.1%).
-The result of such extrapolation in this case is quite good (just 5% 
-different from the correct number). 
-We probably can use such rough estimates of tail for commodities portfolio 
-until we have proper methods implemented. 
+The article for Technical Corner requires some editorial work.
+Please, make sure you make the changes ASAP.
 
-Tanya Tamarchenko
-02/28/2001 01:17 PM
-Debbie,
-I am forwarding to you a 2 page document describing implementation of 
-"analytical" VAR in RisktRAC.
-
-Here is why this effort is very important:
-1. We need to calculate VAR for other percentile but 5 (1% or even 0.2% as 
-mentioned by Rick Buy)
-and our simulation model can not handle required number of simulations;
-2. We need to present additional risk measures (such as Mean Tail Loss) to 
-the Board.
-
-The analytical approach is implemented in a spreadsheet and fully tested 
-already so there will be no problems
-with the algorithm itself.
-
-We need to get together and discuss IT implementation.
-
-What do you think?
-
-Tanya
-
-Sue,
-
-Thanks.
+My comments are in magenta. You will see them when you open the attachment.
 
 Vince
 
-Sue Haynes
-01/13/2000 09:31 AM
-Congratulations on the much deserved recognition you have recently received 
-from the Enron Executive Committee.       
+Stinson,
 
-Sue Haynes
-Enron Staffing
-
-Bonnie,
-
-Thanks both for your message and for all the help in this difficult
-matter. I shall try to stop by one day to formally introduce myself.
+I think it should be Kevin Kindall.
 
 Vince
 
-   
+Stinson Gibner
+09/18/2000 08:08 AM
+Vince,   
 
-I received a notice from the court that the order of dismissal of the 
-plaintiff's case was signed on 1/06/00.  We are requesting a copy of the 
-signed order and will send a copy to each of you when it is received.
+Should I be responsible for Li Sun (for PRC)  or do you want Grant since she 
+is primarily working for Kevin Kindall?
+
+--Stinson
+
+Good afternoon Supervisors of Associates and Analysts:
+
+As you may be aware, the Year-End PRC for 2000 is quickly approaching and
+your assistance is needed in ensuring a smooth process.  It is imperative 
+that the
+Performance Management team obtains the correct reviewing supervisor for the
+Associates and Analysts in order to facilitate the PRC process.  The reviewing
+supervisor is the person that will provide the Associate/Analyst their 
+year-end
+individual performance feedback.  You will be considered the reviewing
+supervisor if you employ the individuals listed below as of October 1, 2000.
+
+A comprehensive list of the Associates and/or Analysts currently in our 
+database
+indicates that you are the supervisor of the individuals listed below.  Please
+examine the list and reply with "No Changes" if the data is correct.  If
+Analyst in your response. If you will not be the reviewing supervisor as of
+October 1st, please let us know so that we may follow up with the Associates 
+and
+Analysts.
+
+In order to meet the Performance Management Team's deadline, your reply is
+needed by Friday, September 22, 2000. We appreciate your assistance in this
+matter.
+
+Our records show the following Associates and Analysts under your PRC review.
+
+Shalesh  Ganjoo, Analyst
+Li  Sun, Associate
+Martin  Lin, Associate
+
+Thanks in advance for your cooperation.   Please feel free to call Shelly 
+Butler @
+713-853-4584 or Jana Giovannini @ 713-853-9233 with any questions you might 
+have.
+
+Shirley Crenshaw
+09/15/2000 02:31 PM
+Vince:
+
+Here is the itinerary from the travel agency and I am also attaching the one
+I create.

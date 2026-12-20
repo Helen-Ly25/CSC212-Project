@@ -1,74 +1,74 @@
-- 2R6LRED.DOC
- - 2RM3RED.DOC
- - 2RLSRED.DOC
- - 2R6KRED.DOC
+?
 
-Resending since you didn't get it earlier.
-Kay Mann
-12/11/2000 07:26 AM
-Here's a good place to start.  I'm including a memo from Andrews & Kurth, our 
-outside counsel who drafted the form.
+I hope you will consider joining us. If you=01,d like more information abou=
+t=20
+PSERC, you can find it on the web at www.pserc.wisc.edu. We=01,ll also be=
+=20
+sending you some information.
 
-Thanks,
+?
 
-Kay
-Attached please find the ABB Form Transformer Purchase Agreement with
-our comments removed and placed in a memorandum, which is also attached.
+By the way, you might be interested in an internet seminar we=01,re running=
+=20
+tomorrow. The information is given below. It=01,s free except for the cost =
+of=20
+learning how to use NetMeeting if you=01,ve not already been using it.
 
- <<memo to Kay Mann re: drafting comments on ABB Agreement.DOC>>  <<ABB
-Power T&D Company Form Transformer Purchase Agt..DOC>> 
- -  drafting comments on ABB Agreement.DOC
- - ABB Power T&D Company Form Transformer Purchase Agt..DOC
+?
 
-Dave,
+Please do not hesitate to contact me if you have any questions.
 
-Here's the change order we would like to process today.
+?
 
-Thanks,
+Regards,
 
-Kay
+?
 
-I would line up CA next.  
+Dennis Ray
 
-Let me look over what Lee sent then I'll call (or you can call when you get 
-free).
+Executive Director
 
-How was the game?
+608-265-3808
 
-Thanks,
+?
 
-Kay
+?
 
-I am going to be on a conference call for the next hour or so. Please
-e-mail me or leave a voice mail mesage on how you want me to proceed
-with the Enron South America Agreement and also what the next agreement
-to be finalized should be.
+PSerc Internet Seminar
 
-Re:  ESA.  Getting close.
-Brett R Wiggs
-12/10/2000 06:32 PM
+November 7, 2000
 
-Kay:
+?
 
-Lee Johnson and John Ayres are going to meet Monday morning at 8:30 to
-go
-through all the technical information in the contract to confirm
-everything.  They should get back to you very quickly with any changes.
-I
-think the primary thing they are discussing is using a combined
-guarantee
-rather than single unit.
+Time 1.10-2.00 PM Central Time (connection can be checked at 1.00)
 
-Thanks,
-Brett
+?
 
-FYI.
-	
-	
+Efficient Available Transfer Capability Analysis using Linear Methods
 
-Hot of the press.  This should be very close to the last version.
+Jamie Weber
 
-Kay
- <<2R6LRED.DOC>>  <<2RM3RED.DOC>>  <<2RLSRED.DOC>>  <<2R6KRED.DOC>>
+PowerWorld Corporation
 
-We have enclosed the following documents for your review:
+2004 S. Wright St, Suite 102, Urbana, IL? 61801
+
+weber@powerworld.com
+
+?
+
+Abstract
+
+?
+
+While the concept of ATC has been around for decades, the desire to
+
+calculate its value on a large scale is new.? Organizations responsible for
+
+the reliable operation of the transmission system are given the task of
+
+determining ATC values on a daily basis.? ATC calculations typically includ=
+e
+
+a large number of contingencies as well as multiple transfer directions and
+
+multiple system conditions.? This presents a labor-intensive task for those

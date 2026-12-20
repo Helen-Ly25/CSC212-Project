@@ -1,75 +1,80 @@
-Ina
-http://gasmsgboard.corp.enron.com
+1. Presentation
+2. John Martin
+3.Steve
 
-Thanks,
+Sally,
 
-Fangming
+I gave you some time ago a brochure on this benchmarking study request.
+They renewed their request for Enron's participation.
 
-	Ina Rangel@ECT
-	01/18/2001 08:07 AM
-		 
-A message board has been set up for the natural gas trading floor. This is a 
-secure internal Enron board with viewing rights only for personal on the 
-natural gas trading floor, both traders and marketers. Please follow the 
-steps outlined here to access the Gas Message Board. 
+What is your view on this? Do you think the benefits of knowing what's
+going on offset the loss due information released and time spent on the 
+project.
 
-Steps to launch Gas MSG Board:
+My recommendation is to forget it.
 
-1) Launch Internet Explorer
+Vince
 
-2) Type:  http://gasmsgboard.corp.enron.com/msgframe.asp (or just click on 
-this URL  Link)
+Dear Vince,
 
-3) You should see the messages if there are any new messages for that  day. 
-If you don't see any messages, there are two reasons: 
- A. You are not a valid user, contact Ina Rangel at ext. 3-7257
- B. There are no new messages added for that given day yet.
+Peter Nance and I wanted to follow-up our discussion of Enron's participation 
+in our benchmarking study.  Have you discussed Enron's participation in the 
+project with your colleagues?
 
-4) Sending a message:
- A. Just simply enter a message in the test box at the lower portion of the 
-web page 
- B. Click on the "send" button to send the message.
+Here is a small sample set of metrics that were taken from a comprehensive 
+list of over 700 metrics.  The study group will decide which metrics to use.
 
-5) Once the message has been sent  it will be displayed on the main window 
-immediately and all people who are on-line will get the new message on the 
-next refresh cycle. 
+With EEI's credibility and Teknecon's technical expertise, we intend to 
+become the industry standard in benchmarking.  We would very much like to 
+have Enron participate in the study.
 
-6) All messages will be cleared daily at 6:00 PM
+I would be happy to set up another meeting with you and your colleagues with 
+Peter Nance if you think that would be helpful.
 
-Dutch Quigley
-ext. 3-9257
+Best regards,
 
-To whom it may concern:
+Theresa Sanders
+Director of Business Development
+Alliance of Energy Suppliers
+Edison Electric Institute
+Tel: 202-508-5183
 
-First, why does the Dell public website have more choices for upgrades then 
-the Enron website?  For example, the website available to the public has a 
-19" monitor (M991) for an extra $140.
+ - EEI metrics-short list.xls
+ - ebrochure.doc
+ - RiskBenc.ppt
 
-Second, why is Dell charging Enron employees more for the same products it 
-offers to the general public?  For example, the website available to the 
-public allows an upgrade from the E770 monitor to the P991 monitor for $290.  
-The Enron website allows an upgrade from the E770 monitor to the P991 monitor 
-for $400.  Therefore, Enron employees are being charged an extra $110 for the 
-same upgrade.
+Shirley,
 
-I look forward to your response.
+I might have  already sent it to you with a request to renew.
 
-Andy
-3-6278
+Vince
 
-Hey,
+Dear Vince,
 
-How was your Christmas?  Did you guys get hammered with snow and ice?
+This is to inform you that your subscription to Power Finance and Risk will 
+be up for renewal in February.  In the past, such renewals were routed to 
+Info Central to be paid.  Our department has changed its focus to research.
+As a courtesy, we will be happy to process your subscription for the next 
+year.  Please let me know if you would like to renew and include your Cost 
+Center and Company Codes with the renewal.
+If you have any questions, please do not hesitate to call me.
+Sincerely,
+Stephanie E. Taylor
+eSource (formerly Info Central)
+713/345-7928
 
-My vacation was very relaxing, and I managed to leave just before the real 
-cold weather set in.  It also looks like I'm going to miss the biggest snow 
-storm of the winter by about five days.  
+Attached is the latest issue of Btu's Weekly Power Report
 
-I'm still not sure what I am going to do for New Year's eve.  It's been so 
-busy this week that I haven't had time to talk to any of my friends.  If you 
-hear of anything let me know.
+e-mail: info@Btu.net
+phone: 732-758-8222
+fax: 732-758-8286
 
-Anyway, since the Nymex closed at Noon, I think I am going to get the heck 
-outta here.
+ - wp043001.pdf
 
-Talk to you later.
+Tanya Tamarchenko
+12/29/2000 10:48 AM
+Vince, sorry, the files from that directory get deleted periodically. I 
+attached this file here.
+Rabi did some analysis related to implementation of correlated non-normally 
+(RTDM-distributed)
+variables. Let's discuss later?

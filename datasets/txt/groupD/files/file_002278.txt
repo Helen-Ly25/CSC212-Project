@@ -1,76 +1,83 @@
-The dilemmas are:
-the ISO programs may or may not be finalized for this summer and may or may 
-not give incentives that are as beneficial as AB31X
-the utility plan discriminates against DA 
-preferably, the ISO would administer the programs described by AB31X for all 
-customers but that puts the ISO in the position of having to get approvals 
-from FERC for a CA-legislated program (they will have to do this anyway)
-(nearly) all of our customers will be bundled this summer anyway, so there's 
-no immediate loss from going with the utility's position
+Fred Mitro forwarded an email you sent him concerning a legal question.  
+Please be advised that Enron policy requires that all outside legal advice be 
+coordinated through an inhouse lawyer, and certainly any legal advice given 
+to Enron employees must be given to Enron counsel as well.  This requires 
+some discipline on the part of our outside counsel, but we find it works in 
+everyone's best interest.
 
-We owe Mike an answer today.  Any thoughts?  My suggestion at this point is 
-to stick with the high road and argue for non-discriminatory treatment with 
-equal incentives paid to bundled and DA customers.
+Thank you for your attention to this very important policy.
 
-Background:  AB31X would give $500/mwh incentives for day ahead curtailment, 
-$750/mwh incentives for day-of curtailments, and incentives to be determined 
-for scheduled load reductions.  The ISO would invoke the programs based on 
-system conditions.
+Kay 
 
-The ISO so far has put in place the equivalent of a scheduled load reduction 
-program, with specific payments, but has not finalized any day ahead or day 
-of programs.
- 
+I have a PSA which needs to be made 97-10/TurboPark compliant.  Could you 
+work on it?  I'll bring it around.
 
-	Jennifer Rudolph@EES
-	03/06/2001 10:11 AM
+Thanks,
+
+Kay
+Barton Clark@ECT
+02/22/2001 12:21 PM
+See the attached Contract Status matrix. All of the proposed agreements in 
+the top half of the matrix also have been blessed, as have the Secondary 
+Agreements..
+	Barton Clark
+	02/21/2001 08:48 PM
 		 
-*  SBX1 43 (Alpert) was passed out of the Senate Appropriations Committee 
-yesterday
-*  This is the language that freezes all SDG&E customers at 6.5 cents/kWh 
-retroactive to Feb 7, 2001 until Dec 31, 2002
+FYI, attached are the forms of design and engineering contracts for the 
+Ft.Pierce project. The Technical Design Services Agreement will be cloned - 
+one for the Facility improvements and one for the King Plant improvements, 
+and the Black & Veatch agreement relates to design of the transmission 
+upgrades. The two Technical Design Services Agreements ( with Stone and 
+Webster ) will be amended and restated to be full blown Turbo Park compliant 
+EPC contracts ( covering procurement and construction, as well as design ) 
+with Stone and Webster ( assuming its estimate and delivery date are 
+acceptable), at the time the project goes into Turbo Park. 
 
-BILL STATUS REPORT
-http://www.leginfo.ca.gov/pub/bill/sen/sb_0001-0050/sbx1_43_bill_20010305_stat
-us.html
+The Black & Veatch agreement will not be bifurcated, as Black & Veatch will 
+not be the EPC contractor, but we will expect the EPC contractor for the 
+transmission improvements to warrant the work. One issue we have is how to 
+get Black & Veatch to give a Turbo Park compliant transmission improvements 
+design warranty, but we may be able to get the EPC contractor to warrant the 
+design and the improvements ( Turbo Park did not raise this issue, but it may 
+in the future, so we need to be thinking about that ). The Black & Veatch 
+agreement also may be assigned to FPUA, along with the transmission upgrades 
+EPC contract, as FPUA will own the transmission improvements and supervise 
+their construction. 
 
-BILL
-http://www.leginfo.ca.gov/pub/bill/sen/sb_0001-0050/sbx1_43_bill_20010301_amen
-ded_sen.html
+The reason for bifurcating the agreements is to allow work on "soft cost" 
+items to proceed now - as required to keep the project on schedule - until we 
+can close the deal with FPUA/FMPA and get into Turbo Park, where the "hard 
+cost" procurement and construction expenditures can be made without putting 
+the project on balance sheet. 
 
-No rush, but thought I'd throw this out there just ot get the ball rolling:
+I'll forward the form Turbo Park EPC Contract under separate cover. Sorry 
+about the late deliveries, but maybe you will be able to pick these up in the 
+am.
+	Barton Clark
+	02/08/2001 04:43 PM
+		 
+Attached are Turbo Park and accounting "approved" forms of the Technical 
+Design Services Agreement between FPRP and Stone & Webster ( TDSA) and the 
+Agreement for Professional Engineering Services between FPRP and Black & 
+Veatch ( B&V Agreement). Each form has to now be fashioned to reflect the 
+business deal/payment terms/etc. Note that the Scope of Work on the TDSA 
+underwent substantial modification to conform with 97-10 requirements, and 
+the attached draft Scope of Work only deals with the Facility ( as defined in 
+the TDSA ), and not the "improvements" ( which term was included in the draft 
+Tasking Letter from which the Scope of Work was fashioned).I assume we will 
+need to "clone" this TDSA except for a different Scope of Work description to 
+deal with such "improvements" other than the Facility ( ie, I assume these 
+are the King Plant improvements).
 
-Looks at this point like any of the presentation dates work for me, so I 
-don't necessarily have a preference.
-Options for project (and I'm really just throwing stuff out there to 
-stimulate thought):
-Analyze AOL/Time Warner merger
-My company, Enron, is accused by some analysts of being nothing more than a 
-Merrill-Lynch, or a Morgan-Stanley, or a Goldman-Sachs, etc.  These analysts 
-claim that we should therefore trade at multiples that are in line with the 
-investment houses.  We differ in that view (for a lot of reasons that I won't 
-go into here).  Might be interesting to analyze strategies, differences, etc.
-
-Anyway, just some thoughts to get the ball rolling.  I'm open to just about 
-anything.
-
-Best,
-Jeff
-
-Thanks, Steve:  Alan and Jim might want to join in the fun.  Does 1PM west 
-coast time work for folks to have a brief kick-off discussion of how we might 
-assess the costs of a "California for Californians" energy policy?
-
-Best,
-Jeff
-
-	Steve Walton@ECT
-	03/06/2001 11:27 AM
-		
-I will be at my desk for the next two days.  Call at your convenience.
-
-Steve
-
-	Jeff Dasovich@ENRON
-	Sent by: Jeff Dasovich@ENRON
-	03/05/2001 10:54 AM
+The TDSA is calculated to put as much of the Turbo Park-approved EPC in front 
+of Stone & Webster at the earliest possible date, so that the amendment and 
+restatement of the TDSA to make it a full blown Turbo Park EPC Contract will 
+be more straightforward. Right now, it is contemplated FPRP would assign its 
+interests as Construction Manager under the TDSA to ENA, and the TDSA would 
+be concurrently amended and restated as set forth above, both at the time the 
+FPRP goes into Phase II of Turbo Park. At the time FPRP goes into Phase I of 
+Turbo Park, I believe the TDSA can remain an FPRP obligation ( like any other 
+development agreement signed by a project entity that is subsequently 
+transferred into Turbo Park). Since the TDSA now only involves soft cost 
+expenditures, FPRP can sign it as soon as it is negotiated and agreed by 
+Stone & Webster and before it goes into Phase I of Turbo Park.

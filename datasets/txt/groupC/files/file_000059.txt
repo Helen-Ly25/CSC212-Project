@@ -1,89 +1,77 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>25</OMNICalendarEntryID>
-        <OMNICreatedDate>3/1/2001 6:47:30 PM</OMNICreatedDate>
-        <OMNICalendarDateTime>06/04/2001 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIEndDateTime>06/04/2001 11:59:01 PM</OMNIEndDateTime>
-        <OMNISubject>Scott Goodell - out of town</OMNISubject>
-        <OMNIBody></OMNIBody>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
-        <OMNIReminderTime>06/04/2001 12:00:01 AM</OMNIReminderTime>
-        <OMNIStartDate>06/04/2001 12:00:01 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/04/2001 12:00:01 AM</OMNIStartDateTime>
-        <OMNITimeRange>06/04/2001 12:00:01 AM-06/04/2001 11:59:01 PM</OMNIT=
-imeRange>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNILogo>EnronLtr100</OMNILogo>
-        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Regards.
+Rhett Jackson
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>26</OMNICalendarEntryID>
-        <OMNICreatedDate>3/1/2001 6:47:30 PM</OMNICreatedDate>
-        <OMNICalendarDateTime>06/05/2001 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIEndDateTime>06/05/2001 11:59:01 PM</OMNIEndDateTime>
-        <OMNISubject>Scott Goodell - out of town</OMNISubject>
-        <OMNIBody></OMNIBody>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
-        <OMNIReminderTime>06/05/2001 12:00:01 AM</OMNIReminderTime>
-        <OMNIStartDate>06/05/2001 12:00:01 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/05/2001 12:00:01 AM</OMNIStartDateTime>
-        <OMNITimeRange>06/05/2001 12:00:01 AM-06/05/2001 11:59:01 PM</OMNIT=
-imeRange>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNILogo>EnronLtr100</OMNILogo>
-        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Approved.
+	Robert Bruce@ENRON
+	Sent by: Robert Bruce@ENRON
+	12/12/2000 11:42 AM
+		 
+Mark, may I please have one of the new thin desktop monitors? -- thanks, Bob
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>27</OMNICalendarEntryID>
-        <OMNICreatedDate>3/1/2001 6:47:30 PM</OMNICreatedDate>
-        <OMNICalendarDateTime>06/06/2001 12:00:01 AM</OMNICalendarDateTime>
-        <OMNIEndDateTime>06/06/2001 11:59:01 PM</OMNIEndDateTime>
-        <OMNISubject>Scott Goodell - out of town</OMNISubject>
-        <OMNIBody></OMNIBody>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNIAppointmentType>2</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNI_ViewIcon>9</OMNI_ViewIcon>
-        <OMNIChair>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIPRINCIPAL>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNIPRINCIPAL>
-        <OMNIReminderTime>06/06/2001 12:00:01 AM</OMNIReminderTime>
-        <OMNIStartDate>06/06/2001 12:00:01 AM</OMNIStartDate>
-        <OMNIStartDateTime>06/06/2001 12:00:01 AM</OMNIStartDateTime>
-        <OMNITimeRange>06/06/2001 12:00:01 AM-06/06/2001 11:59:01 PM</OMNIT=
-imeRange>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNILogo>EnronLtr100</OMNILogo>
-        <OMNI$UpdatedBy>CN=3DChris Germany/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Robert E. Bruce
+Senior Counsel
+
+Thanks for your notes.  Just so you know, I have the Polo Sport perfume and a 
+Victoria's Secret gift certificate for Emily.  Were there lists for you and 
+Dad?  I can't seem to find them.
+
+My feeling is we stand by our confirmation - what do you think?
+	Jeffrey T Hodge
+	12/12/2000 04:45 PM
+		 
+Mark:
+
+This falls into your area.  I have spoke to William Kelly and advised that I 
+am forwarding it to you.
+
+Thanks,
+
+Jeff
+	William Kelly
+	12/12/2000 04:20 PM
+		 
+On January 14, 2000, we transacted with Conective via NatSource for a Nov '00 
+- March '01 basis swap @ Transco Z6.  Our ticket/booking/confirmation 
+indicates we bought the swap.  The broker confirm indicates we sold the 
+swap.  Our confirm to the counterparty was executed as Enron buying by their 
+operations manager, Joseph Glace.  The counterparty is contending that the 
+broker confirm is correct.  Trading contends our confirm is correct and 
+binding.  How should we proceed?  The value of the position is roughly $3MM 
+of revenue.
+
+Thanks,
+
+WK
+
+Maybe we can chat about this first draft this afternoon.
+
+With my revisions.
+
+This confirmation should have the regular Omnibus Annex A attached as well as 
+the additional Chilean Annex which Tana forwarded last week.  Please call me 
+if you have any questions.
+
+Mark
+
+	Craig Breslau
+	12/13/2000 01:51 PM
+		 
+Can you please help me to resolve this ASAP.
+
+Thank you,
+Craig
+I received from Derek Bailey the Confirmation Form  and the Chilean Annex, 
+but I feel there is still missing the Annex A, as it is  refferred in the 
+Confirmation Form as part of the terms and conditions of the  transaction. 
+Please confirm.
+?
+Regards,
+Pablo Jaramillo
+?
+?
+
+In case you haven't already looked at the Fee Agreement draft, here is a 
+slightly revised version.  Also attached is a revised BETA.  The changes 
+marked in the BETA are a combination of the commercial guy's comments and my 
+revisions of those comments (hopefully marked separately).  Unfortunately I 
+didn't get the changes in the Fee Agreement marked.

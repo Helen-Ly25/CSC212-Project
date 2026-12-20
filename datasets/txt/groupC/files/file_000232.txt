@@ -1,74 +1,89 @@
-After 10:00 please send all data and requests for data to the Folsom IP
-address which is 166.49.120.18.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-The STAR application should be available in Folsom at 11:00am.  Any data
-submittals and data requests will be processed at that time with the ack
-file being sent out.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Thanks for your patience.
-
- 
-
-Thanks
-
-I'll take care of it today.
-K.
-
-Kathy,
-
-	Could you please change the Credit Card number that the Mid Town Apartments are billing, to the one that I gave you for booking my flights. 
-
-							Thanks
-
-Your ears must have been burning, I was just talking about you yesterday. If is ok, I would like to give you a call just to see how everything is going and let you know that they could always use your talent in our area of the woods. 
-
-								Chris
-					
-
-								
-
-Just wanted to say 'later'!  My last day at Enron is officially next Wednesday 5/9.  It's been real and it's been fun!  I've met some interesting and good folks here and have learned a lot.  Good luck and get that stock price up a little, will ya?
-
-Keep in touch,
-Big D
-
-cell	281-728-3187
-home	281-454-5442
-email	deedlelou3@aol.com
-
-Chris,
-
-I am attaching a draft of the audit plan for your review.  Please provide your
-comments, particularly regarding:
-     the accuracy of EPMI's scope of SC services,  and
-     additional information (see last Power Point slide) that you would like to
-     provide to the ISO.
-
-Thanks,
-Linda
-
-(See attached file: ISO Audit Plan 050201.ppt)
-
-*******************Internet Email Confidentiality Footer*******************
-
-Privileged/Confidential Information may be contained in this message.  If you
-are not the addressee indicated in this message (or responsible for delivery of
-the message to such person), you may not copy or deliver this message to anyone.
-In such case, you should destroy this message and kindly notify the sender by
-reply email. Please advise immediately if you or your employer does not consent
-to Internet email for messages of this kind.  Opinions, conclusions and other
-information in this message that do not relate to the official business of my
-firm shall be understood as neither given nor endorsed by it.
-
- - ISO Audit Plan 050201.ppt 
-
-Good morning all, 
-
-I just wanted to clarify the distribution of some of the California responsibilities...
-
-Godfrey Hyde will be handling all of Audrey's old accounts with the exception of the California ISO and its related customers, such as those below, that are handled outside of the Enpower/Unify systems.
-I will be training our new coordinator, Sharon Fredrick, on the ISO process and she will be responsible for this portion until Audrey's return.  Please ensure that all communication regarding the ISO is sent to both Sharon and myself.
-
-Please join me in welcoming Sharon to the group, and feel free to contact me with any questions or concerns.
-
-Thank you, Melissa
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

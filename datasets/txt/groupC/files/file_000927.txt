@@ -1,77 +1,74 @@
-2.  SWPC agrees that the Gleason and Wheatland contracts and associated 
-warranties may be assigned to limited liability companies owned in whole or 
-in part by an Enron entity pursuant to the terms and conditions of the 
-Gleason and Wheatland contracts, and that SWPC's consent to such assignments 
-will not be unreasonably withheld.  SWPC will honor warranty claims currently 
-outstanding or asserted in the future by the contract assignee, assuming such 
-assignment is in accordance with the terms and conditions of the Gleason and 
-Wheatland contracts.
+Gerald,
+I am talking with Gary Bryan.    You do need to be involved in this and I need your feedback.
+Come by when you get a chance.
 
-3.  SWPC agrees to assist Enron in providing technical information, including 
-redacted copies of the purchase contracts, applicable technical bulletins, 
-etc. to Allegheny.  This information will be limited to information which is 
-currently available to Enron and of a technical nature only.
+thx.,
+jmf
+Gerald can you get with John on Monday and help him with coordinating an intraday agreement to supply imbalance gas to the Austin peakers.
 
-I believe all of these features are significantly beneficial to Allegheny.  
-Please ask Allegheny for feedback, as we will be entering into the agreement 
-by the end of the week.
+Thanks.
 
-Regards,
+John,
 
-Mitch Robinson
+Please feel free to make any changes to the priorities below. 
+I should have covered most of the big items and even thought up a new enhancement (i.e. - UNDO key), but feel free to add to this list.
+I have not sent this to Madup Kumar yet, so just delete this message and forward to him.
+I hope this isn't too harsh towards Sasha, but I wanted to get the point across (regarding the PS message at the bottom).
+I really hope that they can complete these changes. It would make life much easier.
 
-Sounds good to me.  I don't see why the buyer would need the redacted 
-information, other than curiosity.
+Joe Capasso
 
-   
+Madup,
 
-Presumably this will work?  Additionally, we should be able to apply this 
-same model to Brownsville, though they didn't mention it.
+In reference to Eterra, I have prioritized some enhancements to the system that will improve its usage and accuracy.  When using Eterra, some tasks are difficult to complete and can result in mismatches in the Ercot Portal.  I will identify some of the difficult tasks and I will make some suggestions on enhancements.  
+In addition, I realize that we are working with time constraints and limited personnel.
 
-Thoughts?
+I will categorize the list based on Priority 1, 2 & 3.
 
-MItch
-Saugstad Kathryn <Kathryn.Saugstad@swpc.siemens.com> on 12/06/2000 02:20:43 PM
-Mitch:
+Priority 1 - Very important and needs to be completed immediately
+Priority 2 - Important and needs to be completed within the next 30 days
+Priority 3 - Moderate importance, easy tasks can be completed at programmers convenience.
 
-This E-mail is a follow-up to our telephone discussion today. With regard to
-providing copies of the Gleason and Wheatland contracts to Allegheny,
-Siemens Westinghouse proposes the following:
+Priority 1A:
 
-1.  Siemens Westinghouse will prepare and forward to Enron electronically
-our standard confidentiality agreement addressed to Allegheny.
+Allow the Deal Entry screen to accept single entry trades, such as a simultaneous Buy from Counterparty A in the South Zone and a Sell to Counterparty B in the North Zone.  Currently, this has to be done by entering two trades, a purchase from Counterparty A (South Zone) to the Hourly Ercot Book and a second trade, a sell from the Hourly Ercot Book to Counterparty B.  I realize that we have a problem with the transmission between the North and South Zones and that is what makes this a difficult enhancement.  
 
-2.  Once the confidentiality agreement has been executed, Siemens
-Westinghouse will forward the PDP files (we believe that these agreements
-are executed) to Enron.  We will redact the pricing information and the
-liquidated damages provisions. If the agreements are not signed, we will
-provide the signature pages under separate cover.
+Priority1B:
 
-If this is not satisfactory, please let me know.
+Change the process of increasing the Frontera generation.  The current process is to input a buy from Frontera and a sell to Frontera.  This is not very intuitive and causes some confusion.  Why can't we input a buy from Frontera just as we would with any other trade? It could be as simple as clicking a box to indicate that Frontera (i.e. - EPMI) should be adjusted on the resource side and not EPMI on the obligation side.
 
-Kathryn Saugstad
-Siemens Westinghouse Power Corporation
-Project Contracts
-Sr. Contract Analyst
-407-736-2945
+Priority1C:
 
- 
+Eterra should not write over any trades that were input manually into the Ercot Portal.
+Is there any way that we can make it identify a trade that was input manually into the portal?
+When it finds one then it should not overwrite this trade.
 
-I'm a strong believer in the team approach.  None of us are as smart as all 
-of us.
+Priority2A:
 
-Just left you a message - I'll turn back to finishing the letter before I 
-leave.
+Undo Button - On various occasions, we have sent Bal Day trades to the QSE MOS/Ercot Portal and 
+it was not the result that we had expected.  Therefore, the trader has to manually change each of the trades. This can be a very time consuming process.
+Is there a way to have an UNDO button (similar to the Excel UNDO key) to retract the trade information from the QSE MOS or Portal?
 
-Kay
+Priority2B:
 
-You go girl.
+Change the short name in <internal counterparty> & <external counterparty> to the actual long name, (i.e. - elpasomeren to El Paso Merchant Energy)
+Reason: It is just difficult to read. I brought this up with Sasha and he said it would be a quick fix, but it is still not done.
 
-   
-	
-	
+Proirity3A:
 
-FYI
-Fred Mitro@ECT
-12/06/2000 03:49 PM
-Kathleen:
+Please give us a list of the Counterparties and their appropriate QSE names, (i.e. - El Paso Merchant is actually APX)
+This helps us identify what it will effect in the QSE MOS and Portal (for example, elpasomeren is converted into APX).  
+But does ELP or ELPASELECOM convert to APX also?
+
+Priority3B:
+
+Match Flow Period to automatically update the Contract Date.  This is one less step that we need to worry about.
+
+The above mentioned enhancements will allow us to quickly and accurately update the QSE MOS & Ercot Portal. 
+In addition, it will allow us to quickly correct the portal if a mistake occurs.
+
+If you need additional clarification on any of these topics, I would be happy to meet with you to discuss this further.
+I will be working days on Monday, Nov. 26th - Thursday, Nov 29th.
+
+Thanks,
+Joe Capasso

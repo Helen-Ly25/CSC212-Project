@@ -1,75 +1,75 @@
-Please forward this to everyone in marketing.  This is a presentation on nominations, scheduling, allocations etc. given by Lynn Blair. This is for anyone who wants a basic course on scheduling, and can also be a refresher for those already familiar with this.  Please include the Minneapolis, Omaha, and Houston marketing groups.
+SKG's solution is to provide dynamic pricing and value maximization in
+electronic trading of securities/commodities on ECNs and ATSs (Alternative
+Trading Systems). It achieves this through a process of "strategic
+negotiation" using automated agents (intelligent software manifestations).
+Our system should not be viewed as an ECN, but rather as an enhancement to
+any extant trading system, be it an ECN, ATS, CLOB, NASDAQ, etc. Our
+initial system design has been conducted for financial instruments trading,
+e.g. bonds/equities, but our strategy is as much applicable to energy/power
+instruments trading, high speed communications bandwidth trading, and other
+web-based commodities trading, which we believe is of interest to Enron
+Online.
 
-Thanks, Jo
- Training session on Nominations, Confirmatins and Scheduling process.  Presentation given by John Buchanan and Lynn Blair
+SKG is superior to existing solutions in the following way:
+1)  It considers multiple attributes, e.g., price, time, volatility,
+bandwidth. (In high speed communication bandwidth scenarios, for example,
+the dimensions could be price, bandwidth size, time for which bandwidth
+available, continguity of the allocation, and such.)
+2) It involves dynamic matching as opposed to "static" matching.
+3) It is multi-lateral.
+4)  It adapts itself dynamically to changing market conditions.
+5) It allows traders to make important trade-offs, as they do in
+traditional markets.
 
-	Deb, yes I need to know who is attending and how many.  I will ensure we get you
-	the handouts for Omaha ahead of time.  I will also send them to Minneapolis if
-	there are any Marketers attending there as well.  Thanks for your help.  Lynn
+Currently, SKG is involved in discussions with the Heads of Trading at
+Fidelity, Putnam Investments, Lehman Bros., KPMG, Meridien Research,
+Salomon Smith Barney, JP Morgan, State Street, Banc of America, McKinsey,
+Citizens Power, and a host of other folks.
 
-Lynn, do you need to know who will be attending?  Will there be any handouts?
+We think we have a value-adding service to provide to Enron Online or any
+other Enron subsidiary that the SKG offering matches and that you deem fit.
+SKG's founders and I will be very happy to provide you or your
+representative(s) with more details, including a demo of the prototype, in
+a meeting. We are therefore hopeful that you will be able to arrange
+something appropriate.
 
-Deb, I plan to attend.  Thanks, Tom.
+Thanks very much, Jeff! We look forward to hearing from you.
 
-Date:		Tuesday, October 16, 2001
-Time:		11:30 AM-1:00 PM.
-Location:		(Video-42C2/Oma 696/MSP) 
-Topic:		IT Brown Bag Training Session
+With warm regards,
+Joseph Cherian and Robert Jarrow
 
-Please forward this to everyone in marketing.  This is a presentation on nominations, scheduling, allocations etc. given by Lynn Blair. This is for anyone who wants a basic course on scheduling, and can also be a refresher for those already familiar with this.  Please include the Minneapolis, Omaha, and Houston marketing groups.
+Cc: Professor Robert C. Merton
 
-Thanks, Jo
- Training session on Nominations, Confirmatins and Scheduling process.  Presentation given by John Buchanan and Lynn Blair
+Joseph A. Cherian
+Associate Professor of Finance
+Boston University School of Management
+595 Commonwealth Avenue, Room 522H
+Boston, MA 02215
+TEL: 617-353-2679 (O)
+  617-353-6667 (Fax)
 
-	Ava, schedule time for you, Terry and I to meet next week and talk about
-	the training and get the handouts ready.  Thanks. Lynn	
+   
 
-Lynn, do you need to know who will be attending?  Will there be any handouts?
+Greg, FYI - Jeff asked me to forward this to you for your review.  SRS
+Mr. Jeffrey K. Skilling
+President and C.O.O.,
+Enron Corp.
 
-Deb, I plan to attend.  Thanks, Tom.
+Dear Jeff,
 
-Date:		Tuesday, October 16, 2001
-Time:		11:30 AM-1:00 PM.
-Location:		(Video-42C2/Oma 696/MSP) 
-Topic:		IT Brown Bag Training Session
-
-Please forward this to everyone in marketing.  This is a presentation on nominations, scheduling, allocations etc. given by Lynn Blair. This is for anyone who wants a basic course on scheduling, and can also be a refresher for those already familiar with this.  Please include the Minneapolis, Omaha, and Houston marketing groups.
-
-Thanks, Jo
- Training session on Nominations, Confirmatins and Scheduling process.  Presentation given by John Buchanan and Lynn Blair
-
-	FYI.  Thanks. Lynn
-
-We have been under burning at the Great Lakes - Carlton Interconnect for the past few days.   Gas Control was seeing what appeared to be a good flow rate but due to a calibration error between our Seimens Controller at Carlton and the Great Lakes computer we have actually been under burning.    The Control Tech - Roger Salmi - is performing a calibration now and we should be sync'd up with Great Lakes this afternoon.
-
-I have passed this to Gas Control and they will make the necessary adjustments to correct the imbalance once Roger has completed the calibration.
-
-Tks - Mike W. - NNG Measurement Desk - 713-853-7742
-
-	FYI.  Thanks. Lynn
-
-FYI
-Alma- please make the appropriate meter station remarks for both Sept & Oct volume statements that the down time was confirmed by Tony Simpson in case Gas Logistics calls and says otherwise----.Our volumes look good for both months so far and we should not be changing anything.
-
-Mike thanks for the info. We show a few hrs on the 4th starting @ 3 AM but the majority begins around noon 
-Just heard from Jim Westbrook and he confirmed that our meter is OK - the plant was down for expansion so the 0's are good.   Should start seeing some volumes with the gas day of the 4th.
-
-Bill Anderson with U.S. Energy was convinced that they had been taking gas during this time.  Tony Simpson with Exol confirmed that they had not.
-
-Will close the ticket.
-
-tks - Mike W. - NNG Measurement Desk
-
-Owatonna Team - Please pass to Jim Westbrook:
-
-Looks like we lost the meter pulsar signal or module on the 25th - No measurement since.    Passed to Jim Westbrook - Owatonna Team.   Will need to get Sep. volumes to GMS for accounting close.
-
-I passed to Bill Anderson with U.S. Energy.
-
-:Jim - please let the NNG Measurement Desk know when you get the meter back up.
-
-GMS - Bobbie - please pass to the GMS accounting rep for this station.
-
-Tks - Mike W. - NNG Measurement Desk - 713-853-7742
-
-=09Ava, please update my email lists.  Thanks. Lynn
+This email is from Robert Jarrow (Cornell) and myself (Joe Cherian). I hope
+you recall meeting/lunching with Bob Jarrow & me when you keynoted at my
+1999 Math Finance Day conference here at Boston University. I wanted to
+introduce you to SKG Inc., a startup that is focused on providing an
+innovative service to the electronic trading community. Messers Kuppuswamy
+Seshadhri, Sriketan Mahanti, and Gaurav Mallik are the principal founders
+of SKG, Inc. Bob Jarrow and I represent the company's Scientific Advisory
+Board. Nobel laureate Robert Merton, who also sat on our table during your
+keynote address, very kindly serves as an ad hoc Senior Advisor to SKG and
+has been an invaluable resource to SKG, including putting us in touch with
+JP Morgan. Coincidentally, the C.O.O. of JP Morgan Capital Corp. Ed
+Colloton, in an April 7 meeting told us he would introduce us to the C.F.O.
+of Enron Online, whom he knows and at which he felt SKG would have huge
+value-adding opportunities. However, given Ed's busy travel schedule, I
+don't believe he has been able to do that yet. Hence this joint decision by
+Bob Jarrow and myself to send you this email.

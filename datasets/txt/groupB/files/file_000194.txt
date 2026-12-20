@@ -1,75 +1,74 @@
-She will check with Dad and let you know?????  I don't quite get all of this 
-either. 
+KK
 
-Do you think that she might have been hoping that Dad would come up with a 
-plan?  (Despite her comment that they were not "celebratory" about the 
-occassion.)  Who knows...
+I created an Inactive Books folder in the Netco file for all currently unused books.   O:\erms\erms_adm\Netco\Inactive books
 
-Keep me posted - and please do me the favor of shaking me if I get like that 
-too.  --Sally
+They are Texas2, Texas6, East4, East5, Cent4 and Cent5.
 
-Sally,
+Thanks
 
-I talked to mother last night about the dinner idea---boy is she hard to
-read on this--told her out idea about a dinner in town and that she might
-want to invite cousins--told her we probably wanted to go ahead a reserve it
-because June was a busy time---she said she'd talk to Dad and then let me
-know!!!????!!!????
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
+ 
 
-As an aside, Brigeda's school year will be extended a week--until 6/1
-because of losing a week for the air quality testing--so am not sure if we
-could have made the N.C. deal anyway....
+Let Russ know also so he can break this up for TDS.  Have him create a roll up for South and Northwest and a total west that sums up both.
 
-If I get to be like Mom or Dad, smack me around, ok?
+FYI - the west is wanting to split the region into two regions.  Stephen, I know you have been working on mapping the P&Ls for reporting purpose, the attached file breaks down those two regions.  We want to call then Southwest and Northwest.  They will be headed by Phillip Allen and Mike Grigsby respectively.  Please let me know if you have any questions.  Thanks.
+PL
+ << File: Trader Matrix.xls >> 
 
-Cindy
+Outstanding!!!!!!!!!!!!!  That's the best news I've heard all day : )
 
-I do know Jana.  She has worked in various positions within my group for 
-years since she joined us in the analyst program.  She has not been the 
-strongest player.  Her level of accuracy has not been what we would have 
-liked in many of the roles that she has played for us (confirmations and 
-settlements).  And despite feedback, she is one of those players that just 
-has never quite viewed her performance level in the same light that we see 
-it.  She currently supports trading operations for South America, reporting 
-to Martha Stevens under Scott Mills.  Let me check with Scott on his thoughts 
-about her current performance and on her in an HR role.  I will let you know 
-what he thinks.  It may be to date that we just haven't had Jana in the right 
-role for her.  If I remember correctly, she was originally a teacher who went 
-back to school to get a business degree.  Very sweet, pleasant to work with 
-and personable.  I will get back with you after I have talked with Scott, or 
-I may have him leave you a message.   
+They are gone.
 
-Cindy Olson@ENRON
-11/09/2000 10:05 AM
-Sally, do you know Jana?????  Would you recommend her???
-Jana Morse
-11/09/2000 09:05 AM
-Cindy,
-I just wanted to thank you for you time, information, and encouragement 
-yesterday.  Any guidance you can provide on how I should approach a career 
-change to Human Resources is very welcome.
+Thank You,
 
-I've attached my resume for your review and consideration.  I look forward to 
-hearing from you soon.
+Bill
 
-Thanks again,
-Jana Morse x30972
+These portfolios have been deleted from the Netco database.
 
-FYI - Check my voice mail message that I left for you and call me when you 
-can.  
-Rick Buy
-01/30/2001 11:01 AM
-A "Doorstep" inspection of this business was performed in accordance with our 
-procedures and apparently this business is a disaster!!! We need immediate 
-action on this up to and including shutting it down. This was the worst we 
-have seen at Enron and I don't even want to put in this email what I heard 
-was going on there. 
+Thanks
+Lamya
+x54188
 
-We need a coordinated solution here asap to avoid a real disaster, if there 
-isn't one already. I'll speak with Rick Causey here about what immediate 
-action we should take but the more you guys can dig into this the better. 
-More to come.
+Can you please write a script to delete these records.
 
-Rick
+Thanks
+Sundar
 
-Not sure that this reached you the first time.  My address was flawed.
+Would you please remove these books
+
+Bill
+
+Bill,
+
+Can we delete the Chicago books from Global Counterparties.  We will not be using these books at all.  Let me know if this would be possible.  The GCP id's are 166896, 167105, and 166898.  Thanks.
+
+John
+
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
+
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
+
+Thanks
+
+KK
+
+Meeting to discuss what estate data needs to remain in Netco.
+
+1) Namely price curves, core data
+2) What data can we legally bring over to Netco?
+
+David Poston/ Ramesh Ganapathy, please extend to other user base as needed.
+
+Please extend to other's I may have left off.  If this does not apply to your area, you don't need to attend.
+
+Regan
+
+Could we change the gas daily intra-month and index to GDM and GDY, rather than GDL and GDX.  Tell me how much trouble that is to change.  IT also made some changes to the physical org region names.  I will have to get you those changes.
+
+Thanks
+
+This is a list of RisktRAC book-ids corresponding to what has been created in ERMS. Let me know if the book-id naming is ok with you.
+
+Regards,
+Ramesh

@@ -1,75 +1,77 @@
-SAVE THIS link <http://texasmonthly.savethis.clickability.com/st/saveThisPopupApp?clickMap=saveFromET&partnerID=989&etMailToID=1882864300>	 FORWARD THIS link <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=forward&etMailToID=1882864300&partnerID=989>	
- 	
-Please note, the sender's email address has not been verified.	
- 	  	
-Get your EMAIL THIS Browser Button and use it to email information from any Web site.	  <http://texasmonthly.emailthis.clickability.com/et/emailThis?clickMap=browserButtons>	
- 	  	
-	  <http://images.clickability.com/eti/spacer.gif>	
- 	  	
+Enron Power Marketing, Inc.
+Kimberly Indelicato Office:713-853-3031
+Trading Support Fax:713-646-2443
+kallen3@enron.com
 
-Tom,
+I've forwarded both these e-mails to Tom. He's in a trading meeting right 
+now, but we'll clear up the energy type when he gets out.
 
-I agree w/ this position (67,016 Peak) as of last night.
+Kate
 
-Thanks,
+Tom entered this trade as Firm and FPL says on their confirmation as 
+Transmission Contingent. Which is correct?
 
-Errol, X5-8274
+KI
 
-Hi Errol, 
+Enron Power Marketing, Inc.
+Kimberly Indelicato Office:713-853-3031
+Trading Support Fax:713-646-2443
+kallen3@enron.com
 
-We're trying to generate our executive reports for Power positions from EnPower directly (trying to avoid using multiple spreadsheets). For the Financial group's power positions, I'm using the GASPOW portfolio in Enpower. For effective date 10/24, the query returned the numbers below for Peak and Off-Peak, respectively. Please confirm that these are correct and that these numbers capture all of your traders' positions.
+This deal also has firm energy while the counterparty says non-firm....?
 
-Thanks.
-- Tom
+Tom entered this trade as Firm and FPL says on their confirmation as 
+Transmission Contingent. Which is correct?
 
- << OLE Object: Picture (Metafile) >> 
+KI
 
-Looks good.  Settlement is last nite's settle.
+Enron Power Marketing, Inc.
+Kimberly Indelicato Office:713-853-3031
+Trading Support Fax:713-646-2443
+kallen3@enron.com
 
-Errol
+Tom says this deal was firm energy, but it is transmission contingent. When 
+Tom did the deal with FPL, he said he wouldn't buy it unless the energy was 
+firm. The power has already been delivered, however, so Tom said it shouldn't 
+matter what kind of energy the confirm has, so for the sake of getting it 
+done, he said just to agree with what they have in their confirmation. Does 
+that make any sense? And the same goes for deal 516506.
 
-Errol,
-
-Please review and revise as necessary or confirm to me that this is acceptable to send (I just need the actual settlement date)
-
-Diane
-
- << File: Carr-Expit 10.25.doc >> 
-
-fine
-
-Correction!
-
-13 through the 31st.
+He is still disputing the price (where Enron shows $90 and FPL shows $95 in 
+deal 517520), and he's expecting a call back from Jeff Wallace on that.
 
 Thanks,
+Kate
 
-Dan
+Kate, could you ask Tom if this transaction is suppose to be Firm in Enpower. 
+Their confirmation says Non-Firm, Transmission Contingent. Could you ask him 
+which is correct?
 
-Sounds good
+Enron Power Marketing, Inc.
+Kimberly Indelicato Office:713-853-3031
+Trading Support Fax:713-646-2443
+kallen3@enron.com
 
-Errol,
-
-I would like to take vacation starting on the 13th and ending on the 28th.
-
-Please let me know if there is a conflict as soon as possible.
+All of these have been changed to CAISO energy and respective traders have 
+been notified.
 
 Thanks,
+Kate
 
-Dan
+Kimberly Hundl@ENRON
+03/05/2001 01:58 PM
+Please let me know whether these deals have the wrong energy type.  They all 
+have np-15 or sp-15 delivery points.
+Thank you!
+Kim
 
-what is this?
+All deals with NP-15 or SP-15 delivery points should use CAISO energy.
 
-Errol,
-
-Do you know if the trade below Frank is talking about was booked to NGI-Malin or to another curve.  His concern is that there isn't a volatility curve set and the P&L/Positions may be off.  
-
-KK
-
-Bharat was digging around in ERMS and noticed that NGI-Malin is missing a vol curve.. 
-The immediate concern was gas VAR, and think I'm, okay given below?
-The second concern is Larry May.
-Larry booked $8MM last week on SoCal option trade.  The question I have is where is his vol curve?  How can he book $8MM when he isn't even posting a vol curve for Malin?was his trade elsewhere
-Can you all noodle around for me?
-Thanks
-Frank
+Thanks,
+Kate
+Kimberly Hundl@ENRON
+03/05/2001 01:58 PM
+Please let me know whether these deals have the wrong energy type.  They all 
+have np-15 or sp-15 delivery points.
+Thank you!
+Kim

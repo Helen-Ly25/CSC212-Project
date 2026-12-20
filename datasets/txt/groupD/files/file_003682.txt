@@ -1,74 +1,74 @@
-Any GCP adjustments will be highlighted in red.
+Please go to this site, then print the map out in color.  I cannot print to Valena currently.
+Thanks,
+Bill
+ 
+ http://www.transmission.bpa.gov/eric/oasis/maps/
 
-Attn. GCP_London:
-There's a new EOL Counterparty listed in the UK. Please respond.
+  Fun Transmission link...proposed oasis...
+ 
+ http://www.transmission.bpa.gov/eric/oasis/maps/
+
+Group,
+
+Dave Perrino will be providing us a presentation on losses during the second week of July (tenatively scheduled for the 11th at 4PM).  There is some math/electrical engineering involved. I have attached the presentation that Dave will give.  Please take about 10-15 minutes to get familiar with the presentation and prepare your questions. 
+
+Thanks,
+Bill
+
+Bill,
+
+Attached to this message is the presentation I am prepared to share with your real-time traders.  Please let me know when you'd like to reschedule me to make this presentation.  
+
+As we discussed a couple weeks ago I have other ideas relating to power systems operations that you may find benefical to share with your trading group.
+
+Kind Regards,
+
+Dave
 
  
 
-Best Rgds.
+D'Ann,
+This needs to go to Bill Williams, not Bill Williams III.  The difference is subtle but is rather important if you want the correct person to receive your message.
+Please make the appropriate change in your contact lists and address book.
 
-Samuel x3-9890
-ENW_GCP
+Thanks,
 
-Please see attached.
+Bill Williams III
 
-Harry - are you the right lawyer to look at this?
-	Robert B Cass
-	04/16/2001 04:52 PM
-		 
-Please approve the following product type in Datamanager after 11:00 p.m.  
-See the steps for approval below.
+Manager Short Term West Hourly Trading
+503-464-3730
 
-US Steel Hot Rolled Plate Phy
+Hello Everyone,
 
-Website Short Description of Product Type:  US HR StlPlt Phy
+Here is the PSR for the week of July 2, 2001:
 
-Product Type:
-Reference Period:
-The term of the Transaction shall be from the Effective Date (or start date) 
-to the Termination Date (or end date). The Effective Date (or start date) is 
-01 Oct 2001. The Termination Date (or end date) is 31 Oct 2001.
+ 
 
-Product Additional Information (example):
-The Transaction is for hot rolled steel with a thickness of 1" and a width of 
-72 inches. 
-The transaction is F.O.B. Reserve Marine Terminal in Chicago, Ill Metro 
-Area.  F.O.B. refers to the following terms: Seller is responsible for 
-freight, unloading and storage up to and including delivery in warehouse, 
-Buyer is responsible for storage, loading and freight after delivery.  The 
-Contract Quantity shall be quantity submitted by Counterparty via EnronOnline 
-(5% greater or lesser allowance at Seller's option). Each calendar month 
-during the term of the Transaction will be a Dispatch Period.  Enron will 
-guarantee delivery by the 20th of each scheduled Dispatch Period and accept 
-supply to the 15th of each scheduled Dispatch Period.  Payment shall be made, 
-against the receipt of the required documents outlined in the General Terms 
-and Conditions, in the Contractual Currency by telegraphic transfer no later 
-than 30 calendar days after the date on which the Commodity is released to 
-Buyer.
+Thank you,
 
-Currency:
-The price is quoted in US Dollars per unit of volume, which will be the 
-Contractual Currency.
+D'Ann Gordon
 
-Unit of Measure:
-The unit of measure against which the price is quoted shall be net tons (2000 
-lbs) and the quantity shown shall be in net tons per month.
+Group,
 
-STEPS FOR APPROVAL:
+Here is the most current information regarding charges from the CAISO, the FERC Ruling and the Price Cap.
 
-click the  START button 
-select  PROGRAMS
-select  TEST APPLICATIONS
-select ENRONONLINE CLUSTER(PROD)
- PROCEED WITH USUAL LOGIN/PASSWORD 
-click the Enron Online Production Cluster "START" button  
-select EnronOnLine (this is the EOL Datamanager)
- PROCEED WITH EOL LOGIN/PASSWORD
-click on the "+" for EnronOnLine
-click on the "+" for Product Types
-click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
-select the product requiring review as stated in e-mail above
-Right "mouse" click on "properties" to view product set-up 
-TO APPROVE:  Right mouse click on "Approved"
+1.  The current price cap is $91.87.  We should continue our practice of not selling over the cap, however we can (and should) buy over the cap if necessary for the system reliability of our service customers.
 
-Thanks Bill - appreciate your help!
+2.  The FERC order specifies a penalty of $100 per mw for underscheduling load (greater than 5% per load zone underscheduled).  Despite the CAISO's repeated protests (and the IOU's complete disregard of this order), WE can expect to be subject to this penalty.
+
+3.  When a WARNING is in effect the CAISO will be making out-of -market calls.  These OOM calls will not show up in the expost or beep stack.  Therefore when power supplies become tight, the prices in the "expost" may actually drop.  We should continue our practice of NOT leaving uninstructed energy in the CAISO whenever possible.
+
+4.  We should continue to participate in the CAISO congestion market.  The CAISO frequently has unexpected hourly path loadings, and congestion has occurred in the hour ahead market that was not present in the day ahead market.
+
+5.  Remember to include CAISO export fees, Tie Meter Multipliers/import fees and grid management fees in your CAISO calculations of wheeling charges.
+
+We will have a real-time meeting on Monday July 9th at 4:30 PM in Mt. Hood.  We will discuss other changes in the market at that time.  Please make plans to attend.
+Thank you,
+Bill
+
+Please be aware that remote connectivity into the  Enron network has changed, IPASS is no longer available. Remote Connectivity into Enron may be obtained by using the eConnect solution.  Authorization to use eConnect may be requested via the eRequest system (you will find a link to eRequest on http://itcentral.enron.com).
+
+Email is accessible from any computer with internet connectivity by logging into Outlook Web Access http:\\mail.enron.com with your NT login ID and password. Accessing OWA does not require an eConnect connection.
+
+Please direct all questions or concerns to the Resolution Center at 713-853-1411
+ETS customers should direct inquiries to the ETS Solution Center at 713-345-4745

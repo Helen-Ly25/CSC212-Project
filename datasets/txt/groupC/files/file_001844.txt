@@ -1,76 +1,75 @@
-I'm not familiar with the fraud limitation towards the end of Section 6.  Is 
-this particular to credit derivatives?
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-With respect to the third paragraph of Section 9, we need to be aware that 
-these GTC's can be accepted by any EOL user while the ETA must be accepted by 
-the Mater User.  It is not entirely clear that all sub-users will have the 
-authority to amend the ETA.  Is the purpose of the second sentence to 
-"deactivate" master agreements that might otherwise control the transaction?  
-If so, in other circumstances where we needed to force the GTC to override a 
-master, we have taken additional steps to notify the affected 
-counterparties.  (I can't remember if we required that the counterparty 
-execute a side letter or if we just notified them that acceptance of the GTC 
-would acknowledge that the master did not control.)
+schedule 30 min to sit down with me either mon or tues after 430.  if you want to get info, sending out an email survey is not the right way.  much easier to respond to a question in voice rather than typing it out.  
 
-I'm sure you guys have spent untold hours on the definition of Bankruptcy 
-Event, but I do want to point out that under US bankruptcy law it is 
-impossible to have an involuntary bankruptcy dismissed within 30 days.  If we 
-actually want the poor unsuspecting Reference Entity to have a chance to have 
-the case dismissed, 90 days might do it (I am told that the various periods 
-for notices and responses prior to the date a hearing may be held add up to 
-more than 60 days).
+<cwomack@rice.edu> on 04/09/2001 04:17:59 PM
+Hello Mr. Arnold,
 
-I'm uncomfortable with the use of the term "Month."  What would the Effective 
-Date be for a transaction entered into on December 30?  You could argue that 
-it is either the last day of February or the first or second day of March.  
-The ambiguity could be resolved by using a number of days and a business day 
-convention.
+Thank you for speaking with me today with Kenneth Parkhill.  Unfortunately,
+none of my teammates are available to meet with you today.  Would you please
+review our questionnaire and reply back to me with your comments about the
+questionnaire and answers to any questions that apply to your work.
 
-This is probably an issue for all of our derivatives  -  should we apply a 
-different interest rate to non-US$ payments?
+We will follow up with you later this week if we have questions.  Thank you
+for your help.
 
-It is Mark Haedicke's relatively unwavering policy that US. derivatives 
-trading agreements be subject to arbitration.  We rarely submit to the 
-jurisdiction of NY courts unless the counterparty is incorporated outside the 
-US.  Unless you have received a special dispensation from Mark, there is some 
-straightforward arbitration language in the ENA financial GTC.
+Charles Womack
+2002 Rice MBA Candidate
+281-413-8147
+cwomack@rice.edu
 
-Our other derivatives agreements contain confidentiality provisions - have we 
-decided not to include one here for a particular reason?
+ - Questionnaire.doc 
 
-Again. sorry for the delay.  I will be here all week and happy to discuss any 
-of these points.
+										probability   *	payout	=
+1 heads									.5		0	= 0
+   tails		2 heads 							.25		1 	= .25
+		    tails		3 heads					.125		2	= .25	
+				   tails		4 heads			.0625		4	= .25	
+						   tails		5 heads	.03125		8	= .25
 
-Mark
+which game is that?
 
-Edmund Cooper
-02/15/2000 10:29 AM
-Dear Gavin,
+Expected value of game = 1/2 * 0 + 1/4 * 1 + 1/8 *2 + 1/16 *4 +1/32 *
+8+....
+                   = 0        +.25       +.25      +.25      +.25      +...
+                   = infinity
 
-Thanks for the latest drafts of the GTCs. 
+Please respond to <epao@mba2002.hbs.edu>
 
-I have spoken with Paul about the comments on the GTCs from Tax in Houston, 
-and I have also spoken with Tax in London, and there are a few small changes 
-to the tax provisions of the GTC which London Tax feel appropriate.  I have 
-marked-up the proposed amendments and have also made a few other small 
-tidy-up changes as well.
+rules to a game:
+You flip a coin. If you get tails you win 0.  if you get heads, i give you
+$1.  Keep flipping until you get a tails, at which point you walk away with
+the money.  however, each heads you get after the first you double your
+money.  So if you flip heads 3 times and then tails, you get $4.  What's
+you bid/offer on playing this game?  (would you pay $.5 to play? $1? $2?
+what you charge me play against you?)
 
-I have made the changes to the US GTC (with collateral) and these changes 
-should be reflected in all the other GTCs EXCEPT that the amended references 
-to "the United States" in Section 11(B) should remain as references to "the 
-United Kingdom" in the non-US and non-Canadian GTCs.  Please let me know if 
-this is unclear.
+eat my shorts
 
-Unless you have any comments on these revisions, please could you prepare 
-amended versions of the GTCs in anticipation of any final changes from local 
-counsel.
+3:1 and your on
+Jen Fraser
+Enron Global Markets Fundamentals
+713-853-4759
 
-Many thanks,
+the implied market on that from put spreads is 5.3:1.    I'll take 4:1.    that's all the juice i'll pay.
 
-Edmund.
+Most import  - the wager - I will take the over on May NG (4.95). 2:1 is okay--- $5 per penny okay? 
 
-Jennifer:
+Agree - Products
+Rally is not different for products. 92% of heating oil is made ondemand  (storage is not as important as in nat gas) Heat will get ugly this October and then give it up (unless we have 7 blizzzards in the Northeast very early). 
+SOme things to consider :
+1- in the next 3-4 weeks we will finish the very heavy maintenance season and be in full blown gasoline season.
+- yields will be preferentially shifted for HU
+3- nobody will pay any attention to HO
+2-HO will have incremental demand due to utlity switching and will quietly build slower than last year 
+4- therefore by September everyone will freak out
+5- After the OCtober contract expires (HO) , everyone will realize (similar to NG) that the world will not end.
 
-Our records indicate that a draft was delivered to you earlier this week.  If 
-you do not have it, please let Marie Heard (x33907) know and she can get you 
-another copy.
+Where does this get us:
+1- Sell q3 HU crack and by Q4HO crack (By the time q3 prices out--the wind will have been taken out of HU sails - plus you can do it month avg--therefore less noise)
+2-Benefit from heat's recent excitement -- sell HO calls (June -Aug), buy ng puts nov-jan
+
+Ng-Disagree:
+I think prices stay high through June. The big drop off come some where in July 15 to Aug 15 and downhill from there. (Looks like 1998)

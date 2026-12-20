@@ -1,77 +1,75 @@
-__________________________________________________
-Do You Yahoo!?
-Make a great connection at Yahoo! Personals.
-http://personals.yahoo.com
+? Warm weather so far this winter released pressure in the North American
+gas market - this pressure has already begun to resurface.
+? Winter storage and supply appear adequate, injections next summer could
+still challenge supply availability.
+? Northeast price volatility will continue, with or without added pipeline
+capacity.
+? Canadian supply - meeting demand.
 
-What the hell are you talking about?
+To view and listen to a replay of this presentation (an example of a new
+technology we are using), please click on the link above.
 
-What would you think about me pulling a Darin and keeping my options open?  Pretty shitty?
+**end**
 
-F.U.!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Follow URL for playback.
 
-Just kidding.
+Les,
 
-Dear West,
+Thanks. The same to you. Merry Christmas to you and your family.
 
-We talked briefly on Monday about our commitment to a full work day at Enron.  If you are in the office, then please be prepared to contribute to the group for a full day.  Our schedule now calls for critical communication in the afternoons.  We need to know that each employee will be here every day to create the consistency needed to outperform the rest of the market.  
+Vince Kaminski
 
-We want to remain as flexible as possible with all traders when it comes to an emergency, but remember that you have a commitment to Enron to contribute a full work day.  
+Les Clewlow <Les_Clewlow@compuserve.com> on 12/19/99 02:39:58 PM
+Hi All
 
-Please organize your vacation on the west desk calendar with Ina and coordinate any early afternoon departures with Ina and myself.  Also, prepare to have your markets covered when you leave the office early.
+Merry Xmas and a Happy New Year!
 
-Sincerely,
+Les.
 
-Mike
+Kevin,
 
-Too good!
+Please, help Stinson.
 
-http://www.madblast.com/oska/humor_bin.swf
+Vince
+Stinson Gibner
+12/22/99 01:59 PM
+Shirley:
 
-Marc Poulson
-Enron Xcelerator
-1400 Smith St. 0518e
-Houston, TX 77002
-713.345.7875
-Fax: 713.646.4735
+Can I get a small white board for the South wall of my office?
 
-I look forward to hearing about the new romance stuff!!  Hope to see you 
-soon.
+--Stinson
 
-Per my discussion with Jeff Skilling, Rod Hayslett will be added to the 
-Executive Committee.
+Clayton Vernon@ENRON
+12/22/99 10:40 AM
+Vince-
 
-Thanks,  Stan
+I have a simplified version of Brad's model in mind.
 
-Great.  Just what we needed.
+The "no arbitrage" condition equates trading margins across the country. 
+Costs of transmission rise with congestion on the network. Wellhead supply is 
+almost completely price- elastic, while burner-tip demand is almost 
+completely price inelastic. Storage is rationalized as a perpetual call 
+option.
 
-I am glad that everything worked out.  Good luck in your new job!
+The least time-variant parameters are the costs of injecting and withdrawing 
+gas from storage to the pipeline, followed by the costs of delivering gas 
+from the wellhead to the pipeline. The intermediate-variant parameters are 
+the capacity-dependent costs paid to the pipeline (above shrinkage) for 
+transmission. The most time-variant parameters are the trading margins and 
+the valuations of the storage option.
 
-Thanks.  Glad you had a good time
+There are 8 parameters to be estimated at each major node of the betwork. 
+They are identifiable in either of two straightforward ways: using a short 
+time series of the last 3 days prices based on the assumed variability 
+mentioned above, or point-estimates ("calibrations") using only today's data 
+based on a node-based model of competition between pipelines where pipes with 
+the same region of origination, albeit markedly different terminus, price 
+versus capacity similarly, "competing" for outflows.
 
-Thank you very much!
+I will write this up for you in Scientific Word and present it to you at your 
+earliest convenience.
 
-Yes, you will be able to bring a guest.  I will make a note to send you two
-tickets for Saturday.
+Clayton
 
-Lynda C. Watson
-Sr. Executive Assistant
-Shell Gas Transmission, LLC
-1301 McKinney, Suite 700
-tel:  713-230-3108
-fax: 713-265-3108
-lcwatson@shell-gt.com
-
-John and I agreed that we would not send the letter at this time.
-
-In reviewing the key items of your business review with Jeff Skilling, he had 
-some issues with your new Broadband business.  Please provide me with some 
-more detail as follows:
-
-It was mentioned that we had spent around $13 million thus far on dark 
-fiber.  How much of the resultant capacity has been sold?  Are we laying the 
-dark fiber at risk?  In other words are we taking a long position in dark 
-fiber.  What is our capacity situation today?
-
-Do you have a business plan for this new venture..ie what is the anticipated 
-capital expenditures annually for this venture.  Who are the customers?  What 
-is the expected return?  What is the payback on our investment, etc.
+erik.a.wernevi@ac.com on 12/22/99 10:43:32 AM
+Dear Vince,

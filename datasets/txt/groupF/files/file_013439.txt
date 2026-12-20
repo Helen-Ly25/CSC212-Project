@@ -1,0 +1,78 @@
+Product Descriptions
+
+==============================================================================
+=====
+
+STEPS FOR APPROVAL:
+
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
+  
+Thanks - Rob Cass  -  Melba Lozano
+x35491   x58986
+
+What's the scoop on this?
+	Jane McBride@ENRON
+	10/24/2000 07:47 PM
+		
+Dear Tana,
+
+I was surprised to see that Idemitsu Kosan Co., Ltd. has not been approved 
+for (did not apply for approval for I guess) any Japanese products; in which 
+case I wonder why they are using the Japanese parent company and not a US or 
+other sub.  As per email yesterday, fine for them to do EOL trading generally 
+but could you just check that it is the Japanese entity which has been 
+approved and that they will not be doing any Japanese products.
+
+Thanks.
+
+Jane McBride 
+
+	Edward Sacks@ENRON
+	10/25/2000 09:25 AM
+		 
+Just following up from our conversation last week.  We continue to do a large 
+amount of transactions with this counterparty which are being confirmed 
+through our long form agreements without credit terms.  To the extent that 
+you decide not to forward the ISDA at this time, please let me know so that I 
+can make a determination whether or not we need to reduce trade in order to 
+control Enron's credit exposure.  Please let me know the status.
+
+Thanks,
+Ed Sacks
+
+	Stacy E Dickson
+	10/25/2000 09:50 AM
+		
+That is fine.
+
+Gillian spoke to Jeff Kinneman and he would like to get whatever 
+documentation would be required to permit him to execute documents here in 
+Houston on a going forward basis for Credit.com.  We don't know what it will 
+take to do this, but it really isn't practical for us to get Jim Derrick or 
+Mark Frevert to sign.  
+
+	exchangeinfo@nymex.com
+	10/25/2000 11:50 AM
+		 
+Notice No. 00-362
+October 25, 2000
+
+Re: Revised Crude Oil Options Expiration Date
+
+It has come to the attention of the Exchange that some earlier publications 
+may contain an incorrect option expiration date. Please be advised that the 
+expiration date for the Crude Oil Options December 2000 contract month (LO 
+Z00) has been revised to Tuesday, November 14, 2000.

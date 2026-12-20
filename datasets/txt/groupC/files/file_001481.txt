@@ -1,74 +1,75 @@
-"Howard J. Weg" <hweg@pgwlaw.com>
-	04/26/2001 09:47 PM
-		 
-Brian:
+click the 	START button 
+select 	PROGRAMS
+select 	TEST APPLICATIONS
+select	ENRONONLINE CLUSTER(PROD)
+	PROCEED WITH USUAL LOGIN/PASSWORD 
+click the	Enron Online Production Cluster "START" button  
+select	EnronOnLine (this is the EOL Datamanager)
+	PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+TO APPROVE:  Right mouse click on "Approved"
 
-With respect to your first point, I will instruct Greenberg Glusker to
-modify the footnote regarding McCutcheon Doyle to indicate that the
-Committee "will consider supporting" an application under section 503(b).
-While the Committee has not yet considered the question, as you point out,
-nevertheless we anticipate that McCutcheon Doyle's assistance will be very
-helpful in the prosecution of the commandeering litigation.  If that proves
-to be true, as I suspect it will, the Committee should not hesitate to
-support a section 503(b) application on McCutheon Doyle's behalf at the
-appropriate time.
+CW
+3-7533
 
-With respect to your second point, one of the primary reasons discussed for
-the Committee's decision to hire the Greenberg Glusker firm was the strength
-of its litigation group, its experience with "inverse condemnation cases"
-and the need to move quickly to control the commandeering litigation.  The
-Committee did discuss its concerns regarding the attorneys retained by the
-Debtor to handle the commandeering litigation but I do not recall any
-reservations or qualifications concerning Greenberg Glusker's prosecution of
-the commandeering matter.  During our Committee meetings, Greenberg Glusker
-has already reported to the Committee the substantial time and effort it is
-devoting to the commandeering matter, along with the McCutcheon firm.  Of
-course, it goes without saying in any employment application that the
-Committee always reserves its right to change counsel or hire special
-counsel when appropriate.  Accordingly, I see no reason to make any changes
-to the Greenberg Glusker employment application to address this point.
+Just an FYI, my notes in my database reflect that Tri-State Generation is a Colorado Cooperative...
+Ditto credit --
 
-Please let me know right away if you disagree.  By copy of this email to the
-other Committee members, I ask that they also let me know right away if they
-disagree.
+Tri-State Generation and Transmission Association, Inc. is authorized to trade US West physical power products only -- not East -- pursuant to the WSPP agreement.
 
-Thanks for responding quickly.
+Leslie
 
-Howard:
+Please see attached.
 
-I don't believe the Committee has agreed to recommend that McCutcheon Doyle
-be compensated for its "commandeering" litigation support.  I'm not saying
-the Committee wouldn't, but we have not taken formal action.
+ << File: EOL 10-17-01.xls >> 
+Regards,
 
-Moreover, the Committee has yet to determine who should prosecute the
-"commandeering" claims once the Committee acquires control over them.  Prior
-to Greenberg, Glusker's engagement, the Committee determined to reserve for
-a later date whether special counsel should be retained.  I believe the
-Committee would like to hear from Greenberg, Glusker again a description of
-the firm's qualifications in this regard as well as interview other firms
-which may be qualified to take on the task.
+Wendi LeBrocq
+3-3835
 
-Brian Holman
+Please see attached.
 
-Brian L. Holman
-White & Case LLP
-633 West Fifth Street, Suite 1900
-Los Angeles, California 90071-2007
-Tel.  213.620.7781
-Fax.  213.687.0758
-bholman@whitecase.com
+ 
+Regards,
 
->>> "Howard J. Weg" <hweg@pgwlaw.com> 04/25/01 07:54PM >>>
-Attached is a draft of the Committee's Application to employ Greenberg,
-Glusker et al.  Please call in or email any comments to me by Friday, April
-27, 2001 at noon Pacific time.  If I do not receive any comments, I plan on
-signing the Application on behalf of the Committee at that time.  Thanks for
-your assistance.
+Wendi LeBrocq
+3-3835
 
-This communication may be privileged and confidential and is intended only
-for the individual or entity named above and others who have been
-specifically authorized to receive it.  If you are not the intended
-recipient, please do not read, copy, use or disclose this communication to
-others; also, please notify the sender by replying to this e-mail or by
-telephone at (213) 620-7700, and then delete the e-mail and any copies of
-it.
+OK for me.
+
+The product long description below will fall under the new product types:
+
+=09CAN Gas Phy Fwd East Spd < or =3D 1 Mo
+=09
+Credit (Tom Moran/Wendi Lebrocq) have approved copying the profiles for the=
+ new product type from the following:
+
+=09CAN Gas Phy Index Firm East < or =3D 1 Mo
+
+Please respond no later than 10am, Wednesday, October 23.
+
+Thank you.
+
+I think that it would be reasonable.  Thanks Stephanie.
+
+Tom/Wendi,
+
+What do you think about copying the profiles from Product Type - CAN Gas Ph=
+y Index Firm East < or =3D 1 Mo?
+
+Thanks,
+Stephanie x33465
+
+Please provide a sigma factor for the following new product type:=09(the cu=
+rrent sigma for CAN Gas Phy Basis East Spd is $0.10/MM)
+
+CAN Gas Phy Fwd East Spd < or =3D 1Mo
+
+Can Gas Phy Spd  Dawn vs Niagara   Nov01           USD/MM
+
+A Canadian Gas Spread Transaction which is entered into as two physical Tra=
+ << File: SPOT GTC Nat Gas ENA.doc >>=20

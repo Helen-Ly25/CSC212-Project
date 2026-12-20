@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>932</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 01:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 01:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 01:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 01:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 01:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 02:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 02:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 01:00:00 PM-04/04/2000 02:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>K's</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Kim:
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>933</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:25 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 02:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 02:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 02:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 02:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 02:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 03:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 03:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 02:00:00 PM-04/04/2000 03:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>TEP & SRP Trip</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+I am reviewing the list of 20 target customers dated 9/14/01 in an effort to set up a document drafting timetable.  
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>934</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:26 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>04/04/2000 03:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>04/04/2000 03:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>04/04/2000 03:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>04/04/2000 03:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>04/04/2000 03:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>04/04/2000 04:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>04/04/2000 04:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>04/04/2000 03:00:00 PM-04/04/2000 04:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Colstrip note</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+For financial trading purposes, I need an accurate list of trading counterparties reflecting the complete name of each legal entity.  Also, if a company is split into more than one legal entity (such as power and gas) for financial trading purposes, I need the names of both entities.
+
+Thanks.
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+here's the guaranty!
+
+Would it be possible for you to forward a corporate resolution indicating
+that the signatory
+ on the guaranty has full authorirization? Thanks in advance for your help
+
+Lauri GOODWYN   11/08/2001 10:54 AM
+(Embedded image moved to file: pic24464.pcx)
+
+apparently there has been a technical issue with the e mail i sent. it
+hasnt picked up all of the changes. i am bolding instead of using
+highlighting. the changes should be in para 1(b), 3(c), 4 and 7. i had a
+question in para 6.
+
+(See attached file: enronguarred.doc)
+
+Fimat USA Inc., a member of the NASD and SIPC, and a broker dealer and futures commission merchant registered under U.S. laws, makes no representation or warranty regarding the correctness of any information contained herein, or the appropriateness of any transaction for any person.  Nothing herein shall be construed as a recommendation to buy or sell.  Except as indicated otherwise,  Fimat and the Fimat Group refer to all companies or divisions of companies owned directly by Societe General that include the "Fimat" name.  Not all products and transactions offered by Fimat are available from all companies of the Fimat Group.
+
+ - pic24464.pcx 
+ - enronguarred.doc 
+
+Lauri:
+
+Enron Corp. would like to reexecute the guaranty (everything the same but with proper date) so we will deliver a new guaranty and certificate.  We ask that upon receipt, you return the guaranty that you are now holding.
+
+Thanks.
+
+Sara
+
+ok. we wil make the amendment and send it to you
+
+Sara.Shackleton@enron.com on 11/14/2001 11:09:12 AM
+
+Lauri:
+
+We are in the midst of obtaining the certificate.
+
+Also, I just noticed that the effective date is missing the year "2001".
+Would you like to insert it and we will initial?
+
+Thanks.  Sara
+
+Sara Shackleton
+Enron Wholesale Services
+1400 Smith Street, EB3801a
+Houston, TX  77002
+Ph:  (713) 853-5620
+Fax: (713) 646-3490
+
+    -----Original Message-----
+   Would it be possible for you to forward a corporate resolution
+   indicating
+   that the signatory
+    on the guaranty has full authorirization? Thanks in advance for your
+   help
+
+   ---------------------- Forwarded by Lauri GOODWYN/NYC/FIMAT on
+   11/12/2001
+   01:23 PM ---------------------------

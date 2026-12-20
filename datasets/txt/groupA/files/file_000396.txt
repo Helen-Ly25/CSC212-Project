@@ -1,76 +1,74 @@
-Just another reason, that I'm a Democrat.
+As I mentioned to you yesterday, it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted.  Do we need to execute a PMA with TXGLO to deduct those volumes from the next delievery?
 
-http://vegasinsider.com/vhtml/u/ce/column/0,2863,3214024,00.html
+Also isn't there an entry that is missing in your file to capture the $ cost of gas for the gas delivered to TXGLO?  Is that being captured in Unify or is it being manually entered by Gas Accounting?
 
-Jerry the Fixer
+Darren
+Do we need to execute a seperate deal ticket for the origination deduct?
 
-Thanks.  Bought Travelocity.com.  I had some extra cash sitting around in my 
-401K.
+Susan/Laynie
+What busines unit are these cost centers rolling up to (11814 & 27117?)
 
-DG
+ << File: TGLO GL Account Detail.xls >> 
 
-$20
+Eric:
+I reviewed the gas deals on Franks' spreadsheet and they agree with what is in Sitara.  As soon as I have the October gas numbers, I will forward them to you.
 
-DG
+Attached is a spreadsheet of the TGLO deals booked to the GL to help you with our current settlement position.  It is divided by debit/credit entries.  When the sales are booked, a debit hits the customer account to create the open sale to apply the cash to and a credit hits the revenue account (40004000 third party; 40005000 intercompany) for the profit center.  
 
-How cheap?
+Below is a summary of where we are on the sale dollars to EGM.  I have already sent an email to risk to update the demand fees for the prior months and to book Aug and Sept crude.  I will wait for the go ahead from Frank before I final them to the GL.    Let me know if you have any questions.
 
-Quick, give me a cheap stock that looks promising.
+Megan
 
-DG
+Status of Sales to EGM
+Cleared invoices		$3,905,963.20
+Open Invoices		$1,177,587.60
+To be booked		$3,093,424.22
+			$8,176,975.55
 
-Quick, give me a cheap stock that looks promising.
+ << File: TGLO GL Account Detail.xls >> 
 
-DG
+For.
 
-umm, gross.
+Ladies and Gentlemen:
 
- - training.jpg
+Attached is a letter from Bill Harper, NESA/HEA President, on behalf of the
+Board of Directors, asking you to vote on amending the name of the
+Association from NESA/HEA to NESA.  Please read the letter and cast your
+e-ballot by November 8, 2001 by replying to this message either "FOR" or
+"AGAINST".
 
-Dawn,
+Sincerely,
 
-Kam is out so I checked for Central also.
+Teresa A. Knight
+Vice President, Member Services
+NESA/HEA
 
-DG 
+ <<NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc>>
 
-We released more tonight.
+ - NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc << File: NAME CHANGE RECOMMENDATION TO MEMBERS 1.doc >> 
 
-DG 
+No changes.
 
-I just would not want to be the only person to bring someone.  So if we don't 
-offer this to everyone, I won't bring her.  I don't have a problem with it, 
-just wanted to see what you thought.
+Hi All, 
 
-DG
+Are there any changes and/or additions to the staffing for the week of November 5, 2001?    
 
-   
+The only addition I have listed is: 
+Tanya Smith beginning on 11/5/01 in Transport Rates. 
 
-What would you think about just Kristi coming?  I'm sure no one would have 
-any problems with that.  Especially since they got to bring someone to the 
-party last weekend.  Jeff is going too, I asked him about the budget and he 
-is totally fine with that.  Have people been asking if they can bring someone?
+Also, can you please tell me if any analysts/associates will be starting in your group and if any have left recently.   I need this information by Friday, November 2 at 12 noon.  
 
-  
+Thanks, 
+Elizabeth 
 
-I want to run something by you.  It sounds like we have some sort of budget 
-for Friday night.  I would like to offer everyone the opportunity to bring 
-someone with them but also explain that we may not be able to pay for it 
-all.  I guess the reason is I would like to have Kristi come with me, but am 
-willing to pay for her.  I would like to do the same for everyone else, but 
-don't want to offend anyone with the possibility that they may have to pay a 
-little $$.  Let me know what you think.  Thanks.
+Elizabeth Webb 
+elizabeth.webb@enron.com
+713-345-1694
 
-DG    3-9573
+FYI
 
-Thanks for the info and letting us slide one in.
+Sorry bout the first comment, did not totally understand... We will handle this via the OA process, where I'm working with the OA group that will allow us a bucket of income or loss and we will run this through Tom's P&L... This will be a pass through for Tom's book... O 
 
-DG    3-9573
+OW, 
 
-Russ Severson
-12/13/2000 11:49 AM
-When Gas Daily curves are created in ERMS, the rate server group has told me 
-that the GDP designated curves should be those that are 
-actually  published, that they can get an outside feed to pull in the rates.  
-Internally created curves used for gas daily purposes should be 
-designated as a GDC curve.  If curves created in the future could follow this 
-naming convention it would make the curve names more meaningful.
+What do you think about the orig deduct?  How do we usually handle orig on something like this?

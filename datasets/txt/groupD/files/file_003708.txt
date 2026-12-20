@@ -1,74 +1,74 @@
-Would you be able to comment favourably or otherwise when you get a minute?
+It's not been "prettified" yet, but you can see a pre-release version at
+http://gpcm.rbac.com.
 
-Many thanks
+Bob Brooks
 
-Andy
+Shirley,
 
-               OPEN MEETINGS FOR NOVEMBER 2001
+No problem.
 
-The Capitol Connection is pleased to announce that it will broadcast the
-Federal Energy Regulatory Commission Open Meetings on:
+Vince
 
-         Wednesday, Nov. 7, 2001, 10:00 am ET
-         Tuesday, Nov. 20, 2001, 10:00 am ET
+Shirley Crenshaw
+01/20/2000 02:49 PM
+Vince:
 
-Meeting dates and times are subject to change without notice. For current
-information, you can go to our website at www.capitolconnection.org <http://www.capitolconnection.org> for a
-link to the FERC's page or you can go to the FERC's web page at
-www.ferc.fed.us <http://www.ferc.fed.us>. The FERC Office of the Secretary can be reached at
-202.208.0400.
+I would like to take Tuesday, January 25 as a vacation day if possible.
 
-                 SPECIAL MEETINGS FOR NOVEMBER 2001
+Thanks!
 
-The Capitol Connection is pleased to announce that it will broadcast (via
-the internet and telephone) the following Federal Energy Regulatory
-Commission Special Meeting:
+George,
 
-Friday, November 2, 9.00 a.m. - 4:00 p.m. PST (12:00 noon - 7:00 p.m. EST)
-Topic:  Western Region's Energy Infrastructure and related matters.  This
-conference is being held at the WestCoast Grand Hotel in Seattle,
-Washington.  For the contract for this meeting, please go to our website at
-www.capitolconnection.org <http://www.capitolconnection.org>
+This is the first cut at the problem you gave us, done by my associate 
+Clayton Vernon.
+Please, feel free to call him with any question. Your friend should check 
+what were the sermons
+he gave on April 19 and April 25, in 1998 and 1999, respectively. 
 
-If you have an annual subscription to the Capitol Connection internet
-service, these meetings are included in the annual fee.  Please contact us
-if you are interested in signing up for either of these meetings or want to
-get an annual subscription to our internet service.
+Vince
 
-The Capitol Connection offers FERC meetings live via the Internet, as well
-as via phone bridge, and satellite, please visit our website at
-www.capitolconnection.org <http://www.capitolconnection.org>. or send e-mail to capcon@gmu.edu <mailto:capcon@gmu.edu> for more
-information. If there is a meeting you are interested in receiving, please
-call 703-993-3100.
+Clayton Vernon@ENRON
+01/20/2000 10:56 AM
+Vince-
 
-Sincerely,
+Here is an analysis of the fund giving at the church.
 
-David Reininger
+First off, it appears from the data that a special "appeal" for fund giving 
+was made (from the pulpit?) on April 19, 1998 and April 25, 1999, (perhaps 
+tied rhetorically into Income Taxes?). Then, by going back and incorporating 
+obvious dates from the calendars for 1997-1999, the following regression 
+analysis is made, where each effect is added independently:
 
-Renee,
+giving this Sunday = $4403
 
-I wrote "check" as the method of distribution on the form I dropped off last Thursday.  I thought it would be more likely for the distribution to be made off-cycle.  
-However, if the distribution could be made on-cycle I would prefer direct deposit.  Is this email sufficient notice or do I need to do something else?
++ a minor $3 weekly time trend (i.e., multiply by the number of weeks since 
+Jan. 5, 1997)
 
-Thank you,
++ no pure effect from last week's contributions (i.e., denies first-order 
+autoregressive effects)
 
-Phillip Allen
++ $2426 if Easter Sunday or the Sunday nearest Christmas
 
-Carlos,
++ $9695 if (pastoral appeal) April 19,1998 or April 25,1999
 
-I faxed you a copy of the contract to sell the property in Leander.  The title company is Chicago Title Company in Austin.  Their address is 1501 S Mopac, Suite 130, Austin, TX 78746.  Wendy Butters is the contact person.  Her number is (512)480-8353.
+- $340 if the Sunday falls on the weekend of a Monday Federal holiday
 
-Phillip
+- $50 if the Sunday following Thanksgiving
 
-Jacques,
+- $73  if a Summer weekend (June 1 thru August 31)
 
-Thanks for pulling together the copies of the organization documents.  Have you had a chance to gather the title work?
-Call or email when you get a chance.
+The pure time trend is very small, so an annual projection based on all 3 
+years data would be for giving to increase only a minor amount ($150) for 
+2000 assuming a similar appeal for giving is made this April.
 
-Phillip
+Clayton
 
-Renee,
+bradley romine <bradley@Stanford.EDU> on 01/20/2000 02:16:24 PM
+--
+Bradley Romine
+EES/OR Stanford University
+bradley@leland.stanford.edu
 
-Thank you for digging in to the issue of Deferred Phantom Stock Units.  It is clear that the payment will be made in shares.  However, I still don't understand which date will be used to determine the value and calculate how many shares.  The plan document under VII.  Amount of Benefit Payments reads "The value of the shares, and resulting payment amount will be based on the closing price of Enron Corp. common stock on the January 1 before the date of payment, and such payment shall be made in shares of Enron Corp. common stock."  Can you help me interpret this statement and work through the numbers on my account.
-
-Thank you,
+Professor Bambos,
+ 3pm on Wed. is fine with them. So I'll see you then in your office
+in terman.

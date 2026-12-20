@@ -1,75 +1,78 @@
-Thanks in advance for your assistance,
+Carol St. Clair
+EB 3892
+713-853-3989 (Phone)
+713-646-3393 (Fax)
+carol.st.clair@enron.com
 
-Tani  
+Suzanne:
+Can you order me some boxes?  I want to start going through my office and 
+figuring out what to send home when I go on leave.  thanks.
 
-Shijie Deng <deng@isye.gatech.edu> on 10/16/2000 11:00:46 AM
-Hi,
+Carol 
 
-Details of our session info. at the INFORMS conference can be found at the
-following link.  It'll be in the afternoon of 11/6 (Monday).
+Stacy:
+I spoke with John about this.  I think in the Master Physical language we 
+need to do 2 things to the existing language:
 
-http://www.informs.org/Conf/SanAntonio2000//TALKS/MD29.html
+1. Clarify that the exposure that is being subtracted from $50M is ENA's 
+Exposure.  The defined term in the ISDA is "Exposure".
 
-Since we have 5 speakers, I expect each of us will have no more than 20
-minutes to present.  Please keep that in mind and e-mail me if you have
-any questions.  Please also inform me if there will be any changes.  Look
-forward to seeing you all in San Antonio.
+2. Clarify that Counterparty's threshold is zero if as a result of 
+subtracting ENA's Exposure from $50M you get a negative number.
 
-Best regards,
+We will go ahead and draft the multi-product guaranty and copy you on the 
+draft that we send out.
 
-Shijie
+Carol
 
-Shi-Jie Deng
-Assistant Professor
-School of ISyE
-Georgia Institute of Technology
+	John Suttle
+	06/19/2000 08:29 AM
+		
+Carol,  
 
-Office Phone: (404) 894-6519
-E-mail:       deng@isye.gatech.edu
-Home page:    http://www.isye.gatech.edu/~deng
+Sorry for the confusion.
 
-Gentlemen:
+1) Yes - the guaranty should cover both contracts - $75MM to cover the 
+aggregate $50MM threshold.
+2)  I spoke with Jeff Hodge on whether or not this would work prior to 
+sending worksheets to you guys.  The idea is that there is a $50MM aggregate 
+threshold for the counterparty.  The ISDA will be a normal ISDA - with a 
+$50MM threshold.  The Master Physical will be the document that needs to be 
+customized to the new concept.  The Master Physical threshold language is to 
+simply read that there is a $50MM threshold less any exposure under the ISDA 
+collateral threshold.  I understood that Stacy or Jeff would adapt the Master 
+Physical to address any legal language differences in the contracts  - i.e. 
+"Exposure", "Termination Amounts" etc.   Your team needs only to provide the 
+ISDA to Stacy Dickson's group, and I believe they will draft the Master 
+Physical to their comfort level.  
 
-We have had favorable responses regarding the use of our Volatility
-Reduction Method (Roger, I've attached a copy of our article in case you
-hadn't seen it).  However, there continued to be a quibble about how to
-create the set of data points that would be inputs into the testing process.
+Please call me to confirm whether or not you need anything else on this  - 
+and whether or not you think it can go out today.  
 
-Last week the consulting arm of a "Big Five" accounting firm indicated that
-the following method proposed by us would be acceptable.  We believe this
-method overcomes the statistical problems that arise from using interest
-rate differences from overlapping ("rolling") quarters.
+Thanks,
 
-Method:
+John
 
-1)Calculate daily yield curve changes expressed as ratios, using historical
-rates from the most recent, say, two years. (Note: no overlap).  This
-results in a set of around 494 vectors of ratios (approximately 247 trading
-days per
-year).
+   Carol St Clair                06/16/2000 05:13 PM
 
-Example:
-If the first three yield curves in the historical set look like this:
-19980801   6.5  6.6  6.7  .........  7.2
-19980802   6.3  6.3  6.6  .........  6.9
-19980803   6.6  6.8  6.9  .........  7.1
+Brad and John:
+We have not sent out the ISDA draft on energen because I need calrification 
+on the following points:
 
-Then the change from 8/1/98 to 8/2/98 is:
-6.3/6.5   6.3/6.6   6.6/6.7 .......... 6.9/7.1
+1. Is the $75MM Guaranty cap meant to cover both physical and financial 
+combined or are we doing separate Guarantys each with a $75MM cap amount?
 
-And the change from 8/2/98 to 8/3/98 is:
-6.6/6.3  6.8/6.3  6.9/6.6  ......... 7.1/6.9
+2. How does the $50MM collateral threshold work?  I noticed in the physical 
+master that it appears as if we subtract from the $50MM threshold our 
+exposure under the ISDA to arrive at the Counterparty's threshold, although 
+the language in the physical says "the exposure" and it is not clear whose 
+exposure they are talking about.  Is that how it is suppposed to work?
 
-2)Randomly select 62 of these "ratio" vectors (approx. 62 trading days in a
-quarter).
+Carol
 
-3)Multiply these ratio vectors together to get a single vector (ie, the 62
-6mo ratios are multiplied together, the 62 1yr ratios are multiplied
-togeter, etc.).  The result represents a single quarterly yield curve
-transformation.  Apply it to "today's" yield curve.  The resulting yield
-curve represents one simulated quarterly change in interest rates
-
-4)Repeat steps 2 and 3 until an adequate number of yield curves are
-generated, say 100.
-
-5) Proceed with testing process.
+Sara:
+I'll go with whatever you and mark think is the right thing to do but O 
+honestly have a hrad time justifying why tana or Susan Flynn should be 
+recognized, particularly Susan Flynn.  I would much rather take Susan B. out 
+to lunch rather than recognize all 3.
+Carol

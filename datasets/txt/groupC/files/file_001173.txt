@@ -1,75 +1,89 @@
-David H. Lund, Jr.
-Assistant General Counsel
-National Energy Production Corporation
-11831 North Creek Parkway N.
-Bothell, WA 98011
-425-415-3138
-Fax: 425-415-3032
-David.Lund@nepco.com or davidlu@nepco.com
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-		-----Original Message-----
-			Are you familiar with the U of Ok case? It came to
-me earlier
-		this week and I haven't been in the office to see it.  I'll
-have my
-		office fax you a copy in case you haven't seen it.  We can
-discuss it on
-		Friday afternoon.  Thanks. 
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-		>  -----Original Message-----
-	
-
-Do you have this one also
-Creditors Adjustment Bureau, Inc. v. National Energy Production Corporation a/ka NEPCO f/d/b/a Zurn NEPCO, and Does I through X, Inclusive; No. WS01-2054, In the Superior Court of California, Contra Costa County
-
-We are in receipt of the Summons and Complaint for Money served on National Energy Production Corporation by process server on September 27, 2001 in the above referenced matter and assume you will be handling this matter.  If the Litigation Unit may be of any assistance, please let me know.
-________________________________________________
-
-Is this still on?
-
-The Houstonian has notified me that I need to provide them a new date for our dinner by tomorrow morning or we lose our opportunity.  I propose Thursday, October 18.  There is no National League Championship Series game scheduled for that night.  Dinner and drinks begin at 7 p.m.  I hope to see you there.
-
-If I have not already told you, set up a meeting w/ meand Britt for 30 min and then get Steve Elliott to join us
-
-     No, you don't, and you have been very helpful in getting them to me.  I and Richard are trying to schedule a time to speak with you further.
-
-Do I owe you any more information regarding the case.  If you have any updates please keep me informed.
-
-Steve
-
-Not unless you can cure laziness. I will call him this week.
-
-Anything I can do to expedite this?
-
-E-MAIL NOTICE
-
-This e-mail message is for the sole use of the intended recipient(s) and
-may contain confidential and/or privileged information. Any review, use,
-disclosure or distribution by persons or entities other than the
-intended recipient(s) is prohibited. If you are not the intended
-recipient, please contact the sender by reply and destroy all copies of
-the original message. Thank you.
-
-To reply to our E-mail Administrator directly, send an email to
-Postmaster@mdbe.com <mailto:Postmaster@mdbe.com> or call (415) 393-2000 and delete this email.
-
-McCUTCHEN, DOYLE, BROWN & ENERSEN, LLP
-
-<http://www.mccutchen.com>
-
-Hi Sheila, 
-
-My partner Donn Pickett has been trying to get Richard Sanders to sign off on the attached conflicts letter concerning our representation of Reliant in the litigation in California in which Enron is also involved.  I understand the letter confirms prior conversations between Richard and Donn.  Karen suggested that, because you see Richard frequently, maybe we could enlist your help in getting the paperwork processed.  We would greatly appreciate that.
-
-I hope all is going well for you and your family.  Let me know if you have any questions. 
-
-        Harlan 
- <<letter to Richard Sanders.doc>> 
-
- - letter to Richard Sanders.doc << File: letter to Richard Sanders.doc >> 
-
-Please set up a call w/ Donn Pickett Tues or Wed
-
-Not unless you can cure laziness. I will call him this week.
-
-Anything I can do to expedite this?
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

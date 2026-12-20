@@ -1,79 +1,75 @@
-Chris
+Bob Burleson
+07/28/2000 10:40 AM
+Thought I would pass this along, I had not heard for sure that this line was 
+part of the deal or not. We could make an argument that it is not part of the 
+12" line, but could be sold to them along with the conveyance of the 12" 
+line.  
 
-Could we add colin tonks to that group for testing purposes?
+This line was constructed to tie the 12" line into the suction side of the 
+Maljamar compressor.  I don't think they would need this line for the 
+intended purpose of "low pressure gathering" to the inlet of there plant.  
+They may need it if they turn the line into residue service.  It would be 
+another interconnect with TW (although a redundant one).
 
-Thanks
+Let me know if this line is included, and if we need to get her the ROW info.
 
-Ok, it is done on the dev site, please verify that the site is running as 
-intended, and once I receive word of this, I will do the same on production.
+Thanks, Bob
+I was in a meeting yesterday and found out that there is a 12" pipeline
+located in the SW/4 Sec. 29 and SE/4 Sec. 30, T17S, R32E, Lea County, New
+Mexico, that is part of the deal.  It is my understanding that this pipeline
+was built by Transwestern a few years ago.  I did not see any right-of-way
+agreements to cover this line when I was in your office this week.  Please
+provide me with the right-of-way documentation to cover this pipeline.
 
-Chris,
+If you have any questions, please call me at 281-293-2165.  I would
+appreciate receiving this information as soon as possible.
 
- I was just wondering if we had proceeded with this.
+Thanks!!!!!!!!!!!!
 
-Thanks,
+Sherri Orler
 
-David Dronet
+ - Enron Question Request Form.doc
 
-Actually, I mean the root web, everything but the virtual directories.
+Whaaasssssuuup.  Sack--you need to update me on where the hell you are these 
+days.  Flying jets in Denver?  Chicago?  Where?  Reed, you need to check your 
+emails more than once every 6 months.  Huet, I'll call you on the apple data 
+tonight or tomorrow.   Loon, since I sent you a cool email, you need to 
+invite me to at least one boondoggle on Wednesday (Dougie is going to the 
+Fascist convention in Philadelphia all next week to schmooze).  Carmany, you 
+are just weak--you need a wife and about 7 kids to throttle your lifestyle 
+back a bit.  Egg and Kate--I have nothing mean to say to you just now, but 
+I'll work on it.  DF   
+ - boredmtg.exe
 
-Ok, could we create a group called GasFundy_banned or something, and put 
-these users in it?  They
-would be denied access to the root of http://gasfundy.corp.enron.com and 
-http://gasfundy.dev.corp.enron.com
+Does anyone find it interesting that we've heard nothing but silence from 
+Dennis and Tino?  I suspect that their big meeting with DOE on the 25th 
+didn't go so well.  If you hear anything let me know, otherwise I'll try to 
+get ahold of Tino sometime next week to find out what DOE said.  DF
 
-Greg McClendon
-Carey Metz
-James McKay
-Lauri Allen
-Ed Gottlob
-Gary Lamphier
-Danny Conner
-Gary Hanks
+I didn't know you guys were both in the Moscow office now!  That's a pretty 
+soviet system your network narcs have rigged up.  We ought to get a copy of 
+it--it would keep Enerson and I from wasting 20 hours a week dealing with 
+amusing videos.  Anyway, the vid you have been denied access to is not as 
+interesting as you probably hoped--its the cartoon game of the guys sitting 
+around at a meeting at which you can make them do things by clicking on 
+icons--like click the cell phone and one guy calls the other one and yells 
+"Whaaaassssupppp!"  Its actually pretty amusing, unless you work at a third 
+reich law firm (actually some guy at some other third reich law firm sent it 
+to me, come to think of it!  I'll stick to emails with a "business purpose" 
+so that I don't inadvertently interfere with "firm related business" (like 
+name changes, etc.).  AMFDJF  
 
-No, but you could give us a list and we could create a group for them.  Will 
-they be denied access to the entire site, or just some portions?
+Tim.Durst@bakerbotts.com on 07/30/2000 02:45:44 PM
+What nastiness are you trying to send me?
 
-Hmm,  I've got a unique situation where there are a group of ex-gas traders 
-they need to block from our gas site.  I don't know of a common group
-they belong to but could we not implicitly deny them on an individual basis?
+Sent: Saturday, July 29, 2000 8:19 AM
+You received a message with at least one quarantined executable file
+ attachment from Drew.Fossum@enron.com with subject matter of "BakerBotts
+Staff Meeting".
 
-Thanks,
-
-Dave
-
-Not easily.  We could explicitly deny access to certain groups, but many 
-times this results in unintended users being restricted because of unexpected 
-group memberships.  Deny will always overrule allow, but it can cause quite a 
-few problems over time.
-
-Christopher Spann, MCSE
-Sr Specialist, Web Operations
-Enron Net Works
-713.345.4986
-
-Is it possible to deny certain users access to a site even if Everyone is the 
-blanket access for that site?
-
-Thanks,
-
-David Dronet
-
-I will be in the office all week.  Let me know when you guys would like to 
-stop by
-
-hunter
-
-Hunter Shively - I have weather access and I would like to trade power
-
-The remainder of the desk trades gas only
-
-Unfortunately I am in Chicago on Thursday and Friday.
-
-Hunter
-
-Chinese Wall training of one hour has been scheduled on the dates listed=20
-below.   The training is mandatory and allows EWS to continue operating all=
-=20
-its businesses including equity trading without violating the securities la=
-ws.
+Due to the type of the attachment, the e-mail and attachment have been
+quarantined by the system. This type of attachment creates a risk of viruses
+or integrity/bandwidth problems with the network or desktop pc.  Since
+these risks can cause network failure or congestion and delay firm related
+business, these attachments will be released to the recipient only if they
+have a business purpose.

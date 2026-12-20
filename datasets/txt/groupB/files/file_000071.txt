@@ -1,75 +1,74 @@
-Could you look in your database of confirmation letters, and see if you can 
-find one for B & J Gas & Oil, c/o Bowie, Inc., P.O. Box 1430, Clarksburg, WV  
-26302?  It would have been for 10,000/month on CNG for the period 3/1/2000 
-through 2/28/2001 at the price of $2.79/dth.  I had in my notes that I called 
-you on 3/3/2000, and you were going to fax a copy to Bowie and to Robert 
-Cawthon with B & J Gas and Oil.  I need a copy of that confirmatio, as well 
-as the documentation on when it was sent out to them.
+Dan,
 
-Thanks!!
+Could you send a graphic of what you expect this Q4 nuke utilization rate (or actual output) across Eastern Interconnect to look like versus previous 3 yrs actual?  Thanks,
 
-Jim
+Fletcher Sturm
+V.P. Midwest Power
 
-Susan, 
-I have access to the official paperwork.  What exactly do they need?  
+Attached are the two files for this week's Nuclear Rolling Forecast.
 
-Stacy
+Dan
+ - 010828 update.doc << File: 010828 update.doc >> 
+ - 010828 update.xls << File: 010828 update.xls >> 
 
-Bobbie, 
+Good morning!
 
-Chris Walker said that this is a revival of the product that was worked on 
-long ago and never finalized.  Do you remember what our concerns were?  I 
-have sleep since then and do not remember.
+I talked with Frank's assistant yesterday (he was out all day) and she said that they can't send an adjuster out without first filing a claim.  To that end, she said it's generally not a good idea to file a claim (it goes on our record) unless we know there's damage.  So, she suggested that I have a roofer come out and look for possible hail damage and, if there is damage, provide us with his estimate for repair.  Then we should file a claim if need be.  So, I'm on the lookout for a roofer who will do that for us.  If you think we should use Joel, I'll call him.  But, I feel like he might not provide us with an unbiased opinion, if you know what I mean.  Talk to you later.  :)
 
-	Chris Walker
-	03/27/2001 12:07 PM
-		 
-Stacy,
+ILY
 
-Kevin Ruscitti has requested a secondary firm ANR ML7 phy gas product for 
-EOL.  I have located some language that you and Dale worked on back in May of 
-2000.  Please let me know if this language will be OK for our needs.  Also, 
-will the current GTC for Phy gas need to be revised in any way?
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
 
-Thanks,
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
 
-CW
-3-7533
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop.
 
-I am faxing it now.
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
 
-Attached please find the above-referenced agreement for your review.  Should 
-you have any questions or comments, please contact me at (713) 853-5705.
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
 
-Sincerely, 
+Thank you,
 
-Stacy Dickson
+Dan Diamond
 
-Per our conversation.  The counterparty is NUI Energy Brokers.  Thanks for 
-your help on such short notice.
+Vladimir,
+ 
+Which measure are we going to be using at UBS?  VaR on portfolio #2 dosn't make sense to me that adding gas short to same position as #1c. increases risk.  What's up with that?  Also, could you forward the results from Rob Benson's portfolio's to me?  Thanks,
+ 
+Fletch
 
-	Mark Breese
-	03/29/2001 11:08 AM
-		 
+See attached. Let me know if you have questions.
+ 
 
-Attached please find the Transaction Agreement for the April 2001 through 
-October 2001 physical natural gas transaction.  Please call me at (713) 
-853-5705.  The Swap confirmation is being prepared by Joe Hunter.  His number 
-is (713) 853-3316.
-
-Stacy Dickson
-
-Here are the latest drafts of the Master Firm and the transactrion agreement.
-
-Stacy
-
-Here is the swap confirmations.
-
-	Larry Joe Hunter
-	03/29/2001 04:45 PM
-		
-Stacy,
-
-See attached.  We do have an executed ISDA with NUI Energy Brokers, Inc.  
-Also, there is Draft language in the header and footer that you may want to 
-take out.
+ 	  	  	  	  	  	
+ 	
+ 	
+ 	 Portfolio  #1	  	
+ 	
+ 	 a.)  Long 100 N-Q '02 Cin	  	
+ 	 b.)  Long 250 N-Q '02 Cin	  	
+ 	 c.)  Long 500 N-Q '02 Cin	  	
+ 	
+ 	 Portfolio  #2	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 30,000/d J-V '02 NG	  	
+ 	
+ 	 Portfolio  #3	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '03 Cin	  	
+ 	
+ 	 Portfolio  #4	  	
+ 	
+ 	 Long 500 N-Q '02 Cin	  	
+ 	 Short 250 N-Q '02 PJM	  	
+ 	
+ 	 Portfolio  #5	  	
+ 	
+ 	 Long 300 N-Q '02 Cin	  	
+ 	 Short 500 U '02 Cin	  	
+ 	 Long 1,000 Q4 '02 Cin	  	
+ 	 Long 200 Cal '03 Cin

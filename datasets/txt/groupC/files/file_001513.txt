@@ -1,75 +1,75 @@
-Your a most welcome.   I would like to see the doc they sign to see if they  
-accepted our remarks.
+Per Section 25.345 (c) of the Electric rules, if the Cogen facility has a rated capacity of 10MW or less, it qualifies as "eligible generation" under Section 25.345(c)(B). In Section 25.345(i), an end-user whose actual load is lawfully served by eligible generation and who does not receive any electrical service that requires the delivery of power through the facilities of a T & D utility is not responsible for payment of any stranded cost charges.  
 
-Debra Perlingiere
+Also a retail customer whose actual load is lawfully served by eligible generation who also receives electrical service that require the delivery of power through the facilities of a T & D utility, shall be responsible for payment of stranded costs charges based solely on the services that are actually provided by the T & D utility.
 
-no word
+The short answers to your questions are:
+1. Rock Tenn will not be required to pay CTC charges if its rated output is less than 10MW, and it does not take any T&D services from TXU.
+2. If Rock Tenn uses T&D facilities occasionally, it will pay CTC only for the actual services it receives from the T& D utility. 
+3. If Rock Tenn completely disconnects from the utilities T&D services, it will be in the same position as in 1 above. It will not be required to pay the CTC.
+4. At this time, TXU does not have a financing bond issued by the Commission. In an earlier order, the Commission approved $363 MM for TXU, but that order was appealed, and the Supreme Court remanded the case to the Commission for rehearing. With information that is available to it at this time, the Commission does not think that TXU has stranded costs. I believe TXU will disagree. It will be interesting to see how this plays out.
 
-Debra Perlingiere
+Please call with any questions,
+Gloria
+Gloria,
 
-We are ok with your Addendum to the agreement.  However,  there remains 
-Section 3.2,  we discussed earlier.  Because this is interruptible gas we 
-prefer Spot Standard. 
+Per the information you provided Trish (below) concerning CTC in TX, the cogen design is less than 10MW. Therefore, what are the "DG rules" and how do these rules impact Rock Tenn's requirement to pay CTC? What if they only use the utility's T&D facilities occasionally when the cogen is not running? What if they completely disconnect from the utility's T&D facilities, as if they are no longer in business? Is TXU expected to have significant stranded costs?
 
-Also,  with regards to the signatory.  Is Mr. Roy VP for Atmos Energy 
-Corporation?
+Thanks, Bob
 
-I will prepare an additional GISB for United Cities.  
-
-Regards,
-Debra Perlingiere
-
-FYI,  See you tomorrow night.
-Mary J Heinitz
-04/04/2000 04:06 PM
-We have reservations for 7 p.m. tomorrow at Boudro's on the Riverwalk.  It 
-comes highly recommended, and of course, the company will be wonderful!  We 
-will need to leave La Cantera about 6:15 or 6:20, so let's plan to meet at 
-6:15 at the front desk.  If this is somewhat ambiguous when we get there, 
-then I'll leave word for you there or look for you.  See you!
-
-What is the status of these to entities?  
-
-Have we suspended trading with Crosstex?
-
- Are negotiations on going with Proliance?
-
-Please advise 
+Here is the information for Rock Tenn.
 
 Thanks,
-DP
 
-Please send me a credit sheet for Aquila Energy Marketing Corporation 
+Trish
 
-Thanks!
+Trish, I sent this to you yesterday, but apparently, it went to the wrong address.
 
-Debra Perlingiere
+Trish,
 
-Have you decided about SAT?
+Per Chapter 39.252(b)(1) of the Texas Utilities Code, recovery of stranded costs by an electric utility shall be from all existing or future retail customers within the utility's certificated territory as it existed on May 1, 1999. A retail customer may not avoid CTC's by switching to a new on-site generation. New on-site generation is defined as an electric generator generating more than 10 MW, capable of being lawfully delivered to the site without use of the utility T & D facilities, and which was not fully operational prior to 12/31/99. (If the self-gen facility's output is 10 MW or less, it will be governed by the DG  rules.)
 
-Debra Perlingiere
+If a customer commences taking energy from a new on-site generation (with output of more than10 MW ) which materially reduces or eliminates the customer's use of energy delivered through the utility's facilities, the customer shall pay an amount each month computed by multiplying the output of the on-site generation by the CTC which is in effect during the month.
 
-FINE WITH ME
+Any CTC assessed on such a self -gen facility after it becomes fully operational, shall be included only in those tariffs or charges associated with services actually provided by the T & D utility to the customer after the facility has become fully operational. So if no services actually provided, there should be no payment.
 
-Debra Perlingiere
+Please call with any questions,
+Gloria
 
-Easy to say but awfully hard to do most of the time!   Its called faith. 
+I'll call Ashley and relay the message.
 
-Debra Perlingiere
+Jim
 
-This is a CES GISB.  I  will fax same to Mr. Clark.
+Mike, 
 
-Debra Perlingiere
+I agree with your sentiments.....
 
-John,
+Kerry/Susan, what are your thoughts?  I think it would be a good move as it delays implementation of ARTO which gives the MISO further time to develop its day 2 protocols...the only downside is NG response (Jim could you talk to Ashley as discussed and let him know that we haven't had time to respond adequately on this filing).
 
-Please see the attached draft for Eastern American Energy.  Same has been 
-sent to customer via Fed X today.
+regards
+Mike
 
-Debra Perlingiere
+We have been invited to sign on to a request for extension of time in the Alliance/National Grid docket.  Please respond directly to Patrick Groomes and copy me......thanks
+We are filing a simple request for an extension on the Definitive Agreement
+filing due this Friday.  Would Enron like to sign on?  If so, please send me an
+e-mail with specific authorization to include you in the filing and sign on
+Enron's behalf.  A draft of the filing is included.
 
-GREAT!
+(See attached file: Def. Agreement Extension 111501.doc)
 
-Debra Perlingiere
+FYI.  Any thoughts?
 
-Please forward your list of events/ place me on the distribution list.
+MEMORANDUM
+
+TO: Regulatory Affairs Committee
+       Power Marketers Working Group
+
+FROM: Jim Steffes, Regulatory Affairs Committee Chair
+            Bob Reilley, Power Marketers Working Group Chair
+            Erin Perrigo, Manager of Policy
+
+DATE: November 19, 2001
+
+RE: EPSA Draft Comments on TRANSLink ITC Proposal
+       ?Filing due Wednesday  November 28th
+
+Attached is EPSA's motion to intervene and protest in the TRANSLink ITC filing (Docket Nos. ER01-3154-000 and EC01-156-000).  The draft primarily focuses on independence and governance issues, but also highlights the TRANSLink tariff, congestion management, and planning and expansion aspects of the filing.

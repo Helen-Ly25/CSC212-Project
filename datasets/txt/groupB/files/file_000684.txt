@@ -1,76 +1,89 @@
-Please find the enclosed El Paso Model.  If you have any questions regarding the model please call Steve or Eric.  They will be able to contact me to answer your questions.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>45</OMNICalendarEntryID>
+        <OMNICreatedDate>8/15/2000 3:24:57 PM</OMNICreatedDate>
+        <OMNIEndDateTime>08/16/2000 09:45:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>08/16/2000 09:45:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/16/2000 09:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>Petual Jeanmard @ ENRON                     =
+     </OMNI$AlarmDescription>
+        <OMNIStartDateTime>08/16/2000 09:00:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/15/2000 03:30:00 PM</OMNIReminderTime>
+        <OMNISubject>Petual Jeanmard @ ENRON       31630                   =
+</OMNISubject>
+        <OMNIStartDate>08/16/2000 09:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/16/2000 09:00:00 AM-08/16/2000 09:45:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/15/2000 03:26:00 PM;08/15/2000 03:26:00 PM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>
 
-Regards,
-
-Bert Meyers
-
-THE NEW SCHEDULE IS OUT FOR JUNE, I APOLOGIZE FOR THE IRREGULARITY.  THERE WERE MANY REQUESTS FOR DAYS OFF AND IF I DID NOT ACCOMODATE YOU PLEASE LET ME KNOW.
-
-SLINGER
-
-PLEASE BE VERY CAREFUL WITH DEAL ENTRY, EXTENDING DEALS, BROKER FEES AND KEEPING STRAIGHT WHICH BOOK YOU ARE DOING THE DEAL UNDER.  THESE ARE ALL PROBLEMS I ENCOUNTERED WHEN RUNNING THE SAR TONIGHT IN A ADDITION TO MPC DEALS NOT BEING IN THE SHEET, AS I TALKED TO YOU GUYS ABOUT THAT EARLIER.  PLEASE SORT THE SERVICES AND INC SHEET EITHER BY DEAL, SOURCE OR SINK.  JUST LUMPING IT ALL TOGETHER IN AN ENDLESS STRING OF DEALS IS LIKE PLAYING 52 CARD PICK UP WHEN THERE ARE MISTAKES IN MANY OF THE DEALS.
-
-FOR HE 11  5/13/01, I CUT A 50MW WHEEL REALTIME FROM MALIN/MEAD230.
-
-RYAN SLINGER
-
-For HE 21&22 of 5/4/01 18mw was cut to a zero
-
-For HE 24&1 of 5/4-5 10mw was cut to a zero
-
-ryan slinger
-
-There were some schedule changes to april and may due to some training classes on the last weeekend in April.  If anyone has conflicts let me know or trade where possible.
-
-ryan
-
-I designed a slightly different el paso model and it is in the Jan 02 el paso folder under Test El Paso Model.  The differences are just getting rid of the PX junk and adding in places to copy in the dispatch info(notes and proposed buy/sale decisions).  It should make it easier for the person on the following day shift to make a good hand off and evening peak decision.  If you have any ideas or want to design a new preschedule tab or anything else that would be cool.
-
-ryan
-
-Please be aware that remote connectivity into the  Enron network has changed, IPASS is no longer available. Remote Connectivity into Enron may be obtained by using the eConnect solution.  Authorization to use eConnect may be requested via the eRequest system (you will find a link to eRequest on http://itcentral.enron.com).
-
-Email is accessible from any computer with internet connectivity by logging into Outlook Web Access http:\\mail.enron.com with your NT login ID and password. Accessing OWA does not require an eConnect connection.
-
-Please direct all questions or concerns to the Resolution Center at 713-853-1411
-ETS customers should direct inquiries to the ETS Solution Center at 713-345-4745
-
-We appreciate your cooperation in advance
-
-Unfortunately, two employees were missed on the list distributed earlier.  We will miss them and wish them the best.    
-
-Patty Deas, Technical Analysis
-Vicky Ha, San Francisco Office
-
-Yesterday we lost several of our valuable employees.  We appreciate their individual contributions and wish them the best.  They will be missed. 
-
-URM Group
-David Porter
-David Frost
-
-San Francisco Office
-Ibrahim Qureishi
-Michael Wong
-Victor Browner
-Edith Turnipseed
-
-Technical Analysis Group
-Walter Coffer
-Larry Soderquist
-Mark Mullen
-Mark Fillinger
-
-IT Development Team
-Lei Chen
-Susmitha Nalluri
-
-Legal Team
-Steve McCarrel
-Eric Merten
-
-IT Support Team
-Darryl Miles
-
-Gov't Affairs Team
-Kara Ausenhus
-Jennifer Tomei
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>46</OMNICalendarEntryID>
+        <OMNICreatedDate>8/15/2000 11:28:37 AM</OMNICreatedDate>
+        <OMNIEndDateTime>08/16/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNICHAIR>
+        <OMNI$NoPurge>08/16/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/16/2000 10:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$AlarmDescription>3013 with EOL</OMNI$AlarmDescription>
+        <OMNIStartDateTime>08/16/2000 10:30:00 AM</OMNIStartDateTime>
+        <OMNI$Alarm>1</OMNI$Alarm>
+        <OMNI$AlarmOffset>-30</OMNI$AlarmOffset>
+        <OMNIDocAuthors>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIDocAuthors=
+>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNIFrom>
+        <OMNIAppointmentType>3</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/15/2000 11:30:00 AM</OMNIReminderTime>
+        <OMNISubject>3013 with EOL</OMNISubject>
+        <OMNIStartDate>08/16/2000 10:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/16/2000 10:30:00 AM-08/16/2000 11:30:00 AM</OMNIT=
+imeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>158</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=3DDutch Quigley/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+        <OMNI$Revisions>08/15/2000 11:28:55 AM;08/15/2000 11:28:55 AM</OMNI=
+$Revisions>
+    </OMNICalendarEntry>

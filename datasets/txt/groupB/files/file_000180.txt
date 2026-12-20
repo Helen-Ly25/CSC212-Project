@@ -1,74 +1,75 @@
-Thanks John
-John :
+Thanks.
 
-Ted Jarvis asked me to send this to you.
+   Notice Regarding Entry of Orders and Instructions: Please
+   do not transmit orders and/or instructions regarding your
+   UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+   transmitted by e-mail will not be accepted by UBS PaineWebber and
+   UBS PaineWebber will not be responsible for carrying out such orders
+   and/or instructions.  Notice Regarding Privacy and Confidentiality:
+   UBS PaineWebber reserves the right to monitor and review the content of
+   all e-mail communications sent and/or received by its employees.
 
-Jeff Howe
-Chief Financial Officer
-TargetNet
-416-306-0466 x945 [please feel free to call me with any questions]
+Notice Regarding Entry of Orders and Instructions: Please
+do not transmit orders and/or instructions regarding your
+UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+transmitted by e-mail will not be accepted by UBS PaineWebber and
+UBS PaineWebber will not be responsible for carrying out such orders
+and/or instructions.  Notice Regarding Privacy and Confidentiality:
+UBS PaineWebber reserves the right to monitor and review the content of
+all e-mail communications sent and/or received by its employees.
 
- - targetnet subscription agreement v.2.DOC 
-
-ok
-
-I can give you that for ICE, unable for Dynegy as they do not provide volume figures.
-
-Andy
+I want to make sure that we are adopting a policy whereby any material changes to employment agreements for individual employees are adopted across the board so we are creating consistency for all employees with respect to contract terms and conditions.
  
-I get stats on Ice and Dynegy but I don't get anything that compares their volumes to ours.  Can I get that for the last couple of months.
+I think this is very important from an execution and timing standpoint.   I want to be able to represent to employees that "lawyering" the docs to death is not necessary, because we are going to maintain consistency for all employees.
  
-Lavo
-
-giants -7
-giants - dallas minus 37
-
-both 400
-
-Kim 
-
-Can you print these in color.
-Zimin Lu@ECT
-12/15/2000 04:59 PM
-John,
-
-Just finished the continous trading case.   Please see
-the two attached files. Let me know if you want to add
-more scenarios.
-
-Happy holidays !
-
-Zimin
-
-Open-close trading:
+I would like an affirmative yes on this question by Tuesday am.
  
+Does everyone agree?
 
-Close-close trading:
+The options are not valued properly.   The market value is calculated based upon the value of the underlying, which grossly overstates the market value of the portfolio.  The restricted stock (basis of $0) is valued OK, but the options are not.
 
- 
+In addition, the year restricted stock and option grant is not yet in the portfolio.
 
-Can we take one of your wonderchildren in fundementals and let them spend 1-2 hours a day on VAR.  If yes, talk to Frank.
+It would help me if the grant dates were listed in the Portfolio details.   This will help me determine if we are missing anything.
 
-John,
-Bilal reconciled Tom Martin's VAR, dropping it from $3.5 to $1.246. Texas desk VaR dropped to $3.8
+Thanks.
 
-Frank
-PS.  Bilal has been very helpful in dealing with the VAR issues, and I think it has given him a better idea of what trading is about.  Would you consider sharing some of the analyst/traders, much like Bilal, for a couple of months, maybe longer, maybe mornings only, to help on VAR issues, as it relates to both power and gas?  I think it would be an excellent way to introduce them to VAR, systems, risk management and trading.  Let me know your thoughts
+Did you get my message on option valuation in the portfolio?
 
-No interest
+Mr. Presto,
+I just added the grant dates for you(Open date)
 
-We can adjust the salary if he get promoted.  Leave it for now.
+Thanks,
+Hank Emery
 
-Does EES still get to buy PC's for their employees' spouses.  
+It would help me if the grant dates were listed in the Portfolio
+details.   This will help me determine if we are missing anything.
 
-I guess we are paying for that too.
+Thanks.
 
-Did you notice emmissions trading made 6 Million this quarter.  Glad we could help.
+Notice Regarding Entry of Orders and Instructions: Please
+do not transmit orders and/or instructions regarding your
+UBS PaineWebber account(s) by e-mail. Orders and/or instructions
+transmitted by e-mail will not be accepted by UBS PaineWebber and
+UBS PaineWebber will not be responsible for carrying out such orders
+and/or instructions.  Notice Regarding Privacy and Confidentiality:
+UBS PaineWebber reserves the right to monitor and review the content of
+all e-mail communications sent and/or received by its employees.
 
-Stinson
+Except it can't be negative because they were grants at no cost to me.   The problem is the combination of restricted stock which is total market value and options which is gain/loss need to be added together to get total portfolio value.
 
-Thanks
+I was hoping you could trick the system so portfolio value was accurate.
 
-P.S.  
+Mr. Presto,
+That is true, I was wondering if we shouldn't just figure that the
+Gain/Loss(Difference between the current market value and the cost basis)
+represents the actual value of the stock option portfolio. Does that make
+sense?
 
-At the end of the term of each simulation do we assume that we close the position on that date and take a hit or do we leave the simulation with an open positon.
+Thanks,
+Hank Emery
+
+The options are not valued properly.   The market value is calculated
+based upon the value of the underlying, which grossly overstates the
+market value of the portfolio.  The restricted stock (basis of $0) is
+valued OK, but the options are not.

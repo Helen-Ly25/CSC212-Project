@@ -1,79 +1,76 @@
-Mr. Special,
+I agree with your proposal.  Please communicate with Mark Holsworth.  Mark
 
-At Wendi Lebrocq's request, attached for your review is DRAFT of the proposed Confidentiality Agreement.  Please advise if all meets with your approval, so that executable versions of the agreement can be prepared.
+	Michelle Cash
+	04/11/2001 11:33 PM
+		
+Mark,
 
+As a practical matter, I believe that it will be difficult to maintain an 
+updated inventory of confidential information on an ongoing basis.  That 
+conceivably could be someone's full-time job, given the vast amount of 
+confidential and proprietary projects at issue just within EWS.  
+
+I do agree that we need to put some protocols in place with regard to how 
+Enron handles different levels of confidential information (including trade 
+secrets).  Rather than have an ongoing commission guided by outside counsel, 
+I would suggest that Pete, Scott Tholan, the IT security team, internal 
+corporate security, as well as legal subject matter experts get together to 
+put forth guidelines on how information should be retained and protected.  
+Those guidelines would describe the type of information at issue and the 
+corresponding security measures to put in place to protect that material.  
+For example, trading positions and curves would have one standard for access 
+and disclosure, while personnel information would have a different one.  The 
+benefit to this approach is that we can set the guidelines and manage on a 
+periodic basis to make sure that they are followed, rather than create 
+updated inventories.  
+
+It also presumably would save on outside counsel fees.  I would not view this 
+type of approach as requiring much, if any, assistance from outside counsel.
+
+Let me know your thoughts.
+
+Michelle
+
+Michelle Cash
+This message may contain confidential information that is protected by the 
+attorney-client and/or work product privileges.
+
+	Mark E Haedicke
+	04/11/01 03:00 PM
+		 
+How would we do this efficiently in EWS?  Mark
+	Mark Holsworth/ENRON@enronXgate
+	04/10/2001 11:21 AM
+		 
+  Pete Van De Gohm of EES has again raised the topic of inventorying our 
+trade secret protection which has been discussed from time to time.  I have 
+visited with Jim Derrick about having a legal/business committee representing 
+your major groups.  It would function in a similar manner as our Y2K 
+committee did.  We would have Fulbright & Jaworski give our people general 
+instructions, our business people would canvass our companies to determine 
+what we considered proprietary trade secrets and if we were not protecting 
+our proprietary information appropriately, we could address that issue.  
+Fulbright could also be used on an ad hoc basis.   Costs would be shared 
+proportionately between the major groups except special fees attributable to 
+a specific operating group.
  
-Cordially, 
-Susan S. Bailey
+  I believe we need this inventory.  If we try to enforce our non-competition 
+agreements and we can't prove that we kept such information on a need to know 
+basis and properly secured, we could lose the law suit.  
 
-We have received an executed financial Master Agreement:
+  Jim asked that I contact each of you regarding this to see if you were in 
+agreement with the proposed plan.  Please respond as soon as possible if you 
+agree so we can get the project off the ground.
 
-Type of Contract:		ISDA Master Agreement (Multicurrency-Cross Border)
+Congrats on another one done!    Mark
 
-Effective Date:			April 4, 2001
+Mark Evans and Paul Simons are the two key persons in London.  Mark Haedicke
 
-Enron Entity:			Enron Canada Corp.
+	Emmanuelle Sebton <ESebton@ISDA-EUR.ORG>
+	04/10/2001 09:10 AM
+		 
+Mark, 
 
-Counterparty:			Cavell Energy Corporation
-
-Transactions Covered:		Approved for all products with the exception of:   Foreign Exchange
-
-Confirming Entity:		Enron Canada Corp.
-
-Governing Law:			Province of Alberta
-
-Special Handling Requirements:   No special handling requirements
-
-Copies will be distributed.
-
-Cordially, 
-Susan S. Bailey
-
-All,
-
-Attached is the template for Annex B & B-1, along with the LC form for the captioned Counterparty's Omnibus Confirmation for Deal No. YK1853.1.
-
- 
-Contact me with any questions.
-
-Regards,
-Susan S. Bailey
-Senior Legal Specialist
-Enron Wholesale Services
-Legal Department
-1400 Smith Street, Suite 3803A
-Houston, Texas 77002
-phone: (713) 853-4737
-fax: (713) 646-3490
-email: susan.bailey@ enron.com
-
-Cindy
-
-Please proceed with the immediate preparation of an Enron Corp. Guaranty, along with a Certificate of Incumbency.  This Guaranty guarantees ENA's obligations under their financial transactions with Forest Oil Corpoartion, per the attached template.
-
- 
-
-Many thanks in advance for all your help.
-
-Regards,
-Susan S. Bailey
-Senior Legal Specialist
-Enron Wholesale Services
-Legal Department
-1400 Smith Street, Suite 3803A
-Houston, Texas 77002
-phone: (713) 853-4737
-fax: (713) 646-3490
-email: susan.bailey@ enron.com
-
-Tanya,
-
-As you know, Anne Koehler has been negotiating a master agreement with CRRC over the past several months.  Currently, Anne is in NY @ an ISDA conference and will return to the office on Thursday, November 29th.  However, yesterday Laurie Orchard @ CRRC called inquiring as to the status of our review to their latest round of comments (some which were Credit in nature).  Laurie asked that I touch base with you to get your thoughts, so that when Anne returns on Thursday -- we will be closer to a final document form.
-
-Therefore, attached for your review is a "redlined" version of the latest master agreement draft.  In reviewing such document, please keep in mind that CRRC really wants the following to prevail:
-
-1.	Part 1(h) of the Schedule:  CRRC would like such language to be included as they have concerns with bankruptcy events.
-2.	Part 5(j) of the Schedule:   CRRC provided transfer language, which Anne knew they were to furnish.
-3.	Paragraph 13(b)(ii):	CRRC prefers to include only cash, because (B) & (C) do not apply.
-4.	Paragraph 13(b)(iv)(B):	CRRC is more conservative with regard to their matrix threshold and wish that the changes be accepted as noted.
-5.	Paragraph 13(g)(i):	CRRC wishes to include "or in Bermuda", because that is where they maintain their LCs.
+I heard that Enron was developing credit derivatives activities in London.
+Could you confirm and let me have the name of the key person there (may be
+interested in seeing some of our Basel stuff ) ?

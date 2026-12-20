@@ -1,74 +1,107 @@
-Chris Germany
-10/12/2000 02:08 PM
-I spoke with Rich yesterday.  He said it would be OK to net the storage true 
-up invoice from Ernie with the Sep invoice.  I mailed the invoice via 
-interoffice to Jeff.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>436</OMNICalendarEntryID>
+        <OMNICreatedDate>2/27/2001 9:19:46 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:00:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:00:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/27/2001 09:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Mtg.w /Melodick & David Oxley reg. Richard Hrabal rm 3302</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:00:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:00:00 AM-02/28/2001 11:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/27/2001 09:22:06 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-There are 6 or 7 deals that ENA billed CES for September that should probably 
-be billed to New Power.  All of the deals in question are on the Central desk.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>437</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:26:57 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 12:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 12:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Future Web Site Recommendation w/Lloyd Will (your office)</OMNISubject>
+        <OMNIStartDate>02/28/2001 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 11:30:00 AM-02/28/2001 12:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:27:40 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-How does the reconciliation look for Jan - June?  Rich said it was his 
-understanding that these months look good and the adjustments are minimal.
-
-My fault.  Try it again.  I just released the deal.
-
-Darla Saucier@ENRON
-12/13/2000 01:25 PM
-I drafted and nothing came across as a correction to the demand charges.  
-
-Thanks 
-darla
-
-I spoke with Rich yesterday.  He said it would be OK to net the storage true 
-up invoice from Ernie with the Sep invoice.  I mailed the invoice via 
-interoffice to Jeff.
-
-There are 6 or 7 deals that ENA billed CES for September that should probably 
-be billed to New Power.  All of the deals in question are on the Central desk.
-
-How does the reconciliation look for Jan - June?  Rich said it was his 
-understanding that these months look good and the adjustments are minimal.
-
-5.64 by 5.65
-
-Jeff said he is still not seeing these 2 deals for September.  These are the 
-deals I entered in Sitara yesterday for Sep.  Would you check on them and let 
-me know what you find out?
-Chris Germany
-10/11/2000 11:48 AM
-  
-
-We are missing 2 deals, 433359 (sale) and 433385 (purchase).  Please redraft 
-and let me know if you see these.
-
-I'm having a problem sending this to Don.  What is eamil?
-Mail Delivery Subsystem <Mailer-Daemon@postmaster.enron.com> on 10/11/2000 
-03:44:29 PM
-The original message was received at Wed, 11 Oct 2000 15:44:26 -0500 (CDT)
-from [172.28.10.37]
-
-   ----- The following addresses had permanent fatal errors -----
-<wdgermanyjr@dow.com>
-
-   ----- Transcript of session follows -----
-550 <wdgermanyjr@dow.com>... Host unknown (Name server: dow.com: no data 
-known)
-
-   ----- Original message follows -----
-
-Return-Path: <Chris.Germany@enron.com>
-Received: from nahou-msmsw01px.corp.enron.com ([172.28.10.37])
- by postmaster.enron.com (8.8.8/8.8.8/postmaster-1.00) with ESMTP id PAA27389
- for <wdgermanyjr@dow.com>; Wed, 11 Oct 2000 15:44:26 -0500 (CDT)
-
-I went motorcycle riding last night - I think I need to get some better
-winter riding gear.
-
-We will definitely go to court next Tuesday at 1:00 PM.  All we are doing
-is verifying Dad's signature on the will.  Once the judge sees us it should
-only take about five minutes.
-
-That's all I have for now.
-
-I went motorcycle riding last night - I think I need to get some better 
-winter riding gear.
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>438</OMNICalendarEntryID>
+        <OMNICreatedDate>2/28/2001 7:27:51 AM</OMNICreatedDate>
+        <OMNIStartDateTime>02/28/2001 01:30:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>02/28/2001 02:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>02/28/2001 02:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>02/28/2001 01:30:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>02/28/2001 07:30:00 AM</OMNIReminderTime>
+        <OMNISubject>Northeast Mid -Mkt Off-Site rm 47c2</OMNISubject>
+        <OMNIStartDate>02/28/2001 01:30:00 PM</OMNIStartDate>
+        <OMNITimeRange>02/28/2001 01:30:00 PM-02/28/2001 02:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>02/28/2001 07:28:35 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

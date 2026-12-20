@@ -1,74 +1,76 @@
-Hi Tana,
+Kam
 
-I tend to agree with you, however, that's the verified name in the GCP 
-System. Exposure roll-up should be fine, being that it's Ultimate Parent is 
-the Government of the United States. If you have proof of a CP Name 
-discrepancy, it should be directed to Global SAP (Cheryl Johnson, x3-3101).
+Please provide the following items for the attached deals in conjunction
+with our Gas Stub Period testing:
 
-Have a Great Day Tana !!
+   System Deal Ticket
+   Excel curve used to value deal representing delivery point or pricing
+   index
+   Global Counterparty database print screen (i.e., counterparty name,
+   address, fax number, etc.)
+   Executed Confirmation
+   Authorized signatory list
+   DCAF/TAGG printout with confirmation statuses (i.e., pending, sent to
+   counterparty, executed)
+   Contract
+   If applicable, deal log verifying negative confirm was successfully
+   faxed to the counterparty (spot deals)
+   New Deals Report/Forwards Detail
 
-Samuel x3-9890
-(GCP_Enron Networks)
+(See attached file: Gas stub period testing sample.xls)
 
-I'm not so sure I agree with your name change for US Department of the 
-Interior.  I think as part of the name we've got to have that it's a govt 
-agency.  Anything else would be misleading to what it actually is.  I think 
-more appropriate would be United States Department of the Interior, Minerals 
-Management Service.
+In addition, if we need to forward our request to the applicable book
+administrators please let me know.  If you have any questions, please call
+me at X6-6269.  Thank you for your help.
 
-	Samuel Schott
-	02/20/2001 05:43 PM
-		
-GCP adjustments highlighted in red.
+Jennifer
+
+*******************Internet Email Confidentiality Footer*******************
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+
+Oops.
+
+Here is the one with books listed
 
  
 
-Rgds.
+Kam,
 
-Samuel x3-9890
-(GCP_Enron Networks)
+Did we get everything take care of for you?
 
-Walter Guidroz@ENRON
-02/20/2001 05:24 PM
-Please see attached.
+EM
 
-	Walter Guidroz/ENRON@enronXgate
-	02/27/2001 05:20 PM
-		 
-Please see attached.
+Kori,
 
-A novation is just the European based format for doing an assignment...
+Can you get w/ Stephen & find out what's going on w/ this.
 
-	Tanya Rohauer/ENRON@enronXgate
-	02/28/2001 02:45 AM
-		 
- 
-One more time... can you explain the difference between assignment and 
-novation?  We expected them to assign all of the BT trades to DB didn't we?
-Deutsche Bank has gotten back to me and is vacillating on what they want
-to do with the Bankers Trust trades.  In particular, they haven't
-thought through what they want to do with the online trades, don't like
-on online documentation, and now they think they may want to do a full
-novation of the trades once they decide how to resolve this.  So, until
-we hear back from them (they said in about a week), just let the Bankers
-Trust financial trades and master sit.
+EM
 
-I tried to get you access yesterday, there are three Angela Davis's in the 
-System, what's your email address?
+Errol,
 
-	Angela Davis@ENRON
-	02/28/2001 06:59 AM
-		 
-How's that going?  I have a bunch of swaps for structured deals which should 
-be entered but I can not do so until I have access.
+The Canadian Gas Daily that Kori does for Lavo is off between the hedgestrip and GERMS.  Germs is showing just about double what the hedgestrip is showing, 54.8 to 27.5.  I'm going with the GERMS please let Kori know if you can reach her.  
 
-Angela D. Davis
+SP
 
-Please change the approval for the referenced counterparty to add basis swaps 
-as an approved financial products.
+Tom,
 
-I just sent the request.  I put a rush on it, so hopefully it should get 
-approved today.
+The GasPow position is correct.
 
-	Angela Davis@ENRON
-	02/28/2001 08:49 AM
+Thanks,
+Errol
+
+All, the numbers below are from EnPower Adhoc (commodity only and without ancillary curve positions) for EOD 10/26. Please confirm if these are consistent with your reports -- we want to be able to use these numbers for the DPR.
+
+Also note, these do not include positions outside EnPower; I'll pull those spreadsheet positions from RiskTrac.
+
+Thanks.
+- Tom

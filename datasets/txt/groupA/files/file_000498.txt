@@ -1,75 +1,75 @@
-I am locking up all of the hourly leads and having a discussion with them regarding there top performers and contract status this week.   It is becoming increasingly difficult to put non-managers under contract, so that is my challenge for the hourly group.   Having said that, I concur with your suggestions.
-
-I am assuming you are presenting Narsima and Edith there promotion and contract packages.   Please confirm.
-
-Kevin -
-
-I spoke to Ed Baughman aearlier while on 31 and I wanted to follow-up with a comment on the SE Hourly group. 
-
-I think those guys have done a pretty good job in the first half and have really made the effort to get to know their customers.  I thinkk Juan received a promotion and I hope he is going to get a decent bump in base with that.  However, I am not sure what the status is with Rudy and Miguel.  I think (not sure) that they are under contract and are probably paid a little light vs. the competition.  I would view the going rate for good hourly guys as about $85k based on what I have heard lately.  May stagnate a little bit with the outlook.
-
-Do you think it is worth throwing these two guys a small incentive mid-year to let them know that we are aware of the competition and appreciate the work they are doing.  I am suggesting something small, around $5k each.  What do you think.  I know it is probably not a good day to discuss this but i think it is worth some consideration, and for all I know you have already addressed it.
-
-Also, I would like to postpone our Monday meeting.  I have to interview someone and would like to get with Jay and Mark Jackson and then discuss RSO and T&D positions.
-
-RH
-
-We need all historical data preserved in all markets (price, vol, trades by counterparty, volume by counterparty, broker vs. EOL, broker prices, EOL prices, etc.)
-
-Lloyd,  This is the level of detail I expect to provide legal in regard to the type and amount of Power business data that will or will not be copied to UBS.  Let me know if you have any questions or concerns...
-
-Steve
-
-All:  This is the type/level of information I believe we should provide back to legal about our plans for copying business data from Enron to UBS.  Glad to discuss...
-
-Deal Data (Contract Briefs and Physical Flow):
-
-Not Copied to UBS.
+Jim,
  
-Global Data:
+I did write to Eric Hughson about the PhD program and I am waiting for his response.
+In the meantime can you write me a recommendation letter. I know you don't like to do this but if you would it would be great. I am planning to apply to about 3-4 schools for now. I will mail the paperwork to you on Monday.
+Also, should I contact the other finance professors at OSU trying to see what they can help me with?
+Thanks for all your help. I will keep you posted.
+ 
+Monika
 
-Counterparties and Contracts for UBS Established by User Representatives in the Global System.  Power Systems Use a Snapshot Copy of this data in UBS.  Facilities Data Copied in Total.
+Hi Again Monika -
+ 
+Here is what I heard from my former professor. If I were you, I would contact Eric Hughson about CU's PhD program in Finance. It is worth a try.
+ 
+I will contact you if I hear about other opportunities either for graduate study or employment opportunities. Keep me posted.
+ 
+Jim
+ 
+ 
+Hi Jim,
+It has been a long time between communications.  We no longer offer an MS in Finance (however, I believe the Denver Campus does).  We admit only one or two new students in the Finance PhD Program each year--thus it is very competitive.  Our Finance PhD Program coordinator is Eric Hughson and he could be contacted at Eric.Hughson@Colorado.EDU <mailto:Eric.Hughson@Colorado.EDU>.  Unfortunately, I don't have any specific recommendations.
+Ron
+PS--I also still like the teaching part of the academic life and probably won't be retiring for another few years.
 
-Fundamentals Data:
+Hi Ron - 
 
-All Data (Load History, Weather History, Satellite Weather Maps, Plant Output History, Load Forecasts, etc...) Scraped from Public Sites for use in Power Analytics Copied to UBS.
+It certainly has been a long time since we have communicated. I am glad to see that you have not yet retired and either have I. Moreover, I don't have any plans to do so in the immediate future as this job is so much fun.
 
-ISO/Pool Data:
+The reason I am writing is that a former student of mine from Albania who works for Enron has been thinking for some time that she would like to go back to school and get a Master's Degree in Finance or PhD. Being a foreign student she needs to get some sort of scholarship or assistantship. She graduated from OSU a year or so ago and has been working at Enron since that time. Given what is happening at Enron, I am not surprised that she has decided to go back for a graduate degree.
 
-All Data (Settlements and Market Clearing Prices) Available from Market Control Entities Copied to UBS.
+Our College of Business does not have any graduate student assistantships and we also don't offer a master degree in finance or PhD.  Monika is without a doubt one of the sharpest students I have had in recent years. She is incredibly bright and works very hard. 
 
-Curve Data:  
+Does CU still offer the masters degree in finance and still offer student assistantships. If I recall, George Carvel was working on a MS in Finance and had an assistantship under Maurice Unger when I was going to CU. If so, can I give Monika your name and have her contact and perhaps forward her resume to you. Or can you put her in touch with the right person at CU?
 
-All Price, Volatility, and Correlation Curves Maintained by Power Trading Copied to UBS.  Amount of History TBD by Trading Function.
+If CU does not have anything available do you know of a few schools who might so that I can pass the information on to Monika?
 
-Broker Data:
+Thanks for any help you can provide. 
 
-Not Copied to UBS.
+Best regards, 
 
-Glad to hear it. 
+Jim 
 
-yes,
+Hey Ami,
 
-Edith was extremely pleased and just had a few questions on grants that I am following up on.  Presented Narsimha this am, asked him to read it and give me comments.  I think they were both very good packages.  I hope narsimha is pleased.  He is doing an excellent job as we all know, but I have talked to him recently about stepping up a little more, taking some major ownershi, showing leadership and digging into these position issues.  He has done great thus far, but that was the easy stuff really.  So, we will see how he responds - I think the package was very fair with continued upside.
+Here is my resume.
+ 
 
-RH
+Thanks,
+Monika
 
-I am locking up all of the hourly leads and having a discussion with them regarding there top performers and contract status this week.   It is becoming increasingly difficult to put non-managers under contract, so that is my challenge for the hourly group.   Having said that, I concur with your suggestions.
+Jim,
+ 
+I was thinking that since I do not have enough time to prepare the appplication process, it would be a good idea for me to fax the recommendation letter forms to you first so you know what to expect and maybe start writing. In the meantime, I will mail those forms as well as envelopes because you have to retunrn those to me. The envelopes would have to be signed across the seal.
+There will be a total of four schools that I am applying to.
+   1- Yale
+   2- Boston College
+   3- University of Massachusetts
+   4- Bocconi University (Italy)
+ 
+Thanks,
+Monika
 
-I am assuming you are presenting Narsima and Edith there promotion and contract packages.   Please confirm.
+Hi -
+ 
+I would contact the other finance guys here. Who knows, they may have some great leads. As far as the letter is concerned, I would be happy to do it. Generally, however, each grad school has a specific recommendation form that they want references to fill out. So let me know after you get the required info from the schools. Typically, students just send it to me as I will probably have to submit it directly to the grad school people as they generally want confidential letters.
+ 
+Jim
+ 
+ 
 
-Kevin -
-
-I spoke to Ed Baughman aearlier while on 31 and I wanted to follow-up with a comment on the SE Hourly group. 
-
-I think those guys have done a pretty good job in the first half and have really made the effort to get to know their customers.  I thinkk Juan received a promotion and I hope he is going to get a decent bump in base with that.  However, I am not sure what the status is with Rudy and Miguel.  I think (not sure) that they are under contract and are probably paid a little light vs. the competition.  I would view the going rate for good hourly guys as about $85k based on what I have heard lately.  May stagnate a little bit with the outlook.
-
-Do you think it is worth throwing these two guys a small incentive mid-year to let them know that we are aware of the competition and appreciate the work they are doing.  I am suggesting something small, around $5k each.  What do you think.  I know it is probably not a good day to discuss this but i think it is worth some consideration, and for all I know you have already addressed it.
-
-Also, I would like to postpone our Monday meeting.  I have to interview someone and would like to get with Jay and Mark Jackson and then discuss RSO and T&D positions.
-
-RH
-
-FYI.
-
-FYI
+Jim,
+ 
+I did write to Eric Hughson about the PhD program and I am waiting for his response.
+In the meantime can you write me a recommendation letter. I know you don't like to do this but if you would it would be great. I am planning to apply to about 3-4 schools for now. I will mail the paperwork to you on Monday.
+Also, should I contact the other finance professors at OSU trying to see what they can help me with?
+Thanks for all your help. I will keep you posted.

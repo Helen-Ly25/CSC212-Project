@@ -1,76 +1,75 @@
-Net Share or 
-Physical
-                                                                     (a)
-                                                                              
-   Net Share or Net Cash
-                                                                              
-                       Net Cash or Physical
-                                                                              
-                               (a)
+I thought it might be easier to reply by email of the
+period, volume, and price for periods when the
+price for gas redelivered by Duke at Mobil Beaumont was not
+HSC Monthly Index - $.0375.
 
- (1) Initial Classification
+You may want to come to this meeting.  When we met with Bob Hall the other 
+dayon OA, I mentioned that you and I should probably be included in the 
+monthly meeting so that we would have an idea of any problems that were 
+occurring each month.  If you have something else going on, don't worry about 
+being there.  I'll relay the info to you.
 
- Equity
+D
 
-                                                                      x
+We will have our monthly OA review tomorrow at 10 am with Steve Jackson.  I 
+will let you know the conference room soon.
 
- Asset/Liability
-                                                                              
-            x
-                                                                              
-                               x
+Dave
 
- (2) Initial Measurement, Subsequent Classification and Measurement:
+Rick Dietz@ENRON
+08/24/2000 05:30 PM
+The Enron Basketball Association is hosting a full court "five on five" 
+tournament on September 16, 2000 from 8:00 a.m. untill 12:00 noon at Lutheran 
+North High School near the Loop 610 north and Shepherd.
 
- Fair value, permanent equity - no changes in fair value
+You will be able to enter an entire team or enter as an individual and be 
+placed on a team. 
 
-                                                                      x
+If you are interested in participating, please contact one of the following 
+people prior to September 7th:
+  Jamie Lynn  ext.  3-9515
+  Rick Dietz   ext.  3-5691
+   Steve Kleb  ext. 3-3959 
 
- Fair value, asset/liability - adjusted changes in fair value (b)
-                                                                              
-           x(d)
-                                                                              
-                              x(d)
+We will have a team captain's meeting on September 8th to discuss the 
+tournament rules and prizes.  We plan to limit the tournament to eight teams, 
+so please sign up soon to join in on the fun.  There is no entry fee for 
+Enron Basketball Association Members.
 
-(a) Physical settlement of the contract requires that the company deliver 
-shares to the holder in exchange for cash.
+Thanks, 
 
-(b) Subsequent changes in fair value should be reported in earnings and 
-disclosed in the financial statements.
+Jamie Lynn, President
+Enron Basketball Association
 
-(c) If the contracts are ultimately settled in net cash, the amount of cash 
-paid or received should be reported as a reduction of, or an addition to, 
-contributed
-capital.
+Lee, 
 
-(d) If the contracts are ultimately settled in shares, any gains or losses on 
-those contracts should continue to be included in earnings.
+FYI.  Enron Methanol has been taking about 5,000 swing each day for August.  
+So, I added 5,000 for September (#139057 @ GD) in addition to the 34,000 they 
+nom'd.
 
-(3) Purchased call options
+D
+Michael Mitcham@ENRON
+08/25/2000 02:39 PM
+Enron Methanol nominates the following natural gas requirements for the 
+Methanol Plant for September 2000:
 
-Description
+34,000 mmbtu per day
 
-The company (the buyer) purchases call options that provide it with the 
-right, but not the obligation, to buy from the seller, shares of the 
-company's stock at a
-specified price. If the options are exercised, the contract may be settled by 
-physical settlement, net share settlement, or net cash settlement, or the 
-issuing
-company or the counterparty may have a choice of settlement methods.
+EGPFC nominates the following natural gas requirements for the MTBE Plant at 
+Morgan's Point for September 2000:
 
-Consensus
+9,000 mmbtu per day
 
-The company should follow the table included in (2) above in accounting for 
-the call options.
+Jackie, 
 
-(4) Detachable stock purchase warrants
+What does MOPS show for the days in question?  It would be incorrect to add 
+any days to the Adonis ticket mentioned below.  It sounds as if the meter was 
+allocated incorrectly in POPS and/or a deal was not pathed correctly in 
+MOPS.  Let me know what you find in MOPS.
 
-Description
+D
 
-An enterprise issues senior subordinated notes with a detachable warrant that 
-gives the holder both the right to purchase 6,250 shares of the enterprise's 
-stock
-for $75 per share and the right (that is, a put) to require that the 
-enterprise repurchase all or any portion of the warrant for at least $2,010 
-per share at a date
-several months after the maturity of the notes in about 7 years.
+	
+	
+
+Here is the issue for 1/16/99 at meter 984132.

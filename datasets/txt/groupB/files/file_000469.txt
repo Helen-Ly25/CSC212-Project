@@ -1,75 +1,91 @@
-<< File: m011116.xls >> 
+Debbie
 
-Before we take this on, let's talk about how it fits into our priorities.  What will be happening that we must cover?
+I will serve as your representative in the year end 2000 Associates PRC 
+Meeting.  ENA Management Committee  I represented some of you during the 
+mid-year PRC meeting, and some of you are new to my list of Associates to 
+represent.  
 
-Jim
+I have copied you on an e:mail message that I sent to your supervisor of 
+record as of October 1, according to the records of the Analysts and 
+Associates Program.  You will note that I have asked your supervisor to 
+provide a list of your accomplishments for the second half of the year, as 
+well as a description of your job responsibilities.  You may want to take 
+charge of creating this information.  In addition to the input that I have 
+requested from your supervisor, it would be helpful for me to have a copy of 
+your resume (not necessary to repeat, if you gave me one at mid-year).  While 
+the PRC process will focus on your accomplishments during the prescribed time 
+period at Enron, it enhances my ability to represent you in the process if I 
+have some background information on you.  
 
-Ray,
+My assistant will contact you during the next few days to set up a time for 
+me to meet with each one of you, if you would like to do so before the PRC 
+meeting.  These meetings will be scheduled during the weeks of November 27 
+and December 4.  I will also meet or talk with your supervisor during those 
+two weeks in preparation for the PRC meeting.  
 
-I will be happy to attend the WSCC BOT meeting in December.  I spoke to Steve about the issues to be covered, so we should be all set.  I will contact WSCC and register next week.
+Feel free to call me if you have any questions about the process.  I will be 
+out of the office the remainder of this week and most of next week, but I 
+will check and respond to voice mail messages.  My number is x35926.   
 
-Kind Regards,
+I will meet with Kim this afternoon on her comments on ConfirmLogic.  Bottom 
+line, no sign off from Kim at this point.  Thought you might want to know.  
+--Sally 
+I wanted to give you a quick update on ConfirmLogic....
 
-Dave
+Testing was done last week on the ConfirmLogic module.  On Thursday, we 
+discussed with Kathryn Cordes and the ConfirmLogic IT team the items that we 
+had found that were "show stoppers" as far as releasing the product for Beta 
+Testing.  Some of the major Items found were the inability to properly handle 
+Basis Swaps for Gas and inability to display meaningful Index References for 
+Power (they were pulling in a code rather than a description of the Index).  
 
-Dave, Steve and I talked and due to our schedules and distance from Phoenix, we think it would be most effective if you could represent the company at this BOT meeting.  This is assuming your schedule allows and Jim is on board with one of us attending.  It will be an important meeting with approval of WECC and next year's budget on the agenda.  I am making hotel reservations for you, since today is the deadline.  I think you also need to fill out a form for WSCC; Jenny Remington is the meeting planner.  I will send Dennis Eyre a delegation after I hear from you and Jim.  Ray
+The team worked on the "fixes" and migrated the code last night.  Today 
+during testing, they found that the new code had actually caused problems 
+with the fixed price and volume information, which was working previously.  I 
+talked to Kathryn and she said that the were rebuilding the code.  She said 
+that someone had tested the fix last night and everything worked fine.  We 
+plan more testing in the morning.
 
-FYI
+They are doing a high-level demo this Thursday for Beta Customers just to 
+introduce the module.  They were planning on having more extensive Beta demos 
+for each client starting next week but realize that those may have to 
+postponed further.
 
- << File: DEC 2001 ANNOUNCE.doc >> 
+We have told them that we would not sign off for Beta testing until we were 
+comfortable that the items that we identified were working.  We need 
+consistent, stable days of testing before I will feel comfortable.
 
-I am planning on calling in from home.  Do we have a list of issues/states that we want EPSA to focus on?
+Overall, we like the "new" streamlined version of the screens and feel that 
+it will be a good product if they can work out the data display issues.
 
-If you send me your thoughts, I think that we can send to EPSA before the phone call.
+Call with any questions.
 
-My list -
+Kim Theriot  
 
-1.	Florida Wholesale (EWG w/o CCN)
-2.	AZ opposition to the APS - Pinnacle West generation "sale"
-3.	Continue pushing at state level for NOx fairness in allocation to IPPs
-4.	Re-instate Direct Access in California.
+Mary Solmonson has made a personal choice to resign from Enron.  It is with 
+regret that I have accepted Mary's letter of recommendation.  Mary has 
+contributed greatly during her tenure at Enron, particularly in the 
+development of global information that has been critical in supporting our 
+effective systems development and information gathering.  I do appreciate 
+Mary's personal decision, however, and I know that you will join me in 
+wishing Mary well.  
 
-Many EPSA members (led by Williams) will fight against direct access.  I won't push hard here.
-
-Jim
-
-[Steffes, James D.]  
-MEMORANDUM
-
-TO:	State Issues Committee
-                Public Affairs Committee
-
-FROM:	Jane Cahill, State Issues Committee Chair
-                Jana Martin, Public Affairs Committee Chair
-                Mark Stultz, Vice President of Public Affairs & Marketing
-                Samantha Slater, Manager of State & Regional Affairs
-
-DATE:	November 19, 2001
-
-RE:	EPSA State Issues & Public Affairs Action Plan for 2002	Conference Call on Friday, November 30th at 11:00 a.m. (EST)
-
-On Friday, November 30, 2001 at 11:00 a.m. (EST), the Public Affairs and State Issues Committees will hold a conference call to begin discussions regarding specific public affairs actions to be taken by EPSA to support state restructuring efforts, as well as the development of merchant power plant projects nationwide.  During the conference call, we will formulate a preliminary list of states and/or regions for EPSA to target during our initial efforts for 2002.
-
-To access this call dial 1-800-937-6563.  Ask for the EPSA/Samantha Slater Call.   If you have any questions or concerns, or cannot participate on the conference call, please call Mark Stultz or Samantha Slater at EPSA (202-628-8200) prior to November 30th.
-
-Ok.  I agree.  
-
-Jim
-
-Jim,
-
-	WSCC is voting on the formation of the WECC which will consolidated WSCC with the Western Regional Transmission Association and the Southwest Regional Transmission Association.  The Northwest Regional Transmission Association is likely to follow.  In order for this proposal to pass, 85% of the members must vote in favor and 90% of the control area MWs.  I think we should be there to vote for approval of the proposal.  In addition to combining the three (and possibly four) organizations, the change will alter the board make up, bringing independent members onto the board and allowing more latitude in membership.  The committees will be reevaluated as well and restructured over then next 2-3 years.
-
-	Ray Alvarez is the member of the Board, so I talked to him about coverage.  He seemed to be uncertain about his availability.  I have an RTO West Congestion Management Meeting, where we are closing in on the final details of a financial rights model based on nodal pricing in real time.  I think I need to be there to keep the thing from getting fouled up.  Dave is close in Phoenix, so that was the reason that we tentatively made a reservation for him at the hotel.
-
-Steve
-
-Before we take this on, let's talk about how it fits into our priorities.  What will be happening that we must cover?
-
-Jim
-
-Ray,
-
-I will be happy to attend the WSCC BOT meeting in December.  I spoke to Steve about the issues to be covered, so we should be all set.  I will contact WSCC and register next week.
-
-Kind Regards,
+Also effective April 16, we have made a realignment within Enron Net Works of 
+the group led by Sheri Thomas.  Sheri will now report directly to Andy 
+Zipper, who leads EnronOnline.  The Operations Product Control Team in its 
+early stages was focused primarily on making our transition to EnronOnline a 
+smooth one for operations.  Much time was spent initially on the bridges 
+necessary between EnronOnline and our legacy systems.  The role of the team 
+has evolved today to one that is intimately involved in the day-to-day  
+operations of EnronOnline.  With this evolution, it makes sense to have 
+Sheri's team as an integral part of the larger EnronOnline team.  Sheri's 
+team will continue to support other e-commerce initiatives, such as 
+Clickpaper, DealBench and CommodityLogic, so that we can leverage the 
+experience of her team and avoid duplication of internal infrastructure.  
+Sheri, Andy and I met with Sheri's team yesterday to announce this 
+organizational realignment.  Sheri has done a great job of leading the 
+Product Control Group over the past 14 months.  Sheri is committed to see 
+that her team continues to work closely with Operations to ensure that any 
+changes in Enron's e-commerce businesses that may impact trading operations 
+are shared with us.  We look forward to continuing to work closely with Sheri 
+and her team.

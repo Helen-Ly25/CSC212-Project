@@ -1,75 +1,78 @@
-With regards to the message below, we must have athena (server) to run our 
-nightly risk books for the power group.  We run one of our three east power 
-calcs on this machine (the second largest one).  Since an acceptable solution 
-for the big power calc has not been provided to us, athena CANNOT be taken 
-away from us.  The east power calc crashed 3 out of 5 days last week.  We 
-usually start calcing at about 4:00.  The calc time is now running at 1.5 
-hours and we have about 1.5 hours' worth of work after the calc's successful 
-completion.  So you do the math on what time my group leaves the building 
-when the calc crashes at 4:30.
-Furthermore, the West power calc has crashed 3 out of 5 nights weekly for the 
-last 3 weeks.  This is not acceptable.
-We are about to enter the busiest and most volatile time of the year and our 
-system is not stable.  I feel like we have been very patient at the expense 
-of many late nights.  I am going to speak to Kevin Presto and Tim Belden 
-today about these problems. 
-I think we need to meet immediately about this problem and I am exhausted 
-with the finger pointing between different IT groups.
-Thanks.
-Kristin Albrecht
+John Hanger, President and CEO, Citizens for Pennsylvania=01,s Future =20
+(PennFuture)
+=20
 
-Christine Nguyen
-05/12/2000 01:01 PM
-Ravi,
-       Please advise your users that athena will be completely unavailable 
-starting
-Wednesday17May2000.  The production server is quark (12gb RAMx18procs).
-quark is configured to our standard for your use.
-Thanks,
--Christine
+John Hanger is President and CEO of PennFuture, a statewide public interest=
+, =20
+membership group that works to protect Pennsylvania=01,s environment and=20
+improve  its economy. From 1993 to 1998, Hanger served as a Commissioner wi=
+th=20
+the  Pennsylvania Public Utility Commission, and has been described by the =
+=20
+Philadelphia Inquirer, the Pittsburgh Post-Gazette and the  Harrisburg=20
+Patriot-News as the "architect," "the lynchpin" and the  "driving force" of=
+=20
+Pennsylvania=01,s transition to electric competition. Hanger  testifies and=
+=20
+speaks throughout the nation on energy and environment issues,  public=20
+utility regulation, and competition in the electricity industry. =20
 
-Let me know if she doesn't solve your problems.
-John,
+Please join us! For more information, or to register: call  PennFuture at=
+=20
+717-214-7920, fax the attached form to 717-214-7927, or send an  email to=
+=20
+pennfuture@pennfuture.org by  Wednesday, March 28, 2001.=20
 
-As of Wednesday, we have a resource from Sun Microsystems that is helping  us 
-isolate the problems we're having with the UNIX operating system and our 
-code.  This resource has requested that we bring on an additional application 
-specialist from SUN.  This has been authorized and the additional resource is 
-scheduled to be on site next week.  I also have my resources and the UNIX 
-administrators working along side the Sun resources.
+As someone concerned with Pennsylvania's environment, economy and energy =
+=20
+issues, we thought you would be interested in this event. If you prefer not=
+=20
+to  receive event invitations from us, please respond by typing "no events"=
+=20
+in the  subject line. If you wish not to receive email from PennFuture,=20
+please respond  by typing "remove" in the subject line.
 
-As an aside, we are also experiencing performance problems with the gas side 
-of the business.  I met with Sally Beck's controllers yesterday and we are 
-putting a plan in place.  The increased trading volumes have seriously 
-impacted our through put and we now have a 'blitz' on to correct the issues.
+ - Pttsbrgh Green Energy Lunch regform_31401.doc
 
-These problems have not gone unnoticed.  I assure you that IT has been very 
-diligent in following through on these problems.  We're investing heavily in 
-additional hardware, bringing in contractors and hiring additional resources 
-at an average of 5 - 8 per week.  I will keep you posted as we continue to 
-enhance our existing systems.
+Please call when you get a chance--415.782.7822.  pager = 888.916.7184. 
 
-Beth
+Best,
+Jeff
 
-	John J Lavorato@ENRON
-	07/06/2000 07:46 PM
+Thanks, Scott. 
+
+Scott/Hedy/Sandi/Bev:  Erik Letke heads up the retail marketing effort 
+underway in San Diego.  Marty Sunde wants Alpert to have an EES commercial 
+contact that she can talk to in the event she has further questions, etc., 
+He'd like Erki to be the contact person.  Erik could you copy your vitals 
+(title, contact info) to Scott and Hedy Govenar and Sandi McCubbin so they 
+can forward along to Alpert?
+
+Erik, seems that it would be useful if the customer letters to Alpert could 
+make the following points (folks please weigh in and add/subtract/modify if 
+needed):
+
+The customer's glad to have had the option to take Direct Access service from 
+Enron because having the opportunity to take advantage of the offer has made 
+the customer better off.
+Direct Access is an extremely important option that customers need, want and 
+should have going forward.
+Any "solution" that the Legislature comes up with must therefore include the 
+continuation of Direct Access for all customers.
+As such, the Legislature should immediately fix AB 1X to make sure that 
+Direct Access remains a permanent fixture of California's energy strategy.
+Direct Access customers should not be forced to pay for DWR's power purchase 
+costs, since Direct Access customers aren't benefitting from those purchases.
+
+Best,
+Jeff
+
+	Scott Govenar <sgovenar@govadv.com>
+	03/19/2001 04:01 PM
 		 
-Beth 
+As discussed, customers should send letters to Dede as follows:
 
-Please respond with a plan to solve these problems.
-
-Thanks John
-	
-	
-
-Guys,
-This Enpower calc issue is a joke.   How can we be the most Innovative 
-Company in the world and cannot fix a risk book calculation problem.  
-Furthermore, how can we effectively grow our volumes and complexity of our 
-power transactions when our back office (risk books, position management, 
-settlements) is so unreliable from an IT standpoint.
-
-In addition, we will start losing all of our key people in this area because 
-they are here until 8:30-9:00 every night and 4:00 pm on "holidays".  This 
-whole issue is a significant business risk for Enron and needs to be dealt 
-with accordingly.
+The Honrable Dede Alpert
+California State Senate
+State Capitol, Room 5050
+Sacramento, CA 95814

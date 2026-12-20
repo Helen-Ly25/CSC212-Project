@@ -1,75 +1,74 @@
-- Ingleside flyer 4 page.pdf 
+I think the real point of the question is the reference to the liquid
+fuel
+guarantees, and where these will be reflected.
 
-stop
+Kay
 
-COPY CENTER @ Enron 
-       We are open for business!!!
-            New prices and new service levels 
- 
- 
-ADDRESS: 1400 SMITH STREET, 3RD FLOOR         HOURS: 7:30AM TO 5:30PM
-                      ROOM 334-A
- 
-PHONE:      713-853-6371
- 
-AFTER HOURS CONTACT: Allan Measom  (713) 818-4944, Don Traweek  (281) 450-2855
-   
-We will meet or beat any price on the street.
- 
-SERVICES:	BLACK & WHITE COPIES                     	3-HOLE 
-			COLOR COPIES                                       	TABS
-			BINDING                                                    	LITIGATION
-			LAMINATING
-        
- ****** All request for copies must be accompanied by a signed Purchase / Service Approval Request Form attached below , per new enron policy ******
- 
- 
-                        IF YOU DON'T SEE THE SERVICE LISTED, CALL 713-853-6371 FOR ASSISTANCE
-                SUBMIT YOUR ORDER ONLINE @ http://enron.ccsystems.com
-  
+If we aren't going to have any site specific information, then I don't
+think we need an Exhibit U.
 
-<Embedded Picture (Metafile)>
+Ben decided to send the exhibits to Coral, so that's where this question
+came from.
 
-fyi  - EOL information
-I have attached a list of Enron's Top Trading customers who are not doing business on EOL.  Customers designated as Execute are signed up on EOL and can begin transacting if they have suitable credit.  Please circulate this list to your team to push some of these counterparties to begin using EnronOnline.  If you have any questions, feel free to contact either myself or Bryan Hull.  Thanks for your help.
+Will we have an exhibit U?
 
- 
+I know we owe you some answers from your email of the 6th.
 
- 
+Kay
+ (Embedded
+ image moved
+Sent by:  Ben Jacoby@ECT
 
-Scott,
+Any ideas on this?
 
-I just wanted to let you know what is going on down here. 
+Ben
+Ben, Exhibit U indicates that liquid fuel guarantees are in Sec. 10.8.4.
+I
+could not fine them in that section.  Could you point me to where the
+liquid
+fuel guarantees are located?
 
-1. I will give you a printout of what curves are in what curve files. Currently there are 2 basis files and 1 intramonth. If we need to split out certain curves to individual traders 
-and their markets, we can. I just need to know who will be doing what. I think the simplest way to do this is to write the trader's name above the curve name on the printout I give you and I can make the adjustments. I will give this printout to you tomorrow. 
+Tom Seigler
+713-767-5672
+Fax: 713-265-5672
 
-2. We are currently setting up a curve directory that all the traders can get into. This should be set up by tomorrow. Once any adjustments to (if any) the curve files are complete, I will save them to this directory. The traders who will have curve files will need to establish any links, spreads, or etc.  within them. (i.e.. linking one curve to another)
+I wasn't clear if the new B-1 is supposed to supplement or replace the old 
+B-1.  It is up to you as to which specifications you think are pertinent.  
+That gets a bit more technical than what I'm capable of judging.  You might 
+want to give the old stuff the once over to make sure there isn't anything 
+which in a worse case scenario you might miss having in there.
 
-3. I will give the online trading group any product changes that you give me. They should make the necessary changes in the product list.
+Kay
 
-We plan to load curves Wednesday for testing, so this all needs to be done rather quickly. Thanks for your help. 
+Kay you can use the spec (B-1) as sent by Lee to you yesterday.  It is very 
+generic and the specifics of the Electrobolt project as far as performance, 
+guarantees, gas quality, etc have been addressed elsewhere.
+Thanks,
+John
+lee.johnson@ss.ps.ge.com on 12/11/2000 05:15:51 PM
+ - SS_Final Exhibit B-1(rev 4)_ENRONCOMMENTS_R2.doc
 
-Scott
+Suzanne,
 
-3-6599
+On my desk (on the window side) you will find a bound volume of a contract 
+for 24 turbine generator sets (between GE and a bank with a long name).  
+Could you please fed ex it to Peter Thompson at A&K in DC.  Peter, could you 
+please give Suzanne the information of where to send it.
 
-Can you make me the Administrator for these sub users?
+Pete, this will give you a full set of exhibits, since you don't have 
+everything.
 
-Scott,
+Suz, you don't have to make a copy, as I believe that copy to be an extra.  
+If we need a copy Pete can send us a copy later.
 
-Dick Jenkins was the Administrative user for the above mentioned book.  He has been inactivated but there are still active sub-users.  Would you like to designate a new administrative user for this book?
+Thanks,
 
-Thank you,
-Stephanie x33465
+Kay
 
-I definately support  a promotion.  I have not given up on the contract, although I have not figured out how to make it more palatable for her while ensuring 
-she is committed to Enron.  
+Hi Dave,
 
-Scott
+I wanted to check in to see how we are coming with the change order.  
 
-Frank W Vickers@ENRON
-05/15/2001 02:04 PM
-Scott, Tammi told me that she has chosen not to sign the Employment Contract.  I understand her issues.  Even before she informed me of her decision I was thinking that we should support her for mid-year promotion to Director.  I would like to get your thoughts on this.
+Thanks,
 
-Frank
+Kay

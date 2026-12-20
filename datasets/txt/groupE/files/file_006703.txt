@@ -1,0 +1,76 @@
+**************************
+Sequenced by Return Called
+***************************
+Stock  Price  Mon Strike Option  Opt   Open  Cost    RC      RNC
+Sym               Price  Symbol  Bid   Intr  Basis
+
+SPNSF  10.13  Feb 10.00  QHH BB  1.25  372    8.88  12.61%  12.61%
+ARTT    8.25  Feb  7.50  AOQ BU  1.44  375    6.81  10.13%  10.13%
+BTIM   18.50  Feb 15.00  QBO BC  4.88  109   13.62  10.13%  10.13%
+MCHM    8.75  Feb  7.50   QQ BU  1.94  120    6.81  10.13%  10.13%
+PLCM   25.88  Feb 25.00  QHD BE  3.00  109   22.88   9.27%   9.27%
+QNTM   26.88  Feb 25.00  QNQ BE  3.75  4697  23.13   8.08%   8.08%
+INFS   11.38  Feb 10.00  IQL BB  2.06  147    9.32   7.30%   7.30%
+ITVU   24.50  Feb 17.50  QYU BW  8.13  33    16.37   6.90%   6.90%
+MWY    10.88  Feb 10.00  MWY BB  1.50  537    9.38   6.61%   6.61%
+MRVT   15.13  Feb 12.50  SQD BV  3.25  35    11.88   5.22%   5.22%
+
+******************************
+Sequenced by Return Not Called
+******************************
+Stock  Price  Mon Strike Option  Opt   Open  Cost    RC      RNC
+Sym               Price  Symbol  Bid   Intr  Basis
+
+SPNSF  10.13  Feb 10.00  QHH BB  1.25  372    8.88  12.61%  12.61%
+ARTT    8.25  Feb  7.50  AOQ BU  1.44  375    6.81  10.13%  10.13%
+BTIM   18.50  Feb 15.00  QBO BC  4.88  109   13.62  10.13%  10.13%
+MCHM    8.75  Feb  7.50   QQ BU  1.94  120    6.81  10.13%  10.13%
+PLCM   25.88  Feb 25.00  QHD BE  3.00  109   22.88   9.27%   9.27%
+QNTM   26.88  Feb 25.00  QNQ BE  3.75  4697  23.13   8.08%   8.08%
+INFS   11.38  Feb 10.00  IQL BB  2.06  147    9.32   7.30%   7.30%
+ITVU   24.50  Feb 17.50  QYU BW  8.13  33    16.37   6.90%   6.90%
+MWY    10.88  Feb 10.00  MWY BB  1.50  537    9.38   6.61%   6.61%
+MRVT   15.13  Feb 12.50  SQD BV  3.25  35    11.88   5.22%   5.22%
+
+********************
+Company Descriptions
+********************
+ARTT - Advanced Radio Telecom  $8.25  *** Hot Sector ***
+
+ARTT provides wireless broadband telecommunications services
+using microwave transmissions throughout the U.S. Jan 12th
+announced operating results: increasing markets; increasing
+buildings to which ARTT has access; number of fully connected
+buildings has increased; and customer service orders are up.
+Climbing above 150 dma on strong volume with short term BUY
+signals and good accumulation.
+
+FEB 7.50 AOQ-BU BID=3D1.44 OI=3D375 CB=3D6.81 RC=3D10.13% RNC=3D10.13%
+
+Chart =3D http://quote.yahoo.com/q?s=3DARTT&d=3D3m
+********************************************
+BTIM - BioTime  $18.50    *** Pharmaceutical/Research ***
+
+BioTime, Inc. is a development stage company which is engaged in
+the research and development of aqueous based synthetic solutions
+which can be used as blood substitutes. Working on Hextend(r) for
+replacing blood volume lost during surgery and trauma without the
+risk of contamination by blood borne pathogens. Recently filed to
+offer shares through a rights offering to its shareholders and
+set 1/5/99 as tentative record date. The offering raises capital
+without diluting the existing ownership interests. Short-term
+technical support around $15.
+
+FEB 15.00 QBO-BC BID=3D4.88 OI=3D109 CB=3D13.62 RC=3D10.13% RNC=3D10.13%
+
+Chart =3D http://quote.yahoo.com/q?s=3DBTIM&d=3D3m
+********************************************
+INFS - In Focus Systems $11.38  *** Earnings Soon? ***
+
+INFS develops, manufactures and markets multimedia projection
+products and service to present video, audio, graphics and data
+from personal computers, workstations, VCRs/laser disc players.
+No recent news since about mid-Dec. Earnings due on Jan 21.
+In a stage II climb on strong volume with recent price spike
+(speculation on earnings?). The cost basis is just above support
+and this stock is technically, a strong looking long term play.

@@ -1,74 +1,107 @@
-Tracey prepared the attached to make sure we had the facts surrounding another related party (the Travel Agency in the Park).  As you'll see from the attached use of the agency is encouraged (for sound business reasons) but is not mandatory
-Steve,  
- 
-As requested, below is a one page fact sheet.  Please let me know if you would like additional information.
- 
-Tracy Ramsey 
-Director, Global Strategic Sourcing
-713-646-8311
-713-305-5561 Cell
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>140</OMNICalendarEntryID>
+        <OMNICreatedDate>8/4/2000 3:08:11 PM</OMNICreatedDate>
+        <OMNIStartDateTime>08/17/2000 07:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>08/17/2000 08:30:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>08/17/2000 08:30:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/17/2000 07:00:00 PM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/04/2000 03:15:00 PM</OMNIReminderTime>
+        <OMNISubject>Associate/Analyst Dinner - Morton's Steakhouse (5000 Westheimer)</OMNISubject>
+        <OMNIStartDate>08/17/2000 07:00:00 PM</OMNIStartDate>
+        <OMNITimeRange>08/17/2000 07:00:00 PM-08/17/2000 08:30:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>08/04/2000 03:08:55 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
- 
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>141</OMNICalendarEntryID>
+        <OMNICreatedDate>7/28/2000 8:41:27 AM</OMNICreatedDate>
+        <OMNIStartDateTime>08/18/2000 08:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>08/18/2000 11:30:00 AM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>08/18/2000 11:30:00 AM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/18/2000 08:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Felicia Doan/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Felicia Doan/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>07/28/2000 08:45:00 AM</OMNIReminderTime>
+        <OMNISubject>Delainey's West Mid-Mkt. QBR Mtg. - Location 3321</OMNISubject>
+        <OMNIStartDate>08/18/2000 08:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/18/2000 08:30:00 AM-08/18/2000 11:30:00 AM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Felicia Doan/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>07/28/2000 08:43:29 AM;07/28/2000 08:43:29 AM;08/14/2000 08:29:28 AM;08/14/2000 08:29:29 AM;08/14/2000 08:32:16 AM;08/14/2000 08:32:16 AM;08/14/2000 09:38:35 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-<<Background.doc>> 
-
- 
-
-Thanks so much for the message. I am hanging in and hanging on, as is everyone else. I have never seen such courage and strength in an uncertain environment. Thanks for your offer.. You hang in there too.
-
-No.  We have reallocated some of the responsibilities, but Cindy has a significant part of the HR organization and continues to manage Community Relations, so her title is accurate.  Thanks
-
-Thanks, Steve. Do we need to change Cindy Olson's title? Let me know.
-
-We should include David Oxley -- VP of human resources.
-
-Steve:
-
-Please review the attached ENE Officer list for your direct reports and approve.
-
-Thank you.
-
- << File: KEAN.doc >> 
-
-Kelly M. Johnson
-Enron Corp.
-Executive Assistant
-Tel: (713) 853-6485
-Fax: (713) 853-2534
-E-Mail: kelly.johnson@enron.com
-
-looks fine
-
-Steve and Cindy,
-
-Attached is the electronic "Save the Date" memo for the Management Conference.  We are preparing to send it out next week.  Please let me know if you have any comments or concerns on the e-mail.  
-
-As for distribution, we've worked with HR on the distribution list for VPs; but will circle back with David Oxley's team to ensure we have the most up-to-date list.  Since some VPs in redeployment will most likely find positions within Enron by November, I don't plan to exclude them from the distribution ... unlike United Way, where we are not soliciting employees in redeployment for a contribution.
-
-I look forward to any feedback.
-
- 
-
-Terrie James
-Senior Director, Public Relations
-Enron Broadband Services
-(ph) 713.853.7727
-(fax) 713.646.3248
-terrie.james@enron.com
-
-We should include David Oxley -- VP of human resources.
-
-Steve:
-
-Please review the attached ENE Officer list for your direct reports and approve.
-
-Thank you.
-
- 
-
-Kelly M. Johnson
-Enron Corp.
-Executive Assistant
-Tel: (713) 853-6485
-Fax: (713) 853-2534
-E-Mail: kelly.johnson@enron.com
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>142</OMNICalendarEntryID>
+        <OMNICreatedDate>8/17/2000 11:22:35 AM</OMNICreatedDate>
+        <OMNIStartDateTime>08/18/2000 11:30:00 AM</OMNIStartDateTime>
+        <OMNIEndDateTime>08/18/2000 01:00:00 PM</OMNIEndDateTime>
+        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
+        <OMNI$NoPurge>08/18/2000 01:00:00 PM</OMNI$NoPurge>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNICalendarDateTime>08/18/2000 11:30:00 AM</OMNICalendarDateTime>
+        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
+        <OMNIBody></OMNIBody>
+        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIReminderTime>08/18/2000 12:00:00 PM</OMNIReminderTime>
+        <OMNISubject>Review of Green Jacket Deal - Delainey office - Lunch will be served </OMNISubject>
+        <OMNIStartDate>08/18/2000 11:30:00 AM</OMNIStartDate>
+        <OMNITimeRange>08/18/2000 11:30:00 AM-08/18/2000 01:00:00 PM</OMNITimeRange>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIOrgConfidential></OMNIOrgConfidential>
+        <OMNISendTo></OMNISendTo>
+        <OMNICopyTo></OMNICopyTo>
+        <OMNIBroadcast></OMNIBroadcast>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>08/17/2000 11:23:53 AM</OMNI$Revisions>
+    </OMNICalendarEntry>

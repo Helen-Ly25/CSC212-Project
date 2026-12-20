@@ -1,89 +1,74 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>731</OMNICalendarEntryID>
-        <OMNICreatedDate>5/9/2000 5:40:05 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 06:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 06:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 06:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 06:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 06:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 07:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 07:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 06:00:00 PM-11/02/1999 07:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Supp book?</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+Finally, I am attaching the recommendation to HBS that you wrote in 1981.  I found it during a profoundly challenging period in my life.  Your historic words of support helped me keep fighting and successfully moving forward.
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>732</OMNICalendarEntryID>
-        <OMNICreatedDate>3/6/2000 3:37:59 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 06:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 06:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 06:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 06:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 06:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 07:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 07:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 06:00:00 PM-11/02/1999 07:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Supp book?</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+ 
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>733</OMNICalendarEntryID>
-        <OMNICreatedDate>11/17/1999 6:16:07 PM</OMNICreatedDate>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
-        <OMNIOrgTable>C0</OMNIOrgTable>
-        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNICalendarDateTime>11/02/1999 06:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/02/1999 06:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/02/1999 06:00:00 PM</OMNIStartDateTime>
-        <OMNIOriginalDateTime>11/02/1999 06:00:00 PM</OMNIOriginalDateTime>
-        <OMNIReminderTime>11/02/1999 06:00:00 PM</OMNIReminderTime>
-        <OMNIEndDateTime>11/02/1999 07:00:00 PM</OMNIEndDateTime>
-        <OMNI$NoPurge>11/02/1999 07:00:00 PM</OMNI$NoPurge>
-        <OMNITimeRange>11/02/1999 06:00:00 PM-11/02/1999 07:00:00 PM</OMNIT=
-imeRange>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
-        <OMNISubject>Supp book?</OMNISubject>
-        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
->
-    </OMNICalendarEntry>
+If you would like to reach me before our meeting, please call (213) 926-2626 or email kevinscott@onlinemailbox.net .  Thank you again.
+
+ 
+
+Sincerely,
+
+ 
+
+[IMAGE]
+
+ 
+
+Kevin
+
+ 
+
+ 
+
+Attachments (2)
+ - image001.png 
+ - image002.gif 
+ - Resume of Kevin Scott.doc 
+ - Skilling HBS Recommendation.doc 
+
+Jeff Skilling is unable to attend.
+
+Thank you,
+Joannie Williamson
+713-345-7774
+
+Dottie Kerr <dottie@kerr-solutions.com> on 04/24/2001 05:01:56 AM
+If you have not made your reservation for the April 25 luncheon, hit reply
+now.  Don't miss this exceptional speaker with great credentials.  Dr.
+Bernard Harris will discuss the business side of the space program as well
+as its political future.
+
+TOPIC:         The U.S. Space Program  Commercial and Political Perspectives
+
+SPEAKER:   Dr. Bernard Harris, Jr., President and Founder, The Harris
+Foundation
+
+DATE:          Wednesday, April 25, 2001
+PLACE:        Houston Club, 811 Rusk in downtown Houston
+TIME:           11:45 a.m. Check in, 11:55 p.m. Lunch, 12:15 p.m. Presentation
+
+COST:          Sustaining Members: No charge
+                    $20 for Regular Members with reservations
+                    $25 for Members without reservations and Guests
+                    NO-SHOWS WILL BE BILLED
+
+RESERVATIONS REQUIRED.  Reservations accepted until 5:00 pm.  Fax following
+information to 281/424-4770, e-mail dottie@kerr-solutions.com, or call
+281/424-3084.
+
+Member Name:
+Company:
+Phone:
+Guest Name:
+Sustaining Members: No Charge
+Members: $20     Guests: $25
+Payment:  Credit Card (Visa, MC)
+Card Number:
+Exp Date:
+
+***************
+Dottie Kerr (dottie@kerr-solutions.com)
+Administrator for Harvard Business School Club of Houston
+http://www.hbshouston.org/
+
+Kevin, just wanted to let you know that a sedan through Beal's has been reserved and will pick you up at 7:15a at the Four Seasons.  I've asked that the sedan stand by and take you as directed when you are ready to leave the North Shepherd facility.  Regards, SRS

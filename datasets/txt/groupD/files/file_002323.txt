@@ -1,74 +1,74 @@
-Will the passage of ROL impact the LD claim?  I assume not, but I want a 
-sanity check.
+Souad would need to roll up to the Central desk in natural gas, I would say she should be set up similar to Denver Plachy.
+
+Please shout with any questions or additional information that you may need.  Thanks.
+PL
+
+Aruba-Sply is an active book, there are just a few deals and there are two with external counterparties.
+PL
+
+Phillip
+
+Please take a look at the emails below and let me know what you think about the ARUBA?
+
+Thanks
+
+Keith
+Keith -
+
+Anything in risktrac that is "-PHY" is intra-month.  Anything with "-PRC",  "-BAS", "-IDX", "-GDI",  are all "term" books.  There are some rules around "-GDL" where it is intra-month for all but two days at the end of each month.
+
+The OIL-NG (Lavo's) book would only have internal deals.  That may be why his book is not in credit.  Not really sure what the deal is with ARUBA-SPLY.  You should probably give Phillip Love a call.
+
+Jeff-
+
+I'm looking with the AGG-CREDIT portfolio to determine if the portfolio content is complete/correct.  In doing a comparison between AGG-CREDIT and AGG-PROD-DPR-BU, the following books are shown as active in AGG-PROD but not included in CREDIT.  Any thoughts on whether or not these should be included/excluded?  Based on the book id, I assume they are not intramonth - thus should likely be included.  
+
+ARUBA-SPLY-PRC	US Gas Central		
+OIL-NG-HDG-C-CA-GDL	US GAS Financial		
+
+Separately I heard that there are books labeled as intramonth that include forward positions & vice versa forward books that contain intramonth positions.  Do you have a listing of these?
+
+Thanks
+
+KC
+
+separate region.  It is within the Mich P&L.  Also starting in October, Central transport will no longer be in FT-OC, it will be in Aruba and needs to continue to roll up to Central.  Do I need to call you back?
+PL
+
+P LOVE,
+
+For September OA, do you want Ontario broken out as a seperate region or rolled into Central region? 
 
 Thanks,
+G MAU
 
-Kay
+thanks
 
-Attached is a legal memo regarding Westinghouse's delivery obligations with 
-respect to the 501D5A gas turbine generator package.  I will forward you an 
-additional copy by fax.
+Done.
 
-TFAH  
+Can you please grant access to calc the ENA-FT-WT-SOCAL book to the following people:
+ebrady
+dgiron
+plove
 
-Gentlemen:
+Thanks.
+PL
 
-We have enclosed drafts of the following documents:
+did you get to this?
+ 
 
-1.  Resolutions of sole member of Salmon Energy LLC authorizing the turbine
-acquisition and related documents;
-2.  Incumbency Certificate of ENA for the escrow agent; and
-3.  Incumbency Certificate of PPL for the escrow agent.
+Hey Bruce or Phillip,
+ 
+Could one of you please make sure these two deals get flipped to 
+the FT-US/CAND-ERMS book by 2:30 Houston time.  I'm just waiting
+for these two deals to be fixed before I get started on my invoicing.
+ 
+Please let me know if you have any questions on this.
+ 
+Thanks
+Stacey
 
-The resolutions authorize the turbine contract, the loan from PPL, and the
-G/E consent and agreement.  I have also drafted resolutions to be dated the
-day following closing to elect as directors the persons named in the Amended
-and Restated LLC Agreement (need the names of these persons - three
-designees of PPL and one designee of ENA) and to replace the officers of the
-LLC with persons designated by PPL.  If the lender desires Salmon
-resolutions authorizing a security agreement to be signed by Salmon, we
-would recommend that the new Salmon board controlled by PPL sign resolutions
-ratifying and approving the security agreement, rather than have ENA approve
-a security agreement that it has not negotiated and is not familiar with.
+work with ed on this and please do this asap.  Check the rest of your books as well please.  Rember this will be any deal with Transcanada and any other canadian counterparty.  Or search in TAGG for your book with ECC as the Enron counterparty - should take 5 minutes.  Thanks.
+PL
 
-From a timing standpoint, we need to focus on the documentation required to
-set up the escrow account, as I understand that the escrow may be funded on
-the same day as the financial closing, namely, Thursday, April 19.  Citibank
-will need (I) the escrow agreement, (ii) an incumbency certificate from each
-party to the escrow agreement, (iii) a W-9 signed by each non-corporate
-party to the escrow agreement, and (iv) a signed fee agreement.  The
-incumbency certificates are enclosed.  Please insert names and other
-information as appropriate.  We need comments to the Escrow Agreement in as
-soon as possible in order that we can provide these documents to Citibank
-for approval.
-
-Thank you.
-
-Carolyn M. Campbell
-King?& Spalding
-713-276-7307 (phone)
-713-751-3280 (fax)
-ccampbell@kslaw.com <mailto:ccampbell@kslaw.com>
-
-Enclosures: 137061v3
-  140106v1
-  140109v1
-
-                    Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended 
-exclusively for the individual or entity to which it is addressed.  This 
-communication may contain information that is proprietary, privileged or 
-confidential or otherwise legally exempt from disclosure.  If you are not the 
-named addressee, you are not authorized to read, print, retain, copy or 
-disseminate this message or any part of it.  If you have received this 
-message in error, please notify the sender immediately by e-mail and delete 
-all copies of the message.
-
- - Salmon - Resolutions of LLC.DOC
- - Enron Incumbency Cert for Escrow.DOC
- - Pegasus Incumbency Certif for Escrow.DOC
-
-fyi.  
-Gentlemen:
-
-We have enclosed drafts of the following documents:
+Hey Phillip,

@@ -1,74 +1,74 @@
-Enabled users      Legal Entity
- Harry Arora       Enron NA
+Vince
 
-Please complete, date and sign both the Agreement and Schedules separately.
-Please pay special attention to the following points:
+Pamela Vande Krol Castro <castro@rice.edu> on 04/19/2001 10:11:23 AM
+One last reminder ..
+Today is really your last day for scheduling final exams with Linda Werckle
+(3463).  She will be out of town after today until exams begin.
 
-* At the top of the document -- "Client:"  Fill in the legal name and
-the address of the entity that will execute both the Agreement and Schedule
-A. If the document is intended to cover more than one entity, please list in
-a separate annex each entity that the document covers.
+Also, please remember to turn in your grades for all of your graduating
+seniors by Friday, May 4th.  This is the university deadline so we cannot
+miss this date.  The registrar needs final information on each student in
+order to verify their graduating status.
 
-* Next to the line "Attn:"  Fill in the name and title of the
-authorized person that is signing the document on behalf of the legal
-entity.
+As always - thank you for your help!
 
-Please return the completed and signed documents via fax to:
+Pamela Castro
+MBA Program Associate
+Rice University
+713-348-6223
 
- GS contact: Vivian Siao
+Claudio.
 
- Fax:  212-428-1872
+Who was the professor who came up with the request?
 
- Phone:  212-902-1429
+Vince
 
-Any questions regarding the Agreement or Schedule A should be directed to
-the GS contact listed above.
+   
+	
+	
 
- <<Client Access Agreement.pdf>>   <<generic e-trading ver3.sch.pdf>>
-<<Authorized User Annex to Schedule A-ETS.pdf>>
+Vince,
 
-Vivian Siao Stephan
-Fixed Income, Currency & Commodities Compliance
-Tel:   (212) 902-1429
-Fax:   (212) 428-1872
+I have received a call from MIT asking if Enron would be interested in 
+sponsoring a Financial Engineering Pro-Seminar.
 
- - Client Access Agreement.pdf
- - generic e-trading ver3.sch.pdf
- - authorized user annex to Schedule A-ETS.pdf
+This means that Enron would propose a problem that would have its solution 
+developed by students in the Financial Engineering Track. These students 
+would present the findings in the end. 
 
-Sara Shackleton
-	"Siao, Vivian" <vivian.siao@gs.com>
-	01/03/2001 04:59 PM
-		 
-The Goldman Sachs Client Access Agreement (the "Agreement") and/or Schedule
-A -- Electronic Trading Services ("Schedule A") are attached for your review
-and signature. The Agreement and Schedule A are required for each legal
-entity whose trading personnel are enabled to access Goldman Sachs'
-electronic systems.  The documents must be signed by an authorized signatory
-of the legal entity(ies) that employs each enabled person. The list of
-persons within your organization that have been enabled to access Goldman
-Sachs electronic systems and their associated legal entity(ies) are listed
-below.  If the Legal Entity name is incorrect, please indicate the
-appropriate name for purposes of this Agreement and Schedule A.  Please list
-all enabled users and their corresponding legal entity on Schedule A-ETS
-Authorized Users.  You may add additional users or delete ones that are
-currently enabled.
+I think that Enron has already sponsored a Financial Engineering Pro-Seminar. 
+I remember something about Real Options at the time I was at school.
 
-Enabled users      Legal Entity
- Harry Arora       Enron NA
+Please, let me know if Enron has the interest, specifically the Research. 
 
-Please complete, date and sign both the Agreement and Schedules separately.
-Please pay special attention to the following points:
+Talking here at the Weather Desk, Mark Tawney expressed interest. If you 
+agree, we (the Weather Desk) could co-sponsor this Pro-Seminar with the 
+Research. The idea, then, would be to propose a problem connected to Weather 
+Trading.
 
-* At the top of the document -- "Client:"  Fill in the legal name and
-the address of the entity that will execute both the Agreement and Schedule
-A. If the document is intended to cover more than one entity, please list in
-a separate annex each entity that the document covers.
+Please, give me your thoughts about this issue.
 
-* Next to the line "Attn:"  Fill in the name and title of the
-authorized person that is signing the document on behalf of the legal
-entity.
+Thanks,
 
-Please return the completed and signed documents via fax to:
+Claudio
 
- GS contact: Vivian Siao
+Renee,
+
+I have passed on your resume to 3 people.
+
+Vince
+
+Patrick,
+
+Please, contact Zimin Lu, 713 853 6388.
+
+Vince
+
+Patrick Markey
+11/21/2000 05:15 AM
+Vince,
+
+I am trying to price a crack spread option utilizing either of the following 
+models in the Exotica Library:
+
+1. Spread Options by 1-D integration - SPRDOPT

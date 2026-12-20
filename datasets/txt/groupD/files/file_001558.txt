@@ -1,74 +1,76 @@
-The Houstonian Hotel
-111 North Post Oak Lane
-Houston, Texas 77024
+Your input into the refinement of this product is welcome and greatly
+appreciated. Any comments or suggestions may be sent to support@fea.com
 
-This seminar is a collaborative effort of Baker Botts L.L.P., Fulbright &
-Jaworski L.L.P. and Haynes and Boone, LLP.
+To download @ENERGY via FTP, follow these instructions:
 
-Please RSVP by March 26, 2001 to Paulette Brunson @ 713.229.1190 or
-paulette.brunson@bakerbotts.com
+NOTE: Using EXPLORER leads to unpredictable results, so we suggest using
+      NETSCAPE or a DOS shell.
 
-You may have meant to say Enron, but please note you reference that you'd 
-like a career within Dynegy.
+USING NETSCAPE:
 
-Rosalee for Ken Lay
+In the Location box type: ftp://energy@ftp.fea.com
+Password: ect9sq5h
 
-a r <tech_786@yahoo.com> on 03/11/2001 09:49:41 PM
-Dear Mr. Lay,
+energy-2.1-win32.exe is for Excel 7, 97SR1 or 2000;
+		     for Windows 95/96/2000/NT/ME;
+		     download and run on a local drive.
 
-     Enron's  dynamic growth in the field of energy
-during the last three years is truly remarkable. As a
-student of business, I am truly impressed by the
-strategic acquistions made by Enron in the area of
-power and its leveraged arbitrage with the gas
-industry.
-     I would very much like to make a career within
-Dynegy and would appreciate very much if you would
-consider me for a Management trainee position in your
-esteemed organization. Enclosed is a copy of my
-resume.
+USING A DOS SHELL:
 
-Sincerely,
+At a DOS prompt type: ftp ftp.fea.com
+User: energy
+Password:  ect9sq5h
 
-Asad Rashid
+Type "binary" and hit 'return'.
+Type "ls" for a list of available files.
+Type "get" energy-2.1-win32.exe and and wait for the ftp> prompt.
+Type "quit".
 
-__________________________________________________
-Do You Yahoo!?
-Yahoo! Auctions - Buy the things you want at great prices.
-http://auctions.yahoo.com/
- - professional resume.doc
+The file will be downloaded into the directory at which you entered the ftp
+site.
+Double click on the exe and follow the instructions on the screen.
 
-Thanks, Michelle.  This will help, I think.
+There is also a readme file which contains installation instructions.
+You may wish to print this out for easy reference.
 
-Rosalee
+N.B.:  The password is only valid until the first Friday of next month.
+If you have any questions please feel free to contact us. We appreciate this
 
-Hi Rosalee-- I just wanted to thank you so much for your extra help on our
-inquiry to Ken.  We understand completely that the April 25 slot following
-his return from vacation is not the most ideal arrangement.  I think it's
-always easiest for someone like him if he knows that a speech given recently
-can easily serve as the basis for a new request.  I wanted to remind you of
-my previous suggestion that his keynote presentation in Montreal last May to
-the World Forum on Energy Regulation would accomplish most of that, and we
-would work with Rob and others to minimize any effort required to add new
-content.  Hopefully, this will help with the decision this week.  As I
-mentioned the other day, Ken is really the most authoritative figure when it
-comes to the idea that economic concepts can be used to build energy markets
-and business enterprises that lead to better societies!  Talk soon, and
-don't hesitate to ever ask for a "quid pro quo" from us.
+Anurag,
 
-Michelle Michot Foss, Ph.D.
-Director, Energy Institute
-Bauer College of Business
-University of Houston
-Houston, TX  77204-6283
-Tel. 713-743-4634
-Fax  713-743-4881
-www.uh.edu/energyinstitute
+I forwarded the resume to London but I have not heard from
+them. I shall be in London late in June and I shall bring it up
+in person with the IT people.
 
-Per Barb's request, here is her resume.
+Vince
 
-Rosie
+Vince,
+ 
+I  wanted to follow up with you concerning our earlier exchange regarding my  brother Vikas Saksena. Have you had a chance to speak to your IT folks? I will  be meeting with Vikas in London by the end of this month and will get a chance  to talk to him in more detail. May I ask him to call you directly. For your  reference his phone number in London is 44 208 343 3298.
+ 
+Thanks
+ 
+Anurag
+(952)  857 6133 ( work)
+(952)  943 8501 ( home)
 
-Kenneth L. Lay
- Chairman of the Board
- ENRON
+Hi Joe,
+
+No luck yet. I could not find the issue
+you are looking for.
+We are reorganizing our group library
+and all magazines are in one big pile.
+I should know  by Friday if we still have it.
+
+Vince
+
+Vince:
+
+I know how busy you are but I was wondering if you had any luck in
+finding the 1996 Risk Magazine Article we discussed.  Thanks.
+
+Joseph T. Pokalsky
+Energy Vertical Analysis, LLC
+Office:  404-350-8562
+Cell:     404-456-5173
+Fax:      413-691-5614

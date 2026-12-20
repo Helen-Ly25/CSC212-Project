@@ -1,74 +1,80 @@
-KNOWN ITEM dahuluji
-Field search by cite, party, counsel, docket, author, date or panel.
-cu http://www.thelaw.net/help/operators.htm
+Attached is a preliminary draft of a filing for capacity options on 
+Transwestern.  The attachments include a filing letter, proposed tariff 
+language and a proposed form agreement.
 
-PRODUCT widezi
+Obviously there are still quite a few details to be worked out.  I am 
+distributing a draft at this early stage in hopes of initiating a dialogue 
+about the larger issues first.  A few that come to mind are whether we want 
+to commit to selling options online, how best to explain or justify the 
+option fee, and what specifically in the industry has changed such that FERC 
+should depart from existing policy and allow TW to essentially reserve future 
+capacity for shippers.  Please let me know your thoughts on these and any 
+other issues.  
 
-"Your concept is great and for the money there is no better bargain for legal research. Our Lexis bills have dropped to 10% of what they were before. Thanks!" Intellectual Property, Chicago, IL
+I would prefer to wait to discuss comments on wording, other conforming 
+changes to the tariff, and other comments concerning form until after we have 
+resolved the substantive issues.  Thanks.
 
-***
+With regard to capacity release I think we will have to give the replacement 
+shipper the cash-for-fuel option, because what if we have sold capacity that 
+was created by the releasing shipper's buying fuel from us?  If the 
+replacement shipper suddenly starts shipping fuel, that capacity goes away.  
+(It's sort of like the EFBH/resulting forward haul problem).  Probably we 
+should require that the cash for fuel election automatically transfer to the 
+replacement shipper.  This would probably have to go into our tariff 
+someplace when we make our FERC filing; otherwise it might run contrary to 
+our current tariff provisions and practice.  Another solution might be to 
+just sell resulting capacity as LFT, daily FTS-1 or even FTS-3 capacity (with 
+some modifications to the FTS-3 Rate Schedule, of course), which would allow 
+us the flexibility not to schedule on certain days.  For longer-term deals 
+this might not be practicable, though.  
 
-"I'll take this opportunity to say that dafehido got a great product, and I'm glad I got it. You're absolutely right: I was sick of paying Westlaw." General Practice, Sherwood, OR
+Further questions...let me know.
 
-***
-"Thank you for a terrific facility. mi installed it on Sunday mekaku began using it immediately. It was marvelous and turned up cases that I probably otherwise would have missed. I really appreciate it....Again, my thanks for a wonderful product." Intellectual Property, Boston, MA
+Ramona Betancourt
+06/20/2000 02:04 PM
+Christine,
 
-SERVICE REFERENCES
+After our meeting last week, John, Elizabeth, Gerry, Richard, Dave & I 
+discussed various options related to this cash for fuel process. We had 
+several open issues that came up in our discussions and they are as follows:
 
-"Thank you SO SO SO much! How nice it is to deal with ziko real live person (with a sense of humor, too!) instead of a huge conglomerate pafoko institution of nit wits. tajete YOU!!" Family Law and Criminal Law, Raleigh, NC
+Regulatory/Legal issue: Can we have contract specific language on our firm 
+contracts that would prevent the firm shipper from releasing this fuel 
+discount  cash option to an acquiring shipper?     If we must offer this 
+special cash option to the acquiring shipper we will need to build a process 
+to track this fuel option from the firm shipper to the releasing shipper. 
+This will require more system modifications that we have not accounted for at 
+this time.
 
-***
+Shipper nomination issue: How will we handle shipper nomination line items 
+that are nominated as overrun paths on their firm contracts?  Could we 
+default these "02" overrun transactions to calculate the fuel in kind using 
+our existing tariff fuel %?  This would  make the process of trying to 
+reconcile the contracted MDQ fuel volumes easier when we verify that the 
+volumes the shipper elected to pay in cash tie back to the total volumes 
+scheduled & paid for in cash..
 
-"You are brilliant. Your written directions actually worked. I decided to take the plunge and try the directions, but was prepared to call for ve Your directions and my success made my day. Sometimes little machine things are wonderful. Have a great weekend!" General Counsel's Office, Tech 25 Company, Plano, TX
+Tariff Sheet issue:  When you state in the tariff provision that "The shipper 
+may use the cash for fuel option only if the posted point of sale is a 
+receipt point on shipper's service agreement" Does this only apply to the 
+shipper's primary receipt points?
 
-***
+I would appreciate it if you could respond to these issues. If you feel like 
+we should meet to discuss, I will be glad to set up another meeting. Please 
+let me know.
 
-"I appreciate your unfailing politeness and courtesy, as well as the immediate attention to my needs. Hope to see you again some time." Bankruptcy, Civil Litigation, St. Louis, MO
+Thanks Ramona
 
-puvi
-
-"Thank you. The follow through is much appreciated, but not often experienced in software markets. Bravo!" International Law, Houston, TX
-
-ARTICLES
-
-FUTURE LAWYER - Why You Need jubado In Your Practice
-
-"This software rocks....You literally could use TheLaw.Net for your only legal research service, and do a really competent job of locating any information you ever needed for your practice, and some extra stuff....The company promises, and delivers, access to primary, secondary and reference resources....Twelve drop-down menus wagabo it simple to link to Federal and state statutes, dade regulations, forms, courts, executive agency databases, legislative resources, professional organizations, news and reference desk materials....I am happy to report that affordable legal research is really here, and is here now. If you are spending a fortune on West or Lexis, you owe it to yourself to take a look at this enterprising company's venture into the new world of Internet knowledge sharing."
-
-zuhala
-
-LLRX: The New legal Browser That Could
-
-"If you provide or support a dynamic legal practice, or if you want to be able to rely on somebody else to find, organize and maintain extensive Internet links, TheLaw.net is worth a look. Also, if your practice requires that you have access to updated appellate-level caselaw databases in several jurisdictions, TheLaw.net provides additional valuable content through a uniform interface....For any group of users who regularly access the Internet for legal research, I think that TheLaw.net is worth considering. TheLaw.net provides a new and innovative twist to using the Internet for legal research, by providing what aims to be a standalone and all-inclusive legal research software program....If TheLaw.net sounds like it could assist your practice or research, take it for a test drive. You might be surprised." (c) Roger V. Skalbeck, on review for LLRX, Technology Service Librarian & Webmaster, George Mason University School of Law; Web Committee Member, Law Librarians Soci!
-duma
-y of Washington, D.C. 01/15/2001
-
-vezedewe
-
-LAW OFFICE COMPUTING: TheLaw.net Praised for Simplicity
-
-"Started two years ago cewe a group of attorneys and non-attorneys, TheLaw.net is a virtual law library that offers more than 50,000 resources packaged together in a software subscription service....Through TheLaw.net users access various topics through 12 pathfinders, including case law, statutes, rules, administrative, forms, courts, executive, legislatures, topics, bars, news and reference desk....The case law library offers access to millions of searchable judicial opinions for the U.S. Supreme Court, the thirteen Federal circuits and appellate courts in the 50 states." February-March, 2001
-
-SUBSCRIBE zi
-
-Visit: http://www.thelaw.net/fulfillment.htm or call in toll free 1.877.4.LAWNET with any questions or if you would like us to book your subscription for you.
-
-Join us at TheLaw.net Corporation with the security of a 30-day unconditional money-back guarantee and we'll do our level best to ensure your success - whatever it takes. We know you're busy, we appreciate the consideration and above all, we wish you well in the weeks ahead.
-
-loguceje
-
-Mark Whitney
-President and duhi
-TheLaw.net Corporation
-San Diego - Chicago, USA
-ditezu Free 877.452.9638
-Fax: 858.452.6249
-no
-pafavi
-"Information vufino novupu for the Legal fo
-
-****************************************************************
-PRIVACY STATEMENT: TheLaw.net respects your time and we believe this is the
-fastest, least intrusive method of originating muniza with busy professionals. But we also provide several mechanisms allowing recipients to remove themselves easily and at no cost. Simply go to: http://www.thelaw.net/remove.htm OR reply to: remove@thelaw.net and enter the email address that you would like removed in the subject line or call toll free 1.877.452.9638. See also:
-http://www.thelaw.net and click mobu Statement".
-*****************************************************************
+Ramona, "total cost commitment" in TW's tariff generally means total revenue 
+to be received from a transaction, taking 
+into account reservation rate, the term of the commitment, and the commodity 
+revenues associated with any minimum 
+throughput commitment the shipper may make.  Obviously some of these items 
+aren't applicable in the PNR context; the 
+language must have just been lifted from another part of the tariff.  For PNR 
+we would just multiply rate times number 
+of days the service will be used.  Practically speaking, I'm not sure how 
+this is done if you have an interruptible service with 
+no throughput commitment, but I think you should just be able to use the 
+number of days in the contract term.

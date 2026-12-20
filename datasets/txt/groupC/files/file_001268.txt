@@ -1,75 +1,75 @@
-DATE:  MAY 11 2001                   ENRON
+Can you please let Phil know that he should be testing deals in the enpower 
+test database not the actual system.  
 
-SERVICE               DATE  FROM           TO             DEPART
-ARRIVE
+Thanks
 
-CONTINENTAL AIRLINES  03AUG HOUSTON TX     NEW YORK NY    115P    559P
-CO 1970    V          FRI   G.BUSH INTERCO LA GUARDIA
-                            TERMINAL C     TERMINAL M
-                            SNACK                         NON STOP
-                            RESERVATION CONFIRMED         3:44 DURATION
-                  AIRCRAFT: BOEING 737-300
-                            SEAT 06C NO SMOKING CONFIRMED KEAVEY/PETER
+   Kate Symes @ ECT                03/09/2001 12:20 PM
 
-CONTINENTAL AIRLINES  13AUG NEW YORK NY    HOUSTON TX     259P    558P
-CO 1975    V          MON   LA GUARDIA     G.BUSH INTERCO
-                            TERMINAL M     TERMINAL C
-                            SNACK                         NON STOP
-                            RESERVATION CONFIRMED         3:59 DURATION
-                  AIRCRAFT: BOEING 737-300
-                            SEAT 06C NO SMOKING CONFIRMED KEAVEY/PETER
-
-      AIR FARE 241.86       TAX 26.64           TOTAL USD
-268.50
-
-                                        INVOICE TOTAL USD
-268.50
-
-PAYMENT: CCCA5490850070001643/1101/A011782
-
-RESERVATION NUMBER(S)  CO/MVYLGL
-
-KEAVEY/PETER                             TICKET:CO/ETKT 005 7028381410
-
-CO  FREQUENT FLYER COWH845429
-**CONTINENTAL RECORD LOCATOR: MVYLGL
-THIS IS A TICKETLESS RESERVATION. PLEASE HAVE A
-ICTURE ID AVAILABLE AT THE AIRPORT. THANK YOU
-***********************************************
-NON-REFUNDABLE TKT MINIMUM $100.00 CHANGE FEE
-                  THANK YOU FOR CALLING VITOL TRAVEL
-
-__________________________________________________
-Do You Yahoo!?
-Yahoo! Auctions - buy the things you want at great prices
-http://auctions.yahoo.com/
-
-did you call griz??
-
->  -----Original Message-----
-
-Hi Peter,
-
-I was just wondering if you had any update for me.  
+This was just a practice deal entered by Phil yesterday to test our new 
+version of deal entry. He zeroed out the volume, but neglected to kill the 
+deal or at least change it to no confirm. So this is NOT a good deal - I'm 
+killing it now.
 
 Thanks,
+Kate
 
-Pete Keavey
+Evelyn Metoyer@ENRON
+03/09/2001 09:46 AM
+Kate can you ask Phil Platter is Dane Energy Corp the correct broker on this 
+deal?
 
-Enron has had a very good year to date and we at Enron Europe have played our part in this.   However, if we are to maintain growth levels, we need to focus very closely on our cost base and create more efficiencies in the current round of Enron Corp. budget reviews.
+Thanks
 
-We are analysing much more closely exactly which businesses we derive our earnings from and concentrating our resources on those areas.  We will be taking decisions to put some projects on the "back burner"and reduce the scope of others.
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
 
-This will inevitably mean that we need to reduce our headcount both in commercial and commercial support groups as we seek to identify the best mix of skills to keep us on our earnings growth track.  To this end we will be seeking to cut our headcount in Europe by between five and ten percent, but we will aim as far as possible to achieve this through a program of voluntary severance.  Details of this program will be made available by Monday 8th October.  We hope to complete this exercise and communicate the outcome as quickly as possible in October so that everyone knows where they stand.
+Kate
 
-Please feel free to contact either of us, but also talk to your supervisor about any specific concerns you may have and remember that you can also make use of the LifeWorks confidential counselling service that is available on 0800 169 1920.
+   
+	
+	
 
-We firmly believe that if we work hard together now to achieve these short term goals, we will create a stronger, more flexible team at Enron which will be better placed than ever to grow our business in Europe.
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
 
-John Sherriff and Michael Brown
+Thanks!
 
-Hey Tom,
+okay - cool.
 
-I can't believe Cannizzaro and Hagis.  Was that one of the Cannizzaro brothers?
+   
+	
+	
 
-Pete
+Thanks!  Stewart had already called me this morning about this deal and had 
+someone in risk change the other two legs.  
+
+   Kate Symes                03/09/2001 01:29 PM
+
+It looks like only leg 4 had firm energy - I changed that to CAISO. Legs 2 
+and 3 already had CAISO energy, and leg 1 is killed. Is that okay?
+
+Kate
+
+   
+	
+	
+
+These two legs are entered with NP-15 delivery points with firm energy.  Let 
+me know if this is correct.
+
+Thanks!
+
+Questions about this deal - 
+
+1. Should energy type be CAISO? 
+2. Should trade date be 3/7?
+3. Should confirmation status be "NO"?
+
+I believe the answer to all of these is yes, but I wanted to check before 
+changing anything. The confirms group is getting extra sensitive about deals 
+marked for confirmation, since they are now confirming all daily deals. Just 
+a reminder to double-check your default settings and your deals for the 
+confirmation status.
+
+Thanks,
+Kate

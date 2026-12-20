@@ -1,85 +1,70 @@
-Thanks,
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-Darlene
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-Darlene C Forsyth
-12/01/98 10:58 AM
-Please let me know if you are available this Thursday, 12/3 2:00-3:00 p.m. 
-or  Friday. 12/4 1:30-2:30 p.m..  Thanks, Darlene
+Regards,
+Tim
 
-Darlene C Forsyth
-12/01/98 10:36 AM
-Sorry for the confusion on this meeting, several were unavailable.  Please 
-let me know if you are available this Thursday, 12/3 2:00-3:00 p.m. or  
-Friday. 12/4 1:30-2:30 p.m..  Thanks, Darlene
-
-Darlene C Forsyth
-11/25/98 02:19 PM
-Darlene C Forsyth
-11/25/98 02:19 PM
-Per the below, we need to schedule a meeting to discuss Canadian IDRs.  
-Please let me know if you are available Monday, November 30th between 2:00 - 
-4:00 p.m.  We need one hour.  
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
 Thanks,
+-John Anderson
 
-Darlene
-Darlene,
+For Monday -
 
-Can you please set up a meeting early next week to discuss the latest 
-Canadian IDR.  The participants should be as follows:  Jordan, Peter Keohane 
-(Calgary - via telephone), Laura Scott (Calgary - via telephone),Juanita 
-Ruffino, Mark Taylor, Bill Bradford, and myself.   Thanks.
+STNW is 35 mw short off peak @ Mid-Columbia. 
 
-Jordan - by way of copy- should we invite Ed or Beth?
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
+
+Thanks,
+Kate
+
+ 
+ 
+
+ 
+
+Hey..
+
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
+
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
+
+Could you please make sure to charge EES with the congestion charges and not RT.
 
 Thanks.
+Geir
 
-MRC
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
 
-I have my Wine Country book here at the office today but don't know where to 
-send it - if you're in Houston I can have a messenger bring it to you.
+GEIR
 
-Mark
+Three things to be aware of for MONDAY:
 
-Here are the powerpoint slides for our presentation tomorrow.  Kevin should 
-be sending you some additional pages that are not part of the slides but that 
-we would like to hand out.  See you tomorrow!
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
 
-Mark
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
 
-Louise - I'm already booked for Friday morning (including a 10:30 at S&C) - 
-hopefully I can get a download from Justin & Scott on Monday.
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
 
-	Invitation
-Chairperson: Louise Kitchen
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
 
-Start: 06/18/99 08:30 AM
-End: 06/18/99 10:00 AM
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
 
-Description: Meeting to discuss CC's Foreign Jurisdiction Report - London 
-2:30 / New York 9:30
+Please let me know if you have questions.
 
-This meeting repeats   starting on    (if the date occurs on a weekend the 
-meeting ).
-Meeting Dates: 
-
-Justin Boyd/LON/ECT
-Scott Sefton/LON/ECT
-Mark - ECT Legal Taylor/HOU/ECT
-
-Detailed description:
-
-Sylvia:
-
-I have been unable to reach either Jeff Keeler or Maureen McVicker to talk 
-about this today.  I'm a little worried about who is handling the 
-Commissioner's itinerary at this point and I don't know if anyone has 
-reserved a conference room for the 2:30 meeting.  Fred Lagrasta is now also 
-supposed to attend and will have a short presentation to make (I don't know 
-if he needs any audio/visual equipment).  Can you check on this - maybe 
-somebody else in Jeff Keeler's, Steve Kean's, or maybe even Ken Rice's office 
-will know where this is supposed to take place?  It is entirely possible that 
-no one has reserved a room yet.  If you could do that and then let the 
-attendees know where it will be, I'd appreciate it.  Unfortunately, I'm on my 
-way out to the airport now and can't take care of this myself.
+Thanks,
+Kate

@@ -1,87 +1,77 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>683</OMNICalendarEntryID>
-        <OMNICreatedDate>1/23/2001 4:39:52 PM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Traders Roundtable Mtg. w/Shankman rm 3321</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>11/13/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/13/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/13/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/13/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>42</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>11/13/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNI$NoPurge>01/23/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/23/2001 04:40:07 PM;01/23/2001 04:40:08 PM;01/23/2001 04:40:08 PM;01/23/2001 04:40:08 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+The Teco meeting will be held Monday at 2:00 pm in room 3125.  If you have 
+any questions please give me a call.  The main issue will be the current 
+assumptions in the models and the output prices from those models.  Thanks!
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>684</OMNICalendarEntryID>
-        <OMNICreatedDate>1/9/2001 7:58:33 AM</OMNICreatedDate>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNICalendarDateTime>11/14/2001 03:45:00 PM</OMNICalendarDateTime>
-        <OMNIStartDate>11/14/2001 03:45:00 PM</OMNIStartDate>
-        <OMNIStartDateTime>11/14/2001 03:45:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/14/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNIOrgEntityNumber>43</OMNIOrgEntityNumber>
-        <OMNIOriginalDateTime>11/14/2001 03:45:00 PM</OMNIOriginalDateTime>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/09/2001 07:58:53 AM;01/09/2001 07:58:53 AM;01/09/2001 07:58:53 AM;01/09/2001 07:58:53 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Ben Rogers
+3-7998
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>685</OMNICalendarEntryID>
-        <OMNICreatedDate>1/11/2001 6:55:37 AM</OMNICreatedDate>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$REF></OMNI$REF>
-        <OMNI$RefOptions>1</OMNI$RefOptions>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNICalendarDateTime>11/15/2001 04:00:00 PM</OMNICalendarDateTime>
-        <OMNIStartDateTime>11/15/2001 04:00:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>11/15/2001 05:00:00 PM</OMNIEndDateTime>
-        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
-        <OMNIOrgRepeat>1</OMNIOrgRepeat>
-        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNI$Busy>1</OMNI$Busy>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
-        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
-        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
-        <OMNIBroadcast>1</OMNIBroadcast>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>01/11/2001 06:55:49 AM;01/11/2001 06:55:49 AM;01/11/2001 06:55:49 AM;01/11/2001 06:55:49 AM;01/11/2001 06:55:49 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Here is the list of questions Yvan sent to Chris Smith and his responses.=
+=20
+Ben
+
+YVAN CHAXEL@ENRON
+03/21/2000 11:01 AM
+Chris,
+
+Hopefully the following points should answer your questions. Feel free to=
+=20
+call me (34292) if you still have any question.
+
+Yvan
+
+1_  We will value Teco as a series of hourly Spread options.=20
+Legitimate points of concern:=20
+a) Are we valuing an index deal or a physical deal?
+  b) If it is a physical deal can the plant realistically react on an hourl=
+y=20
+basis?
+
+Answer: The deal Enron enters into is based on an spread between PJM index=
+=20
+and the appropriate OIL curve (New York Harbor + basis). However, the trigg=
+er=20
+for the default of the contract (which is really what we are concerned with=
+)=20
+is a function of the plant cash flows compared to the debt level. The plant=
+=20
+cash flows depend on the physical operations of the plant and its capacity =
+to=20
+dispatch during the most expensive hours of the year. Therefore the questio=
+n=20
+of whether the plant can or cannot ramp up quickly enough to dispatch=20
+economically is very pertinent to our valuation.=20
+I would argue that the plant will always (or almost always) be able to=20
+dispatch economically for the following 2 reasons. In the first place, its=
+=20
+operational ramp up time is only 10 minutes. Secondly, the scalar curve we=
+=20
+use is fairly well behaved and doesn=01,t swing around a mean position (see=
+=20
+graph below), hence allowing sufficient preparation for the dispatchers. Th=
+e=20
+chances of dispatchers being caught by surprise when prices spike up or dow=
+n=20
+should therefore be relatively small, and the plant should be able to follo=
+w=20
+the real time prices pretty well.
+
+2_ The power curve we use is PJM west. Even though the plant is located in=
+=20
+the south east end of PJM (i.e. the del Marva peninsula), we prefer not to=
+=20
+use the east curve which is too thinly traded to be meaningful.=20
+
+4_ So far we have only used monthly vol for power. Should we start using=20
+daily vol as well, then the blending formula would be:
+'fvol =3D Sqr((dblMvol * dblMvol * (jDate - jToday) + dblDvol * dblDvol * 1=
+5) /=20
+(jDate - jToday + 15))
+
+with  jDate the first of the considered month of dispatch
+ dblMvol the monthly vol
+ dblDvol the daily vol
+
+6_ We are assuming 50% flat correlation for 20 years (a much more=20
+conservative assumption than 15%). However we run sensitivities where the=
+=20
+correlation goes from 30% to 70%.

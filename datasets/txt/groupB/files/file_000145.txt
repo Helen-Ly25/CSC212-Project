@@ -1,77 +1,76 @@
-Thank you,
-Lorie Leigh
+doubt that is necessary now
 
-Rigby is available-please advise final time and location
+Cara:
 
-	Ben F Jacoby@ECT
-	Sent by: Ben Jacoby@ECT
-	02/13/2001 02:54 PM
-		
-John and Fred:
+BuildRoute report is ready for testing now.  Please see version 3.2.3.10 in enpower stage environment.  Two optional check boxes are created as requested: "exclude DART" and "include DART only".  Let me know if it works to your expectation.
 
-I'd like to get together with you guys next week to discuss the status of the 
-unit and what we do from here on out. The deal with Calpine is not 
-proceeding, and we need to communicate to ENA management exactly what the 
-overall status is of the unit including the generator, and what our action 
-plan is to resolve issues with SW and dispose of the unit.
+Fran
 
-Are you two available Wednesday 3 PM next week? Please advise.
+Good morning!
+BuildRoute Version 3.2.3.10 is ready for testing.  
+I will try to help if you have any questions, but you will be better off calling Nikolay (713-345-7265) with any questions about this.  Please see Bill's email for all the details I know.
+Thanks so much for your help.  Sorry I am not more so.
+Laura
+713-345-4410
 
-Mike, Ron, Chris, Kay, please advise of your availability as well.
+QA's:
 
-Thanks much,
+	BuildRoute has been modified to allow the exclusion of DART deals.  Since they are waiting on it, it is difficult to test and Nik has done quite a bit of testing anyway, we promoted it to Stage.  Please contact Fran Chang about testing.  If it goes OK and she wants to, we can put it in as a production break fix.
 
-Ben
+Regards,
+Bill x53492
 
-James
+Here you go, if you ever have a spot open for me.
 
-I received call from Mart T of SW.   Following are two names with telephone 
-numbers of SW people in Houston who can arrange a time and access for the 
-insurance adjustor to see the wet SW generator.
+Cara
 
-POC's
+ 
 
-Willie Smith
+I need to hold off for a couple of weeks.  Sorry :(
 
-281-604-5240
+c
 
-and 
+Hi Cara,
 
-Andy Kemsley
+I hope things are going well for you today and that you had an enjoyable
+Thanksgiving.
 
-281-604-5237
+I just wanted to follow up with you regarding your order.  I know you wanted
+the basket with the lightbulb, but I wanted to know if there was anything in
+particular that you wanted added or deleted from the basket.
 
-I would appreciate it if you would let me know when the inspection is 
-arranged and when it to occur. (A telephone call would work best).    I think 
-it makes sense for us to have an Enron project management/ technical 
-representative present.-  Will you have someone from your office present- it 
-might make sense given the  history on this- your call as to the present of 
-an Enron RM person being present.   I assume we would have to inform the SW 
-point of contact the names of the Enron people.
+Also, I am needing to know when you would like me to deliver these.  You can
+email me addresses and the message for the cards.
 
-So when are you leaving today?
+Thank you for your order.
+I hope you have wonderful Holidays.
+Renee
 
-Talk to you when you get back.
+I can't wait, what goodies can I bring?
 
-I'm going to Atlanta tomorrow so I'm going to have to miss our lunch.  I'll
-call you to reschedule.
+We are pretty much wrapped up.
 
-                    Confidentiality Notice
-This message is being sent by or on behalf of a lawyer.  It is intended 
-exclusively for the individual or entity to which it is addressed.  This 
-communication may contain information that is proprietary, privileged or 
-confidential or otherwise legally exempt from disclosure.  If you are not the 
-named addressee, you are not authorized to read, print, retain, copy or 
-disseminate this message or any part of it.  If you have received this 
-message in error, please notify the sender immediately by e-mail and delete 
-all copies of the message.
+Thanks Matt.
 
-Pete,
+ 
 
-These comments are from our Finance group.  These are FYI at this time; 
-further discussions to follow.
+Cara Semperger
+West Power Scheduling Supervisor
 
-Kay
-Sheila,
-I have reviewed the template GE turbine contract you sent last week from A&K 
-as an initial draft for our review.
+Thanks for your help
+
+SOMETHING IS BROKEN WITH THE NEW RELEASE,
+
+NONE OF OUR LIGHT LOAD DEALS PULL IN!  This is priority,  why would heavy load and 24 hour deals pull in, but not light load deals?
+
+Please see the attached sheet!
+
+We should be seeing 
+
+881015
+880991 at Palo
+
+880745
+880741
+880729
+880746 AT pge system

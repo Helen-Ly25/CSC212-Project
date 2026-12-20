@@ -1,75 +1,82 @@
-JRB
+Harry
 
-I did a buy/sale with EES where EES will give me TCO pool gas and I will give EES TCO pool or CGLF Leach gas.  The volume is 14,288 per day.
+Dave
 
-The purchase deal is 1068442, at CGAS IF.  This deal will not change.
+Find enclosed the business plan and the valuation model for DealBench.  Feel 
+free to call me with questions.
 
-The sale deal is #1068455, at CGAS IF - .05.  I have 2 meters on this deal, Kimat, let me know if that will be a problem booking the deal in tagg.
+Harry Arora
 
-Robert, please chat with Rhonda on which contract to use.  We need to use the same Gulf contract all month long.  It would probably be easier for Rhonda if we use the same contract we used this month.
+How does 3 pm look ?
 
-Would you change the desk on deal 1064348 from Gulf2 to East TP1 please?
+Leonardo Pacheco@ENRON
+02/06/2001 10:25 AM
+I am open after 2:00 Pm. Let me know when I can come by your office.
 
-These are the mid values for the following deals.
+Thanks!
 
-Deal		Book			Mid Value
-1065846	TP3 selling to TP1	NX1 + .13
+Leonardo
 
-1065497	TCO selling to TP3	NX1 + .08
+Harry Arora@ECT
+02/05/2001 06:34 PM
+Leonardo
 
-241639		TCO purch from AEc	NX1 + .08
-219618		TCO sell to AEC	NX1 + .08
+Lets do one more iteration some time tomorrow.  These are looking pretty 
+goood.
 
-Kimat, would you enter deal 1065846 and 1065497 in Tagg please?
+Harry
 
-Here are the pic's of my little angle.  She's for sale on Ebay for $15,000.00.
+Jocelyn
 
- 
+New Power Company and Azurix are other affiliate companies of Enron. EDS is a 
+totally different company, to which we have outsourced some stuff - so they 
+have a number of employees on our premises ( on EDS contract).
 
-http://hometown.aol.com/trogg522/myhomepage/index.html
+I personally do not work out at the bodyshop. So would be unable to help you 
+on how it might be in the morning.  I am sure you can call the BodyShop and 
+they can help you out.  If you have questions, our HR co-ordinator (Lauren or 
+Ben) should be able to provide further assistance.
 
-http://www.growingfamily.com/webnursery/babypage_view.asp?URLID=0U0X1E7K6M
+Harry
 
-I've been using Scott Goodell's password and ID because mine doesn't work.  Who could I call to get it fixed?
+Harry,
 
-Thanks
+Just a quick question for you, please.
 
-TP1 sold 323 day at CGLF IF + .0175 for Oct, deal 1064505, to EES.
+I read the guidelines and included them below regarding the Body Shop.  At 
+the beginning of the page, it includes the category of employees to include 
+some that I am not familiar with.  Of course, I do see the area for 
+contractors, however, I was curious what these classifications are.  Can you 
+please let me know what these are?
+New Power Company/Azurix/EDS Employees
 
-Thanks.
+I just want to be sure on the correct fees prior to making a commitment to 
+join with them.  Also, have you ever been to the Body Shop in the morning?  
+Do you know if it is super crowded or not?  I can't imagine too many people 
+arriving at 5:30am.
 
-Chris --  As we discussed,   I have changed the transport usage tickets for all the  FT  and  IT  contracts  to now have  TP1  as the primary desk effective  October 1st.
+Thanks ahead for your input.  I appreciate it.
 
-Jeanne Wukasch
-ext.  58495
+Jocelyn Gordon
+DealBench
+713-345-3826 (P)
+713-346-8576 (F)
 
-I moved the sale to NYPA at Mamou from TP3 to TP1 effective 10/1/2001.  The old deal number is 815952.  The new deal number is 1063956.
+The Body Shop
 
-Kimat, I just took the volumes to 0 effective 10/1/2001 on deal 815952.  Should we just delete the lines on the deal ticket for dates after 10/1/2001?
+www.hrweb.enron.com/wellness The Enron Fitness Center is a member only 
+workout facility for use by Enron employees, their spouses & dependents 
+(18-23 and living at home); retirees; and long-term contractors on a minimum 
+3-month assignment.  
 
-Effective 10/1/2001, the primary desk for transport on TGT will be TP1.
-
-When I look at my position manager for TP3 on 1st-4th, its short by 9189.  TCO is long by 9189 for the same time frame.
-
-Part of the problem is deal 1016655.  I can see that the volumes on the deal for the 1st thru the 4th, but they don't show up in Unify.  These volumes also do not show up on my P&L.  My unaccounted volume on TP3 for September is (36,846  roughly 9189 x 4 days).
-
-TRCO Team,  would you changed the pathed volume in Unify on this deal for the 1st thru the 4th by 1dt please?  I would like to see if that has an impact.
-
-I sold 4,035 dt to the Ontario Desk on NFUL for Sep at +.12 (deal 1016673).
-
-The following deals should be transferred from Brads book to the CNG and East TP3 books at a mid value of NX1 + .1675 for Sep.
-
-Deal		Volume	Book	Comment
-241639		15189	CNG	Purchase from AEC
-219618		6000	CNG	Sale to AEC
-1016655	4037	CNG	CNG sale to TP3
-943082		5152	CNG	Cng sale to TP3
-1016673	4035	TP3	Sale to Ontario
-
-Let me know if you have questions.
-
-thanks
-
-FYI
-
-I moved the sale to NYPA at Mamou from TP3 to TP1 effective 10/1/2001.  The old deal number is 815952.  The new deal number is 1063956.
+Membership Fees
+Enron/ /New Power Company/Azurix/EDS Employees
+$25/month
+Locker/Laundry Fee
+$10/month
+Spouse/Dependents (18-23 yrs. and living at home)
+$15/month
+Retirees
+$36.50/month
+Contractors
+$38/month

@@ -1,85 +1,74 @@
-PCBs.  In interviews with NWNG, they attested to the fact that they have 
-never used PCBs on their pipeline and that PCBs have never been detected.  
-Although NWNG is an LDC and receives its gas from Northwest Pipeline Company, 
-the status of PCBs on the Northwest pipeline system  was unknown.
-Risk:  1  Cost: $0        
+Apr-Nov	Dec-Mar
+Ela-M3		7.96%	9.86%
 
-Mercury.   Mercury was used on the NWNG system, but only in monometers and 
-not in natural gas metering equipment.  A decision was made by environmental 
-management of NWNG in 1986-87 to remove mercury manometers.  An investigation 
-has never been initiated to determine mercury releases from broken manometers 
-or potential mercury releases from old historic mercury containing equipment 
-which may have been used. 
-Risk:  1  Cost:  $3,000-$40,000
+Wla-M3		8.23%	10.35%
 
-Onsite Disposal.  Other than the issues surrounding the manufactured gas 
-plants, in interviews with NWNG's environmental management, they were not 
-aware of any onsite waste disposal of any hazardous, toxic or non hazardous 
-waste.
-Risk:   1  Cost:   undefined
+Hey team.  I think I have everyone but feel free to forward this message on to others that may need it.  Brenda Fletcher was asking me 
 
-Hazardous Waste.  There is only one location where hazardous waste is 
-generated and this location is a service center where a small parts washer is 
-used.  This site is classified as a conditionally exempt small quantity 
-generator.  The remainder of the NWNG system is a non generator of hazardous 
-waste.
-Risk: 0  Cost:  0 
+Enron has the following deals with AEC at Niagara and Leidy.
 
-NORMS.  The environmental management of NWNG has stated that natrually 
-occurring radioactive materials (NORMS) are not a problem in the pipeline 
-system.  Tesing has not been completed to verify or confirm this, nor does 
-NWNG have evidence to determine NORM status from Northwest  Pipeline Company.
-Risk:  1  Cost:  $500
+Deal #		Vol	Buy/Sale	Location	End Term	Book
+592845		9189	Buy		Tenn Niagara	10/31/2008	New England
+223854		9189	Sale		Tenn Niagara	10/31/2008	New England
 
-Underground Storage Tanks (UST).  There is only one regulated underground 
-storage tank (UST) remaining on the NWNG system (Albany), and this tank is in 
-complance with the UST regualtions for monitoring, testing and 
-recordkeeping.  All other underground tanks have been removed.  At one of the 
-tank removal sites, there exists  an active remediation in progress.  Closure 
-of this site is expected in the near future.
-Risk: 1  Cost: $500
+415547		9000	Buy		Nful Niagara	10/31/2002	East TP1
+415547		6000	Buy		Nful Leidy	10/31/2002	East TP1
+1131708	6000	Sale		Nful Leidy	10/31/2008	East TP1
 
-LNG plants.  In interviews with NWNG environmental management, there are no 
-histoirc or present outstanding environmental issues at the liquified natural 
-gas (LNG)  plants.  The exception to this is a historic site of a 
-manufactured gas plant (Linnton site) which underlies the LNG plant.  This 
-issue will be addressed under the section of the Linnton Manufactured Gas 
-Plant. 
-Risk: 0  Cost:  $0
+When this deal was done 2 years ago, AEC agreed to give Enron the NFUL transport (I don't know who at Enron agreed to this).  Enron pays NFUL max demand for the space.  I believe the contract price on deal 415547 is a NFUL Leidy price, and part of it should be adjusted for demand, commodity, and fuel.  Also the net delivered volume at Leidy is 9005 dth ( = 9189 at Niagara).
 
-Manufactured Gas Plants.  NWNG owned and operated  a number of manufactured 
-gas plants (MGPs).  Presented below are the MGP sites that NWNG owned or had 
-operating interest in for which there are associated liabilites and risks.
+Kam, I'm not sure which firm book this is in.  Over the last few months, I would calculate the transfer price from the firm book to TP1 (or TP3).  As TP1, I take any NFUL length at a CNG equivalent price.  I also created deal 1147662 at 0 price to balance out Niagara.
 
- Eugene Water and Electrical Board. The City of Eugene has determined that  a 
-parcel of property within the city has been contaminated by   numerous 
-responsible parties of which NWNG owned and operated a MGP during the time 
-period of 1958-1976.  The Eugene Water and Electrical Board  (EWEB), which is 
-the regulatory agency in Eugene,  has determined that the total cost to clean 
-the entire area will be approximately $1,300,000, of which  the EWEB has 
-indicated that NWNGs responsibility will be $93,750.  NWNG has offered to pay 
-compensation damages in the amount of $70,000-90,000 to  be relaesed from all 
-liability and damages associated with the contamination impacts to the City 
-of Eugene.   The environmental management of NWNG  has stated that the EWEB 
-has verbally and in principal agreed with the NWNG  offer of approximately 
-$94,000.
- Risk: 1-2 Cost:  $94,000
+Also, I believe we need to bill AEC for the demand charges for the last 2 years of this deal.  That's around $1,340,000.  I'm sure AEC is not expecting that.  Does anyone here talk to AEC?
 
- Salem Site. According to NWNG management, this historic MGP site has been 
-remediated and formally closed by the City of Salem, which is the   
-regulatory agency with jurisdiction over this site.  NWNG has received 
-endemnification and written closure from the City of Salem for this feature.  
- Risk: 1   Cost: $0
+Chris, the contract is the same one I sent you last month.  I have included the confirm for deal 415547.  Please let me know if you need anything else.
 
- Manufactured Gas Plant. This site, which ceased operation in the early 
-1900's, was dismantled and  abandoned.  From the time the facility ceased  
-operations, untill the present, a railroad has constructed a steel rail 
-bridge over the site and the City of Portland and constructed a city park.  
-The site is  immediately adjacent ot he Wilammette River, a major perennial 
-watercourse in Oregon.  There have been no soil, groundwater or river/ river 
-sediment   studies  completed  to determine potential environmental impacts.  
-NWNG environmental personnel have stated that the site was insured by Lloyds 
-of  London.  The insurance policies were not available at the time of this 
-due diligence to determine policy applicability and coverage amounts for this 
-site.
- Risks: 2-3 Costs: 0-$300,000,000
+ 
+
+Thanks,
+SBR x30569
+
+Could you send me the confirm for deal 415547, also contract no. 96017703.  This deal is effective 11/1/2001 - 10/31/2002?
+
+Thanks
+
+Chris, attached please find a copy of our contract 96017703 with AEC Marketing (USA), Inc.  and also the confirm for deal 241639 (NE6231).
+
+ << File: 96017703.pdf >>  << File: NE6231Confirm.doc >> 
+Please let me know if you have any further questions.  
+
+Thanks,
+SBR x30569
+
+Stacey,
+
+I am forwarding this to you from Chris Germany to handle. I checked the deal in Sitara and the contract that is attached is contract no. 96017703. It looks like there is paper however I am having problems with Live Link. You might need to check with Ellen for the confirmation.
+
+Chris has asked a copy of the contract or confirmation on this deal. If we have both I would probably furnish him with both.
+
+Thanks,
+Linda S. Bryan
+Ext. 3-3538
+
+Elizabeth is out of the office for a while.  Who could get me a copy of the contract/confirm for deal 241639?
+
+thanks
+
+What's the status on this?
+Brenda, I am going to put the National Fuel demand charge on deal 241639.  I will enter it as a negative demand charge.
+
+Elizabeth, would you get me a copy of the contract or confirm for deal 241639 please?
+
+Thanks
+
+What do you guys think about the following set ups for the Egan park and loan contracts?
+
+			Parking				Loaning
+Pipe Code		EGHP				EGHP
+Firmness		IT				IT
+Service Type		Interruptible Parking Service	Interruptible Loaning Service
+Rate Schedule		IPS				ILS
+Term			Term				Term
+Contract #		EGHP IT Parking - 001		EGHP IT Loaning - 001
+
+For the 6th, I borrowed 19,903 dth from EGHP (deal 1158684) and I must pay the all the gas back by Friday (deal 1158685).  Since we are borrowing the gas first, we should path this gas on contract # EGHP IT Loaning - 001.

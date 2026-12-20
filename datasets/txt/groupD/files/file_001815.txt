@@ -1,74 +1,74 @@
-The rest will be completed shortly. 
+Any volumes greater than 75,000 up to 120,000 will be priced at Patrice's 
+purchase price plus $.015 
 
-We now need to focus on the commercial plans which have a slightly different focus. John and I would like to receive the plans "Re-start/Integration"  plans by January 7th, 2002 in order to go through them individually with each of you or in groups.  The focus should be to ensure that we have as much of the business up and running in the shortest time possible.  I have a suggested outline which you do not have to use but I thought it might help.  Please decide within yourselves the areas you will cover together or individually.
+I will draft a simple letter for both parties to sign, as a matter of record 
+keeping.  Call me if you have any questions.  Thanks
 
-Customer Side   
-+       Customers               Phase  1 - First Week (eg top 10) 
-                                Phase  2 - First Month (eg top 50) 
-                                Phase  3 - First Quarter (eg top 100) 
-+       Action Plan             Phase  1 Customers 
-                                Phase  2 Customers 
-                                Phase  3 Customers 
-+       Contracts by customers (pre-prepared with credit terms etc) 
-+       Customer visit schedule 
+Richard
 
-Product Side 
-+       List of Products        Phase 1 - First Week 
-                                Phase 2 - First Month 
-                                Phase 3 - First Quarter 
+This meeting should be on Geoff's calendar too.
 
-Target Number of Transactions 
-+       Phase 1 
-+       Phase 2 
-+       Phase 3 
+Lets do it tomorrow at 10:30
 
-IT transfer 
+	Hunter S Shively@ECT
+	03/12/2001 12:03 PM
+		
+ASAP - Tomorrow mid-morning would probably best for me but let me know
 
-Louise 
+I will talk to her as well
 
-Can you co-ordinate weather, reg and structuring.  I have some concerns we have missed out some weather models etc.
+                        	
+	Enron Technology
+	
 
-Although yesterday's meeting was excellent, we do need to get a lot more detailed on the Re-start plans.  I would like everyone to have completed their re-start plans by the end of next week for mid/back office.  I realize you have all done a tremendous amount of work so far and this is what we really need to get in documentation form particularly as we may have a partner/buyer who we have not had as many detailed meetings with.
+Hunter/Chris/Jeff
 
-As you can see from the email below we are asking the commercial groups to do the same thing.
+I wanted to give you a quick status update:
 
-Let me know if there are any issues - we are planning for a Jan 20 restart.
+Space for Thursday  I've secured eb2601 all day.
+Tim's needs  LCD projector and 1 PC.  He will bring all the software he needs 
+on CD.  (Tim said he didn't need the Web or SQL server but I'm getting them 
+anyway.)
+Web Test Server  Online and standing by.  I will also have an Admin on call.
+SQL Test Server  Being built out today with an ETA of Tuesday to be online.
+Server Room on 32  Waiting on information from facilities and hope to get an 
+answer today.
+Developer   Identified 2 possible candidates and will have a definitive 
+answer by end of day Monday.
+Enron Net Works Shirts 3 will be delivered to you today.
 
-Thanks
+I need an RC and CO # to charge equipment against.  I will send quote to you 
+for approval before ordering.
 
-Louise
+Regards, John
 
-We have for the last couple of weeks started to compile the Re-start/Integration Plans for Netco.  So far, we have primarily focussed on the mid/back plans where the technology requirements have been the driving factors.  Several plans are  in progress:-
+looks good.  I can not think of anything to add.
 
-+	Infrastructure		Jenny Rub
-+	Development		Jay Webb
-+	EnronOnline		Webb / Forster
-+	HR			David Oxley
-+	Cash Management	Tom Myers
-+	Credit			Debbie Brackett
+I am sad to see you go.  Stop by if you have time.
 
-The rest will be completed shortly.
+Hunter
 
-We now need to focus on the commercial plans which have a slightly different focus. John and I would like to receive the plans "Re-start/Integration"  plans by January 7th, 2002 in order to go through them individually with each of you or in groups.  The focus should be to ensure that we have as much of the business up and running in the shortest time possible.  I have a suggested outline which you do not have to use but I thought it might help.  Please decide within yourselves the areas you will cover together or individually.
+can you attend this?
 
-Customer Side	
-+	Customers		Phase  1 - First Week (eg top 10)
-				Phase  2 - First Month (eg top 50)
-				Phase  3 - First Quarter (eg top 100)
-+	Action Plan		Phase  1 Customers
-				Phase  2 Customers
-				Phase  3 Customers
-+	Contracts by customers (pre-prepared with credit terms etc)
-+	Customer visit schedule
+Thomas Araujo @ ENRON
 
-Product Side
-+	List of Products	Phase 1 - First Week
-				Phase 2 - First Month
-				Phase 3 - First Quarter
+06/21/2000 09:41 AM
+I  spoke with some of you concerning the Market Knowledge Management (MKM) 
+project.  At this time, we would like to demonstrate the MKM pilot  to you.
 
-Target Number of Transactions
-+	Phase 1
-+	Phase 2
-+	Phase 3
+To refresh your minds, MKM is a one-stop shopping for market data and 
+associated activities.  The project is done in collaboration between two 
+groups in Houston and one in London.  In November/December 1999 some of you 
+took part in user forums to discuss the feasibility of a one-stop shop for 
+market data
 
-IT transfer
+Background:
+The intention is that all existing systems (i.e. various databases and 
+services) will be linked through a common infrastructure that will allow all 
+these systems to provide the services they have always provided plus a set of 
+standard services, such as:
+Security
+Data Validation
+Notification
+Auditing, and 
+Calculation.

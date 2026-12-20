@@ -1,77 +1,75 @@
-Dear Wincenty Kaminski,
+New: "(Guest Users will view sample GTC's which may differ in some respects 
+from execution versions)"
 
-In this issue:
+Dave
 
-* 3Com, Avaya offer strong wireless LAN security products
-* Links related to Network World product reviews
-* Featured reader resource
-____________________________________________________________
-This newsletter sponsored by
-Lucent Technologies
+FYI
+Paul Simons
+02/16/2000 02:06 PM
+not aware 
 
-CPE-based IP Services
-Are you ready to transform your business with IP Services?
-Service Providers and enterprises can tailor their IP services-
-IP VPN, QoS, mobile IP, bandwidth management-with Lucent's
-Access Point 
- IP services routers.  And these IP services can
-be delivered with superior price/performance at the lowest
-operation management costs today.
-http://syndication.solutioncentral.com/to.asp?id=211
+   
+	
+	
 
-____________________________________________________________
-PRODUCT INFO IN ONE CONVENIENT LOCATION!
+Are either of you guys aware of this web-site?  It looks like our weather 
+people have put this out on the web ahead of us.  I think we need to talk to 
+them about what they are allowed to post and what sorts of disclaimers should 
+be there as well.  I just wanted to check with you before I call the weather 
+desk here
 
-Heard about a new product launch? Curious to find out if the
-features and benefits of this new product will meet your
-critical business needs? Network World Fusion's Product Central
-section includes all the info you need to make informed
-decision about new products and also includes a product finder
-function. Check it out at
-http://nww1.com/go/ad216.html
+Mark
 
-____________________________________________________________
-Today's focus: Wireless LAN security, Part 2
+I'm not sure I agree with you.  There is a big difference between listing the 
+price for a reference entity's credit online (i.e. in a nearly public manner) 
+vs. providing a price quote to customers who request it.  The almost public 
+nature of the marketing  may influence whether or not the reference entity is 
+happy with Enron trading the product.  Even if they are not affected in this 
+way, having given them notice in advance will at least give us moral high 
+ground if the reference entity later decides to object.
 
-By Neal Weinberg
+Louise Kitchen
+02/16/2000 03:49 PM
+Remove all references to EnronOnline its unnecessary in this context - 
+suffice to say you will be trading through all the normal Enron methods.
 
-In our review of wireless LAN security solutions, we tested
-3Com's Access Point 6000, Avaya's Access Server 1, Cisco's
-Aironet 350 access point and Access Control Server, and
-Colubris' CN1000. Last time, we looked at the Cisco and
-Colubris products. This time, we check out 3Com's and Avaya's
-wares.
+Louise
 
-3Com's Access Point 6000 is a well-designed product. It
-features a two-position wireless access point with a flip
-antenna as well as a retractable X-Jack antenna on its wireless
-network interface card (NIC). The X-Jack lets you store the
-antenna in the NIC when not in use, keeping it in your laptop
-during transportation.
+Bryan Seyfried
+16/02/2000 20:24
+Attached is the letter that we intend to send to CFO/Treasurers of reference 
+credits.  The section on EnronOnline was recommended by Sullivan and Cromwell 
+and reviewed by Goddard, Dilworth and Simons.
 
-3Com's Dynamic Security Link technology is similar to Cisco's
-Lightweight Extensive Authentication Protocol (LEAP). One
-benefit of Dynamic Security Link is that it increases the
-number of simultaneous users from 65 to 255.
+There may be a few minor edits before it goes out.
 
-Furthermore, you don't have to manually enter the 128-bit keys.
-The software automatically generates new keys and distributes
-them to the client each session. This is great for encryption,
-but you still need to provide for authentication.
+Thanks
 
-It took only 60 seconds to set up the access point, but
-implementing the full range of security took a while longer.
-3Com's browser-based Configuration Management System was
-excellent, and the HTML-based documentation was complete and
-well organized. In all, 3Com's product had some neat
-technology.
+bs
 
-Avaya's wireless NIC looked familiar and that's because it was.
-It seems that both Colubris and Avaya use NICs from Orinoco.
-But Avaya's solution goes far beyond just the NIC.
+I finally got my film developed - this gives you an idea of how often I use 
+the camera - and thought you might like these.  Unfortunately the only shot 
+on the roll of Bruce didn't turn out - directly attributable to the 
+photographer's lack of skill - and we never did have anybody take a group 
+shot.  There were several others that you can tell would have been great 
+shots if my thumb hadn't half obscured the lens.  The sunset was taken during 
+our last night there while you guys were swimming off in the direction the 
+picture was taken (if you listen carefully, you can almost hear Ted losing 
+his lunch down below).
 
-Avaya's Access Server 1 is a slick tool for managing corporate-
-level wireless security. It includes Remote Authentication Dial
-In User Server software that runs on any workstation plugged
-into the hard-wired LAN. And it employs automatic key
-generation and distribution.
+Hope you guys are well - any trips to Houston on the agenda?
+
+Mark
+
+Edmund:
+
+Thanks for your voice mail and sorry for the delay, just a couple of 
+questions and minor points ont eh GTC - 
+
+In paragraph 1, the usual practice in North America would be for the executed 
+confirmation to control over other evidence.
+
+Since online credit derivatives are not traded under our existing master 
+agreements, we need to make clear to the Credit Group that these positions 
+should not be included when they determine their rights to call for 
+collateral under the masters.

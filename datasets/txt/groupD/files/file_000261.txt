@@ -1,74 +1,72 @@
-I would appreciate any advice or guidance on what would be the best way to 
-pursue this and get it on the website. I am by no means trying to pass the 
-buck here and am available to anyone who might need some insight to the 
-freight markets be it technical or commercial and welcome the idea of a 
-explaining worldscale and volatility as im sure is the case with Scott in 
-London.
+The following spreadsheet describes our existing process.  The only addition to the procedures is the last section on Deal Entry.  That section describes the new standardized Notebook and the deals to be entered by Risk.
 
-As per my call.
-	Carlos Alatorre/ENRON@enronXgate
-	05/30/2001 08:52 AM
-		 
-Mark,
-I hope this is of some use, I have schedule a meeting for Thursday @10:00 to 
-go over it with Joe King
+ << File: NewDeal Procudures.xls >> 
+
+The new procedures that are being put into place include the following:
+
+1. All traders will use a standardized notebook for writing up their financial trades;
+2. The traders will no longer be entering their own financial deals;
+3. The traders will keep an electronic record of the volumes traded through the broker market that will then be consolidated with the EOL trades done.  This net position should tie out to the net position entered into the system by Risk. 
+
+Keith Holst has had a similar function in a model that he runs; However, we decided that not only is his model to elaborate and complicated to be disseminated to all of the traders, but also this section has not been working.  I am working with Keith to design a simple process that will serve our needs and can be easily adopted by all Traders and Book Administrators.
+
+I will have the standardized notebooks ready for use by the traders on Tuesday morning.
+
+Please let me know if you have any comments or questions.
+
+  
+
+Hunter asked me to fill in for him yesterday because he was out of the office.  I had an emergency and could not call the list.  Please let me know how to proceed.  Would you like me to call them today.
+
 Thanks,
-Carlos
+Mike
 
-Hope this is of some use... this is the history of the project before it fell 
-into my lap.  It describes the $5.10 flat rate calculation for BITR 9.
+Please trade smaller in the future.  You are doing a great job making the markets  PG&E and Malin, but your positions are getting too large.  Do not stop yourself out today in one move, but rather begin a methodical plan to reduce your risk.  Make a move to get closer to your VAR.
 
-Homer
+You are the King.
 
-In an effort to get the concept off the ground here in the States, 
-particularly Houston, to that of equal extent presently being experienced in 
-London, we need to come up with a marketing/educational assault on the States 
-market. When attempted in the past, we found the concept was heavily resisted 
-by die-hard crude traders and vessel owners. The biggest complaint, other 
-than sheer stupidity on anything futures related, was that no one had any 
-faith or could agree on a pricing index.  Fortunately, the market is starting 
-to see some spurts in this direction overseas and can expect the same here 
-shortly.
+Grigsby
+
+Just want to check on the variable rate spreadsheet that you are working on.  Also, can you please change the Keystone page in the west packet to show total supply in the Permian basin with all delivery points to exporting pipelines (EPNG, Northern, Valero, TW).  Right now it just shows receipts into EPNG.
+
+Please look at the attached spreadsheet.  It is a manual sheet that shows total EOL trades by trader.  Can we automate this sheet so that we can monitor by day?
+
+Please respond when you get a chance.  Let me know if this is unclear.
+
+Thanks,
+Mike
  
-Below you will find the most widely accepted index known as The Baltic 
-International Routes (BITR).
 
-The Baltic International Tanker Routes
-Date 11-May-2001
-             The Following Indicative
-Tanker                Routes Form The
-  # Description   Size MT Wordscale Assesment  Change            Basis
-  T1 M.E. Gulf to US Gulf  280000     59.25   - 0.25  Ras Tanura to LOOP
-  T2 M.E. Gulf to Singapore  260000     62.05   - 0.90  Ras Tanura to 
-Singapore
-  T3 M.E. Gulf to Japan  250000     60.50   - 0.68  Ras Tanura to Chiba
-  T4 W. Africa to US Gulf  260000     75.75     0.50  O.S. Bonny to LOOP
-  T5 W. Africa to USAC  130000   122.00   - 0.45  O.S. Bonny to Philadelphia
-  T6 Cross Mediterranean  130000   133.50   - 1.50  Sidi Kerrir to Lavera
-  T7 North Sea to Cont    80000   141.25   - 0.25  Sullom Voe to Willemshaven
-  T8 Kuwait-Singapore (Crude    80000   129.50     0.25  Mena al Ahmadi to 
-Singapore
- and/or DPP Heat 135F)
-  T9 Caribs to US Gulf    70000   162.00     1.25  Puerto la Cruz to Corpus 
-Christi
-  T0 ME Gulf to Japan    75000   204.00   - 0.50  Ras Tanura to Yokohama
- (CPP/UNL)-Naptha/  
- Condensate
-  T11 Caribs - USAC (CPP/UNL)   33000   309.75     1.25  Rotterdam to New York
-  T12 Caribs - USAC (CPP/UNL)   30000   323.20   18.75  Aruba to New York
+The call-in information for the Tuesday Portland Fundamental Analysis Strategy Meeting is as follows:
 
-Copyright The Baltic Exchange Limited 2000
-Any Use of this information must be by permission of The Baltic Exchange 
-Limited
-The Baltic Exchange would like to thank its panellilsts for their 
-contributions.
-Names of the panellists are available from the Baltic Exchange website 
-(www.balticexchange.com) and in the manual for the panellists.
+Date:			Each Tuesday
+Time:			1:00 p.m. (PDT)
 
-When reading the above chart, you will find the various voyages that are 
-assessed daily by the Baltic Exchange.  This report comes out every day at 
-11:00 AM New York. While anyone in the biz can become a member of the 
-exchange, the rates are assessed by a panel consisting of brokers ONLY; a 
-total of 8 different brokerage firms that more or less look at the tanker 
-market activity for the day and average what has been reported as done.  The 
-tanker market, for the most part, is very transparent.
+Dial In Number:	877-233-7852
+Participant Code:  	328886
+
+If you have any questions, please contact Kathy Sheppard at 503-464-7698.
+
+Thanks.
+
+thank you
+
+Mike and Jeff:  I would like to review our existing new deal procedures, and outline the additions I have made to our process in light of the error we found last week.
+
+I have attached a spreadsheet that contains the existing procedures used by Risk to check our new deal entry every night.  I agree that the process must be enhanced because it leaves some room for errors because each Risk person is responsible for checking his or her own inputs.  The existing procedures do not have a backstop in place for catching volumetric errors. We will have an additional "check" in place if the traders and the Risk group arrive at the same net new deals positions from independent sources.
+
+The following spreadsheet describes our existing process.  The only addition to the procedures is the last section on Deal Entry.  That section describes the new standardized Notebook and the deals to be entered by Risk.
+
+ << File: NewDeal Procudures.xls >> 
+
+The new procedures that are being put into place include the following:
+
+1. All traders will use a standardized notebook for writing up their financial trades;
+2. The traders will no longer be entering their own financial deals;
+3. The traders will keep an electronic record of the volumes traded through the broker market that will then be consolidated with the EOL trades done.  This net position should tie out to the net position entered into the system by Risk. 
+
+Keith Holst has had a similar function in a model that he runs; However, we decided that not only is his model to elaborate and complicated to be disseminated to all of the traders, but also this section has not been working.  I am working with Keith to design a simple process that will serve our needs and can be easily adopted by all Traders and Book Administrators.
+
+I will have the standardized notebooks ready for use by the traders on Tuesday morning.
+
+Please let me know if you have any comments or questions.

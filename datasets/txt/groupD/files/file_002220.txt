@@ -1,96 +1,75 @@
-Red Hat:
-http://www.redhat.com
+FYI.  Probably too early for you guys.
 
-Lineo:
-http://www.lineo.com
+Jim
 
-Neoware:
-http://www.neoware.com
+A California meeting is scheduled for Thursday, October 11 at 9 a.m.  For those who need to dial in, the no. is as follows:
 
-Learn more about embedded Linux in general at the official embedded
-Linux portal:
-http://www.linuxdevices.com
+	1-800-991-9019; passcode: 7827970
 
-Read white papers on Red Hat's embedded technology:
-http://www.redhat.com/support/wpapers/cygnus_whitepapers.html
+EB872 is reserved for this meeting.
 
-Archive of Network World Fusion Focus on Linux newsletters:
-http://www.nwfusion.com/newsletters/linux/
+Jim Steffes - if there is anyone else who you feel needs to be in this meeting, please feel free to invite.
 
-Other Linux-related articles from Network World:
+Attendees:
+Dave Delainey
+Janet Dietrich
+Vicki Sharp
+Mike Smith
+Andy Wu
+Bob Williams
+Jeremy Blachman
+Lamar Frazier
+Sean Holmes
+Jim Steffes
 
-Rackspace offers customized Web servers, Network World, 04/17/00
-http://www.nwfusion.com/archive/2000/93083_04-17-2000.html
+Not that I know?
 
-May We Send You a Free Print Subscription?
-You've got the technology snapshot of your choice delivered at your
-fingertips each day. Now, extend your knowledge by receiving 51 FREE
-issues to our print publication. Apply today at
-http://www.nwwsubscribe.com/nl
+Jim
 
-*********************************************************
-Subscription Services
+Jim:  Is Chris talking about Peter Esposito?  Lisa
 
-To subscribe or unsubscribe to any Network World e-mail newsletters,go
-to:
-http://www.nwwsubscribe.com/news/scripts/notprinteditnews.asp
+Today at a hearing a Dynegy lobbyist was grossing about Enron's FERC filing on an LNG issue.  He was not happy.  Steffes asked him to call you.  Head's up!
 
-To change your email address, go to:
-http://www.nwwsubscribe.com/news/scripts/changeemail.asp
+David --
+ 
+My thoughts.
+ 
+I would change the section "Reliability" to "Operations".  The Current framework is Non-standardized;  Poor Seams Interface
+ 
+Under Access to Transmission I would change it to say that "Not all Users on the System take service in a non-discriminatory manner."  Utilities can't discriminate versus like users.
+ 
+Under Generation - I would change "optional" to Optimal.
+ 
+I don't also understand the 99%.  Easier to say 100%*   * - Public Power recipricoity issues.
+ 
+Thanks,
+ 
+Jim
 
-Subscription questions? Contact Customer Service by replying to This
-message.
+David, some suggestions (I cannot write directly on your presentation for some reason, so please call me at 713-301-3421 if you have questions.)
+ 
+Add "real time" price
+Add costs and "risk premiums"
+Add Generation "and Transmission"
+Add lack of "valid" grid information
+Change the benefits to "Better ability for customers to utilize numerous energy products, including forward hedging tools and demand side management."  [[Which Enron sells!]]
+ 
+Change Market to "Wholesale Market"  open
+ 
+Also, why do you say 99% open after RTOs?  Is this due to publics that don't participate?  If so, then maybe say "100% open to the extent that non-jurisdictional entities, such as federal power agencies and state power authorities, participate"  or name some examples, such as TVA and BPA.  
 
-Other Questions/Comments
+ 
 
-Have editorial comments? Write Jeff Caruso, Newsletter Editor, at:
-mailto:jcaruso@nww.com
+ 
 
-For advertising information, write Jamie Kalbach, Account Executive,
-at: mailto:jkalbach@nww.com
+ 
 
-Network World Fusion is part of IDG.net, the IDG Online Network.
-IT All Starts Here:
-http://www.idg.com
+ 
 
-Copyright Network World, Inc., 2000
+Please find the latest draft of the RTO slide for inclusion in next week's 3Q Analyst Conference Pitchbook. Greg Whalley will be presenting the Wholesale Section which will include a brief RTO's discussion.
 
-Steve,
+Please take a minute and review and let me know if you have any comments/concerns with the wording. 
 
-Are you interested in speaking at this conference?
+Kind Regards. 
 
-Vince
-
-Lenos Trigeorgis <lenos@ucy.ac.cy> on 04/19/2000 05:32:27 PM
-Vince
-
-can you please check with Steve Leppard and ask him to confirm, and send to
-me his position and title of his talk (if different from yours)?
-
-Thanks very much again
-
-Lenos
-
-At 05:14 __ 04/19/00 -0500, you wrote:
->
->
->Lenos,
->
->My busy schedule does not allow me to attend.
->
->I would like, however, to recommend my colleague who works
->in London, Steve Leppard.
->He can make a very interesting and original  presentation on real options.
->Please, let me know what you think.
->
->Vince
->
->
->
->
->
->
->Lenos Trigeorgis <lenos@ucy.ac.cy> on 04/18/2000 09:29:18 PM
->
-Tel: +357 2 892261
-Fax:        339063
+Untitled Attachment

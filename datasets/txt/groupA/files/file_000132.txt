@@ -1,78 +1,75 @@
-Vince,
+Tammie Schoppe
+12/19/2000 04:06 PM
+The ENW Staff meeting for Thursday(12/21) will be held in EB27C2 from 
+12:00-1:30 pm.
 
-Here is the document I gave to the lawyers in addition to the Arthur Anderson Notes.  Thanks.
+The dial in numbers are:
+National dial in 1-888-285-4585
+International dial in 1-304-345-7354
+Participant Code: 494963
+Host Code: 119283 (Louise)
 
- <<Cover.doc>> 
+Please let me know if you are unable to attend.
 
-Rakesh Bharati
-Phone: (713) 853-0936
-Fax:     (713) 646-2503
+Thanks,
 
-Billy,
+Tammie
+34220
 
-I have received an invitation to speak to a graduating class of
-the Quantitative and Computational Finance program at Georgia Tech.
-The URL is included in the message below.
+The following schedule has been distributed as noted regarding publishing the 
+DPR over the next two weeks.  I know that books run in Calgary, Houston, and 
+Portland will be calculated and officialized on Friday, December 22nd for 
+trading that day.  The current plan is not to publish the DPR for December 
+22nd on Tuesday, December 26th, but to wait until the first Enron official 
+business day to do so (i.e. Wednesday, December 27th).  That will work as 
+long as trading results for Friday, December 22nd are not dramatic.
 
-Would you be interested in arranging for  a presentation at this school
-about the A/A Program, coinciding with my visit?
+Please leave a voice mail message after calcing the books on Friday, December 
+22nd for Chris Abel (x33102) to give him trading results by commodity for 
+December 22nd.  If there are dramatic results, Chris may produce a 
+preliminary and rough DPR on Tuesday, December 26th with the information that 
+you provide.  For locations that will not calc and officialize books on 
+Friday, December 22nd, you will still need to contact Chris to give him your 
+best estimate of trading results.
 
-Vince
+Thanks for your continuing help in providing timely and accurate information 
+for the worldwide trading organization.  I hope that all of you enjoy your 
+holidays.
 
-Vince,
+Please note the following schedule for risk book reporting during the holiday 
+period:  
 
-As a follow-up to our phone conversation, I am attaching below the URL for
-our QCF program here at Georgia Tech for your corporate recruiting folks.
-http://www.qcf.gatech.edu/
-It will be great if we could have your recruiting people meet with our
-first graduating class of the QCF program.
+Trade Date Enron Status NYMEX  Equity Market Consolidated Risk Reporting 
 
-Regarding your visit, we'd be glad to cover the coach airfare and
-lodging.  How about the first week of October, say on either 10/2 or 10/4,
-or the last week of October, say 10/30?  The arrangement would be that you
-come in on the evening of a Monday or a Wednesday and give a seminar on a
-Tuesday or a Thursday.  Please let me know what works best for
-you.  Thanks.
+Fri, 12/22 Open Early Close Open DPR published for 12/21 results (a) 
 
-Shijie
+Mon, 12/25 Holiday (b) Closed Closed DPR not published  
 
-Shi-Jie Deng
-Assistant Professor
-School of ISyE
-Georgia Institute of Technology
+Tues, 12/26 Holiday (b) Open Open DPR not published (c)
 
-Office Phone: (404) 894-6519
-E-mail:       deng@isye.gatech.edu
-Home page:    http://www.isye.gatech.edu/~deng
+Wed, 12/27 Open Open Open DPR published separately for 12/22 & 12/26 
+    results
 
-Vince.J.Kaminski@enron.com wrote:
->
-> Jim,
->
-> What about 2 p.m., my time, on Friday, August 17. If this works for you,
-> I shall try to invite a lawyer who wrote the draft of the non-disclosure
-> agreement.
->
+Thurs, 12/28 Open  Open Open DPR published for 12/27 results
 
-Great.  We will call you at 2PM (1PM our time).
+Fri, 12/29 Open Early Close Open DPR published for 12/28 results (a)
 
---
-Jim Nusbaum             rjn@predict.com
-Chief Technology Officer
-Prediction Company
-phone: 505-984-3123     fax: 505-983-0571
+Mon, 1/1 Holiday (b) Closed Closed DPR not published  
+   
+Tues, 1/2 Open Open Open DPR published for 12/29.  Normal month
+    end schedule applies. (d) 
 
-Tom,
+(a) Trader P&L and Position reports will be produced for traded products at 
+close of business 
+(b) US, Canadian & London holiday
+(c) Logistics and risk personnel will be in the office on this holiday to 
+support trading activity
+(d) Monthly close procedures require that changes or adjustments to risk 
+books for month-end be submitted by 5:00 pm Houston time on the first 
+business day following the end of the month.  The DPR published on 1/2 for 
+12/29 results will be preliminary.  The final DPR for 12/29 should be 
+published on 1/3, assuming that all month-end adjustments have been received 
+on 1/2.    
 
-Select on of the courses. Hard to say which one is the best.
-
-Vince
-Vince,
-
-In the light of our discussion this morning about EOL, I have investigated the possibility of taking a two-day Data Mining Course. I believe this would considerably help in coming up with ideas about how to analyse the EOL database, as well as providing some initial experience in the use of data mining tools and techniques. I found several possible courses that could prove valuable in this regard, and some of these are listed below. The first of these was recommended by Eric (Cope), and is the earliest of the courses that I could find, so I will plan on registering for it unless there is good reason not to.
-
-1. "STATISTICAL LEARNING AND DATA MINING: from Supervised to Unsupervised Learning" - Trevor Hastie and Robert Tibshirani (both of Stanford Univeristy); to be held in Cambridge, Massachusetts, Sept. 6-7, 2001; Cost = $1,250. (http://www-stat.stanford.edu/~hastie/MRC/mrc.general.html)
-2. "How to Successfully Mine Data" - Dr. Richard De Veaux and Herbert Edelstein (Two Crows Corporation); to be held in Bethesda, Maryland, October 8-9, 2001; Cost = $1,195. (http://www.twocrows.com/dmcourse.htm)
-3. "Statistical Data Mining" - Dr. Brian D. Ripley (University of Oxford, sponsored by Insightful); to be held in Philadelphia, Pennsylvania, October 15-16, 2001; Cost = $1,800. (http://www.insightful.com/train/ripley.htm)
-4. "Tools for Discovering Patterns in Data: A Survey of Modern Data Mining Algorithms" - John Elder (of Elder Research); to be held in Charlottesville, Virginia, October 16-17, 2001; Cost = $1,195. (http://www.datamininglab.com/newcourse.html)
-5. "DATA MINING: LEVEL I - An intensive introduction to methods, applications and resources" - Tony Rathburn (The Modeling Agency); to be held in Dallas, Texas, November 27-28, 2001; Cost = $1,095. (http://www.the-modeling-agency.com/training/dm1.htm)
+Please note the following schedule for risk book reporting during the holiday 
+period:

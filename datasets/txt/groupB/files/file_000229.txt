@@ -1,78 +1,76 @@
-Hey Chris can I borrow your Iliad book? I'm very good at returning things and taking care of them as well.
+sure thing - you looked like you could use a little late afternoon pick-me-up.
 
-Thanks
+Jesse Bryson
+04/03/2001 05:14 PM
+thanks kate
 
-You would think that this would be easy information to get - not so.
-Jerry Gholson (713) 222 6000
-815 Walker (I think he is in the tunnel) 
+whaaaa? it's the end of a long day - i can't decipher these rhyming puzzles.
 
-NFB 
+Jesse Bryson
+04/03/2001 05:17 PM
+where to?
 
-Sorry to keep bothering you, but do you have this info
+Sorry - 462105 is Transalta - my error.
 
-			Thanks
-			 Chris
+And Mark's APB deal # is 461972.
 
-Sorry to keep bothering you, but do you have this info
+Kerri Thompson@ENRON
+11/17/2000 02:48 PM
+462105
+broker has transalta
 
-			Thanks
-			 Chris
+missing deal for mark
 
-Val,
- 
-            Don't know if you heard yet, but  Greg's last day w/ Enron was yesterday
- 
-Gawd Boy - you have more questions for me...does this mean you do not require my assistance with CA Block Forwards?  Since you NEVER returned my phone calls??  What's the poop scoop on Jeff S?
-Dennis left the NW about a year ago and went to Louisiana I think. Somewhere down around your parts. 
-Hey, is that Steve guy - can't remember his last name - still working in Fundies?  He worked with Jim B. in Structuring before they got uppity and went to Broadband. Then Steve came back and Jim went to Houston - THAT Steve.  What's his last name and is he still there?
-Val, 
-        Do you know where Dennis resides these days, I recommended him 
-to someone but he is no longer with Portland Mortgage. 
- 
-                                        Chris "Needy" Stokley 
- 
+buy aquila
+50 mw
+100.00
+dec
+palo
+on peak
 
-Take a look at this document. The section with major players is the one with the utilities that are tied to an index, however, there are some minor utilities that are not covered in that list. Do you think that we need the minor utilities?
+Congratulations, Dave! 
 
- 
-					Chris
+Christopher F Calger
+04/04/2001 08:31 AM
+Dave Fuller has recently joined the ENA West Gas Desk.  Dave will continue to 
+work here in Portland, but will report to Barry Tycholiz in Houston.    As 
+Manager of Origination, Dave will be responsible for originating commodity, 
+service, transport and storage transactions with utility and industrial 
+customers across the Western U.S.  Please join me in congratulating Dave on 
+his new position.  
 
-Were you able to get the utility names for PJM?
+Mark -
+Attached you'll find the spreadsheet you sent me with notes I've added on 
+each deal discrepancy. Most had already been solved, and a few pertain to 
+Real Time spreadsheets, in which case I'll defer to Bill Williams. Please let 
+me know if you have questions on any of my notes. If not, I believe we should 
+be all set for March.
 
-http://pcworld.com/howto/article/0,aid,52643,00.asp
+Thanks for your patience,
+Kate
 
-Ben,
-	Where are you located? I want to swing by and pick a copy of the Deal Overview book.
+Mark Confer
+04/03/2001 09:52 AM
+Kate I believe you can help us on all of these if you note any that I need to 
+get with someone else on please let me know right away.   Tomorrow is the 3rd 
+workday and we need to make our journal entries booking inter-co at the end 
+of the day. 
 
-					Chris
+Thanks for all your help.
 
-I have these in a notebook.  I will work on getting soft copies.  Would you like me to get copies made in the meantime.
+Brooklyn, please look this file over and let me know right away if there is 
+anything I missed or need to add.
 
-Also, I believe all of this info has been provided to the Project Phoenix group and should be on file in their file room.
+   
 
-Becky - let's discuss this 1st thing Monday.
+Oops - it might help if I actually ATTACHED the attachment.
 
-ben
+Mark -
+Attached you'll find the spreadsheet you sent me with notes I've added on 
+each deal discrepancy. Most had already been solved, and a few pertain to 
+Real Time spreadsheets, in which case I'll defer to Bill Williams. Please let 
+me know if you have questions on any of my notes. If not, I believe we should 
+be all set for March.
 
-Ben,
-	Could you please send me by e-mail, the Deal Overview Book. I was told by Greg Young that you would be the person that could get me this document.. Thanks for you help.
-
-								Chris
-							      503-807-8959
-
-Todd,
-	Just another update on where we stand with the interval meter data. How is everything going in your world? I am getting a lot of projects thrown at me right now, so let me know if there is any deliverables that I owe you. I just want to make sure I am not letting anything slip through the cracks. Hope all is going well, I will try to stop by before I leave out of  Houston this week(Currently spending a lot of time in 3 Allen center).
-
-			Ps   I thought you said our stock price would not go below $40. Did Ken and Jeff forget to check in with you before the big decision. J
-
-						Chris
-						503-807-8959
-
-Chris, Michael--
-
-I've been looking at some of the MV-90 files from CSC. Here's what I have found:
-
-There are 1200 to 1400 meters reported each day. We will need to keep an eye on this number to see what kind of growth to expect.
-Almost all meters report in 15 minute intervals. Interestingly enough, one meter (UCSF CUP 3), started reporting 5 minute intervals on 6 August, and has done so ever since.
-The current prototype application I am using to read this data into a temporary database reads about 1meter per second, so I am averaging around 20 minutes per file. While I think I can improve the speed of this process, it does not take into account the need to map this data to the correlating account data, so any gains may be lost there.
-Although some of the datafiles are complete (4 readings per hour X 24 hours X every meter) others are missing quite a lot of data. ("9 missing readings for meter KZ+029402367...87 missing readings for meter KZ+029402370...15 missing readings for meter KZ+029402392...") I will work with CSC next week to figure out what is causing this extreme variance in the dependability of the data from day to day.
+Thanks for your patience,
+Kate

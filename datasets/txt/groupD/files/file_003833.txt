@@ -1,74 +1,75 @@
-``Under the current mechanism, capacity is not always awarded to the party 
-that places the highest value on it,'' said Carl Levander, vice-president of
-Rates and Regulatory Policy for Columbia Gas Transmission. ``Even though we 
-conduct our current capacity auction over a five-day period, parties often
-wait until the last 15 minutes to place a bid. Also, since the current 
-process is based on set time periods, customers often call us back after the 
-auction is
-closed saying they valued the capacity greater than the winning bid.''
+Comments/questions?
 
-According to Levander, Columbia's proposal addresses these concerns by moving 
-to an enhanced, Internet-based interactive auction that takes into
-consideration such current market conditions as daily fluctuations in 
-capacity value and the increased level of auction activity due to shorter-term
-contracts.
+Chris Germany
+03/27/2000 09:18 AM
+281-693-7427
 
-Under Columbia's proposed ``bid/offer'' system, Columbia would ``offer'' (via 
-its electronic bulletin board) sales terms for all its available firm 
-capacity.
-Customers can then match all asking sales terms for any portion of the 
-quantity and a sale is immediate and binding. If Columbia offers discounted
-capacity, the customer can counter-offer with a different rate. Or, if 
-Columbia offers maximum rate capacity, then a customer can counter-offer with 
-a
-different term length. Columbia can match the highest bid, subject to a 
-present value process, and the sale is immediate and binding. At any time 
-before a
-binding sale, the customer can change or withdraw its bid.
+I executed the Bug capacity for April.  Offer #16219, vol=103,  k#892865, 
+deal numbers 229304/229314
 
-Columbia's ``bid/offer'' auction proposal meets the six basic principles 
-outlined in FERC's Order 637. 
+I set it up under MarketEast and East with Market East as primary.
 
-    *     Columbia's auction has predictable timing since the auction will
-          begin each day at 9:15 a.m. (EST) and all available capacity will be
-          posted prior to 8:00 a.m. (EST).
-    *     The auction will be open to all creditworthy bidders on a non-
-          discriminatory basis.
-    *     The auction is user-friendly since it will use Columbia's existing
-          EBB format. All information concerning rules and procedures will be
-          made available on the Internet.
-    *     The method of selecting the best bid will be easily understood since
-          bidders will only be able to change one variable with respect to
-          each capacity package made available.
-    *     As is Columbia's current practice, winning bids and the bidder's
-          identity will be posted to permit monitoring of how the selection
-          criteria were applied.
-    *     The bidding process will be transparent to all parties since all
-          bids (without the bidder's identity) will be available for review to
-          all bidders through an Internet-based system.
+i'm all over it.
 
-``We believe the combination of these factors will ensure that the capacity 
-auction format is 'transparent, verifiable, and non-discriminatory' to all 
-parties
-as well as innovative in design,'' Levander said.
+Joe A Casas
+03/28/2000 08:56 AM
+Mr.  Germany,  will be inputting the Dayton sales for TGT into sitara for 
+Abril?
 
-Levander said the proposal not only meets the Commission's principles, it is 
-based on feedback gathered from customers, who expressed a desire for
-transparent market information; shorter auction periods; an ability to 
-withdraw and change bids; and a real-time, immediate closure process.
+graci
 
-Columbia Gas Transmission, with offices in Charleston, W.Va., and Fairfax, 
-Va., moves an average of three billion cubic feet of natural gas per day to
-markets along a 12,550-mile pipeline network, which reaches across 10 
-Midwestern, Northeastern and mid-Atlantic states. The company operates one
-of the largest natural gas storage systems in the country with over 240 
-billion cubic feet (Bcf) of working capacity.
+What's the word Mr. Goodell?  I'm thinking there is no demand charge and this 
+acts like a shell agreemtent which I don't understand.
 
-Columbia Energy Group, based in Herndon, Va., is one of the nation's leading 
-energy services companies, with assets of approximately $7 billion. Its
-operating companies engage in nearly all phases of the natural gas business, 
-including exploration and production, transmission, storage and distribution,
-as well as retail energy marketing, propane and petroleum product sales, and 
-electric power generation. Information about Columbia Energy Group
-(NYSE: CG - news) is available on the Internet at 
-http://www.columbiaenergygroup.com.
+Brenda H Fletcher
+03/27/2000 02:54 PM
+This contract number appears twice on the Service List in Path Manager with 
+different deal numbers ( 151880 & 156569). Is this duplication in error and 
+should one be killed  ?  The rate schedule is FSS.  I couldn't find demand 
+expense for this contract on the invoice. Is this a pipeline error ? 
+
+Thanks,
+Brenda
+
+I sure did work hard on this didn't I?
+
+Sandra Dial
+03/27/2000 02:31 PM
+Thank you for doing this so quickly today. It worked and they've been paid.
+
+Until next time....
+
+S
+
+   
+	
+	
+
+Sandra, i have pathed this ticket in unify.
+
+Sandra Dial@ECT
+03/24/2000 05:32 PM
+Please let me know when completed. Customer is waiting patiently for payment. 
+Thanks.
+
+Sandra
+x5-7213
+
+Chris Germany
+03/24/2000 04:32 PM
+Since we now feel certain ENA bought this gas on Jan 21st, please path the 
+supply deal from COH (deal 153863) to one of those large CES deal tickets.
+
+I'm still checking the tapes to see if we can recoup the cost from CES.
+
+Joanne, to the best of your recollection, this gas did go to CES, correct?
+
+Sandra Dial
+03/21/2000 06:40 AM
+Chris,
+
+Status on this? 
+
+Thanks.
+
+S

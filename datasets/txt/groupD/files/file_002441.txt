@@ -1,75 +1,70 @@
-They said they had agreed but I have not seen a copy initialed by them.
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
 
-	Andy Zipper@ENRON
-	05/22/2000 04:04 PM
-		 
-Did they agree to our changes and send back a signed one ?
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
 
-Mark -
+Regards,
+Tim
 
-You might consider treating the choice of law and submission to jurisdiction 
-as two separate issues.  For example, if BC law is not objectionable, we 
-could choose that law to apply but not consent to the jurisdiction of any 
-particular court.  The most likely outcome (at least in many US states) would 
-be that we would end up in a BC court if we had to sue them but unless we 
-have significant contacts with BC (e.g. an office there) they would have to 
-sue us in Alberta.
+Roger called to inform us that they will be doing a 5MW payback HE7 on.  It will come in the scrape as a firm schedule and there will be no schedule in the model.  Check tags EPE1152 and EPE1153 for more information.
 
-Mark Taylor
+Thanks,
+-John Anderson
 
-	Mark Powell\CAL\ECT
-	Sent by: Mark Powell
-	05/24/2000 07:27 PM
-		 
-Enron Canada Corp. ("Enron Canada") is in the process of negotiating a Master 
-Firm Gas Purchase/Sale Agreement (the "Master") with BC Gas Utility Ltd. ("BC 
-Gas").  In this regard, we have recently received a request from BC Gas to 
-amend the "applicable law" of the Master from Alberta to British Columbia 
-such that subsection 17.12 of the Master would read as follows:
+For Monday -
 
-"This Agreement shall be governed by and construed, enforced, and performed 
-in accordance with the laws of the Province of British Columbia, without 
-regard to principles of conflicts of law, and each Party hereby submits to 
-the non-exclusive jurisdiction of the courts of British Columbia."  
+STNW is 35 mw short off peak @ Mid-Columbia. 
 
-BC Gas has also asked that the applicable law for the guarantee of Enron 
-Corp. be governed by the laws of British Columbia.
+Please cover these positions under the STWHOURLY book and enter an inter-desk swap with STNW to reconcile. Contact Bill, Sean, or me if you have any questions whatsoever about how to handle this.
 
-While I am fairly sure that we will be able to persuade BC Gas to accept the 
-State of Texas as the appropriate law for the Enron Corp. guarantee, it seems 
-unlikely (because the counterparty is a British Columbia utility that 
-operates primarily in British Columbia) that BC Gas will accept any 
-jurisdiction other than British Columbia with respect to the Master.
+Thanks,
+Kate
 
-Although I have not been called to the bar in British Columbia and there may 
-be some quirks and minor differences between the jurisdictions, it is my 
-understanding that the commercial law of British Columbia is generally not 
-much different from that of Alberta.  Nevertheless, I am seeking your 
-comments and consent to such an amendment to the Master.
+ 
+ 
 
-Should you have any questions or require additional information, please give 
-me a call at (403) 974-6708.  Thank you for your assistance with this matter.
+ 
 
-Yours truly,
+Hey..
 
-Mark Powell
+The ISO forced balanced our PORTFOLIO for SUNDAY. They shifted EES load from SP15 to NP15 with Congestion and paid a lot of Congestion in the process. The Amounts are in The PGE3 LOAD zone under EES2. The amounts are as following.
 
-Yes, I spoke to her earlier this week.
+HE8	8
+HE10 	5
+HE14	46
+HE15	40
+HE16	40	
+HE17	44
+HE18	40
+HE19	24
 
-Sorry I didn't get back to you in response to your voice-mail.  I was hoping 
-I could talk to Carol and Sara to see if anyone remembers why we incorporate 
-the Credit Support Documents by reference.
+Could you please make sure to charge EES with the congestion charges and not RT.
 
-Regarding the cross-default, we usually do not expand the definition since we 
-don't want to bring in other derivatives transactions - of course that was 
-before we started doing derivatives under various master agreements with the 
-same entities.  It may be time to revisit this one.
+Thanks.
+Geir
 
-	Paul Simons
-	05/26/2000 11:46 AM
-		 
-Mark
+HEY KATE.
+COULD YOU PLEASE INCLUDE THE PRICES IN THESE EMAILS.
 
-As mentioned at our trading meeting on Tuesday, we are putting together a 
-tailored ISDA schedule for our banking counterparties with which we propose 
-to trade credit transactions.
+GEIR
+
+Three things to be aware of for MONDAY:
+
+1. EPE Lending Agreement - STWBOM will be short 25 mw on peak at Palo Verde, as will STSW. Don't forget to reduce the STWBOM purchase (706936) from El Paso to $4 after purchasing the energy elsewhere. Sell back to them at $0. Deals are as follows:
+
+	706936 - STWBOM buys EPE
+	706950 - STWBOM sells STSW
+	706954 - STSW buys EPE
+
+2. STSW Parking Agreement - STSW will be going long 13 mw on peak at Palo Verde coming from PNM. (Deal 707099 - $45) Please sell this off Real Time and link it to their day-ahead puchase. 
+
+3. STCA/STWBOM Short to California Imbalance - Each desk will be short 50 mw total on peak: 25 mw in SP15 and 25 mw in NP15. STWBOM deals are as follows:
+
+	707071 - STWBOM sells Cal-Imb @ NP15
+	707087 - STWBOM sells Cal-Imb @ SP15
+
+Please let me know if you have questions.
+
+Thanks,
+Kate

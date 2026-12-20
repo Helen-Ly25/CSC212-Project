@@ -1,79 +1,83 @@
-As you may or may not be aware of, tomorrow is the drop dead date for 
-approval of the referenced new product for our existing approved counterparty 
-list.  Thinking through this product today and reading through my various 
-emails from David Minns, I have come to the conclusion that there are no 
-particular issues specifically relating to Australian financial power, and my 
-thinking is to just mirror the approval for some other previously approved 
-financial power product.  I can't, obviously, speak for you, but it seems to 
-me that that should work for your counterparty lists too.  What do you think?
+Except for making one printed copy of this or any other materials,
+files or documents available from, accessible through or published by
+TheStreet.com Inc. for your personal use (or downloading for the same
+limited purpose), these may not be reproduced, republished, broadcast
+or otherwise distributed without prior written permission of
+TheStreet.com Inc.
 
-The list I am working off of is the list generated for Credit Derivative 
-approvals (which is the most somewhat current list of counterparties who have 
-been issued passwords).
+For bulk reprints of any article, please contact Brad Glouner at
+Reprint Management Services, at (717) 399-1900 ext. 130, or via email
+at bglouner@rmsreprints.com.
+______________________________________________________________________
+For general comments, questions or suggestions, please send an email to
+feedback@realmoney.com.
 
-Mark Taylor, who is in Amsterdam this week, just left me a voicemail 
-reflecting a conversation he just had with Dave Forster, and asked me to 
-relay the following information to you (don't kill me, I'm just the 
-messenger)...
+For letters about our editorial content intended for publication,
+please send an email to letters@realmoney.com. Remember to include your
+full name and city.
 
-With respect to your form of online GTC:
+If you have a question regarding your account, please contact us at
+members@realmoney.com.
+______________________________________________________________________
 
-It need to be revised, per Dave Forster by Monday, to be expanded to include 
-the provisions necessary that will enable a non-Australian based counterparty 
-(a counterparty could be U.S., Canadian, European or other country based), 
-who may or may not have an ISDA Master Agreement in place, and may or may not 
-have credit in place, to do a financial power transaction with Enron 
-Australia.  In that regard I am attaching as a template, our form of online 
-"Deemed ISDA" GTC (for a weather transaction, the only type of financial 
-transaction where we adopt the ISDA documentation instead of using our own 
-form of confirmation). 
+Copyright 2000 TheStreet.com, Inc. All rights reserved.
 
-As you can see when you look at our "Deemed ISDA" form of confirmation, there 
-are a number of provisions that our Deemed ISDA form of confirmation 
-includes, such as authority and tax representations, "arm's length 
-transaction" reps, acting as a principal rep, the deletion of section 
-2(c)(ii) of the ISDA Schedule (netting "in respect of the same transaction"), 
-no language that each party has a copy of the ISDA form and has read it and 
-understands it, your deletion of language re: written confirmations, 
-definition of "Transaction" meaning the GTC+ISDA form+website terms, 
-"Website" (uppercased) is a defined term under the Password Application, we 
-usually say "Loss" instead of "Market Quotation", also,  Market Quotation and 
-Second Method will apply for the purposes of Section 6(e), a question, do we 
-need the word "integrated" with respect to the rerenced that the documents 
-contain a "single agreement" to fall under the U.S. bankruptcy swap 
-protection?, no ducment conflict provisions, missing our "severability" and 
-"setoff" language, no adoption of the 1991 or 1993 Commodity definitions, 
-business day defined as Sydney only, etc.
+Zimin Lu
+09/11/2000 02:06 PM
+Darren,
 
-Of course, you do not have these in your form of GTC, because they are or 
-will be covered in your executed ISDA Master Agreement, but it is likely 
-counterparties outside of Australia may not have a master swap agreement in 
-place.
+Glad to hear from you !   I heard that you moved to Japan, hope everything 
+goes well for you.
 
-I spoke to Steve Douglas in Tax, who is out of town today and was going to 
-talk to Susan Musch about the tax issues and I hope to hear from him tomorrow.
+The catastraphe option was listed in Chicago broad of trade, but the open 
+interest was very small. 
+Internally, Enron insurance group knows a few insurance companies offer such 
+product. The contact
+person is Jim Bouillion.
 
-After all the above, I just have to say...we really do appreciate your help 
-resolving all these issues...
+If you are interested to offer such bond/insurance in Japan,  we can look 
+into the pricing and "hedging" (i.e. reinsurance)
+issues.  I will discuss this with Vince, Stinson and Vasant. 
 
-Debbie,
+Best Regards,
 
-Thanks for the heads up on this.  I've been trying to get David Minns for 
-several days about various issues.  Keep me posted.
+Zimin
 
-Mark Taylor, who is in Amsterdam this week, just left me a voicemail 
-reflecting a conversation he just had with Dave Forster, and asked me to 
-relay the following information to you (don't kill me, I'm just the 
-messenger)...
+Hello Zimin. I hope all is well with you.
 
-With respect to your form of online GTC:
+ As you may have heard,I moved to Enron Japan about 2 weeks ago in order to 
+foster a financial trading presence here, with the intention of utlizing this 
+location to better optimize the management of Gary's exisitng portoflios, as 
+well as to identify and act on local trading or financial opportunities.
 
-It need to be revised, per Dave Forster by Monday, to be expanded to include 
-the provisions necessary that will enable a non-Australian based counterparty 
-(a counterparty could be U.S., Canadian, European or other country based), 
-who may or may not have an ISDA Master Agreement in place, and may or may not 
-have credit in place, to do a financial power transaction with Enron 
-Australia.  In that regard I am attaching as a template, our form of online 
-"Deemed ISDA" GTC (for a weather transaction, the only type of financial 
-transaction where we adopt the ISDA documentation instead of using our own 
-form of confirmation).
+One peripheral, recurring idea has been for Enron to somehow establish a 
+market in catastraphe bonds and/or insurance. Earthquakes are perhaps the 
+greatest risk that the Japanese people fear according to various polls, a 
+natural response to the significant number of earthquakes that occur in the 
+area . Such a product  would have tremendous and widespread appeal and from a 
+cursary review,  it does not appear that there is a developed,liquid market 
+for such products.
+
+I was wondering if you could talk to Vince briefly about his thoughts 
+regarding the feasibility of such a product, in terms of hedging where a  
+ natural offset is not found. Is this a product that research feels a hedge 
+can be made against with a reasonable amount of statisitcal confidence? I 
+realise this is vague and if you need any more information, please contact 
+me.  
+
+Sincerely,
+
+Darren
+81-3-5219-4635
+
+Vince,
+Have you seen the latest version of our article?  In a nutshell, it
+establishes both what's right and what's wrong with r-squared/regression.
+Essentially, r-squared is fine PROVIDED that the amount of the derivative
+optimal, but otherwise it makes little sense.
+Please let me know what you think about this.
+Regards,
+Andy
+Andrew Kalotay Associates, Inc.
+(212) 482-0900
+andy@kalotay.com

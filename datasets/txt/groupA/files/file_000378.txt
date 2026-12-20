@@ -1,109 +1,103 @@
-<OMNICalendarEntry>
-        <OMNICalendarEntryID>495</OMNICalendarEntryID>
-        <OMNICreatedDate>4/2/2001 11:32:12 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/03/2001 12:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/03/2001 01:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/03/2001 01:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/03/2001 12:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>04/02/2001 11:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Mtg. w/Dave Duran & Bernie Aucoin reg. Delta Pwr (your office)</OMNISubject>
-        <OMNIStartDate>04/03/2001 12:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>04/03/2001 12:30:00 PM-04/03/2001 01:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>04/02/2001 11:32:55 AM;04/02/2001 11:32:55 AM;04/02/2001 11:34:17 AM;04/02/2001 11:34:17 AM;04/02/2001 02:29:39 PM;04/02/2001 02:29:40 PM;04/02/2001 02:32:09 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Justin ---- could you update us on legal structure, tax and regulation
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>496</OMNICalendarEntryID>
-        <OMNICreatedDate>3/27/2001 3:49:20 PM</OMNICreatedDate>
-        <OMNIStartDateTime>04/03/2001 01:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/03/2001 02:00:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/03/2001 02:00:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/03/2001 01:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNISEQUENCENUM>1</OMNISEQUENCENUM>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>3</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>03/27/2001 04:00:00 PM</OMNIReminderTime>
-        <OMNISubject>Meet w/Petrobras Re:Give power overview
-for South American customer-Per Carrie Robert</OMNISubject>
-        <OMNIStartDate>04/03/2001 01:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>04/03/2001 01:30:00 PM-04/03/2001 02:00:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>158</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>03/27/2001 03:51:23 PM;03/27/2001 03:51:24 PM;03/27/2001 03:51:46 PM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Craig Young
 
-    <OMNICalendarEntry>
-        <OMNICalendarEntryID>497</OMNICalendarEntryID>
-        <OMNICreatedDate>4/2/2001 9:44:38 AM</OMNICreatedDate>
-        <OMNIStartDateTime>04/03/2001 03:30:00 PM</OMNIStartDateTime>
-        <OMNIEndDateTime>04/03/2001 04:30:00 PM</OMNIEndDateTime>
-        <OMNIPrincipal>CN=Kevin M Presto/OU=HOU/O=ECT</OMNIPrincipal>
-        <OMNIExcludeFromView>D</OMNIExcludeFromView>
-        <OMNICHAIR>CN=Kevin M Presto/OU=HOU/O=ECT</OMNICHAIR>
-        <OMNI$NoPurge>04/03/2001 04:30:00 PM</OMNI$NoPurge>
-        <OMNI$BusyPriority>1</OMNI$BusyPriority>
-        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
-        <OMNICalendarDateTime>04/03/2001 03:30:00 PM</OMNICalendarDateTime>
-        <OMNIORGDONTDOUBLEBOOK></OMNIORGDONTDOUBLEBOOK>
-        <OMNIORGTABLE>C0</OMNIORGTABLE>
-        <OMNI$PublicAccess>1</OMNI$PublicAccess>
-        <OMNIDocAuthors>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIDocAuthors>
-        <OMNIBody></OMNIBody>
-        <OMNIFrom>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNIFrom>
-        <OMNIAppointmentType>0</OMNIAppointmentType>
-        <OMNIDuration>1</OMNIDuration>
-        <OMNIReminderTime>04/02/2001 09:45:00 AM</OMNIReminderTime>
-        <OMNISubject>Demo w/Donnie reg New Position Manager (trading area)</OMNISubject>
-        <OMNIStartDate>04/03/2001 03:30:00 PM</OMNIStartDate>
-        <OMNITimeRange>04/03/2001 03:30:00 PM-04/03/2001 04:30:00 PM</OMNITimeRange>
-        <OMNIBookFreeTime></OMNIBookFreeTime>
-        <OMNIOrgConfidential></OMNIOrgConfidential>
-        <OMNISendTo></OMNISendTo>
-        <OMNICopyTo></OMNICopyTo>
-        <OMNIBroadcast></OMNIBroadcast>
-        <OMNI_ViewIcon>160</OMNI_ViewIcon>
-        <OMNIForm>Appointment</OMNIForm>
-        <OMNI$ExpandGroups>3</OMNI$ExpandGroups>
-        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
-        <OMNI$Revisions>04/02/2001 09:45:28 AM</OMNI$Revisions>
-    </OMNICalendarEntry>
+Craig:
+
+Sorry I couldn't get back to you earlier.  I  asked Tana Jones to get you 
+access to our database that keeps track of financial master agreement 
+negotiations so you will always be up to date on where we stand with the 
+process.  If you haven't heard from her, please let me know.  Any word from 
+Justin on which Enron entity we will use for trading in the U.S.?
+
+Mark
+
+	Craig Young
+	10/31/2000 10:09 AM
+		 
+As a start could you advise if we have an ISDA with the following firms
+
+Coke
+Pepsi
+Anheuser Busch
+Gen Motors
+Ford
+Mercedes Benz
+Steel Companies
+Metal Companies
+Container Companies
+Hedgd Funds
+Emerson Electric
+Hydro Quebec
+Bonneville 
+
+Do we have a clearing house for global ISDA agreements?
+
+Craig Young
+212-715-2342
+
+OK.
+
+	Lola Willis@ENRON
+	10/31/2000 01:32 PM
+		 
+Your presence is requested at a meeting RE: Profiles Manager
+
+Date                                                        November 2,2000
+
+Time                                                         3:30 PM
+
+Location                                                  EB38c2
+
+Thanks 
+Lola
+3-6890
+
+I spoke to Ed Sacks in Credit re: AEP.  We have an ISDA in place with AEP 
+Energy Services, Inc.  When they trade under that master they are trading for 
+their own account.  When they trade as American Electric Power Service 
+Corporation they are actually trading as the service company for the family 
+of utilities under their umbrella.  So it's 2 different counterparties.
+
+	Andy Zipper@ENRON
+	10/12/2000 05:44 PM
+		 
+Tana,
+Can you please have ENA, EPMI, and Enron Canada Corp. each sign a copy of the 
+participant agreement attached below for the Intercontinental Exchange. When 
+signed please return them the fax number listed and let me know when they 
+have gone out. I got Mark Taylor's okay on this.
+Let me know if you have any questions.
+Andy
+Duuna Richardson <duuna.richardson@intcx.com> on 10/05/2000 11:54:52 AM
+>  Dear Andy,
+>
+>  Per Rafael Pirutinsky of Intercontinental, attached is some
+> additional information about The ICE.
+>
+>  First, is an electronically executed copy of our Participant
+> Agreement signed by each customer and our Service and Pricing Schedules.
+> If you have any questions,  please call Chuck Vice at 770.738.2129.  If
+> not, you may execute and return a copy to Chuck's attention at the address
+> below at your earliest convenience.
+>
+>  Also attached is our Customer Information Packet which contains a
+> functional and technical overview of our trading system, The ICE, as well
+> as instructions for downloading the application and requesting access as a
+> Demo User.  If you have any questions regarding this packet, please call
+> the ICE Helpdesk at 770.738.2101.  They can answer your technical
+> questions or have an appropriate technology representative speak with you.
+>
+>  Thank you for your interest.
+>
+>  Regards,
+>
+>  Duuna Richardson
+>  IntercontinentalExchange, LLC
+>  2100 RiverEdge Parkway, Suite 400
+>  Atlanta, GA  30328
+>  Tel:    770.738.2137
+>  Fax:   770.951.5481
+>  ---------------------------------------------------
+ <<Participant Agreement 080200.doc>>  <<Service and Pricing Schedules.doc>>
+ <<Customer Information Packet.doc>>

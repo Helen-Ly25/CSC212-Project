@@ -1,74 +1,75 @@
-Once we have confirmed the entities and the form of document, we can quickly issue firm pricing offers, get approval from Barry on the price and issue deal tickets and start the approval process
+Aparna Rajaram/ENRON@enronXgate
+	04/18/2001 01:07 PM
+		 
+Please see attached.
 
-Molly - since EBS has already transacted with Enron Networks, are we required to go thru the entire CAF process or is there a shorter process?
+Aparna Rajaram
+Ph: (713) 345-4563
+Fax: (713) 853-9476
+Aparna.Rajaram@enron.com
 
-Our customer (Barry) has a great sense of urgency in this order and we still have significant lead times on ordering local loops so we need to resolve all issues so we can get loops on order.
+Aparna,
 
-Thanx for your help
+For Compaq, you say approved for financial trading, but then you've got an 
+"X" in the box.  I think you need to open them up...
 
-Fred
+	Aparna Rajaram/ENRON@enronXgate
+	04/18/2001 01:07 PM
+		 
+Please see attached.
 
-Fred Cohagan
-Director, Global Wholesale Services, Asia
-Enron Broadband Services
-Singapore Phone:  +65 838-9022
-e-mail: fred_cohagan@enron.net
+Aparna Rajaram
+Ph: (713) 345-4563
+Fax: (713) 853-9476
+Aparna.Rajaram@enron.com
 
-Gentlemen:
+Ditto Credit.
 
-Pursuant to Jarrod Cyprow's request, I am attaching a clean and blacklined version of your form Schedule to the ISDA Master Agreement and Paragraph 13 to the ISDA Credit Support Annex, which reflect our comments to such forms.
+	Lisa Lees
+	04/18/2001 08:38 AM
+		 
+Tana/Kelly/Karen:
 
-Please do not hesitate to contact us with any questions.  We look forward to hearing your comments.
+The product long description below will fall under the new product type US 
+Weather BP BDD Swap.  Credit (Tom Moran) has approved copying the profiles 
+for the new product type from the following:
+
+ US Weather CDD Swap
+
+Please respond no later than 11 a.m. on Wednesday, April 18.
 
 Thank you.
 
-Marie Heard
-Senior Legal Specialist
-			 	 
+	Kevin Meredith@ENRON
+	04/09/01 03:59 PM
+		 
+Your review and approval of the following product type in the EOL Datamanager 
+is needed (for directions on approval , please see steps for approval at the 
+bottom of this e-mail). If you have any questions please call me at ext. 
+39555.   
+********* DO NOT APPROVE PRODUCT TYPES BETWEEN THE HOURS OF 6AM - 
+11AM***********
 
-Tracy:
+US Wthr BP BDD Swap    Bond Portfolio   [Nov00/Oct01]    USD/BDD
 
-Look in the closing binder (the BMC binders) were on your file cabinets.  The side letter should be in there.
+A US Weather Bond Portfolio Basket Degree Day Financial Swap Transaction with 
+The Maximum Payout Limit is ____ USD, multiplied by the quantity submitted by 
+the Counterparty via the Website.
 
-Marie
+==============================================================================
 
-HI Marie
+STEPS FOR APPROVAL:
 
-Can you help me out for a minute?  
-
-I found the BMC executed MSA but the "sideletter" that she is talking about I don't have that in the file -- do you remember this at all?
-
-thanks for any help you can give me!
-
-tracy
-Jane/Tanya/Tracy,
-
-I found out last night that I have to be in LA on Monday and Tuesday.  I have left Tracy a voice mail asking her to fax me the executed BMC doc., together with the BMC sideletter, so that we can at least get the 2nd master agreement to BMC.  Maybe we could schedule the Master Netting Agreement meeting for Wednesday with a view to getting that document out Wednesday or Thursday.  Does that work for you???  Let me know.
-
-Cynthia
-
-Sounds good to me.
-
-Hi Tanya and Jane
-
-How does 1:30 p.m. work?
-
-(Got your voice mail message Tanya -- thanks)
-
-Just let me know
-
-Tracy
-
-Mike:
-
-Pursuant to Sara Shackleton's request, I am attaching a draft form of Collateral and Exposure Provisions (two way cash only) for the Citibank transactions.
-
-Please let us know if you have any questions or need anything else.
-
-Marie Heard
-Senior Legal Specialist
-				 
-
-Hi, Holly!
-
-If you update the July calendar, I have jury duty (yuk!) on July 20th.
+click the  START button 
+select  PROGRAMS
+select  TEST APPLICATIONS
+select ENRONONLINE CLUSTER(PROD)
+ PROCEED WITH USUAL LOGIN/PASSWORD 
+click the Enron Online Production Cluster "START" button  
+select EnronOnLine (this is the EOL Datamanager)
+ PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Partially Approved"
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up

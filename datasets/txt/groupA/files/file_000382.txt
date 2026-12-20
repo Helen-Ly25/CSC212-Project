@@ -1,90 +1,102 @@
-Steve
+<OMNICalendarEntry>
+<OMNICalendarEntryID>252</OMNICalendarEntryID>
+<OMNICreatedDate>5/9/2000 5:39:16 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 zajoja PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 duno
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+</OMNICalendarEntry>
 
-     -----Original Message-----
-     I would like to achieve a yield of 5%.  I am expecting an average
-     maturity
-     date of 2020.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>253</OMNICalendarEntryID>
+<OMNICreatedDate>9/9/1999 11:00:03 AM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+bu
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 gi PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 silozo PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave cefamu flt 2210 at 4:33 AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+vetotusa
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>09/09/1999 11:00:03 AM</OMNI$Revisions>
+</OMNICalendarEntry>
 
-     Since the treasury is only paying 6.25% taxable at 39%, isn't the
-     effective
-     yield only 3.8%?  Why wouldn't I move this money to muni's?
-
-     Phillip
-
-           -----Original Message-----
-          Phillip,
-
-          Right now you can use the entire amount in your money market (
-     approx.
-          $785,000) for your muni bond portfolio.  After the treasury comes
-     due
-          on Jan
-          31, 2002, you will have another $750,000.  You really don't have
-     to
-          worry
-          about your margin requirements because you still get  80% of the
-     value
-          of
-          your municipals credited  towards marginable securities.  So, the
-          bottom
-          line is 785m right now.  Jan 31, 2002 another 750m.  One thing to
-     keep
-          in
-          mind are 28 put contracts you still have out there.  Unless you
-     close
-          that
-          position you will probably get put those.
-
-          Let me know how much you want for your Muni Proposal to be for.
-     Also,
-          if
-          there are any specifics that you want me to consider with your
-          proposal such
-          as duration, maturity, etc.
-
-          Steve
-          ******************************************************
-          Notice Regarding Entry of Orders and Instructions:
-          Please do not transmit orders and/or instructions
-          regarding your UBSPaineWebber account(s) by e-mail.
-          Orders and/or instructions transmitted by e-mail will
-          not be accepted by UBSPaineWebber and UBSPaineWebber
-          will not be responsible for carrying out such orders
-          and/or instructions.
-
-          Notice Regarding Privacy and Confidentiality:
-          UBSPaineWebber reserves the right to monitor and
-          review the content of all e-mail communications sent
-          and/or received by its employees.
-
-     **********************************************************************
-     This e-mail is the property of Enron Corp. and/or its relevant
-     affiliate and
-     may contain confidential and privileged material for the sole use of
-     the
-     intended recipient (s). Any review, use, distribution or disclosure by
-     others is strictly prohibited. If you are not the intended recipient
-     (or
-     authorized to receive for the recipient), please contact the sender or
-     reply
-     to Enron Corp. at enron.messaging.administration@enron.com and delete
-     all
-     copies of the message. This e-mail (and any attachments hereto) are
-     not
-     intended to be an offer (or an acceptance) and do not create or
-     evidence a
-     binding and enforceable contract between Enron Corp. (or any of its
-     affiliates) and the intended recipient or any other party, and may not
-     be
-     relied on by anyone as the basis of a contract by estoppel or
-     otherwise.
-     Thank you.
-     **********************************************************************
-     ******************************************************
-     Notice Regarding Entry of Orders and Instructions:
-     Please do not transmit orders and/or instructions
-     regarding your UBSPaineWebber account(s) by e-mail.
-     Orders and/or instructions transmitted by e-mail will
-     not be accepted by UBSPaineWebber and UBSPaineWebber
-     will not be responsible for carrying out such orders
-     and/or instructions.
+<OMNICalendarEntry>
+<OMNICalendarEntryID>254</OMNICalendarEntryID>
+<OMNICreatedDate>3/6/2000 3:37:34 PM</OMNICreatedDate>
+<OMNIForm>Appointment</OMNIForm>
+<OMNIExcludeFromView>D</OMNIExcludeFromView>
+<OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+<OMNIOrgTable>C0</OMNIOrgTable>
+<OMNI$BusyPriority>2</OMNI$BusyPriority>
+<OMNIAppointmentType>4</OMNIAppointmentType>
+<OMNI_ViewIcon>10</OMNI_ViewIcon>
+<OMNICalendarDateTime>09/01/1999 05:30:00 PM</OMNICalendarDateTime>
+<OMNIStartDate>09/01/1999 05:30:00 PM</OMNIStartDate>
+<OMNIStartDateTime>09/01/1999 05:30:00 PM</OMNIStartDateTime>
+<OMNIOriginalDateTime>09/01/1999 05:30:00 PM</OMNIOriginalDateTime>
+<OMNIReminderTime>09/01/1999 05:30:00 PM</OMNIReminderTime>
+<OMNIEndDateTime>09/01/1999 05:30:00 PM</OMNIEndDateTime>
+<OMNI$NoPurge>09/01/1999 05:30:00 PM</OMNI$NoPurge>
+<OMNITimeRange>09/01/1999 05:30:00 PM-09/01/1999 05:30:00 PM</OMNIT=
+imeRange>
+<OMNIDuration>1</OMNIDuration>
+<OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+<OMNISubject>Leave a/p. flt 2210 pa va AWEST</OMNISubject>
+<OMNI$AlarmOffset>-5</OMNI$AlarmOffset>
+<OMNI$AlarmDescription>Leave a/p. flt 2210 at 4:33 AWEST</OMNI$Ala=
+rmDescription>
+<OMNIRemTune>Alarm Clock</OMNIRemTune>
+<OMNIRemLaunch></OMNIRemLaunch>
+<OMNIOrgReminder>1</OMNIOrgReminder>
+<OMNI$Alarm>1</OMNI$Alarm>
+<OMNI$PublicAccess>1</OMNI$PublicAccess>
+<OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+<OMNI$Revisions>03/06/2000 03:37:35 PM</OMNI$Revisions>
+</OMNICalendarEntry>

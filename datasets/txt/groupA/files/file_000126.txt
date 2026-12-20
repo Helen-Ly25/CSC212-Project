@@ -1,74 +1,75 @@
-In the meantime, we will use the document below { CDD 13-04-00.doc }
-but changes will still be further required - sorry :o(  
+I thought it might be easier to reply by email of the
+period, volume, and price for periods when the
+price for gas redelivered by Duke at Mobil Beaumont was not
+HSC Monthly Index - $.0375.
 
-A.
-Payment Date(s)
+You may want to come to this meeting.  When we met with Bob Hall the other 
+dayon OA, I mentioned that you and I should probably be included in the 
+monthly meeting so that we would have an idea of any problems that were 
+occurring each month.  If you have something else going on, don't worry about 
+being there.  I'll relay the info to you.
 
-want to say that final payment from any adjustment is no later than 20 biz 
-days after end of 95 days.
-Avoids continual payments if temp is revised frequently in the 95 days.
+D
 
-B.
-in Floating amount for 
-time, and tighter defn of temperature
-and base temp is 18
+We will have our monthly OA review tomorrow at 10 am with Steve Jackson.  I 
+will let you know the conference room soon.
 
-C.
-Data Sources
-I want to make the Final payment dependent not on website ( because website 
-is not updated when a correction occurs)
-but rather the final
-Data Source is  "daily temp and climate archive" of the National
-climate centre ( NCC) of BoM
+Dave
 
-Do you want me to type up changes for you to peruse or shall i chase up 
-directly with Sara ?
-Who OKs the wording of the confirm. ?
+Rick Dietz@ENRON
+08/24/2000 05:30 PM
+The Enron Basketball Association is hosting a full court "five on five" 
+tournament on September 16, 2000 from 8:00 a.m. untill 12:00 noon at Lutheran 
+North High School near the Loop 610 north and Shepherd.
 
-Thx, Raymond
-13 April 
+You will be able to enter an entire team or enter as an individual and be 
+placed on a team. 
 
-	Enron Europe
+If you are interested in participating, please contact one of the following 
+people prior to September 7th:
+  Jamie Lynn  ext.  3-9515
+  Rick Dietz   ext.  3-5691
+   Steve Kleb  ext. 3-3959 
+
+We will have a team captain's meeting on September 8th to discuss the 
+tournament rules and prizes.  We plan to limit the tournament to eight teams, 
+so please sign up soon to join in on the fun.  There is no entry fee for 
+Enron Basketball Association Members.
+
+Thanks, 
+
+Jamie Lynn, President
+Enron Basketball Association
+
+Lee, 
+
+FYI.  Enron Methanol has been taking about 5,000 swing each day for August.  
+So, I added 5,000 for September (#139057 @ GD) in addition to the 34,000 they 
+nom'd.
+
+D
+Michael Mitcham@ENRON
+08/25/2000 02:39 PM
+Enron Methanol nominates the following natural gas requirements for the 
+Methanol Plant for September 2000:
+
+34,000 mmbtu per day
+
+EGPFC nominates the following natural gas requirements for the MTBE Plant at 
+Morgan's Point for September 2000:
+
+9,000 mmbtu per day
+
+Jackie, 
+
+What does MOPS show for the days in question?  It would be incorrect to add 
+any days to the Adonis ticket mentioned below.  It sounds as if the meter was 
+allocated incorrectly in POPS and/or a deal was not pathed correctly in 
+MOPS.  Let me know what you find in MOPS.
+
+D
+
+	
 	
 
-Paul,
-as per my voicemail - here is a draft confirm for weather - on the deems ISDA 
-basis preparred by the guys downunder. Would like you professional input to 
-help them with an interimsolution on this contract.
-
-Further down the line (and this should also be encompassed in the web stuff) 
-we need to have alegal group that works toward producing a master contract 
-confirm that can be used for all Weather deriv structures and used in a 
-global marketplace.  Just a quick job for a supremo like you!!! 
-
-I'll talk to you on Monday when I get back into London about the politics!!!
-
-have a great weekend
-Nick
-Raymond Yeow@ENRON_DEVELOPMENT
-13/04/2000 13:38
-David Minns
-04/13/2000 12:17 PM
-Raymond attached is the CDD confirmation form. I have gone through the 
-comments on the draft Jerven gave me. The only change I made is the inclusion 
-of a weather station number in addition to a name. There was a question mark 
-next to the website reference and a comment that there is no quality control 
-for public access. Is the website reference OK?
-
-Sara this confirmation follows the ENA model. The changes  only relate to the 
-differing measurement references. We also included a  paragraph 5 to further 
-reduce the possibility of the trade being characterised as insurance. If ENA 
-is the counterparty then it should be enough to reference the relevant ISDA 
-Master Agreement and change the references to EAF to ENA.
-
-    
-
-nothing attached
-
-Taffy Milligan
-04/13/2000 07:36 PM
-Please let me know if you have any revisions to the attached.
-
-David Minns@ENRON_DEVELOPMENT
-04/13/2000 08:28 PM
-Due to the timing differences I had a crack at including these changes.
+Here is the issue for 1/16/99 at meter 984132.

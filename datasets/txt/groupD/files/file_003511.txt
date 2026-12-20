@@ -1,75 +1,75 @@
-This is an exchange I had with Jim this morning.  Afterward I realized I hadn't replied to all, so I am not correcting that error.
+As for me my hamstring is slowly healing so I should be back out there
+before too long.  Later.
 
-Steve
+Jon 
 
-Ok.  I agree.  
+Darren,
+Per our discussion, please allocate all Hour-Ahead Congestion charges or revenues to the ECTRT group. Hopefully this will simplify the management of our books. My understanding is that Chris will tell RT if there are cuts or some other need to put in Hour Ahead (24) schedules for the Cali desk and will allow us to allocate approriate charges or revenue to him if necessary. All Congestion charges/revenue at tie points should still be allocated to the desk entered in CAPS. If you have any questions please see me. RealTime will still try to notify you of Congestion revenue or charges.
 
-Jim
+Thanks,
 
-Jim,
+Bill
 
-	WSCC is voting on the formation of the WECC which will consolidated WSCC with the Western Regional Transmission Association and the Southwest Regional Transmission Association.  The Northwest Regional Transmission Association is likely to follow.  In order for this proposal to pass, 85% of the members must vote in favor and 90% of the control area MWs.  I think we should be there to vote for approval of the proposal.  In addition to combining the three (and possibly four) organizations, the change will alter the board make up, bringing independent members onto the board and allowing more latitude in membership.  The committees will be reevaluated as well and restructured over then next 2-3 years.
+Virginia,
 
-	Ray Alvarez is the member of the Board, so I talked to him about coverage.  He seemed to be uncertain about his availability.  I have an RTO West Congestion Management Meeting, where we are closing in on the final details of a financial rights model based on nodal pricing in real time.  I think I need to be there to keep the thing from getting fouled up.  Dave is close in Phoenix, so that was the reason that we tentatively made a reservation for him at the hotel.
+All deals were originally sourced under ST-NW. Revenue was moved from ST-NW to ST-Whourly for 70/30 split between LP and ST-Whourly.
 
-Steve
+Annuity to ST-Whourly from ST-NW #531524--$23468.76
 
-Before we take this on, let's talk about how it fits into our priorities.  What will be happening that we must cover?
+Annuity from ST-Whourly to LP #531549--$12597.73
 
-Jim
+Annuity from ST-Whourly to LT-NW #531546--$5472--this compensated for original deal sold to LP (take or pay).
 
-Ray,
+ST-Whourly kept the difference between #531524 and #'s 531549, 531546.
 
-I will be happy to attend the WSCC BOT meeting in December.  I spoke to Steve about the issues to be covered, so we should be all set.  I will contact WSCC and register next week.
+All deals were originally sourced under ST-NW.
 
-Kind Regards,
+If you have questions, just let me know.
+Thanks,
+Bill
 
-Dave
+There are several annuities related to the profit sharing of this deal.
+First--
+All deals should have been made under the ST-NW desk to route with the PGE =
+deal-buy tranny-etc. (I recognize this did not happen but this was my inten=
+t and should or could have). Consequently all revenue from this deal origin=
+ally went into the ST-NW book. Therefore. An annuity was made from ST-NW to=
+ ST-WHOURLY. Deal #531524--$23468. Next an annuity was made from ST-Whourly=
+ to LT-NW at $5472 to compensate LT-NW for the $48 purchase price (deal #53=
+1546). This left a profit of $17996 to be divided between ST-Whourly and L-=
+Pac-30/70. Consequently, ST-Whourly made an annuity to L-Pac for their part=
+ of the profit share, Deal #531549--$12597.73. All this left RT with a prof=
+it of $5399. If you place all the deals under LT-NW...it will be a large im=
+pact on ST-NW, and will result in LT-NW getting paid a couple of times. The=
+se profit share numbers are accurate. After expenses--LT-NW gets $5472 for =
+the original deal, then ST-WH gets $5399 and L-Pac gets $12597.73. All thes=
+e annuities cannot just be killed as they liquidated on the 26th--of Februa=
+ry. It is probably a better idea to put everything back under the ST-NW boo=
+k...ideas?
 
-Dave, Steve and I talked and due to our schedules and distance from Phoenix, we think it would be most effective if you could represent the company at this BOT meeting.  This is assuming your schedule allows and Jim is on board with one of us attending.  It will be an important meeting with approval of WECC and next year's budget on the agenda.  I am making hotel reservations for you, since today is the deadline.  I think you also need to fill out a form for WSCC; Jenny Remington is the meeting planner.  I will send Dennis Eyre a delegation after I hear from you and Jim.  Ray
+Questions?
 
-FYI
+Just come see me and let me know.
 
- << File: DEC 2001 ANNOUNCE.doc >> 
+Bill-
 
-See Dave's message below.  You guys have to give me every bit of information that give us as much texture as to the criticalness of any payment coming out of your area.  We are having to clear EVERY payment through a central ENE clearing led by George Wasaff.  We have to describe in as much detail as possible why any payment made preserves value to the company.
+  Please come see me this morning with your comments or suggestions on the =
+LP deal.
+  As it is month-end and we have many other things to finish by today, I ne=
+ed to get this off my desk.
 
-Thanks for all your help and sorry this is so detailed.
+  Virginia
 
-Wade
-Wade, you need to give George and Ray more texture ie) we lose $30M in value - in active sale mode that looks promising and we buy Enron ten days with New York ISO.
+How about this?
+ 
+Evelyn,
+Please try to send or copy any emails to me at Williams III, Bill. NOT Williams, Bill. This email went to Bill Williams with Enron who happen to be in Sweden...
+ 
+Kate Symes will be taking care of your spreadsheet when she has an opportunity. As you may be aware we have recently brought out EnronOnLine to the hourly market. We have seen a dramatic increase in volumes, and priorities have shifted as a result. Daily deadlines must be met. We are working on our deal entry accuracy. I appreciate your patience, we will attend to this issue shortly.
+ 
 
-Been approved by Rogers Herndon (Risk) and Dave Delainey
-
-Regards
-Delainey 
-Below in blue are the amounts related to each transfer. We also have a $680,000 payment to the NY ISO that has to go tonight as well if we don't we can't deliver to our NY customers, they return to utility service and we lose $30MM of value.  That wire request is on its.
-
-Wade
-Wade/Kim,
-
-Fyi,
-
-Thanks
-John
-
-This is our first request for running payments tonight.  Another message may come later.
-
-	Vendor 6000009346   Ryan Siurek	Document 100141239	Company 0011
-
-	Artemis1000000005   Artemis		Document 100005029	Company 0614 [Stubblefield, Wade]   - $5,000,000 
-						Document 100005728	Company 0614 [Stubblefield, Wade]   $100,000 
-
-More to follow.
-
-Judy Knepshield
-
-Right now we are trying to develop some info and the right messages.  This is the same everywhere.  Our gameplan right now is to work this next week.
-
-Jim
-
-Jim,
-
-As decisions are pending regarding our existing customer base, Evan Hughes has asked me to send the following information to you.
-
-Since Enron has had a material change in our financial standing, it is our obligation to notify the Commission of our status and intent within 10 days.
+again to me by mistake.
+ 
+Sk??l
+ 
+Da.

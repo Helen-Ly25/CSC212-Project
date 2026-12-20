@@ -1,74 +1,80 @@
-Proposed Solution
+I did.  What does he want me to do with it?  Have him call me.
 
-ISO plans to automate A/S Soft Price Cap scheme.  Once automated, the
-accepted A/S bids will receive only one payment whose price is the higher of
-the bid price and Market Clearing Price.  No manual adjustments will be
-needed.  The entire payment will appear in the Day Ahead Ancillary Services
-Due SC payments (charge types 1, 2, 4, 5 and 6) or Hour Ahead Ancillary
-Services Due SC payments (charge types 51, 52, 54, 55 and 56).
+LC
+713.853.9351
 
-The Ancillary Services cost allocation (charge types 111,112,114,115 and
-116) will be calculated using a weighed average prices for the service
-instead of the MCPs.
+http://content.health.msn.com/content/article/1728.59719
 
-Settlement Calculations
+Dan
 
-For Day Ahead (DA) A/S Due SC payments, the price will be given by:
-Price = max (Bid Price, DA Zonal MCP of given service)
+I did not include them in the upload sheet b/c I path directly to them.
 
-Similarly, for Hour Ahead (HA) A/S Due SC payments,
-Price = max (Bid Price, HA Zonal MCP of given service)
+LC
 
-For A/S Cost Allocation, the unit price of A/S obligation is currently
-determined as follows:
-Allocation Price = (DAQ*DAMCP + HAQ*HAMCP) / (DAQ + HAQ)
-where
-DAQ = DA procurement target in the subject DA Region
-HAQ = Incremental HA procurement target in the zones that make up the DA
-region
-DAMCP = MCP of the subject service in the DA region
-HAMCP = Weighted average MCP of the subject service in the zones that make
-up the DA region
+As a result of feedback received at the July 6 reliability collaborative,
+Con Edison has made the following changes to its capacity release/delivery
+service programs for the 2000/2001 winter season.
 
-Under the new scheme, the MCP terms in the above equation will be replaced
-by average procurement costs.  Thus,
-Allocation Price = (DAQ*DAP + HAQ*HAP) / (DAQ + HAQ)
-where
-DAP = Average procurement price of the subject service in the DA region
-HAP = Average procurement price of the subject service in the zones that
-make up the DA region
+First, to assist you in meeting your primary point obligations relating to
+the firm load on our system that you are serving, Con Edison will make
+available to Marketers 25,000 dt/day on Transco.  Your allocation based on
+active customers in your group as of July 1, 2000 is
+511 dt/day in the form of either:
 
-Settlement Statements
+  (a) a capacity release of Transco capacity at the
+Transco maximum
+   rate for the 12-month period November 2000 through
+October 2001,
+   or
 
-There is no change to the settlement files structure.  The meaning of
-several fields in the Ancillary Services Detail File have been modified
-slightly.  These changes are explained in the latest draft of the ISO
-Settlement Statement Files Specification - Version 13.1.
+  (b) a bundled citygate sale for November 2000 through
+March 2001 priced
+   as follows:
 
-Implementation Timelines
+*  Inside F.E.R.C.=01,s first of the month index price at
+    Transco/Zone 3 (Station 65) plus $1.00/dt.
 
-The change described above will take place in the Settlement Statements
-beginning with trade date 5/29/2001, on which the FERC price mitigation
-scheme (as described in the FERC 4/25 Order) took effect.
+ or;
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXX
+  (c) a combination of the two adding up to 511 dt per
+day.
 
-Attached for your review are:
+Second, in addition to the above, we can make available to you 204 dt/day
+during March 2001 as a bundled citygate sale on the same terms as set forth
+above.
 
-- Draft Settlement Statement File Specification (V13.1); and
-- Draft ISO Charge Matrix for Automated Charge Types (V13.1).
+Third, with respect to the balance of capacity that you may require to meet
+your primary point obligations,
 
-There is no structural change made to the Settlement Files.  Only the
-definition of several data fields have been changed.
+  (a) There will be no citygate allocation requirements
+for this winter, except for the 25% limitation on Texas Eastern. (i.e., you
+may deliver     all of your gas to any of the
+following receipt points, except that no more than 25% may be delivered to
+Texas Eastern.
 
- <<File Spec - Version 13.1 - 070601 - Draft.doc>>  <<Charge Matrix
-(Automated Chrg Types) - Version 13.1 - 070601 - Draft.xls>>  <<Market
-Notification.doc>>
+       Transco (Receipt
+Point: 134th Street - Manhattan, Central Manhattan, Narrows or Long Beach)
 
-Questions and Comments
-Please direct your questions and comments to Mr. C. P. Ng via email
-(cng@caiso.com).
+       Tennessee (Receipt
+Point:  White Plains)
 
-Client Relations Communication
-CRCommunications@caiso.com
+  (b) We will permit you to meet the primary point
+requirement using your Daily Load Following Service Quantity (for Load
+Following Service)  or Daily Load Quantity (for Daily Delivery Service)
+during November instead of the Average Day/Peak Month quantity used during
+the remaining four winter months.
+
+  (c) Prior to the winter, you can trade all or part of
+your citygate allocation on Texas Eastern to another marketer, so long as
+the aggregate entitlement for deliveries on Texas Eastern among all
+marketers remains below 25% of the combined total allocation.
+
+Please let us know on or before close of business Friday, July 28, 2000
+which, if any, of the above-described services you are interested in.
+
+NOTES:
+1. We will advise you if additional capacity becomes available as a
+result of actions taken by other marketers.
+2. Bundled sales service is subject to the execution of a written
+agreement (on mutually agreeable terms), including a take-or-pay commitment
+and resolution of any creditworthiness issues.

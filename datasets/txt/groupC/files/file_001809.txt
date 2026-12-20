@@ -1,78 +1,89 @@
-We've taken a new look at our businesses and have separated them into three=
- areas: core businesses, non-core businesses, and businesses under review.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>72</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Core Businesses
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>73</OMNICalendarEntryID>
+        <OMNICreatedDate>5/9/2000 5:38:57 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>
 
-Our core businesses remain strong and consistent sources of significant ear=
-nings and cash flows for the company. They're our competitive advantage. Th=
-ese include:
-
--- Natural gas pipeline businesses;
-
--- Gas and power businesses in North America and Europe;
-
--- Retail businesses in North America and Europe; and
-
--- Coal businesses in North America and Europe.
-
-The events of the past few weeks have had a temporary negative impact on ou=
-r projected fourth quarter profitability. It's too early to tell at this ti=
-me what impact this might have on our operating results. We are considering=
- these actions now so that we can quickly return to normal business in 2002=
-.
-
-I also remain optimistic that the actions we've taken over the past couple =
-of weeks have addressed our customer and counterparty credit and liquidity =
-concerns. According to our business unit leaders, we have definitely seen i=
-mprovement in our counterparty relationships.
-
-Non-Core Businesses
-
-Our non-core businesses include our global assets group and our broadband d=
-ivision. We have invested more than $8 billion in these businesses, and the=
- return from them has been dismal.
-
-We have an aggressive program in place to exit these businesses and expect =
-that the sale of these businesses will generate billions of dollars in cash=
- that we can use to repay debt and reinvest in our core businesses. We alre=
-ady have more than $800 million in assets contracted for sale this year. Th=
-ey include CEG Rio, a gas LDC in Brazil; EcoElectrica, a power plant and LN=
-G receiving terminal in Puerto Rico; and asset sales of offshore oil and ga=
-s properties in India. The approximately $2.9 billion Portland General sale=
- is also on target to close in late 2002 pending regulatory approvals.
-
-Businesses Under Review
-
-These businesses are comprised of those operations outside our power and ga=
-s wholesale businesses and include global and industrial markets. While sev=
-eral of these businesses have very strong future prospects, we need to dete=
-rmine if their capital requirements and near-term growth prospects are suff=
-icient enough in terms of earnings and cash generation.
-
-Reviewing our businesses this way will help determine where we need to make=
- reductions to our work force. More information will follow as soon as it b=
-ecomes available.
-
-Credit Rating/10-Q Filing
-
-We continue to meet regularly with credit rating agencies and believe that =
-our liquidity enhancements and scheduled asset sales will strengthen our ba=
-lance sheet and maintain our investment grade credit rating. Our current cr=
-edit ratings by the three major rating agencies are as follows:
-
--- Moody's at Baa3       "Under Review for Further Downgrade"
-
--- Fitch at BBB-             "Evolving Status"
-
--- S&P at BBB-              "CreditWatch Negative"
-
-We also discussed our existing financial vehicles, including Osprey, Marlin=
- and Yosemite, in further detail. We told investors that we will file our 1=
-0-Q five days late due to our current activities. It will be filed on Nov. =
-19.
-
-We will continue to have updates with investors over the coming weeks as we=
-ll as our frequent updates with you. The full transcript of our conference =
-call will be filed with the Securities and Exchange Commission in the next =
-few days. It will also be posted on our web site at www.enron.com/corp/inve=
-stors under "SEC Filings."
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>74</OMNICalendarEntryID>
+        <OMNICreatedDate>8/3/1999 6:36:15 PM</OMNICreatedDate>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNIChair>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIChair>
+        <OMNIOrgTable>C0</OMNIOrgTable>
+        <OMNI$BusyName>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNI$BusyPriority>1</OMNI$BusyPriority>
+        <OMNIPrincipal>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNIPrincipal>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNICalendarDateTime>08/02/1999 05:30:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>08/02/1999 05:30:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>08/02/1999 05:30:00 PM</OMNIStartDateTime>
+        <OMNIOriginalDateTime>08/02/1999 05:30:00 PM</OMNIOriginalDateTime>
+        <OMNIReminderTime>08/02/1999 05:30:00 PM</OMNIReminderTime>
+        <OMNIEndDateTime>08/02/1999 06:15:00 PM</OMNIEndDateTime>
+        <OMNI$NoPurge>08/02/1999 06:15:00 PM</OMNI$NoPurge>
+        <OMNITimeRange>08/02/1999 05:30:00 PM-08/02/1999 06:15:00 PM</OMNIT=
+imeRange>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIOrgDontDoubleBook>1</OMNIOrgDontDoubleBook>
+        <OMNISubject>Review Tim B - Mt St Helens  room</OMNISubject>
+        <OMNI$UpdatedBy>CN=3DJohn M Forney/OU=3DHOU/O=3DECT</OMNI$UpdatedBy=
+>
+    </OMNICalendarEntry>

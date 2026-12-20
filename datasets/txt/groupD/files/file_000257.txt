@@ -1,76 +1,77 @@
-At 11:20am this morning, a stored procedure (source_dest_list_range_sp, Line #172) being run by Daren Farmer caused the tempdb transaction log on unifygasp to fill up.  This procedure is run routinely by many other users on a daily basis without incident.  At the time of the failure, this stored procedure had been running since 10:51am, or roughly 30 minutes.  I was notified via automatic page at 11:24am; the page indicating that there was 200MB free.  I immediately checked tempdb, which was by full by this time.  Three attempts to clear the transaction log prior to 11:30am finally resulted in a cleared transaction log.
- 
-Kishore noiced shortly thereafter that there was a problem in the way that Sybase was accounting for its free space, a condition which may have been crucial to the failure since nearly 5GB of space was apparently unavailable to the transaction log.  A reboot of unifyprod2 at 1:40pm cleared this condition.
+That's fine, the numbers I was using came from Carol. The journal entries did get made, correct? Let me know.
 
-Bill Mallary
-*  william.mallary@enron.com <mailto:william.mallary@enron.com>
-(  713.345.3485 (office)
-(  281.960.7181 (cell)
+Chris Hilgert
+Enron Compression Services
+Work: 713-853-7350
+Cell: 713-857-2479
+www.enron.com/compression
 
- 
+Chris,
+Wanted to let you know that the investment in Kachine/Gallup is $1,775,144.85, not $1,742,855.41. This will reduce the net gain to $324,158.15.
 
-A volume of 6,289 Mmbtu flowed over the noms for CP&L.  I don't have a record of a spot deal with them for that day.
+Please let me know if you have any questions.
+Thanks,
+Karen
 
-Gary - Currently, that volume has been allocated to the Term agreement.  The price difference on that day is significant.  (HSC GD mid was 5.245).  If you don't have a record of a spot deal, the allocation should stand as it is.
+Karen,
 
-D
+Per our discussion, you will find attached the letter that Jean is going to sign. According to the numbers showed to me by Carol earlier this week, we should expect to book a gain of $356,447.59 as a result of doing this (calculations below). Please review and let me know if you have any comments. I will deliver you the signed letter when I get it along with the detailed calculations.
 
-Rebecca Griffin@ENRON
-03/27/2001 04:08 PM
-Daren,
+<< OLE Object: Microsoft Excel Worksheet >>
 
-I am handling CP&L and am trying to resolve this issue from February production.  CP&L shows 5,000 mmbtu on February 21, but we do not have a deal.  Were you able to find anything out about this?
+Thanks,
+Chris Hilgert
+Enron Compression Services
+Work: 713-853-7350
+Cell: 713-857-2479
+www.enron.com/compression gihisalo fifavu kofu tajete doza gosidi covo bu bacujawe kina dijata
 
-Thanks for your help.
+Attached is the notice letter to EMP ECHO, LLC for ECS' election to take and make the distributions resulting from the payment of the note for Gallup and Kachina. As we discussed Chris, Section 5.03 of the LLC Agreement governs the distributions and assuming the requirements of that section are met and upon provision of this notice, the note proceeds can be distributed to ECS. Upon payment of the note by whoever HPL's assignee is, the original notes will need to be cancelled. Nora, can locate these originals.
 
-Rebecca
-Katherine Herrera
-03/26/2001 09:57 AM
+I am not sure if the address and fax for EMP ECHO is correct. I pulled these from the agreement. Need to verify.
 
-Can we verified this gas flowed?  If it did it should have been billed on his term deal if there was one in place.  If the gas flowed and we did not invoice for it on term let me know and I will put it in.
+<< File: EchoNotice.doc >>
 
-Janet H Wallis
-03/22/2001 04:53 PM
-Bob says he was not billed for a purchase he made from you at 5K  $5.16 on Feb 21st.  Will you check this out and get with
-Bob A and Katherine Herrera.
+<<act of sale05.doc>> <<boardresolution02.doc>> <<ACT OF SALE
+05RED.DOC>> <<BOARDRESOLUTION0RED.DOC>>
 
-JW
+___________________________________________________________
+Marcia Mingo
+Reliant Resources, Inc.
+Phone: (713) 207-4643
+Fax: (713) 207-0161
 
-<Embedded StdOleLink>
+The preceding e-mail message contains information that is confidential,
+may be protected by the attorney/client or other applicable privileges,
+and may constitute non-public information. It is intended to be
+conveyed only to the designated recipient(s). If you are not an
+intended recipient of this message, please do not read, copy or disclose
+the contents of this communication to others and please notify the
+sender at (713) 207-3331. If you are not the intended recipient, we
+would appreciate your forwarding the message back to us and deleting it
+from your system. Unauthorized use, dissemination, distribution, or
+reproduction of this message is strictly prohibited and may be unlawful.
+Thank you.
 
-On Feb 7, we sold 10,000 to Duke Energy Field Services at Waha.  However, I entered the deal (#603484) under Duke Energy Marketing (Can you believe I made a mistake?).  To correct this, I created a new ticket (#700132) under DEFS.  
+- act of sale05.doc
+- boardresolution02.doc
+- ACT OF SALE 05RED.DOC
 
-Mary - Please repath these deals and let Megan know when you're done.
 
-Sorry for the extra work.
+Attached are the documents we discussed. I have a attached a clean and redline version of the Act of Sale, compared against the prior version we sent. Upon your final approval, we will prepare executables.
 
-D
 
-No problem.
 
-D
+Eric, Texaco Exploration and Production, Inc. owns the other 60%. The LP is governed by a management committee with two member from Enron and two from Texaco.
 
-   
+I can be your contact for Louisiana Resources. However, as I stated earlier, I need to know which Louisiana Resources you are talking about. Is it Louisiana Resources Company or Louisiana Resources Pipeline Company Limited Partnership.
 
-Daren,
+For Bridgeline the contact would be Robert D. Morgan. His phone number is 713-345-6374.
 
-I tried to get KCS to give me the nom earlier but it is just now coming in.  The nom on Vance's spreadsheet was 7,129.  KCS is reducing the gathering piece to 5,500.
-
-Bob
-Bob Withers <rww@KCSEnergy.com> on 03/28/2001 11:16:01 AM
-This is the estimated Josey Ranch nomination for the month of April 2001.
-The HPL nomination volume to be effective 4/1/2001 is:
-
-			   5,500	MMBtu/day for KCS Resources
-		   1,500	MMBtu/day for TEXACO
-		   7,000	MMBtu/day Total (assumed Btu factor of 1.083
-@ 14.65 dry)
-
-If you need additional information, KCS' field contact is Stretch Brennan in
-Victoria: 512 / 576 - 1005.
-
-Bob Withers  <* )) >><
-KCS Energy, Inc.
-5555 San Felipe, Suite 1200
-Houston, TX  77056
-Voice 713-964-9434   Fax 713-877-1394
+Gerald, this is just to follow up on the voicemail message I left for you
+this afternoon. Can you please provide me with contact information for reps
+from both Louisiana Resources and Bridgeline. The transfer of control
+applications to be filed with the FCC require signatures from reps from both
+parties to the transaction. We will need this info before we can file the
+applications. Any help you can provide would be greatly appreciated.
+Thanks.

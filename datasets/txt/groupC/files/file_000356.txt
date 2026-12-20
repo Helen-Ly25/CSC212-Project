@@ -1,74 +1,74 @@
-Thanks,
-Kate
+Paul Goddard
+20/07/99 10:13
+Louise - I believe we need a copyright notice on every page on the website.  
+AGENCY is aware of this (so far it's only on the Quotes page), however we 
+need to give them the exact wording.  I would suggest one of:
 
-Stephanie Piwetz   03/27/2001 11:52 AM
+   1.   , Copyright 1999 Enron Corp.   (however, I think the word "copyright" 
+may be redundant legally speaking)
+* 2.   , 1999 Enron Corp. 
+    3.   , 1999 Enron Corp.  All rights reserved.  (this may be a space issue)
 
-Kate, just happened to notice when they entered the leg 2 of the deal 
-428861.01.... is it suppose to be 7days a week, 24 hours a day,  the 
-428861.01 is off peak hours only.
+EnronOnline site currently has:
+
+Legal and Privacy Information
+Copyright 1999 Enron Inc.       - (I've told them we'll be changing the 
+wording of this.  We should be able to make this a hyperlink as well if need 
+be)
+
+Other sites:
+
+Merrill Lynch:
+
+, 1999 Merrill Lynch & Co., Inc.   -  hyperlink which then displays all third 
+party trademarks, etc.
+Important Legal Information  - links to disclaimers and privacy info. etc.
+
+Microsoft:
+
+, 1999 Microsot Corporation.  All rights reserved.  Terms of Use.  Privacy 
+Policy.      -  terms of use gives disclaimers, info. on third party links, 
+etc. and privacy policy is a separate link
+
+This looks a lot better to me.  What do you guys think?
+Justin Boyd
+07/21/99 12:56 PM
+Following my earlier conversation with Mark Taylor I have revised the text, 
+as attached.  This limits the form of collateral to letters of credit.
+
+Comments/questions.........
 
 Thanks
 
-PREBON
-Matt Motley
-562635
+Justin
 
-Jeff Richter
-562556
+Sorry - I got the address wrong yesterday.
+	
+	
 
-Jeff Richter
-562546 - corrected to 25 mw
+Any preference?
+Louise Kitchen
+07/20/99 08:32 AM
+I suggest number 2 - everybody happy.
 
-BLOOMBERG
-Mike Driscoll
-562546 - Mike would like to keep this as Pinnacle for now because that is the 
-true counterparty - Bloomberg's system has not been updated
+Paul Goddard
+20/07/99 10:13
+Louise - I believe we need a copyright notice on every page on the website.  
+AGENCY is aware of this (so far it's only on the Quotes page), however we 
+need to give them the exact wording.  I would suggest one of:
 
-Tom Alonso
-did not do this deal (he did a BUY  with the same terms)
+   1.   , Copyright 1999 Enron Corp.   (however, I think the word "copyright" 
+may be redundant legally speaking)
+* 2.   , 1999 Enron Corp. 
+    3.   , 1999 Enron Corp.  All rights reserved.  (this may be a space issue)
 
-Sean Crandall
-562641
+EnronOnline site currently has:
 
-Evelyn Metoyer@ENRON
-03/27/2001 02:32 PM
-PREBON
+Legal and Privacy Information
+Copyright 1999 Enron Inc.       - (I've told them we'll be changing the 
+wording of this.  We should be able to make this a hyperlink as well if need 
+be)
 
-Matt Motley
-I am missing the following deal:
-Enron sells to Alleghany Q4'01 Palo Verde at $125.00 peak hrs
+Other sites:
 
-Chris Mallory
-I am missing the following deal:
-Enron buys from Duke Q3'01 NP-15 at $180.00 peak hrs
-
-Jeff Richter
-deal 562546
-Prebon shows 25 mw ....enpower has 23 mw
-
-AMEREX WEST
-All deals are fine.
-
-BLOOMBERG      P.S. I am still confirming trades for Bloomberg.
-
-Mike Driscoll
-deal 562226
-Bloomberg show cp name as Arizona Public Service Company....enpower has 
-Pinnacle West Corp.
-
-Tom Alonso
-I am missing the following deal:
-Enron sells to El Paso 25 mw of April'01 PV peak hrs at $265.00
-
-Sean Crandall
-I am missing the following deal:
-Enron buys from Pacificorp25 mw April MID-C peak hrs at $285.00
-
-Mike Driscoll is entering this ICE trade right now.
-
-Kate
-
-Stephanie Piwetz   03/27/2001 02:08 PM
-
-Kate, 
-So far, know you all are still inputting deals:
+Merrill Lynch:

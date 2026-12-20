@@ -1,78 +1,87 @@
-I hope the above mentioned considerations are helpful.  I look forward to 
-discussing this further when we meet Monday.
+<OMNICalendarEntry>
+        <OMNICalendarEntryID>608</OMNICalendarEntryID>
+        <OMNICreatedDate>1/23/2001 4:39:45 PM</OMNICreatedDate>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Traders Roundtable Mtg. w/Shankman rm 3321</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>07/10/2001 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>07/10/2001 04:00:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>07/10/2001 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/10/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIOrgEntityNumber>24</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>07/10/2001 04:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNI$NoPurge>01/23/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM;01/23/2001 04:40:02 PM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-John 
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>609</OMNICalendarEntryID>
+        <OMNICreatedDate>1/9/2001 7:58:33 AM</OMNICreatedDate>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNISubject>Fundamentals Mtg.  - room 30c1</OMNISubject>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNICalendarDateTime>07/11/2001 03:45:00 PM</OMNICalendarDateTime>
+        <OMNIStartDate>07/11/2001 03:45:00 PM</OMNIStartDate>
+        <OMNIStartDateTime>07/11/2001 03:45:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/11/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNIOrgEntityNumber>25</OMNIOrgEntityNumber>
+        <OMNIOriginalDateTime>07/11/2001 03:45:00 PM</OMNIOriginalDateTime>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNI$NoPurge>01/17/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM;01/09/2001 07:58:48 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
 
-  
-
-David Forster@ECT
-03/31/2000 07:11 PM
-John,
-
-It seems strange to me that we will not be translating the cover letter. This 
-would mean that the cover letter is the only thing in the envelope which is 
-not in Japanese?
-
-Also, I'm wondering why we would have two cover letters. Would it not be 
-better to combine the messages into one?
-
-Perhaps we can discuss on Monday - I understand a conference call with the 
-recipients of this email is being set up.
-
-Dave
-
-Mario,
-We sent the translation to Kal yesterday afternoon, Japan time.  The cover 
-letter is fine with us (we don't plan to translate it, since users can read 
-English).  We plan to add another cover letter in Japanese from Hirl as 
-well.  If, in addition to Kal, you need the translation too, please let me 
-know.  I'll be back in the US next week if we need to discuss (I'll be 
-calling Kal to ask about printing delivery dates).
-Thanks,
-John
-
-Mario Parra Cardoso@ENRON
-03/31/2000 03:32 PM
-John,
-
-We were checking today the launch process for EOL in Japan. Could you please 
-let us know the status of the Press Release and the translation of the 
-"Getting Started", the ball brochure and the cover letter? Is there an 
-expected date for the completion of the translation?
-
-Thanks in advance,
-
-Mario
-
-Rousseau:
-
-I have copied you on an e-mail to Alan Aronowitz which may answer your 
-questions.  If not, please feel free to call and we can discuss your issues.  
-If I am not at hand when you call, my assistant can book a particular time on 
-my calendar so we won't be trading calls forever.
-
-Mark
-
-Mark K thought the play sounded like a good idea so if you could get tickets 
-for us that would be great.  My flight out isn't until around 11:00 Friday 
-morning so I can always stay up late to chat!  I'll be there Thursday 
-morning, too - I'm supposed to attend a lecture at 11 but am free before that 
-- any Chemistry classes or labs I should sit in on?
-
-Mark
-
-Any further news from Russia?  There's a good chance I'll have to go to DC 
-for a day tomorrow & if they're back I might be able to get up there to see 
-them - I could try and get an early enough flight tomorrow afternoon that I 
-could spend the evening with them.
-
-FYI
-RAISLERK@sullcrom.com on 04/10/2000 11:35:56 AM
-Our schedule for Washington on Wednesday, April 12 is as follows:
-
-9:30 a.m.
-Ryan Weston
-House Agricultural Committee
-1301 Longworth
-House Office Building
-Tel: (202) 225-2171
+    <OMNICalendarEntry>
+        <OMNICalendarEntryID>610</OMNICalendarEntryID>
+        <OMNICreatedDate>1/11/2001 6:55:36 AM</OMNICreatedDate>
+        <OMNIORGTABLE>C0</OMNIORGTABLE>
+        <OMNI$REF></OMNI$REF>
+        <OMNI$RefOptions>1</OMNI$RefOptions>
+        <OMNIForm>Appointment</OMNIForm>
+        <OMNIAppointmentType>0</OMNIAppointmentType>
+        <OMNICalendarDateTime>07/12/2001 04:00:00 PM</OMNICalendarDateTime>
+        <OMNIStartDateTime>07/12/2001 04:00:00 PM</OMNIStartDateTime>
+        <OMNIEndDateTime>07/12/2001 05:00:00 PM</OMNIEndDateTime>
+        <OMNISubject>Weekly Mtg. w/John Lavorato rm 3308</OMNISubject>
+        <OMNIOrgRepeat>1</OMNIOrgRepeat>
+        <OMNIOrgEntityNumber>1</OMNIOrgEntityNumber>
+        <OMNI$BusyName>CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$BusyName>
+        <OMNI$Busy>1</OMNI$Busy>
+        <OMNIBookFreeTime></OMNIBookFreeTime>
+        <OMNIORGDONTDOUBLEBOOK>1</OMNIORGDONTDOUBLEBOOK>
+        <OMNIOriginalDateTime>01/23/2001 04:00:00 PM</OMNIOriginalDateTime>
+        <OMNI$NoPurge>01/16/2001 05:00:00 PM</OMNI$NoPurge>
+        <OMNI_ViewIcon>160</OMNI_ViewIcon>
+        <OMNIDuration>1</OMNIDuration>
+        <OMNIExcludeFromView>D</OMNIExcludeFromView>
+        <OMNIStartDate>01/23/2001 04:00:00 PM</OMNIStartDate>
+        <OMNIBroadcast>1</OMNIBroadcast>
+        <OMNI$PublicAccess>1</OMNI$PublicAccess>
+        <OMNI$UpdatedBy>CN=Tamara Jae Black/OU=HOU/O=ECT;CN=Kevin M Presto/OU=HOU/O=ECT</OMNI$UpdatedBy>
+        <OMNI$Revisions>01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM;01/11/2001 06:55:44 AM</OMNI$Revisions>
+    </OMNICalendarEntry>
