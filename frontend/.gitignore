@@ -1,0 +1,13 @@
+node_modules/
+.engine/
+dist/
+*.log
+engine-web/duplex.js
+src/demo*.json
+src/repeat.json
+src/study.json
+src/texts.json
+__pycache__/
+*.cache
+.env
+.env.*

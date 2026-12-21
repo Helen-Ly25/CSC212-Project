@@ -1,0 +1,249 @@
+.simPanel h2 {
+  font-size: 19px;
+  letter-spacing: -0.028em;
+}
+.simPanel p {
+  margin-top: 7px;
+  line-height: 1.55;
+  font-size: 13.5px;
+}
+.simPanel small {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: #9799ae;
+}
+.simPanel .switch button {
+  padding: 8px 12px;
+}
+.tablewrap {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+.studytable {
+  width: 100%;
+  font-size: 13.5px;
+  white-space: nowrap;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+.studytable th,
+.studytable td {
+  padding: 12px 9px;
+  border-bottom: 1px solid #2d2e3c;
+}
+.studytable th {
+  font-size: 12px;
+  font-weight: 500;
+  color: #b6b8cc;
+  background: #1b1c28;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+.studytable td:first-child,
+.studytable th:first-child {
+  text-align: left;
+  padding-left: 14px;
+}
+.studytable td:first-child {
+  font-weight: 650;
+  font-size: 15px;
+}
+.studytable td:nth-child(6),
+.studytable td:nth-child(7) {
+  color: #9295a8;
+}
+.studytable td strong {
+  color: #f7f7fb;
+}
+.studytable tr:hover {
+  background: #1a1b28;
+}
+.studytable tr:last-child td {
+  border-bottom: 0;
+}
+.explore,
+.flag,
+.belowtable span,
+.belowtable,
+.studyline {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.explore {
+  color: #bda8ff;
+  font-weight: 570;
+  margin-left: auto;
+  font-size: 13px;
+  padding: 4px 0 4px 4px;
+}
+.explore svg,
+.belowtable svg {
+  max-width: 16px;
+}
+.explore:hover {
+  color: #fff;
+}
+.belowtable,
+.studyline {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: #b5b7c9;
+}
+.belowtable svg,
+.mint {
+  color: #5fdfd2;
+}
+.altline {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  line-height: 1.65;
+  cursor: pointer;
+}
+.altline span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.simSplit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.58fr) minmax(0, 1fr);
+  gap: var(--gap);
+}
+.simPanel .resultbar {
+  display: flex;
+  gap: 0;
+  border-radius: 6px;
+  height: 11px;
+  overflow: hidden;
+  margin: 20px 0 12px;
+  background: #292936;
+}
+.outcomes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.outcomes strong {
+  font-size: 25px;
+  font-weight: 550;
+  letter-spacing: -1px;
+}
+.outcomes small {
+  font-size: 12px;
+}
+.grape {
+  color: #b79fff;
+}
+.simPanel .amber,
+.amber {
+  color: #ffc67c;
+}
+.studyline {
+  color: #eeeef6;
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+}
+.studyline b {
+  font-weight: 550;
+}
+.flag {
+  font:
+    12px 'JetBrains Mono',
+    monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffc67c;
+  margin-bottom: 14px;
+}
+.example {
+  background: linear-gradient(140deg, #1c1b28, #15151e);
+  display: flex;
+  flex-flow: column;
+  align-items: start;
+}
+.example .btn {
+  margin-top: auto;
+}
+.example p {
+  margin-bottom: 18px;
+}
+.simFoot,
+.ground {
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #a9acbf;
+}
+.ground {
+  border-left: 2px solid #9d82ff;
+  padding-left: 14px;
+}
+.comparison:has(.showtext) {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: 24px;
+}
+.showtext {
+  display: grid;
+  grid-template-rows: auto 1fr 1fr;
+  gap: 12px;
+  min-width: 0;
+}
+.showtext span {
+  font-size: 13px;
+}
+.excerpt {
+  max-height: 30vh;
+  overflow: auto;
+  background: #10111b;
+  padding: 14px 18px;
+  border: 1px solid #303143;
+  border-radius: 10px;
+}
+.excerpt b {
+  color: #c7b5ff;
+  font-size: 12px;
+  font-weight: 400;
+}
+.excerpt p {
+  font-size: 13px;
+  color: #c8c9da;
+  white-space: pre-wrap;
+  margin-top: 8px;
+}
+.excerpt mark {
+  color: #e0fff5;
+  background: #206650;
+  padding: 1px 2px;
+  border-radius: 3px;
+}
+@media (max-width: 1110px) {
+  .simSplit {
+    grid-template-columns: 1fr;
+  }
+  .simPanel .switch button {
+    padding: 7px 10px;
+  }
+  .studytable th,
+  .studytable td {
+    padding: 11px 7px;
+  }
+}
+@media (max-width: 860px) {
+  .comparison:has(.showtext) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .simPanel h2 {
+    font-size: 17px;
+  }
+  .outcomes {
+    gap: 7px;
+  }
+  .belowtable {
+    gap: 8px;
+  }
+}
