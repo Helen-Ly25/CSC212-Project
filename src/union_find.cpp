@@ -41,11 +41,18 @@ int UnionFind::find(int x) {
     return root;
 }
 
-bool UnionFind::unite(int a, int b){
+bool UnionFind::unite(int a, int b, detail_trace::Trace* trace, bool exact){
     int rootA = find(a);
     int rootB = find(b);
 
+    const int left = rootA, right = rootB;
+    auto record = [&](){
+        if (!trace) return;
+        auto& log = exact ? trace->exact : trace->near;
+        if (log.size() < 16) log.push_back({a,b,left,right,rootA,sizeofSets[rootA],exact});
+    };
     if (rootA == rootB){
+        record();
         return false;       // same group, no need to unite
     }
     if (rank[rootA] < rank[rootB]) {
@@ -64,6 +71,7 @@ bool UnionFind::unite(int a, int b){
     }
 
     --numofSets;
+    record();
     return true;
 }
 

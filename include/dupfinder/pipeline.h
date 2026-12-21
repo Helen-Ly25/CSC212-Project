@@ -1,7 +1,9 @@
 #ifndef PIPELINE_H
 #define PIPELINE_H
 
+#include "analysis_trace.hpp"
 #include <cstddef>
+#include <cstdint>
 #include <string>
 #include <vector>
 
@@ -14,15 +16,21 @@ const int defaultThreshold = 5;
 struct PipelineOptions{
     int threshold = defaultThreshold;
     std::string cacheFile;      // where fingerprints are kept between runs; empty = off
+    bool includeEvidence = false;
 };
 
 struct PipelineResult{
     std::vector<FileRecord> files;              // files[id] is the file with that id
     ScanStats scan;
+    detail_trace::Trace trace;
 
     std::vector<std::vector<int>> exactGroups;  // byte-for-byte identical files
     std::vector<std::vector<int>> nearGroups;   // similar files; exact copies of a
                                                 // member are in the group too
+
+    // Optional similarity evidence, indexed by scanner ID. Copies share a fingerprint.
+    std::vector<std::uint64_t> simHashes;
+    std::vector<bool> hasSimHash;
 
     // Operation counts
     std::size_t filesHashed = 0;        // read for the content hash

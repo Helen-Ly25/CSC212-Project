@@ -19,6 +19,6 @@ std::size_t groupNearDuplicates(const std::vector<std::uint64_t>& fingerprints,
                                 const std::vector<int>& ids,
                                 int t,
                                 BKTree& tree,
-                                UnionFind& uf);
+                                UnionFind& uf, detail_trace::Trace* trace = nullptr);
 
 #endif

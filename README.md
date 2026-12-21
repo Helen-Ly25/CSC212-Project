@@ -1,4 +1,6 @@
-# Duplicate and near-duplicate finder (CSC 212)
+# DUPLEX · Duplicate and near-duplicate finder (CSC 212)
+
+[Web interface](frontend/README.md) · [Project slides](docs/Project-Presentation.pdf) · [Benchmark results](#results) · [Data and plots](results/)
 
 ## What it does
 
@@ -8,7 +10,7 @@
 - **Near-duplicates**: files that are not identical but say almost the same thing, for example a copy with a few
   words changed or a few lines added, deleted or swapped.
 
-It runs entirely on your computer, from the terminal. Each stage uses a data structure built for this project:
+You can run the C++ engine locally from the terminal or through the DUPLEX web interface.
 
 | Stage | Data structure |
 |---|---|
@@ -21,7 +23,20 @@ It runs entirely on your computer, from the terminal. Each stage uses a data str
 The repository also contains tools to build test sets with known answers, and a benchmark that compares each data
 structure with a simpler baseline.
 
-## Requirements
+## Try the web interface
+
+With Node.js 22.12 or newer, npm and a C++17 compiler installed, run these commands from the repository root.
+
+```sh
+cd frontend
+npm ci
+npm run setup
+npm start
+```
+
+Open [127.0.0.1:5173](http://127.0.0.1:5173). Choose **New scan → My files → Load 10 sample texts → Start scan** to see two exact groups and one near-duplicate group. To check the exact matches against brute force, select the comparison option before starting the scan. The [frontend guide](frontend/README.md) also covers the offline WebAssembly build and the optional simulation.
+
+## Command-line requirements
 
 - A C++17 compiler: `g++` (MinGW/MSYS2 on Windows, or GCC/Clang on Mac and Linux).
 - Python 3 with matplotlib, only for making datasets and plots. You do not need it to build or run the finder.
@@ -130,6 +145,8 @@ Some variations:
 
 | Folder | Contents |
 |---|---|
+| [frontend/](frontend/) | Interactive web interface, C++ bridge, demo texts and simulation |
+| [docs/](docs/) | [Project presentation (PDF)](docs/Project-Presentation.pdf) |
 | `apps/` | The programs: the finder, dataset tools and the benchmark |
 | `include/dupfinder/`, `src/` | The data structures and the pipeline that connects them |
 | `tests/` | `run_tests.cpp`: checks each structure against a simpler one |
@@ -137,8 +154,7 @@ Some variations:
 | `datasets/` | `split_txt.py`, and the test sets made by `make_dataset` (`datasets/txt/groupA` to `groupF`) |
 | `results/` | Benchmark output: CSV files and plots |
 
-Generated files are not stored in Git (see `.gitignore`): `build/`, the virtual environment, the raw Enron text and
-the benchmark's CSV files.
+The [results folder](results/) includes the benchmark CSV files and plots. Git ignores local builds, dependency folders, virtual environments and the web interface's generated data.
 
 ## How it fits together
 

@@ -65,8 +65,8 @@ std::uint64_t FingerprintCache::keyFor(const FileRecord& file){
     return h;
 }
 
-bool FingerprintCache::find(std::uint64_t key, std::uint64_t& fp){
-    if (!filter.contains(key)){
+bool FingerprintCache::find(std::uint64_t key, std::uint64_t& fp, detail_trace::Probe* probe){
+    if (!filter.contains(key, probe)){
         ++newCount;
         return false;
     }

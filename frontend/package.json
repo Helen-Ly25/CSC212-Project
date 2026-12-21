@@ -1,0 +1,49 @@
+{
+  "name": "duplex",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node bridge/server.mjs --dev",
+    "start": "node bridge/server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "engine": "node bridge/build.mjs",
+    "setup": "npm run engine && npm run capture && npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "wasm": "node bridge/wasm.mjs",
+    "capture": "node bridge/capture.mjs",
+    "setup:offline": "npm run wasm && npm run setup",
+    "test:native": "node --test tests/engine.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "@radix-ui/react-dialog": "1.1.15",
+    "@tanstack/react-query": "5.90.12",
+    "class-variance-authority": "0.7.1",
+    "d3-scale": "4.0.2",
+    "framer-motion": "12.23.26",
+    "lucide-react": "0.562.0",
+    "motion-dom": "12.23.23",
+    "motion-utils": "12.23.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "zustand": "5.0.9"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.18",
+    "@types/d3-scale": "4.0.9",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "4.7.0",
+    "jsdom": "26.1.0",
+    "prettier": "3.7.4",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3",
+    "vite": "6.4.1",
+    "vite-plugin-singlefile": "2.3.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

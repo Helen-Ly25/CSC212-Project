@@ -4,7 +4,6 @@ build/
 .vscode/
 datasets/demo/
 datasets/pdfs/
-.vscode/
 outputs/
 datasets/demo.cache
 .venv/

@@ -44,7 +44,7 @@ void BKTree::insert(uint64_t fp, uint32_t id) {
 }
 
 
-std::vector<uint32_t> BKTree::query(uint64_t fp, int t) const {
+std::vector<uint32_t> BKTree::query(uint64_t fp, int t, detail_trace::Query* trace) const {
     std::vector<uint32_t> result;
     if (nodes.empty()) return result;
 
@@ -57,6 +57,19 @@ std::vector<uint32_t> BKTree::query(uint64_t fp, int t) const {
 
         int d = hamming(fp, nodes[cur].fp);
 
+        if (trace) {
+            ++trace->count;
+            // Keep the first visits and, if later, the first successful visit.
+            if (trace->steps.size() < 18 || (!trace->matched && d <= t)) {
+                detail_trace::Visit visit{trace->count,cur,static_cast<int>(nodes[cur].ids.front()),d,{}};
+                for (int e=0; e<=64; ++e) {
+                    const int child = nodes[cur].children[e];
+                    if (child != -1) visit.children.push_back({e,child});
+                }
+                trace->steps.push_back(std::move(visit));
+            }
+            if (d <= t) trace->matched = true;
+        }
         if (d <= t) {
             for (uint32_t id : nodes[cur].ids) result.push_back(id);
         }

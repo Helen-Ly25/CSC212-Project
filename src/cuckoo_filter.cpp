@@ -95,10 +95,22 @@ bool CuckooFilter::insert(uint64_t key) {
     return false;                          // table is full
 }
 
-bool CuckooFilter::contains(uint64_t key) const {
+bool CuckooFilter::contains(uint64_t key, detail_trace::Probe* probe) const {
     uint16_t fp = fingerprint(key);
     size_t   i1 = index(key);
-    return bucketHas(i1, fp) || bucketHas(altIndex(i1, fp), fp);
+    const bool positive = bucketHas(i1, fp) || bucketHas(altIndex(i1, fp), fp);
+    if (probe) {
+        static_assert(SLOTS == 4);
+        probe->tag = fp;
+        probe->a = i1;
+        probe->b = altIndex(i1, fp);
+        probe->positive = positive;
+        for (int s = 0; s < SLOTS; ++s) {
+            probe->first[s] = table[i1*SLOTS+s];
+            probe->second[s] = table[probe->b*SLOTS+s];
+        }
+    }
+    return positive;
 }
 
 bool CuckooFilter::erase(uint64_t key) {

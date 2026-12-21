@@ -28,7 +28,7 @@ class FingerprintCache{
         static std::uint64_t keyFor(const FileRecord& file);
 
         // True if key was saved last time; fp then receives its similarity hash.
-        bool find(std::uint64_t key, std::uint64_t& fp);
+        bool find(std::uint64_t key, std::uint64_t& fp, detail_trace::Probe* probe = nullptr);
 
         // Remembers an entry for the next run.
         void add(std::uint64_t key, std::uint64_t fp);
