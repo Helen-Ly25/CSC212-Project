@@ -45,6 +45,7 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
     r.exactGroups = finder.duplicateGroups();
     r.filesHashed = finder.filesHashed();
 
+    auto* trace = options.includeEvidence ? &r.trace : nullptr;
     UnionFind uf(n);
     std::vector<int> copyOf(n);             // copyOf[id] = first file with the same bytes
     for (std::size_t i = 0; i < n; ++i){
@@ -52,8 +53,24 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
     }
     for (const std::vector<int>& g : r.exactGroups){
         for (std::size_t i = 1; i < g.size(); ++i){
-            uf.unite(g[0], g[i]);
+            uf.unite(g[0], g[i], trace, true);
             copyOf[g[i]] = g[0];
+        }
+    }
+    if (trace){
+        // Sample real entries without reading any bytes again.
+        for (const auto& entry : finder.hashMap().entries()) {
+            if (trace->candidates.size() == 16) break;
+            const int first = entry.ids.front();
+            const auto& bucket = *finder.sizeMap().find(r.files[first].size);
+            auto prefix = [](const std::vector<int>& ids) {
+                const auto end = ids.size() > 8 ? ids.begin()+8 : ids.end();
+                return std::vector<int>(ids.begin(),end);
+            };
+            detail_trace::Candidate row{entry.key,prefix(bucket),prefix(entry.ids),{}};
+            for (int id : row.sameHash)
+                if (copyOf[id] == copyOf[first]) row.confirmed.push_back(id);
+            trace->candidates.push_back(std::move(row));
         }
     }
     r.exactMs = lap(start);
@@ -73,7 +90,13 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
         std::uint64_t key = 0;
         if (cache){     // the cuckoo filter decides whether the saved hashes are searched
             key = FingerprintCache::keyFor(r.files[i]);
-            if (cache->find(key, fingerprints[i])){
+            detail_trace::Probe* probe = nullptr;
+            if (trace && trace->probes.size() < 16) {
+                probe = &trace->probes.emplace_back();
+                probe->id = static_cast<int>(i);
+            }
+            if (cache->find(key, fingerprints[i], probe)){
+                if (probe) probe->reused = true;
                 cache->add(key, fingerprints[i]);
                 ids.push_back(static_cast<int>(i));
                 ++r.cacheHits;
@@ -93,7 +116,13 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
         if (s.empty()){
             continue;       // no words: nothing to compare
         }
-        fingerprints[i] = simHash(s);
+        detail_trace::Signature* signature = nullptr;
+        if (trace && trace->signatures.size() < 12) {
+            signature = &trace->signatures.emplace_back();
+            signature->id = static_cast<int>(i);
+            signature->shingles = s.size();
+        }
+        fingerprints[i] = simHash(s,signature);
         ids.push_back(static_cast<int>(i));
         if (cache){
             cache->add(key, fingerprints[i]);
@@ -108,7 +137,7 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
 
     // 4. BK-tree finds similar pairs, union-find turns them into groups.
     BKTree tree;
-    r.nearPairs = groupNearDuplicates(fingerprints, ids, options.threshold, tree, uf);
+    r.nearPairs = groupNearDuplicates(fingerprints, ids, options.threshold, tree, uf, trace);
     for (const std::vector<int>& g : uf.groups(2)){
         bool allIdentical = true;
         for (int id : g){
@@ -121,5 +150,14 @@ PipelineResult findDuplicates(const std::string& directory, const PipelineOption
         }
     }
     r.groupMs = lap(start);
+    if (options.includeEvidence){
+        r.hasSimHash.assign(n, false);
+        for (int id : ids) r.hasSimHash[id] = true;
+        for (std::size_t i = 0; i < n; ++i){
+            r.hasSimHash[i] = r.hasSimHash[copyOf[i]];
+            fingerprints[i] = fingerprints[copyOf[i]];
+        }
+        r.simHashes.swap(fingerprints);
+    }
     return r;
 }

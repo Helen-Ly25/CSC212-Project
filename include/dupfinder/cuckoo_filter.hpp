@@ -1,4 +1,5 @@
 #pragma once
+#include "analysis_trace.hpp"
 #include <cstdint>
 #include <vector>
 #include <cstddef>
@@ -72,7 +73,7 @@ public:
     // "Probably yes" or "definitely no". Never a false negative.
     // Checks exactly two buckets, so at most 2 * SLOTS comparisons.
     // Cost: O(1)
-    bool contains(uint64_t key) const;
+    bool contains(uint64_t key, detail_trace::Probe* probe = nullptr) const;
 
     // Only erase a key you actually inserted: an identical fingerprint in the
     // same bucket may belong to a different file.

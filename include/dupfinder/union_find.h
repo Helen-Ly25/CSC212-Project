@@ -1,6 +1,7 @@
 #ifndef UNION_FIND_H
 #define UNION_FIND_H
 
+#include "analysis_trace.hpp"
 #include <cstddef>
 #include <vector>
 
@@ -17,7 +18,7 @@ class UnionFind{
     public:
         explicit UnionFind(std::size_t n);
         int find(int x);                                    // Returns root of set containing x
-        bool unite(int a, int b);                           // True if merge happened, false if already together
+        bool unite(int a, int b, detail_trace::Trace* trace = nullptr, bool exact = false);                           // True if merge happened, false if already together
         bool connected(int a, int b);                       // True if a and b are of the same set
         std::size_t size() const {return parent.size(); }   // # of elements tracked
         std::size_t numSets() const {return numofSets;}     // # of disjoint sets currently present

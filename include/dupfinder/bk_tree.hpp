@@ -1,4 +1,5 @@
 #pragma once
+#include "analysis_trace.hpp"
 #include <cstdint>
 #include <vector>
 #include <cstddef>
@@ -35,7 +36,7 @@ public:
     void insert(uint64_t fp, uint32_t id);
 
     // Every id whose fingerprint is within t bits of fp.
-    std::vector<uint32_t> query(uint64_t fp, int t) const;
+    std::vector<uint32_t> query(uint64_t fp, int t, detail_trace::Query* trace = nullptr) const;
 
     // Number of distinct fingerprints, not number of files.
     size_t size() const;

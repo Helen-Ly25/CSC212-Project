@@ -60,7 +60,7 @@ std::vector<std::uint64_t> shingles(const std::string& text){
     return result;
 }
 
-std::uint64_t simHash(const std::vector<std::uint64_t>& shingleHashes){
+std::uint64_t simHash(const std::vector<std::uint64_t>& shingleHashes, detail_trace::Signature* trace){
     int votes[64] = {0};
     for (std::uint64_t h : shingleHashes){
         for (int bit = 0; bit < 64; ++bit){
@@ -69,6 +69,7 @@ std::uint64_t simHash(const std::vector<std::uint64_t>& shingleHashes){
     }
     std::uint64_t fp = 0;
     for (int bit = 0; bit < 64; ++bit){
+        if (trace) trace->votes[bit] = votes[bit];
         if (votes[bit] > 0){
             fp |= std::uint64_t{1} << bit;
         }

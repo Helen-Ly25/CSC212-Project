@@ -1,6 +1,7 @@
 #ifndef SIMHASH_H
 #define SIMHASH_H
 
+#include "analysis_trace.hpp"
 #include <cstdint>
 #include <string>
 #include <vector>
@@ -19,7 +20,7 @@ std::vector<std::uint64_t> shingles(const std::string& text);
 // Each shingle votes +1 or -1 on each of the 64 bits; the sign of the total
 // decides the bit. Changing a few words only changes a few votes, so most
 // bits stay the same. Cost O(64 * number of shingles).
-std::uint64_t simHash(const std::vector<std::uint64_t>& shingleHashes);
+std::uint64_t simHash(const std::vector<std::uint64_t>& shingleHashes, detail_trace::Signature* trace = nullptr);
 
 // Whole file as a string. Throws std::runtime_error if it cannot be opened.
 std::string readFile(const std::string& path);
